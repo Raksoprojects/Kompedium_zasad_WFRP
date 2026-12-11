@@ -1,0 +1,46 @@
+[
+  {
+    "id": "walka-przewaga",
+    "title": "Przewaga (podstawka)",
+    "category": "walka",
+    "tags": ["przewaga", "psychologia", "test przeciwstawny"],
+    "topic": "przewaga",
+    "summary": "**Daje:** +10 za punkt do Testów **w walce i Psychologii** (nie do innych Testów).\n\n**Zyskujesz +1 za:** atak na Zaskoczonych, Szarżę, ocenę sytuacji Umiejętnością, wygrany Test Przeciwstawny, Obrażenia zadane bez Testu Przeciwstawnego (wymanewrowanie), pokonanie ważnego BN (nemezis: **+2**) i inne korzystne zwroty wg MG.\n\n**Tracisz wszystko**, gdy przegrasz Test Przeciwstawny, otrzymasz Stan lub Rany, oraz po walce. **−1**, gdy Runda minie bez zdobycia Przewagi albo jesteś otoczony przez liczniejszych.",
+    "refs": [{ "src": "core", "page": 164, "from": "Przewaga Przewaga odzwierciedla", "to": "PORUSZANIE SIĘ" }],
+    "see": ["walka-limity-przewagi", "ruch-odwrot"]
+  },
+  {
+    "id": "walka-przewaga-grupowa",
+    "title": "Grupowa Przewaga (Pod Bronią)",
+    "category": "walka",
+    "tags": ["przewaga", "pula przewagi", "grupowa przewaga"],
+    "topic": "przewaga",
+    "summary": "Przewaga **nie jest już automatyczną premią** – to zasób drużyny do wydawania.\n- **Dwie pule:** Sojuszników (BG i sojuszniczy BN) oraz Przeciwników.\n- **Zdobywanie** (zmienia PG s. 164): Zaskoczenie +1, **Ocena sytuacji +2** (6+ PS: +3), Zwycięstwo +1 (nemezis +2 za zgodą MG), Wygrana +1 tylko w Teście Przeciwstawnym, który *sam zainicjowałeś*, Wymanewrowanie +1 (maks. 1 na działanie).\n\n| Koszt | Efekt |\n|---|---|\n| 1 | **Grzmotnięcie** – Przeciwstawny S/S; wygrana: +1 Przewagi i wróg Powalony |\n| 1 | **Sztuczka** – Przeciwstawny Zw/Zw; wygrana: +1, MG może dać Podpalenie, Oślepienie lub Pochwycenie |\n| 2+ | **Dodatkowy wysiłek** – +10 do Testu (każdy kolejny punkt +10), bez Przewagi z tego Testu |\n| 2 | **Ucieczka przed zagrożeniem** – odejście bez kar, ignoruje Odwrót |\n| 4 | **Dodatkowa Akcja** – raz na Turę, bez Przewagi |\n\n- **Utrata:** koniec Rundy – strona pokonywana (mniej walczących, przy remisie gorsza pozycja) oddaje 1 punkt dominującej; pusta pula = dominująca po prostu +1.\n- **Opcjonalnie:** startowa Przewaga za okoliczności (manewrowość, liczebność, zaskoczenie, teren, zagrożenie) – z każdej kategorii najwyższa premia.\n- Zmienione Talenty (s. 140) i Cecha **Niestabilny**.",
+    "refs": [
+      { "src": "pb", "page": 133, "pageEnd": 135, "from": "Przewaga odzwierciedla spryt", "to": "ZMIANY W TALENTACH" }
+    ],
+    "see": ["walka-przewaga"]
+  },
+  {
+    "id": "walka-przewaga-kampania",
+    "title": "Przewaga Grupowa – zasady kampanii (Kompendium MG)",
+    "category": "walka",
+    "tags": ["przewaga", "pula przewagi", "grupowa przewaga", "hr-011", "hr-020", "hr-025"],
+    "topic": "przewaga",
+    "summary": "Grupowa Przewaga z Pod Bronią **plus zasady domowe**:\n- 🏠 **HR-011 Ocena Sytuacji:** sukces **+1**, 3+ PS **+2**, 6+ PS **+3** (PB: +2 / +3).\n- 🏠 **HR-020:** **Przewaga na start liczona przed każdą walką** (tabela PB s. 135).\n- 🏠 **HR-025:** Przewaga Grupowa bez innych poprawek.\n- Po walce obie pule wracają do 0. Talent Musztra: postać liczy się jako dwóch walczących przy ocenie dominacji.\n- Ocena Sytuacji to Test Ryzykowny (liczą się PS), domyślnie Wymagający (+0).",
+    "refs": [
+      { "src": "kmg", "page": 4, "from": "DWIE PULE", "to": "STANY – ŚCIĄGA" },
+      { "src": "kmg", "page": 4, "from": "WYDAWANIE", "to": "PB s.133–135" }
+    ],
+    "see": ["walka-przewaga-grupowa"]
+  },
+  {
+    "id": "walka-limity-przewagi",
+    "title": "Limity Przewagi (opcjonalne)",
+    "category": "walka",
+    "tags": ["przewaga", "opcjonalne"],
+    "summary": "Do wyboru: maks. Przewaga = **Bonus z Inicjatywy** albo **stały limit** (np. 2, 4 lub 10 – wygodne na k10). Dotyczy Przewagi z podstawki.",
+    "refs": [{ "src": "core", "page": 164, "from": "ZASADA OPCJONALNA: LIMITY PRZEWAGI", "to": "Uzyskanie Przewagi" }],
+    "status": "opcjonalne"
+  }
+]

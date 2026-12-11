@@ -1,0 +1,115 @@
+[
+  {
+    "id": "urazy-rany",
+    "title": "Rany i utrata Żywotności",
+    "category": "urazy",
+    "tags": ["rany", "żywotność", "obrażenia", "powalenie", "utrata przytomności"],
+    "summary": "- **1 Obrażenie = 1 Rana**; zwykle redukują je **BWt i PP** (np. 10 − 1 PP − 3 BWt = 6 Ran).\n- **Żywotność 0** → Stan **Powalenie** (nie znika, póki nie wyleczysz ≥1 Rany). Bez leczenia przez **BWt Rund** → **Utrata Przytomności** (do wyleczenia ≥1 Rany).\n- Obrażenia **ponad** Żywotność → **Rana Krytyczna**. Gdy nadmiar < BWt: rzut na Tabelę Ran Krytycznych **−20** (min. 01).\n- Żywotność nigdy nie spada poniżej 0.",
+    "refs": [{ "src": "core", "page": 172, "from": "URAZY Niemalże", "to": "Rany Krytyczne Rany Krytyczne zazwyczaj" }],
+    "see": ["urazy-krytyczne", "urazy-smierc", "urazy-leczenie-ran"]
+  },
+  {
+    "id": "urazy-krytyczne",
+    "title": "Rany Krytyczne i Tabela Ran Krytycznych",
+    "category": "urazy",
+    "tags": ["rany krytyczne", "fuks", "tabela", "miejsce trafienia"],
+    "summary": "- Źródła: **Fuks** w walce albo Obrażenia ponad Żywotność.\n- Przy Trafieniu Krytycznym **nie odwracasz** rzutu na Miejsce Trafienia – rzucasz osobno k100 na lokację, potem k100 w tabeli tej lokacji (Głowa, Ręce, Korpus, Nogi).\n- Dodatkowe Rany z tabeli **ignorują BWt i PP**, ale nie wywołują kolejnej Rany Krytycznej.\n- „Utrata Przytomności” z tabeli trwa do końca sceny lub do Pomocy Medycznej.\n- Efekty: Złamanie (s. 179), Zerwanie mięśni (s. 179), Amputacja (s. 180).\n- **Zachowawcze ciosy:** zadeklaruj przed rzutem, że nie chcesz zadać Rany Krytycznej.\n\nPełne tabele – rozwiń oryginał.",
+    "refs": [
+      { "src": "core", "page": 172, "pageEnd": 173, "from": "Rany Krytyczne Rany Krytyczne zazwyczaj", "to": "Śmierć Jeśli postać" },
+      { "src": "core", "page": 174, "pageEnd": 178 }
+    ],
+    "see": ["urazy-zlamania", "urazy-zerwanie", "urazy-amputacje"]
+  },
+  {
+    "id": "urazy-smierc",
+    "title": "Śmierć",
+    "category": "urazy",
+    "tags": ["śmierć", "utrata przytomności", "rany krytyczne", "przeznaczenie"],
+    "summary": "- Postać **Nieprzytomna z Żywotnością 0**: jeśli liczba Ran Krytycznych **> BWt** → umiera na koniec Rundy (chyba że ktoś wyleczy ≥1 Ranę Krytyczną).\n- Nieprzytomnego każdy atakujący może dobić.\n- Niektóre wyniki Tabeli Ran Krytycznych to natychmiastowa śmierć – czas na **Punkt Przeznaczenia**.",
+    "refs": [{ "src": "core", "page": 173, "from": "Śmierć Jeśli postać", "to": "ZASADA OPCJONALNA: NAGŁA" }]
+  },
+  {
+    "id": "urazy-nagla-smierc",
+    "title": "Nagła śmierć (opcjonalne)",
+    "category": "urazy",
+    "tags": ["śmierć", "opcjonalne", "bn", "szybka walka"],
+    "summary": "Cel z większą liczbą Ran niż Żywotność **od razu ginie** albo traci przytomność (decyzja MG). Dla pomniejszych wrogów (zbójcy, kultyści, zwierzęta) – **nie dla BG ani ważnych BN**.",
+    "refs": [{ "src": "core", "page": 173, "from": "ZASADA OPCJONALNA: NAGŁA", "to": "ZASADY V" }],
+    "status": "opcjonalne"
+  },
+  {
+    "id": "urazy-zlamania",
+    "title": "Złamania",
+    "category": "urazy",
+    "tags": ["złamanie", "rany krytyczne", "leczenie", "łubki"],
+    "summary": "**Pomniejsze:** miejsce bezużyteczne do zrośnięcia (ręka/noga – jak odcięta; głowa – dieta płynna, Języki **−30**; korpus – Szybkość ½, S i Zw **−30**).\n- Gojenie **30 + 1k10 dni**, potem **Przeciętny (+20) Test Odporności**; porażka = trwałe **−5** (Zw kończyny / Zw / Języki).\n- Udany **Przeciętny (+20) Test Leczenia** w ciągu tygodnia zwalnia z Testu Odporności (unieruchomienie do końca; zdjęcie łubków wymaga kolejnego Testu w ciągu 1 dnia).\n\n**Poważne:** jak wyżej, ale **+10 dni**, Testy **Wymagające (+0)**, kary **−10**.",
+    "refs": [{ "src": "core", "page": 179, "from": "Złamania Niewielkie", "to": "Zerwanie mięśni Zwichnięcia" }]
+  },
+  {
+    "id": "urazy-zerwanie",
+    "title": "Zerwanie mięśni",
+    "category": "urazy",
+    "tags": ["zerwanie mięśni", "rany krytyczne", "leczenie"],
+    "summary": "**Pomniejsze:** Testy z użyciem miejsca **−10**; noga → Szybkość ½. Gojenie **30 − BWt dni**; udany Test Leczenia skraca o 1 dzień + 1 za PS (raz).\n\n**Poważne:** kary **−20**. Po **30 − BWt dni** kara spada do −10, pełne zagojenie po kolejnych **30 − BWt dni**. Test Leczenia **nie pomaga**.",
+    "refs": [{ "src": "core", "page": 179, "pageEnd": 180, "from": "Zerwanie mięśni Zwichnięcia", "to": "Amputacje Wiele" }]
+  },
+  {
+    "id": "urazy-amputacje",
+    "title": "Amputacje",
+    "category": "urazy",
+    "tags": ["amputacja", "rany krytyczne", "chirurgia", "protezy"],
+    "summary": "- Przy Ranie Krytycznej „Amputacja (trudność)”: **Test Odporności** o tej trudności. Porażka = **Powalenie**; −2 PS lub gorzej = +1 **Oszołomienie**; −4 PS = **Utrata Przytomności**.\n- Każda Amputacja wymaga **Chirurgii** – 1 Rany nie da się wyleczyć bez chirurga.\n\nSkutki (skrót): **Dłoń** −20 do Testów oburęcznych, brak broni dwuręcznej, druga ręka −20 w walce (−5 za każde 100 PD); **Ramię** jak dłoń + brak tarczy; **Stopa** Szybkość ½, ruch/Uniki −20; **Noga** jak stopa + brak Uników; **Oko** obu: −30 do Testów wzrokowych, −5 Ogd za oko; **Ucho** obu: −20 Percepcja słuchu, −5 Ogd za ucho; **Nos** −20 Ogd na stałe, −30 węch; **Język** porażka w Testach Języków wymagających mowy; **Palce rąk** Pech na 1 (2 palce: 1–2…), −5 za palec; **Palce nóg** −1 Zw i WW za palec; **Zęby** −1 Ogd za każde 2.",
+    "refs": [{ "src": "core", "page": 180, "pageEnd": 181, "from": "Amputacje Wiele", "to": "Uzdrawianie Większość" }],
+    "see": ["urazy-chirurgia"]
+  },
+  {
+    "id": "urazy-leczenie-ran",
+    "title": "Leczenie Ran (naturalne)",
+    "category": "urazy",
+    "tags": ["leczenie", "odpoczynek", "odporność", "rany"],
+    "summary": "- Raz dziennie, po dobrym wypoczynku: **Przeciętny (+20) Test Odporności** → leczysz **PS + BWt** Ran.\n- Każdy **pełny dzień odpoczynku**: dodatkowo **BWt** Ran.\n- Więcej: Test Leczenia, bandaże, okłady, medykamenty.\n- Ranna postać (≥1 Rana) **nie ma kar**.",
+    "refs": [{ "src": "core", "page": 181, "from": "Uzdrawianie Większość", "to": "Leczenie Ran Krytycznych" }],
+    "see": ["urazy-pomoc-medyczna"]
+  },
+  {
+    "id": "urazy-pomoc-medyczna",
+    "title": "Leczenie Ran Krytycznych i Pomoc Medyczna",
+    "category": "urazy",
+    "tags": ["leczenie", "pomoc medyczna", "rany krytyczne", "bandaże"],
+    "summary": "- Rany Krytycznej nie wyleczysz, dopóki **nie usuniesz wszystkich wywołanych przez nią Stanów** i tymczasowych kar.\n- **Pomoc Medyczna** to: udany Test Leczenia, bandaże / kataplazm / medykamenty albo zaklęcie lub modlitwa lecząca Rany.",
+    "refs": [{ "src": "core", "page": 181, "from": "Leczenie Ran Krytycznych", "to": "Chirurgia Niektóre" }]
+  },
+  {
+    "id": "urazy-chirurgia",
+    "title": "Chirurgia",
+    "category": "urazy",
+    "tags": ["chirurgia", "amputacja", "cyrulik", "lekarz"],
+    "summary": "Rany Krytyczne oznaczone jako wymagające Chirurgii: kary trwają, dopóki nie zajmie się nimi **lekarz, cyrulik** albo równoważna magia/moc boska. Po odcięciu części ciała **1 Rana** czeka na chirurga (Test Leczenia, zob. Talent Chirurgia).",
+    "refs": [{ "src": "core", "page": 181, "from": "Chirurgia Niektóre", "to": "Inne źródła Obrażeń" }]
+  },
+  {
+    "id": "urazy-utoniecie",
+    "title": "Utonięcie i Uduszenie",
+    "category": "urazy",
+    "tags": ["tonięcie", "duszenie", "woda", "oddech", "pływanie"],
+    "summary": "- Przygotowana postać wstrzymuje oddech na **10 × BWt sekund**; zaskoczona – dusi się od razu.\n- Każda Runda duszenia: **1 Rana**. Żywotność 0 → **Utrata Przytomności**, a po **BWt Rundach** śmierć.\n- Talent **Świetny Pływak**: do BWt dodaj liczbę wykupień (s. 143).",
+    "refs": [{ "src": "core", "page": 181, "from": "Utonięcie i Uduszenie", "to": "Warunki pogodowe" }],
+    "see": ["ruch-plywanie"]
+  },
+  {
+    "id": "urazy-pogoda",
+    "title": "Warunki pogodowe: zimno i gorąco",
+    "category": "urazy",
+    "tags": ["pogoda", "zimno", "gorąco", "podróż", "burza", "odporność"],
+    "summary": "**Test Odporności co 4 h** w nieprzyjaznych warunkach (ekstremalnych – **co 2 h**).\n\n| Porażka | Zimno | Gorąco |\n|---|---|---|\n| 1. | −10 US, Zw, Zr | −10 Int, SW, +1 Zmęczenie |\n| 2. | −10 pozostałe Cechy | −10 pozostałe Cechy, +1 Zmęczenie |\n| 3.+ | 1k10 Obrażeń (bez PP, min. 1) | 1k10 Obrażeń (bez PP, min. 1) |\n\nZimno: Żywotność 0 → natychmiastowa Utrata Przytomności; odzież zmienia Testy (s. 302, 309). Gorąco: zdjęcie ciężkich rzeczy usuwa skutek 1 porażki.",
+    "refs": [{ "src": "core", "page": 181, "from": "Warunki pogodowe", "to": "Głód i Pragnienie" }]
+  },
+  {
+    "id": "urazy-glod",
+    "title": "Głód i pragnienie",
+    "category": "urazy",
+    "tags": ["głód", "pragnienie", "woda", "prowiant", "podróż"],
+    "summary": "Testy coraz trudniejsze (**kumulowane −10** po każdym). Bez wody i jedzenia **brak naturalnego leczenia Ran i usuwania Zmęczenia**.\n- **Woda:** co dzień Test (w tekście: *Wytrzymałości*). 1. porażka: −10 Int, SW, Ogd. 2.+: −10 pozostałe Cechy i **1k10 Obrażeń** (bez PP, min. 1).\n- **Prowiant:** co 2 dni Test Odporności. 1. porażka: −10 S i Wt. 2.+: −10 pozostałe Cechy i **1k10 Obrażeń** (bez PP, min. 1).",
+    "refs": [{ "src": "core", "page": 181, "from": "Głód i Pragnienie", "to": "ZASADY V" }]
+  }
+]
