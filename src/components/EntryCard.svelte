@@ -1,0 +1,52 @@
+<script lang="ts">
+  import { app, effectiveFor, user } from "../lib/app.svelte";
+  import { entryTier } from "../lib/resolve";
+  import type { Entry } from "../lib/types";
+  import TierBadge from "./TierBadge.svelte";
+
+  let { entry, compact = false }: { entry: Entry; compact?: boolean } = $props();
+
+  const data = $derived(app.data!);
+  const tier = $derived(entryTier(entry, data));
+  const cat = $derived(data.categories.find((c) => c.id === entry.category));
+  const superseded = $derived(effectiveFor(entry).id !== entry.id);
+  const variants = $derived(entry.topic ? (data.topics[entry.topic]?.length ?? 1) : 1);
+  /** Pierwsza linia skrótu bez znaczników markdown – podgląd na karcie. */
+  const preview = $derived(
+    entry.summary
+      .split("\n")
+      .find((l) => l.trim() && !l.startsWith("|"))
+      ?.replace(/[*_#>`]|^\s*[-\d.]+\s/g, "")
+      .slice(0, 180) ?? ""
+  );
+  const src = $derived(entry.refs?.[0]);
+  const srcShort = $derived(data.sources.find((s) => s.id === src?.src)?.short);
+</script>
+
+<a class="card entry" class:superseded href="#/e/{entry.id}">
+  <div class="head">
+    <span class="title">{entry.title}</span>
+    {#if user.favorites[entry.id]?.v}<span title="Ulubione">★</span>{/if}
+  </div>
+  {#if !compact}<p class="preview muted small">{preview}</p>{/if}
+  <div class="row meta">
+    <TierBadge {tier} />
+    {#if srcShort}<span class="muted small">{srcShort} s. {src?.page}</span>{/if}
+    {#if compact && cat}<span class="chip">{cat.icon} {cat.label}</span>{/if}
+    {#if entry.status === "opcjonalne"}<span class="chip">opcjonalne</span>{/if}
+    {#if variants > 1}<span class="chip" title="Warianty tej zasady">⚖️ {variants}</span>{/if}
+    {#if entry.conflict}<span class="chip warn">⚠️ sprzeczne</span>{/if}
+    {#if superseded}<span class="chip">zastąpione</span>{/if}
+  </div>
+</a>
+
+<style>
+  .entry { display: block; color: var(--text); padding: 0.75rem 0.95rem; transition: border-color 0.15s, transform 0.15s; }
+  .entry:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
+  .head { display: flex; justify-content: space-between; gap: 0.5rem; }
+  .title { font-weight: 600; }
+  .preview { margin: 0.25rem 0 0.45rem; }
+  .meta { gap: 0.4rem; margin-top: 0.3rem; }
+  .superseded { opacity: 0.6; }
+  .warn { color: var(--warn); border-color: var(--warn); }
+</style>

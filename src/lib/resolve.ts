@@ -1,0 +1,63 @@
+// Rozstrzyganie wariantów tej samej zasady (tematy).
+import type { DataIndex, Entry, TierId } from "./types";
+
+export type Policy = "hierarchia" | "kanon";
+
+export const POLICY_LABEL: Record<Policy, string> = {
+  hierarchia: "Hierarchia: domowe › Pomoce › Pod Bronią/Wiatry Magii › podstawka › oficjalne › fanowskie",
+  kanon: "Tylko kanon: fanowskie i domowe tylko, gdy brak oficjalnego wariantu"
+};
+
+const NON_CANON: TierId[] = ["fan", "przygoda", "homebrew"];
+
+/** Poziom źródła wpisu: homebrew dla zasad domowych, inaczej poziom pierwszego źródła. */
+export function entryTier(e: Entry, data: Pick<DataIndex, "sources">): TierId {
+  if (e.status === "dom") return "homebrew";
+  const src = data.sources.find((s) => s.id === e.refs?.[0]?.src);
+  return src?.tier ?? "fan";
+}
+
+/** Ranga wg polityki: mniejsza = ważniejsza. */
+export function policyRank(tier: TierId, rank: number, policy: Policy): number {
+  return policy === "kanon" && NON_CANON.includes(tier) ? 100 + rank : rank;
+}
+
+/**
+ * Wariant obowiązujący dla tematu: wybór użytkownika (jeśli wciąż istnieje), inaczej wg polityki.
+ * Remis rangi rozstrzyga kolejność w danych (stabilnie).
+ */
+export function resolveTopic(
+  variants: Entry[],
+  data: Pick<DataIndex, "sources" | "tiers">,
+  policy: Policy,
+  choice?: string | null
+): Entry {
+  if (choice) {
+    const chosen = variants.find((v) => v.id === choice);
+    if (chosen) return chosen;
+  }
+  const scored = variants.map((v, i) => {
+    const tier = entryTier(v, data);
+    return { v, i, r: policyRank(tier, data.tiers[tier].rank, policy) };
+  });
+  scored.sort((a, b) => a.r - b.r || a.i - b.i);
+  return scored[0].v;
+}
+
+/** Hurtowy wybór: dla każdego tematu z wariantem z danego poziomu wybierz ten wariant. */
+export function choicesForTier(
+  topics: Record<string, string[]>,
+  byId: Map<string, Entry>,
+  data: Pick<DataIndex, "sources">,
+  tier: TierId
+): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const [topic, ids] of Object.entries(topics)) {
+    const hit = ids.find((id) => {
+      const e = byId.get(id);
+      return e && entryTier(e, data) === tier;
+    });
+    if (hit) out[topic] = hit;
+  }
+  return out;
+}

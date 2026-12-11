@@ -1,2 +1,70 @@
-# Kompedium_zasad_WFRP
-Kompedium zasad do warhammera fantasy roleplay. Zawiera zasady z 2, 4 i innych edycji warhammera. Podzielone na zasady oficjalne i fanowskie.
+# Kompendium WFRP
+
+Kompendium zasad i wiedzy do Warhammer Fantasy Roleplay 4 ed. – aplikacja webowa (PWA) działająca na komputerze i telefonie, także offline.
+
+- Szybkie zasady (walka, ruch i pościg, urazy i leczenie, choroby, zakupy…), wyszukiwanie (Ctrl+K), tagi, miejsca i grupy.
+- Kontekst sesji: wybierz miejsce i sytuację, a aplikacja pokaże zasady, które mogą mieć zastosowanie.
+- Warianty i konflikty: ta sama zasada z kilku źródeł obok siebie; polityka dla wszystkich naraz i wybór per temat.
+- Każdy wpis to mój skrót z podaniem źródła i strony; oryginalny tekst rozwija się po kliknięciu (po odblokowaniu hasłem).
+
+## Hierarchia źródeł
+
+1. Zasady domowe [dom]
+2. `Sources/4ed/Pomoce` (np. Kompendium MG)
+3. Pod Bronią, Wiatry Magii
+4. Podręcznik główny
+5. Inne oficjalne (PDF-y w głównym folderze `Sources/4ed`, ich polskie tłumaczenia z `Przetłumaczone_dodatki`)
+6. Fanowskie (podfoldery), przygody
+
+Sprzeczności materiałów fanowskich z kanonem są oznaczane w aplikacji i zbierane w [KONFLIKTY.md](KONFLIKTY.md).
+
+## Prawa autorskie i bezpieczeństwo
+
+- `Sources/` (PDF-y, cache tekstu) jest w `.gitignore` i nigdy nie trafia do repozytorium.
+- Dosłowny tekst podręczników trafia do `public/data/orig/` **wyłącznie zaszyfrowany** (AES-GCM 256, klucz z hasła przez PBKDF2-SHA256). Bez hasła to szum.
+- Hasło jest w `.env.local` (gitignored). Na urządzeniu wpisujesz je raz; przeglądarka trzyma tylko nieeksportowalny klucz w IndexedDB.
+- Ekstrakcja usuwa znaki wodne sklepu z danymi kupującego.
+
+## Uruchomienie
+
+Wymagane: Node 20+ i Python 3.8+ z `pypdfium2` (w tym środowisku: `..\Generator_NPC\.venv\Scripts\`).
+
+```bash
+npm install
+npm run dev          # http://localhost:5173/Kompedium_zasad_WFRP/
+npm test             # testy logiki i szyfrowania
+npm run build        # svelte-check + build produkcyjny do dist/
+```
+
+## Aktualizacja danych
+
+```bash
+python -I tools/extract.py 4ed      # PDF -> Sources/_cache/raw/*.json (tylko nowe/zmienione pliki)
+npm run data                        # walidacja data/*.json, szyfrowanie oryginałów, index.json, KONFLIKTY.md
+npm run data -- --check             # sama walidacja
+```
+
+Pierwsze `npm run data` wymaga pliku `.env.local`:
+
+```
+KOMPENDIUM_PASS=twoje-dlugie-haslo
+```
+
+Zmiana hasła = usuń `data/crypto.json`, zmień `.env.local`, uruchom `npm run data` i odblokuj aplikację na urządzeniach nowym hasłem.
+
+### Struktura danych
+
+| Plik | Zawartość |
+|---|---|
+| `data/sources.json` | rejestr źródeł: id, plik, poziom (tier), język, tłumaczenie |
+| `data/categories.json` | kategorie i szybkie zasady |
+| `data/places.json`, `data/groups.json` | hierarchia miejsc oraz grupy/kulty |
+| `data/entries/*.json` | wpisy: skrót (markdown), tagi, miejsca, grupy, `refs` (źródło, strona, znaczniki `from`/`to` do wycięcia oryginału), `topic` (warianty), `conflict` |
+
+## Synchronizacja PC ⇄ telefon
+
+Ustawienia → Synchronizacja. Potrzebny token GitHub (fine-grained, tylko to repo, **Contents: Read and write**). Stan (wybory wariantów, notatki, ulubione, kontekst) zapisuje się zaszyfrowany w gałęzi `userdata`, scalany per pole (nowsza zmiana wygrywa).
+
+## Publikacja
+
+Push na `main` uruchamia GitHub Actions (`.github/workflows/deploy.yml`) i publikuje `dist/` na GitHub Pages. W ustawieniach repo: Pages → Source: GitHub Actions.
