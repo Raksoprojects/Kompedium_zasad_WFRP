@@ -1,0 +1,23 @@
+[
+  { "id": "stary-swiat", "name": "Stary Świat", "type": "kontynent" },
+  { "id": "imperium", "name": "Imperium", "type": "państwo", "parent": "stary-swiat" },
+  { "id": "reikland", "name": "Reikland", "type": "prowincja", "parent": "imperium", "aliases": ["Wielkie Księstwo Reiklandu"] },
+  { "id": "middenland", "name": "Middenland", "type": "prowincja", "parent": "imperium" },
+  { "id": "nordland", "name": "Nordland", "type": "prowincja", "parent": "imperium" },
+  { "id": "ostland", "name": "Ostland", "type": "prowincja", "parent": "imperium" },
+  { "id": "hochland", "name": "Hochland", "type": "prowincja", "parent": "imperium" },
+  { "id": "talabekland", "name": "Talabekland", "type": "prowincja", "parent": "imperium" },
+  { "id": "ostermark", "name": "Ostermark", "type": "prowincja", "parent": "imperium" },
+  { "id": "stirland", "name": "Stirland", "type": "prowincja", "parent": "imperium" },
+  { "id": "averland", "name": "Averland", "type": "prowincja", "parent": "imperium" },
+  { "id": "wissenland", "name": "Wissenland", "type": "prowincja", "parent": "imperium" },
+  { "id": "kraina-zgromadzenia", "name": "Kraina Zgromadzenia", "type": "prowincja", "parent": "imperium" },
+  { "id": "sylvania", "name": "Sylvania", "type": "prowincja", "parent": "imperium" },
+  { "id": "jalowa-kraina", "name": "Jałowa Kraina", "type": "kraina", "parent": "stary-swiat" },
+  { "id": "kislev", "name": "Kislev", "type": "państwo", "parent": "stary-swiat" },
+  { "id": "norska", "name": "Norska", "type": "kraina", "parent": "stary-swiat" },
+  { "id": "bretonnia", "name": "Bretonnia", "type": "państwo", "parent": "stary-swiat" },
+  { "id": "athel-loren", "name": "Athel Loren", "type": "las", "parent": "stary-swiat" },
+  { "id": "las-laurelorn", "name": "Las Laurelorn", "type": "las", "parent": "nordland" },
+  { "id": "altdorf", "name": "Altdorf", "type": "miasto", "parent": "reikland" }
+]

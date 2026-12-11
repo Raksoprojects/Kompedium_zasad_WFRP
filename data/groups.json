@@ -1,0 +1,25 @@
+[
+  { "id": "rasy", "name": "Rasy", "type": "kategoria" },
+  { "id": "ludzie", "name": "Ludzie", "type": "rasa", "parent": "rasy" },
+  { "id": "krasnoludy", "name": "Krasnoludy", "type": "rasa", "parent": "rasy" },
+  { "id": "niziolki", "name": "Niziołki", "type": "rasa", "parent": "rasy" },
+  { "id": "wysokie-elfy", "name": "Wysokie Elfy", "type": "rasa", "parent": "rasy" },
+  { "id": "lesne-elfy", "name": "Leśne Elfy", "type": "rasa", "parent": "rasy" },
+
+  { "id": "kulty", "name": "Kulty", "type": "kategoria" },
+  { "id": "kult-mannana", "name": "Kult Mannana", "type": "kult", "parent": "kulty", "places": ["jalowa-kraina"], "ref": { "src": "core", "page": 204 } },
+  { "id": "kult-morra", "name": "Kult Morra", "type": "kult", "parent": "kulty", "places": ["ostermark"], "ref": { "src": "core", "page": 204 } },
+  { "id": "kult-myrmidii", "name": "Kult Myrmidii", "type": "kult", "parent": "kulty" },
+  { "id": "kult-ranalda", "name": "Kult Ranalda", "type": "kult", "parent": "kulty" },
+  { "id": "kult-rhyi", "name": "Kult Rhyi", "type": "kult", "parent": "kulty" },
+  { "id": "kult-shallyi", "name": "Kult Shallyi", "type": "kult", "parent": "kulty" },
+  { "id": "kult-sigmara", "name": "Kult Sigmara", "type": "kult", "parent": "kulty", "places": ["reikland"], "ref": { "src": "core", "page": 204 } },
+  { "id": "kult-taala", "name": "Kult Taala", "type": "kult", "parent": "kulty", "places": ["talabekland"], "ref": { "src": "core", "page": 204 } },
+  { "id": "kult-ulryka", "name": "Kult Ulryka", "type": "kult", "parent": "kulty", "places": ["middenland"], "ref": { "src": "core", "page": 204 } },
+  { "id": "kult-vereny", "name": "Kult Vereny", "type": "kult", "parent": "kulty" },
+
+  { "id": "magowie", "name": "Kolegia Magii", "type": "kategoria" },
+  { "id": "chaos", "name": "Chaos", "type": "kategoria" },
+  { "id": "zielonoskorzy", "name": "Zielonoskórzy", "type": "kategoria" },
+  { "id": "nieumarli", "name": "Nieumarli", "type": "kategoria" }
+]
