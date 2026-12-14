@@ -81,6 +81,12 @@ for (const e of entries) {
   if (new Set(e.tags ?? []).size !== (e.tags ?? []).length) fail(`${where}: powtórzony tag`);
   if (e.kind && !tagDict.kinds[e.kind]) fail(`${where}: nieznana forma (kind) ${e.kind}`);
   if (e.facts && Object.keys(e.facts).length > FACT_KEYS_MAX) fail(`${where}: za dużo pól facts`);
+  // Strażnik literówek: tylko łacinka (z diakrytykami), interpunkcja, strzałki, symbole matematyczne i emoji.
+  const ODD = /[^\u0000-ɏḀ-ỿ -⁯℀-⏿①-➿\u{1F300}-\u{1FAFF}️]/u;
+  for (const [field, val] of [["title", e.title], ["summary", e.summary], ["facts", JSON.stringify(e.facts ?? {})]]) {
+    const m = val?.match(ODD);
+    if (m) fail(`${where}: nietypowy znak "${m[0]}" (U+${m[0].codePointAt(0).toString(16).toUpperCase()}) w ${field}`);
+  }
   const srcTier = srcById.get(e.refs?.[0]?.src)?.tier;
   if (srcTier === "przygoda" && e.spoiler === undefined) fail(`${where}: wpis z przygody – ustaw "spoiler": true/false`);
 }

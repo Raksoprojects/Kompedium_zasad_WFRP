@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "blogoslawienstwo-bitwy",
+    "title": "Błogosławieństwo Bitwy",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "walka"],
+    "groups": ["kult-mannana", "kult-myrmidii", "kult-sigmara", "kult-taala", "kult-ulryka"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Mananna, Myrmidii, Sigmara, Taala, Ulryka" },
+    "summary": "Cel **+10 do Walki Wręcz**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Bitwy Zasięg", "to": "Błogosławieństwo Charyzmy Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-charyzmy",
+    "title": "Błogosławieństwo Charyzmy",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "społeczne"],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Ranalda" },
+    "summary": "Cel **+10 do Ogłady**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Charyzmy Zasięg", "to": "Błogosławieństwo Dzikości Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-dzikosci",
+    "title": "Błogosławieństwo Dzikości",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "walka", "rany krytyczne"],
+    "groups": ["kult-mannana", "kult-taala", "kult-ulryka"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Mananna, Taala, Ulryka" },
+    "summary": "Gdy cel zada Ranę Krytyczną – **rzuca dwa razy** i wybiera lepszy wynik.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Dzikości Zasięg", "to": "Błogosławieństwo Finezji Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-finezji",
+    "title": "Błogosławieństwo Finezji",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa"],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Ranalda" },
+    "summary": "Cel **+10 do Zręczności**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Finezji Zasięg", "to": "Błogosławieństwo Łowów Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-lowow",
+    "title": "Błogosławieństwo Łowów",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "walka dystansowa"],
+    "groups": ["kult-taala"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Taala" },
+    "summary": "Cel **+10 do Umiejętności Strzeleckich**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Łowów Zasięg", "to": "Błogosławieństwo Mądrości Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-madrosci",
+    "title": "Błogosławieństwo Mądrości",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "wiedza"],
+    "groups": ["kult-morra", "kult-vereny"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Morra, Vereny" },
+    "summary": "Cel **+10 do Inteligencji**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Mądrości Zasięg", "to": "Błogosławieństwo Nieustępliwości Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-nieustepliwosci",
+    "title": "Błogosławieństwo Nieustępliwości",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "stany"],
+    "groups": ["kult-mannana", "kult-morra", "kult-shallyi", "kult-ulryka"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "Natychmiast", "Kulty": "Mananna, Morra, Shallyi, Ulryka" },
+    "summary": "Cel może **usunąć 1 Stan**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Nieustępliwości Zasięg", "to": "Błogosławieństwo Ochrony Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-ochrony",
+    "title": "Błogosławieństwo Ochrony",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "walka", "obrona"],
+    "groups": ["kult-myrmidii", "kult-ranalda", "kult-rhyi", "kult-shallyi", "kult-sigmara"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Myrmidii, Ranalda, Rhyi, Shallyi, Sigmara" },
+    "summary": "Wróg, by zaatakować cel, musi zdać **Przeciętny (+20) Test Siły Woli** – inaczej wybiera inny cel lub inną Akcję.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Ochrony Zasięg", "to": "Błogosławieństwo Oddechu Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-oddechu",
+    "title": "Błogosławieństwo Oddechu",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "woda", "duszenie"],
+    "groups": ["kult-mannana", "kult-morra", "kult-rhyi", "kult-shallyi", "kult-taala"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Mananna, Morra, Rhyi, Shallyi, Taala" },
+    "summary": "Cel **nie musi oddychać**, ignoruje skutki duszenia się.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Oddechu Zasięg", "to": "Błogosławieństwo Odwagi Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-odwagi",
+    "title": "Błogosławieństwo Odwagi",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "strach"],
+    "groups": ["kult-mannana", "kult-morra", "kult-myrmidii", "kult-sigmara", "kult-ulryka", "kult-vereny"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Mananna, Morra, Myrmidii, Sigmara, Ulryka, Vereny" },
+    "summary": "Cel **+10 do Siły Woli**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Odwagi Zasięg", "to": "Błogosławieństwo Prawości Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-prawosci",
+    "title": "Błogosławieństwo Prawości",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "walka"],
+    "groups": ["kult-morra", "kult-myrmidii", "kult-sigmara", "kult-vereny"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Morra, Myrmidii, Sigmara, Vereny" },
+    "summary": "Broń celu jest **Magiczna**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Prawości Zasięg", "to": "Błogosławieństwo Siły Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-sily",
+    "title": "Błogosławieństwo Siły",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa"],
+    "groups": ["kult-sigmara", "kult-ulryka"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Sigmara, Ulryka" },
+    "summary": "Cel **+10 do Siły**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Siły Zasięg", "to": "Błogosławieństwo Sprytu Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-sprytu",
+    "title": "Błogosławieństwo Sprytu",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa"],
+    "groups": ["kult-ranalda", "kult-vereny"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Ranalda, Vereny" },
+    "summary": "Cel **+10 do Inicjatywy**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Sprytu Zasięg", "to": "Błogosławieństwo Sumienia Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-sumienia",
+    "title": "Błogosławieństwo Sumienia",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "społeczne"],
+    "groups": ["kult-myrmidii", "kult-ranalda", "kult-rhyi", "kult-shallyi", "kult-taala", "kult-vereny"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Myrmidii, Ranalda, Rhyi, Shallyi, Taala, Vereny" },
+    "summary": "Akcja łamiąca przykazania twojego boga wymaga od celu **Przeciętnego (+20) Testu Siły Woli**; porażka = wstyd i brak Akcji.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Sumienia Zasięg", "to": "Błogosławieństwo Szczęścia Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-szczescia",
+    "title": "Błogosławieństwo Szczęścia",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "przerzut"],
+    "groups": ["kult-morra", "kult-myrmidii", "kult-ranalda", "kult-vereny"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Morra, Myrmidii, Ranalda, Vereny" },
+    "summary": "Następny nieudany Test celu można **powtórzyć** (wiąże nowy wynik).",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Szczęścia Zasięg", "to": "Błogosławieństwo Uzdrawiania Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-uzdrawiania",
+    "title": "Błogosławieństwo Uzdrawiania",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "rany i leczenie"],
+    "groups": ["kult-rhyi", "kult-shallyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast", "Kulty": "Rhyi, Shallyi" },
+    "summary": "Leczy **1 Ranę** celu.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Uzdrawiania Zasięg", "to": "Błogosławieństwo Wdzięku Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-wdzieku",
+    "title": "Błogosławieństwo Wdzięku",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa"],
+    "groups": ["kult-rhyi"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Rhyi" },
+    "summary": "Cel **+10 do Zwinności**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Wdzięku Zasięg", "to": "Błogosławieństwo Wytrzymałości Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-wytrzymalosci",
+    "title": "Błogosławieństwo Wytrzymałości",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa"],
+    "groups": ["kult-mannana", "kult-sigmara", "kult-taala", "kult-ulryka"],
+    "facts": { "Zasięg": "6 metrów", "Cel": "1", "Czas": "6 Rund", "Kulty": "Mananna, Sigmara, Taala, Ulryka" },
+    "summary": "Cel **+10 do Wytrzymałości**.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Wytrzymałości Zasięg", "to": "Błogosławieństwo Zdrowia Zasięg" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "blogoslawienstwo-zdrowia",
+    "title": "Błogosławieństwo Zdrowia",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "choroba"],
+    "groups": ["kult-rhyi", "kult-shallyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast", "Kulty": "Rhyi, Shallyi" },
+    "summary": "Skraca czas **jednej choroby o 1 dzień**; raz na daną chorobę danej osoby.",
+    "refs": [
+      { "src": "core", "page": 221, "from": "Błogosławieństwo Zdrowia Zasięg", "to": "BOSKIE MANIFESTACJE" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "cud-chodzenie-po-wodzie",
+    "title": "Chodzenie po wodzie",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "woda"],
+    "groups": ["kult-mannana"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Ogłady", "Kult": "Mananna" },
+    "summary": "Chodzisz po otwartej wodzie jak po ziemi – tylko akweny o średnicy **≥10 m**.",
+    "refs": [
+      { "src": "core", "page": 222, "from": "Chodzenie po wodzie Zasięg", "to": "Chód marynarza Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-chod-marynarza",
+    "title": "Chód marynarza",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "stany"],
+    "groups": ["kult-mannana"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Mananna" },
+    "summary": "Cele jak na pokładzie w sztorm: po 1 poziomie **Oszołomienia, Oślepienia i Zmęczenia**; Ruch tylko po Przeciętnym (+20) Teście Zwinności, porażka = **Powalenie**.",
+    "refs": [
+      { "src": "core", "page": 222, "from": "Chód marynarza Zasięg", "to": "Cisza morska Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-cisza-morska",
+    "title": "Cisza morska",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "podróż wodna"],
+    "groups": ["kult-mannana"],
+    "facts": { "Zasięg": "Liczba mil morskich równa Bonusowi z Inicjatywy", "Cel": "1 jednostka żeglowna w zasięgu wzroku", "Czas": "1 godzina", "Kult": "Mananna" },
+    "summary": "Odbierasz wiatr jednostce – **stoi** (nawet w sztorm wokół niej gładka woda w promieniu Inicjatywy metrów).",
+    "refs": [
+      { "src": "core", "page": 222, "from": "Cisza morska Zasięg", "to": "Skarb Mananna Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-skarb-mananna",
+    "title": "Skarb Mananna",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "prowiant", "przetrwanie"],
+    "groups": ["kult-mannana"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast", "Kult": "Mananna" },
+    "summary": "Łapiesz ryby dla **1 osoby** (na morzu – 2); **+1 osoba za 2 PS**.",
+    "refs": [
+      { "src": "core", "page": 222, "from": "Skarb Mananna Zasięg", "to": "Sprzyjający wiatr Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-sprzyjajacy-wiatr",
+    "title": "Sprzyjający wiatr",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "podróż wodna"],
+    "groups": ["kult-mannana"],
+    "facts": { "Zasięg": "Liczba mil morskich równa Bonusowi z Inicjatywy", "Cel": "1 jednostka żeglowna w zasięgu wzroku", "Czas": "1 godzina", "Kult": "Mananna" },
+    "summary": "Statek płynie z **maksymalną prędkością** bez względu na wiatr i prądy; Testy sterowania **+10**.",
+    "refs": [
+      { "src": "core", "page": 222, "pageEnd": 223, "from": "Sprzyjający wiatr Zasięg", "to": "Twarz topielca Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-twarz-topielca",
+    "title": "Twarz topielca",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "tonięcie"],
+    "groups": ["kult-mannana"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Mananna" },
+    "summary": "Płuca celu wypełnia woda: **1 Zmęczenie** i zasady **Utonięcia/Uduszenia** (s. 181); na koniec Trudny (−20) Test Odporności, porażka = **Powalenie**.",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Twarz topielca Zasięg", "to": "Cuda Morra" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-maska-smierci",
+    "title": "Maska śmierci",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "strach"],
+    "groups": ["kult-morra"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Morra" },
+    "summary": "Wynędzniała twarz – wywołujesz **Strach (1)**.",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Maska śmierci Zasięg", "to": "Próg życia Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-prog-zycia",
+    "title": "Próg życia",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda"],
+    "groups": ["kult-morra", "nieumarli"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "Obszarowy", "Czas": "Specjalny", "Kult": "Morra" },
+    "summary": "Linia 8 m: **Ożywieńcy** przechodzą tylko po Wymagającym (+0) Teście SW; **Konstrukt + Ożywieniec** – wcale. Do zmierzchu.",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Próg życia Zasięg", "to": "Wieczny odpoczynek Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wieczny-odpoczynek",
+    "title": "Wieczny odpoczynek",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "śmierć"],
+    "groups": ["kult-morra", "nieumarli"],
+    "facts": { "Zasięg": "1 metr", "Cel": "1", "Czas": "Natychmiast", "Kult": "Morra" },
+    "summary": "Requiem nad zwłokami – dusza trafia do Morra, ciała **nie da się ożywić nekromancją**; cel Ożywieniec lub Konstrukt – zniszczony.",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Wieczny odpoczynek Zasięg", "to": "Wizja zagłady Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wizja-zaglady",
+    "title": "Wizja zagłady",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "śmierć"],
+    "groups": ["kult-morra"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast", "Kult": "Morra" },
+    "summary": "Wizja losu celu (zwykle śmierci); raz na osobę. Potem cel może kupić Talent **Wróżba Losu** jak w Profesji.",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Wizja zagłady Zasięg", "to": "Wstrzymanie dłoni Morra Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wstrzymanie-dloni-morra",
+    "title": "Wstrzymanie dłoni Morra",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "rany i leczenie", "śmierć"],
+    "groups": ["kult-morra"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba godzin równa Bonusowi z Ogłady (Specjalny)", "Kult": "Morra" },
+    "summary": "Cel z **0 Żywotności** (chętny): Utrata Przytomności, ale **stan się nie pogarsza** (choroby, Krytyki, trucizny wstrzymane) przez BOgd godzin. Potem leczenie albo ostatnia posługa (ciało bezpieczne od nekromancji).",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Wstrzymanie dłoni Morra Zasięg", "to": "Zniszczenie ożywieńca Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-zniszczenie-ozywienca",
+    "title": "Zniszczenie ożywieńca",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka"],
+    "groups": ["kult-morra", "nieumarli"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy", "Czas": "Natychmiast", "Kult": "Morra" },
+    "summary": "Okrąg czarnego ognia o promieniu **BOgd m**: każdy **Ożywieniec 1k10 Obrażeń** (ignoruje BWt i PP), zniszczonych nie da się wskrzesić; **+BOgd m promienia za 2 PS**.",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Zniszczenie ożywieńca Zasięg", "to": "Cuda Myrmidii" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-gorejace-slonce",
+    "title": "Gorejące słońce",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "stany"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy", "Czas": "Natychmiast", "Kult": "Myrmidii" },
+    "summary": "Rozbłysk: niewyznawcy Myrmidii patrzący na ciebie – **1 Oślepienie** (+1 za 2 PS).",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Gorejące słońce Zasięg", "to": "Waleczność Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-walecznosc",
+    "title": "Waleczność",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "bitwa"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Liczba sojuszników równa Bonusowi z Inteligencji", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Myrmidii" },
+    "summary": "BInt sojuszników zyskuje **1 poziom Talentu Musztra**.",
+    "refs": [
+      { "src": "core", "page": 223, "from": "Waleczność Zasięg", "to": "Tarcza Myrmidii Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-tarcza-myrmidii",
+    "title": "Tarcza Myrmidii",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "pancerz"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Liczba sojuszników równa Bonusowi z Inteligencji", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Myrmidii" },
+    "summary": "BInt sojuszników: **+1 PP na wszystkich lokacjach**.",
+    "refs": [
+      { "src": "core", "page": 223, "pageEnd": 224, "from": "Tarcza Myrmidii Zasięg", "to": "Włócznia Myrmidii Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wlocznia-myrmidii",
+    "title": "Włócznia Myrmidii",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba rund równa Bonusowi z Ogłady", "Kult": "Myrmidii" },
+    "summary": "Twoja włócznia: Zaleta **Przebijająca** i **Magiczna**.",
+    "refs": [
+      { "src": "core", "page": 224, "from": "Włócznia Myrmidii Zasięg", "to": "Zew furii Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-zew-furii",
+    "title": "Zew furii",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "psychika"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Liczba sojuszników równa Bonusowi z Inteligencji", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Myrmidii" },
+    "summary": "BInt sojuszników: **Nienawiść** wobec każdego, kto z nimi walczy.",
+    "refs": [
+      { "src": "core", "page": 224, "from": "Zew furii Zasięg", "to": "Z lotu orła Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-z-lotu-orla",
+    "title": "Z lotu orła",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "bitwa", "śledztwo"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Myrmidii" },
+    "summary": "Widmowy orzeł (Sługa boży, nietykalny) – patrzysz jego oczami i kierujesz lotem; w tym czasie jesteś ślepy.",
+    "refs": [
+      { "src": "core", "page": 224, "from": "Z lotu orła Zasięg", "to": "Cuda Ranalda" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-bogacz-biedak-zebrak-zlodziej",
+    "title": "Bogacz, biedak, żebrak, złodziej",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "przestępstwo", "społeczne"],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "1 metr", "Cel": "1", "Czas": "Liczba minut równa Bonusowi z Ogłady", "Kult": "Ranalda" },
+    "summary": "Na każdy cel jeden efekt: **pusta / pełna sakiewka**, **tani / bogaty strój**, **jeden cenny przedmiot niewidoczny**; +1 efekt za 2 PS.",
+    "refs": [
+      { "src": "core", "page": 224, "from": "Bogacz, biedak, żebrak, złodziej Zasięg", "to": "Koci wzrok Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-koci-wzrok",
+    "title": "Koci wzrok",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "śledztwo", "przestępstwo"],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda" },
+    "summary": "Sługa boży-kot (nietykalny): czujesz jego zmysłami i kierujesz nim; twoje zmysły w tym czasie nie działają.",
+    "refs": [
+      { "src": "core", "page": 224, "from": "Koci wzrok Zasięg", "to": "Otwarcie Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-otwarcie",
+    "title": "Otwarcie",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "przestępstwo"],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "1 metr", "Cel": "1", "Czas": "Natychmiast", "Kult": "Ranalda" },
+    "summary": "Otwiera **jedno zamknięcie** drzwi/okna/włazu (+1 za 2 PS).",
+    "refs": [
+      { "src": "core", "page": 224, "from": "Otwarcie Zasięg", "to": "Spryt Ranalda Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-spryt-ranalda",
+    "title": "Spryt Ranalda",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "skradanie"],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi ze Zwinności", "Kult": "Ranalda" },
+    "summary": "Cel **+10 Zwinności, +10 Skradania** i 1 poziom Talentu **Na Cztery Łapy**.",
+    "refs": [
+      { "src": "core", "page": 224, "from": "Spryt Ranalda Zasięg", "to": "Nie widziałeś mnie, prawda? Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-nie-widziales-mnie-prawda",
+    "title": "Nie widziałeś mnie, prawda?",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "skradanie", "przestępstwo"],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda" },
+    "summary": "Cel przechodzi **niezauważony**, dopóki nie zwraca uwagi (dotyk, atak, wołanie, czar, hałas). Tylko gdy nikt na ciebie nie patrzy.",
+    "refs": [
+      { "src": "core", "page": 224, "from": "Nie widziałeś mnie, prawda? Zasięg", "to": "Uśmiech losu Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-usmiech-losu",
+    "title": "Uśmiech losu",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "szczęście"],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Specjalny", "Kult": "Ranalda" },
+    "summary": "**+1 Punkt Szczęścia** (+1 za 2 PS, ponad limit). Tylko gdy masz **0 Szczęścia**.",
+    "refs": [
+      { "src": "core", "page": 224, "pageEnd": 225, "from": "Uśmiech losu Zasięg", "to": "Cuda Rhyi" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-dotyk-rhyi",
+    "title": "Dotyk Rhyi",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "rany i leczenie", "choroba"],
+    "groups": ["kult-rhyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Specjalny", "Kult": "Rhyi" },
+    "summary": "Leczy **BOgd Żywotności** albo **1 naturalną chorobę**; +1 efekt za 2 PS. Działa po ~10 minutach; przerwanie = koniec.",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Dotyk Rhyi Zasięg", "to": "Dzieci Rhyi Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-dzieci-rhyi",
+    "title": "Dzieci Rhyi",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "dzicz", "śledztwo"],
+    "groups": ["kult-rhyi"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Rhyi" },
+    "summary": "Tylko na zewnątrz: wyczuwasz wszystkie myślące istoty w promieniu **Ogd metrów** (+Ogd m za 2 PS).",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Dzieci Rhyi Zasięg", "to": "Schronienie Rhyi Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-schronienie-rhyi",
+    "title": "Schronienie Rhyi",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "obóz", "przetrwanie"],
+    "groups": ["kult-rhyi"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Specjalny", "Kult": "Rhyi" },
+    "summary": "Tylko na zewnątrz: idealne naturalne schronienie na nocleg dla **1 osoby** (+1 za 2 PS); znika po zwinięciu obozu.",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Schronienie Rhyi Zasięg", "to": "Ukojenie Rhyi Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-ukojenie-rhyi",
+    "title": "Ukojenie Rhyi",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "stany"],
+    "groups": ["kult-rhyi"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Liczba sojuszników równa Bonusowi z Ogłady", "Czas": "Natychmiast", "Kult": "Rhyi" },
+    "summary": "Cele (BOgd) usuwają **1 Stan**; kto pozbył się wszystkich – **+10 do Testów** w następnej Turze.",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Ukojenie Rhyi Zasięg", "to": "Zjednoczenie Rhyi Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-zjednoczenie-rhyi",
+    "title": "Zjednoczenie Rhyi",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda"],
+    "groups": ["kult-rhyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Rhyi" },
+    "summary": "Konsekracja związku – para, jeśli to możliwe, **spłodzi dziecko**.",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Zjednoczenie Rhyi Zasięg", "to": "Żniwa Rhyi Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-zniwa-rhyi",
+    "title": "Żniwa Rhyi",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "prowiant", "przetrwanie"],
+    "groups": ["kult-rhyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "Rzucający", "Czas": "1 Runda", "Kult": "Rhyi" },
+    "summary": "Z dotkniętych miejsc wyrasta jedzenie dla **1 osoby na Rundę**.",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Żniwa Rhyi Zasięg", "to": "Cuda Shallyi" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-balsam-na-dusze",
+    "title": "Balsam na duszę",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "psychika"],
+    "groups": ["kult-shallyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba minut równa Bonusowi z Ogłady", "Kult": "Shallyi" },
+    "summary": "Usuwa wszystkie efekty **Psychologii**; cele zasypiają do świtu (niechętni: Wymagający Test Opanowania).",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Balsam na duszę Zasięg", "to": "Gorzkie oczyszczenie Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-gorzkie-oczyszczenie",
+    "title": "Gorzkie oczyszczenie",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "choroba", "trucizna"],
+    "groups": ["kult-shallyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast", "Kult": "Shallyi" },
+    "summary": "Przenosisz **truciznę lub chorobę** z celu na siebie (+1 za 2 PS); za każdą: **1k10 − BOgd Obrażeń** dla ciebie (ignoruje BWt i PP).",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Gorzkie oczyszczenie Zasięg", "to": "Męczeństwo Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-meczenstwo",
+    "title": "Męczeństwo",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "rany"],
+    "groups": ["kult-shallyi"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Shallyi" },
+    "summary": "Wszystkie Obrażenia celu otrzymujesz **ty**, z **podwojonym BWt** przy liczeniu Ran.",
+    "refs": [
+      { "src": "core", "page": 225, "from": "Męczeństwo Zasięg", "to": "Niepokalana niewinność Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-niepokalana-niewinnosc",
+    "title": "Niepokalana niewinność",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "zepsucie", "chaos"],
+    "groups": ["kult-shallyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast", "Kult": "Shallyi" },
+    "summary": "Cel traci **1 Punkt Zepsucia** (+1 za 2 PS) – tylko do godziny od jego zdobycia. **Pech** = ty i cel **+1k10 PZ**.",
+    "refs": [
+      { "src": "core", "page": 225, "pageEnd": 226, "from": "Niepokalana niewinność Zasięg", "to": "Wytrwałość eremity Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wytrwalosc-eremity",
+    "title": "Wytrwałość eremity",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "stany"],
+    "groups": ["kult-shallyi"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Shallyi" },
+    "summary": "Cel nie czuje bólu i **ignoruje efekty Stanów**.",
+    "refs": [
+      { "src": "core", "page": 226, "from": "Wytrwałość eremity Zasięg", "to": "Złote łzy Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-zlote-lzy",
+    "title": "Złote łzy",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "rany i leczenie", "rany krytyczne"],
+    "groups": ["kult-shallyi"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Specjalny", "Kult": "Shallyi" },
+    "summary": "Modlitwa przez **10 − BOgd Rund**: leczy **1 Ranę Krytyczną** (+1 za 2 PS); przerwanie = nic; nie przyrasta odciętych kończyn.",
+    "refs": [
+      { "src": "core", "page": 226, "from": "Złote łzy Zasięg", "to": "Cuda Sigmara" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-aura-odwagi",
+    "title": "Aura odwagi",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "strach", "panika"],
+    "groups": ["kult-sigmara"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Sigmara" },
+    "summary": "Sojusznicy w polu widzenia tracą **Panikę** i mają Talent **Nieustraszony**; zielonoskórzy – **Strach (1)**.",
+    "refs": [
+      { "src": "core", "page": 226, "from": "Aura odwagi Zasięg", "to": "Kometa Sigmara Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-kometa-sigmara",
+    "title": "Kometa Sigmara",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "obrażenia"],
+    "groups": ["kult-sigmara"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Obszarowy", "Czas": "Natychmiast", "Kult": "Sigmara" },
+    "summary": "Kometa uderza w punkt (nie w budynku) – w promieniu **BOgd m**: **1k10 + PS Obrażeń** (ignoruje BWt i PP) i **1 Podpalenie**; tylko wrogowie Sigmara.",
+    "refs": [
+      { "src": "core", "page": 226, "from": "Kometa Sigmara Zasięg", "to": "Młot na czarownice Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-mlot-na-czarownice",
+    "title": "Młot na czarownice",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "czarowanie"],
+    "groups": ["kult-sigmara"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Sigmara" },
+    "summary": "Czary celujące w cokolwiek w promieniu **Ogd m**: **−20 do Języka (Magicznego)** (kumuluje się).",
+    "refs": [
+      { "src": "core", "page": 226, "from": "Młot na czarownice Zasięg", "to": "Młot Sigmara Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-mlot-sigmara",
+    "title": "Młot Sigmara",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka"],
+    "groups": ["kult-sigmara"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Sigmara" },
+    "summary": "Twój młot bojowy: **Magiczny**, Obrażenia **+BOgd**, trafieni – **Powalenie i Podpalenie**.",
+    "refs": [
+      { "src": "core", "page": 226, "from": "Młot Sigmara Zasięg", "to": "Płomień wiary Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-plomien-wiary",
+    "title": "Płomień wiary",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "chaos"],
+    "groups": ["kult-sigmara", "nieumarli"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy", "Czas": "Natychmiast", "Kult": "Sigmara" },
+    "summary": "Święty ogień w promieniu **BOgd m**: **1k10 Obrażeń** (ignoruje BWt i PP); Demoniczni i Ożywieńcy – też **Podpalenie**. Za 2 PS: większy promień lub +2 Obrażeń przeciw zielonoskórym, nieumarłym, sługom Chaosu.",
+    "refs": [
+      { "src": "core", "page": 226, "from": "Płomień wiary Zasięg", "to": "Pogrom Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-pogrom",
+    "title": "Pogrom",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "psychika"],
+    "groups": ["kult-sigmara"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Liczba sojuszników równa Bonusowi z Ogłady", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Sigmara" },
+    "summary": "BOgd sojuszników: **Nienawiść** wobec zielonoskórych, nieumarłych i sług Chaosu.",
+    "refs": [
+      { "src": "core", "page": 226, "pageEnd": 227, "from": "Pogrom Zasięg", "to": "Cuda Taala" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-kly-i-pazury",
+    "title": "Kły i Pazury",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka"],
+    "groups": ["kult-taala"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Taala" },
+    "summary": "Zyskujesz Cechy **Ugryzienie (BS+3)** i **Broń (BS+4)** – ataki Magiczne.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Kły i Pazury Zasięg", "to": "Oplątanie Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-oplatanie",
+    "title": "Oplątanie",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "pochwycenie"],
+    "groups": ["kult-taala"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Obszarowy", "Czas": "Natychmiast", "Kult": "Taala" },
+    "summary": "Cele w promieniu **BOgd m**: **1 Pochwycenie** (Siła oplątania = twoja SW); za 2 PS większy promień lub więcej poziomów.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Oplątanie Zasięg", "to": "Pan łowów Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-pan-lowow",
+    "title": "Pan łowów",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "tropienie", "pościg", "polowanie"],
+    "groups": ["kult-taala"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Taala" },
+    "summary": "Nie zgubisz tropu znanej zwierzyny lub osoby (ślad urywa się w zabudowie); **+10** do Testów z nią związanych.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Pan łowów Zasięg", "to": "Rączy jeleń Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-raczy-jelen",
+    "title": "Rączy jeleń",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ruch", "pościg"],
+    "groups": ["kult-taala"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Taala" },
+    "summary": "**Szybkość +1**, 1 poziom **Silnych Nóg**, Testy Atletyki **zawsze min. 0 PS**.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Rączy jeleń Zasięg", "to": "Władca zwierząt Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wladca-zwierzat",
+    "title": "Władca zwierząt",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "zwierzęta"],
+    "groups": ["kult-taala"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Taala" },
+    "summary": "Przywołujesz dzikie zwierzę z okolicy, które słucha poleceń (Zwierzyniec Reiklandu, s. 314).",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Władca zwierząt Zasięg", "to": "Zwierzęcy instynkt Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-zwierzecy-instynkt",
+    "title": "Zwierzęcy instynkt",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "obóz", "percepcja"],
+    "groups": ["kult-taala"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Taala" },
+    "summary": "1 poziom Talentu **Wyczulony Zmysł**; budzisz się, gdy zagrożenie zbliży się na Inicjatywę metrów.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Zwierzęcy instynkt Zasięg", "to": "Cuda Ulryka" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-dar-ulryka",
+    "title": "Dar Ulryka",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "szał bojowy"],
+    "groups": ["kult-ulryka"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ulryka" },
+    "summary": "Cel wpada w **Szał Bojowy**.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Dar Ulryka Zasięg", "to": "Futro zimowego wilka Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-futro-zimowego-wilka",
+    "title": "Futro zimowego wilka",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "zimno", "pogoda", "przetrwanie"],
+    "groups": ["kult-ulryka"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Ulryka" },
+    "summary": "Cele odczuwają zimno, ale **nie odnoszą obrażeń** od mrozu i zimowej pogody.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Futro zimowego wilka Zasięg", "to": "Odmrożenia Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-odmrozenia",
+    "title": "Odmrożenia",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "zimno"],
+    "groups": ["kult-ulryka"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ulryka" },
+    "summary": "Twój topór: **Magiczny**, Obrażenia **+PS**; trafieni Wymagający Test Odporności albo **Oszołomienie**; trafieni tracą Krwawienie i nie krwawią od twoich ciosów.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Odmrożenia Zasięg", "to": "Prawo Śnieżnego Króla Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-prawo-snieznego-krola",
+    "title": "Prawo Śnieżnego Króla",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka"],
+    "groups": ["kult-ulryka"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Natychmiast", "Kult": "Ulryka" },
+    "summary": "Cel słaby, tchórzliwy lub oszukańczy: **1k10 Obrażeń** (ignoruje BWt i PP); jeśli MG uzna, że nie jest – Obrażenia otrzymujesz ty.",
+    "refs": [
+      { "src": "core", "page": 227, "from": "Prawo Śnieżnego Króla Zasięg", "to": "Wilczy zew Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wilczy-zew",
+    "title": "Wilczy zew",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "zwierzęta"],
+    "groups": ["kult-ulryka"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ulryka" },
+    "summary": "Sługa boży – **Biały Wilk** (wilk z s. 317 + Furia, Magiczny, Rozmiar Duży) walczy po twojej stronie.",
+    "refs": [
+      { "src": "core", "page": 227, "pageEnd": 228, "from": "Wilczy zew Zasięg", "to": "Zimowy chłód Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-zimowy-chlod",
+    "title": "Zimowy chłód",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "strach", "przewaga", "zimno"],
+    "groups": ["kult-ulryka"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ulryka" },
+    "summary": "Wywołujesz **Strach (1)**; wszyscy w promieniu Ogd m tracą **1 Przewagę na początku każdej Rundy**.",
+    "refs": [
+      { "src": "core", "page": 228, "from": "Zimowy chłód Zasięg", "to": "Cuda Vereny" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-kajdany-vereny",
+    "title": "Kajdany Vereny",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "sąd i kara", "śledztwo"],
+    "groups": ["kult-vereny"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Vereny" },
+    "summary": "Winny, który zaprzecza: **1 Pochwycenie** na czas Cudu. Fałszywe oskarżenie: **1 Punkt Grzechu** i rzut na Gniew Bogów.",
+    "refs": [
+      { "src": "core", "page": 228, "from": "Kajdany Vereny Zasięg", "to": "Mądrość sowy Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-madrosc-sowy",
+    "title": "Mądrość sowy",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "wiedza"],
+    "groups": ["kult-vereny"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Vereny" },
+    "summary": "**+20 do Testów Inteligencji**, 1 poziom **Groźny** i **Wyczulony Zmysł (wzrok)**.",
+    "refs": [
+      { "src": "core", "page": 228, "from": "Mądrość sowy Zasięg", "to": "Miecz sprawiedliwości Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-miecz-sprawiedliwosci",
+    "title": "Miecz sprawiedliwości",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "sąd i kara"],
+    "groups": ["kult-vereny"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Vereny" },
+    "summary": "Twój miecz **ignoruje PP** i jest Magiczny; trafiony przestępca: Przeciętny (+20) Test Odporności albo **Utrata Przytomności** (min. BOgd Rund). Przestępstwo na nieprzytomnym = Punkty Grzechu.",
+    "refs": [
+      { "src": "core", "page": 228, "from": "Miecz sprawiedliwości Zasięg", "to": "Prawdomówność Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-prawdomownosc",
+    "title": "Prawdomówność",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "śledztwo", "sąd i kara"],
+    "groups": ["kult-vereny"],
+    "facts": { "Zasięg": "Liczba metrów równa Bonusowi z Ogłady", "Cel": "1", "Czas": "Natychmiast", "Kult": "Vereny" },
+    "summary": "Jedno pytanie – cel odpowiada **prawdę**; opór: Przeciętny (+20) Test Opanowania z większą liczbą PS (odmowa; +2 PS – drobne pominięcia, +4 – zatajenie ważnego, +6 – kłamstwo).",
+    "refs": [
+      { "src": "core", "page": 228, "from": "Prawdomówność Zasięg", "to": "Ślepa dziewica Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-slepa-dziewica",
+    "title": "Ślepa dziewica",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "śledztwo", "czarowanie"],
+    "groups": ["kult-vereny"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Vereny" },
+    "summary": "Wymagający Test Percepcji przenika **iluzje** czarów i cudów; Przeciętny (+20) Test Intuicji – czy rozmówca **wierzy**, że mówi prawdę.",
+    "refs": [
+      { "src": "core", "page": 228, "from": "Ślepa dziewica Zasięg", "to": "Verena mi świadkiem Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-verena-mi-swiadkiem",
+    "title": "Verena mi świadkiem",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "społeczne", "sąd i kara"],
+    "groups": ["kult-vereny"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Vereny" },
+    "summary": "Gdy mówisz prawdę, wszyscy słyszący **wierzą** ci (nie muszą się zgadzać).",
+    "refs": [
+      { "src": "core", "page": 228, "from": "Verena mi świadkiem Zasięg" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  }
+]

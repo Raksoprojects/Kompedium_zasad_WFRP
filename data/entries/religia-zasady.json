@@ -1,0 +1,83 @@
+[
+  {
+    "id": "religia-chaos-wiedza",
+    "title": "Wiedza o Chaosie – zakazana",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["chaos", "sąd i kara", "wiedza"],
+    "groups": ["kult-sigmara", "khorne", "nurgle", "tzeentch", "slaanesh"],
+    "summary": "Szukanie wiedzy o Niszczycielskich Potęgach **bez pozwolenia kultu Sigmara karane jest śmiercią**; pozwolenia wydaje się rzadko, po dokładnym prześwietleniu. Lud widzi w Chaosie karę za grzech – przemoc, żądza, niechlujstwo i niestosowna ciekawość ściągają zgubę na człowieka i społeczność. Eufemizmy: **Bóg Krwi, Władca Zarazy, Pan Zmian, Książę Bólu**. Frakcje Chaosu walczą też między sobą; gdy współpracują (Wielka Wojna z Chaosem ponad 200 lat temu), świat drży. Większość uważa kulty Chaosu w Imperium za bajki.",
+    "refs": [
+      { "src": "core", "page": 217, "from": "BOGOWIE CHAOSU Niszczycielskie", "to": "MODLITWY Niewielka" }
+    ]
+  },
+  {
+    "id": "religia-modlitwy-zasady",
+    "title": "Modlitwy – Błogosławieni, Test Modlitwy, ograniczenia",
+    "category": "religia",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "cuda"],
+    "summary": "Wybrańcy bogów to **Błogosławieni** (tytuł, np. „Błogosławiona Anna, Siostra Sigmara”). Talent **Błogosławieństwo** = pomniejsze Błogosławieństwa; Talent **Inwokacja** = Cuda.\n- **Wymagający (+0) Test Modlitwy:** sukces = efekt (wysokie PS – premie); porażka = bóg nie słucha; **Pech** = rzut na **Gniew Bogów**.\n- Trzeba móc **mówić/śpiewać** modlitwę.\n- Każde Błogosławieństwo/Cud działa **raz naraz** – czekasz, aż wygaśnie. Te same modlitwy różnych osób **się nie kumulują**.\n\n**Opcjonalnie – Żar modlitwy:** modlitwa cicha lub bez przekonania – wyższa Trudność.",
+    "refs": [
+      { "src": "core", "page": 217, "from": "MODLITWY Niewielka", "to": "Punkty Grzechu Błogosławieni" },
+      { "src": "core", "page": 218, "from": "ZASADA OPCJONALNA: ŻAR MODLITWY", "to": "Gniew Bogów Tabela" }
+    ]
+  },
+  {
+    "id": "religia-punkty-grzechu",
+    "title": "Punkty Grzechu i Gniew",
+    "category": "religia",
+    "tags": ["modlitwa", "religijne", "grzech"],
+    "summary": "Złamanie przykazania kultu = **Punkty Grzechu** (zwykle **1–3** wg wagi; np. Myrmidia: odmowa wody jeńcowi 1, pobicie 2, zabicie bezbronnego 3+). Brak limitu.\n- **Każdy Test Modlitwy:** jeśli **cyfra jedności ≤ Punkty Grzechu** – **Gniew Bogów**, nawet przy sukcesie.\n- **Gniew Bogów:** rzut k100 **+10 za każdy Punkt Grzechu**; po rozpatrzeniu **−1 Punkt Grzechu**.\n- **Módl się!** Pobożny czyn (pielgrzymka, duży datek) + udany Test Modlitwy o rozgrzeszenie: MG może zdjąć Punkty Grzechu (ryzyko Gniewu). Poza tym pozbywasz się ich tylko przez rzuty na Gniew.\n- Łagodny MG ostrzega przed wykroczeniem.",
+    "refs": [
+      { "src": "core", "page": 217, "pageEnd": 218, "from": "Punkty Grzechu Błogosławieni", "to": "ZASADA OPCJONALNA: ŻAR MODLITWY" },
+      { "src": "core", "page": 218, "from": "Gniew Bogów Tabela", "to": "TABELA GNIEWU BOGÓW" }
+    ],
+    "see": ["religia-gniew-bogow"]
+  },
+  {
+    "id": "religia-gniew-bogow",
+    "title": "Tabela Gniewu Bogów",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["modlitwa", "religijne", "grzech", "stany"],
+    "summary": "Rzut k100 **+10 za każdy Punkt Grzechu** (PG). Wybrane wyniki:\n\n| k100 | Efekt |\n|---|---|\n| 01–05 | wizje – Przeciętny Test Odporności albo Oszołomienie |\n| 06–10 | do końca tygodnia udane Modlitwy = 0 PS |\n| 11–35 | kary do Modlitwy, Powalenie, zakaz modlitw na 1k10(+PG) Rund |\n| 36–55 | Rany (1+PG do 1k10+PG), kary, zakaz modlitw |\n| 56–80 | kara do Umiejętności boga na dni, **Krwawienie 1+PG**, Powalenie + **Oślepienie 1+PG**, rany, przymusowe modlitwy |\n| 81–87 | **2k10+PG Ran** (bez BWt i PP), Bardzo Trudny Test Odporności |\n| **88** | **Demoniczna ingerencja: 1k10 pomniejszych demonów** w promieniu 2k10 m |\n| 89–95 | **Panika 1+PG** |\n| 96–100 | pielgrzymka pokutna |\n| 101–105 | Żywotność 0 i Utrata Przytomności |\n| 106–120 | **utrata Błogosławieństwa i Inwokacji** na dni; utrata całego wyposażenia |\n| 121–135 | traumatyczne wizje (Psychologia); piorun (Żyw. 0 + Podpalenie); codzienne Krwawienie do pokuty |\n| 136–140 | **Ekskomunika** – Talenty do 2 pokut, wszyscy kultyści wiedzą (−30) |\n| 141–145 | atakuje cię **Sługa boży** |\n| 146–150 | **Wypędzam cię** – trwała utrata Talentów i Modlitwy |\n| 151+ | **sąd ostateczny** – bez Punktu Przeznaczenia nie wracasz |",
+    "refs": [
+      { "src": "core", "page": 218, "pageEnd": 219, "from": "TABELA GNIEWU BOGÓW" }
+    ]
+  },
+  {
+    "id": "religia-sludzy-pokuta",
+    "title": "Słudzy boży i pokuta",
+    "category": "religia",
+    "tags": ["religijne", "grzech", "prowadzenie gry"],
+    "summary": "**Słudzy boży** – nadprzyrodzeni pomocnicy bogów (jak demony dla Chaosu): ulubione zwierzę boga (biały wilk Ulryka, złoty orzeł Myrmidii) lub zmarły wyznawca; statystyki z Bestiariusza, zmodyfikowane.\n\n**Pokuta** uspokaja Gniew Bogów: wybiera MG (albo postać – za słaba pokuta ma skutki). Przychodzi przez wizję, natchnienie, rzadko głos boga, innego kultystę albo Sługę bożego. Przykłady pokut – w opisach kultów.",
+    "refs": [
+      { "src": "core", "page": 220, "from": "SŁUDZY BOŻY", "to": "BŁOGOSŁAWIEŃSTWA Błogosławieństwa są" }
+    ]
+  },
+  {
+    "id": "religia-blogoslawienstwa-zasady",
+    "title": "Błogosławieństwa – zasady i przydział do kultów",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["modlitwa", "religijne", "błogosławieństwa", "poziomy sukcesu"],
+    "groups": ["kult-mannana", "kult-morra", "kult-myrmidii", "kult-ranalda", "kult-rhyi", "kult-shallyi", "kult-sigmara", "kult-taala", "kult-ulryka", "kult-vereny"],
+    "summary": "Talent Błogosławieństwo daje **wszystkie 6 Błogosławieństw** kultu. Każde **2 PS**: **+6 m Zasięgu**, **+1 Cel** albo **+6 Rund** (nie dla „Natychmiast”); można powtarzać (4 PS Uzdrawiania: 3 cele dotykiem albo 2 na 6 m albo 1 na 12 m).\n\n| Kult | Błogosławieństwa |\n|---|---|\n| Manann | Bitwy, Dzikości, Nieustępliwości, Oddechu, Odwagi, Wytrzymałości |\n| Morr | Oddechu, Odwagi, Mądrości, Nieustępliwości, Prawości, Szczęścia |\n| Myrmidia | Bitwy, Ochrony, Odwagi, Prawości, Sumienia, Szczęścia |\n| Ranald | Charyzmy, Finezji, Ochrony, Sprytu, Sumienia, Szczęścia |\n| Rhya | Ochrony, Oddechu, Sumienia, Uzdrawiania, Wdzięku, Zdrowia |\n| Shallya | Nieustępliwości, Ochrony, Oddechu, Sumienia, Uzdrawiania, Zdrowia |\n| Sigmar | Bitwy, Ochrony, Odwagi, Prawości, Siły, Wytrzymałości |\n| Taal | Bitwy, Dzikości, Łowów, Oddechu, Sumienia, Wytrzymałości |\n| Ulryk | Bitwy, Dzikości, Nieustępliwości, Odwagi, Siły, Wytrzymałości |\n| Verena | Mądrości, Odwagi, Prawości, Sprytu, Sumienia, Szczęścia |\n\n**Opcjonalnie – Małostkowość:** nadużywanie modlitw w tej samej scenie/na tę samą ranę lub cel = **1–3 Punkty Grzechu**.\n\n**Boskie manifestacje:** Błogosławieństwa są subtelne (widzą je tylko mający Święte Wizje); Cuda – jawne, ze znakami (wycie wilków Ulryka, słona woda Mananna).",
+    "refs": [
+      { "src": "core", "page": 220, "from": "BŁOGOSŁAWIEŃSTWA Błogosławieństwa są" },
+      { "src": "core", "page": 221, "from": "BOSKIE MANIFESTACJE" },
+      { "src": "core", "page": 222, "from": "NAZWY Każdy kult", "to": "CUDA Cuda są" }
+    ]
+  },
+  {
+    "id": "religia-cuda-zasady",
+    "title": "Cuda – zasady",
+    "category": "religia",
+    "tags": ["modlitwa", "religijne", "cuda", "poziomy sukcesu"],
+    "summary": "Cuda – jawne, budzące lęk manifestacje boga; Talent **Inwokacja** daje jeden Cud kultu (kolejne za 100 PD × liczba znanych). Każde **2 PS**: dodatkowo **Zasięg, Obszar, Czas lub Cele** równe wartości bazowej (50 m → +50 m). Cuda „Rzucający” nie zwiększają Zasięgu ani Celów; bez Czasu – nie wydłużasz. Część Cudów ma własne korzyści z PS.",
+    "refs": [
+      { "src": "core", "page": 222, "from": "CUDA Cuda są", "to": "Cuda Mananna" }
+    ],
+    "see": ["talent-inwokacja-boska-tradycja"]
+  }
+]

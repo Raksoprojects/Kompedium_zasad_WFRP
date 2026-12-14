@@ -1,0 +1,248 @@
+[
+  {
+    "id": "religia-bogowie-imperium",
+    "title": "Bogowie Imperium – Dawni, Klasyczni, Regionalni, Sigmar",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "bogowie"],
+    "places": ["imperium"],
+    "summary": "Wysocy klerycy mają wpływy jak arystokraci; zakony świątynne (prywatne armie kapłanów-żołnierzy) odpowiadają przed głową kultu, nie przed szlachtą – źródło tarć politycznych.\n- **Dawni Bogowie** – z czasów plemion: **Ulryk, Taal, Rhya, Manann, Morr** (wojna, natura, płodność, morze, śmierć). Wielu uważa ich za „prawdziwych” bogów Imperium.\n- **Klasyczni Bogowie** – z Tilei, Estalii, Księstw Granicznych: **Verena, Myrmidia, Shallya, Ranald**; także **Khaine** (morderstwo) – zakazany.\n- **Bogowie Regionalni** – patroni prowincji, miast, rzek, rzemiosł; najpotężniejszy **Handrich**, bóg handlu.\n- **Sigmar** – założyciel Imperium sprzed ponad 2000 lat; po 50 latach panowania odszedł na wschód z **Ghal-Marazem**, wyniesiony do boskości przez Ulryka. **Wielki Teogonista** ma może więcej władzy niż Imperator.\n- **Inne panteony:** Grungni (krasnoludy), Isha (elfy), Esmeralda (niziołki).",
+    "refs": [
+      { "src": "core", "page": 202, "pageEnd": 203, "from": "RELIGIE I WIARA", "to": "Bogowie Chaosu Demoniczni" }
+    ]
+  },
+  {
+    "id": "religia-bogowie-chaosu",
+    "title": "Bogowie Chaosu",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["chaos", "bogowie"],
+    "groups": ["khorne", "nurgle", "tzeentch", "slaanesh", "kultysci-chaosu"],
+    "summary": "Demoniczni bogowie Królestw Chaosu pragną zniszczyć świat śmiertelników; ich kultyści przenikają wszystkie warstwy społeczeństwa. **Khorne** (Szał), **Nurgle** (Rozpacz), **Tzeentch** (Ambicja), **Slaanesh** (Nadmiar). Wymawianie ich imion przywołuje moc, mutacje i grozę.",
+    "refs": [
+      { "src": "core", "page": 203, "from": "Bogowie Chaosu Demoniczni", "to": "KULTY Stary Świat" }
+    ]
+  },
+  {
+    "id": "religia-kulty-zakony",
+    "title": "Kulty, zakony i święte miejsca",
+    "category": "religia",
+    "tags": ["religijne", "kulty"],
+    "summary": "Przywódcy kultów wpływają na politykę i dowodzą setkami kleryków i rycerzy. Kulty dzielą się na **zakony** (klasztorne, rycerskie, kapłańskie, żebracze) – wszystkie przysięgają posłuszeństwo **głowie kultu, nie miejscowej szlachcie**.\n\n**Święte miejsca:** świątynie, opactwa, kapitularze, klasztory – bogate w miastach (wyższa dziesięcina). Na wsi zwykle **jeden kapłan** na utrzymaniu wiernych. **Kapliczki i kaplice** – bez stałego kapłana, czasem odwiedzane przez wędrownego kapłana; utrzymują je wieśniacy.",
+    "refs": [
+      { "src": "core", "page": 203, "from": "KULTY Stary Świat", "to": "BOGOWIE REIKLANDU" }
+    ]
+  },
+  {
+    "id": "religia-bogowie-reiklandu",
+    "title": "Bogowie Reiklandu (regionalni)",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religijne", "bogowie"],
+    "places": ["reikland", "altdorf", "bogenhafen"],
+    "summary": "| Bóg | Domena | Wyznawcy | Ofiary | Uwagi |\n|---|---|---|---|---|\n| **Bögenauer** | rzeka Bögen | flisacy, kupcy, bögenhafeńczycy | monety, trzcina, otoczaki | świątynia w Bögenhafen bez stałych kleryków; kapliczki nad rzeką |\n| **Borchbach** | retoryka | agitatorzy, politycy, prawnicy | spisane mowy, żołędzie, pióra | kaplice i dwie świątynie w Altdorfie |\n| **Clio** | historia | uczeni | artefakty, brzoskwinie, rzeźby | świątynia przy Uniwersytecie Altdorfskim (bogini klasyczna) |\n| **Dyrath** | kobiety | kobiety | owoce, miód, krew miesięczna | sekretny kult w wioskach Hägerkrybów, bez świątyń |\n| **Dziadek Reik** | rzeka Reik | kupcy, flisacy, rybacy | piwo, węgorze, srebro | kapliczki wzdłuż Reiku, bez oficjalnego kultu |\n| **Katya** | rozbrajające piękno | rajfurzy, kochankowie, samotni | monety, biżuteria, stroje | w Vorberglandzie świątynie są też burdelami |",
+    "refs": [
+      { "src": "core", "page": 203, "from": "BOGOWIE REIKLANDU" }
+    ]
+  },
+  {
+    "id": "religia-drobne-modlitwy",
+    "title": "Drobne modlitwy (bez Talentu)",
+    "category": "religia",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "modlitwa", "religijne"],
+    "summary": "Modlitwa bez Talentu Błogosławieństwo, w świętym miejscu, z odpowiednią ofiarą i motywacją: MG w tajemnicy rzuca k100 – **01 = wysłuchana** (z Umiejętnością Modlitwa MG może zwiększyć szansę). Efekt pomaga w celu ważnym **dla boga**: premia do rzutu, jednorazowa Umiejętność lub modlitwa itp.",
+    "refs": [
+      { "src": "core", "page": 204, "from": "ZASADA OPCJONALNA: DROBNE MODLITWY", "to": "Główne kulty Imperium" }
+    ]
+  },
+  {
+    "id": "religia-wielkie-konklawe",
+    "title": "Wielkie Konklawe i główni bogowie Imperium",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religijne", "bogowie", "kulty", "polityka"],
+    "places": ["imperium"],
+    "summary": "**Magnus Pobożny** po Wielkiej Wojnie z Chaosem ustanowił **Wielkie Konklawe** – co **5 lat**, pod przewodnictwem Imperatora, 10 kultów: Manann, Morr, Myrmidia, Ranald, Rhya, Shallya, Sigmar, Taal, Ulryk, Verena. O miejsce zabiega kult Handricha.\n\n| Bóg | Domena | Wyznawcy | Ofiary |\n|---|---|---|---|\n| Manann | morza i oceany, Jałowa Kraina | żeglarze, rybacy, kupcy | ryby, klejnoty, złoto |\n| Morr | śmierć i sny, Ostermark | grabarze, żałobnicy, łowcy nieumarłych, mistycy | srebrne monety, kadzidło, świece |\n| Myrmidia | taktyka wojenna, Tilea, Estalia | Estalijczycy, stratedzy, Tileańczycy | włócznie, tarcze, śluby służby, trofea |\n| Ranald | podstęp, złodzieje, szczęście, biedacy | łotrzy, hazardziści, biedni | karty, monety, kości, jedzenie |\n| Rhya | płodność, życie, lato | rolnicy, zielarze, akuszerki | pierwsze zbiory, pszenica, owoce |\n| Shallya | miłosierdzie i uzdrawianie | biedni, lekarze, chorzy, krzywdzone kobiety | jedzenie, lekarstwa, monety |\n| Sigmar | Imperium, Reikland | lud Imperium | młoty, monety, jedzenie |\n| Taal | dzicz, wiosna, Talabekland | pasterze, leśnicy, wieś | dzika ziemia, pierwsza zdobycz, zwierzęta |\n| Ulryk | wojna, zima, wilki, Middenland | wojownicy, Middenlandczycy | broń, trofea, piwo, wilcze skóry |\n| Verena | nauka, sprawiedliwość, mądrość | skrybowie, prawnicy, uczeni | księgi, wiedza, sprawiedliwe czyny |",
+    "refs": [
+      { "src": "core", "page": 204, "from": "Główne kulty Imperium" }
+    ]
+  },
+  {
+    "id": "kult-mannana-opis",
+    "title": "Kult Mannana, boga morza",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "woda", "podróż wodna"],
+    "places": ["marienburg", "jalowa-kraina"],
+    "groups": ["kult-mannana"],
+    "facts": { "Siedziba władz": "Marienburg, Jałowa Kraina", "Głowa kultu": "Matrona Morza", "Główne zakony": "Zakon Albatrosa, Zakon Morza", "Święta": "równonoc wiosenna i jesienna", "Księgi": "1000 szant, Opowieści Albatrosa, Liber Manann", "Symbole": "pięciozębna korona, fale, kotwice" },
+    "summary": "Kapryśny król morza, syn Taala i Rhyi, Przywoływacz Sztormów – trzeba go stale ułagadzać; czarnobrody, z koroną z czarnego żelaza. Czczony na wybrzeżach i w portach rzecznych; przed rejsem rzuca się mu monetę. **Zakon Albatrosa** prowadzi świątynie i błogosławi statki; **Zakon Morza** – zbrojne ramię, zakonni marynarze, obrońcy Marienburga. Szaty ciemnozielononiebieskie z białym falistym wzorem. Główna świątynia w **Marienburgu**; klasztory na wyspach.\n\n**Pokuta:** groźne morskie pielgrzymki, próby żeglarskie, walka z kultem **Stromfelsa** (piraci, rekiny).\n\n**Przykazania:** nie gwiżdż i nie przeklinaj na morzu ani na świętej ziemi; nie krzywdź albatrosa; pierwszy połów dla Mananna; srebro i ryba dla każdej mijanej świątyni; ścigaj sługi Stromfelsa.",
+    "refs": [
+      { "src": "core", "page": 205, "from": "Siedziba władz: Marienburg" }
+    ]
+  },
+  {
+    "id": "kult-morra-opis",
+    "title": "Kult Morra, boga śmierci",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "śmierć"],
+    "places": ["ostermark", "tilea"],
+    "groups": ["kult-morra", "nieumarli"],
+    "facts": { "Siedziba władz": "Luccini, Tilea", "Głowa kultu": "Custode del Portale", "Główne zakony": "Zakon Całunu, Zakon Czarnej Straży, Zakon Wieszczów", "Święta": "Hexensnacht, Geheimisnacht", "Księgi": "Księga Wrót, Libro Dei Morti, Krucze Treny", "Symbole": "portale, kruki, czarne róże" },
+    "summary": "Król Podświata, mąż Vereny, brat Khaine'a, ojciec Myrmidii i Shallyi; kruki prowadzą dusze do **Portalu**. Szczególnie ważny w **Ostermarku**; poza nim modlą się doń żałobnicy i szukający snów wieszczych. **Zakon Całunu** kontroluje inne; **Cech Żałobników** – pochówki; **Czarna Straż** – rycerze ścigający nieumarłych; **Zakon Wieszczów** – przepowiednie i **Czarnowidze**, którzy wykonują **Wizję Losu** każdemu dziecku w 10. roku życia. Synod co dekadę w Luccini. Czarne, proste szaty z kapturem. Świątynie w **Ogrodach Morra** (cmentarze z czarnymi różami), zawsze otwarte wrota; kapliczki w formie portalu.\n\n**Pokuta:** polowanie na nekromantów, niszczenie nieumarłych, odnawianie zapomnianych grobów, powstrzymywanie sług Khaine'a.\n\n**Przykazania:** szanuj i chroń umarłych; niszcz nekromantów i nieumarłych; rozmyślaj o snach; nigdy nie odmawiaj pochówku; nie ożywiaj umarłych bez zgody Morra.",
+    "refs": [
+      { "src": "core", "page": 206, "from": "Siedziba władz: Luccini" }
+    ],
+    "see": ["talent-wrozba-losu"]
+  },
+  {
+    "id": "kult-myrmidii-opis",
+    "title": "Kult Myrmidii, bogini strategii",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "bitwa", "wojsko"],
+    "places": ["estalia", "tilea", "nuln", "wissenland", "reikland", "averland"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Siedziba władz": "Magritta, Estalia", "Głowa kultu": "La Aguila Ultima (Najwyższa Orlica)", "Główne zakony": "Zakon Orła, Zakon Sprawiedliwej Włóczni, Zakon Płonącego Słońca", "Święta": "brak w Imperium", "Księgi": "Bellona Myrmidia, Bellum Strategia, Księga Wojny", "Symbole": "włócznia za tarczą, orły, słońca" },
+    "summary": "Córka Vereny i Morra, w Imperium bogini strategii; na południu – patronka Estalii i Tilei, przez co jej kult jest **najliczniejszy w Starym Świecie**. Honorowa i spokojna. Rośnie w armiach Imperium (Reikland, Averland, Wissenland). **Zakon Orła** (świątynie; „Orzeł Północy” w **Nuln**), rycerski **Zakon Sprawiedliwej Włóczni**, niezależny i najstarszy **Zakon Płonącego Słońca**. Niebieskie kaptury na białych szatach z czerwonym obrębkiem. W Imperium świątynie tylko w dużych miastach i **Klasztor Czarnej Panny** (Wissenland); skąpo odziane wizerunki gorszą sigmarytów.\n\n**Pokuta:** pojedynek z czempionem wroga, wyszkolenie i dowodzenie obroną wioski, ochrona szlaków pielgrzymich.\n\n**Przykazania:** honor i godność; szanuj jeńców, nie zabijaj poddających się; bez litości dla nieskruszonych wrogów ludzkości; wykonuj honorowe rozkazy; chroń słabych przed wojną.",
+    "refs": [
+      { "src": "core", "page": 207, "from": "Siedziba władz: Magritta" }
+    ]
+  },
+  {
+    "id": "kult-ranalda-opis",
+    "title": "Kult Ranalda, boga podstępu",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "przestępstwo", "gry"],
+    "groups": ["kult-ranalda", "lotry"],
+    "facts": { "Siedziba władz": "oficjalnie brak", "Głowa kultu": "oficjalnie brak (plotki o liderze z dziesięcioma krzyżami)", "Główne zakony": "Brać, Krzyże, Skrzyżowane Palce", "Święta": "Dzień Szaleństwa", "Księgi": "Dziesięć Zagadek, Północ i Czarny Kot, Wielki Żart", "Symbole": "skrzyżowane palce, koty, sroki" },
+    "summary": "Dawniej śmiertelny dobry bandyta, który podstępem napił się z kielicha Shallyi i zyskał nieśmiertelność. Wesoły psotnik szydzący z zadufanych. Patron złodziei, hazardzistów, kłamców, kupców, oszustów, biednych i uciskanych. **Krzyże** prowadzą jaskinie hazardu i dają dochód biednym; **Brać** – tajne stowarzyszenie kupców; **Skrzyżowane Palce** – złodzieje i kłamcy, nigdzie nie ufani. Bez stroju, zawsze jakiś symbol krzyża. Brak świątyń: jaskinie hazardu, ołtarzyki w siedzibach gangów i domach kupieckich, narożne kapliczki „klubów kapliczkowych”.\n\n**Pokuta:** wkradanie się do strzeżonych miejsc, upokorzenie ciemiężców biedoty, „Pielgrzymka Palców”.\n\n**Przykazania:** co dziesiąta moneta dla Ranalda; nie wydawaj nikogo władzom (największy grzech); przemoc tylko w samoobronie; lepiej umrzeć wolnym niż żyć w ucisku; innym ranaldianom możesz ufać.",
+    "refs": [
+      { "src": "core", "page": 208, "from": "Siedziba władz: Oficjalnie nie ma Głowa kultu: Oficjalnie nie ma, chociaż" }
+    ]
+  },
+  {
+    "id": "kult-rhyi-opis",
+    "title": "Kult Rhyi, bogini płodności",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "dzicz"],
+    "groups": ["kult-rhyi"],
+    "facts": { "Siedziba władz": "oficjalnie brak", "Głowa kultu": "brak", "Główne zakony": "brak", "Święta": "przesilenie letnie, także równonoce", "Księgi": "brak (tradycja ustna)", "Symbole": "snopek pszenicy, owoce, spirale" },
+    "summary": "Matka Ziemia, bogini płodności i lata, żona Taala (i matka dzieci wielu bogów); wiązana z **Dawną Wiarą**. Czczona przez wieś; akuszerki odwołują się do **Mądrości Rhyi**. W miastach ustępuje Shallyi. Bez wielkich świątyń, ksiąg i relikwii – uczeni uważają kult za zanikający. Kapłani bez stroju, chętnie zieleń i rośliny; odsłanianie ciała gorszy sigmarytów (rhyanie: pruderia zaprasza Księcia Nadmiaru). Kult przy **oghamach** (stojących kamieniach); kapliczki – posążki z darami.\n\n**Pokuta:** sadzenie roślin na zniszczonych ziemiach, pomoc zrujnowanym domostwom, ochrona świętych zagajników i rodzin w nieszczęściu.\n\n**Przykazania:** chroń rodziny, dzieci i plony; nie wstydź się ciała; życie jest święte – krzywdź tylko w obronie życia; nie osądzaj, kto kogo kocha; przeciwstawiaj się Księciu Nadmiaru.",
+    "refs": [
+      { "src": "core", "page": 209, "from": "Siedziba władz: Oficjalnie nie ma Głowa kultu: Brak" }
+    ]
+  },
+  {
+    "id": "kult-shallyi-opis",
+    "title": "Kult Shallyi, bogini miłosierdzia",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "rany i leczenie", "choroba"],
+    "places": ["bretonnia"],
+    "groups": ["kult-shallyi"],
+    "facts": { "Siedziba władz": "Couronne, Bretonia", "Głowa kultu": "Wielka Matrona", "Główne zakony": "Zakon Kielicha, Zakon Krwawiącego Serca", "Święta": "brak", "Księgi": "Księga Cierpienia, Livre des Larmes, Testament Pergundy", "Symbole": "białe gołębice, klucze, serce z kroplą krwi" },
+    "summary": "Bogini uzdrawiania, miłosierdzia i współczucia, córka Vereny i Morra; płacząca dziewica, ufna aż do naiwności. Wierni pomagają wszystkim **bez osądu**. **Zakon Krwawiącego Serca** – świątynie, hospicja, domy opieki; **Zakon Kielicha** – żebrzący mnisi zwalczający wpływ **Władcy Much** przy zarazach. Białe szaty z krwawiącym sercem. Wielka świątynia w **Couronne** przy uzdrawiającym źródle (legendarny kielich, może graal Pani Jeziora). Świątynia w każdym mieście, szpital po drugiej stronie dziedzińca.\n\n**Pokuta:** opieka nad chorymi w zadżumionej wiosce, pomoc rannym na wojnie, patrolowanie szlaków pielgrzymich.\n\n**Przykazania:** pomagaj bez osądu, wg potrzeby; nie zabijaj, chyba że w obronie lub wobec sług Władcy Much; ścigaj sługi Władcy Much; dzieło Shallyi nigdy nie jest skończone; **nigdy nie noś broni** – wystarczy kij i odwaga.",
+    "refs": [
+      { "src": "core", "page": 210, "from": "Siedziba władz: Couronne" }
+    ]
+  },
+  {
+    "id": "kult-sigmara-opis",
+    "title": "Kult Sigmara, boga Imperium",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "chaos", "polityka"],
+    "places": ["altdorf", "reikland", "imperium"],
+    "groups": ["kult-sigmara", "lowcy-czarownic", "krasnoludy"],
+    "facts": { "Siedziba władz": "Altdorf, Reikland", "Głowa kultu": "Wielki Teogonista", "Główne zakony": "Zakon Kowadła, Zakon Oczyszczającego Płomienia, Zakon Pochodni, Zakon Srebrnego Młota", "Święta": "Dzień Sigmara (18 Sigmarzeitu)", "Księgi": "Księga Sigmara, Deus Sigmar, Geistbuch", "Symbole": "Ghal-Maraz, kometa z dwoma warkoczami, gryfy" },
+    "summary": "Patron Imperium; kult splata się z polityką – trzech najwyższych kapłanów bierze udział w wyborze Imperatora. Legenda: ~2500 lat temu kometa z dwoma warkoczami; syn wodza **Unberogenów**; **Ghal-Maraz** („Rozszczepiacz Czaszek”) od króla krasnoludów **Kurgana Żelaznobrodego**; zwycięstwo nad zielonoskórymi, korona, po 50 latach zniknięcie i wyniesienie przez Ulryka.\n\nCotygodniowe „zgromadzenia”, milicja przy świątyniach, spowiedź. Zakony: **Pochodni** (kapłani parafialni, największy), **Oczyszczającego Płomienia** (inkwizytorzy, łowcy czarownic), **Srebrnego Młota** (kapłani-wojownicy, łowcy czarownic), **Kowadła** (klasztorne archiwum). Rycerze: **Krwi Sigmara**, **Ognistego Serca**, **Gryfa**. Wielka Katedra w Altdorfie; świątynia w każdej osadzie, kapliczki przy drogach.\n\n**Pokuta:** zniszczenie siedliska kultystów Chaosu, zdemaskowanie skorumpowanego urzędnika, odbudowa społeczności.\n\n**Przykazania:** wykonuj rozkazy; wspieraj krasnoludy, nigdy ich nie krzywdź; promuj jedność Imperium; bądź lojalny wobec tronu; tęp bez litości zielonoskórych, wyznawców Chaosu i plugawe czarownice.",
+    "refs": [
+      { "src": "core", "page": 211, "from": "Siedziba władz: Altdorf" }
+    ]
+  },
+  {
+    "id": "kult-taala-opis",
+    "title": "Kult Taala, boga dzikiej natury",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "dzicz", "polowanie"],
+    "places": ["talabheim", "talabekland"],
+    "groups": ["kult-taala"],
+    "facts": { "Siedziba władz": "Talabheim, Talabekland", "Głowa kultu": "Hierarcha", "Główne zakony": "Długonodzy, Rogaci Łowcy", "Święta": "równonoc wiosenna, także druga równonoc", "Księgi": "Księga Zieleni, Rytuały Prastarego Gaju, Tom Letniej Ścieżki", "Symbole": "poroże jelenia, dęby, kamienne topory" },
+    "summary": "Bóg dzikich miejsc i zwierząt, mąż Rhyi, ojciec Mananna; dla taalitów – król bogów. Rogaty, krzepki, porywczy myśliwy. Czczony przez wieś; patron **Talabeklandu**. **Rogaci Łowcy** – kapłani, nauczanie i ochrona dziczy; **Długonodzy** – samotni kapłani-wojownicy i rycerze oczyszczający dzicz. Rustykalne świątynie przy cudach natury; wielka świątynia w **Talabheim** to dziki ogród pod jarzębinami; Hierarcha przebywa głównie w lesie **Taalgrunhaar**. Kapliczki – święte drzewa, jaskinie, zagajniki.\n\n**Pokuta:** usuwanie chorych i zmutowanych potworów, przesadzanie świętych drzew, kamień na kopcu świętej góry – zwykle walka o przetrwanie w dziczy.\n\n**Przykazania:** modlitwa za każde upolowane zwierzę; tydzień w roku samotnie w dziczy; **unikaj metalowych pancerzy**; polegaj na sobie, **nie na prochu i technologii**; krzywdź zwierzęta tylko w obronie, dla pożywienia lub ofiary.",
+    "refs": [
+      { "src": "core", "page": 212, "from": "Siedziba władz: Talabheim" }
+    ]
+  },
+  {
+    "id": "kult-ulryka-opis",
+    "title": "Kult Ulryka, boga wojny",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "walka", "zimno"],
+    "places": ["middenheim", "middenland", "nordland"],
+    "groups": ["kult-ulryka"],
+    "facts": { "Siedziba władz": "Middenheim, Middenland", "Głowa kultu": "Ar-Ulryk", "Główne zakony": "Zakon Rycerzy Białego Wilka, Zakon Wyjącego Wilka", "Święta": "Początek Wyprawy, Hochwinter, Koniec Wyprawy", "Księgi": "Liber Lupus, Teutognengeschichte, Kredo Ulryka", "Symbole": "białe wilki, stylizowane „U”, pazury" },
+    "summary": "Srogi bóg wilków, zimy i wojny, brat Taala; dla ulrykan – król bogów. Brodaty barbarzyńca z toporem **Blitzbeil**; gardzi słabością, tchórzostwem i podstępem. Najsilniejszy na północy; **Middenheim** to serce kultu. Wierni nie strzygą włosów i bród. **Wyjące Wilki** (kapłani, nielubiani poza Middenlandem i Nordlandem) i **Biali Wilcy** (może największy zakon rycerski Imperium, najstarszy świątynny). Czarne szaty z białym wilkiem, wilcze futra. W świątyni w Middenheim płonie srebrny **Płomień Ulryka** – cel pielgrzymek. Świątynie jak twierdze.\n\n**Pokuta:** próby siły i odwagi – zabicie potwora, zniszczenie leża zwierzoludzi lub banitów.\n\n**Przykazania:** posłuszeństwo przełożonym; broń honoru, nie odrzucaj wyzwania; bez forteli i podstępów (poza zasadzką); wilcze futro tylko z wilka zabitego bronią wykutą własnoręcznie; **proch, hełmy, kusze i technologia są obce Ulrykowi**.",
+    "refs": [
+      { "src": "core", "page": 213, "from": "Siedziba władz: Middenheim" }
+    ]
+  },
+  {
+    "id": "kult-vereny-opis",
+    "title": "Kult Vereny, bogini mądrości",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "wiedza", "sąd i kara"],
+    "groups": ["kult-vereny", "uczeni"],
+    "facts": { "Siedziba władz": "brak", "Głowa kultu": "brak", "Główne zakony": "Wagodzierżcy, Zakon Strażników Tradycji, Zakon Tajemnic, Zakon Wiekuistego Światła", "Święta": "Noworoczne Błogosławieństwo", "Księgi": "Canticum Verena, Eulogium Verena, Księga Mieczy", "Symbole": "szale wagi, sowy, miecze sztychem w dół" },
+    "summary": "Bogini nauki i sprawiedliwości, żona Morra, matka Myrmidii i Shallyi; z mieczem i wagą; ceni uczciwość ponad literę prawa, sprzeciwia się tyranii. Wyznawcy: uczeni, prawnicy, sędziowie, czarodzieje (zwł. Cienia i Światła). **Bez hierarchii** – prowadzi sama bogini. **Strażnicy Tradycji** przechowują wiedzę; **Wagodzierżcy** – sędziowie, arbitrzy; **Zakon Tajemnic** – wojowniczy poszukiwacze zaginionej wiedzy; **Rycerze Wiekuistego Światła** – szermierze słynący z pecha. Białe szaty. Świątynie w dzielnicach urzędowych i uniwersyteckich, kaplice w bibliotekach i sądach, sala negocjacji w każdej świątyni.\n\n**Pokuta:** odzyskanie lub ochrona wiedzy, naprawa niesprawiedliwości, mediacja w sporze.\n\n**Przykazania:** nigdy nie odmawiaj arbitrażu; zawsze mów prawdę; strzeż wiedzy; walka to ostateczność; nie bądź narzędziem niesprawiedliwości ani herezji.",
+    "refs": [
+      { "src": "core", "page": 214, "from": "Siedziba władz: Brak" }
+    ]
+  },
+  {
+    "id": "religia-bogowie-krasnoludow",
+    "title": "Krasnoludzcy Bogowie-Przodkowie",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "bogowie"],
+    "groups": ["krasnoludy"],
+    "summary": "Krasnoludy czczą przodków i tradycję; trzej Bogowie-Przodkowie znani wszystkim: **Grimnir**, **Grungni**, **Valaya**; do tego założyciele klanów jako bóstwa strażnicze. Krasnoludy **naśladują** bogów zamiast ich wielbić – **nie ma krasnoludzkich Kapłanów**: wybierz Profesję pasującą do boga (Grimnir – Zabójca lub Żołnierz).\n\n| Bóg | Domena | Wyznawcy | Ofiary | Uwagi |\n|---|---|---|---|---|\n| Grimnir | wojownicy, odwaga | żołnierze, Zabójcy | topory, złota biżuteria, wymazane urazy | świątynia w Karaz-a-Karak; największa świątynia Zabójców w Karak Kadrin; mąż Valayi |\n| Grungni | górnictwo, metal, kamień | rzemieślnicy, górnicy | wyroby z kamienia i metalu, kolczugi | świątynia w Karak Azul; mąż Valayi |\n| Valaya | browarnictwo, dom, uzdrawianie | rzemieślnicy, uczeni, lekarze | piwo, tarcze, jedzenie | świątynia w Karaz-a-Karak; żona Grimnira i Grungniego |",
+    "refs": [
+      { "src": "core", "page": 215, "from": "KRASNOLUDZCY BOGOWIE", "to": "ELFI BOGOWIE" },
+      { "src": "core", "page": 216, "from": "GŁÓWNI BOGOWIE KRASNOLUDÓW" }
+    ]
+  },
+  {
+    "id": "religia-bogowie-elfow",
+    "title": "Elfi bogowie – Cadai i Cytharai",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "bogowie", "elfy"],
+    "groups": ["wysokie-elfy", "lesne-elfy"],
+    "summary": "**Cadai** (niebiosa, pomagają elfom) i **Cytharai** (świat podziemny, obojętni); niezależna **Morai-Heg** (los, śmierć). Wysokie elfy czczą Cadai, a Cytharai – zakazani (poza **Mathlannem** dla żeglarzy); **Asuryan** to król bogów. Leśne elfy czczą wszystkich, ponad wszystko **Ishę** i **Kurnousa**. **Elfi kapłani nie mają błogosławieństw ani cudów** – magia to dar bogów: graj Czarodziejem z pasującą Tradycją (Kurnous – Zwierząt, Isha – Życia, Asuryan – Światła lub Ognia).\n\n| Bóg | Domena | Uwagi |\n|---|---|---|\n| Asuryan (Cadai) | stworzenie, niebiosa, feniksy | stwórca i król bogów |\n| Hoeth (Cadai) | mądrość, wiedza | dał elfom świadomość |\n| Isha (Cadai) | płodność, życie | Matka, stworzyła elfy; żona Kurnousa |\n| Kurnous (Cadai) | zwierzęta, łowy | Król Dzikiego Gonu |\n| Atharti (Cytharai) | przyjemność, uwodzenie, węże | Pani Żądzy; zakazana u wysokich elfów |\n| Khaine (Cytharai) | wojna, rozlew krwi | Krwaworęki |\n| Mathlann (Cytharai) | oceany | Władca Głębin |\n| Morai-Heg (niezależna) | śmierć, los, wrony | Starucha – lepiej nie zwracać jej uwagi |",
+    "refs": [
+      { "src": "core", "page": 215, "from": "ELFI BOGOWIE", "to": "BOGOWIE NIZIOŁKÓW" },
+      { "src": "core", "page": 216, "from": "GŁÓWNI BOGOWIE ELFÓW", "to": "GŁÓWNI BOGOWIE NIZIOŁKÓW" }
+    ]
+  },
+  {
+    "id": "religia-bogowie-niziolkow",
+    "title": "Bogowie niziołków",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "bogowie"],
+    "groups": ["niziolki"],
+    "summary": "Raczej przesądne niż religijne; bogowie ogniska, domu, kuchni, ziół – praktyczni („Głębokie myśli nikogo nie nakarmią”). Szanują też Sigmara, Taala i Rhyę – dla świętego spokoju. **Brak kapłanów i świątyń**; kapliczki „na pogawędkę”; z bogiem układa się miejscowy starszy.\n\n| Bóg | Domena | Uwagi |\n|---|---|---|\n| Esmeralda | palenisko, dom, gościnność | Wielokrotna Babcia |\n| Hiacynt | porody, płodność, miłość | słabość do bliźniąt i trojaczków |\n| Josias | rolnictwo, zwierzęta domowe | bez umiaru w pracy i wypoczynku |\n| Quinsberry | wiedza, pokrewieństwo, tradycja | biblioteka z rodowodem każdego niziołka |",
+    "refs": [
+      { "src": "core", "page": 215, "from": "BOGOWIE NIZIOŁKÓW" },
+      { "src": "core", "page": 216, "from": "GŁÓWNI BOGOWIE NIZIOŁKÓW", "to": "GŁÓWNI BOGOWIE KRASNOLUDÓW" }
+    ]
+  }
+]
