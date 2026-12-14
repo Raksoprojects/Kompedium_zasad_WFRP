@@ -1,0 +1,250 @@
+[
+  {
+    "id": "postac-tworzenie",
+    "title": "Tworzenie Bohatera – 9 kroków i premie PD za losowanie",
+    "category": "postac",
+    "tags": ["rozwój postaci", "doświadczenie"],
+    "summary": "Najpierw ustalcie z graczami i MG, jaką drużynę tworzycie (uczniowie Kolegiów? dezerterzy? służba magnata?).\n\n1. **Rasa** (s. 24) – los: **+20 PD**.\n2. **Klasa i Profesja** (s. 30) – pierwszy rzut: **+50 PD**, jeden z trzech: **+25 PD**.\n3. **Atrybuty** (s. 33) – rzuty w kolejności: **+50 PD**, przestawione: **+25 PD**.\n4. **Umiejętności i Talenty** (s. 35).\n5. **Wyposażenie** (s. 37).\n6. **Szczegóły i smaczki** (s. 37) – imię, wygląd, Ambicje.\n7. **Drużyna** (s. 41).\n8. **Tchnij życie w Bohatera** (s. 42).\n9. **Rozwój** (s. 43) – wydaj premiowe PD.",
+    "refs": [
+      { "src": "core", "page": 24, "from": "Zanim zdecydujesz się", "to": "1) RASA" }
+    ],
+    "see": ["postac-rasa-losowanie", "postac-klasa-profesja", "postac-atrybuty"]
+  },
+  {
+    "id": "postac-rasa-losowanie",
+    "title": "Wybór rasy – Tabela losowania Rasy",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["rozwój postaci", "rasy"],
+    "summary": "Wybierz jedną z 5 ras albo rzuć k100 – przyjęcie pierwszego wyniku = **+20 PD**.\n\n| k100 | Rasa |\n|---|---|\n| 01–90 | Człowiek |\n| 91–94 | Niziołek |\n| 95–98 | Krasnolud |\n| 99 | Wysoki elf |\n| 00 | Leśny elf |",
+    "refs": [
+      { "src": "core", "page": 24, "pageEnd": 25, "from": "1) RASA", "to": "Ludzie (Reiklandczycy)" }
+    ]
+  },
+  {
+    "id": "rasa-ludzie",
+    "title": "Ludzie (Reiklandczycy)",
+    "category": "postac",
+    "kind": "rasa",
+    "tags": ["rasy"],
+    "places": ["reikland", "imperium"],
+    "groups": ["ludzie", "kult-sigmara"],
+    "facts": { "Szybkość": "4", "Przeznaczenie / Bohater": "2 / 1, +3 do rozdzielenia", "Żywotność": "BS + 2×BWt + BSW", "Umiejętności (wybór 3×5 i 3×3)": "Broń Biała (Podstawowa), Broń Zasięgowa (Łuk), Charyzma, Dowodzenie, Język (Bretoński), Język (Jałowej Krainy), Opanowanie, Opieka nad Zwierzętami, Plotkowanie, Targowanie, Wiedza (Reikland), Wycena", "Talenty": "Błyskotliwość albo Charyzmatyczny, Wróżba Losu, 3 losowe", "Wiek / wzrost": "15+k10 lat / 150 cm + 4k10 (10 na kości – dorzuć)" },
+    "summary": "Najliczniejsza rasa Starego Świata; Imperium to mozaika prowincji pokrytych lasami, **Reikland** – jego najbogatsze, najbardziej kosmopolityczne serce. Reiklandczycy wierzą, że władza im się należy, bo **Sigmar był Reiklandczykiem**; są otwarci, przyjaźni i optymistyczni, dla obcych – aroganccy i wścibscy. Żyją krócej niż inne rasy, ale mają więcej werwy i ambicji – i **częściej ulegają Chaosowi**, co niepokoi starsze rasy.\n\n**Opinie Reiklandczyków:** krasnoludy – uparci, mściwi sojusznicy od czasów Sigmara; niziołki – żarłoki, które biorą cudze sztućce; wysokie elfy – wytworne, ale dziwne i przejęte; leśne elfy – „tu ich nie ma, są pono w Bretonii”.",
+    "refs": [
+      { "src": "core", "page": 25, "from": "Ludzie (Reiklandczycy)", "to": "Krasnoludy Krasnoludy albo" },
+      { "src": "core", "page": 36, "from": "Ludzie Umiejętności:", "to": "Krasnoludy Umiejętności:" }
+    ],
+    "see": ["postac-atrybuty"]
+  },
+  {
+    "id": "rasa-krasnoludy",
+    "title": "Krasnoludy (Dawi)",
+    "category": "postac",
+    "kind": "rasa",
+    "tags": ["rasy", "uprzedzenia"],
+    "places": ["reikland"],
+    "groups": ["krasnoludy"],
+    "facts": { "Szybkość": "3", "Przeznaczenie / Bohater": "0 / 2, +2 do rozdzielenia", "Żywotność": "BS + 2×BWt + BSW", "Umiejętności (wybór 3×5 i 3×3)": "Broń Biała (Podstawowa), Język (Khazalid), Opanowanie, Mocna Głowa, Rzemiosło (Dowolne), Wiedza (Geologia), Wiedza (Krasnoludy), Wiedza (Metalurgia), Wycena, Występy (Gawędziarstwo), Zastraszanie", "Talenty": "Czytanie/Pisanie albo Nieustępliwy, Odporność Psychiczna albo Nieugięty, Odporny na Magię, Tragarz, Widzenie w Ciemności", "Wiek / wzrost": "15+10k10 lat / 130 cm + 2k10" },
+    "summary": "Uparci i szorstcy; żyją w górskich **Twierdzach**, ale także w enklawach miast i stolicy Reiklandu. Reiklandzkie krasnoludy to potomkowie uchodźców z **Utraconych Twierdz**, uważający się za krasnoludy z **Gór Szarych**. Cenią rzemiosło (kamieniarstwo, kowalstwo, inżynieria), złoto i klejnoty, ale bardziej – **starszyznę i przodków**. Nie mają talentu do magii – **kowale run** tworzą artefakty. Długie włosy i broda to duma; zgolenie – hańba. **Honor i pamiętliwość**: urazy trwają pokoleniami. Żyją setki lat.\n\n**Opinie:** ludzie – przedsiębiorczy, ale zmienni; niziołki – nie do zaufania; wysokie elfy – odwieczna uraza z **Wojny o Brodę**; leśne elfy – „wara od naszych lasów”.",
+    "refs": [
+      { "src": "core", "page": 25, "pageEnd": 26, "from": "Krasnoludy Krasnoludy albo", "to": "ZASADA OPCJONALNA: WROGOŚĆ" },
+      { "src": "core", "page": 36, "from": "Krasnoludy Umiejętności:", "to": "Niziołki Umiejętności:" }
+    ],
+    "see": ["rasa-krasnoludy-wrogosc"]
+  },
+  {
+    "id": "rasa-krasnoludy-wrogosc",
+    "title": "Wrogość (do elfów) u krasnoludów",
+    "category": "postac",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "rasy", "uprzedzenia"],
+    "groups": ["krasnoludy", "wysokie-elfy", "lesne-elfy"],
+    "summary": "Przez Wojnę o Brodę wiele krasnoludów ma **Wrogość (do elfów)** (s. 191). W drużynie z elfami to rodzi napięcia – wielu graczy pomija tę regułę.",
+    "refs": [
+      { "src": "core", "page": 26, "from": "ZASADA OPCJONALNA: WROGOŚĆ (DO ELFÓW)" }
+    ],
+    "see": ["psychologia-wrogosc"]
+  },
+  {
+    "id": "rasa-niziolki",
+    "title": "Niziołki",
+    "category": "postac",
+    "kind": "rasa",
+    "tags": ["rasy"],
+    "places": ["kraina-zgromadzenia", "altdorf"],
+    "groups": ["niziolki"],
+    "facts": { "Szybkość": "3", "Przeznaczenie / Bohater": "0 / 2, +3 do rozdzielenia", "Żywotność": "2×BWt + BSW (bez BS)", "Umiejętności (wybór 3×5 i 3×3)": "Charyzma, Hazard, Intuicja, Język (Krainy Zgromadzenia), Mocna Głowa, Percepcja, Rzemiosło (Kucharz), Skradanie (Dowolne), Targowanie, Unik, Wiedza (Reikland), Zwinne Palce", "Talenty": "Mały, Odporny na (Chaos), Widzenie w Ciemności, Wyczulony Zmysł (Smak), 2 losowe", "Wiek / wzrost": "15+5k10 lat / 95 cm + 2k10" },
+    "summary": "Wszechobecne w Reiklandzie usługodawczynie: karczmy, restauracje, ziele fajkowe, uliczne garkuchnie; w Altdorfie mają dzielnicę **Haffenstadt**. Żyją w wielopokoleniowych rodzinach i **słabo pojmują własność prywatną** (stąd wiele wyroków za kradzież). Pasjonują się genealogią – Starszy Krainy Zgromadzenia (obecnie **Hisme Stoutheart**) strzeże zwoju **Haffenlyver**. **Ogry darzą je sympatią** – niziołki nadzorują ogrzych robotników, a oddziały ogrów-najemników mają niziołkowych kucharzy.\n\n**Opinie:** ludzie – sztywni, ale lubią ich ciasta; krasnoludy – chciwe i obrażalskie; wysokie elfy – czyste i przesadnie namaszczone; leśne elfy – „elfy żyją w białych wieżach w Altdorfie, ćwoku”.",
+    "refs": [
+      { "src": "core", "page": 27, "from": "Niziołki Niziołki są", "to": "Wysokie Elfy Widok" },
+      { "src": "core", "page": 36, "from": "Niziołki Umiejętności:", "to": "Wysokie elfy Umiejętności:" }
+    ]
+  },
+  {
+    "id": "rasa-wysokie-elfy",
+    "title": "Wysokie Elfy (Asurowie)",
+    "category": "postac",
+    "kind": "rasa",
+    "tags": ["rasy", "elfy"],
+    "places": ["altdorf", "nuln", "marienburg", "ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Szybkość": "5", "Przeznaczenie / Bohater": "0 / 0, +2 do rozdzielenia", "Żywotność": "BS + 2×BWt + BSW", "Umiejętności (wybór 3×5 i 3×3)": "Broń Biała (Podstawowa), Broń Zasięgowa (Łuk), Dowodzenie, Język (Eltharin), Muzyka (Dowolny instrument), Nawigacja, Opanowanie, Pływanie, Percepcja, Wycena, Występy (Śpiewanie), Żeglarstwo", "Talenty": "Błyskotliwość albo Zimna Krew, Czytanie/Pisanie, Wyczulony Zmysł (Wzrok), Widzenie w Ciemności, Szósty Zmysł albo Percepcja Magiczna", "Wiek / wzrost": "30+10k10 lat / 180 cm + 3k10" },
+    "summary": "Częsty widok na rzekach Reiklandu; Altdorf i Nuln mają elfie dzielnice. Głównie **kupcy** spławiający towary Reikiem przez Marienburg i **dyplomaci**. Uważani za najpiękniejszą i najbardziej arogancką rasę. Pochodzą z **Ulthuanu** na zachód od Starego Świata; gardzą krasnoludami. Od Wojny o Brodę rozdarci wojną domową („waśń w rodzinie”), o której nie mówią obcym. Rytuał i dyscyplina trzymają emocje w ryzach. **„Morskie elfy”** – żeglarze, kupcy i dyplomaci poza Ulthuanem.\n\n**Opinie:** ludzie – pazerni, łatwi do manipulacji; krasnoludy – unikać, nie zmienią zdania; niziołki – urocze, ale bez przestrzeni osobistej; leśne elfy – izolacjonistyczni głupcy.",
+    "refs": [
+      { "src": "core", "page": 27, "pageEnd": 28, "from": "Wysokie Elfy Widok", "to": "Leśne Elfy Leśne elfy" },
+      { "src": "core", "page": 36, "from": "Wysokie elfy Umiejętności:", "to": "Leśne elfy Umiejętności:" }
+    ]
+  },
+  {
+    "id": "rasa-lesne-elfy",
+    "title": "Leśne Elfy (Asrai i Eonirowie)",
+    "category": "postac",
+    "kind": "rasa",
+    "tags": ["rasy", "elfy"],
+    "places": ["athel-loren", "las-laurelorn", "reikland"],
+    "groups": ["lesne-elfy"],
+    "facts": { "Szybkość": "5", "Przeznaczenie / Bohater": "0 / 0, +2 do rozdzielenia", "Żywotność": "BS + 2×BWt + BSW", "Umiejętności (wybór 3×5 i 3×3)": "Atletyka, Broń Biała (Podstawowa), Broń Zasięgowa (Łuk), Język (Eltharin), Odporność, Percepcja, Skradanie, Sztuka Przetrwania, Tropienie, Wspinaczka, Występy (Śpiewanie), Zastraszanie", "Talenty": "Czytanie/Pisanie albo Niezwykle Odporny, Włóczykij, Twardziel albo Percepcja Magiczna, Widzenie w Ciemności, Wyczulony Zmysł (Wzrok)", "Wiek / wzrost": "30+10k10 lat / 180 cm + 3k10" },
+    "summary": "Elfy, które zostały w Starym Świecie po Wojnie o Brodę i ukryły się w magicznych lasach; ponad 3000 lat izolacji odróżnia je kulturowo od Asurów. Życie splecione z duchami lasu, siedziby ukryte iluzjami.\n- **Asrai z Athel Loren** (za Górami Szarymi): skryci ksenofobi. Po wizji wieszczki **Naith** o możliwej zagładzie Athel Loren Król i Królowa Lasu wysłali wytatuowane oddziały łowców, czasem z **Pieśniarzem Zaklęć** prowadzącym je **Korzeniami Świata**.\n- **Eonirowie z Laurelorn** (północny Nordland): Królowa Laurelorn wysłała delegację, która założyła „tymczasowy” obóz w **Bursztynowych Wzgórzach** na południe od Altdorfu – obserwują politykę ludzi i czasem interweniują; elfów w Reiklandzie przybywa.\n- **Leśni krewniacy:** Laurelorn aktywnie miesza się w politykę (charakterem bliżej wysokich elfów); Athel Loren trzyma się w cieniu i uderza z chirurgiczną precyzją.",
+    "refs": [
+      { "src": "core", "page": 28, "pageEnd": 30, "from": "Leśne Elfy Leśne elfy", "to": "2) KLASY I PROFESJE" },
+      { "src": "core", "page": 36, "from": "Leśne elfy Umiejętności:", "to": "TABELA LOSOWYCH TALENTÓW" }
+    ]
+  },
+  {
+    "id": "postac-klasa-profesja",
+    "title": "Klasa i Profesja – wybór, losowanie, 8 Klas",
+    "category": "postac",
+    "tags": ["rozwój postaci", "klasy", "profesje", "status"],
+    "groups": ["uczeni", "mieszczanie", "dworzanie", "pospolstwo", "wedrowcy", "wodniacy", "lotry", "wojownicy"],
+    "summary": "**Klasa** = miejsce w hierarchii; **Profesja** = zawód, wyznacza Status i zarobki. Losowanie: k100 na Tabeli Losowych Klas i Profesji (kolumna rasy) – przyjęty pierwszy wynik **+50 PD**; wybór z 3 rzutów **+25 PD**; potem wybór bez premii. Część Profesji jest zastrzeżona dla ras (tabela w cytacie).\n\n- **Uczeni** – wykształceni, często jedyni piśmienni; niski Status na start, wysoki potem. Aptekarka, Czarodziej, Inżynier, Kapłan, Medyczka, Mniszka, Prawniczka, Uczony.\n- **Mieszczanie** – praworządni mieszkańcy miast, środek drabiny. Agitator, Kupiec, Mieszczka, Rzemieślniczka, Strażnik, Szczurołap, Śledczy, Żebrak.\n- **Dworzanie** – władza i jej usługi, wyższy Status. Artystka, Doradca, Namiestnik, Poseł, Służąca, Szlachcic, Szpieg, Zwadźca.\n- **Pospólstwo** – wieś i folwarki, najniższa warstwa. Chłopka, Górnik, Guślarz, Łowczyni, Mistyczka, Zarządca, Zielarka, Zwiadowca.\n- **Wędrowcy** – ludzie szlaku. Biczownik, Domokrążca, Kuglarka, Łowca Czarownic, Łowczyni Nagród, Posłaniec, Strażniczka Dróg, Woźnica.\n- **Wodniacy** – rzeki i drogi wodne. Doker, Flisak, Pilotka Rzeczna, Pirat Rzeczny, Przemytniczka, Przewoźnik, Strażnik Rzeczny, Żeglarz.\n- **Łotry** – zawody podejrzane lub nielegalne; bogactwo bez wysokiego Statusu. Banita, Czarownica, Hiena Cmentarna, Paser, Rajfur, Rekietierka, Szarlatan, Złodziej.\n- **Wojownicy** – waleczność. Gladiator, Kapłan Bitewny, Kawalerzysta, Ochroniarz, Oprych, Rycerz, Zabójca (tylko krasnoludy), Żołnierz.",
+    "refs": [
+      { "src": "core", "page": 30, "pageEnd": 32, "from": "2) KLASY I PROFESJE", "to": "ZASADA OPCJONALNA: ALE JA" }
+    ],
+    "see": ["postac-profesja-rasa-opcja"]
+  },
+  {
+    "id": "postac-profesja-rasa-opcja",
+    "title": "„Ale ja chcę grać Biczownikiem leśnym elfem!”",
+    "category": "postac",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "profesje", "rasy"],
+    "summary": "Ograniczenia rasowe Profesji można pominąć, jeśli MG i gracz zgodzą się, że nietypowe połączenie ma sens (kulturowo, religijnie).",
+    "refs": [
+      { "src": "core", "page": 32, "pageEnd": 33, "from": "ZASADA OPCJONALNA: ALE JA CHCĘ GRAĆ", "to": "3) ATRYBUTY" }
+    ]
+  },
+  {
+    "id": "postac-atrybuty",
+    "title": "Atrybuty – Cechy, Bonusy, Żywotność, Szybkość",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["rozwój postaci", "cechy", "żywotność", "szybkość", "przeznaczenie"],
+    "summary": "**Cechy:** 2k10 + podstawa rasy dla każdej z 10. Kolejność rzutów zachowana **+50 PD**; przestawione **+25 PD**; albo bez premii: ponowny rzut lub **100 punktów** do rozdzielenia (**4–18 na Cechę**).\n\n| Cecha | Człowiek | Krasnolud | Niziołek | Elf |\n|---|---|---|---|---|\n| WW | +20 | +30 | +10 | +30 |\n| US | +20 | +20 | +30 | +30 |\n| S | +20 | +20 | +10 | +20 |\n| Wt | +20 | +30 | +20 | +20 |\n| I | +20 | +20 | +20 | +40 |\n| Zw | +20 | +10 | +20 | +30 |\n| Zr | +20 | +30 | +30 | +30 |\n| Int | +20 | +20 | +20 | +30 |\n| SW | +20 | +40 | +30 | +30 |\n| Ogd | +20 | +10 | +30 | +20 |\n| Żywotność | BS+2BWt+BSW | BS+2BWt+BSW | 2BWt+BSW | BS+2BWt+BSW |\n| Przeznaczenie | 2 | 0 | 0 | 0 |\n| Bohater | 1 | 2 | 2 | 0 |\n| Dodatkowe pkt | 3 | 2 | 3 | 2 |\n| Szybkość | 4 | 3 | 3 | 5 |\n\n- Średnia człowieka 30, utalentowany 40, mistrz 60.\n- **Bonus z Cechy = cyfra dziesiątek** (S 39 → BS 3).\n- **Szczęście = Przeznaczenie**, **Determinacja = Bohater** na start; dodatkowe punkty rozdzielasz między Przeznaczenie i Bohatera.\n- **Szybkość** = pola siatki na Rundę i km/h w marszu.\n- **Rozwinięcia startowe:** 5 punktów między 3 Cechy Profesji oznaczone w Schemacie Rozwoju.",
+    "refs": [
+      { "src": "core", "page": 33, "pageEnd": 35, "from": "3) ATRYBUTY", "to": "4) UMIEJĘTNOŚCI I TALENTY" }
+    ],
+    "see": ["postac-motywacja"]
+  },
+  {
+    "id": "postac-motywacja",
+    "title": "Motywacja",
+    "category": "postac",
+    "tags": ["rozwój postaci", "determinacja", "odgrywanie"],
+    "summary": "Słowo lub fraza: **dlaczego i po co żyje postać**. Służy do odgrywania i do **odzyskiwania Determinacji**, gdy postać działa zgodnie z nią. Przykłady: „Ryzykant”, „Ochrona słabych”, „Buntowniczość”, „Perfekcjonista”, „Pielęgniarz”, „Skruszony męczennik”, „Dowcipniś”. Można ją zmienić później (np. w kroku 8).",
+    "refs": [
+      { "src": "core", "page": 34, "pageEnd": 35, "from": "Ustalenie Motywacji", "to": "Szybkość (Sz)" }
+    ]
+  },
+  {
+    "id": "postac-umiejetnosci-talenty",
+    "title": "Startowe Umiejętności i Talenty (rasa i Profesja)",
+    "category": "postac",
+    "tags": ["rozwój postaci", "umiejętności", "talenty"],
+    "summary": "- **Rasa:** z listy rasowej wybierz **3 Umiejętności po 5 Rozwinięć** i **3 po 3 Rozwinięcia**; Talenty rasowe (przy „albo” wybierasz, losowe – Tabela losowych Talentów, duplikat = przerzut). Listy – we wpisach ras.\n- **Profesja (1. poziom):** **40 Rozwinięć** między 8 Umiejętności poziomu, **maks. 10 na jedną** (limit nie obejmuje rasowych); **1 Talent** z 4.\n- Wszyscy mówią w **reikspielu** bez Umiejętności.",
+    "refs": [
+      { "src": "core", "page": 35, "pageEnd": 36, "from": "4) UMIEJĘTNOŚCI I TALENTY", "to": "Ludzie Umiejętności:" },
+      { "src": "core", "page": 37, "from": "Umiejętności i Talenty Profesji", "to": "5) WYPOSAŻENIE" }
+    ],
+    "see": ["postac-talenty-losowe"]
+  },
+  {
+    "id": "postac-talenty-losowe",
+    "title": "Tabela losowych Talentów",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["rozwój postaci", "talenty"],
+    "summary": "| k100 | Talent | k100 | Talent |\n|---|---|---|---|\n| 01–03 | Atrakcyjny | 50–52 | Silne Nogi |\n| 04–06 | Bardzo Silny | 53–55 | Słuch Absolutny |\n| 07–08 | Błękitna Krew | 56–58 | Strzelec Wyborowy |\n| 09–11 | Błyskotliwość | 59–62 | Szczęście |\n| 12–14 | Charyzmatyczny | 63–66 | Szósty Zmysł |\n| 15–17 | Chodu! | 67–69 | Szybki Refleks |\n| 18–20 | Czujny | 70–72 | Talent Artystyczny |\n| 21–24 | Czysta Dusza | 73–75 | Tragarz |\n| 25–27 | Czytanie/Pisanie | 76–79 | Twardziel |\n| 28–31 | Geniusz Arytmetyczny | 80–82 | Urodzony Wojownik |\n| 32–34 | Naśladowca | 83–85 | Widzenie w Ciemności |\n| 35–37 | Niezwykle Odporny | 86–88 | Wyczucie Kierunku |\n| 38–40 | Oburęczność | 89–91 | Wyczulony Zmysł (Dowolny) |\n| 41–43 | Odporny na (Dowolne Zagrożenie) | 92–94 | Wytwórca (Dowolny) |\n| 44–46 | Poliglota | 95–97 | Zimna Krew |\n| 47–49 | Posłuch u Zwierząt | 98–100 | Zręczny |",
+    "refs": [
+      { "src": "core", "page": 36, "from": "TABELA LOSOWYCH TALENTÓW" }
+    ]
+  },
+  {
+    "id": "postac-wyposazenie",
+    "title": "Wyposażenie startowe i majętność",
+    "category": "postac",
+    "tags": ["rozwój postaci", "wyposażenie", "status", "ekonomia"],
+    "summary": "Wyposażenie **Klasy** + wyposażenie **1. poziomu Profesji**.\n- **Uczeni:** sakwa, sztylet, torba z zestawem do pisania i 1k10 kart pergaminu, ubranie.\n- **Mieszczanie:** kapelusz, płaszcz, sakwa, sztylet, torba z posiłkiem, ubranie.\n- **Dworzanie:** sakiewka z niezbędnikiem (grzebień, patyczek do uszu, pęseta), wyśmienite ubranie, sztylet.\n- **Pospólstwo:** płaszcz, sakwa, sztylet, torba z racjami (1 dzień), ubranie.\n- **Wędrowcy:** plecak z hubką i krzesiwem, kocem, racjami (1 dzień), płaszcz, sakwa, sztylet, ubranie.\n- **Wodniacy:** płaszcz, sakwa, sztylet, torba z butelką alkoholu, ubranie.\n- **Łotry:** kaptur lub maska, sakwa, sztylet, ubranie, torba z 2 świecami i 1k10 zapałek.\n- **Wojownicy:** broń biała, sakwa, sztylet, ubranie.\n\n**Majętność wg Statusu:** Brąz – **2k10 p za poziom**; Srebro – **1k10 s za poziom**; Złoto – **1 zk za poziom** (Brąz 3 = 6k10 p).",
+    "refs": [
+      { "src": "core", "page": 37, "from": "5) WYPOSAŻENIE", "to": "6) SZCZEGÓŁY I SMACZKI" }
+    ]
+  },
+  {
+    "id": "postac-imiona",
+    "title": "Imiona – ludzie, krasnoludy, elfy, niziołki",
+    "category": "postac",
+    "tags": ["rasy", "odgrywanie", "imiona"],
+    "groups": ["ludzie", "krasnoludy", "niziolki", "wysokie-elfy", "lesne-elfy"],
+    "summary": "- **Ludzie (Reikland):** imię + nazwisko; Imperium – imiona germańskie, Jałowa Kraina – niderlandzkie, Bretonia – starofrancuskie. Na wsi przydomek lub miejsce urodzenia („Wilhelm z Auerswaldu”); szlachta: ród + „von” + włości. Nazwiska od zawodu (Bauer, Schmidt) lub cechy (Stark, Dunn).\n- **Krasnoludy:** imię (często po przodku lub opis w khazalidzie) + **–sson / –sdottir / –snev / –sniz** + przydomek nadany przez klan (Żelazny Warkocz) + klan. Klany Reiklandu: Ardrungan, Bryntok, Gazani, Gromheld, Harrazlings, Unboki; Gór Szarych: Dokkintroll, Ganvalgger, Kvitang, Thrungtak, Wyrgrinti, Zankonk.\n- **Elfy:** imię + przydomek tłumaczony na reikspiel (wysokie: cechy – Złotowłosy; leśne: natura – Bystra Rzeka). **Generator imion elfów:** k10 na sylaby i końcówki.\n- **Niziołki:** długie imię rodowe + zdrobnienie (Esmerelda – Esme) + klan od jedzenia, przyrody lub przodka. Klany Reiklandu: Ashfield, Brandysnap, Hayfoot, Rumster, Shortbottom, Thorncobble.",
+    "refs": [
+      { "src": "core", "page": 37, "pageEnd": 39, "from": "Imię Choć imię", "to": "Szczegóły fizjonomii" },
+      { "src": "core", "page": 39, "pageEnd": 40, "from": "GENERATOR IMION ELFÓW", "to": "Kolor oczu" }
+    ]
+  },
+  {
+    "id": "postac-wyglad",
+    "title": "Wiek, wzrost, oczy, włosy",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["rasy", "odgrywanie"],
+    "summary": "Wybierz lub wylosuj.\n\n| | Człowiek | Krasnolud | Elf | Niziołek |\n|---|---|---|---|---|\n| Wiek | 15+k10 | 15+10k10 | 30+10k10 | 15+5k10 |\n| Wzrost | 150+4k10 cm* | 130+2k10 cm | 180+3k10 cm | 95+2k10 cm |\n| Średnia długość życia | 60 lat | 200 lat | 1000+ | 120 lat |\n\n\\* 10 na kości – dorzuć kolejną i zsumuj.\n\nKolor oczu (elfy: 2 rzuty) i włosów – tabele 2k10 w cytacie. Elfy nie siwieją i nie okazują starzenia.",
+    "refs": [
+      { "src": "core", "page": 39, "pageEnd": 40, "from": "Szczegóły fizjonomii", "to": "Ambicje Ambicje są" },
+      { "src": "core", "page": 40, "from": "Tabela koloru oczu" }
+    ]
+  },
+  {
+    "id": "postac-ambicje",
+    "title": "Ambicje (osobiste i drużyny)",
+    "category": "postac",
+    "tags": ["rozwój postaci", "ambicje", "doświadczenie"],
+    "summary": "Każdy wybiera **krótko- i długoterminową** Ambicję (zatwierdza MG; zmiana tylko między sesjami). Drużyna też ma obie.\n- **Krótkoterminowa** (2–3 sesje): spełniona = **+50 PD**, nowa pod koniec sesji (drużynowa: +50 PD dla każdego).\n- **Długoterminowa** (miesiące, lata): spełniona = **+500 PD** i nowa **albo emerytura** – postać zostaje BN, gracz dostaje **połowę jej PD** dla nowej postaci (drużynowa: to samo dla każdego, kto chce).\n- **Opcjonalnie – Nikczemne plany:** Ambicje mogą być tajne przed resztą graczy.",
+    "refs": [
+      { "src": "core", "page": 40, "pageEnd": 41, "from": "Ambicje Ambicje są", "to": "7) DRUŻYNA" },
+      { "src": "core", "page": 41, "pageEnd": 42, "from": "Ambicje drużyny Wszyscy", "to": "8) TCHNIJ ŻYCIE" }
+    ]
+  },
+  {
+    "id": "postac-druzyna",
+    "title": "Drużyna i Tchnij życie w Bohatera (10 pytań)",
+    "category": "postac",
+    "tags": ["odgrywanie", "prowadzenie gry"],
+    "summary": "Ustalcie, skąd postacie się znają (przyjaciele? służba szlachcica? pasażerowie barki?) i pilnujcie, by tarcia nie przeradzały się w ciągłe kłótnie.\n\n**10 pytań:** Skąd jesteś? Jaka jest twoja rodzina? Jakie było dzieciństwo? Dlaczego opuściłeś dom? Kim są twoi przyjaciele? Czego najbardziej pragniesz? Najlepsze i najgorsze wspomnienia? Poglądy religijne? Wobec kogo jesteś wierny? Dlaczego przeżywasz przygody?\n\n**Opcjonalnie – Psychologia:** silne uczucia z historii (Miłość, Nienawiść…) za zgodą MG trafiają do Psychologii postaci.",
+    "refs": [
+      { "src": "core", "page": 41, "from": "7) DRUŻYNA", "to": "Ambicje drużyny Wszyscy" },
+      { "src": "core", "page": 42, "pageEnd": 43, "from": "8) TCHNIJ ŻYCIE W BOHATERA", "to": "9) ROZWÓJ" }
+    ]
+  },
+  {
+    "id": "postac-rozwoj",
+    "title": "Rozwój – koszty PD",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["rozwój postaci", "doświadczenie", "talenty", "profesje"],
+    "summary": "MG daje PD na koniec sesji (+ premie za zagadki, odgrywanie, pokonanie wroga). Wydajesz między sesjami na Cechy, Umiejętności, Talenty, zmianę Profesji. Przy tworzeniu premiowe PD: 3 Cechy, 8 Umiejętności, 4 Talenty bieżącego poziomu.\n\n| Dotychczasowe Rozwinięcia | Cecha | Umiejętność |\n|---|---|---|\n| 0–5 | 25 | 10 |\n| 6–10 | 30 | 15 |\n| 11–15 | 40 | 20 |\n| 16–20 | 50 | 30 |\n| 21–25 | 70 | 40 |\n| 26–30 | 90 | 60 |\n| 31–35 | 120 | 80 |\n| 36–40 | 150 | 110 |\n| 41–45 | 190 | 140 |\n| 46–50 | 230 | 180 |\n\n- **Talent:** 100 PD + 100 PD za każdy już posiadany poziom tego Talentu.\n- **Zmiana Profesji:** z ukończonej **100 PD**, z nieukończonej **200 PD**.",
+    "refs": [
+      { "src": "core", "page": 43, "from": "9) ROZWÓJ" }
+    ],
+    "see": ["profesje-rozwoj"]
+  }
+]

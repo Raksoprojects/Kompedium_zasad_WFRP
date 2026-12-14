@@ -1,0 +1,55 @@
+[
+  {
+    "id": "status-poziomy",
+    "title": "Status – Poziomy (Brąz, Srebro, Złoto) i Pozycja",
+    "category": "status",
+    "tags": ["status", "społeczne"],
+    "summary": "**Poziom** (Brąz < Srebro < Złoto) + **Pozycja** (zwykle 1–5). Wyższy Poziom = bezdyskusyjnie wyższy Status; przy równym Poziomie decyduje Pozycja.\n- **Złoto:** władcy, ich doradcy, protektorzy, strażnicy prawa, niezależni bogacze.\n- **Srebro:** dobrze sytuowani mieszczanie, wykwalifikowane Profesje; najwyżej rzemieślnicy i kupcy, najniżej usługodawcy.\n- **Brąz:** chłopi, najgorzej płatne zawody, przestępcy, nicponie.\n\nStatus wynika z **poziomu Profesji** (np. „Srebro 1”); zmienia go zmiana Profesji, Talent albo decyzja MG po wydarzeniach.",
+    "refs": [
+      { "src": "core", "page": 49, "pageEnd": 50, "from": "STATUS Społeczeństwo", "to": "NA MARGINESIE SPOŁECZEŃSTWA" }
+    ]
+  },
+  {
+    "id": "status-margines",
+    "title": "Na marginesie społeczeństwa – reakcja BN na Status",
+    "category": "status",
+    "kind": "tabela",
+    "tags": ["status", "społeczne", "bn", "prowadzenie gry"],
+    "summary": "Losowa reakcja BN na Status (k10):\n\n| k10 | Reakcja |\n|---|---|\n| 1–2 | **Odrzuca Status** – efekty Statusu na niego nie działają |\n| 3–8 | Reakcja standardowa |\n| 9–10 | **Ekstremalne poglądy** – Testy zależne od Statusu dodatkowo ±10 |",
+    "refs": [
+      { "src": "core", "page": 50, "from": "NA MARGINESIE SPOŁECZEŃSTWA", "to": "Efekty Statusu" }
+    ]
+  },
+  {
+    "id": "status-efekty",
+    "title": "Efekty Statusu w Testach",
+    "category": "status",
+    "tags": ["status", "społeczne", "charyzma", "dowodzenie", "plotkowanie", "zastraszanie", "występy", "żebranie"],
+    "summary": "- **Charyzma:** wyższy Poziom wobec niższego **+10**, niższy wobec wyższego **−10** (rzadziej także między Pozycjami). „Odrzuca Status” – bez mod.; „Ekstremalne poglądy” – mod. mogą się odwrócić.\n- **Opcjonalnie – Żebranie i Status:** żebrak (Brąz) żebrzący u Srebra ma **+10** zamiast −10.\n- **Dowodzenie:** wyższy Status niż cel **+10**, o dwa poziomy **+20**.\n- **Plotkowanie:** rozmówcy z różnych Poziomów **−10**.\n- **Występy:** bez mod., ale MG uwzględnia, czy rozrywka pasuje do widowni.\n- **Zastraszanie:** wyższy Status niż cel zwykle **+10**.",
+    "refs": [
+      { "src": "core", "page": 50, "pageEnd": 51, "from": "Efekty Statusu", "to": "Utrzymywanie Statusu" }
+    ]
+  },
+  {
+    "id": "status-utrzymanie",
+    "title": "Utrzymywanie Statusu i koszty stylu życia",
+    "category": "status",
+    "tags": ["status", "ekonomia", "przebranie"],
+    "summary": "Korzyści ze Statusu wymagają zachowania stosownego do roli; incognito zwykle = **Brąz 3**.\n\n**Co ludzie powiedzą:** bez wydatków na minimalny poziom życia danego Poziomu (Koszty utrzymania, s. 289) tracisz **1 Pozycję na tydzień**; wznowienie wydatków przywraca **1 na tydzień**. Pozycja 0 → Poziom niżej z Pozycją 5 (najniżej: Brąz 0). Np. Złoto 3 po 3 tygodniach spelunek = Srebro 5.",
+    "refs": [
+      { "src": "core", "page": 51, "from": "Utrzymywanie Statusu", "to": "Status i Zarabianie" }
+    ],
+    "see": ["zakupy-koszty-utrzymania"]
+  },
+  {
+    "id": "status-zarabianie",
+    "title": "Zarabianie w trakcie gry",
+    "category": "status",
+    "tags": ["status", "ekonomia", "test ryzykowny"],
+    "summary": "Za zgodą MG tydzień pracy w Profesji (w miejscu, gdzie to możliwe): **Przeciętny (+20) Test Ryzykowny Umiejętności Zarabiania** (kursywa na 1. poziomie Profesji).\n- Sukces: pełna kwota; porażka: **połowa**; **−6 PS**: nic (kradzież, pech).\n\n| Poziom | Za każdy punkt Pozycji |\n|---|---|\n| Brąz | 2k10 p |\n| Srebro | 1k10 s |\n| Złoto | 1 zk |\n\nTo kwota, która **zostaje** po wydatkach tygodnia; ta sama co w Zajęciu Dochód.",
+    "refs": [
+      { "src": "core", "page": 51, "pageEnd": 52, "from": "Status i Zarabianie", "to": "NAZWY PROFESJI A PŁEĆ" }
+    ],
+    "see": ["zajecie-dochod"]
+  }
+]

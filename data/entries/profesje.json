@@ -1,0 +1,36 @@
+[
+  {
+    "id": "profesje-poziomy",
+    "title": "Profesje i Klasy – poziomy Profesji",
+    "category": "profesje",
+    "tags": ["profesje", "klasy", "rozwój postaci"],
+    "summary": "Profesja = praca poza przygodami: wyszkolenie, pozycja, perspektywy. Podobne Profesje tworzą **Klasy** (8 Klas × 8 Profesji, s. 53–116). Klasa wpływa na rozwój, wyposażenie startowe, zmianę Profesji i dostępne Zajęcia.\n\nKażda Profesja ma **4 poziomy** (np. Uczeń Aptekarza → Aptekarz → Farmaceuta → Mistrz Aptekarstwa); nowa postać zaczyna od **1. poziomu**. Nazwy Profesji w formie męskiej lub żeńskiej – każda dostępna dla każdej płci.",
+    "refs": [
+      { "src": "core", "page": 46, "pageEnd": 47, "from": "KLASY I PROFESJE Cóż", "to": "Rozwijanie Profesji" },
+      { "src": "core", "page": 52, "from": "NAZWY PROFESJI A PŁEĆ", "to": "FORMAT PROFESJI" }
+    ]
+  },
+  {
+    "id": "profesje-rozwoj",
+    "title": "Rozwój w Profesji – Cechy, Umiejętności, Talenty",
+    "category": "profesje",
+    "kind": "tabela",
+    "tags": ["profesje", "rozwój postaci", "doświadczenie", "cechy", "talenty"],
+    "summary": "- **Cechy:** Schemat rozwoju – 3 Cechy od 1. poziomu, po jednej dochodzi na poziomie 2 (brąz), 3 (srebro), 4 (złoto). +1 do Cechy za Rozwinięcie, bez górnego limitu. US to Cecha.\n- **Umiejętności:** wszystkie z bieżącego **i niższych** poziomów Profesji. Umiejętność w kursywie na 1. poziomie = **Umiejętność Zarabiania**.\n- **Talenty:** tylko z **bieżącego** poziomu. Koszt: **100 PD + 100 PD za każde posiadane Rozwinięcie** tego Talentu.\n- **Poza Profesją:** Cechy i Umiejętności za zgodą MG po **podwójnym koszcie** (może wymagać nauczyciela); Talenty – tylko przez Zajęcia Szkolenie / Szlifowanie Talentów.\n\n| Rozwinięcia | Cecha | Umiejętność |\n|---|---|---|\n| 0–5 | 25 | 10 |\n| 6–10 | 30 | 15 |\n| 11–15 | 40 | 20 |\n| 16–20 | 50 | 30 |\n| 21–25 | 70 | 40 |\n| 26–30 | 90 | 60 |\n| 31–35 | 120 | 80 |\n| 36–40 | 150 | 110 |\n| 41–45 | 190 | 140 |\n| 46–50 | 230 | 180 |\n| 51–55 | 280 | 220 |\n| 56–60 | 330 | 270 |\n| 61–65 | 390 | 320 |\n| 66–70 | 450 | 380 |\n| ponad 70 | 520 | 440 |",
+    "refs": [
+      { "src": "core", "page": 47, "pageEnd": 48, "from": "Rozwijanie Profesji", "to": "Zmiana Profesji Kiedy" }
+    ],
+    "see": ["postac-rozwoj", "zajecie-szkolenie", "zajecie-szlifowanie-talentow"]
+  },
+  {
+    "id": "profesje-zmiana",
+    "title": "Kompletowanie i zmiana Profesji",
+    "category": "profesje",
+    "tags": ["profesje", "rozwój postaci", "doświadczenie"],
+    "summary": "**Skompletowanie poziomu:** Rozwinięcia **wszystkich Cech** poziomu i **8 Umiejętności** na wymaganym poziomie + **co najmniej 1 Talent** bieżącego poziomu (liczy się wcześniejszy rozwój).\n\n| Poziom | Rozwinięcia |\n|---|---|\n| 1 | 5 |\n| 2 | 10 |\n| 3 | 15 |\n| 4 | 20 |\n\nNie musisz awansować.\n\n**Zmiana:** z ukończonego poziomu **100 PD**, z nieukończonego **200 PD**; **inna Klasa +100 PD**.\n- Ukończony poziom → następny **albo dowolny niższy** poziom tej Profesji (za zgodą MG także przeskok, np. Dziedzic → Lord po spadku).\n- Nowa Profesja: jej 1. poziom; za zgodą MG z uzasadnieniem – **ten sam poziom** innej Profesji tej samej Klasy (np. Farmaceuta → Wykładowca), z rozsądnymi ograniczeniami (np. Czarodziej).\n- Zmiana także przez Zajęcie Zmiana Profesji; MG może proponować zmiany wynikające z wydarzeń (gwardia barona, banita).\n\n**Opcjonalnie – własne wyposażenie:** wyposażenie Profesji to sugestia; dopasuj je do koncepcji (np. strzelec Armii Prowincji z prochem).",
+    "refs": [
+      { "src": "core", "page": 48, "pageEnd": 49, "from": "Zmiana Profesji Kiedy", "to": "STATUS Społeczeństwo" }
+    ],
+    "see": ["zajecie-zmiana-profesji", "postac-rozwoj"]
+  }
+]

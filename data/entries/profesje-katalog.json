@@ -1,0 +1,898 @@
+[
+  {
+    "id": "profesja-aptekarka",
+    "title": "Aptekarka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wiedza"],
+    "groups": ["uczeni", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Uczennica Aptekarki (Brąz 3) → Aptekarka (Srebro 1) → Farmaceutka (Srebro 3) → Mistrzyni Aptekarstwa (Złoto 1)", "Zarabianie": "Rzemiosło (Aptekarstwo)" },
+    "summary": "*Znasz się na chemii i miksturach. Wytwarzasz i sprzedajesz wszelkiego rodzaju medykamenty.*\n\n**1. Uczennica Aptekarki** – Brąz 3\n- **Cechy:** Wytrzymałość, Zręczność, Inteligencja\n- **Umiejętności:** Język (Klasyczny), Leczenie, Mocna Głowa, *Rzemiosło (Aptekarstwo)*, Rzemiosło (Truciciel), Wiedza (Chemia), Wiedza (Medycyna), Wiedza (Rośliny)\n- **Talenty:** Czytanie/Pisanie, Etykieta (Uczeni), Przyrządzanie Mikstur, Wytwórca (Aptekarz)\n- **Wyposażenie:** księga (pusta), mikstura lecznicza, moździerz z tłuczkiem, skórzany kaftan\n\n**2. Aptekarka** – Srebro 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Język (Gildii), Percepcja, Plotkowanie, Targowanie, Wiedza (Nauka)\n- **Talenty:** Aptekarz, Etykieta (Członkowie Cechu), Przestępca, Żyłka Handlowa\n- **Wyposażenie:** licencja Cechu Aptekarzy, narzędzia pracy (Aptekarza)\n\n**3. Farmaceutka** – Srebro 3\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Badania Naukowe, Dowodzenie, Intuicja, Sekretne Znaki (Cechu)\n- **Talenty:** Błyskotliwość, Mistrz Rzemiosła (Aptekarz), Mól Książkowy, Odporny na (Trucizny)\n- **Wyposażenie:** książka (aptekarstwo), Uczeń, warsztat\n\n**4. Mistrzyni Aptekarstwa** – Złoto 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Jeździectwo (Konie), Zastraszanie\n- **Talenty:** Mistrz Rzemiosła (Truciciel), Wyczulony Zmysł (Smak), Zimna Krew, Znawca (Aptekarstwo)\n- **Wyposażenie:** duży warsztat, przywilej od władcy\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 53, "from": "APTEKARKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-czarodziej",
+    "title": "Czarodziej",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wiedza", "czarowanie"],
+    "groups": ["uczeni", "ludzie", "lesne-elfy", "wysokie-elfy"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek, elf leśny, elf wysoki", "Ścieżka": "Uczeń Czarodzieja (Brąz 3) → Czarodziej (Srebro 3) → Mistrz Magii (Złoto 1) → Arcymag (Złoto 2)", "Zarabianie": "Język (Magiczny)" },
+    "summary": "*Budzisz lęk i nieufność wśród obywateli Imperium. Legalnie władasz potężną*\n\n**1. Uczeń Czarodzieja** – Brąz 3\n- **Cechy:** Walka Wręcz, Inteligencja, Siła Woli\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Biała (Drzewcowa), Intuicja, *Język (Magiczny)*, Percepcja, Splatanie Magii (Dowolny Kolor), Unik, Wiedza (Magia)\n- **Talenty:** Czytanie/Pisanie, Magia Prosta, Percepcja Magiczna, Zmysł Magii\n- **Wyposażenie:** kostur, Księga Zaklęć\n\n**2. Czarodziej** – Srebro 3\n- **Cechy:** Zwinność\n- **Umiejętności:** Charyzma, Język (Bitewny), Język (Dowolny), Opanowanie, Plotkowanie, Zastraszanie\n- **Talenty:** Magia Tajemna (Dowolna Tradycja), Rozpoznanie Artefaktu, Ruchliwe Dłonie, Szósty Zmysł\n- **Wyposażenie:** licencja na Uprawianie Magii\n\n**3. Mistrz Magii** – Złoto 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Jeździectwo (Konie), Opieka nad Zwierzętami, Wiedza (Wojna), Wycena\n- **Talenty:** Dwie Bronie, Groźny, Precyzyjne Inkantowanie, Wykrywanie Magii\n- **Wyposażenie:** lekki koń bojowy, przedmiot magiczny, Uczeń\n\n**4. Arcymag** – Złoto 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Język (Dowolny), Wiedza (Dowolna)\n- **Talenty:** Mag Bitewny, Straszny, Zmysł Bitewny, Żelazna Wola\n- **Wyposażenie:** biblioteka (Magia), Uczeń, warsztat (Magia)\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 54, "from": "CZARODZIEJ człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-inzynier",
+    "title": "Inżynier",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wiedza"],
+    "groups": ["uczeni", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Student Inżynierii (Brąz 4) → Inżynier (Srebro 2) → Renomowany Inżynier (Srebro 4) → Mistrz Inżynierii (Złoto 2)", "Zarabianie": "Rzemiosło (Inżynier)" },
+    "summary": "*Tworzysz maszyny oraz konstrukcje zarówno użyteczne, jak i osobliwe, a często zdecydowanie zabójcze.*\n\n**1. Student Inżynierii** – Brąz 4\n- **Cechy:** Umiejętności Strzeleckie, Zręczność, Inteligencja\n- **Umiejętności:** Broń Zasięgowa (Prochowa), Język (Klasyczny), Mocna Głowa, Odporność, Opanowanie, Percepcja, *Rzemiosło (Inżynier)*, Wiedza (Inżynier)\n- **Talenty:** Artylerzysta, Czytanie/Pisanie, Talent Artystyczny, Złota Rączka\n- **Wyposażenie:** księga (Inżynieria), młot i gwoździe\n\n**2. Inżynier** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Badania Naukowe, Broń Zasięgowa (Eksperymentalna), Język (Gildii), Nawigacja, Powożenie, Unik\n- **Talenty:** Wytwórca (Inżynier), Etykieta (Członkowie Gildii), Strzelec Wyborowy, Wyczucie Kierunku\n- **Wyposażenie:** licencja Gildii Inżynierów, narzędzia pracy (Inżyniera)\n\n**3. Renomowany Inżynier** – Srebro 4\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Dowodzenie, Jeździectwo (Konie), Język (Khazalid), Sekretne Znaki (Gildii)\n- **Talenty:** Etykieta (Uczeni), Geniusz Arytmetyczny, Mistrz Rzemiosła (Inżynieria), Snajper\n- **Wyposażenie:** warsztat\n\n**4. Mistrz Inżynierii** – Złoto 2\n- **Cechy:** Siła Woli\n- **Umiejętności:** Język (Dowolny), Wiedza (Dowolna)\n- **Talenty:** Arcydzieło, Niewzruszony, Szybkie Przeładowanie, Znawca (Inżynieria)\n- **Wyposażenie:** biblioteka (Inżyniera), doskonałe narzędzia pracy (Inżyniera), duży warsztat (Inżyniera), licencja Cechu\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 55, "from": "INŻYNIER człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-kaplan",
+    "title": "Kapłan",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wiedza", "modlitwa"],
+    "groups": ["uczeni", "ludzie"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek", "Ścieżka": "Kleryk (Brąz 2) → Kapłan (Srebro 1) → Arcykapłan (Złoto 1) → Lektor (Złoto 2)", "Zarabianie": "Modlitwa" },
+    "summary": "*Głosisz słowo swojego boga, troszcząc się o duchowe potrzeby mas.*\n\n**1. Kleryk** – Brąz 2\n- **Cechy:** Wytrzymałość, Zwinność, Siła Woli\n- **Umiejętności:** Atletyka, Badania Naukowe, Intuicja, *Modlitwa*, Odporność, Opanowanie, Percepcja, Wiedza (Teologia)\n- **Talenty:** Błogosławieństwo (Dowolne Bóstwo), Charyzmatyczny, Czytanie/Pisanie, Święte Wizje\n- **Wyposażenie:** symbol religijny, szata\n\n**2. Kapłan** – Srebro 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Biała (Podstawowa), Charyzma, Leczenie, Plotkowanie, Występy (Gawędziarstwo), Zastraszanie\n- **Talenty:** Etykieta (Kultyści), Gadanina, Inwokacja (Dowolne Bóstwo), Mól Książkowy\n- **Wyposażenie:** księga (Religia), szata ceremonialna\n\n**3. Arcykapłan** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Dowodzenie, Sztuka (Pisarstwo), Wiedza (Heraldyka), Występy (Przemowy)\n- **Talenty:** Nienawiść (Dowolna), Odporność Psychiczna, Porywająca Gorliwość, Wyczulony Zmysł (Dowolny)\n- **Wyposażenie:** podwładni Kapłani, relikwia, szata dobrej jakości, Świątynia\n\n**4. Lektor** – Złoto 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Język (Dowolny), Wiedza (Polityka)\n- **Talenty:** Czysta Dusza, Odporny na (Dowolne Zagrożenie), Krasomówstwo, Znawca (Teologia)\n- **Wyposażenie:** biblioteka (Teologia), podwładni Arcykapłani\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 56, "from": "KAPŁAN człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-medyczka",
+    "title": "Medyczka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wiedza"],
+    "groups": ["uczeni", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Studentka Medycyny (Brąz 4) → Medyczka (Srebro 3) → Doktor (Srebro 5) → Nadworna Medyczka (Złoto 1)", "Zarabianie": "Leczenie" },
+    "summary": "*Masz mocny żołądek i pewne dłonie. Praktykujesz sztukę medycyny, starając*\n\n**1. Studentka Medycyny** – Brąz 4\n- **Cechy:** Zręczność, Inteligencja, Siła Woli\n- **Umiejętności:** *Leczenie*, Odporność, Opanowanie, Percepcja, Plotkowanie, Powożenie, Przekupstwo, Zwinne Palce\n- **Talenty:** Czytanie/Pisanie, Mól Książkowy, Ogłuszenie, Pierwsza Pomoc\n- **Wyposażenie:** bandaże, mikstura lecznicza\n\n**2. Medyczka** – Srebro 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Język (Gildii), Rzemiosło (Cyrulik), Targowanie, Wiedza (Anatomia), Wiedza (Medycyna)\n- **Talenty:** Chirurgia, Etykieta (Członkowie Cechu), Przestępca, Zimna Krew\n- **Wyposażenie:** księga (Medycyna), licencja Cechu, narzędzia pracy (Medycyna)\n\n**3. Doktor** – Srebro 5\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Badania Naukowe, Dowodzenie, Mocna Głowa, Zastraszanie\n- **Talenty:** Błyskotliwość, Etykieta (Uczeni), Morderczy Atak, Odporny na (Choroby)\n- **Wyposażenie:** Uczeń, warsztat (Medyczny)\n\n**4. Nadworna Medyczka** – Złoto 1\n- **Cechy:** Zwinność\n- **Umiejętności:** Wiedza (Szlachta), Występy (Taniec)\n- **Talenty:** Etykieta (Szlachta), Odporność Psychiczna, Znawca (Medycyna), Zręczny\n- **Wyposażenie:** nominacja, strój dworski\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 57, "from": "MEDYCZKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-mniszka",
+    "title": "Mniszka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wiedza", "modlitwa"],
+    "groups": ["uczeni", "ludzie"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek", "Ścieżka": "Nowicjuszka (Brąz 1) → Mniszka (Brąz 4) → Przeorysza (Srebro 2) → Matka Przełożona (Srebro 5)", "Zarabianie": "Wiedza (Teologia)" },
+    "summary": "*Poświęcasz życie swojemu bóstwu, składając śluby dożywotniej służby.*\n\n**1. Nowicjuszka** – Brąz 1\n- **Cechy:** Zręczność, Inteligencja, Ogłada\n- **Umiejętności:** Leczenie, Modlitwa, Odporność, Opanowanie, Plotkowanie, Sztuka (Kaligrafia), *Wiedza (Teologia)*, Występy (Gawędziarstwo)\n- **Talenty:** Błogosławieństwo (Dowolne Bóstwo), Czytanie/Pisanie, Naciągacz, Wstrzemięźliwy\n- **Wyposażenie:** symbol religijny, szata\n\n**2. Mniszka** – Brąz 4\n- **Cechy:** Siła Woli\n- **Umiejętności:** Badania Naukowe, Broń Biała (Dowolna), Przekonywanie, Rzemiosło (Browarnik), Rzemiosło (Winiarz), Rzemiosło (Zielarz)\n- **Talenty:** Etykieta (Kultyści), Inwokacja (Dowolne Bóstwo), Pierwsza Pomoc, Święte Wizje\n- **Wyposażenie:** księga (Religia), narzędzia pracy (dowolne), relikwia\n\n**3. Przeorysza** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Percepcja, Wiedza (Lokalna), Wiedza (Polityka)\n- **Talenty:** Odporny na (Dowolne Zagrożenie), Krzepki, Znawca (Teologia), Waleczne Serce\n- **Wyposażenie:** opactwo, biblioteka (Teologia)\n\n**4. Matka Przełożona** – Srebro 5\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Język (Dowolny), Wiedza (Dowolna)\n- **Talenty:** Czysta Dusza, Odporność Psychiczna, Władcza Postura, Żelazna Wola\n- **Wyposażenie:** zakon religijny\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 58, "from": "MNISZKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-prawniczka",
+    "title": "Prawniczka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wiedza"],
+    "groups": ["uczeni", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Studentka Prawa (Brąz 4) → Prawniczka (Srebro 3) → Obrońca (Złoto 1) → Sędzia (Złoto 2)", "Zarabianie": "Wiedza (Prawo)" },
+    "summary": "*Nawigujesz wśród zdradzieckich raf systemów prawnych, broniąc klientów*\n\n**1. Studentka Prawa** – Brąz 4\n- **Cechy:** Inicjatywa, Zręczność, Inteligencja\n- **Umiejętności:** Badania Naukowe, Język (Klasyczny), Mocna Głowa, Odporność, Percepcja, Targowanie, *Wiedza (Prawo)*, Wiedza (Teologia)\n- **Talenty:** Czytanie/Pisanie, Etykieta (Uczeni), Gadanina, Szybkie Czytanie\n- **Wyposażenie:** księga (Prawo), lupa\n\n**2. Prawniczka** – Srebro 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Przekupstwo, Charyzma, Plotkowanie, Intuicja, Język (Gildii), Sekretne Znaki (Gildii)\n- **Talenty:** Charyzmatyczny, Etykieta (Członkowie Gildii), Przekonujący, Przestępca\n- **Wyposażenie:** licencja Gildii, szaty dworskie, zestaw do pisania\n\n**3. Obrońca** – Złoto 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Sztuka (Pisarstwo), Wiedza (Dowolna), Występy (Przemowy), Zastraszanie\n- **Talenty:** Błyskotliwość, Gładkie Słówka, Mól Książkowy, Porywająca Gorliwość\n- **Wyposażenie:** kantor, Asystent (Student lub Służący)\n\n**4. Sędzia** – Złoto 2\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Opanowanie, Wiedza (Polityka)\n- **Talenty:** Majętny, Szycha, Władcza Postura, Znawca (Prawo)\n- **Wyposażenie:** młotek Sędziego, pretensjonalna peruka\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 59, "from": "PRAWNICZKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-uczony",
+    "title": "Uczony",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wiedza"],
+    "groups": ["uczeni", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Student (Brąz 3) → Uczony (Srebro 2) → Wykładowca (Srebro 5) → Profesor (Złoto 1)", "Zarabianie": "Wiedza (Dowolna)" },
+    "summary": "*Poświęcasz życie poszukiwaniu i gromadzeniu wiedzy, nie bacząc na to, dokąd cię to zaprowadzi.*\n\n**1. Student** – Brąz 3\n- **Cechy:** Wytrzymałość, Inteligencja, Siła Woli\n- **Umiejętności:** Badania Naukowe, Hazard, Język (Klasyczny), Mocna Głowa, Plotkowanie, Targowanie, *Wiedza (Dowolna)*, Występy (Gawędziarstwo)\n- **Talenty:** Błyskotliwość, Czytanie/Pisanie, Geniusz Arytmetyczny, Hulaka\n- **Wyposażenie:** alkohol, księga, listy polecające, zestaw do pisania\n\n**2. Uczony** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Intuicja, Język (Dowolny), Percepcja, Rzemiosło (Dowolne), Sztuka (Pisarstwo), Wiedza (Dowolna)\n- **Talenty:** Charyzmatyczny, Etykieta (Uczeni), Mól Książkowy, Szybkie Czytanie\n- **Wyposażenie:** dostęp do biblioteki, stopień naukowy\n\n**3. Wykładowca** – Srebro 5\n- **Cechy:** Ogłada\n- **Umiejętności:** Język (Dowolny), Wiedza (Dowolna), Występy (Wykłady), Zastraszanie\n- **Talenty:** Mówca, Poliglota, Wieża Pamięci, Znawca (Dowolna Dziedzina)\n- **Wyposażenie:** biret, szata\n\n**4. Profesor** – Złoto 1\n- **Cechy:** Zręczność\n- **Umiejętności:** Wiedza (Dowolna), Występy (Retoryka)\n- **Talenty:** Arcydzieło, Czujny, Krasomówstwo, Znawca (Dowolna Dziedzina)\n- **Wyposażenie:** gabinet\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 60, "from": "UCZONY człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-agitator",
+    "title": "Agitator",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "miasto"],
+    "groups": ["mieszczanie", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Pamflecista (Brąz 1) → Agitator (Brąz 2) → Podżegacz (Brąz 3) → Demagog (Brąz 5)", "Zarabianie": "Charyzma" },
+    "summary": "*Jesteś osobą charyzmatyczną i wygadaną. Bronisz swojej sprawy, sprzeciwiając się oficjalnym instytucjom.*\n\n**1. Pamflecista** – Brąz 1\n- **Cechy:** Umiejętności Strzeleckie, Inteligencja, Ogłada\n- **Umiejętności:** *Charyzma*, Mocna Głowa, Plotkowanie, Przekupstwo, Rzemiosło (Drukarstwo), Sztuka (Pisarstwo), Targowanie, Wiedza (Polityka)\n- **Talenty:** Czytanie/Pisanie, Gadanina, Naciągacz, Towarzyski\n- **Wyposażenie:** młotek i gwoździe, plik ulotek, zestaw do pisania\n\n**2. Agitator** – Brąz 2\n- **Cechy:** Zwinność\n- **Umiejętności:** Dowodzenie, Hazard, Intuicja, Opanowanie, Unik, Występy (Gawędziarstwo)\n- **Talenty:** Mówca, Porywająca Gorliwość, Przekonujący, Ulicznik\n- **Wyposażenie:** skórzana kurta\n\n**3. Podżegacz** – Brąz 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Atletyka, Broń Biała (Bijatyka), Percepcja, Zastraszanie\n- **Talenty:** Chodu!, Cios Poniżej Pasa, Gładkie Słówka, Zejście z Linii\n- **Wyposażenie:** broń ręczna, pomocny Pamflecista\n\n**4. Demagog** – Brąz 5\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Jeździectwo (Konie), Wiedza (Heraldyka)\n- **Talenty:** Charyzmatyczny, Etykieta (Dowolna Grupa), Intrygant, Krasomówstwo\n- **Wyposażenie:** imponujący kapelusz, Patron, prasa drukarska, 3 Pamflecistów\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 61, "from": "AGITATOR człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-kupiec",
+    "title": "Kupiec",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "miasto"],
+    "groups": ["mieszczanie", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Handlarz (Srebro 2) → Kupiec (Srebro 5) → Mistrz Kupiectwa (Złoto 1) → Patrycjusz (Złoto 3)", "Zarabianie": "Targowanie" },
+    "summary": "*Jesteś osobą przebiegłą i potrafisz sprawnie liczyć. Kupujesz tanio, a potem*\n\n**1. Handlarz** – Srebro 2\n- **Cechy:** Zwinność, Siła Woli, Ogłada\n- **Umiejętności:** Charyzma, Hazard, Mocna Głowa, Opieka nad Zwierzętami, Plotkowanie, Powożenie, Przekupstwo, *Targowanie*\n- **Talenty:** Charyzmatyczny, Czytanie/Pisanie, Gadanina, Żyłka Handlowa\n- **Wyposażenie:** liczydło, płócienna plandeka, wóz z mułem, 3k10 srebrnych szylingów\n\n**2. Kupiec** – Srebro 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Intuicja, Język (Dowolny), Język (Gildii), Percepcja, Wiedza (Lokalna), Wycena\n- **Talenty:** Błyskotliwość, Defraudant, Etykieta (Członkowie Gildii), Łapówkarz\n- **Wyposażenie:** licencja Gildii, łódź rzeczna albo 2 wozy, 20 ZK\n\n**3. Mistrz Kupiectwa** – Złoto 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Język (Klasyczny), Opanowanie, Nawigacja, Sekretne Znaki (Gildii)\n- **Talenty:** Czujny, Gładkie Słówka, Etykieta (Dowolna Grupa), Numizmatyka\n- **Wyposażenie:** kamienica ze Służbą, magazyn, 100 ZK\n\n**4. Patrycjusz** – Złoto 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Wiedza (Dowolna), Zastraszanie\n- **Talenty:** Intrygant, Majętny, Szczęście, Żelazna Wola\n- **Wyposażenie:** 2 łodzie rzeczne lub 4 wozy, dobre ubranie, duża posiadłość w mieście, 2 magazyny, 1000 ZK\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 62, "from": "KUPIEC człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-mieszczka",
+    "title": "Mieszczka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "miasto"],
+    "groups": ["mieszczanie", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Przekupka (Srebro 1) → Mieszczka (Srebro 2) → Rajczyni Miejska (Srebro 5) → Burmistrz (Złoto 1)", "Zarabianie": "Targowanie" },
+    "summary": "*Jesteś osobą ambitną i mającą perspektywy społecznego awansu. Ciężko pracujesz i stanowisz spoiwo miejskiej społeczności.*\n\n**1. Przekupka** – Srebro 1\n- **Cechy:** Zwinność, Inteligencja, Ogłada\n- **Umiejętności:** Charyzma, Hazard, Mocna Głowa, Powożenie, Plotkowanie, *Targowanie*, Unik, Wspinaczka\n- **Talenty:** Ulicznik, Niegodny Uwagi, Etykieta (Słudzy), Krzepki\n- **Wyposażenie:** mieszkanie na mieście, mocne buty\n\n**2. Mieszczka** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Biała (Bijatyka), Intuicja, Muzyka (Dowolna), Przekupstwo, Wiedza (Lokalna), Wycena\n- **Talenty:** Defraudant, Etykieta (Dowolna Grupa), Towarzyski, Żyłka Handlowa\n- **Wyposażenie:** skromna kamienica, Służący, pióro i kałamarz\n\n**3. Rajczyni Miejska** – Srebro 5\n- **Cechy:** Zręczność\n- **Umiejętności:** Badania Naukowe, Opanowanie, Percepcja, Wiedza (Prawo)\n- **Talenty:** Czytanie/Pisanie, Łapówkarz, Mówca, Pomocny\n- **Wyposażenie:** powóz z Woźnicą, kamienica\n\n**4. Burmistrz** – Złoto 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Wiedza (Polityka), Zastraszanie\n- **Talenty:** Charyzmatyczny, Intrygant, Krasomówstwo, Władcza Postura\n- **Wyposażenie:** dobre ubranie, duża kamienica z ogrodami i służbą, powóz z Lokajem, sieć biur\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 63, "from": "MIESZCZKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-rzemieslniczka",
+    "title": "Rzemieślniczka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "miasto"],
+    "groups": ["mieszczanie", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Czeladniczka (Brąz 2) → Rzemieślniczka (Srebro 1) → Mistrzyni Rzemiosła (Srebro 3) → Mistrzyni Cechu (Złoto 1)", "Zarabianie": "Rzemiosło (Dowolne)" },
+    "summary": "*Jesteś zdolnym wytwórcą. Szczycisz się swoją pracą. Tworzysz produkty na*\n\n**1. Czeladniczka** – Brąz 2\n- **Cechy:** Siła, Wytrzymałość, Zręczność\n- **Umiejętności:** Atletyka, Opanowanie, Mocna Głowa, Unik, Odporność, Wycena, Skradanie (Miasto), *Rzemiosło (Dowolne)*\n- **Talenty:** Bardzo Silny, Mocne Plecy, Talent Artystyczny, Wytwórca (Dowolne Rzemiosło)\n- **Wyposażenie:** kreda, skórzany kaftan, k10 szmat\n\n**2. Rzemieślniczka** – Srebro 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Język (Cechu), Percepcja, Plotkowanie, Targowanie, Wiedza (Lokalna)\n- **Talenty:** Etykieta (Członkowie Cechu), Tragarz, Zręczny, Żyłka Handlowa\n- **Wyposażenie:** licencja Cechu, narzędzia pracy\n\n**3. Mistrzyni Rzemiosła** – Srebro 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Badania Naukowe, Dowodzenie, Intuicja, Sekretne Znaki (Cechu)\n- **Talenty:** Czytanie/Pisanie, Mistrz Rzemiosła (Dowolne), Wyczulony Zmysł (Smak albo Dotyk), Złota Rączka\n- **Wyposażenie:** Uczeń, warsztat\n\n**4. Mistrzyni Cechu** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Przekupstwo, Zastraszanie\n- **Talenty:** Arcydzieło, Intrygant, Łapówkarz, Mówca\n- **Wyposażenie:** Cech, dobre ubranie\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 64, "from": "RZEMIEŚLNICZKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-straznik",
+    "title": "Strażnik",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "miasto"],
+    "groups": ["mieszczanie", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Rekrut Straży (Brąz 3) → Strażnik (Srebro 1) → Sierżant Straży (Srebro 3) → Kapitan Straży (Złoto 1)", "Zarabianie": "Percepcja" },
+    "summary": "*Utrzymujesz spokój i trzymasz w ryzach motłoch, chroniąc swoje miasto*\n\n**1. Rekrut Straży** – Brąz 3\n- **Cechy:** Walka Wręcz, Siła, Ogłada\n- **Umiejętności:** Atletyka, Broń Biała (Dowolna), Hazard, Mocna Głowa, Odporność, *Percepcja*, Unik, Wspinaczka\n- **Talenty:** Ogłuszenie, Musztra, Twardziel, Wytrwały\n- **Wyposażenie:** broń ręczna, mundur, skórzana kurta\n\n**2. Strażnik** – Srebro 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Charyzma, Intuicja, Opanowanie, Plotkowanie, Wiedza (Lokalna), Zastraszanie\n- **Talenty:** Przestępca, Szybkobiegacz, Widzenie w Ciemności, Wtargnięcie z Włamaniem\n- **Wyposażenie:** latarnia na drągu, lampa oliwna, miedziana odznaka\n\n**3. Sierżant Straży** – Srebro 3\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Targowanie, Wiedza (Prawo), Występy (Gawędziarstwo)\n- **Talenty:** Etykieta (Żołnierze), Nieustraszony (Przestępcy), Nos do Kłopotów, Rozbrojenie\n- **Wyposażenie:** hełm, napierśnik, symbol rangi\n\n**4. Kapitan Straży** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Wiedza (Polityka), Jeździectwo (Konie)\n- **Talenty:** Krzepki, Intrygant, Mówca, Szycha\n- **Wyposażenie:** dobra broń ręczna, dobry kapelusz, imponujący symbol rangi, koń wierzchowy z rzędem\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 65, "from": "STRAŻNIK człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-szczurolap",
+    "title": "Szczurołap",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "miasto"],
+    "groups": ["mieszczanie", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Uczeń Szczurołapa (Brąz 3) → Szczurołap (Srebro 1) → Strażnik Kanałów (Srebro 2) → Tępiciel (Srebro 3)", "Zarabianie": "Broń Biała (Podstawowa)" },
+    "summary": "*Z pomocą swojego wiernego i zajadłego psiego towarzysza ratujesz cywilizację przed straszliwą szczurzą plagą.*\n\n**1. Uczeń Szczurołapa** – Brąz 3\n- **Cechy:** Walka Wręcz, Umiejętności Strzeleckie, Siła Woli\n- **Umiejętności:** Atletyka, Tresura (Psy), Oswajanie, Mocna Głowa, Odporność, *Broń Biała (Podstawowa)*, Broń Zasięgowa (Proca), Skradanie (Miasto albo Podziemia)\n- **Talenty:** Odporny na (Choroby), Ogłuszenie, Silny Cios, Widzenie w Ciemności\n- **Wyposażenie:** mały, ale zajadły pies, proca z amunicją, worek\n\n**2. Szczurołap** – Srebro 1\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Opieka nad Zwierzętami, Percepcja, Plotkowanie, Targowanie, Wiedza (Trucizny), Zastawianie Pułapek\n- **Talenty:** Etykieta (Członkowie Cechu), Nieustraszony (Szczury), Niezwykle odporny, Walka w Ciasnocie\n- **Wyposażenie:** sidła na zwierzęta, drąg na martwe szczury\n\n**3. Strażnik Kanałów** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Zasięgowa (Kusza Pistoletowa), Opanowanie, Unik, Wspinaczka\n- **Talenty:** Silne Nogi, Szczur Kanałowy, Twardziel, Waleczne Serce\n- **Wyposażenie:** lampa Davricha, broń ręczna, skórzana kurta\n\n**4. Tępiciel** – Srebro 3\n- **Cechy:** Siła\n- **Umiejętności:** Dowodzenie, Tropienie\n- **Talenty:** Groźny, Krzepki, Odporność Psychiczna, Nieustraszony (Skaveny)\n- **Wyposażenie:** Asystent, duży i zajadły pies, worek zatrutej przynęty (10 Porcji Sercoboju)\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 66, "from": "SZCZUROŁAP człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-sledczy",
+    "title": "Śledczy",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "miasto"],
+    "groups": ["mieszczanie", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Szpicel (Srebro 1) → Śledczy (Srebro 2) → Starszy Śledczy (Srebro 3) → Detektyw (Srebro 5)", "Zarabianie": "Percepcja" },
+    "summary": "*Jesteś osobą spostrzegawczą i podejrzliwą. Docierasz głęboko, do samego sedna*\n\n**1. Szpicel** – Srebro 1\n- **Cechy:** Inicjatywa, Zwinność, Inteligencja\n- **Umiejętności:** Charyzma, Intuicja, Opanowanie, *Percepcja*, Plotkowanie, Skradanie (Miasto), Tropienie, Wspinaczka\n- **Talenty:** Czytanie/Pisanie, Czujny, Niegodny Uwagi, Ulicznik\n- **Wyposażenie:** dziennik, lampa oliwna, latarnia, pióro i kałamarz\n\n**2. Śledczy** – Srebro 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Biała (Bijatyka), Mocna Głowa, Otwieranie Zamków, Unik, Wiedza (Prawo), Zwinne Palce\n- **Talenty:** Błyskotliwość, Cień, Etykieta (Dowolna Grupa), Wytrwały\n- **Wyposażenie:** broń ręczna, lupa, skórzana kurta, wytrych\n\n**3. Starszy Śledczy** – Srebro 3\n- **Cechy:** Zręczność\n- **Umiejętności:** Dowodzenie, Przekupstwo, Wiedza (Dowolna), Wycena\n- **Talenty:** Charyzmatyczny, Szósty Zmysł, Mól Książkowy, Wtargnięcie z Włamaniem\n- **Wyposażenie:** Asystent, biuro\n\n**4. Detektyw** – Srebro 5\n- **Cechy:** Siła Woli\n- **Umiejętności:** Wiedza (Dowolna), Zastraszanie\n- **Talenty:** Szybkie Czytanie, Wieża Pamięci, Wyczulony Zmysł (Dowolny), Znawca (Dowolna Dziedzina)\n- **Wyposażenie:** luneta, sieć Informatorów\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 67, "from": "ŚLEDCZY człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zebrak",
+    "title": "Żebrak",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "miasto"],
+    "groups": ["mieszczanie", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Biedak (Brąz 0) → Żebrak (Brąz 2) → Mistrz Żebraków (Brąz 4) → Król Żebraków (Srebro 2)", "Zarabianie": "Charyzma" },
+    "summary": "*Jesteś cwaniakiem i zarabiasz na szczodrości innych, korzystając z daru przekonywania i uroku.*\n\n**1. Biedak** – Brąz 0\n- **Cechy:** Wytrzymałość, Zwinność, Ogłada\n- **Umiejętności:** Atletyka, *Charyzma*, Intuicja, Mocna Głowa, Odporność, Opanowanie, Skradanie (Miasto), Unik\n- **Talenty:** Naciągacz, Niezwykle Odporny, Odporny na (Choroby), Wstrzemięźliwy\n- **Wyposażenie:** podłej jakości koc, kubek\n\n**2. Żebrak** – Brąz 2\n- **Cechy:** Siła Woli\n- **Umiejętności:** Percepcja, Plotkowanie, Targowanie, Występy (Aktorstwo), Występy (Dowolne), Zwinne Palce\n- **Talenty:** Etykieta (Przestępcy), Niegodny Uwagi, Przestępca, Ulicznik\n- **Wyposażenie:** kule do chodzenia, miska\n\n**3. Mistrz Żebraków** – Brąz 4\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Dowodzenie, Oswajanie, Sekretne Znaki (Włóczykijów), Wiedza (Lokalna)\n- **Talenty:** Cios Poniżej Pasa, Gadanina, Twardziel, Zejście z Linii\n- **Wyposażenie:** kryjówka, towarzyszący Biedak, zestaw do charakteryzacji\n\n**4. Król Żebraków** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Przekupstwo, Zastraszanie\n- **Talenty:** Charyzmatyczny, Gładkie Słówka, Nieustraszony (Strażnicy), Szycha\n- **Wyposażenie:** kryjówka, duża grupa towarzyszących Żebraków\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 68, "from": "ŻEBRAK człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-artystka",
+    "title": "Artystka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga"],
+    "groups": ["dworzanie", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Uczennica Artysty (Srebro 1) → Artystka (Srebro 3) → Mistrzyni Sztuki (Srebro 5) → Maestro (Złoto 2)", "Zarabianie": "Sztuka (Dowolna)" },
+    "summary": "*Posiadasz dar artystyczny, który wynosi cię ponad codzienne życie i uskrzydla*\n\n**1. Uczennica Artysty** – Srebro 1\n- **Cechy:** Siła, Inicjatywa, Zręczność\n- **Umiejętności:** Mocna Głowa, Odporność, Opanowanie, Percepcja, Plotkowanie, Skradanie (Miasto), *Sztuka (Dowolna)*, Wycena\n- **Talenty:** Czujny, Mocne Plecy, Talent Artystyczny, Wytrwały\n- **Wyposażenie:** dłuto albo pędzel, albo pióro\n\n**2. Artystka** – Srebro 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Język (Klasyczny), Hazard, Intuicja, Targowanie, Wspinaczka, Rzemiosło (Przybory dla artystów)\n- **Talenty:** Hulaka, Przestępca, Towarzyski, Zręczny\n- **Wyposażenie:** torba na ramię zawierająca narzędzia pracy (Artysty)\n\n**3. Mistrzyni Sztuki** – Srebro 5\n- **Cechy:** Siła Woli\n- **Umiejętności:** Charyzma, Dowodzenie, Wiedza (Sztuka), Wiedza (Heraldyka)\n- **Talenty:** Etykieta (Dowolna Grupa), Nos do Kłopotów, Wyczulony Zmysł (Dowolny), Żyłka Handlowa\n- **Wyposażenie:** Patron, Uczeń, warsztat (Artysty)\n\n**4. Maestro** – Złoto 2\n- **Cechy:** Inteligencja\n- **Umiejętności:** Badania Naukowe, Jeździectwo (Konie)\n- **Talenty:** Arcydzieło, Czytanie/Pisanie, Oburęczność, Szycha\n- **Wyposażenie:** biblioteka (Sztuka), duży warsztat (Artysty), 3 Uczniów\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 69, "from": "ARTYSTKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-doradca",
+    "title": "Doradca",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga"],
+    "groups": ["dworzanie", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Asystent (Srebro 2) → Doradca (Srebro 4) → Radca (Złoto 1) → Kanclerz (Złoto 3)", "Zarabianie": "Wiedza (Polityka)" },
+    "summary": "*Jesteś osobą mądrą i dobrze poinformowaną. Udzielasz rad i przewodnictwa,*\n\n**1. Asystent** – Srebro 2\n- **Cechy:** Wytrzymałość, Inicjatywa, Zwinność\n- **Umiejętności:** Język (Klasyczny), Mocna Głowa, Odporność, Percepcja, Plotkowanie, Przekupstwo, Targowanie, *Wiedza (Polityka)*\n- **Talenty:** Czytanie/Pisanie, Etykieta (Dowolna Grupa), Niegodny Uwagi, Towarzyski\n- **Wyposażenie:** zestaw do pisania\n\n**2. Doradca** – Srebro 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Hazard, Intuicja, Opanowanie, Przekonywanie, Wiedza (Lokalna), Wycena\n- **Talenty:** Gadanina, Intrygant, Pomocny, Przestępca\n- **Wyposażenie:** liberia\n\n**3. Radca** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Dowodzenie, Język (Dowolny), Wiedza (Dowolna), Występy (Gawędziarstwo)\n- **Talenty:** Gładkie Słówka, Hulaka, Łapówkarz, Przekonujący\n- **Wyposażenie:** Asystent, dobre ubranie\n\n**4. Kanclerz** – Złoto 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Jeździectwo (Konie), Wiedza (Heraldyka)\n- **Talenty:** Charyzmatyczny, Defraudant, Szycha, Władcza Postura\n- **Wyposażenie:** dobry strój dworski, koń wierzchowy z rzędem, zespół Doradców i Asystentów\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 70, "from": "DORADCA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-namiestnik",
+    "title": "Namiestnik",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga"],
+    "groups": ["dworzanie", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Nadzorca (Srebro 1) → Namiestnik (Srebro 3) → Seneszal (Złoto 1) → Gubernator (Złoto 3)", "Zarabianie": "Percepcja" },
+    "summary": "*Czuwasz nad terytorium należącym do kogoś innego, dbając o jego właściwe*\n\n**1. Nadzorca** – Srebro 1\n- **Cechy:** Siła, Wytrzymałość, Siła Woli\n- **Umiejętności:** Atletyka, Intuicja, Mocna Głowa, Opanowanie, Odporność, Oswajanie, *Percepcja*, Wiedza (Lokalna)\n- **Talenty:** Czujny, Groźny, Ogłuszenie, Widzenie w Ciemności\n- **Wyposażenie:** klucze, lampa oliwna, latarnia, liberia\n\n**2. Namiestnik** – Srebro 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Zasięgowa (Łuk), Jeździectwo (Konie), Opieka nad Zwierzętami, Pływanie, Sztuka Przetrwania\n- **Talenty:** Posłuch u Zwierząt, Etykieta (Słudzy), Doświadczony Wędrowiec (Dowolne), Włóczykij\n- **Wyposażenie:** broń ręczna albo łuk z 10 strzałami, koń wierzchowy z rzędem, skórzana kurta\n\n**3. Seneszal** – Złoto 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Plotkowanie, Przekupstwo, Przywództwo\n- **Talenty:** Czytanie/Pisanie, Defraudant, Numizmatyka, Pomocny\n- **Wyposażenie:** ceremonialne berło, grupa Nadzorców i Namiestników, napierśnik\n\n**4. Gubernator** – Złoto 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Język (Dowolny), Wycena\n- **Talenty:** Charyzmatyczny, Etykieta (Dowolna Grupa), Władcza Postura, Znawca (Wiedza Lokalna)\n- **Wyposażenie:** Asystent, rezydencja Gubernatora, Służący\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 71, "from": "NAMIESTNIK człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-posel",
+    "title": "Poseł",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga"],
+    "groups": ["dworzanie", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Herold (Srebro 2) → Poseł (Srebro 4) → Dyplomata (Złoto 2) → Ambasador (Złoto 5)", "Zarabianie": "Charyzma" },
+    "summary": "*Jako elokwentny emisariusz podróżujesz po świecie, negocjując korzystne pakty*\n\n**1. Herold** – Srebro 2\n- **Cechy:** Wytrzymałość, Zwinność, Ogłada\n- **Umiejętności:** Atletyka, *Charyzma*, Intuicja, Jeździectwo (Konie), Odporność, Powożenie, Unik, Wioślarstwo\n- **Talenty:** Charyzmatyczny, Czytanie/Pisanie, Etykieta (Szlachta), Gadanina\n- **Wyposażenie:** liberia, skórzana kurta, tuba na zwoje\n\n**2. Poseł** – Srebro 4\n- **Cechy:** Inteligencja\n- **Umiejętności:** Opanowanie, Plotkowanie, Przekupstwo, Sztuka (Pisarstwo), Targowanie, Wiedza (Polityka)\n- **Talenty:** Atrakcyjny, Gładkie Słówka, Etykieta (Dowolna Grupa), Doświadczony Wędrowiec\n- **Wyposażenie:** pióro i kałamarz, 10 arkuszy pergaminu\n\n**3. Dyplomata** – Złoto 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Język (Dowolny), Nawigacja, Zastraszanie\n- **Talenty:** Hulaka, Intrygant, Towarzyski, Żyłka Handlowa\n- **Wyposażenie:** Asystent, dobre ubranie, mapa\n\n**4. Ambasador** – Złoto 5\n- **Cechy:** Siła Woli\n- **Umiejętności:** Język (Dowolny), Wiedza (Dowolna)\n- **Talenty:** Błękitna Krew, Błyskotliwość, Łapówkarz, Władcza Postura\n- **Wyposażenie:** Asystent, strój dworski najlepszej jakości, ekipa Dyplomatów, Herold\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 72, "from": "POSEŁ człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-sluzaca",
+    "title": "Służąca",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga"],
+    "groups": ["dworzanie", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Posługaczka (Srebro 1) → Służąca (Srebro 3) → Pokojowa (Srebro 5) → Ochmistrzyni (Złoto 1)", "Zarabianie": "Odporność" },
+    "summary": "*Służysz ważnym i szacownym osobom, wykonując zadania i pomagając swojemu pracodawcy.*\n\n**1. Posługaczka** – Srebro 1\n- **Cechy:** Siła, Wytrzymałość, Zwinność\n- **Umiejętności:** Atletyka, Intuicja, *Odporność*, Percepcja, Powożenie, Skradanie (Dowolne), Unik, Wspinaczka\n- **Talenty:** Krzepki, Mocne Plecy, Niegodny Uwagi, Odporność Psychiczna\n- **Wyposażenie:** szczotka do podłogi\n\n**2. Służąca** – Srebro 3\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Hazard, Mocna Głowa, Opieka nad Zwierzętami, Plotkowanie, Targowanie, Wycena\n- **Talenty:** Cień, Dobrze Przygotowany, Etykieta (Słudzy), Wytrwały\n- **Wyposażenie:** liberia\n\n**3. Pokojowa** – Srebro 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Charyzma, Wiedza (Lokalna), Zastraszanie\n- **Talenty:** Charyzmatyczny, Defraudant, Odporny na (Trucizny), Pomocny\n- **Wyposażenie:** lampa oliwna, lampa sztormowa, liberia dobrej jakości, pudełko na hubkę i krzesiwo\n\n**4. Ochmistrzyni** – Złoto 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Biała (Podstawowa), Dowodzenie\n- **Talenty:** Błyskotliwość, Czytanie/Pisanie, Etykieta (Dowolna Grupa), Numizmatyka\n- **Wyposażenie:** broń ręczna, dobre ubranie, Służący\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 73, "from": "SŁUŻĄCA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-szlachcic",
+    "title": "Szlachcic",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga"],
+    "groups": ["dworzanie", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud", "Ścieżka": "Dziedzic (Złoto 1) → Szlachcic (Złoto 3) → Magnat (Złoto 5) → Lord (Złoto 7)", "Zarabianie": "Dowodzenie" },
+    "summary": "*Jako dziedzic szlachetnego rodu dumnie wyrastasz ponad pospólstwo.*\n\n**1. Dziedzic** – Złoto 1\n- **Cechy:** Walka Wręcz, Inicjatywa, Zręczność\n- **Umiejętności:** Broń Biała (Szermiercza), Hazard, *Dowodzenie*, Mocna Głowa, Muzyka (Dowolna), Przekupstwo, Wiedza (Heraldyka), Zastraszanie\n- **Talenty:** Błękitna Krew, Czytanie/Pisanie, Etykieta (Szlachta), Szczęście\n- **Wyposażenie:** biżuteria warta 3k10 ZK, dworski strój, lusterko ręczne albo floret, osobisty Służący\n\n**2. Szlachcic** – Złoto 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Biała (Parująca), Charyzma, Język (Klasyczny), Jeździectwo (Konie), Plotkowanie, Wiedza (Lokalna)\n- **Talenty:** Atrakcyjny, Charyzmatyczny, Hulaka, Łapówkarz\n- **Wyposażenie:** biżuteria warta 50 ZK, dobry płaszcz albo lewak, dworski strój dobrej jakości, dworski strój, koń wierzchowy z rzędem albo powóz, 4 Służący domowi\n\n**3. Magnat** – Złoto 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Intuicja, Język (Dowolny), Percepcja, Wiedza (Polityka)\n- **Talenty:** Intrygant, Mówca, Zimna krew, Żyłka handlowa\n- **Wyposażenie:** biżuteria warta 200 ZK, lenno, sygnet, 2 komplety strojów dworskich dobrej jakości, 200 ZK\n\n**4. Lord** – Złoto 7\n- **Cechy:** Siła Woli\n- **Umiejętności:** Tropienie, Wiedza (Dowolna)\n- **Talenty:** Majętny, Władcza Postura, Wódz, Żelazna Wola\n- **Wyposażenie:** biżuteria warta 500 ZK, lusterko ręczne albo floret dobrej jakości, 500 ZK, 4 komplety strojów dworskich najlepszej jakości, Prowincja\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 74, "from": "SZLACHCIC człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-szpieg",
+    "title": "Szpieg",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga"],
+    "groups": ["dworzanie", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Informator (Brąz 3) → Szpieg (Srebro 3) → Agent (Złoto 1) → Mistrz Szpiegów (Złoto 4)", "Zarabianie": "Plotkowanie" },
+    "summary": "*Służysz innym jako dodatkowa para oczu i uszu dla możnych. Odkrywasz*\n\n**1. Informator** – Brąz 3\n- **Cechy:** Zwinność, Siła Woli, Ogłada\n- **Umiejętności:** Charyzma, Hazard, Opanowanie, Percepcja, *Plotkowanie*, Przekupstwo, Skradanie (Dowolne), Targowanie\n- **Talenty:** Cień, Gadanina, Hulaka, Towarzyski\n- **Wyposażenie:** płaszcz z kapturem, torba na ramię zawierająca dwa różne komplety ubrań, węgiel do rysowania\n\n**2. Szpieg** – Srebro 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Biała (Podstawowa), Intuicja, Sekretne Znaki (Dowolne), Wspinaczka, Występy (Aktorstwo), Zwinne Palce\n- **Talenty:** Czytanie/Pisanie, Czytanie z Ruchu Warg, Etykieta (Dowolna Grupa), Sekretna Tożsamość\n- **Wyposażenie:** broń ręczna, Informator, sieć Informatorów, teleskop, zestaw do charakteryzacji\n\n**3. Agent** – Złoto 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Język (Dowolny), Opieka nad Zwierzętami, Tresura (Gołąb)\n- **Talenty:** Atrakcyjny, Gładkie Słówka, Mistrz Charakteryzacji, Naśladowca\n- **Wyposażenie:** kałamarz i pióro, księga (Kryptografia), sieć Szpiegów i Informatorów, strych z Gołębiami Pocztowymi\n\n**4. Mistrz Szpiegów** – Złoto 4\n- **Cechy:** Inteligencja\n- **Umiejętności:** Badania Naukowe, Wiedza (Dowolna)\n- **Talenty:** Charyzmatyczny, Intrygant, Łapówkarz, Wieża Pamięci\n- **Wyposażenie:** duża szpiegowska sieć Agentów, Szpiegów i Informatorów, kantor z pracownikami\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 75, "from": "SZPIEG człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zwadzca",
+    "title": "Zwadźca",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga"],
+    "groups": ["dworzanie", "ludzie", "wysokie-elfy", "krasnoludy"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, elf wysoki, krasnolud", "Ścieżka": "Szermierz (Srebro 3) → Zwadźca (Srebro 5) → Mistrz Pojedynków (Złoto 1) → Szampierz Sądowy (Złoto 3)", "Zarabianie": "Broń Biała (Dowolna)" },
+    "summary": "*Twoje ostrze jest narzędziem sprawiedliwości kontynuującym odwieczną tradycję i używanym z zabójczą precyzją.*\n\n**1. Szermierz** – Srebro 3\n- **Cechy:** Walka Wręcz, Inicjatywa, Zwinność\n- **Umiejętności:** Atletyka, *Broń Biała (Dowolna)*, Intuicja, Język (Klasyczny), Leczenie, Odporność, Percepcja, Unik\n- **Talenty:** Finta, Rozproszenie Uwagi, Zbicie Broni, Zejście z Linii\n- **Wyposażenie:** broń ręczna albo rapier, torba na ramię zawierająca ubranie i 1k10 bandaży\n\n**2. Zwadźca** – Srebro 5\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Biała (Parująca), Broń Zasięgowa (Prochowa), Charyzma, Hazard, Opanowanie, Rzemiosło (Rusznikarz)\n- **Talenty:** Bitewny Refleks, Błyskawiczny Strzał, Etykieta (Dowolna Grupa), Odwrócenie Szans\n- **Wyposażenie:** lewak albo łamacz mieczy, pistolet z prochem i amunicją\n\n**3. Mistrz Pojedynków** – Złoto 1\n- **Cechy:** Siła\n- **Umiejętności:** Broń Biała (Podstawowa), Dowodzenie, Występy (Akrobatyka), Zastraszanie\n- **Talenty:** Dwie Bronie, Oburęczność, Riposta, Rozbrojenie\n- **Wyposażenie:** broń ręczna, dobry rapier, 2 drewniane miecze treningowe, zaufany Sekundant\n\n**4. Szampierz Sądowy** – Złoto 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Broń Biała (Dowolna), Wiedza (Prawo)\n- **Talenty:** Atak Wyprzedzający, Groźny, Mistrz Walki, Morderczy Atak\n- **Wyposażenie:** 2 sztuki broni dobrej jakości\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 76, "from": "ZWADŹCA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-chlopka",
+    "title": "Chłopka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dzicz"],
+    "groups": ["pospolstwo", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Wyrobnica (Brąz 2) → Chłopka (Brąz 3) → Gospodyni (Brąz 4) → Starsza Wioski (Srebro 2)", "Zarabianie": "Odporność" },
+    "summary": "*Jesteś bijącym sercem wiejskiego życia. Pracujesz na wsi, by karmić i utrzymywać cywilizację.*\n\n**1. Wyrobnica** – Brąz 2\n- **Cechy:** Siła, Wytrzymałość, Zwinność\n- **Umiejętności:** Atletyka, Broń Biała (Bijatyka), Mocna Głowa, *Odporność*, Opieka nad Zwierzętami, Plotkowanie, Sztuka Przetrwania, Wiedza (Lokalna)\n- **Talenty:** Mocne Plecy, Odporność Psychiczna, Włóczykij, Wstrzemięźliwy\n- **Wyposażenie:** brak\n\n**2. Chłopka** – Brąz 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Biała (Podstawowa), Powożenie, Rzemiosło (Dowolne), Targowanie, Unik, Występy (Gawędziarstwo)\n- **Talenty:** Bardzo Silny, Posłuch u Zwierząt, Twardziel, Wytrwały\n- **Wyposażenie:** broń ręczna (Topór), narzędzia pracy (odpowiednie dla rzemiosła), skórzany kaftan\n\n**3. Gospodyni** – Brąz 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Dowodzenie, Przekupstwo, Zastraszanie\n- **Talenty:** Niezwykle Odporny, Waleczne Serce, Wytwórca (Dowolny), Żyłka Handlowa\n- **Wyposażenie:** wóz z mułem, dom wiejski z warsztatem\n\n**4. Starsza Wioski** – Srebro 2\n- **Cechy:** Inteligencja\n- **Umiejętności:** Intuicja, Wiedza (Historia)\n- **Talenty:** Mistrz Rzemiosła (Dowolne), Mówca, Znawca (Wiedza Lokalna), Zręczny\n- **Wyposażenie:** szacunek wioski\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 77, "from": "CHŁOPKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-gornik",
+    "title": "Górnik",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dzicz"],
+    "groups": ["pospolstwo", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Poszukiwacz (Brąz 2) → Górnik (Brąz 4) → Sztygar (Brąz 5) → Mistrz Górnictwa (Srebro 4)", "Zarabianie": "Broń Biała (Dwuręczna)" },
+    "summary": "*Kujesz kamień i w pocie czoła pracujesz w najciemniejszych głębinach świata.*\n\n**1. Poszukiwacz** – Brąz 2\n- **Cechy:** Siła, Wytrzymałość, Siła Woli\n- **Umiejętności:** *Broń Biała (Dwuręczna)*, Intuicja, Odporność, Opanowanie, Percepcja, Pływanie, Sztuka Przetrwania, Wiedza (Lokalna)\n- **Talenty:** Doświadczony Wędrowiec (Teren Skalisty), Tragarz, Włóczykij, Wytrwały\n- **Wyposażenie:** kiepska mapa, metalowa miska albo patelnia, szpadel, węgiel do rysowania\n\n**2. Górnik** – Brąz 4\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Biała (Podstawowa), Mocna Głowa, Rzemiosło (Materiały Wybuchowe), Sekretne Znaki (Górników), Wspinaczka, Wycena\n- **Talenty:** Bardzo Silny, Mocne Plecy, Silny Cios, Widzenie w Ciemności\n- **Wyposażenie:** broń ręczna (kilof), lampa Davricha, lampa oliwna, skórzana kurta\n\n**3. Sztygar** – Brąz 5\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Plotkowanie, Rzemiosło (Inżynieria), Skradanie (Podziemia), Wiedza (Geologia)\n- **Talenty:** Cios Mierzony, Szczur Tunelowy, Wytwórca (Materiały Wybuchowe), Złota Rączka\n- **Wyposażenie:** hełm, narzędzia pracy (Inżyniera), wielka broń (dwuręczny kilof)\n\n**4. Mistrz Górnictwa** – Srebro 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Dowodzenie\n- **Talenty:** Czytanie/Pisanie, Defraudant, Odporność Psychiczna, Przekonujący\n- **Wyposażenie:** brygada Górników, zestaw do pisania\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 78, "from": "GÓRNIK człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-guslarz",
+    "title": "Guślarz",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dzicz", "czarowanie", "modlitwa"],
+    "groups": ["pospolstwo", "ludzie"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek", "Ścieżka": "Uczeń Guślarza (Brąz 1) → Guślarz (Brąz 2) → Starszy Guślarzy (Brąz 3) → Wiedzący (Brąz 5)", "Zarabianie": "Intuicja" },
+    "summary": "*Jesteś osobą mądrą i tajemniczą. Prowadzisz swoją społeczność, korzystając ze*\n\n**1. Uczeń Guślarza** – Brąz 1\n- **Cechy:** Wytrzymałość, Inicjatywa, Zręczność\n- **Umiejętności:** *Intuicja*, Język (Magiczny), Odporność, Percepcja, Splatanie Magii, Sztuka Przetrwania, Wiedza (Ludowa), Wiedza (Zioła)\n- **Talenty:** Magia Prosta, Doświadczony Wędrowiec (Lasy), Ruchliwe Dłonie, Włóczykij\n- **Wyposażenie:** kostur, plecak, 1k10 amuletów na szczęście\n\n**2. Guślarz** – Brąz 2\n- **Cechy:** Inteligencja\n- **Umiejętności:** Opanowanie, Plotkowanie, Leczenie, Wiedza (Lokalna), Rzemiosło (Amulety), Rzemiosło (Zielarz)\n- **Talenty:** Magia Tajemna (Guślarstwo), Posłuch u Zwierząt, Szósty Zmysł, Zmysł Magii\n- **Wyposażenie:** kataplazm leczniczy, narzędzia pracy (Zielarza), zestaw do leczenia zatruć\n\n**3. Starszy Guślarzy** – Brąz 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Targowanie, Wiedza (Duchy), Wiedza (Genealogia), Wiedza (Magia)\n- **Talenty:** Czysta Dusza, Odporny na (Choroby), Wykrywanie Magii, Wytwórca (Zielarz)\n- **Wyposażenie:** odosobniona chata, Uczeń\n\n**4. Wiedzący** – Brąz 5\n- **Cechy:** Siła Woli\n- **Umiejętności:** Modlitwa, Zastraszanie\n- **Talenty:** Mistrz Rzemiosła (Zielarz), Odporność Psychiczna, Widzenie w Ciemności, Wyczulony Zmysł (Dowolny)\n- **Wyposażenie:** ceremonialny płaszcz z wiankiem, zbiór zwierzęcych czaszek\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 79, "from": "GUŚLARZ człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-lowczyni",
+    "title": "Łowczyni",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dzicz"],
+    "groups": ["pospolstwo", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Traperka (Brąz 2) → Łowczyni (Brąz 4) → Tropicielka (Srebro 1) → Nadworna Łowczyni (Srebro 3)", "Zarabianie": "Sztuka Przetrwania" },
+    "summary": "*Twardzi, niezależni zabójcy, którzy zarabiają na życie, polując dla skór i mięsa dzikich stworzeń.*\n\n**1. Traperka** – Brąz 2\n- **Cechy:** Siła, Wytrzymałość, Zręczność\n- **Umiejętności:** Broń Zasięgowa (Proca), Odporność, Oswajanie, Percepcja, *Sztuka Przetrwania*, Wiedza (Zwierzęta), Wspinaczka, Zastawianie Pułapek\n- **Talenty:** Doświadczony Wędrowiec (Dowolny Teren), Traper, Twardziel, Włóczykij\n- **Wyposażenie:** broń ręczna, mocne buty i płaszcz, wybór sideł na zwierzęta, proca z 10 kamiennymi pociskami\n\n**2. Łowczyni** – Brąz 4\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Zasięgowa (Łuk), Intuicja, Opanowanie, Sekretne Znaki (Łowców), Skradanie (Wieś)\n- **Talenty:** Błyskawiczny Strzał, Celny Strzał, Oko Łowcy, Strzelec Wyborowy\n- **Wyposażenie:** łuk z 10 strzałami\n\n**3. Tropicielka** – Srebro 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Jeździectwo (Konie), Nawigacja, Pływanie, Tropienie\n- **Talenty:** Nieustraszony (Zwierzęta), Prosto Między Oczy, Strzał w Dziesiątkę, Wyczulony Zmysł (Dowolny)\n- **Wyposażenie:** namiot, plecak, zwijane posłanie\n\n**4. Nadworna Łowczyni** – Srebro 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Opieka nad Zwierzętami, Tresura (Dowolna)\n- **Talenty:** Krzepki, Nieustraszony (Potwory), Snajper, Strzał Przebijający\n- **Wyposażenie:** koń wierzchowy z rzędem, psiarnia z psami łowieckimi\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 80, "from": "ŁOWCZYNI człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-mistyczka",
+    "title": "Mistyczka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dzicz", "czarowanie"],
+    "groups": ["pospolstwo", "ludzie", "lesne-elfy"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, elf leśny", "Ścieżka": "Wróżbiarka (Brąz 1) → Mistyczka (Brąz 2) → Widząca (Brąz 3) → Prorokini (Brąz 4)", "Zarabianie": "Intuicja" },
+    "summary": "*Masz talent do zgłębiania tajemnic przyszłości lub do przekonywania innych,*\n\n**1. Wróżbiarka** – Brąz 1\n- **Cechy:** Inicjatywa, Zręczność, Ogłada\n- **Umiejętności:** Charyzma, *Intuicja*, Percepcja, Plotkowanie, Targowanie, Unik, Występy (Wróżenie), Zwinne Palce\n- **Talenty:** Atrakcyjny, Charyzmatyczny, Percepcja Magiczna, Szczęście\n- **Wyposażenie:** talia kart albo zestaw kości, tania biżuteria\n\n**2. Mistyczka** – Brąz 2\n- **Cechy:** Siła Woli\n- **Umiejętności:** Opanowanie, Przekupstwo, Wiedza (Astrologia), Wycena, Występy (Proroctwa), Zastraszanie\n- **Talenty:** Dobrze Przygotowany, Rozpoznanie Artefaktu, Szósty Zmysł, Święte Wizje\n- **Wyposażenie:** wybór amuletów\n\n**3. Widząca** – Brąz 3\n- **Cechy:** Zwinność\n- **Umiejętności:** Język (Dowolny), Oswajanie, Sztuka (Pisarstwo), Występy (Gawędziarstwo)\n- **Talenty:** Czarownica!, Czytanie/Pisanie, Magia Prosta, Nos do Kłopotów\n- **Wyposażenie:** narzędzia pracy (Pisarza)\n\n**4. Prorokini** – Brąz 4\n- **Cechy:** Inteligencja\n- **Umiejętności:** Splatanie Magii (Azyr), Wiedza (Proroctwa)\n- **Talenty:** Groźny, Odporność Psychiczna, Magia Tajemna (Niebios), Wykrywanie Magii\n- **Wyposażenie:** narzędzia pracy (Astrologa)\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 81, "from": "MISTYCZKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zarzadca",
+    "title": "Zarządca",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dzicz"],
+    "groups": ["pospolstwo", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Poborca Podatków (Srebro 1) → Zarządca (Srebro 5) → Włodarz (Złoto 1) → Komornik (Złoto 3)", "Zarabianie": "Zastraszanie" },
+    "summary": "*Jesteś miejscowym urzędnikiem, któremu lokalni władcy powierzyli skuteczne*\n\n**1. Poborca Podatków** – Srebro 1\n- **Cechy:** Walka Wręcz, Inicjatywa, Siła Woli\n- **Umiejętności:** Broń Biała (Podstawowa), Odporność, Opanowanie, Percepcja, Plotkowanie, Targowanie, Unik, *Zastraszanie*\n- **Talenty:** Defraudant, Mocne plecy, Numizmatyka, Wytrwały\n- **Wyposażenie:** broń ręczna, mała zamykana szkatułka\n\n**2. Zarządca** – Srebro 5\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Intuicja, Przekupstwo, Przekonywanie, Wiedza (Lokalna), Wycena\n- **Talenty:** Ogłuszenie, Przemawianie, Przestępca, Wtargnięcie z Włamaniem\n- **Wyposażenie:** skórzana kurta, 3 Poborców Podatków\n\n**3. Włodarz** – Złoto 1\n- **Cechy:** Zwinność\n- **Umiejętności:** Jeździectwo (Konie), Nawigacja, Opieka nad Zwierzętami, Wiedza (Heraldyka)\n- **Talenty:** Czytanie/Pisanie, Groźny, Nos do Kłopotów, Szycha\n- **Wyposażenie:** koń z siodłem i uprzężą, napierśnik, Zarządca\n\n**4. Komornik** – Złoto 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Język (Klasyczny), Wiedza (Prawo)\n- **Talenty:** Błyskotliwość, Intrygant, Władcza Postura, Żelazna Wola\n- **Wyposażenie:** biblioteka (Prawo), pieczęć urzędowa, szata dobrej jakości\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 82, "from": "ZARZĄDCA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zielarka",
+    "title": "Zielarka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dzicz"],
+    "groups": ["pospolstwo", "ludzie", "lesne-elfy", "wysokie-elfy", "niziolki"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, elf leśny, elf wysoki, niziołek", "Ścieżka": "Zbieraczka Ziół (Brąz 2) → Zielarka (Brąz 4) → Mistrzyni Ziołolecznictwa (Srebro 1) → Arcyzielarka (Srebro 3)", "Zarabianie": "Rzemiosło (Zielarz)" },
+    "summary": "*Zdolni botanicy, którzy wykorzystują dary Rhyi, aby przygotowywać leki na*\n\n**1. Zbieraczka Ziół** – Brąz 2\n- **Cechy:** Wytrzymałość, Inicjatywa, Zwinność\n- **Umiejętności:** Odporność, Oswajanie, Percepcja, Pływanie, *Rzemiosło (Zielarz)*, Sztuka Przetrwania, Wiedza (Zioła), Wspinaczka\n- **Talenty:** Doświadczony Wędrowiec (Dowolny Teren), Włóczykij, Wyczucie Kierunku, Wyczulony Zmysł (Smak)\n- **Wyposażenie:** buty, płaszcz, torba na ramię zawierająca wybór ziół\n\n**2. Zielarka** – Brąz 4\n- **Cechy:** Zręczność\n- **Umiejętności:** Leczenie, Mocna Głowa, Opanowanie, Plotkowanie, Targowanie, Wiedza (Lokalna)\n- **Talenty:** Czujny, Tragarz, Zręczne Palce, Żyłka Handlowa\n- **Wyposażenie:** broń ręczna (Sierp), kataplazm leczniczy, narzędzia pracy (Zielarza)\n\n**3. Mistrzyni Ziołolecznictwa** – Srebro 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Intuicja, Rzemiosło (Trucizny), Wiedza (Medycyna)\n- **Talenty:** Błyskotliwość, Pierwsza Pomoc, Twardziel, Wytwórca (Zielarz)\n- **Wyposażenie:** mikstura lecznicza, warsztat (Zielarza), Zbieracz Ziół, 3 kataplazmy lecznicze\n\n**4. Arcyzielarka** – Srebro 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Powożenie, Nawigacja\n- **Talenty:** Mistrz Rzemiosła (Zielarstwo), Odporny na (Trucizny), Przyrządzanie Mikstur, Znawca (Zioła)\n- **Wyposażenie:** wóz z kucem\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 83, "from": "ZIELARKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zwiadowca",
+    "title": "Zwiadowca",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dzicz"],
+    "groups": ["pospolstwo", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Przewodnik (Brąz 3) → Zwiadowca (Brąz 5) → Przepatrywacz (Srebro 1) → Odkrywca (Srebro 5)", "Zarabianie": "Percepcja" },
+    "summary": "*Jesteś osobą dzielną i zaradną. Prowadzisz innych przez niebezpieczne ostępy*\n\n**1. Przewodnik** – Brąz 3\n- **Cechy:** Wytrzymałość, Inicjatywa, Zwinność\n- **Umiejętności:** Broń Biała (Podstawowa), Odporność, Oswajanie, *Percepcja*, Plotkowanie, Sztuka Przetrwania, Wiedza (Lokalna), Wspinaczka\n- **Talenty:** Czujny, Doświadczony Wędrowiec (Dowolny Teren), Włóczykij, Wyczucie Kierunku\n- **Wyposażenie:** broń ręczna, lina, mocne buty i płaszcz, skórzana kurta\n\n**2. Zwiadowca** – Brąz 5\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Atletyka, Broń Zasięgowa (Łuk), Jeździectwo (Konie), Nawigacja, Skradanie (Wieś), Tropienie\n- **Talenty:** Nos do Kłopotów, Obieżyświat, Widzenie w Ciemności, Zmysł Bitewny\n- **Wyposażenie:** łuk i 10 strzał, kaftan kolczy\n\n**3. Przepatrywacz** – Srebro 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Opieka nad Zwierzętami, Pływanie, Sekretne Znaki (Łowców), Targowanie\n- **Talenty:** Niezwykle Odporny, Silne Nogi, Szósty Zmysł, Wyczulony Zmysł (Wzrok)\n- **Wyposażenie:** koń wierzchowy z rzędem, juki z prowiantem na dwa tygodnie, mapa, namiot\n\n**4. Odkrywca** – Srebro 5\n- **Cechy:** Zręczność\n- **Umiejętności:** Język (Dowolny), Rzemiosło (Kartograf)\n- **Talenty:** Poliglota, Twardziel, Wytrwały, Znawca (Wiedza Lokalna)\n- **Wyposażenie:** wybór map, narzędzia pracy (Kartografa)\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 84, "from": "ZWIADOWCA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-biczownik",
+    "title": "Biczownik",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż"],
+    "groups": ["wedrowcy", "ludzie"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "człowiek", "Ścieżka": "Gorliwiec (Brąz 0) → Biczownik (Brąz 0) → Pokutnik (Brąz 0) → Piewca Zagłady (Brąz 0)", "Zarabianie": "Broń Biała (Korbacz)" },
+    "summary": "*Gdy wydawało się, że należy porzucić wszelką nadzieję, ocalenie przyniosły ci*\n\n**1. Gorliwiec** – Brąz 0\n- **Cechy:** Walka Wręcz, Siła, Wytrzymałość\n- **Umiejętności:** *Broń Biała (Korbacz)*, Intuicja, Leczenie, Odporność, Sztuka Przetrwania, Unik, Wiedza (Sigmar), Zastraszanie\n- **Talenty:** Berserkerska Szarża, Czytanie/Pisanie, Szał Bojowy, Wstrzemięźliwy\n- **Wyposażenie:** korbacz, postrzępione odzienie\n\n**2. Biczownik** – Brąz 0\n- **Cechy:** Siła Woli\n- **Umiejętności:** Atletyka, Broń Zasięgowa (Proca), Język (Klasyczny), Opanowanie, Sztuka (Ikony), Wiedza (Imperium)\n- **Talenty:** Biczownik, Nienawiść (Heretycy), Nieubłagany, Twardziel\n- **Wyposażenie:** symbol religijny, proca, tabliczka\n\n**3. Pokutnik** – Brąz 0\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Charyzma, Język (Dowolny), Percepcja, Wiedza (Teologia)\n- **Talenty:** Groźny, Obieżyświat, Pierwsza Pomoc, Wściekły Atak\n- **Wyposażenie:** relikwia\n\n**4. Piewca Zagłady** – Brąz 0\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Występy (Przemowy)\n- **Talenty:** Bitewna Furia, Nieustraszony (Heretycy), Porywająca Gorliwość, Straszny\n- **Wyposażenie:** księga (Religia), towarzysze (włącznie z Pokutnikami, Biczownikami i Gorliwcami)\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 85, "from": "BICZOWNIK człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-domokrazca",
+    "title": "Domokrążca",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż"],
+    "groups": ["wedrowcy", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Powsinoga (Brąz 1) → Domokrążca (Brąz 4) → Doświadczony Domokrążca (Srebro 1) → Wędrowny Handlarz (Srebro 3)", "Zarabianie": "Targowanie" },
+    "summary": "*Masz duże doświadczenie życiowe i pracujesz tylko dla siebie. Wędrujesz po*\n\n**1. Powsinoga** – Brąz 1\n- **Cechy:** Wytrzymałość, Zręczność, Siła Woli\n- **Umiejętności:** Charyzma, Intuicja, Odporność, Plotkowanie, Skradanie (Miasto albo Wieś), Sztuka Przetrwania, *Targowanie*, Występy (Gawędziarstwo)\n- **Talenty:** Chodu!, Rybak, Włóczykij, Złota Rączka\n- **Wyposażenie:** plecak, namiot, zwijane posłanie, towary warte 2k10 brązowych monet\n\n**2. Domokrążca** – Brąz 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Jeździectwo (Konie), Mocna Głowa, Opieka nad Zwierzętami, Oswajanie, Rzemiosło (Złota Rączka), Wycena\n- **Talenty:** Mocne Plecy, Obieżyświat, Wyczucie Kierunku, Żyłka Handlowa\n- **Wyposażenie:** muł z jukami, narzędzia pracy (Złotej Rączki), wybór rondli i patelni, towary warte 2k10 srebrnych monet\n\n**3. Doświadczony Domokrążca** – Srebro 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Język (Dowolny), Percepcja, Powożenie, Zastraszanie\n- **Talenty:** Dobrze Przygotowany, Niezwykle Odporny, Numizmatyka, Tragarz\n- **Wyposażenie:** wóz, towary warte co najmniej 2k10 złotych monet\n\n**4. Wędrowny Handlarz** – Srebro 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Wiedza (Geografia), Wiedza (Lokalna)\n- **Talenty:** Charyzmatyczny, Gładkie Słówka, Odporność Psychiczna, Wytrwały\n- **Wyposażenie:** wóz z koniem pociągowym, towary warte co najmniej 5k10 złotych i 50 srebrnych monet\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 86, "from": "DOMOKRĄŻCA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-kuglarka",
+    "title": "Kuglarka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż"],
+    "groups": ["wedrowcy", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Muzykantka (Brąz 3) → Kuglarka (Brąz 5) → Trubadurka (Srebro 3) → Przywódczyni Trupy (Złoto 1)", "Zarabianie": "Kuglarstwo (Dowolne)" },
+    "summary": "*Dajesz ludziom, niezależnie od ich urodzenia, wytchnienie od surowej rzeczywistości życia.*\n\n**1. Muzykantka** – Brąz 3\n- **Cechy:** Zwinność, Zręczność, Ogłada\n- **Umiejętności:** Atletyka, Charyzma, *Kuglarstwo (Dowolne)*, Muzyka (Dowolna), Plotkowanie, Targowanie, Występy (Dowolne), Zwinne Palce\n- **Talenty:** Atrakcyjny, Charyzmatyczny, Naśladowca, Mówca\n- **Wyposażenie:** instrument, miska\n\n**2. Kuglarka** – Brąz 5\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Zasięgowa (Miotana), Jeździectwo (Dowolne), Kuglarstwo (Dowolne), Muzyka (Dowolna), Występy (Dowolne)\n- **Talenty:** Człowiek Guma, Sprężynka, Strzał w Dziesiątkę, Woltyżerka\n- **Wyposażenie:** broń miotana (kilka sztuk), kostium, instrument, wybór scenariuszy (których jeszcze nie możesz przeczytać)\n\n**3. Trubadurka** – Srebro 3\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Język (Dowolny), Opieka nad Zwierzętami, Sztuka (Pisarstwo), Tresura (Dowolne)\n- **Talenty:** Czytanie/Pisanie, Gadanina, Mistrz Charakteryzacji, Słuch Absolutny\n- **Wyposażenie:** tresowane zwierzę, zestaw do pisania\n\n**4. Przywódczyni Trupy** – Złoto 1\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Dowodzenie, Powożenie\n- **Talenty:** Czujny, Etykieta (Dowolna Grupa), Obieżyświat, Żyłka Handlowa\n- **Wyposażenie:** garderoba z kostiumami i rekwizytami, trupa Kuglarzy, wóz (Scena) z końmi pociągowymi\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 87, "from": "KUGLARKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-lowca-czarownic",
+    "title": "Łowca Czarownic",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż"],
+    "groups": ["wedrowcy", "ludzie"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "człowiek", "Ścieżka": "Oprawca (Srebro 1) → Łowca Czarownic (Srebro 3) → Inkwizytor (Srebro 5) → Generał Łowców Czarownic (Złoto 1)", "Zarabianie": "Zastraszanie" },
+    "summary": "*Polujesz na nieuprawnione czarownice, które nękają Imperium. Stosujesz*\n\n**1. Oprawca** – Srebro 1\n- **Cechy:** Walka Wręcz, Wytrzymałość, Siła Woli\n- **Umiejętności:** Broń Biała (Bijatyka), Charyzma, Intuicja, Leczenie, Mocna Głowa, Percepcja, Wiedza (Tortury), *Zastraszanie*\n- **Talenty:** Czytanie/Pisanie, Groźny, Nieugięty, Zimna Krew\n- **Wyposażenie:** broń ręczna, narzędzia tortur\n\n**2. Łowca Czarownic** – Srebro 3\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Biała (Dowolna), Broń Zasięgowa (Dowolna), Jeździectwo (Konie), Opanowanie, Plotkowanie, Wiedza (Czarownice)\n- **Talenty:** Cień, Dwie Bronie, Obieżyświat, Strzelec Wyborowy\n- **Wyposażenie:** kapelusz (kornet), koń wierzchowy z rzędem, kusza pistoletowa albo pistolet, lina, posrebrzany miecz, skórzana kurta\n\n**3. Inkwizytor** – Srebro 5\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Odporność, Wiedza (Lokalna), Wiedza (Prawo)\n- **Talenty:** Odporność Psychiczna, Nieustępliwy, Nieustraszony (Czarownice), Nos do Kłopotów\n- **Wyposażenie:** podwładni Oprawcy, ubranie dobrej jakości\n\n**4. Generał Łowców Czarownic** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Wiedza (Chaos), Wiedza (Polityka)\n- **Talenty:** Czysta Dusza, Straszny, Wykrywanie Magii, Żelazna Wola\n- **Wyposażenie:** podwładni Łowcy Czarownic, strój dworski najlepszej jakości\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 88, "from": "ŁOWCA CZAROWNIC człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-lowczyni-nagrod",
+    "title": "Łowczyni Nagród",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż"],
+    "groups": ["wedrowcy", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Pogromczyni Złodziei (Srebro 1) → Łowczyni Nagród (Srebro 3) → Doświadczona Łowczyni Nagród (Srebro 5) → Legendarna Łowczyni Nagród (Złoto 1)", "Zarabianie": "Broń Biała (Podstawowa)" },
+    "summary": "*Jesteś osobą bezwzględną i zdeterminowaną. Ścigasz swój cel do samego końca:*\n\n**1. Pogromczyni Złodziei** – Srebro 1\n- **Cechy:** Walka Wręcz, Wytrzymałość, Zwinność\n- **Umiejętności:** *Broń Biała (Podstawowa)*, Charyzma, Intuicja, Percepcja, Plotkowanie, Przekupstwo, Sztuka Przetrwania, Targowanie\n- **Talenty:** Charyzmatyczny, Cień, Ogłuszenie, Wtargnięcie z Włamaniem\n- **Wyposażenie:** broń ręczna, lina, skórzany kaftan\n\n**2. Łowczyni Nagród** – Srebro 3\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Atletyka, Broń Zasięgowa (Kusza), Broń Zasięgowa (Oplątująca), Odporność, Tropienie, Zastraszanie\n- **Talenty:** Mocne Plecy, Nieustępliwy, Obieżyświat, Strzelec Wyborowy\n- **Wyposażenie:** glejty, kajdany, kusza i 10 bełtów, skórzany hełm, sieć\n\n**3. Doświadczona Łowczyni Nagród** – Srebro 5\n- **Cechy:** Siła\n- **Umiejętności:** Jeździectwo (Konie), Opieka nad Zwierzętami, Pływanie, Wspinaczka\n- **Talenty:** Celny Strzał, Cios Mierzony, Dwie Bronie, Szybkobiegacz\n- **Wyposażenie:** kaftan kolczy, koń wierzchowy z siodłem\n\n**4. Legendarna Łowczyni Nagród** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Powożenie, Wiedza (Prawo)\n- **Talenty:** Prosto Między Oczy, Nieustraszony (Cele Łowów), Twardziel, Strzał Przebijający\n- **Wyposażenie:** kaftan kolczy, powóz z koniem pociągowym, 4 pary kajdan\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 89, "from": "ŁOWCZYNI NAGRÓD człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-poslaniec",
+    "title": "Posłaniec",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż"],
+    "groups": ["wedrowcy", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Goniec (Brąz 3) → Posłaniec (Srebro 1) → Kurier (Srebro 3) → Kapitan Kurierów (Srebro 5)", "Zarabianie": "Odporność" },
+    "summary": "*Jesteś osobą szybką i zwinną. Nic cię nie zatrzyma, gdy starasz się dostarczyć*\n\n**1. Goniec** – Brąz 3\n- **Cechy:** Wytrzymałość, Inicjatywa, Zwinność\n- **Umiejętności:** Atletyka, Broń Biała (Bijatyka), Unik, Nawigacja, *Odporność*, Percepcja, Plotkowanie, Wspinaczka\n- **Talenty:** Bardzo Szybki, Chodu!, Szybkobiegacz, Zejście z Linii\n- **Wyposażenie:** tuba na zwoje\n\n**2. Posłaniec** – Srebro 1\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Biała (Podstawowa), Charyzma, Jeździectwo (Konie), Opanowanie, Opieka nad Zwierzętami, Wiedza (Lokalna)\n- **Talenty:** Obieżyświat, Przestępca, Wyczucie Kierunku, Z Bata\n- **Wyposażenie:** broń ręczna, koń wierzchowy z rzędem, skórzana kurta\n\n**3. Kurier** – Srebro 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Mocna Głowa, Oswajanie, Przekupstwo, Sztuka Przetrwania\n- **Talenty:** Nieustępliwy, Nos do Kłopotów, Woltyżerka, Wytrwały\n- **Wyposażenie:** juki, plecak, tarcza\n\n**4. Kapitan Kurierów** – Srebro 5\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Zastraszanie\n- **Talenty:** Nienawiść (Banici), Niezwykle Odporny, Szycha, Żyłka Handlowa\n- **Wyposażenie:** kaftan kolczy, Kurierzy, zestaw do pisania\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 90, "from": "POSŁANIEC człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-strazniczka-drog",
+    "title": "Strażniczka Dróg",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż"],
+    "groups": ["wedrowcy", "ludzie", "niziolki"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "człowiek, niziołek", "Ścieżka": "Mytniczka (Brąz 5) → Strażniczka Dróg (Srebro 2) → Sierżant Strażników Dróg (Srebro 4) → Kapitan Strażników Dróg (Złoto 1)", "Zarabianie": "Percepcja" },
+    "summary": "*Rozglądając się uważnie, z gotową bronią objeżdżasz gościńce Imperium,*\n\n**1. Mytniczka** – Brąz 5\n- **Cechy:** Umiejętności Strzeleckie, Wytrzymałość, Inicjatywa\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Zasięgowa (Kusza), Hazard, Mocna Głowa, *Percepcja*, Plotkowanie, Przekupstwo, Targowanie\n- **Talenty:** Defraudant, Numizmatyka, Strzelec Wyborowy, Zimna Krew\n- **Wyposażenie:** kusza z 10 bełtami, skórzana kurta\n\n**2. Strażniczka Dróg** – Srebro 2\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Intuicja, Jeździectwo (Konie), Odporność, Opieka nad Zwierzętami, Sztuka Przetrwania, Zastraszanie\n- **Talenty:** Obieżyświat, Przestępca, Urodzony w Siodle, Z Bata\n- **Wyposażenie:** broń ręczna, kaftan kolczy, koń wierzchowy z rzędem, lina\n\n**3. Sierżant Strażników Dróg** – Srebro 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Atletyka, Broń Zasięgowa (Prochowa), Charyzma, Dowodzenie\n- **Talenty:** Etykieta (Żołnierze), Nienawiść (Dowolne), Nieustraszony (Banici), Nos do Kłopotów\n- **Wyposażenie:** drużyna Strażników Dróg, pistolet z 10 nabojami, tarcza, symbol rangi\n\n**4. Kapitan Strażników Dróg** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Nawigacja, Wiedza (Imperium)\n- **Talenty:** Mówca, Szycha, Władcza Postura, Zmysł Bitewny\n- **Wyposażenie:** kapelusz i płaszcz dobrej jakości, lekki koń bojowy, pistolet z 10 nabojami, oddział Strażników Dróg\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 91, "from": "STRAŻNICZKA DRÓG człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-woznica",
+    "title": "Woźnica",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż"],
+    "groups": ["wedrowcy", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Foryś (Srebro 1) → Woźnica (Srebro 2) → Mistrz Woźniców (Srebro 3) → Mistrz Szlaków (Srebro 5)", "Zarabianie": "Powożenie" },
+    "summary": "*Jesteś osobą zdecydowaną i twardą. Dowozisz pasażerów bezpiecznie pomimo*\n\n**1. Foryś** – Srebro 1\n- **Cechy:** Umiejętności Strzeleckie, Wytrzymałość, Siła Woli\n- **Umiejętności:** Broń Zasięgowa (Oplątująca), Jeździectwo (Konie), Odporność, Opieka nad Zwierzętami, Oswajanie, Percepcja, *Powożenie*, Wspinaczka\n- **Talenty:** Obieżyświat, Posłuch u Zwierząt, Woltyżerka, Wytrwały\n- **Wyposażenie:** bicz, ciepły płaszcz i rękawice\n\n**2. Woźnica** – Srebro 2\n- **Cechy:** Zwinność\n- **Umiejętności:** Broń Zasięgowa (Prochowa), Intuicja, Mocna Głowa, Plotkowanie, Nawigacja, Wiedza (Lokalna)\n- **Talenty:** Artylerzysta, Odporność Psychiczna, Z Bata, Zimna Krew\n- **Wyposażenie:** garłacz z 10 nabojami, kapelusz, skórzana kurta, trąbka od powozu\n\n**3. Mistrz Woźniców** – Srebro 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Język (Dowolny), Tresura (Konie), Wiedza (Szlaki), Zastraszanie\n- **Talenty:** Celny Strzał, Nieustraszony (Banici), Nos do Kłopotów, Żyłka Handlowa\n- **Wyposażenie:** dobry płaszcz, kaftan kolczy, pistolet\n\n**4. Mistrz Szlaków** – Srebro 5\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Charyzma, Dowodzenie\n- **Talenty:** Nieustraszony (Zwierzoludzie), Strzelec Wyborowy, Szybkie Przeładowanie, Wyczucie Kierunku\n- **Wyposażenie:** flota koni i powozów, mapy\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 92, "from": "WOŹNICA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-doker",
+    "title": "Doker",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż wodna"],
+    "groups": ["wodniacy", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Pomocnik Dokera (Brąz 3) → Doker (Srebro 1) → Brygadzista (Srebro 3) → Mistrz Dokerów (Srebro 5)", "Zarabianie": "Odporność" },
+    "summary": "*Oficjalnie zajmujesz się tylko załadunkiem statków za pieniądze, ale wszyscy*\n\n**1. Pomocnik Dokera** – Brąz 3\n- **Cechy:** Walka Wręcz, Wytrzymałość, Inicjatywa\n- **Umiejętności:** Atletyka, Broń Biała (Podstawowa), Mocna Głowa, *Odporność*, Plotkowanie, Pływanie, Unik, Wspinaczka\n- **Talenty:** Bardzo Silny, Cios Poniżej Pasa, Mocne Plecy, Tragarz\n- **Wyposażenie:** broń ręczna (bosak), skórzane rękawice\n\n**2. Doker** – Srebro 1\n- **Cechy:** Siła\n- **Umiejętności:** Hazard, Percepcja, Przekupstwo, Skradanie (Miasto), Występy (Gawędziarstwo), Zastraszanie\n- **Talenty:** Etykieta (Członkowie Cechu), Przestępca, Silne Nogi, Wytrwały\n- **Wyposażenie:** fajka i tytoń, licencja cechu, skórzany kaftan, czapka Tragarza\n\n**3. Brygadzista** – Srebro 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Dowodzenie, Intuicja, Opanowanie, Wycena\n- **Talenty:** Defraudant, Etykieta (Przestępcy), Mówca, Żyłka Handlowa\n- **Wyposażenie:** gang Dokerów, gwizdek\n\n**4. Mistrz Dokerów** – Srebro 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Charyzma, Wiedza (Podatki)\n- **Talenty:** Czytanie/Pisanie, Groźny, Numizmatyka, Szycha\n- **Wyposażenie:** kantor z Pracownikami, zestaw do pisania\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 93, "from": "DOKER człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-flisak",
+    "title": "Flisak",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż wodna"],
+    "groups": ["wodniacy", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Rybak (Brąz 2) → Flisak (Brąz 3) → Znawca Rzeki (Brąz 5) → Starszy Rzeczny (Srebro 2)", "Zarabianie": "Odporność" },
+    "summary": "*Rzeki są drogami dla większości ruchu w Starym Świecie, a ty stoisz w samym*\n\n**1. Rybak** – Brąz 2\n- **Cechy:** Wytrzymałość, Zwinność, Zręczność\n- **Umiejętności:** Atletyka, Mocna Głowa, *Odporność*, Plotkowanie, Pływanie, Sztuka Przetrwania, Unik, Wioślarstwo\n- **Talenty:** Doświadczony Wędrowiec (Bagna), Rybak, Świetny Pływak, Towarzyski\n- **Wyposażenie:** skórzane nogawice, wiadro, wędka z przynętą\n\n**2. Flisak** – Brąz 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Zasięgowa (Miotana), Broń Zasięgowa (Oplątująca), Hazard, Wiedza (Lokalna), Wiedza (Szlaki Rzeczne), Zastawianie Pułapek\n- **Talenty:** Mocne Plecy, Włóczykij, Wodniak, Wytwórca (Szkutnik)\n- **Wyposażenie:** pułapka na węgorze, skórzany kaftan, sieć, włócznia\n\n**3. Znawca Rzeki** – Brąz 5\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Biała (Drzewcowa), Intuicja, Percepcja, Przekonywanie\n- **Talenty:** Bardzo Silny, Waleczne Serce, Wytrwały, Znawca (Szlaki Rzeczne)\n- **Wyposażenie:** lampa sztormowa z oliwą, łódź wiosłowa\n\n**4. Starszy Rzeczny** – Srebro 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Wiedza (Ludowa), Występy (Gawędziarstwo)\n- **Talenty:** Czujny, Odporność Psychiczna, Mistrz Rzemiosła (Szkutnictwo), Mówca\n- **Wyposażenie:** chata lub szkuta\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 94, "from": "FLISAK człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-pilotka-rzeczna",
+    "title": "Pilotka Rzeczna",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż wodna"],
+    "groups": ["wodniacy", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Przewodniczka Rzeczna (Brąz 4) → Pilotka Rzeczna (Srebro 1) → Starsza Pilotka (Srebro 3) → Legendarna Pilotka (Srebro 5)", "Zarabianie": "Wiedza (Lokalna)" },
+    "summary": "*Pilotujesz statki i łodzie po najbardziej zdradzieckich wodach Starego Świata.*\n\n**1. Przewodniczka Rzeczna** – Brąz 4\n- **Cechy:** Walka Wręcz, Wytrzymałość, Inicjatywa\n- **Umiejętności:** Intuicja, Mocna Głowa, Percepcja, Plotkowanie, Pływanie, *Wiedza (Lokalna)*, Wiedza (Szlaki Rzeczne), Wioślarstwo\n- **Talenty:** Rybak, Widzenie w Ciemności, Wodniak, Wyczucie Kierunku\n- **Wyposażenie:** broń ręczna (bosak), lampa sztormowa z oliwą\n\n**2. Pilotka Rzeczna** – Srebro 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Broń Biała (Podstawowa), Charyzma, Język (Dowolny), Nawigacja, Opanowanie, Występy (Gawędziarstwo)\n- **Talenty:** Etykieta (Cechy), Nos do Kłopotów, Pilot Rzeczny, Żyłka Handlowa\n- **Wyposażenie:** lina, łódź wiosłowa, skórzany kaftan\n\n**3. Starsza Pilotka** – Srebro 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Targowanie, Wiedza (Lokalna), Wiedza (Wraki), Zastraszanie\n- **Talenty:** Bardzo Silny, Pilot, Urodzony Żeglarz, Wyczulony Zmysł (Wzrok)\n- **Wyposażenie:** drąg, lampa sztormowa z oliwą\n\n**4. Legendarna Pilotka** – Srebro 5\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Żeglarstwo\n- **Talenty:** Czujny, Szósty Zmysł, Świetny Pływak, Wytrwały\n- **Wyposażenie:** Chłopiec Pokładowy, mała łódź rzeczna\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 95, "from": "PILOTKA RZECZNA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-pirat-rzeczny",
+    "title": "Pirat Rzeczny",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż wodna"],
+    "groups": ["wodniacy", "ludzie", "lesne-elfy", "krasnoludy"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, elf leśny, krasnolud", "Ścieżka": "Szabrownik (Brąz 2) → Pirat Rzeczny (Brąz 3) → Łupieżca (Brąz 5) → Kapitan Łupieżców (Srebro 2)", "Zarabianie": "Broń Biała (Podstawowa)" },
+    "summary": "*Wabisz statki ku wodnej zgubie i plądrujesz ich ładunek.*\n\n**1. Szabrownik** – Brąz 2\n- **Cechy:** Walka Wręcz, Siła, Inicjatywa\n- **Umiejętności:** *Broń Biała (Podstawowa)*, Mocna Głowa, Odporność, Pływanie, Sztuka Przetrwania, Unik, Wioślarstwo, Wspinaczka\n- **Talenty:** Mocne Plecy, Przestępca, Rybak, Wtargnięcie z Włamaniem\n- **Wyposażenie:** duży worek, łom, skórzane rękawice\n\n**2. Pirat Rzeczny** – Brąz 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Intuicja, Nawigacja, Opanowanie, Percepcja, Przekupstwo, Zastawianie Pułapek\n- **Talenty:** Chodu!, Świetny Pływak, Traper, Włóczykij\n- **Wyposażenie:** broń ręczna (bosak), skórzana kurta, lampa sztormowa z oliwą\n\n**3. Łupieżca** – Brąz 5\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Zasięgowa (Kusza), Plotkowanie, Skradanie (Wieś), Zastraszanie\n- **Talenty:** Cios Poniżej Pasa, Etykieta (Przestępcy), Groźny, Wodniak\n- **Wyposażenie:** kotwiczka z liną, kusza z 10 bełtami, łódź rzeczna\n\n**4. Kapitan Łupieżców** – Srebro 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Wiedza (Szlaki Wodne)\n- **Talenty:** Pilot, Skrócenie Dystansu, Urodzony Wojownik, Wściekły Atak\n- **Wyposażenie:** beczułka piwa, flota łodzi rzecznych z załogą Piratów, kajdany\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 96, "from": "PIRAT RZECZNY człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-przemytniczka",
+    "title": "Przemytniczka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż wodna"],
+    "groups": ["wodniacy", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Szmuglerka Rzeczna (Brąz 2) → Przemytniczka (Brąz 3) → Doświadczona Przemytniczka (Brąz 5) → Królowa Przemytników (Srebro 2)", "Zarabianie": "Skradanie (Wieś albo Miasto)" },
+    "summary": "*Przemycasz ładunek, unikając podatków i ryzykując inspekcje strażników*\n\n**1. Szmuglerka Rzeczna** – Brąz 2\n- **Cechy:** Zwinność, Zręczność, Siła Woli\n- **Umiejętności:** Atletyka, Mocna Głowa, Opanowanie, Pływanie, Przekupstwo, *Skradanie (Wieś albo Miasto)*, Wioślarstwo, Żeglarstwo\n- **Talenty:** Doświadczony Wędrowiec (Bagna), Mocne Plecy, Przestępca, Rybak\n- **Wyposażenie:** chusta albo maska, duży worek, lampa sztormowa z oliwą, pudełko na hubkę i krzesiwo\n\n**2. Przemytniczka** – Brąz 3\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Biała (Podstawowa), Percepcja, Plotkowanie, Sekretne Znaki (Przemytników), Targowanie, Wiedza (Lokalna)\n- **Talenty:** Bardzo Silny, Etykieta (Przestępcy), Wodniak, Żyłka Handlowa\n- **Wyposażenie:** broń ręczna, skórzana kurta, łódź wiosłowa, 2 beczki\n\n**3. Doświadczona Przemytniczka** – Brąz 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Intuicja, Wiedza (Szlaki Rzeczne), Wycena, Zastraszanie\n- **Talenty:** Łapówkarz, Nieustraszony (Strażnicy Rzeczni), Pilot, Świetny Pływak\n- **Wyposażenie:** Szmugler Rzeczny, szybka łódź rzeczna\n\n**4. Królowa Przemytników** – Srebro 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Język (Dowolny)\n- **Talenty:** Błyskotliwość, Doświadczony Wędrowiec (Wybrzeża), Szycha, Urodzony Żeglarz\n- **Wyposażenie:** mała flota łodzi rzecznych, zestaw do charakteryzacji\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 97, "from": "PRZEMYTNICZKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-przewoznik",
+    "title": "Przewoźnik",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż wodna"],
+    "groups": ["wodniacy", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Chłopiec Pokładowy (Srebro 1) → Przewoźnik (Srebro 2) → Sternik (Srebro 3) → Kapitan Barki (Srebro 5)", "Zarabianie": "Unik" },
+    "summary": "*Kursujesz po niebezpiecznych wodach Starego Świata, przewożąc ludzi, towary i najnowsze wieści.*\n\n**1. Chłopiec Pokładowy** – Srebro 1\n- **Cechy:** Siła, Wytrzymałość, Zwinność\n- **Umiejętności:** Broń Biała (Bijatyka), Mocna Głowa, Odporność, Plotkowanie, Pływanie, *Unik*, Wioślarstwo, Żeglarstwo\n- **Talenty:** Cios Poniżej Pasa, Mocne Plecy, Rybak, Świetny Pływak\n- **Wyposażenie:** broń ręczna (bosak), drąg, skórzana kurta\n\n**2. Przewoźnik** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Atletyka, Intuicja, Percepcja, Targowanie, Wiedza (Szlaki Rzeczne), Występy (Gawędziarstwo)\n- **Talenty:** Bardzo Silny, Etykieta (Cechy), Obieżyświat, Wodniak\n- **Wyposażenie:** lina, łódź wiosłowa\n\n**3. Sternik** – Srebro 3\n- **Cechy:** Zręczność\n- **Umiejętności:** Leczenie, Rzemiosło (Szkutnictwo), Wspinaczka, Występy (Śpiewanie)\n- **Talenty:** Defraudant, Nos do Kłopotów, Silny Cios, Żyłka Handlowa\n- **Wyposażenie:** plecak, narzędzia pracy (Szkutnika)\n\n**4. Kapitan Barki** – Srebro 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Dowodzenie, Nawigacja\n- **Talenty:** Groźny, Mówca, Pilot, Wyczucie Kierunku\n- **Wyposażenie:** kapelusz, łódź rzeczna z Załogą\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 98, "from": "PRZEWOŹNIK człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-straznik-rzeczny",
+    "title": "Strażnik Rzeczny",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż wodna"],
+    "groups": ["wodniacy", "ludzie", "niziolki"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, niziołek", "Ścieżka": "Rekrut Rzeczny (Srebro 1) → Strażnik Rzeczny (Srebro 2) → Żołnierz Okrętowy (Srebro 4) → Mistrz Żołnierzy Okrętowych (Złoto 1)", "Zarabianie": "Broń Biała (Podstawowa)" },
+    "summary": "*Jesteś osobą silną i pewną siebie. Patrolujesz drogi rzeczne, ścigając tych, którzy łamią prawo i sprawiają problemy.*\n\n**1. Rekrut Rzeczny** – Srebro 1\n- **Cechy:** Umiejętności Strzeleckie, Siła, Ogłada\n- **Umiejętności:** Atletyka, *Broń Biała (Podstawowa)*, Odporność, Percepcja, Pływanie, Unik, Wioślarstwo, Żeglarstwo\n- **Talenty:** Bardzo Silny, Mocne Plecy, Świetny Pływak, Wodniak\n- **Wyposażenie:** broń ręczna (miecz), mundur, skórzana kurta\n\n**2. Strażnik Rzeczny** – Srebro 2\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Zasięgowa (Prochowa), Charyzma, Przekupstwo, Plotkowanie, Wiedza (Szlaki Rzeczne), Zastraszanie\n- **Talenty:** Artylerzysta, Obieżyświat, Przestępca, Rybak\n- **Wyposażenie:** latarnia z oliwą, pistolet z 10 nabojami, tarcza\n\n**3. Żołnierz Okrętowy** – Srebro 4\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Intuicja, Opanowanie, Wspinaczka\n- **Talenty:** Nienawiść (Dowolna), Nieustraszony (Piraci Rzeczni), Pilot, Urodzony Żeglarz\n- **Wyposażenie:** hełm, kaftan kolczy, kotwiczka\n\n**4. Mistrz Żołnierzy Okrętowych** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Nawigacja, Wiedza (Prawo)\n- **Talenty:** Groźny, Szycha, Władcza Postura, Wyczucie Kierunku\n- **Wyposażenie:** łodzie patrolowe z załogą, symbol rangi\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 99, "from": "STRAŻNIK RZECZNY człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zeglarz",
+    "title": "Żeglarz",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "podróż wodna"],
+    "groups": ["wodniacy", "ludzie", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, elf wysoki, krasnolud, niziołek", "Ścieżka": "Szczur Lądowy (Srebro 1) → Żeglarz (Srebro 3) → Bosman (Srebro 5) → Kapitan Statku (Złoto 2)", "Zarabianie": "Żeglarstwo" },
+    "summary": "*Wzywa cię życie na falach oceanu, chociaż wielu reiklandzkich żeglarzy nigdy*\n\n**1. Szczur Lądowy** – Srebro 1\n- **Cechy:** Zwinność, Zręczność, Ogłada\n- **Umiejętności:** Broń Biała (Bijatyka), Hazard, Mocna Głowa, Plotkowanie, Pływanie, Wioślarstwo, Wspinaczka, *Żeglarstwo*\n- **Talenty:** Doświadczony Wędrowiec (Wybrzeża), Mocne Plecy, Rybak, Świetny Pływak\n- **Wyposażenie:** mop, szczotka, wiadro\n\n**2. Żeglarz** – Srebro 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Atletyka, Broń Biała (Podstawowa), Język (Dowolny), Odporność, Unik, Występy (Śpiewanie)\n- **Talenty:** Na Cztery Łapy, Obieżyświat, Silne Nogi, Urodzony Żeglarz\n- **Wyposażenie:** broń ręczna (bosak), skórzany kaftan\n\n**3. Bosman** – Srebro 5\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Opanowanie, Percepcja, Rzemiosło (Cieśla)\n- **Talenty:** Bardzo Silny, Silny Cios, Wilk Morski, Wytrwały\n- **Wyposażenie:** narzędzia pracy (Cieśli)\n\n**4. Kapitan Statku** – Złoto 2\n- **Cechy:** Inteligencja\n- **Umiejętności:** Charyzma, Nawigacja\n- **Talenty:** Błyskotliwość, Mówca, Pilot, Wyczucie Kierunku\n- **Wyposażenie:** luneta, mapy morskie, sekstant, statek żeglowny z Załogą\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 100, "from": "ŻEGLARZ człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-banita",
+    "title": "Banita",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "przestępstwo"],
+    "groups": ["lotry", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Zbój (Brąz 1) → Banita (Brąz 2) → Herszt Banitów (Brąz 4) → Król Banitów (Srebro 2)", "Zarabianie": "Zastraszanie" },
+    "summary": "*Żerujesz na podróżnych, wymuszając daninę od bezbronnych i nieostrożnych.*\n\n**1. Zbój** – Brąz 1\n- **Cechy:** Walka Wręcz, Siła, Wytrzymałość\n- **Umiejętności:** Atletyka, Broń Biała (Podstawowa), Hazard, Mocna Głowa, Opanowanie, Odporność, Sztuka Przetrwania, *Zastraszanie*\n- **Talenty:** Zmysł Bitewny, Przestępca, Włóczykij, Chodu!\n- **Wyposażenie:** broń ręczna, pudełko na hubkę i krzesiwo, skórzany kaftan, zwijane posłanie\n\n**2. Banita** – Brąz 2\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Zasięgowa (Łuk), Leczenie, Percepcja, Skradanie (Wieś), Unik, Wiedza (Lokalna)\n- **Talenty:** Cios Poniżej Pasa, Ogłuszenie, Strzelec Wyborowy, Traper\n- **Wyposażenie:** łuk i 10 strzał, namiot, tarcza\n\n**3. Herszt Banitów** – Brąz 4\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Intuicja, Jeździectwo (Konie), Plotkowanie\n- **Talenty:** Groźny, Niezwykle Odporny, Szybkie Przeładowanie, Urodzony w Siodle\n- **Wyposażenie:** Banda Banitów, Hełm, Kaftan Kolczy z Rękawami, Koń Wierzchowy z Rzędem\n\n**4. Król Banitów** – Srebro 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Wiedza (Imperium)\n- **Talenty:** Prosto Między Oczy, Nieustraszony (Strażnicy Dróg), Żelazna Wola, Krzepki\n- **Wyposażenie:** hołd od miejscowych Hersztów Banitów, kryjówka\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 101, "from": "BANITA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-czarownica",
+    "title": "Czarownica",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "przestępstwo", "czarowanie"],
+    "groups": ["lotry", "ludzie"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek", "Ścieżka": "Szeptucha (Brąz 1) → Czarownica (Brąz 2) → Wiedźma (Brąz 3) → Arcyczarownica (Brąz 5)", "Zarabianie": "Język (Magiczny)" },
+    "summary": "*Jesteś osobą nieustępliwą i ambitną. Próbujesz opanować magię, choć nie posiadasz oficjalnej licencji na jej używanie.*\n\n**1. Szeptucha** – Brąz 1\n- **Cechy:** Walka Wręcz, Wytrzymałość, Siła Woli\n- **Umiejętności:** *Język (Magiczny)*, Odporność, Opanowanie, Plotkowanie, Skradanie (Wieś), Splatanie Magii, Zastraszanie, Zwinne Palce\n- **Talenty:** Groźny, Magia Prosta, Precyzyjne Inkantowanie, Przestępca\n- **Wyposażenie:** kreda, lalka, szpilki, świece\n\n**2. Czarownica** – Brąz 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Biała (Drzewcowa), Intuicja, Oswajanie, Percepcja, Rzemiosło (Zielarz), Unik\n- **Talenty:** Atrakcyjny, Czarownica!, Magia Tajemna (Czarownic), Percepcja Magiczna\n- **Wyposażenie:** kostur, narzędzia pracy (Zielarza), worek, wybór ziół\n\n**3. Wiedźma** – Brąz 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Przekupstwo, Targowanie, Wiedza (Mroczna Magia)\n- **Talenty:** Posłuch u Zwierząt, Ruchliwe Dłonie, Straszny, Wykrywanie Magii\n- **Wyposażenie:** amulety na szczęście, plecak, płaszcz z kilkoma kieszeniami\n\n**4. Arcyczarownica** – Brąz 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Wiedza (Demonologia), Wiedza (Magia)\n- **Talenty:** Niezwykle Odporny, Odporność Psychiczna, Szczęście, Zmysł Magii\n- **Wyposażenie:** czaszka, szata\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 102, "from": "CZAROWNICA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-hiena-cmentarna",
+    "title": "Hiena Cmentarna",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "przestępstwo"],
+    "groups": ["lotry", "ludzie", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, niziołek", "Ścieżka": "Porywaczka Zwłok (Brąz 2) → Hiena Cmentarna (Brąz 3) → Rabuś Grobowców (Srebro 1) → Łowczyni Skarbów (Srebro 5)", "Zarabianie": "Skradanie (Dowolne)" },
+    "summary": "*Nie lękając się zagrożenia ze strony nekromancji, okradasz umarłych, by napchać własne kieszenie.*\n\n**1. Porywaczka Zwłok** – Brąz 2\n- **Cechy:** Siła, Inicjatywa, Siła Woli\n- **Umiejętności:** Intuicja, Odporność, Opanowanie, Percepcja, Plotkowanie, *Skradanie (Dowolne)*, Unik, Wspinaczka\n- **Talenty:** Chodu!, Przestępca, Mocne Plecy, Ulicznik\n- **Wyposażenie:** łom, plandeka, płaszcz z kapturem, taczka\n\n**2. Hiena Cmentarna** – Brąz 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Biała (Podstawowa), Powożenie, Przekupstwo, Targowanie, Wiedza (Medycyna), Wycena\n- **Talenty:** Bardzo Silny, Odporny na (Choroby), Widzenie w Ciemności, Wtargnięcie z Włamaniem\n- **Wyposażenie:** broń ręczna, lampa sztormowa z oliwą, plecak, szpadel\n\n**3. Rabuś Grobowców** – Srebro 1\n- **Cechy:** Zręczność\n- **Umiejętności:** Badania Naukowe, Otwieranie Zamków, Wiedza (Historia), Zastawianie Pułapek\n- **Talenty:** Czytanie/Pisanie, Silny Cios, Szczur Kanałowy, Wytrwały\n- **Wyposażenie:** broń ręczna (kilof), lina, narzędzia pracy (Złodziei), skórzana kurta, wóz z koniem\n\n**4. Łowczyni Skarbów** – Srebro 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Nawigacja, Rzemiosło (Inżynier)\n- **Talenty:** Nieustraszony (Nieumarli), Odporność Psychiczna, Szósty Zmysł, Traper\n- **Wyposażenie:** mapy, namiot, narzędzia pracy (Inżyniera), zestaw do pisania, zwijane posłanie\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 103, "from": "HIENA CMENTARNA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-paser",
+    "title": "Paser",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "przestępstwo"],
+    "groups": ["lotry", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Pośrednik (Srebro 1) → Paser (Srebro 2) → Mistrz Paserów (Srebro 3) → Broker Informacji (Srebro 4)", "Zarabianie": "Wycena" },
+    "summary": "*Jako przebiegły rzeczoznawca cennych przedmiotów kupujesz wszelkiego rodzaju rzeczy legalne i nielegalne, po czym odsprzedajesz je z zyskiem.*\n\n**1. Pośrednik** – Srebro 1\n- **Cechy:** Inicjatywa, Zwinność, Ogłada\n- **Umiejętności:** Broń Biała (Podstawowa), Charyzma, Hazard, Mocna Głowa, Plotkowanie, Targowanie, Unik, *Wycena*\n- **Talenty:** Szuler, Towarzyski, Ulicznik, Żyłka Handlowa\n- **Wyposażenie:** broń ręczna, skradzione dobra warte 3k10 szylingów\n\n**2. Paser** – Srebro 2\n- **Cechy:** Zręczność\n- **Umiejętności:** Intuicja, Opanowanie, Percepcja, Rzemiosło (Grawer), Sekretne Znaki (Złodziei), Zastraszanie\n- **Talenty:** Błyskotliwość, Etykieta (Przestępcy), Numizmatyka, Przestępca\n- **Wyposażenie:** monokl, narzędzia pracy (Grawera), zestaw do pisania\n\n**3. Mistrz Paserów** – Srebro 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Przekupstwo, Wiedza (Lokalna), Wiedza (Sztuka), Występy (Gawędziarstwo)\n- **Talenty:** Charyzmatyczny, Geniusz Arytmetyczny, Ogłuszenie, Szycha\n- **Wyposażenie:** lombard\n\n**4. Broker Informacji** – Srebro 4\n- **Cechy:** Siła Woli\n- **Umiejętności:** Badania Naukowe, Wiedza (Heraldyka)\n- **Talenty:** Cios Poniżej Pasa, Groźny, Łapówkarz, Żelazna Wola\n- **Wyposażenie:** magazyn, sieć Informatorów, wynajęty Mięśniak\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 104, "from": "PASER człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-rajfur",
+    "title": "Rajfur",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "przestępstwo"],
+    "groups": ["lotry", "ludzie", "wysokie-elfy", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, elf wysoki, niziołek", "Ścieżka": "Naganiacz (Brąz 1) → Rajfur (Brąz 3) → Stręczyciel (Srebro 1) → Herszt Rajfurów (Srebro 3)", "Zarabianie": "Charyzma" },
+    "summary": "*Jesteś obrotnym człowiekiem ulicy. Zarabiasz na oferowaniu niedozwolonych*\n\n**1. Naganiacz** – Brąz 1\n- **Cechy:** Zwinność, Zręczność, Ogłada\n- **Umiejętności:** *Charyzma*, Hazard, Mocna Głowa, Przekupstwo, Plotkowanie, Targowanie, Występy (Dowolne), Zastraszanie\n- **Talenty:** Atrakcyjny, Gadanina, Towarzyski, Ulicznik\n- **Wyposażenie:** flaszka mocnego alkoholu\n\n**2. Rajfur** – Brąz 3\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Biała (Podstawowa), Intuicja, Odporność, Percepcja, Unik, Wiedza (Lokalna)\n- **Talenty:** Hulaka, Oburęczność, Odporny na (Choroby), Przestępca\n- **Wyposażenie:** dawka Dziwnokorzenia, dobre ubranie\n\n**3. Stręczyciel** – Srebro 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Język (Dowolny), Opanowanie, Wiedza (Prawo), Wycena\n- **Talenty:** Charyzmatyczny, Defraudant, Etykieta (Dowolna Grupa), Żyłka Handlowa\n- **Wyposażenie:** sieć Naganiaczy\n\n**4. Herszt Rajfurów** – Srebro 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Dowodzenie, Wiedza (Heraldyka)\n- **Talenty:** Błyskotliwość, Łapówkarz, Numizmatyka, Szycha\n- **Wyposażenie:** kamienica z dyskretnym wejściem od tyłu, sieć Rajfurów\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 105, "from": "RAJFUR człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-rekietierka",
+    "title": "Rekietierka",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "przestępstwo"],
+    "groups": ["lotry", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Zakapiorka (Brąz 3) → Rekietierka (Brąz 5) → Głowa Gangu (Srebro 3) → Królowa Podziemia (Srebro 5)", "Zarabianie": "Zastraszanie" },
+    "summary": "*Jesteś częścią zorganizowanego gangu przestępczego. Odbierasz długi i wymuszasz pieniądze od słabych.*\n\n**1. Zakapiorka** – Brąz 3\n- **Cechy:** Walka Wręcz, Siła, Wytrzymałość\n- **Umiejętności:** Broń Biała (Bijatyka), Mocna Głowa, Odporność, Skradanie (Miasto), Opanowanie, Unik, Wiedza (Lokalna), *Zastraszanie*\n- **Talenty:** Etykieta (Przestępcy), Groźny, Przestępca, Silny Cios\n- **Wyposażenie:** kastet, skórzana kurta\n\n**2. Rekietierka** – Brąz 5\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Biała (Podstawowa), Charyzma, Język (Estalijski albo Tileański), Plotkowanie, Przekupstwo, Wycena\n- **Talenty:** Cios Poniżej Pasa, Defraudant, Ogłuszenie, Urodzony Wojownik\n- **Wyposażenie:** broń ręczna, kaftan kolczy, kapelusz\n\n**3. Głowa Gangu** – Srebro 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Intuicja, Dowodzenie, Percepcja, Broń Zasięgowa (Kusza)\n- **Talenty:** Krzepki, Nieustraszony (Straże), Odporny na (Trucizny), Żelazna Wola\n- **Wyposażenie:** gang Zakapiorów i Rekieterów, kryjówka, kusza pistoletowa z 10 bełtami\n\n**4. Królowa Podziemia** – Srebro 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Wiedza (Polityka), Wiedza (Prawo)\n- **Talenty:** Majętny, Straszny, Szycha, Władcza Postura\n- **Wyposażenie:** dobre ubranie z kapeluszem, kilka podporządkowanych Głów Gangów, sieć Informatorów\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 106, "from": "REKIETIERKA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-szarlatan",
+    "title": "Szarlatan",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "przestępstwo"],
+    "groups": ["lotry", "ludzie", "wysokie-elfy", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, elf wysoki, niziołek", "Ścieżka": "Kanciarz (Brąz 3) → Szarlatan (Brąz 5) → Oszust (Srebro 2) → Łajdak (Srebro 4)", "Zarabianie": "Charyzma" },
+    "summary": "*Jesteś osobą bez skrupułów, ale przy tym czarującą. Pozbawiasz głupców ich*\n\n**1. Kanciarz** – Brąz 3\n- **Cechy:** Inicjatywa, Zręczność, Ogłada\n- **Umiejętności:** *Charyzma*, Hazard, Mocna Głowa, Plotkowanie, Przekupstwo, Targowanie, Występy (Gawędziarstwo), Zwinne Palce\n- **Talenty:** Etykieta (Dowolna Grupa), Szczęście, Szuler, Szuler Kościany\n- **Wyposażenie:** plecak, talia kart, zestaw kości, 2 komplety ubrań\n\n**2. Szarlatan** – Brąz 5\n- **Cechy:** Siła Woli\n- **Umiejętności:** Intuicja, Opanowanie, Percepcja, Unik, Wycena, Występy (Aktorstwo)\n- **Talenty:** Gadanina, Przestępca, Ruchliwe Dłonie, Sekretna Tożsamość\n- **Wyposażenie:** 1 sfałszowany dokument, 2 komplety ubrań dobrej jakości, wybór kolorowych proszków i płynów, wybór błyskotek i amuletów\n\n**3. Oszust** – Srebro 2\n- **Cechy:** Zwinność\n- **Umiejętności:** Język (Grypsera), Wiedza (Heraldyka), Otwieranie Zamków, Sekretne Znaki (Złodziei)\n- **Talenty:** Atrakcyjny, Czytanie/Pisanie, Gładkie Słówka, Żyłka Handlowa\n- **Wyposażenie:** zestaw do charakteryzacji, wytrychy, liczne sfałszowane dokumenty\n\n**4. Łajdak** – Srebro 4\n- **Cechy:** Inteligencja\n- **Umiejętności:** Badania Naukowe, Wiedza (Genealogia)\n- **Talenty:** Charyzmatyczny, Mistrz Charakteryzacji, Nos do Kłopotów, Towarzyski\n- **Wyposażenie:** podrobiona pieczęć, zestaw do pisania\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 107, "from": "SZARLATAN człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zlodziej",
+    "title": "Złodziej",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "przestępstwo"],
+    "groups": ["lotry", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, krasnolud, niziołek", "Ścieżka": "Bandzior (Brąz 1) → Złodziej (Brąz 3) → Mistrz Złodziejski (Brąz 5) → Włamywacz (Srebro 3)", "Zarabianie": "Skradanie (Miasto)" },
+    "summary": "*Jesteś profesjonalistą w okradaniu innych, by napchać własne kieszenie.*\n\n**1. Bandzior** – Brąz 1\n- **Cechy:** Inicjatywa, Zwinność, Siła Woli\n- **Umiejętności:** Atletyka, Intuicja, Odporność, Opanowanie, Percepcja, *Skradanie (Miasto)*, Unik, Wspinaczka\n- **Talenty:** Chodu!, Ogłuszenie, Przestępca, Ulicznik\n- **Wyposażenie:** łom, skórzany kaftan, worek\n\n**2. Złodziej** – Brąz 3\n- **Cechy:** Zręczność\n- **Umiejętności:** Otwieranie Zamków, Plotkowanie, Sekretne Znaki (Złodziei), Wiedza (Lokalna), Wycena, Zwinne Palce\n- **Talenty:** Cień, Etykieta (Przestępcy), Ruchliwe Dłonie, Szybki Refleks, Wtargnięcie z Włamaniem\n- **Wyposażenie:** lina, narzędzia pracy (Złodziei)\n\n**3. Mistrz Złodziejski** – Brąz 5\n- **Cechy:** Siła\n- **Umiejętności:** Broń Zasięgowa (Kusza), Hazard, Przekupstwo, Zastraszanie\n- **Talenty:** Traper, Widzenie w Ciemności, Zejście z Linii, Zręczne Palce\n- **Wyposażenie:** kusza pistoletowa z 10 bełtami\n\n**4. Włamywacz** – Srebro 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Zastawianie Pułapek\n- **Talenty:** Na Cztery Łapy, Majętny, Silne Nogi, Wyborny Wspinacz\n- **Wyposażenie:** ciemne ubranie, chusta albo maska, kotwiczka\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 108, "from": "ZŁODZIEJ człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-gladiator",
+    "title": "Gladiator",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "walka"],
+    "groups": ["wojownicy", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Pięściarz (Brąz 4) → Gladiator (Srebro 2) → Mistrz Areny (Srebro 5) → Legenda Areny (Złoto 2)", "Zarabianie": "Broń Biała (Bijatyka)" },
+    "summary": "*Walczysz dla pieniędzy, chwały i uciechy publiczności.*\n\n**1. Pięściarz** – Brąz 4\n- **Cechy:** Walka Wręcz, Siła, Wytrzymałość\n- **Umiejętności:** Atletyka, *Broń Biała (Bijatyka)*, Broń Biała (Dowolna), Hazard, Odporność, Opanowanie, Unik, Zastraszanie\n- **Talenty:** Cios Poniżej Pasa, Odwrócenie Szans, Skrócenie Dystansu, Żelazna Szczęka\n- **Wyposażenie:** bandaże, kastet, skórzana kurta\n\n**2. Gladiator** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Targowanie, Intuicja, Broń Biała (Podstawowa), Broń Biała (Korbacz albo Dwuręczna), Percepcja, Broń Zasięgowa (Oplątująca)\n- **Talenty:** Bitewny Refleks, Dwie Bronie, Oburęczność, Tarczownik\n- **Wyposażenie:** broń ręczna, bicz albo sieć, korbacz albo broń dwuręczna, puklerz albo tarcza\n\n**3. Mistrz Areny** – Srebro 5\n- **Cechy:** Zwinność\n- **Umiejętności:** Kuglarstwo (Walka Pokazowa), Mocna Głowa, Plotkowanie, Wiedza (Anatomia)\n- **Talenty:** Groźny, Krzepki, Mistrz Walki, Rozbrojenie\n- **Wyposażenie:** hełm, napierśnik\n\n**4. Legenda Areny** – Złoto 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Zasięgowa (Dowolna), Charyzma\n- **Talenty:** Atak Wyprzedzający, Nieubłagany, Straszny, Wściekły Atak\n- **Wyposażenie:** hełm dobrej jakości\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 109, "from": "GLADIATOR człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-kaplan-bitewny",
+    "title": "Kapłan Bitewny",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "walka", "modlitwa"],
+    "groups": ["wojownicy", "ludzie"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek", "Ścieżka": "Nowicjusz Kapłanów Bitewnych (Brąz 2) → Kapłan Bitewny (Srebro 2) → Kapłan-sierżant (Srebro 3) → Kapłan-kapitan (Srebro 4)", "Zarabianie": "Dowodzenie" },
+    "summary": "*Wprowadzasz blask boskości na pola bitew, powalając wrogów Imperium*\n\n**1. Nowicjusz Kapłanów Bitewnych** – Brąz 2\n- **Cechy:** Walka Wręcz, Wytrzymałość, Siła Woli\n- **Umiejętności:** Broń Biała (Dowolna), *Dowodzenie*, Leczenie, Modlitwa, Odporność, Opanowanie, Wiedza (Teologia), Unik\n- **Talenty:** Błogosławieństwo (Dowolne Bóstwo), Czytanie/Pisanie, Etykieta (Kultyści), Odporność Psychiczna\n- **Wyposażenie:** broń biała (Dowolna), księga (Religia), skórzany kaftan, symbol religijny, szata\n\n**2. Kapłan Bitewny** – Srebro 2\n- **Cechy:** Siła\n- **Umiejętności:** Broń Biała (Dowolna), Broń Zasięgowa (Dowolna), Charyzma, Język (Bitewny), Występy (Przemawianie), Zastraszanie\n- **Talenty:** Dwie Bronie, Inspirujący, Inwokacja (Dowolne Bóstwo), Obieżyświat\n- **Wyposażenie:** broń (Dowolna), napierśnik\n\n**3. Kapłan-sierżant** – Srebro 3\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Intuicja, Jeździectwo (Konie), Percepcja, Opieka nad zwierzętami\n- **Talenty:** Czysta Dusza, Święte Wizje, Waleczne Serce, Zmysł Bitewny\n- **Wyposażenie:** lekki koń bojowy z siodłem i uprzężą\n\n**4. Kapłan-kapitan** – Srebro 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Mocna Głowa, Wiedza (Sztuka Wojenna)\n- **Talenty:** Nieustraszony (Dowolny), Święta Nienawiść, Wódz, Wściekły Atak\n- **Wyposażenie:** relikwia\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 110, "from": "KAPŁAN BITEWNY człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-kawalerzysta",
+    "title": "Kawalerzysta",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "walka"],
+    "groups": ["wojownicy", "ludzie", "lesne-elfy", "wysokie-elfy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek, elf leśny, elf wysoki", "Ścieżka": "Jeździec (Srebro 2) → Kawalerzysta (Srebro 4) → Sierżant Kawalerii (Złoto 1) → Oficer Kawalerii (Złoto 2)", "Zarabianie": "Jeździectwo (Konie)" },
+    "summary": "*Jako dziarski i nieustraszony jeździec wyróżniasz się na polu bitwy szybkością*\n\n**1. Jeździec** – Srebro 2\n- **Cechy:** Walka Wręcz, Siła, Zwinność\n- **Umiejętności:** Broń Biała (Podstawowa), *Jeździectwo (Konie)*, Język (Bitewny), Odporność, Opieka nad Zwierzętami, Oswajanie, Percepcja, Sztuka Przetrwania\n- **Talenty:** Szybki Refleks, Urodzony w Siodle, Z Bata, Zmysł Bitewny\n- **Wyposażenie:** koń wierzchowy z rzędem, skórzana kurta\n\n**2. Kawalerzysta** – Srebro 4\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Biała (Kawaleryjska), Broń Zasięgowa (Prochowa), Charyzma, Mocna Głowa, Opanowanie, Plotkowanie\n- **Talenty:** Artylerzysta, Etykieta (Żołnierze), Obieżyświat, Woltyżerka\n- **Wyposażenie:** hełm, lekki koń bojowy z siodłem i uprzężą, napierśnik, pistolet z 10 nabojami, tarcza\n\n**3. Sierżant Kawalerii** – Złoto 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Intuicja, Dowodzenie, Wiedza (Sztuka Wojenna), Zastraszanie\n- **Talenty:** Bitewny Refleks, Błyskawiczny Strzał, Nienawiść (Dowolna), Wódz\n- **Wyposażenie:** szarfa\n\n**4. Oficer Kawalerii** – Złoto 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Hazard, Wiedza (Heraldyka)\n- **Talenty:** Atak Wyprzedzający, Celny Strzał, Inspirujący, Krzepki\n- **Wyposażenie:** dobre ubranie, talia kart\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 111, "from": "KAWALERZYSTA człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-ochroniarz",
+    "title": "Ochroniarz",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "walka"],
+    "groups": ["wojownicy", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Stróż (Srebro 1) → Ochroniarz (Srebro 2) → Gwardzista (Srebro 3) → Oficer Gwardii (Srebro 5)", "Zarabianie": "Percepcja" },
+    "summary": "*Twoja praca jest prosta: masz zatrzymywać niepożądane osoby.*\n\n**1. Stróż** – Srebro 1\n- **Cechy:** Walka Wręcz, Wytrzymałość, Zwinność\n- **Umiejętności:** Broń Biała (Podstawowa), Hazard, Intuicja, Mocna Głowa, Odporność, *Percepcja*, Plotkowanie, Występy (Gawędziarstwo)\n- **Talenty:** Etykieta (Słudzy), Ogłuszenie, Szuler Kościany, Wytrwały\n- **Wyposażenie:** lampa sztormowa z oliwą, puklerz, skórzany kaftan\n\n**2. Ochroniarz** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Atletyka, Broń Biała (Drzewcowa), Broń Zasięgowa (Łuk), Opanowanie, Unik, Zastraszanie\n- **Talenty:** Nieustępliwy, Odwrócenie Szans, Silny Cios, Tarczownik\n- **Wyposażenie:** kaftan kolczy z rękawami, łuk i 10 strzał, tarcza, włócznia\n\n**3. Gwardzista** – Srebro 3\n- **Cechy:** Siła\n- **Umiejętności:** Broń Biała (Dwuręczna), Język (Bitewny), Leczenie, Wiedza (Etykieta)\n- **Talenty:** Nieustraszony (Intruzi), Niewzruszony, Sprężynka, Waleczne Serce\n- **Wyposażenie:** broń dwuręczna albo halabarda, hełm, mundur\n\n**4. Oficer Gwardii** – Srebro 5\n- **Cechy:** Inteligencja\n- **Umiejętności:** Dowodzenie, Wiedza (Sztuka Wojenna)\n- **Talenty:** Krzepki, Mistrz Walki, Wściekły Atak, Żelazna Wola\n- **Wyposażenie:** napierśnik\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 112, "from": "OCHRONIARZ człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-oprych",
+    "title": "Oprych",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "walka"],
+    "groups": ["wojownicy", "ludzie", "wysokie-elfy", "krasnoludy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek, elf wysoki, krasnolud", "Ścieżka": "Tani Drań (Brąz 2) → Oprych (Srebro 1) → Płatny Morderca (Srebro 4) → Skrytobójca (Złoto 1)", "Zarabianie": "Broń Biała (Dowolna)" },
+    "summary": "*Jesteś mięśniakiem do wynajęcia. Zastraszasz, walczysz, a może nawet zabijasz za pieniądze.*\n\n**1. Tani Drań** – Brąz 2\n- **Cechy:** Walka Wręcz, Wytrzymałość, Zwinność\n- **Umiejętności:** Atletyka, *Broń Biała (Dowolna)*, Odporność, Plotkowanie, Targowanie, Unik, Występy (Szydzenie), Zastraszanie\n- **Talenty:** Cios Poniżej Pasa, Groźny, Skrócenie Dystansu, Urodzony Wojownik\n- **Wyposażenie:** kastet, kaptur albo maska, skórzana kurta\n\n**2. Oprych** – Srebro 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Biała (Podstawowa), Charyzma, Intuicja, Jeździectwo (Konie), Percepcja, Przekupstwo\n- **Talenty:** Bitewny Refleks, Odwrócenie Szans, Ogłuszenie, Przestępca\n- **Wyposażenie:** broń ręczna, kaftan kolczy, koń wierzchowy z rzędem, tarcza\n\n**3. Płatny Morderca** – Srebro 4\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Zasięgowa (Miotana), Nawigacja, Opanowanie, Wspinaczka\n- **Talenty:** Cios Mierzony, Nieustępliwy, Rozbrojenie, Strzelec Wyborowy\n- **Wyposażenie:** garota, noże do rzucania, płaszcz, trucizna\n\n**4. Skrytobójca** – Złoto 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Zasięgowa (Kusza), Występy (Aktorstwo)\n- **Talenty:** Celny Strzał, Morderczy Atak, Oburęczność, Wściekły Atak\n- **Wyposażenie:** kusza z 10 bełtami, zestaw do charakteryzacji\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 113, "from": "OPRYCH człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-rycerz",
+    "title": "Rycerz",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "walka"],
+    "groups": ["wojownicy", "ludzie", "lesne-elfy", "wysokie-elfy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek, elf leśny, elf wysoki", "Ścieżka": "Giermek (Srebro 3) → Rycerz (Srebro 5) → Pierwszy Rycerz (Złoto 2) → Rycerz Wewnętrznego Kręgu (Złoto 4)", "Zarabianie": "Broń Biała (Kawaleryjska)" },
+    "summary": "*Szarża twojego potężnego rumaka bojowego budzi na polu bitwy lęk i pozwala ci odnosić wspaniałe zwycięstwa.*\n\n**1. Giermek** – Srebro 3\n- **Cechy:** Siła, Inicjatywa, Zwinność\n- **Umiejętności:** Atletyka, *Broń Biała (Kawaleryjska)*, Jeździectwo (Konie), Leczenie, Opieka nad Zwierzętami, Oswajanie, Rzemiosło (Podkuwanie Koni), Wiedza (Heraldyka)\n- **Talenty:** Etykieta (Dowolna Grupa), Tragarz, Urodzony Wojownik, Urodzony w Siodle\n- **Wyposażenie:** kaftan kolczy, koń wierzchowy z rzędem, narzędzia pracy (Podkuwanie Koni), skórzana kurta, tarcza\n\n**2. Rycerz** – Srebro 5\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Broń Biała (Dowolna), Język (Bitewny), Odporność, Opanowanie, Unik, Zastraszanie\n- **Talenty:** Groźny, Obieżyświat, Silny Cios, Tarczownik\n- **Wyposażenie:** broń biała (Dowolna), kopia, rumak z siodłem i uprzężą, zbroja płytowa z hełmem\n\n**3. Pierwszy Rycerz** – Złoto 2\n- **Cechy:** Siła Woli\n- **Umiejętności:** Charyzma, Mocna Głowa, Dowodzenie, Wiedza (Sztuka Wojenna)\n- **Talenty:** Niewzruszony, Nieustraszony (Dowolny), Waleczne Serce, Wódz\n- **Wyposażenie:** kropierz, mały oddział Rycerzy\n\n**4. Rycerz Wewnętrznego Kręgu** – Złoto 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Sekretne Znaki (Zakonu Rycerskiego), Wiedza (Dowolna)\n- **Talenty:** Inspirujący, Morderczy Atak, Rozbrojenie, Żelazna Wola\n- **Wyposażenie:** Giermek, pełny hełm z pióropuszem, duży oddział lub kilka małych oddziałów Rycerzy\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 114, "from": "RYCERZ człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zabojca",
+    "title": "Zabójca",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "walka"],
+    "groups": ["wojownicy", "krasnoludy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "krasnolud", "Ścieżka": "Zabójca Trolli (Brąz 2) → Zabójca Olbrzymów (Brąz 2) → Zabójca Smoków (Brąz 2) → Zabójca Demonów (Brąz 2)", "Zarabianie": "Broń Biała (Podstawowa)" },
+    "summary": "*Jesteś wcieloną wściekłością i wstydem. Szukasz godnej śmierci, by odzyskać*\n\n**1. Zabójca Trolli** – Brąz 2\n- **Cechy:** Walka Wręcz, Siła, Siła Woli\n- **Umiejętności:** *Broń Biała (Podstawowa)*, Hazard, Leczenie, Mocna Głowa, Odporność, Opanowanie, Unik, Wiedza (Trolle)\n- **Talenty:** Dwie Bronie, Nieustraszony (Wszystko), Szał Bojowy, Zabójca\n- **Wyposażenie:** flaszka mocnego alkoholu, topór, tatuaże, wstyd i hańba\n\n**2. Zabójca Olbrzymów** – Brąz 2\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Broń Biała (Dwuręczna), Język (Bitewny), Sztuka Przetrwania, Wiedza (Olbrzymy), Wycena, Zastraszanie\n- **Talenty:** Groźny, Nieubłagany, Odwrócenie Szans, Twardziel\n- **Wyposażenie:** biżuteria, głowa trolla, wielki topór\n\n**3. Zabójca Smoków** – Brąz 2\n- **Cechy:** Zwinność\n- **Umiejętności:** Broń Zasięgowa (Miotana), Percepcja, Wiedza (Smoki), Występy (Gawędziarstwo)\n- **Talenty:** Wściekły Atak, Nieustępliwy, Krzepki, Oburęczność\n- **Wyposażenie:** głowa olbrzyma, topory do rzucania\n\n**4. Zabójca Demonów** – Brąz 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Intuicja, Wiedza (Chaos)\n- **Talenty:** Bardzo Silny, Silny Cios, Straszny, Mistrz Walki\n- **Wyposażenie:** smoczy łeb\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 115, "from": "ZABÓJCA krasnolud" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  },
+  {
+    "id": "profesja-zolnierz",
+    "title": "Żołnierz",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "walka"],
+    "groups": ["wojownicy", "ludzie", "lesne-elfy", "wysokie-elfy", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek, elf leśny, elf wysoki, krasnolud, niziołek", "Ścieżka": "Rekrut (Srebro 1) → Żołnierz (Srebro 3) → Sierżant (Srebro 5) → Oficer (Złoto 1)", "Zarabianie": "Broń Biała (Podstawowa)" },
+    "summary": "*Dostajesz zapłatę za utrzymanie sprawności i dyscypliny, a gdy nadejdzie potrzeba, wyruszasz na wojnę.*\n\n**1. Rekrut** – Srebro 1\n- **Cechy:** Walka Wręcz, Wytrzymałość, Siła Woli\n- **Umiejętności:** Atletyka, *Broń Biała (Podstawowa)*, Język (Bitewny), Muzyka (Bęben albo Piszczałka), Odporność, Opanowanie, Unik, Wspinaczka\n- **Talenty:** Mocne Plecy, Strzelec Wyborowy, Szuler Kościany, Urodzony Wojownik\n- **Wyposażenie:** mundur, skórzany napierśnik, sztylet\n\n**2. Żołnierz** – Srebro 3\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Biała (Dowolna), Broń Zasięgowa (Dowolna), Hazard, Mocna Głowa, Plotkowanie, Sztuka Przetrwania\n- **Talenty:** Etykieta (Żołnierze), Musztra, Szybkie Przeładowanie, Tarczownik\n- **Wyposażenie:** broń (Dowolna), hełm, napierśnik\n\n**3. Sierżant** – Srebro 5\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Intuicja, Leczenie, Percepcja\n- **Talenty:** Niewzruszony, Walka w Ciasnocie, Wódz, Zmysł Bitewny\n- **Wyposażenie:** oddział Żołnierzy, symbol rangi\n\n**4. Oficer** – Złoto 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Nawigacja, Wiedza (Sztuka Wojenna)\n- **Talenty:** Inspirujący, Mówca, Obieżyświat, Waleczne Serce\n- **Wyposażenie:** awans, lekki koń bojowy z siodłem i uprzężą, mapa, mundur dobrej jakości, oddział Żołnierzy, rozkazy, symbol rangi\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.",
+    "refs": [
+      { "src": "core", "page": 116, "from": "ŻOŁNIERZ człowiek" }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana"]
+  }
+]
