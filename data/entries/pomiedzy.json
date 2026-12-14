@@ -1,0 +1,268 @@
+[
+  {
+    "id": "pomiedzy-przebieg",
+    "title": "Pomiędzy przygodami – przebieg",
+    "category": "pomiedzy",
+    "status": "opcjonalne",
+    "tags": ["pomiędzy przygodami", "zasada opcjonalna"],
+    "summary": "**Cały rozdział jest opcjonalny.**\n1. Rzuć **k100 na Tabelę Wydarzeń** (część dotyczy drużyny).\n2. Wydaj pieniądze z przygody normalnymi zasadami.\n3. Wybierz **Zajęcia**: maks. **1 na tydzień**, **łącznie maks. 3** niezależnie od długości przerwy.\n4. **Forsy jak lodu:** po Zajęciach **cała pozostała gotówka przepada** (przepita, przegrana, łapówki…) – chyba że Zajęcie **Oszczędzanie**. Wymyśl, na co poszła.",
+    "refs": [
+      { "src": "core", "page": 192, "from": "Chociaż przygoda może zająć", "to": "WYDARZENIA Przed wybraniem" },
+      { "src": "core", "page": 195, "from": "ZAJĘCIA W czasie", "to": "Obowiązki i odpowiedzialność" }
+    ],
+    "see": ["pomiedzy-wydarzenia", "zajecie-oszczedzanie"]
+  },
+  {
+    "id": "pomiedzy-wydarzenia",
+    "title": "Tabela Wydarzeń",
+    "category": "pomiedzy",
+    "kind": "tabela",
+    "tags": ["pomiędzy przygodami"],
+    "summary": "Przed wyborem Zajęć rzuć **k100**. Każdy wynik ma osobny wpis (forma: Wydarzenie).\n\n| k100 | Wydarzenie |\n|---|---|\n| 01–03 | Sprzymierzeniec przed sądem |\n| 04–06 | Tajemnicza aukcja |\n| 07–10 | Zdrada! |\n| 11–14 | Ucieczka konia |\n| 15–18 | Ej! Rozlałeś mi piwo! |\n| 19–21 | Wojna z przestępczością |\n| 22–25 | Wizyta poborcy podatków |\n| 26–29 | Fałszywa moneta |\n| 30–33 | Płynność finansowa |\n| 34–36 | Uśmiech losu |\n| 37–40 | Święto |\n| 41–44 | Paskudna pogoda |\n| 45–48 | Wspaniała pogoda |\n| 49–52 | Nieurodzaj w okolicy |\n| 53–56 | Złośliwa choroba |\n| 57–60 | Potworne komplikacje |\n| 61–63 | W objęciach Morra |\n| 64–65 | Księżyc w nowiu |\n| 66–67 | Stare długi |\n| 68–69 | Okazja na zarobek |\n| 70–71 | Cisza i spokój |\n| 72–73 | Domokrążca |\n| 74–76 | Chory pupil |\n| 77–79 | Grabież |\n| 80–82 | Zamieszki |\n| 83–85 | Lepkie palce |\n| 86–88 | Podejrzenie o herezję |\n| 89–91 | W cieniu podejrzeń |\n| 92–94 | Nic się nie dzieje |\n| 95–97 | Nieoczekiwana nagroda |\n| 98–00 | Egzotyczni najemnicy |",
+    "refs": [
+      { "src": "core", "page": 192, "from": "WYDARZENIA Przed wybraniem" }
+    ]
+  },
+  {
+    "id": "pomiedzy-obowiazki",
+    "title": "Obowiązki: utrata poziomu Profesji („Z wielką władzą…”)",
+    "category": "pomiedzy",
+    "tags": ["pomiędzy przygodami", "status", "profesje"],
+    "summary": "Postać na **3. lub 4. poziomie** Ścieżki Profesji, która **nie podjęła Zajęcia Dochód**, spada o 1 poziom (4→3, 3→2) – darmowa zmiana Profesji w dół. Spada Status i przyszły Dochód; Rozwinięcia zostają. Powrót: ponowna opłata PD za wyższy poziom.",
+    "refs": [
+      { "src": "core", "page": 195, "from": "Obowiązki i odpowiedzialność", "to": "Rozwój elfów" }
+    ],
+    "see": ["zajecie-dochod"]
+  },
+  {
+    "id": "pomiedzy-elfy",
+    "title": "Rozwój elfów i cena elfiej sławy",
+    "category": "pomiedzy",
+    "tags": ["pomiędzy przygodami", "elfy"],
+    "places": ["altdorf", "marienburg"],
+    "groups": ["wysokie-elfy", "lesne-elfy"],
+    "summary": "Elfy nie uważają się za obywateli Imperium. Przy przerwie **≥3 tygodnie** elf musi zużyć **1 Zajęcie** na kontakt z własnym ludem (wysokie elfy – agenci Ulthuanu w Altdorfie lub Marienburgu; Asrai – szpiedzy leśnych domostw). Brak innych korzyści.\n\nWysokiej rangi elf, który chce utrzymać Status, ma więc tylko **1 „darmowe” Zajęcie** – celowo, by zrównoważyć elfie przewagi. Można zignorować jedno lub oba ograniczenia.",
+    "refs": [
+      { "src": "core", "page": 195, "pageEnd": 196, "from": "Rozwój elfów", "to": "Zajęcia ogólne Poniżej" }
+    ]
+  },
+  {
+    "id": "pomiedzy-przyslugi",
+    "title": "Wyświadcz mi przysługę! (Przysługi)",
+    "category": "pomiedzy",
+    "tags": ["pomiędzy przygodami", "społeczne", "status", "przysługi"],
+    "summary": "Przysługa = przyszłe zobowiązanie w zamian za pomoc teraz. **Złamanie słowa: Status −1**; potężni potrafią się krwawo zemścić. Prośba musi pasować do charakteru dłużnika.\n- **Mała** – kilka godzin; za zgodą MG spłacana **1 Zajęciem**.\n- **Duża** – do kilku tygodni, podróż, ryzyko; spłata **2+ Zajęciami**.\n- **Znacząca** – miesiące, przemoc, zagrożenie życia; **tylko jako przygoda**.",
+    "refs": [
+      { "src": "core", "page": 198, "from": "WYŚWIADCZ MI PRZYSŁUGĘ!" }
+    ]
+  },
+  {
+    "id": "pomiedzy-klasowe",
+    "title": "Zajęcia właściwe dla Klasy – zasada ogólna",
+    "category": "pomiedzy",
+    "tags": ["pomiędzy przygodami", "klasy"],
+    "summary": "Dostępne dla wszystkich, ale postać spoza właściwej Klasy testuje o **jeden poziom Trudności trudniej** (np. Trudny −20 zamiast Problematycznego −10).",
+    "refs": [
+      { "src": "core", "page": 200, "from": "Zajęcia właściwe dla Klasy", "to": "Najnowsze wieści Wędrowcy" }
+    ]
+  },
+  {
+    "id": "zajecie-dochod",
+    "title": "Dochód",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "ekonomia", "status"],
+    "facts": { "Dla": "wszystkich" },
+    "summary": "Praca w fachu, nagrody, odsetki, „lepiej nie pytać”. Opisz krótko, jak postać zarabia. Dochód = **standardowy dochód wg Statusu** (s. 51), otrzymany **po** wydaniu pieniędzy z przygody (Forsy jak lodu). Na **3.–4. poziomie** Profesji Dochód **utrzymuje Status**.",
+    "refs": [
+      { "src": "core", "page": 196, "from": "Dochód To Zajęcie", "to": "Oszczędzanie To Zajęcie" }
+    ],
+    "see": ["pomiedzy-obowiazki"]
+  },
+  {
+    "id": "zajecie-oszczedzanie",
+    "title": "Oszczędzanie (bank lub kryjówka)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "ekonomia", "bank"],
+    "facts": { "Dla": "wszystkich (bank: Status Srebra lub Złota)" },
+    "summary": "Chroni gotówkę przed „Forsy jak lodu”.\n- **Inwestycja (bank):** tylko **Status Srebra/Złota**. Wybierz (lub rzuć k10) **stopę 1–10%** = odsetki i ryzyko. Wypłata wymaga kolejnego Zajęcia: k100 **≤ stopa → bank zbankrutował**, wszystko przepada; inaczej wkład + odsetki.\n- **Ukrycie:** każdy; **bez odsetek**; wydobycie na początku przygody **bez Zajęcia**. k100 **≤10 → kryjówkę znaleziono**, wszystko przepada.",
+    "refs": [
+      { "src": "core", "page": 196, "pageEnd": 197, "from": "Oszczędzanie To Zajęcie", "to": "Porada u znawcy Stary" }
+    ]
+  },
+  {
+    "id": "zajecie-porada",
+    "title": "Porada u znawcy",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "społeczne", "plotkowanie", "przysługi"],
+    "facts": { "Dla": "wszystkich" },
+    "summary": "Daje dostęp do innego Zajęcia (Zlecenie, Szkolenie, Szlifowanie talentów) albo do wiedzy.\n1. **Znalezienie znawcy:** Wymagający (+0) Test **Plotkowania** (mod. wg wielkości miejscowości). Porażka = najgłośniejszy samozwańczy „ekspert” (jakość porad wg MG). Można pominąć, jeśli znacie eksperta.\n2. **Przekonanie:** prosty Test Charyzmy / datek dla świątyni Vereny / **Przysługa** – wg trudności informacji.\n\nPorada po wiedzę daje **Przerzut Znawcy** – 1 przerzut Testu związanego z tą wiedzą do końca następnej przygody.",
+    "refs": [
+      { "src": "core", "page": 197, "from": "Porada u znawcy Stary", "to": "Szkolenie Zajęcie Szkolenie" }
+    ]
+  },
+  {
+    "id": "zajecie-szkolenie",
+    "title": "Szkolenie",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "rozwój postaci", "doświadczenie"],
+    "facts": { "Dla": "wszystkich", "Koszt": "PD + k10 p (Podstawowe, Cechy); ×2 (Zaawansowane)" },
+    "summary": "Rozwijanie Umiejętności/Cech **spoza Profesji** jak profesyjnych. Oprócz PD płacisz nauczycielowi: **PD + 1k10 brązowych pensów** (PD = koszt Rozwinięcia) za Umiejętności Podstawowe i Cechy; **dwukrotność** za Zaawansowane. Rzadkie lub zakazane dziedziny (Chaos, nekromancja) wymagają szukania nauczyciela, wyższych stawek i zwykle **Znaczącej Przysługi**.",
+    "refs": [
+      { "src": "core", "page": 197, "pageEnd": 198, "from": "Szkolenie Zajęcie Szkolenie", "to": "Szlifowanie Talentów" }
+    ]
+  },
+  {
+    "id": "zajecie-szlifowanie-talentow",
+    "title": "Szlifowanie Talentów",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "rozwój postaci", "talenty"],
+    "facts": { "Dla": "wszystkich", "Koszt": "2k10 s za każde 100 PD kosztu Talentu" },
+    "summary": "Nauka Talentu **spoza Profesji** – wymaga nauczyciela (rzadki Talent: najpierw Porada u znawcy). Opłata **2k10 szylingów / 100 PD**, potem **Trudny (−20) Test** najlepiej pasującej Cechy/Umiejętności (wybiera MG). Sukces = Talent. Porażka = PD i pieniądze stracone, przy kolejnej próbie **+10 za każdą nieudaną**.",
+    "refs": [
+      { "src": "core", "page": 198, "from": "Szlifowanie Talentów", "to": "WYŚWIADCZ MI PRZYSŁUGĘ!" }
+    ]
+  },
+  {
+    "id": "zajecie-tresura",
+    "title": "Tresura",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zwierzęta", "tresura"],
+    "facts": { "Dla": "wszystkich" },
+    "summary": "Przeciętny (+20) Test **Tresury** – sukces = zwierzę zyskuje **1 Umiejętność** z listy Cechy Stworzenia **Wyszkolony** (s. 343).",
+    "refs": [
+      { "src": "core", "page": 199, "from": "Tresura Spędzasz", "to": "Wynalazczość! Wynalazczość" }
+    ]
+  },
+  {
+    "id": "zajecie-wynalazczosc",
+    "title": "Wynalazczość!",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "rzemiosło", "inżynieria"],
+    "facts": { "Dla": "wszystkich" },
+    "summary": "Łączenie wyposażenia w nowy wynalazek (np. pistolety samopowtarzalne, bombowe gołębie).\n1. **Planowanie** (1 Zajęcie): Test **Rzemiosła (Inżynieria)**, Trudność wg MG; każdy PS = **+1 PS** przy budowie.\n2. **Budowa:** **Wytwórstwo** – musisz znać Umiejętności do wszystkich łączonych elementów, Test zawsze **Bardzo Trudny (−30)**, surowce **2× cena bazowa** elementów, Dostępność najrzadszego elementu; albo **Zlecenie** – zwykle najpierw Porada u znawcy, koszt **6× łączna cena bazowa**.\n\nZasady gotowego wynalazku ustala MG.",
+    "refs": [
+      { "src": "core", "page": 199, "from": "Wynalazczość! Wynalazczość", "to": "Wytwórstwo Zamiast" }
+    ]
+  },
+  {
+    "id": "zajecie-wytworstwo",
+    "title": "Wytwórstwo",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "rzemiosło", "test wydłużony", "dostępność"],
+    "facts": { "Dla": "wszystkich z Rzemiosłem" },
+    "summary": "Wyrób przedmiotu z rozdz. 11: odpowiednie **Rzemiosło**, narzędzia, warsztat, surowce za **¼ ceny bazowej** (kupione wcześniej). **Wydłużony Test Rzemiosła**, 1 rzut na Zajęcie; niedokończona praca czeka w kwaterze.\n\n| Dostępność | Trudność |\n|---|---|\n| Powszechna | +20 |\n| Ograniczona | +0 |\n| Rzadka | −10 |\n| Egzotyczna | −30 |\n\n| Cena bazowa | Wymagane PS |\n|---|---|\n| brąz | 5 |\n| srebro | 10 |\n| złoto | 15+ |\n\nKażda **Wada: PS ÷2**, potem każda **Zaleta: +5 PS**.\n\n**Sprzęt niestandardowy:** 2+ Zajęcia Zlecenie (np. Gildia Inżynierów, rzadka trucizna, zaklęty przedmiot) – ceny bardzo wysokie, Przysługi, czasem cała przygoda.",
+    "refs": [
+      { "src": "core", "page": 199, "from": "Wytwórstwo Zamiast" }
+    ]
+  },
+  {
+    "id": "zajecie-zlecenie",
+    "title": "Zlecenie",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "handel", "dostępność"],
+    "facts": { "Dla": "wszystkich" },
+    "summary": "Zakup przedmiotu **Egzotycznego** lub wykonanego na zamówienie od znanego źródła: płacisz, odbiór **po następnej przygodzie**. **1 przedmiot na Zajęcie.** Bez źródła – najpierw Porada u znawcy.",
+    "refs": [
+      { "src": "core", "page": 200, "from": "Zlecenie A zatem", "to": "Zmiana Profesji W społeczeństwie" }
+    ]
+  },
+  {
+    "id": "zajecie-zmiana-profesji",
+    "title": "Zmiana Profesji",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "profesje", "doświadczenie"],
+    "facts": { "Dla": "wszystkich" },
+    "summary": "Za zgodą MG przeniesienie na **dowolny Poziom dowolnej Profesji** pasującej do historii postaci. **Darmowe**, jeśli bieżąca Profesja jest **ukończona**; inaczej **+100 PD**. Reprezentuje kontakty, łapówki, licencje.",
+    "refs": [
+      { "src": "core", "page": 200, "from": "Zmiana Profesji W społeczeństwie", "to": "Zajęcia właściwe dla Klasy" }
+    ]
+  },
+  {
+    "id": "zajecie-najnowsze-wiesci",
+    "title": "Najnowsze wieści",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "plotkowanie", "śledztwo"],
+    "groups": ["wedrowcy", "wodniacy"],
+    "facts": { "Klasy": "Wędrowcy, Wodniacy" },
+    "summary": "Wymagający (+0) Test **Plotkowania**: sukces = 1 plotka, **+1 za każdy PS** (mogą dotyczyć następnej przygody). **Zdumiewająca Porażka** = fałszywa informacja, w którą wierzysz (MG może rzucać w tajemnicy).",
+    "refs": [
+      { "src": "core", "page": 200, "from": "Najnowsze wieści Wędrowcy", "to": "Obserwacja celu Łotry" }
+    ]
+  },
+  {
+    "id": "zajecie-obserwacja-celu",
+    "title": "Obserwacja celu",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "przestępstwo", "percepcja", "odwrócenie"],
+    "groups": ["lotry"],
+    "facts": { "Klasy": "Łotry" },
+    "summary": "Wymagający (+0) Test **Percepcji** (mod. wg celu). Sukces: raz w następnej przygodzie **odwróć kości** w Teście związanym z celem; MG daje informacje (lub dezinformacje) wg PS. Można powtarzać.",
+    "refs": [
+      { "src": "core", "page": 200, "pageEnd": 201, "from": "Obserwacja celu Łotry", "to": "Reputacja Uczeni" }
+    ]
+  },
+  {
+    "id": "zajecie-reputacja",
+    "title": "Reputacja",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "status", "społeczne"],
+    "groups": ["uczeni", "mieszczanie", "dworzanie"],
+    "facts": { "Klasy": "Uczeni, Mieszczanie, Dworzanie", "Koszt": "maks. dochód z Zarabiania (np. 4k10 p → 40 p)" },
+    "summary": "Zapłać i wykonaj Wymagający (+0) Test **Umiejętności Profesji**: sukces = **Status +1** na następną przygodę; **+6 PS = +2**; porażka = pieniądze stracone; **−6 PS = Status −1** na całą przygodę.",
+    "refs": [
+      { "src": "core", "page": 201, "from": "Reputacja Uczeni", "to": "Sianie zamętu Mieszczanie" }
+    ]
+  },
+  {
+    "id": "zajecie-sianie-zametu",
+    "title": "Sianie zamętu",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "społeczne", "tłum", "charyzma"],
+    "groups": ["mieszczanie", "pospolstwo"],
+    "facts": { "Klasy": "Mieszczanie, Pospólstwo", "Czas": "2 Zajęcia (Agitator: liczy się jako Dochód)" },
+    "summary": "1. Przeciętny (+20) Test **Plotkowania** – kto rządzi okolicą.\n2. Test **Charyzmy** wg niepopularności celu (zły szlachcic +40, hospicjum Shallyi −20). Porażka któregokolwiek = nic.\n\nW następnej przygodzie Test Charyzmy (Trudność wg MG) kieruje tłum na cel: obelgi, zgniłe warzywa; **Imponujący/Zdumiewający Sukces** – lincz, stos. Porażka o kilka PS – cel się dowiaduje. Inny cel w tej samej przygodzie: **+2 poziomy Trudności**.",
+    "refs": [
+      { "src": "core", "page": 201, "from": "Sianie zamętu Mieszczanie", "to": "Trening walki Wędrowcy" }
+    ]
+  },
+  {
+    "id": "zajecie-trening-walki",
+    "title": "Trening walki",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "walka", "odwrócenie"],
+    "groups": ["wedrowcy", "wojownicy"],
+    "facts": { "Klasy": "Wędrowcy, Wojownicy" },
+    "summary": "Wymagający (+0) Test właściwej **Broni Białej / Zasięgowej**. Sukces: raz w następnej przygodzie **odwróć kości** w Teście tej Umiejętności. Można powtarzać.",
+    "refs": [
+      { "src": "core", "page": 201, "from": "Trening walki Wędrowcy", "to": "Zgłębianie wiedzy Uczeni" }
+    ]
+  },
+  {
+    "id": "zajecie-zglebianie-wiedzy",
+    "title": "Zgłębianie wiedzy",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "wiedza", "śledztwo"],
+    "groups": ["uczeni"],
+    "facts": { "Klasy": "Uczeni" },
+    "summary": "Wymaga dostępu do biblioteki, annałów, archiwów gildii, świątyni Vereny. Przeciętny (+20) Test **Wiedzy** (właściwa specjalizacja) albo – umiejąc czytać – Problematyczny (−10) Test **Inteligencji**. Sukces = informacja, **+1 za każdy PS**. **Krytyczna/Zdumiewająca Porażka** = fałsz, w który wierzysz.",
+    "refs": [
+      { "src": "core", "page": 201, "from": "Zgłębianie wiedzy Uczeni" }
+    ]
+  }
+]

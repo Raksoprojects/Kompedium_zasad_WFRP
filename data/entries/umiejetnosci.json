@@ -1,0 +1,564 @@
+[
+  {
+    "id": "umiejetnosci-zasady",
+    "title": "Umiejętności – poziom, Podstawowe i Zaawansowane, Grupy",
+    "category": "umiejetnosci",
+    "tags": ["rozwój postaci", "test cechy"],
+    "summary": "- **Wartość Umiejętności = Cecha + Rozwinięcia** (Ogd 41 + 5 Rozwinięć Charyzmy = 46).\n- **Podstawowe:** bez Rozwinięć testujesz samą Cechę.\n- **Zaawansowane:** **bez choć 1 Rozwinięcia nie można** nawet próbować.\n- **Grupy i Specjalizacje:** każda Specjalizacja (np. Język (Bretoński)) to osobna Umiejętność; przy zakupie wybierasz ją (z Profesji lub dowolną za zgodą MG).\n\n**Podstawowe:** Atletyka, Broń Biała, Charyzma, Dowodzenie, Hazard, Intuicja, Jeździectwo, Mocna Głowa, Nawigacja, Odporność, Opanowanie, Oswajanie, Percepcja, Plotkowanie, Powożenie, Przekupstwo, Skradanie, Sztuka, Sztuka Przetrwania, Targowanie, Unik, Wioślarstwo, Wspinaczka, Występy, Zastraszanie.\n\n**Zaawansowane:** Badania Naukowe, Broń Zasięgowa, Język, Kuglarstwo, Leczenie, Modlitwa, Muzyka, Opieka nad Zwierzętami, Otwieranie Zamków, Pływanie, Rzemiosło, Sekretne Znaki, Splatanie Magii, Tresura, Tropienie, Wiedza, Wycena, Zastawianie Pułapek, Zwinne Palce, Żeglarstwo.",
+    "refs": [
+      { "src": "core", "page": 117, "pageEnd": 118, "from": "UMIEJĘTNOŚCI Cechy odzwierciedlają", "to": "Lista Umiejętności" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-atletyka",
+    "title": "Atletyka",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["atletyka", "ruch"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "Podstawowa" },
+    "summary": "Bieganie, skakanie, szybkie i zręczne poruszanie się, ogólna sprawność fizyczna. W walce – zasady Ruchu (s. 164).",
+    "refs": [
+      { "src": "core", "page": 118, "from": "Atletyka (Zw) podstawowa", "to": "Badania Naukowe (Int) zaawansowana" }
+    ],
+    "see": ["ruch-bieganie", "ruch-skoki"]
+  },
+  {
+    "id": "umiejetnosc-badania-naukowe",
+    "title": "Badania Naukowe",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["badania naukowe", "wiedza", "śledztwo"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana" },
+    "summary": "Synteza informacji z bibliotek. **Wymaga Talentu Czytanie i Pisanie.** W uporządkowanej bibliotece, mając czas – **bez Testu**. Rzadka informacja lub pośpiech: **Wydłużony Test** (Trudność wg zasobów biblioteki, PS wg zawężenia tematu). Domowa biblioteczka ~5 min, wielkie lektorium – godzina+ na Test.",
+    "refs": [
+      { "src": "core", "page": 118, "pageEnd": 119, "from": "Badania Naukowe (Int) zaawansowana", "to": "Broń Biała (WW) podstawowa, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-bron-biala",
+    "title": "Broń Biała",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["broń biała", "walka"],
+    "facts": { "Cecha": "Walka Wręcz (WW)", "Rodzaj": "Podstawowa", "Grupa": "tak", "Specjalizacje": "Podstawowa, Bijatyka, Drzewcowa, Dwuręczna, Kawaleryjska, Korbacze, Parująca, Szermiercza" },
+    "summary": "Walka danym rodzajem broni wręcz; broń spoza Specjalizacji – kary z rozdz. 11.",
+    "refs": [
+      { "src": "core", "page": 119, "from": "Broń Biała (WW) podstawowa, grupa", "to": "Broń Zasięgowa (US) zaawansowana, grupa" }
+    ],
+    "see": ["walka-atak"]
+  },
+  {
+    "id": "umiejetnosc-bron-zasiegowa",
+    "title": "Broń Zasięgowa",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["broń zasięgowa", "walka", "walka dystansowa"],
+    "facts": { "Cecha": "Umiejętności Strzeleckie (US)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Broń Eksperymentalna, Broń Miotana, Broń Oplątująca, Broń Prochowa, Kusze, Łuki, Materiały Wybuchowe, Proce" },
+    "summary": "Skuteczne strzelanie i miotanie (kamieniem rzuci każdy na US). Broń spoza Specjalizacji – kary z rozdz. 11.",
+    "refs": [
+      { "src": "core", "page": 119, "from": "Broń Zasięgowa (US) zaawansowana, grupa", "to": "Charyzma (Ogd) podstawowa" }
+    ],
+    "see": ["walka-atak", "walka-dystansowa"]
+  },
+  {
+    "id": "umiejetnosc-charyzma",
+    "title": "Charyzma",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["charyzma", "społeczne", "tłum"],
+    "facts": { "Cecha": "Ogłada (Ogd)", "Rodzaj": "Podstawowa" },
+    "summary": "Przekonywanie: **Przeciwstawny Test Charyzmy/Opanowania**; wpływasz na **BOgd + PS** istot, od najniższej SW (życzliwi – Test Prosty).\n- **Walka:** jako obrona – przekonany napastnik nie atakuje w tej Rundzie, **+1 Przewagi**; powtarzasz co Rundę do porażki.\n- **Przemawianie:** tłum – BOgd + PS słuchaczy; wrogi tłum: Przeciwstawny vs średnia SW (~35); **−6 PS** = tłum zwraca się przeciw tobie.\n- **Żebranie:** **BOgd + PS miedziaków na godzinę**; −6 PS = straż, konflikt z żebrakami. Przyłapanie przez znajomych grozi utratą Statusu.",
+    "refs": [
+      { "src": "core", "page": 119, "pageEnd": 120, "from": "Charyzma (Ogd) podstawowa", "to": "Dowodzenie (Ogd) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-dowodzenie",
+    "title": "Dowodzenie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["dowodzenie", "społeczne", "walka", "przewaga"],
+    "facts": { "Cecha": "Ogłada (Ogd)", "Rodzaj": "Podstawowa" },
+    "summary": "Kierowanie **BOgd + PS** istotami. Podwładni – Test Zwykły; brak hierarchii lub groźny rozkaz – Przeciwstawny vs Opanowanie.\n- **Walka:** sukces = **+10 do Testów Psychologii** podwładnych do końca następnej Rundy; możesz **przekazać Przewagę** słyszącym cię sojusznikom (1 + 1 za każdy PS).\n- Uwaga MG: rozkazy między postaciami graczy – ustalcie zasady przy stole.",
+    "refs": [
+      { "src": "core", "page": 120, "pageEnd": 121, "from": "Dowodzenie (Ogd) podstawowa", "to": "Hazard (Int) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-hazard",
+    "title": "Hazard",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["hazard", "karczma", "gry"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Podstawowa" },
+    "summary": "Gra na pieniądze: wszyscy gracze testują Hazard, **najwięcej PS wygrywa**; remisujący dogrywają. Oszukiwanie – Zwinne Palce.\n\n**Opcjonalnie:** przy grze kartami/kośćmi przy stole sukces Hazardu = dodatkowa karta lub przerzut, +1 za każdy PS.",
+    "refs": [
+      { "src": "core", "page": 121, "from": "Hazard (Int) podstawowa", "to": "Intuicja (I) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-intuicja",
+    "title": "Intuicja",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["intuicja", "społeczne", "śledztwo", "przewaga"],
+    "facts": { "Cecha": "Inicjatywa (I)", "Rodzaj": "Podstawowa" },
+    "summary": "Wyczuwanie nastrojów i szczerości; MG daje podpowiedź. Kłamiący może się przeciwstawić Opanowaniem lub Występami (Aktorstwo).\n- **Walka:** obserwacja = **+1 Przewagi** za udany Test, gromadzona do **BInt**, jeśli nikt ci nie przeszkadza.",
+    "refs": [
+      { "src": "core", "page": 121, "from": "Intuicja (I) podstawowa", "to": "Jeździectwo (Zw) podstawowa, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-jezdziectwo",
+    "title": "Jeździectwo",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["jeździectwo", "walka konna", "podróż"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "Podstawowa", "Grupa": "tak", "Specjalizacje": "Konie, Gryfy, Pegazy, Półgryfy, Wielkie Wilki" },
+    "summary": "Test tylko przy czymś niecodziennym (wyścig, ujeżdżanie, trudny teren, szarża); z 1 Rozwinięciem proste rzeczy bez Testu. Na wierzchowcu: jego Szybkość, skoki i bieg testujesz **Jeździectwem zamiast Atletyki**. Długi dystans – Wydłużony Test.",
+    "refs": [
+      { "src": "core", "page": 121, "from": "Jeździectwo (Zw) podstawowa, grupa", "to": "Język (Int) zaawansowana, grupa" }
+    ],
+    "see": ["walka-konna"]
+  },
+  {
+    "id": "umiejetnosc-jezyk",
+    "title": "Język",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["język", "społeczne"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Język Bitewny, Bretoński, Klasyczny, Gildii, Khazalid, Magiczny, Złodziei, Tileański" },
+    "summary": "Każdy mówi w **reikspielu** i języku ojczystym bez Testu. Umiejętność = porozumiesz się; Test przy trudnej rozmowie, dialekcie, fachowym słownictwie. **Język (Magiczny)** służy do rzucania czarów.\n\n**Języki Starego Świata:** albioński, bitewny, bretoński, elthárin (elfy), estalijski, grumbarth (ogry), hospodarnyj (Kislev), Jałowej Krainy, khazalid (krasnoludy), klasyczny (uczeni), Krainy Zgromadzenia (niziołki), magiczny (Lingua Praestantia), norsmeński, queekish (skaveni), reikspiel, tileański, złodziejska grypsera.\n\n**Opcjonalnie – Język Bitewny:** tylko jego znający mogą koordynować działania w trakcie walki.",
+    "refs": [
+      { "src": "core", "page": 121, "pageEnd": 123, "from": "Język (Int) zaawansowana, grupa", "to": "Kuglarstwo (Zw) zaawansowana, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-kuglarstwo",
+    "title": "Kuglarstwo",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["kuglarstwo", "akrobatyka", "występy"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Akrobatyka, Chodzenie po Linie, Komedianctwo, Mimika, Połykanie Ognia, Taniec, Żonglowanie" },
+    "summary": "Sztuka jarmarczna; PS = jakość występu. **Walka:** za zgodą MG **Akrobatyka zamiast Uniku**; sztuczki mogą rozpraszać (Przewaga); Połykanie Ognia jako broń.",
+    "refs": [
+      { "src": "core", "page": 123, "from": "Kuglarstwo (Zw) zaawansowana, grupa", "to": "Leczenie (Int) zaawansowana" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-leczenie",
+    "title": "Leczenie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["leczenie", "rany i leczenie", "zdrowie", "choroba"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana" },
+    "summary": "Udany Test pozwala: **zdiagnozować** chorobę; **leczyć** chorobę; przywrócić **BInt + PS Żywotności** (pacjent: 1 Test Leczenia na starcie); sterylne narzędzia chronią przed zakażeniem; **usunąć Krwawienie** (1 + 1 za PS).\n- Porażka z BInt + PS < 0 = obrażenia; **−6 PS** = drobna infekcja.\n- Opieka nad chorym: sukces = medyk się nie zaraża (+1 osoba za PS); **każdy dzień opieki skraca chorobę o 1 dzień** (min. 1).\n- W walce rzadko, Wymagający (+0).",
+    "refs": [
+      { "src": "core", "page": 123, "from": "Leczenie (Int) zaawansowana", "to": "Mocna Głowa (Wt) podstawowa" }
+    ],
+    "see": ["urazy-leczenie-ran", "stany-krwawienie"]
+  },
+  {
+    "id": "umiejetnosc-mocna-glowa",
+    "title": "Mocna Głowa",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["mocna głowa", "karczma", "alkohol"],
+    "facts": { "Cecha": "Wytrzymałość (Wt)", "Rodzaj": "Podstawowa" },
+    "summary": "Po każdej porcji Test (mod. wg trunku). Każda porażka: **−10 do WW, US, Zw, Zr, Int** (maks. −30).\n- Porażek = **BWt** → **Śmierdzący ochlapus**, k10: 1–2 +20 Opanowanie; 3–4 ignoruje Uprzedzenia i Wrogości; 5–6 w Turze Ruch **albo** Akcja; 7–8 **Uprzedzenie (Wszyscy!)**; 9–10 urwany film, Test – porażka = **Zatrucie**.\n- Trzeźwienie: po godzinie bez alkoholu Wymagający Test – trzeźwy po **10 − PS** godzinach; potem Test – porażka = **kac, Zmęczenie** na **5 − PS** godzin.\n- Determinacja: ignorujesz pijaństwo do końca następnej Rundy.",
+    "refs": [
+      { "src": "core", "page": 123, "pageEnd": 124, "from": "Mocna Głowa (Wt) podstawowa", "to": "Modlitwa (Ogd) zaawansowana" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-modlitwa",
+    "title": "Modlitwa",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["modlitwa", "religijne", "przewaga"],
+    "facts": { "Cecha": "Ogłada (Ogd)", "Rodzaj": "Zaawansowana" },
+    "summary": "Przywoływanie mocy boskiej (rozdz. 7). Za zgodą MG modlitwa o skupienie: **+1 Przewagi** za Rundę i udany Test, maks. **BOgd**. Wobec wrogów rozumiejących i bojących się twojej wiary – jak Zastraszanie.",
+    "refs": [
+      { "src": "core", "page": 124, "from": "Modlitwa (Ogd) zaawansowana", "to": "Muzyka (Zr) zaawansowana, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-muzyka",
+    "title": "Muzyka",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["muzyka", "występy"],
+    "facts": { "Cecha": "Zręczność (Zr)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Dudy, Harfa, Lutnia, Obój, Skrzypce" },
+    "summary": "Gra na instrumencie; PS = jakość. *Kuglarstwo* (Zw, zaawansowane) – sprawność ruchowa; *Muzyka* (Zr, zaawansowane) – sztuka wymagająca nauki; *Występy* (Ogd, podstawowe) – każdy może spróbować.",
+    "refs": [
+      { "src": "core", "page": 124, "from": "Muzyka (Zr) zaawansowana, grupa", "to": "Nawigacja (I) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-nawigacja",
+    "title": "Nawigacja",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["nawigacja", "podróż", "dzicz"],
+    "facts": { "Cecha": "Inicjatywa (I)", "Rodzaj": "Podstawowa" },
+    "summary": "Z Umiejętnością wiesz z grubsza, gdzie jesteś, i bez Testu dojdziesz od punktu do punktu. Test przy dezorientacji lub z dala od szlaków; długa podróż – **Wydłużony Test** (1 rzut = godzina do dnia).",
+    "refs": [
+      { "src": "core", "page": 124, "from": "Nawigacja (I) podstawowa", "to": "Odporność (Wt) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-odpornosc",
+    "title": "Odporność",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["odporność", "przetrwanie", "stany"],
+    "facts": { "Cecha": "Wytrzymałość (Wt)", "Rodzaj": "Podstawowa" },
+    "summary": "Opieranie się trudom: głód, pragnienie, pogoda, bezruch. Testy przeciw Stanom i przy odzyskiwaniu Żywotności.",
+    "refs": [
+      { "src": "core", "page": 124, "from": "Odporność (Wt) podstawowa", "to": "Opanowanie (SW) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-opanowanie",
+    "title": "Opanowanie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["opanowanie", "strach", "psychika"],
+    "facts": { "Cecha": "Siła Woli (SW)", "Rodzaj": "Podstawowa" },
+    "summary": "Spokój i siła woli: obrona przed Charyzmą, Zastraszaniem itp.; Test, by zrobić coś wbrew sobie; **główna Umiejętność Psychologii**.",
+    "refs": [
+      { "src": "core", "page": 124, "from": "Opanowanie (SW) podstawowa", "to": "Opieka nad Zwierzętami (Int) zaawansowana" }
+    ],
+    "see": ["psychologia-testy"]
+  },
+  {
+    "id": "umiejetnosc-opieka-nad-zwierzetami",
+    "title": "Opieka nad Zwierzętami",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["opieka nad zwierzętami", "zwierzęta"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana" },
+    "summary": "Z 1 Rozwinięciem utrzymujesz zwierzęta w zdrowiu bez Testu. Test: oznaki choroby, nieposłuszeństwo, ocena jakości, **leczenie BInt + PS Żywotności** (raz na potyczkę), Krwawienie, wystawa.\n- **Walka:** ocena wrogiego zwierzęcia – ty i poinformowani **+10 do trafienia** zwierzęcia lub jeźdźca do końca następnej Tury (maks. +10 na zwierzę). Co jest „zwierzęciem” – decyduje MG.",
+    "refs": [
+      { "src": "core", "page": 124, "pageEnd": 125, "from": "Opieka nad Zwierzętami (Int) zaawansowana", "to": "Oswajanie (SW) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-oswajanie",
+    "title": "Oswajanie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["oswajanie", "zwierzęta", "walka"],
+    "facts": { "Cecha": "Siła Woli (SW)", "Rodzaj": "Podstawowa" },
+    "summary": "Uspokajanie i podporządkowanie zwierząt: **BSW + PS** zwierząt; uległe – bez Testu Przeciwstawnego, inne opierają się SW. **Walka:** zwierzę nie atakuje w tej Rundzie, **+1 Przewagi**; powtarzasz do porażki.",
+    "refs": [
+      { "src": "core", "page": 125, "from": "Oswajanie (SW) podstawowa", "to": "Otwieranie Zamków (Zr) zaawansowana" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-otwieranie-zamkow",
+    "title": "Otwieranie Zamków",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["otwieranie zamków", "przestępstwo", "test wydłużony"],
+    "facts": { "Cecha": "Zręczność (Zr)", "Rodzaj": "Zaawansowana" },
+    "summary": "Zwykle **Wydłużony Test**, 1 rzut = 1 Runda. Improwizowane narzędzia **−10**. Prosty zamek: bez Umiejętności Bardzo Trudny (−30) Test Zręczności.\n\n| Zamek | Trudność | PS |\n|---|---|---|\n| Zatrzask | +20 | 0 |\n| Zwykłe drzwi | +0 | 2 |\n| Zabezpieczone drzwi | −10 | – |\n| Szkatuła | −20 | 5 |\n| Skarbiec | −30 | 10 |",
+    "refs": [
+      { "src": "core", "page": 125, "from": "Otwieranie Zamków (Zr) zaawansowana", "to": "Percepcja (I) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-percepcja",
+    "title": "Percepcja",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["percepcja", "śledztwo", "pułapki"],
+    "facts": { "Cecha": "Inicjatywa (I)", "Rodzaj": "Podstawowa" },
+    "summary": "Wszystkie zmysły, także magiczne postrzeganie: zauważanie ruchu, pułapek, śledzących. Przeciw Zwinnym Palcom i Skradaniu.",
+    "refs": [
+      { "src": "core", "page": 125, "pageEnd": 126, "from": "Percepcja (I) podstawowa", "to": "Plotkowanie (Ogd) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-plotkowanie",
+    "title": "Plotkowanie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["plotkowanie", "społeczne", "miasto", "karczma"],
+    "facts": { "Cecha": "Ogłada (Ogd)", "Rodzaj": "Podstawowa" },
+    "summary": "Sukces = 1 przydatna informacja; **każdy PS** = kolejna albo rozpuszczenie plotki do **BOgd** osób. Porada MG: przekazuj plotkę tylko temu graczowi (kartka, szept).",
+    "refs": [
+      { "src": "core", "page": 126, "from": "Plotkowanie (Ogd) podstawowa", "to": "Pływanie (S) zaawansowana" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-plywanie",
+    "title": "Pływanie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["pływanie", "woda"],
+    "facts": { "Cecha": "Siła (S)", "Rodzaj": "Zaawansowana" },
+    "summary": "Z Umiejętnością w spokojnej wodzie bez Testu. Test przy prądzie, pogoni, obciążeniu (ubranie, pancerz). W wodzie zastępuje Atletykę; pływasz z **½ Szybkości**.",
+    "refs": [
+      { "src": "core", "page": 126, "from": "Pływanie (S) zaawansowana", "to": "Powożenie (Zw) podstawowa" }
+    ],
+    "see": ["ruch-plywanie", "urazy-utoniecie"]
+  },
+  {
+    "id": "umiejetnosc-powozenie",
+    "title": "Powożenie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["powożenie", "podróż", "pościg", "pojazdy"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "Podstawowa" },
+    "summary": "Z 1 Rozwinięciem zwykła jazda bez Testu; zła droga/pogoda – Test; bez Umiejętności – każdy manewr. **−6 PS**, k10: 1–2 zerwana uprząż; 3–5 wyboje (−1 Żywotności pasażerom, ładunek uszkodzony); 6–8 pęknięte koło (Test co Rundę lub wypadek; dwukołowy – od razu wypadek); 9–10 złamana oś = wypadek.\n\n**Wypadek:** pasażerowie **2k10 Ran** (−BWt, −PP), chyba że jazda była wolna. Naprawa – Rzemiosło (Stolarstwo, Kołodziejstwo); zapasowe koło – Test Powożenia lub Rzemiosła.",
+    "refs": [
+      { "src": "core", "page": 126, "from": "Powożenie (Zw) podstawowa", "to": "Przekupstwo (Ogd) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-przekupstwo",
+    "title": "Przekupstwo",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["przekupstwo", "społeczne", "przestępstwo", "ekonomia"],
+    "facts": { "Cecha": "Ogłada (Ogd)", "Rodzaj": "Podstawowa" },
+    "summary": "Sukces = wiesz, **czy** warto dawać łapówkę. MG w tajemnicy ustala kwotę (dochód BN, s. 52, + uczciwość i ryzyko). Gracz zgaduje kwotę, MG mówi „więcej/mniej/w sam raz”; **każdy PS = kolejna próba** zgadywania. W walce: **Trudny (−20)** Test, by przerwać starcie – nie działa na nieprzekupnych i niemówiących twoim językiem.",
+    "refs": [
+      { "src": "core", "page": 126, "pageEnd": 127, "from": "Przekupstwo (Ogd) podstawowa", "to": "Rzemiosło (Zr) zaawansowana, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-rzemioslo",
+    "title": "Rzemiosło",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["rzemiosło", "pomiędzy przygodami"],
+    "facts": { "Cecha": "Zręczność (Zr)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Aptekarstwo, Balsamowanie, Garbarstwo, Gotowanie, Kaligrafia, Kowalstwo, Świecarstwo" },
+    "summary": "Z Umiejętnością codzienna praca bez Testu (z narzędziami). Test przy pośpiechu, złych warunkach, nowym lub wysokiej jakości wyrobie – często **Wydłużony**. Może zastąpić **Wiedzę** o swoim fachu (wtedy Int zamiast Zr). Używane w Zajęciu **Wytwórstwo**.",
+    "refs": [
+      { "src": "core", "page": 127, "from": "Rzemiosło (Zr) zaawansowana, grupa", "to": "Sekretne Znaki (Int) zaawansowana, grupa" }
+    ],
+    "see": ["zajecie-wytworstwo"]
+  },
+  {
+    "id": "umiejetnosc-sekretne-znaki",
+    "title": "Sekretne Znaki",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["sekretne znaki", "przestępstwo", "dzicz"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Gildii (wybranej), Kolegium Cienia, Łowców, Włóczęgów, Złodziei, Zwiadowców" },
+    "summary": "Odczytujesz znaki swojej grupy bez Testu (Test przy zatartych). Wiadomości do ~3 słów.\n- **Gildie** – cechy, murarze, dokerzy. **Kolegium Cienia** – Szarzy Czarodzieje, miejsca przyjazne i groźne dla magistrów. **Łowców** – granice, szlaki, niebezpieczeństwa. **Włóczęgów** – nocleg, kogo unikać, woda i jedzenie. **Złodziei** – meliny, łatwy łup, patrole. **Zwiadowców** – żywność, szlaki, zagrożenia.",
+    "refs": [
+      { "src": "core", "page": 127, "pageEnd": 128, "from": "Sekretne Znaki (Int) zaawansowana, grupa", "to": "Skradanie (Zw) podstawowa, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-skradanie",
+    "title": "Skradanie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["skradanie", "przestępstwo", "zaskoczenie", "miasto"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "Podstawowa", "Grupa": "tak", "Specjalizacje": "Podziemia, Miasto, Wieś" },
+    "summary": "**Przeciwstawny Test Skradania/Percepcji**, mod. ciemność, osłona, ubiór. Spora/Zdumiewająca Porażka = zostajesz zauważony. Walka: zasadzki, atak od tyłu, ucieczka.\n\n**Opcjonalnie – Śledzenie:** Łączony Test Percepcji i Skradania (Przeciwstawny, gdy cel gubi ogon). Tylko Percepcja – idziesz za celem, ale cię widzi; tylko Skradanie – gubisz cel, ale niezauważony.",
+    "refs": [
+      { "src": "core", "page": 128, "from": "Skradanie (Zw) podstawowa, grupa", "to": "Splatanie Magii (SW) zaawansowana, grupa" }
+    ],
+    "see": ["walka-zaskoczenie"]
+  },
+  {
+    "id": "umiejetnosc-splatanie-magii",
+    "title": "Splatanie Magii",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["splatanie magii", "czarowanie", "magiczne", "wiatry magii"],
+    "facts": { "Cecha": "Siła Woli (SW)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Aqshy, Azyr, Chamon, Dhar, Ghur, Ghyran, Hysh, Shyish, Ulgu (Wiatry Magii zostały dokładniej opisane w Rozdziale 8: Magia)" },
+    "summary": "Przywoływanie i kontrola Wiatrów Magii (rozdz. 8). Dla czarodziejów grupa ze Specjalizacjami; dla pozostałych – zwykła Umiejętność.",
+    "refs": [
+      { "src": "core", "page": 128, "from": "Splatanie Magii (SW) zaawansowana, grupa", "to": "Sztuka (Zr) podstawowa, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-sztuka",
+    "title": "Sztuka",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["sztuka", "rzemiosło"],
+    "facts": { "Cecha": "Zręczność (Zr)", "Rodzaj": "Podstawowa", "Grupa": "tak", "Specjalizacje": "Grawerstwo, Kartografia, Malarstwo, Rzeźbiarstwo, Tatuowanie, Tkactwo, Układanie Mozaiki" },
+    "summary": "Tworzenie dzieł; PS = jakość, brak narzędzi – kary, duże dzieła – Wydłużony Test (np. portret: 10 PS, 1 Test = tydzień).",
+    "refs": [
+      { "src": "core", "page": 128, "pageEnd": 129, "from": "Sztuka (Zr) podstawowa, grupa", "to": "Sztuka Przetrwania (Int) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-sztuka-przetrwania",
+    "title": "Sztuka Przetrwania",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["sztuka przetrwania", "dzicz", "obóz", "przetrwanie", "podróż", "prowiant"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Podstawowa" },
+    "summary": "Jedzenie, ogień, schronienie w dziczy. **Obóz:** Test (deszcz +0, burza −20) – sukces = jedzenie i schronienie na noc, +1 osoba za PS; porażka = Wymagający Test Odporności albo **Zmęczenie**; −6 PS = coś nieprzewidzianego (napaść?).\n- **Walka w dziczy:** jak Intuicja – **+1 Przewagi**, maks. **BInt**.\n\n**Opcjonalnie – zbieractwo (2 h, jeden wspólny Test):** zbieranie – 1 osoba + 1 za PS; polowanie/ryby (łuk, wędka, sieć) – 2 osoby + 2 za PS; sidła – jak polowanie; **Wiedza (Zioła)** – 1 porcja naparu + 1 za PS (dostępność +0/−10/−20/−30).",
+    "refs": [
+      { "src": "core", "page": 129, "from": "Sztuka Przetrwania (Int) podstawowa", "to": "Targowanie (Ogd) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-targowanie",
+    "title": "Targowanie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["targowanie", "handel", "ekonomia"],
+    "facts": { "Cecha": "Ogłada (Ogd)", "Rodzaj": "Podstawowa" },
+    "summary": "**Przeciwstawny Test** – lepsza cena przy kupnie lub sprzedaży (rozdz. 11).",
+    "refs": [
+      { "src": "core", "page": 129, "from": "Targowanie (Ogd) podstawowa", "to": "Tresura (Int) zaawansowana, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-tresura",
+    "title": "Tresura",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["tresura", "zwierzęta"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Gołębie, Konie, Pegazy, Półgryfy, Psy" },
+    "summary": "Wiesz, czego wyuczono zwierzę twojej Specjalizacji; Zajęcie Tresura. **Walka:** Przeciwstawny vs SW zwierzęcia = **Strach** do końca twojej następnej Rundy; wtedy możesz bronić się Tresurą zamiast Broni Białej i (za zgodą MG) wydawać mu komendy.",
+    "refs": [
+      { "src": "core", "page": 129, "from": "Tresura (Int) zaawansowana, grupa", "to": "Tropienie (I) zaawansowana" }
+    ],
+    "see": ["zajecie-tresura"]
+  },
+  {
+    "id": "umiejetnosc-tropienie",
+    "title": "Tropienie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["tropienie", "dzicz", "pościg", "śledztwo"],
+    "facts": { "Cecha": "Inicjatywa (I)", "Rodzaj": "Zaawansowana" },
+    "summary": "Podążanie śladami w dziczy (ślady na śniegu – wystarczy Percepcja). Zacieranie śladów – Przeciwstawne Tropienie. Zwykle **Wydłużony Test**, Trudność wg świeżości tropu i podłoża. Ucieczkę można rozegrać zasadami pościgu.",
+    "refs": [
+      { "src": "core", "page": 129, "pageEnd": 130, "from": "Tropienie (I) zaawansowana", "to": "Unik (Zw) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-unik",
+    "title": "Unik",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["unik", "walka", "obrona", "pułapki"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "Podstawowa" },
+    "summary": "Uskakiwanie przed niebezpieczeństwami (kamienie, pułapki) i obrona w walce.",
+    "refs": [
+      { "src": "core", "page": 130, "from": "Unik (Zw) podstawowa", "to": "Wiedza (Int) zaawansowana, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-wiedza",
+    "title": "Wiedza",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["wiedza", "przewaga"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Geologia, Heraldyka, Historia, Inżynieria, Magia, Metalurgia, Nauka, Prawo, Teologia" },
+    "summary": "Ogólne informacje z dziedziny bez Testu; mniej znane fakty – Test, PS = szczegółowość. **Walka:** za zgodą MG **+1 Przewagi** (np. Geologia w jaskini, Inżynieria wobec maszyny), gromadzona do **BInt**.",
+    "refs": [
+      { "src": "core", "page": 130, "from": "Wiedza (Int) zaawansowana, grupa", "to": "Wioślarstwo (S) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-wioslarstwo",
+    "title": "Wioślarstwo",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["wioślarstwo", "woda", "podróż wodna"],
+    "facts": { "Cecha": "Siła (S)", "Rodzaj": "Podstawowa" },
+    "summary": "Z Umiejętnością spokojna woda bez Testu; Test przy wyścigach, wodospadach, ucieczce. Bez Umiejętności – każdy trudniejszy manewr.",
+    "refs": [
+      { "src": "core", "page": 130, "from": "Wioślarstwo (S) podstawowa", "to": "Wspinaczka (S) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-wspinaczka",
+    "title": "Wspinaczka",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["wspinaczka", "ruch", "eksploracja"],
+    "facts": { "Cecha": "Siła (S)", "Rodzaj": "Podstawowa" },
+    "summary": "Bez pośpiechu każdy z Umiejętnością wejdzie na niewysokie wzniesienie; w innych warunkach zasady ze s. 165 (także wspinanie się na wielkich przeciwników).",
+    "refs": [
+      { "src": "core", "page": 130, "from": "Wspinaczka (S) podstawowa", "to": "Wycena (Int) zaawansowana" }
+    ],
+    "see": ["ruch-wspinaczka"]
+  },
+  {
+    "id": "umiejetnosc-wycena",
+    "title": "Wycena",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["wycena", "handel", "ekonomia"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana" },
+    "summary": "Wartość artefaktów, rzadkich towarów, dzieł sztuki. Wykrywanie podróbek i fałszywych monet – **Przeciwstawny** wobec PS fałszerza (Rzemiosło/Sztuka).",
+    "refs": [
+      { "src": "core", "page": 130, "from": "Wycena (Int) zaawansowana", "to": "Występy (Ogd) podstawowa, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-wystepy",
+    "title": "Występy",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["występy", "społeczne"],
+    "facts": { "Cecha": "Ogłada (Ogd)", "Rodzaj": "Podstawowa", "Grupa": "tak", "Specjalizacje": "Aktorstwo, Gawędziarstwo, Komedianctwo, Śpiewanie" },
+    "summary": "Zabawianie słowem, śpiewem, aktorstwem; PS = jakość. W walce aktorstwem można zwieść wroga.",
+    "refs": [
+      { "src": "core", "page": 130, "from": "Występy (Ogd) podstawowa, grupa", "to": "Zastawianie Pułapek (Zr) zaawansowana" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-zastawianie-pulapek",
+    "title": "Zastawianie Pułapek",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["zastawianie pułapek", "pułapki", "dzicz"],
+    "facts": { "Cecha": "Zręczność (Zr)", "Rodzaj": "Zaawansowana" },
+    "summary": "Bez pośpiechu – bez Testu. Szybko, w stresie, skomplikowana pułapka – Test; większość sideł **Przeciętny (+20)**, złożone mechanizmy – Wydłużony, wiele Rund.",
+    "refs": [
+      { "src": "core", "page": 130, "pageEnd": 131, "from": "Zastawianie Pułapek (Zr) zaawansowana", "to": "Zastraszanie (S) podstawowa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-zastraszanie",
+    "title": "Zastraszanie",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["zastraszanie", "społeczne", "walka", "strach"],
+    "facts": { "Cecha": "Siła (S)", "Rodzaj": "Podstawowa" },
+    "summary": "Zwykle **Przeciwstawny vs Opanowanie**; wpływasz na **BS + PS** istot – ustępują albo sięgają po broń.\n- **Walka:** zastraszeni czują **Strach**; możesz „atakować” Zastraszaniem zamiast Bronią Białą, by wypędzić ich z walki („Rzuć broń!”). Porażka kolejnego Testu – otrząsają się; ponowne próby z karą.\n- MG może pozwolić na inną Cechę (łowca czarownic – SW, akademik – Int).",
+    "refs": [
+      { "src": "core", "page": 131, "from": "Zastraszanie (S) podstawowa", "to": "Zwinne Palce (Zr) zaawansowana" }
+    ],
+    "see": ["psychologia-strach"]
+  },
+  {
+    "id": "umiejetnosc-zwinne-palce",
+    "title": "Zwinne Palce",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["zwinne palce", "przestępstwo", "gry"],
+    "facts": { "Cecha": "Zręczność (Zr)", "Rodzaj": "Zaawansowana" },
+    "summary": "Kradzież kieszonkowa, ukrywanie drobiazgów, sztuczki; **Przeciwstawny vs Percepcja**; +0 do +1 PS – ofiara nabiera podejrzeń. **Oszukiwanie w Hazardzie:** sukces przed kolejką = możesz **odwrócić kości** Testu Hazardu. W walce czasem +1 Przewagi.",
+    "refs": [
+      { "src": "core", "page": 131, "from": "Zwinne Palce (Zr) zaawansowana", "to": "Żeglarstwo (Zw) zaawansowana, grupa" }
+    ]
+  },
+  {
+    "id": "umiejetnosc-zeglarstwo",
+    "title": "Żeglarstwo",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["żeglarstwo", "podróż wodna", "woda"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Barki, Karawele, Kogi, Fregaty, Wilcze Statki" },
+    "summary": "Obsługa żaglowców; z wyszkoloną załogą Test tylko przy trudnym manewrze, wyścigu, płyciznach, sztormie. Też węzły. **Jedna Specjalizacja = pozostałe traktujesz jak Podstawowe.**",
+    "refs": [
+      { "src": "core", "page": 131, "pageEnd": 132, "from": "Żeglarstwo (Zw) zaawansowana, grupa", "to": "TALENTY" }
+    ]
+  }
+]

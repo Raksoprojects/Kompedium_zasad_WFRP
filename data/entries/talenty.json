@@ -1,0 +1,2016 @@
+[
+  {
+    "id": "talenty-zasady",
+    "title": "Talenty – nabywanie, Maksimum i Testy",
+    "category": "talenty",
+    "tags": ["rozwój postaci", "doświadczenie", "poziomy sukcesu"],
+    "summary": "- Talenty startowe – tworzenie postaci; kolejne za **PD**, jeśli są w schemacie Profesji (s. 48).\n- **Maksimum:** ile razy można wykupić (zwykle 1 albo **Bonus** powiązanej Cechy).\n- **Testy:** Umiejętności powiązane z Talentem – **każde wykupienie = +1 PS** przy **udanym** Teście tej Umiejętności w sytuacji Talentu.\n- Nazwa w nawiasie (np. Etykieta (Szlachta)) = sytuacja lub specjalizacja Talentu.",
+    "refs": [
+      { "src": "core", "page": 132, "from": "TALENTY Cechy reprezentują", "to": "Lista Talentów" }
+    ]
+  },
+  {
+    "id": "talent-aptekarz",
+    "title": "Aptekarz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["aptekarstwo", "rzemiosło"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Rzemiosło (Aptekarstwo)" },
+    "summary": "Możesz **odwrócić kości** nieudanego Testu Rzemiosła (Aptekarstwo), jeśli da to sukces.",
+    "refs": [
+      { "src": "core", "page": 132, "from": "Aptekarz Maksimum", "to": "Arcydzieło Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-arcydzielo",
+    "title": "Arcydzieło",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rzemiosło", "sztuka"],
+    "facts": { "Maksimum": "brak" },
+    "summary": "Każde wykupienie = **jedno niezrównane dzieło** (Sztuka lub Rzemiosło). Premie wg MG (zwykle Ogłada wobec podziwiających); sprzedaż za **co najmniej 10× zwykłą cenę**.",
+    "refs": [
+      { "src": "core", "page": 132, "from": "Arcydzieło Maksimum", "to": "Artylerzysta Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-artylerzysta",
+    "title": "Artylerzysta",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["broń prochowa", "walka dystansowa"],
+    "facts": { "Maksimum": "Bonus ze Zręczności" },
+    "summary": "**+PS = liczba wykupień** do każdego Wydłużonego Testu przeładowania broni prochowej.",
+    "refs": [
+      { "src": "core", "page": 132, "from": "Artylerzysta Maksimum", "to": "Atak Wyprzedzający Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-atak-wyprzedzajacy",
+    "title": "Atak Wyprzedzający",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "szarża", "inicjatywa"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy" },
+    "summary": "Gdy wróg na ciebie **Szarżuje**: Wymagający (+0) Test **Inicjatywy** → natychmiastowy **Darmowy Atak** bronią z wiodącej ręki, poza kolejnością. Tyle w Rundzie, ile wykupień, maks. 1 na szarżującego.",
+    "refs": [
+      { "src": "core", "page": 132, "from": "Atak Wyprzedzający Maksimum", "to": "Atrakcyjny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-atrakcyjny",
+    "title": "Atrakcyjny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "charyzma"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma wobec tych, którym się podobasz" },
+    "summary": "Udany Test Charyzmy wobec osób, którym się podobasz: PS normalnie **albo = cyfra jedności** (38 → 8 PS).",
+    "refs": [
+      { "src": "core", "page": 132, "from": "Atrakcyjny Maksimum", "to": "Bardzo Silny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-bardzo-silny",
+    "title": "Bardzo Silny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Siła +5** na stałe (nie liczy się do Rozwinięć).",
+    "refs": [
+      { "src": "core", "page": 132, "from": "Bardzo Silny Maksimum", "to": "Bardzo Szybki Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-bardzo-szybki",
+    "title": "Bardzo Szybki",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ruch", "szybkość"],
+    "facts": { "Maksimum": "1" },
+    "summary": "**Szybkość +1.**",
+    "refs": [
+      { "src": "core", "page": 132, "from": "Bardzo Szybki Maksimum", "to": "Berserkerska Szarża Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-berserkerska-szarza",
+    "title": "Berserkerska Szarża",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "szarża", "obrażenia"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Broń Biała w Rundzie Szarży" },
+    "summary": "Szarżując: **+1 Obrażeń** we wszystkich atakach wręcz za każde wykupienie.",
+    "refs": [
+      { "src": "core", "page": 132, "from": "Berserkerska Szarża Maksimum", "to": "Biczownik Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-biczownik",
+    "title": "Biczownik",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["religijne", "szał bojowy", "chaos"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "opieranie się Niszczycielskim Potęgom" },
+    "summary": "Codziennie **pół godziny modlitwy i obrażenia = liczba wykupień**. Z Szałem Bojowym – do snu wpadasz w Szał bez Testu; Szał Bojowy trafia na listę Talentów Profesji. Zaniedbanie lub zaleczenie ran = **brak Punktów Bohatera i Determinacji** do następnego biczowania.",
+    "refs": [
+      { "src": "core", "page": 132, "pageEnd": 133, "from": "Biczownik Maksimum", "to": "Bitewna Furia Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-bitewna-furia",
+    "title": "Bitewna Furia",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "szał bojowy"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Broń Biała w Szale Bojowym" },
+    "summary": "Udany Test **Opanowania** pozwala wyjść z **Szału Bojowego** na koniec Rundy.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Bitewna Furia Maksimum", "to": "Bitewny Refleks Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-bitewny-refleks",
+    "title": "Bitewny Refleks",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "inicjatywa"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy" },
+    "summary": "**+10 Inicjatywy za wykupienie** – tylko przy ustalaniu kolejności.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Bitewny Refleks Maksimum", "to": "Błękitna Krew Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-blekitna-krew",
+    "title": "Błękitna Krew",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "status", "szlachta"],
+    "facts": { "Maksimum": "1", "Testy": "wszystkie Testy zależne od Statusu" },
+    "summary": "Odpowiednio ubrany jesteś traktowany jako **ktoś z wyższych sfer niż rozmówca**, chyba że on też ma ten Talent (wtedy porównujecie Status).",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Błękitna Krew Maksimum", "to": "Błogosławieństwo (Boska Tradycja) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-blogoslawienstwo-boska-tradycja",
+    "title": "Błogosławieństwo (Boska Tradycja)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["religijne", "modlitwa", "błogosławieństwa"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Bóg odpowiada na proste modlitwy – używasz **błogosławieństw** swojego boga (rozdz. 7). Jedna boska tradycja na Talent.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Błogosławieństwo (Boska Tradycja) Maksimum", "to": "Błyskawiczny Strzał Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-blyskawiczny-strzal",
+    "title": "Błyskawiczny Strzał",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka dystansowa", "inicjatywa"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Broń Zasięgowa przy tym Talencie" },
+    "summary": "Z naładowaną bronią strzelasz **poza kolejnością Inicjatywy, przed wszystkimi**; zużywasz Akcję i Ruch najbliższej Tury. Kilka osób: pierwszy ma więcej wykupień, remis = jednocześnie.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Błyskawiczny Strzał Maksimum", "to": "Błyskotliwość Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-blyskotliwosc",
+    "title": "Błyskotliwość",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Inteligencja +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Błyskotliwość Maksimum", "to": "Celny Strzał Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-celny-strzal",
+    "title": "Celny Strzał",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka dystansowa", "obrażenia"],
+    "facts": { "Maksimum": "Bonus z Umiejętności Strzeleckich" },
+    "summary": "Broń strzelecka: **+Obrażenia = liczba wykupień**.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Celny Strzał Maksimum", "to": "Charyzmatyczny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-charyzmatyczny",
+    "title": "Charyzmatyczny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Ogłada +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Charyzmatyczny Maksimum", "to": "Chirurgia Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-chirurgia",
+    "title": "Chirurgia",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rany i leczenie", "chirurgia", "rany krytyczne"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Leczenie poza walką" },
+    "summary": "Pozwala leczyć Rany Krytyczne wymagające chirurga. Operacja: **Wydłużony Wymagający (+0) Test Leczenia**, zwykle **5–10 PS**. **Każdy Test: 1k10 obrażeń i Krwawienie** pacjenta – realne ryzyko śmierci. Potem Przeciętny (+20) Test Odporności pacjenta – porażka = **Pomniejsza Infekcja**.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Chirurgia Maksimum", "to": "Chodu! Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-chodu",
+    "title": "Chodu!",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ruch", "pościg", "ucieczka"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Atletyka podczas Ucieczki" },
+    "summary": "Podczas **Ucieczki** Szybkość traktowana jako **+1**.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Chodu! Maksimum", "to": "Cień Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-cien",
+    "title": "Cień",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["miasto", "śledztwo", "skradanie"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "wszystkie Testy śledzenia" },
+    "summary": "Śledzenie bez Testu Łączonego – rzut na **wyższą z Percepcji/Skradania**.",
+    "refs": [
+      { "src": "core", "page": 133, "from": "Cień Maksimum", "to": "Cios Mierzony Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-cios-mierzony",
+    "title": "Cios Mierzony",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "miejsce trafienia"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy" },
+    "summary": "Modyfikujesz **Miejsce Trafienia o ±10 za wykupienie** (2 wykupienia: 34 → 14 lub 54).",
+    "refs": [
+      { "src": "core", "page": 133, "pageEnd": 134, "from": "Cios Mierzony Maksimum", "to": "Cios Poniżej Pasa Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-cios-ponizej-pasa",
+    "title": "Cios Poniżej Pasa",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "bijatyka", "obrażenia"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała (Bijatyka)" },
+    "summary": "**+1 Obrażeń za wykupienie** przy trafieniu Bijatyką. W pojedynku bokserskim to oszustwo.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Cios Poniżej Pasa Maksimum", "to": "Czarownica! Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-czarownica",
+    "title": "Czarownica!",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["czarowanie", "magiczne", "czarownice"],
+    "facts": { "Maksimum": "Bonus z Siły Woli" },
+    "summary": "Samouk magii: **Język (Magiczny)** trafia na listę Umiejętności każdej Profesji (jeśli już był – Rozwinięcie **−5 PD**). W dowolnej chwili **Punkt Bohatera = rzucasz wybrane zaklęcie dowolnej Tradycji Magii Tajemnej** i dopisujesz je do znanych; tyle razy, ile wykupień.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Czarownica! Maksimum", "to": "Człowiek Guma Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-czlowiek-guma",
+    "title": "Człowiek Guma",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["akrobatyka"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Kuglarstwo lub Zwinność przy gibkości" },
+    "summary": "Przeciskasz się przez małe otwory, wyginasz kończyny – granice wyznacza MG i Test **Zwinności**.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Człowiek Guma Maksimum", "to": "Czujny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-czujny",
+    "title": "Czujny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Inicjatywa +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Czujny Maksimum", "to": "Czysta Dusza Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-czysta-dusza",
+    "title": "Czysta Dusza",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["chaos", "zepsucie"],
+    "facts": { "Maksimum": "Bonus z Siły Woli" },
+    "summary": "Przed Testem poddania się Zepsuciu możesz przyjąć **dodatkowe PZ = liczba wykupień**.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Czysta Dusza Maksimum", "to": "Czytanie z Ruchu Warg Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-czytanie-z-ruchu-warg",
+    "title": "Czytanie z Ruchu Warg",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["śledztwo", "percepcja"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Percepcja przy tym Talencie" },
+    "summary": "Widząc dolną część twarzy, **Test Percepcji** = rozumiesz, co mówi.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Czytanie z Ruchu Warg Maksimum", "to": "Czytanie/Pisanie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-czytanie-pisanie",
+    "title": "Czytanie/Pisanie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["wiedza", "język"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Czytasz i piszesz w każdym znanym języku (o ile ma pismo). Rzadkość w Starym Świecie.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Czytanie/Pisanie Maksimum", "to": "Defraudant Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-defraudant",
+    "title": "Defraudant",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przestępstwo", "ekonomia", "pomiędzy przygodami"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Inteligencja (Defraudacja)" },
+    "summary": "Przy zarabianiu (w grze lub Zajęcie Dochód): **Przeciwstawny Test Int vs pracodawca**. Wygrana: **2k10+PS p / 1k10+PS s / 1+PS zk** (wg obrotów). Pracodawca wygrywa o **+6 PS** = pieniądze masz, ale wpadłeś.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Defraudant Maksimum", "to": "Dobrze Przygotowany Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-dobrze-przygotowany",
+    "title": "Dobrze Przygotowany",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["wyposażenie"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy" },
+    "summary": "Tyle razy na sesję, ile wykupień: wyciągasz z plecaka potrzebny przedmiot o **obciążeniu 0**, niedawno możliwy do kupienia i niezwykły – i płacisz za niego teraz.",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Dobrze Przygotowany Maksimum", "to": "Doświadczony Wędrowiec (Wybrany Teren) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-doswiadczony-wedrowiec-wybrany-teren",
+    "title": "Doświadczony Wędrowiec (Wybrany Teren)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podróż", "dzicz"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Atletyka w podróży w tym terenie" },
+    "summary": "**Ignorujesz negatywne modyfikatory terenu** wybranego typu: Lasy, Pustynie, Moczary, Teren Kamienisty, Tundra, Wybrzeża…",
+    "refs": [
+      { "src": "core", "page": 134, "from": "Doświadczony Wędrowiec (Wybrany Teren) Maksimum", "to": "Dwie Bronie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-dwie-bronie",
+    "title": "Dwie Bronie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "dwie bronie"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Broń Biała/Zasięgowa przy ataku dwiema" },
+    "summary": "Jedną Akcją atakujesz **obiema broniami**: 1. atak normalnie; jeśli trafił i zadał obrażenia – 2. atak tym samym rzutem **z odwróconymi kośćmi** (34 → 43), z karą słabszej ręki (−20 bez Oburęczności); obrońca broni się ponownie. Po Krytyku pierwszego ataku rzut z Tabeli Krytyków służy jako rzut 2. ataku.\n- Do końca następnej Tury **−10 do obrony**.\n- **Przewaga tylko przy trafieniu oboma atakami.**",
+    "refs": [
+      { "src": "core", "page": 134, "pageEnd": 135, "from": "Dwie Bronie Maksimum", "to": "Etykieta (Grupa Społeczna) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-etykieta-grupa-spoleczna",
+    "title": "Etykieta (Grupa Społeczna)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "dwór i intryga"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma lub Plotkowanie (grupa)" },
+    "summary": "Odpowiednio ubrany i zachowujący się **wtapiasz się** w grupę: Gildie/Cechy, Kultyści, Przestępcy, Służba, Szlachta, Uczeni, Żołnierze… Bez Talentu jej członkowie łatwo cię rozpoznają (MG może dać karę do Ogłady).",
+    "refs": [
+      { "src": "core", "page": 135, "from": "Etykieta (Grupa Społeczna) Maksimum", "to": "Finta Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-finta",
+    "title": "Finta",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "szermierka"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała (Szermiercza) przy Fincie" },
+    "summary": "Akcja: **Przeciwstawny Test Broni Białej (Szermierczej)** vs Broń Biała uzbrojonego wroga. Wygrana: atakując go **do końca następnej Rundy dodajesz PS finty** do Testu ataku.",
+    "refs": [
+      { "src": "core", "page": 135, "from": "Finta Maksimum", "to": "Gadanina Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-gadanina",
+    "title": "Gadanina",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "stany"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma, by kogoś zagadać" },
+    "summary": "**Przeciwstawny Test Charyzmy vs Inteligencja**: sukces = cel **Oszołomiony** (1 poziom za każde wykupienie). Mija od razu, gdy przestaniesz mówić. Raz na osobę na scenę.",
+    "refs": [
+      { "src": "core", "page": 135, "from": "Gadanina Maksimum", "to": "Geniusz Arytmetyczny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-geniusz-arytmetyczny",
+    "title": "Geniusz Arytmetyczny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["handel", "gry"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Wycena, Hazard" },
+    "summary": "Dar do liczb – na sesji wolno ci używać kalkulatora.",
+    "refs": [
+      { "src": "core", "page": 135, "from": "Geniusz Arytmetyczny Maksimum", "to": "Gładkie Słówka Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-gladkie-slowka",
+    "title": "Gładkie Słówka",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "dwór i intryga"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma przy kłamaniu" },
+    "summary": "Kłamiąc Charyzmą, rozmówcy **nie mogą** wykonać Przeciwstawnego Testu Intuicji, by wykryć kłamstwo.",
+    "refs": [
+      { "src": "core", "page": 135, "from": "Gładkie Słówka Maksimum", "to": "Groźny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-grozny",
+    "title": "Groźny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "zastraszanie"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Zastraszanie" },
+    "summary": "Test Zastraszania: **+PS = liczba wykupień**.",
+    "refs": [
+      { "src": "core", "page": 135, "from": "Groźny Maksimum", "to": "Hulaka Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-hulaka",
+    "title": "Hulaka",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["karczma", "alkohol", "mocna głowa"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "Charyzma i Plotkowanie na przyjęciach, Mocna Głowa" },
+    "summary": "Możesz **odwrócić kości** nieudanego Testu Mocnej Głowy, jeśli da to sukces.",
+    "refs": [
+      { "src": "core", "page": 135, "from": "Hulaka Maksimum", "to": "Inspirujący Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-inspirujacy",
+    "title": "Inspirujący",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["bitwa", "dowodzenie", "wojsko"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Dowodzenie podczas wojny" },
+    "summary": "Mnożnik liczby żołnierzy pod wpływem Dowodzenia na wojnie: **1: ×5, 2: ×10, 3: ×20, 4: ×50, 5: ×100, 6: ×200, 7: ×500, 8: ×1000, 9: wszyscy, którzy cię słyszą**.",
+    "refs": [
+      { "src": "core", "page": 135, "pageEnd": 136, "from": "Inspirujący Maksimum", "to": "Intrygant Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-intrygant",
+    "title": "Intrygant",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["dwór i intryga", "śledztwo"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Inteligencja przy tym Talencie" },
+    "summary": "Raz na sesję pytasz MG o politykę i sieć powiązań; MG w tajemnicy testuje twoją **Inteligencję** – ilość informacji wg PS.",
+    "refs": [
+      { "src": "core", "page": 136, "from": "Intrygant Maksimum", "to": "Inwokacja (Boska Tradycja) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-inwokacja-boska-tradycja",
+    "title": "Inwokacja (Boska Tradycja)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["religijne", "modlitwa", "cuda"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Zyskujesz **1 Cud** swojego boga; kolejne za **100 PD × liczba znanych cudów** (rozdz. 7). Maks. 1. **Wyklucza Magię Prostą i Tajemną.** Porzucenie za 100 PD = utrata cudów i gniew boga.",
+    "refs": [
+      { "src": "core", "page": 136, "from": "Inwokacja (Boska Tradycja) Maksimum", "to": "Krasomówstwo Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-krasomowstwo",
+    "title": "Krasomówstwo",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "tłum", "charyzma"],
+    "facts": { "Maksimum": "Bonus z Ogłady" },
+    "summary": "Charyzma przy przemawianiu do tłumu: **+PS = liczba wykupień**.",
+    "refs": [
+      { "src": "core", "page": 136, "from": "Krasomówstwo Maksimum", "to": "Krzepki Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-krzepki",
+    "title": "Krzepki",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "obrażenia", "rany"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości" },
+    "summary": "Otrzymane obrażenia **−1 za wykupienie** – nawet gdy normalnie nic ich nie zmniejsza; **min. 1**.",
+    "refs": [
+      { "src": "core", "page": 136, "from": "Krzepki Maksimum", "to": "Łapówkarz Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-lapowkarz",
+    "title": "Łapówkarz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "przekupstwo"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Przekupstwo" },
+    "summary": "MG obniża bazową łapówkę o **10% za wykupienie** (min. 10% stawki).",
+    "refs": [
+      { "src": "core", "page": 136, "from": "Łapówkarz Maksimum", "to": "Mag Bitewny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-mag-bitewny",
+    "title": "Mag Bitewny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["czarowanie", "walka", "magiczne"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Raz na Turę rzucasz czar o **PZ ≤ 5 jako Akcję Darmową** (Test normalny); Akcja zostaje wolna. Bez drugiego czaru w tej Turze.",
+    "refs": [
+      { "src": "core", "page": 136, "from": "Mag Bitewny Maksimum", "to": "Magia Chaosu (Tradycja) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-magia-chaosu-tradycja",
+    "title": "Magia Chaosu (Tradycja)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["czarowanie", "chaos", "zepsucie", "magiczne"],
+    "facts": { "Maksimum": "Liczba dostępnych czarów w wybranej tradycji magii Chaosu" },
+    "summary": "Część duszy należy do Mrocznego Boga. Każde wykupienie: **100 PD → 1 czar** wybranej tradycji Chaosu (zwykle Nurgle, Slaanesh, Tzeentch) **i 1 Punkt Zepsucia**. Maks. = liczba czarów tradycji; zwykle tylko jedna tradycja Chaosu.",
+    "refs": [
+      { "src": "core", "page": 136, "from": "Magia Chaosu (Tradycja) Maksimum", "to": "Magia Prosta Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-magia-prosta",
+    "title": "Magia Prosta",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["czarowanie", "magiczne"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Znasz **BSW czarów Magii Prostej**. Kolejne: do BSW×1 znanych – **50 PD**, do BSW×2 – **100 PD**, do BSW×3 – **150 PD**… (BSW 3, znane 3: następny 50, kolejne trzy po 100).",
+    "refs": [
+      { "src": "core", "page": 136, "from": "Magia Prosta Maksimum", "to": "Magia Tajemna (Tradycja) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-magia-tajemna-tradycja",
+    "title": "Magia Tajemna (Tradycja)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["czarowanie", "magiczne", "kolegia magii"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Jedna z 8 tradycji – **Cienia, Metalu, Niebios, Ognia, Śmierci, Światła, Zwierząt, Życia** – albo Guślarstwo, Nekromancja. Koszt czaru: do BInt×1 znanych **100 PD**, do BInt×2 **200 PD**, do BInt×3 **300 PD**… (BInt 4: pierwsze 5 po 100, kolejne 4 po 200). Maks. 1; **wyklucza Błogosławieństwo i Inwokację**. Porzucenie za 100 PD = utrata czarów.",
+    "refs": [
+      { "src": "core", "page": 136, "pageEnd": 137, "from": "Magia Tajemna (Tradycja) Maksimum", "to": "Majętny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-majetny",
+    "title": "Majętny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ekonomia", "pomiędzy przygodami"],
+    "facts": { "Maksimum": "brak" },
+    "summary": "Przy zarabianiu (także Zajęcie Dochód) **+1 zk za poziom**.",
+    "refs": [
+      { "src": "core", "page": 137, "from": "Majętny Maksimum", "to": "Mały Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-maly",
+    "title": "Mały",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozmiar"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Jesteś niższy od większości – zasady Rozmiaru (Bestiariusz).",
+    "refs": [
+      { "src": "core", "page": 137, "from": "Mały Maksimum", "to": "Mistrz Charakteryzacji Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-mistrz-charakteryzacji",
+    "title": "Mistrz Charakteryzacji",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przestępstwo", "przebranie"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Występy (Aktorstwo) przy udawaniu kogoś" },
+    "summary": "Postawą, mimiką i ubiorem przestajesz przypominać siebie – nawet **bez zestawu do charakteryzacji**.",
+    "refs": [
+      { "src": "core", "page": 137, "from": "Mistrz Charakteryzacji Maksimum", "to": "Mistrz Rzemiosła (Rzemiosło) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-mistrz-rzemiosla-rzemioslo",
+    "title": "Mistrz Rzemiosła (Rzemiosło)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rzemiosło"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Testy": "Wydłużony Test tego Rzemiosła" },
+    "summary": "Wymagane PS w Wydłużonym Teście tego Rzemiosła **−1 za wykupienie**.",
+    "refs": [
+      { "src": "core", "page": 137, "from": "Mistrz Rzemiosła (Rzemiosło) Maksimum", "to": "Mistrz Walki Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-mistrz-walki",
+    "title": "Mistrz Walki",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "przewaga liczebna"],
+    "facts": { "Maksimum": "Bonus ze Zwinności" },
+    "summary": "Przy ustalaniu **przewagi liczebnej** liczysz się za **1 + liczba wykupień** osób – tylko gdy wrogów jest więcej niż twojej grupy.",
+    "refs": [
+      { "src": "core", "page": 137, "from": "Mistrz Walki Maksimum", "to": "Mocne Plecy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-mocne-plecy",
+    "title": "Mocne Plecy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["obciążenie", "siła"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Wioślarstwo lub Pływanie" },
+    "summary": "**+PS = wykupienia** w Przeciwstawnych Testach Siły; niesiesz **+Obciążenie = wykupienia**.",
+    "refs": [
+      { "src": "core", "page": 137, "from": "Mocne Plecy Maksimum", "to": "Morderczy Atak Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-morderczy-atak",
+    "title": "Morderczy Atak",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "rany krytyczne", "obrażenia"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy" },
+    "summary": "Zadając **Ranę Krytyczną**: **+Obrażenia = liczba wykupień**.",
+    "refs": [
+      { "src": "core", "page": 137, "from": "Morderczy Atak Maksimum", "to": "Mól Książkowy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-mol-ksiazkowy",
+    "title": "Mól Książkowy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["wiedza", "badania naukowe"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Badania Naukowe" },
+    "summary": "Możesz **odwrócić kości** nieudanego Testu Badań Naukowych, jeśli da to sukces.",
+    "refs": [
+      { "src": "core", "page": 137, "pageEnd": 138, "from": "Mól Książkowy Maksimum", "to": "Mówca Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-mowca",
+    "title": "Mówca",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "tłum", "charyzma"],
+    "facts": { "Maksimum": "Bonus z Ogłady" },
+    "summary": "Mnożnik liczby przekonanych przemową (Charyzma): **1: ×5, 2: ×10, 3: ×20, 4: ×50, 5: ×100, 6: ×200, 7: ×500, 8: ×1000, 9: wszyscy słyszący**.",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Mówca Maksimum", "to": "Musztra Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-musztra",
+    "title": "Musztra",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "przewaga", "wojsko"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała obok sojusznika z Musztrą" },
+    "summary": "Gdy wróg odbiera ci Przewagę, a stoisz obok aktywnego sojusznika z Musztrą – **zachowujesz 1 Przewagę za wykupienie**.",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Musztra Maksimum", "to": "Na Cztery Łapy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-na-cztery-lapy",
+    "title": "Na Cztery Łapy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ruch", "upadki"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Atletyka przy upadku" },
+    "summary": "Przy upadku Test **Atletyki**: sukces = wysokość do obrażeń **−1 m − 1 m za PS**.",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Na Cztery Łapy Maksimum", "to": "Naciągacz Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-naciagacz",
+    "title": "Naciągacz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "żebranie"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma (Żebractwo)" },
+    "summary": "Testy żebrania **co pół godziny** zamiast co godzinę.",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Naciągacz Maksimum", "to": "Naśladowca Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-nasladowca",
+    "title": "Naśladowca",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "przebranie", "język"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Występy (Aktorstwo) z akcentem" },
+    "summary": "Po dniu osłuchania się z gwarą: Test **Inicjatywy** (1/dzień) = naśladujesz akcent jak miejscowy.",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Naśladowca Maksimum", "to": "Niegodny Uwagi Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-niegodny-uwagi",
+    "title": "Niegodny Uwagi",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "status", "śledztwo"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Skradanie na widoku" },
+    "summary": "Zwyczajnie ubrany i zachowujący się – **osoby wyższego Statusu cię ignorują** (podsłuchiwanie!). W walce wyżsi Statusem **nie zdobywają Przewagi** za trafienie lub zranienie ciebie.",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Niegodny Uwagi Maksimum", "to": "Nienawiść (Grupa) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-nienawisc-grupa",
+    "title": "Nienawiść (Grupa)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["psychika", "uprzedzenia"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Siła Woli (opieranie się grupie)" },
+    "summary": "Czynnik Psychologiczny **Nienawiść** (s. 190) wobec grupy; każde wykupienie = nowa grupa: Banici, Czarownice, Ożywieńcy, Potwory, Sigmaryci, Zielonoskórzy, Zwierzoludzie…",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Nienawiść (Grupa) Maksimum", "to": "Nieubłagany Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-nieublagany",
+    "title": "Nieubłagany",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rany", "stany"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości" },
+    "summary": "Ignorujesz **1 Ranę z Krwawienia za wykupienie** (na Rundę).",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Nieubłagany Maksimum", "to": "Nieugięty Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-nieugiety",
+    "title": "Nieugięty",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "szarża", "obrażenia"],
+    "facts": { "Maksimum": "Bonus z Siły" },
+    "summary": "Podczas **Szarży**: **BS + liczba wykupień**.",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Nieugięty Maksimum", "to": "Nieustępliwy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-nieustepliwy",
+    "title": "Nieustępliwy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "przewaga", "ruch"],
+    "facts": { "Maksimum": "Bonus ze Zwinności" },
+    "summary": "**Odwrót Przewagą:** zachowujesz Przewagi = wykupienia i możesz się wycofać, **nawet mając mniej Przewagi** niż wróg.",
+    "refs": [
+      { "src": "core", "page": 138, "from": "Nieustępliwy Maksimum", "to": "Nieustraszony (typ wroga) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-nieustraszony-typ-wroga",
+    "title": "Nieustraszony (typ wroga)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["strach", "psychika", "groza"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Opanowanie vs Zastraszanie, Strach, Groza" },
+    "summary": "Jeden Przeciętny (+20) Test **Opanowania** = odporność na **Zastraszanie, Strach i Grozę** danej grupy wrogów (Banici, Czarownice, Strażnicy, Wampiry, Zielonoskórzy, Zwierzoludzie…).",
+    "refs": [
+      { "src": "core", "page": 138, "pageEnd": 139, "from": "Nieustraszony (typ wroga) Maksimum", "to": "Niewzruszony Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-niewzruszony",
+    "title": "Niewzruszony",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["broń prochowa", "panika", "wojsko"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Opanowanie przeciw panice prochowej" },
+    "summary": "Test Opanowania przeciw **Panice od broni prochowej** dopiero, gdy cię zrani – nie, gdy tylko do ciebie strzelają.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Niewzruszony Maksimum", "to": "Niezwykle Odporny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-niezwykle-odporny",
+    "title": "Niezwykle Odporny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Wytrzymałość +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Niezwykle Odporny Maksimum", "to": "Nos do Kłopotów Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-nos-do-klopotow",
+    "title": "Nos do Kłopotów",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["zaskoczenie", "intuicja", "karczma"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "każdy Test wykrywania kłopotów" },
+    "summary": "Test **Intuicji**, kto narobi problemów – przysługuje zawsze, nawet gdy coś innego go blokuje (MG może rzucać w ukryciu). Jeśli wypatrzony wichrzyciel zacznie walkę, **nie jesteś Zaskoczony**.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Nos do Kłopotów Maksimum", "to": "Numizmatyka Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-numizmatyka",
+    "title": "Numizmatyka",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["handel", "ekonomia"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Wycena monet" },
+    "summary": "Bez Testu znasz wartość monety; **Prosty** Test Wyceny wykrywa fałszywą (bez przeciwstawiania PS fałszerza).",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Numizmatyka Maksimum", "to": "Obieżyświat Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-obiezyswiat",
+    "title": "Obieżyświat",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podróż", "wiedza"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "dowolna Wiedza o okolicy" },
+    "summary": "**Wiedza (Lokalna)** na liście każdej Profesji (jeśli już jest – jedna dodatkowa); jej Rozwinięcia **−5 PD**. Np. Altdorf, Vorbergland, Ubersreik.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Obieżyświat Maksimum", "to": "Oburęczność Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-oburecznosc",
+    "title": "Oburęczność",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "dwie bronie"],
+    "facts": { "Maksimum": "2" },
+    "summary": "Kara słabszej ręki **−20 → −10**; drugie wykupienie – **brak kary**.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Oburęczność Maksimum", "to": "Odporność na Magię Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-odpornosc-na-magie",
+    "title": "Odporność na Magię",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["czarowanie", "magiczne"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości" },
+    "summary": "PS czarów rzucanych na ciebie **−2 za wykupienie** (w obszarze liczy się najwyższa Odporność). **Nie możesz** mieć Magii Tajemnej, Błogosławieństwa, Inwokacji, Magii Prostej ani Czarownicy!",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Odporność na Magię Maksimum", "to": "Odporność Psychiczna Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-odpornosc-psychiczna",
+    "title": "Odporność Psychiczna",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["determinacja", "psychika"],
+    "facts": { "Maksimum": "Bonus z Siły Woli" },
+    "summary": "Maks. **Determinacja +1 za wykupienie**.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Odporność Psychiczna Maksimum", "to": "Odporny na (Zagrożenie) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-odporny-na-zagrozenie",
+    "title": "Odporny na (Zagrożenie)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["choroba", "trucizna", "zepsucie"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "wszystkie przeciw temu zagrożeniu" },
+    "summary": "**Automatycznie zdajesz pierwszy Test** przeciw danemu zagrożeniu na sesji (Choroby, Magia, Mutacje, Trucizny…); gdy liczą się PS – PS = **BWt**.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Odporny na (Zagrożenie) Maksimum", "to": "Odwrócenie Szans Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-odwrocenie-szans",
+    "title": "Odwrócenie Szans",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "przewaga", "obrona"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała w obronie" },
+    "summary": "Wygrywając Przeciwstawny Test walki wręcz możesz zamiast +1 Przewagi **zabrać wrogowi całą jego Przewagę** – wtedy nie zadajesz obrażeń.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Odwrócenie Szans Maksimum", "to": "Ogłuszenie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-ogluszenie",
+    "title": "Ogłuszenie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "bijatyka"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała przy ogłuszaniu" },
+    "summary": "Bez kary za atak mierzony w głowę bronią z Zaletą **Ogłuszająca**; wszystkie **bronie improwizowane** są dla ciebie Ogłuszające.",
+    "refs": [
+      { "src": "core", "page": 139, "from": "Ogłuszenie Maksimum", "to": "Oko Łowcy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-oko-lowcy",
+    "title": "Oko Łowcy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["dzicz", "przetrwanie", "polowanie"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Tropienie i polowanie" },
+    "summary": "Na bogatych w zwierzynę ziemiach, mając czas i sprzęt, **automatycznie wyżywiasz siebie + tylu towarzyszy, ile wykupień**.",
+    "refs": [
+      { "src": "core", "page": 139, "pageEnd": 140, "from": "Oko Łowcy Maksimum", "to": "Percepcja Magiczna Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-percepcja-magiczna",
+    "title": "Percepcja Magiczna",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["magiczne", "wiatry magii"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "wykrywanie Wiatrów Magii" },
+    "summary": "Postrzegasz **Wiatry Magii** (s. 233).",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Percepcja Magiczna Maksimum", "to": "Pierwsza Pomoc Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-pierwsza-pomoc",
+    "title": "Pierwsza Pomoc",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rany i leczenie", "leczenie", "bandaże"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Leczenie w Rundzie walki" },
+    "summary": "Nieudany Test Leczenia z **Bandażami**: możesz **odwrócić kości**, jeśli da to sukces – ale maks. **+1 PS**.",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Pierwsza Pomoc Maksimum", "to": "Pilot Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-pilot",
+    "title": "Pilot",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podróż wodna", "żeglarstwo"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Wioślarstwo/Żeglarstwo na nieznanych wodach" },
+    "summary": "Nieudany Test na niepewnych wodach: **odwróć kości**, jeśli da to sukces (maks. +1 PS).",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Pilot Maksimum", "to": "Pilot Rzeczny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-pilot-rzeczny",
+    "title": "Pilot Rzeczny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podróż wodna", "rzeka"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Wiedza o rzece" },
+    "summary": "Przeprowadzasz jednostkę przez niebezpieczne wody **bez Testu, chyba że Trudność ≤ −10**. Z Wiedzą (Okolica) – w ogóle bez Testów.",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Pilot Rzeczny Maksimum", "to": "Poliglota Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-poliglota",
+    "title": "Poliglota",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["język", "społeczne"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Języki (wszystkie)" },
+    "summary": "Miesiąc obcowania z językiem + udany Test **Inteligencji** (raz na miesiąc) = ten Język traktujesz jak **Umiejętność Podstawową**. Nie dotyczy Języka (Magicznego).",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Poliglota Maksimum", "to": "Pomocny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-pomocny",
+    "title": "Pomocny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "status", "dwór i intryga"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Testy społeczne wobec wyższych w hierarchii" },
+    "summary": "Udany Test wpływu na osobę o **wyższym Statusie**: PS normalnie **albo = cyfra jedności** (46 → 6 PS).",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Pomocny Maksimum", "to": "Porywająca Gorliwość Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-porywajaca-gorliwosc",
+    "title": "Porywająca Gorliwość",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "tłum", "religijne"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma o ważnej dla ciebie sprawie" },
+    "summary": "Mówiąc o swojej pasji lub wierze, przy Talencie **Mówca** liczysz **podwojoną Ogładę**.",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Porywająca Gorliwość Maksimum", "to": "Posłuch u Zwierząt Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-posluch-u-zwierzat",
+    "title": "Posłuch u Zwierząt",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["zwierzęta", "oswajanie"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Oswajanie" },
+    "summary": "Nieszkolone do agresji istoty z Cechą **Zwierzę** uspokajają się przy tobie – chyba że ból, napaść, natura lub młode.",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Posłuch u Zwierząt Maksimum", "to": "Precyzyjne Inkantowanie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-precyzyjne-inkantowanie",
+    "title": "Precyzyjne Inkantowanie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["czarowanie", "magiczne"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Język (Magiczny) przy rzucaniu" },
+    "summary": "**Dublet przy udanym** Teście Języka (Magicznego) **nie wywołuje Manifestacji**.",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Precyzyjne Inkantowanie Maksimum", "to": "Prosto Między Oczy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-prosto-miedzy-oczy",
+    "title": "Prosto Między Oczy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka dystansowa", "miejsce trafienia"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Przy trafieniu Bronią Zasięgową **wybierasz Miejsce Trafienia** zamiast odwracać kości.",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Prosto Między Oczy Maksimum", "to": "Przekonujący Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-przekonujacy",
+    "title": "Przekonujący",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "charyzma"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma w debacie" },
+    "summary": "Udany Test Charyzmy w sporze: PS normalnie **albo = cyfra jedności** (24 → 4 PS).",
+    "refs": [
+      { "src": "core", "page": 140, "from": "Przekonujący Maksimum", "to": "Przestępca Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-przestepca",
+    "title": "Przestępca",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przestępstwo", "status", "ekonomia"],
+    "facts": { "Maksimum": "brak" },
+    "summary": "Dodatkowy dochód (zarabianie, Zajęcie Dochód) za każde wykupienie wg poziomu Profesji: **1: +2k10 p, 2: +1k10 s, 3: +2k10 s, 4: +1 zk**. Ale inni uznają cię za **niższy Status** (chyba że też mają ten Talent), a straż patrzy ci na ręce. Pozbycie się: za zgodą MG tyle PD, ile kosztował.",
+    "refs": [
+      { "src": "core", "page": 140, "pageEnd": 141, "from": "Przestępca Maksimum", "to": "Przyrządzanie Mikstur Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-przyrzadzanie-mikstur",
+    "title": "Przyrządzanie Mikstur",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["aptekarstwo", "pomiędzy przygodami"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Rzemiosło (Aptekarstwo)" },
+    "summary": "Jedno darmowe Zajęcie **Wytwórstwo** z Rzemiosłem (Aptekarstwo) **bez Warsztatu**.",
+    "refs": [
+      { "src": "core", "page": 141, "from": "Przyrządzanie Mikstur Maksimum", "to": "Riposta Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-riposta",
+    "title": "Riposta",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "obrona", "szermierka"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Broń Biała w obronie" },
+    "summary": "Bronią z Zaletą **Szybka** możesz **zadać obrażenia, broniąc się** – jak przy własnej Akcji. Tyle razy na Rundę, ile wykupień.",
+    "refs": [
+      { "src": "core", "page": 141, "from": "Riposta Maksimum", "to": "Rozbrojenie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-rozbrojenie",
+    "title": "Rozbrojenie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "szermierka"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Broń Biała przy rozbrajaniu" },
+    "summary": "Akcja: **Przeciwstawny Test Broni Białej**. Wygrana: broń wroga odlatuje **1k5 m** losowo; **+2 PS** – ty wybierasz odległość, **+4 PS** – też kierunek, **+6 PS** – łapiesz ją (wolną ręką). Nie działa na nieuzbrojonych i większych od ciebie.",
+    "refs": [
+      { "src": "core", "page": 141, "from": "Rozbrojenie Maksimum", "to": "Rozpoznanie Artefaktu Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-rozpoznanie-artefaktu",
+    "title": "Rozpoznanie Artefaktu",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["magiczne", "artefakty"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Intuicja przy artefaktach" },
+    "summary": "Dotykając przedmiotu – Test **Intuicji**: każdy PS = jedna zasada magiczna przedmiotu. Zwykle 1 Test na artefakt.",
+    "refs": [
+      { "src": "core", "page": 141, "from": "Rozpoznanie Artefaktu Maksimum", "to": "Rozproszenie Uwagi Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-rozproszenie-uwagi",
+    "title": "Rozproszenie Uwagi",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "przewaga"],
+    "facts": { "Maksimum": "Bonus ze Zwinności" },
+    "summary": "Zamiast **Ruchu**: Przeciwstawny Test **Atletyki vs Opanowanie** – wygrana = wróg **nie zdobywa Przewagi** do końca następnej Rundy.",
+    "refs": [
+      { "src": "core", "page": 141, "from": "Rozproszenie Uwagi Maksimum", "to": "Ruchliwe dłonie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-ruchliwe-dlonie",
+    "title": "Ruchliwe dłonie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przestępstwo", "zwinne palce"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Testy": "Zwinne Palce, Bijatyka dla dotknięcia" },
+    "summary": "Postronni **nie mają biernego Testu Percepcji** przeciw twoim Zwinnym Palcom (chyba że cię podejrzewają). Bijatyka, by dotknąć wroga: **+10 za wykupienie**.",
+    "refs": [
+      { "src": "core", "page": 141, "from": "Ruchliwe dłonie Maksimum", "to": "Rybak Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-rybak",
+    "title": "Rybak",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przetrwanie", "woda", "prowiant"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "rybołówstwo" },
+    "summary": "Przy dużym akwenie **godzina dziennie** łowienia wyżywi **ciebie + tylu, ile wykupień**; więcej – zasady zbieractwa (s. 129).",
+    "refs": [
+      { "src": "core", "page": 141, "from": "Rybak Maksimum", "to": "Sekretna Tożsamość Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-sekretna-tozsamosc",
+    "title": "Sekretna Tożsamość",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "status", "przebranie", "dwór i intryga"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Występy (Aktorstwo) dla wiarygodności" },
+    "summary": "Masz alter ego z inną Profesją (zgoda MG): odpowiednio ubrany używasz **jej Statusu** (także ignorujesz Przestępcę). Spotkanie kogoś, kto może cię przejrzeć – Test Występów (Aktorstwo). +1 tożsamość za wykupienie.",
+    "refs": [
+      { "src": "core", "page": 141, "pageEnd": 142, "from": "Sekretna Tożsamość Maksimum", "to": "Silne Nogi Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-silne-nogi",
+    "title": "Silne Nogi",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ruch", "skok"],
+    "facts": { "Maksimum": "Bonus z Siły" },
+    "summary": "**+PS = wykupienia** do Testów Atletyki przy skokach.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Silne Nogi Maksimum", "to": "Silny Cios Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-silny-cios",
+    "title": "Silny Cios",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "obrażenia"],
+    "facts": { "Maksimum": "Bonus z Siły" },
+    "summary": "Bronią do walki wręcz **+Obrażenia = wykupienia**.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Silny Cios Maksimum", "to": "Skrócenie Dystansu Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-skrocenie-dystansu",
+    "title": "Skrócenie Dystansu",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "długość broni"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Testy": "wchodzenie w zasięg, walka kontaktowa" },
+    "summary": "**Ignorujesz kary za dłuższą broń wroga**; w opcjonalnej walce kontaktowej (s. 297) **+10** do trafienia.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Skrócenie Dystansu Maksimum", "to": "Słuch Absolutny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-sluch-absolutny",
+    "title": "Słuch Absolutny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["występy", "język"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Występy (Śpiewanie), języki tonalne" },
+    "summary": "Bezbłędnie powtarzasz i rozpoznajesz melodie. **Występy (Śpiewanie)** na liście każdej Profesji; jeśli już jest – Rozwinięcia **−5 PD**.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Słuch Absolutny Maksimum", "to": "Snajper Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-snajper",
+    "title": "Snajper",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka dystansowa", "dystans"],
+    "facts": { "Maksimum": "4", "Testy": "Broń Strzelecka na zasięg daleki/bardzo daleki" },
+    "summary": "Zasięg **daleki – bez kar**, **bardzo daleki – połowa kar**. Maks. 4.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Snajper Maksimum", "to": "Sprężynka Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-sprezynka",
+    "title": "Sprężynka",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "powalenie"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Po otrzymaniu **Powalenia**: Wymagający (+0) Test **Atletyki** = od razu wstajesz. Mod.: **−10 za każde 10 S wroga ponad twoją Wt**, **+10 za każde 10**, o ile S < twoja Wt.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Sprężynka Maksimum", "to": "Straszny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-straszny",
+    "title": "Straszny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["strach", "psychika"],
+    "facts": { "Maksimum": "Bonus z Siły" },
+    "summary": "Gdy chcesz, wywołujesz **Strach (1)**; każde wykupienie **+1**.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Straszny Maksimum", "to": "Strzał Przebijający Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-strzal-przebijajacy",
+    "title": "Strzał Przebijający",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka dystansowa", "pancerz"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy" },
+    "summary": "Trafiając Bronią Zasięgową, **ignorujesz PP = wykupienia**.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Strzał Przebijający Maksimum", "to": "Strzał w Dziesiątkę Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-strzal-w-dziesiatke",
+    "title": "Strzał w Dziesiątkę",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka dystansowa", "rozmiar"],
+    "facts": { "Maksimum": "1" },
+    "summary": "**Brak kar za Rozmiar** celu przy strzelaniu.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Strzał w Dziesiątkę Maksimum", "to": "Strzelec Wyborowy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-strzelec-wyborowy",
+    "title": "Strzelec Wyborowy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowe **US +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Strzelec Wyborowy Maksimum", "to": "Szał Bojowy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szal-bojowy",
+    "title": "Szał Bojowy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "szał bojowy", "psychika"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Możesz wpadać w **Szał Bojowy** (Psychologia, s. 190).",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Szał Bojowy Maksimum", "to": "Szczęście Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szczescie",
+    "title": "Szczęście",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["szczęście"],
+    "facts": { "Maksimum": "Bonus z Ogłady" },
+    "summary": "Maks. Szczęście = **Przeznaczenie + liczba wykupień**.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Szczęście Maksimum", "to": "Szczur Tunelowy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szczur-tunelowy",
+    "title": "Szczur Tunelowy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podziemia", "skradanie"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Skradanie pod ziemią" },
+    "summary": "W tunelach i kanałach wokół **nie ma biernych Testów Percepcji** przeciw twojemu Skradaniu – tylko aktywne szukanie.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Szczur Tunelowy Maksimum", "to": "Szósty Zmysł Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szosty-zmysl",
+    "title": "Szósty Zmysł",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["zaskoczenie", "intuicja"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Intuicja przy Szóstym Zmyśle" },
+    "summary": "MG wykonuje za ciebie sekretny Test **Intuicji** i ostrzega przed niebezpieczeństwem; udany Test Intuicji = **nie jesteś Zaskoczony**.",
+    "refs": [
+      { "src": "core", "page": 142, "from": "Szósty Zmysł Maksimum", "to": "Szuler Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szuler",
+    "title": "Szuler",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["gry", "hazard", "karczma"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Hazard i Zwinne Palce w kartach" },
+    "summary": "Udany Test Hazardu/Zwinnych Palców w kartach: PS normalnie **albo = cyfra jedności**. Przy prawdziwych kartach na sesji: **+karty = wykupienia**, zostawiasz najlepsze.",
+    "refs": [
+      { "src": "core", "page": 142, "pageEnd": 143, "from": "Szuler Maksimum", "to": "Szuler Kościany Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szuler-kosciany",
+    "title": "Szuler Kościany",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["gry", "hazard", "karczma"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Hazard lub Zwinne Palce w kościach" },
+    "summary": "Gra w kości: PS normalnie **albo = cyfra jedności**. Przy prawdziwych kościach: **+kości = wykupienia**, wybierasz najlepsze.",
+    "refs": [
+      { "src": "core", "page": 143, "from": "Szuler Kościany Maksimum", "to": "Szybki Refleks Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szybki-refleks",
+    "title": "Szybki Refleks",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Zwinność +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 143, "from": "Szybki Refleks Maksimum", "to": "Szybkie Czytanie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szybkie-czytanie",
+    "title": "Szybkie Czytanie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["wiedza", "badania naukowe"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Badania Naukowe i Język przy szybkim czytaniu" },
+    "summary": "Możesz **odwrócić kości** nieudanego Testu Badań Naukowych. W walce czytasz na Rundę **PS z Testu Języka + wykupienia** stron (min. 1).",
+    "refs": [
+      { "src": "core", "page": 143, "from": "Szybkie Czytanie Maksimum", "to": "Szybkie Przeładowanie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szybkie-przeladowanie",
+    "title": "Szybkie Przeładowanie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka dystansowa"],
+    "facts": { "Maksimum": "Bonus ze Zręczności" },
+    "summary": "**+PS = wykupienia** do Testów przeładowania broni dystansowej.",
+    "refs": [
+      { "src": "core", "page": 143, "from": "Szybkie Przeładowanie Maksimum", "to": "Szybkobiegacz Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szybkobiegacz",
+    "title": "Szybkobiegacz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ruch", "bieg", "pościg"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Atletyka przy Biegu" },
+    "summary": "Podczas **Biegu** Szybkość traktowana jako **+1**.",
+    "refs": [
+      { "src": "core", "page": 143, "from": "Szybkobiegacz Maksimum", "to": "Szycha Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-szycha",
+    "title": "Szycha",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przestępstwo", "status"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Talent **Przestępca nie obniża** twojego Statusu.",
+    "refs": [
+      { "src": "core", "page": 143, "from": "Szycha Maksimum", "to": "Świetny Pływak Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-swietny-plywak",
+    "title": "Świetny Pływak",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["woda", "pływanie", "tonięcie"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Pływanie" },
+    "summary": "Czas wstrzymania oddechu: **BWt + wykupienia**.",
+    "refs": [
+      { "src": "core", "page": 143, "from": "Świetny Pływak Maksimum", "to": "Święta Nienawiść Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-swieta-nienawisc",
+    "title": "Święta Nienawiść",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["religijne", "cuda", "obrażenia"],
+    "facts": { "Maksimum": "Bonus z Ogłady" },
+    "summary": "Twoje **cuda zadają +1 Obrażeń** za wykupienie.",
+    "refs": [
+      { "src": "core", "page": 143, "from": "Święta Nienawiść Maksimum", "to": "Święte Wizje Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-swiete-wizje",
+    "title": "Święte Wizje",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["religijne", "intuicja"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Intuicja na świętej ziemi" },
+    "summary": "Zawsze wiesz, gdy wchodzisz na **świętą ziemię**; Test **Intuicji** = wizja okolicy i jej najważniejszej przeszłości.",
+    "refs": [
+      { "src": "core", "page": 143, "pageEnd": 144, "from": "Święte Wizje Maksimum", "to": "Talent Artystyczny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-talent-artystyczny",
+    "title": "Talent Artystyczny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["sztuka"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Testy": "Sztuka (dowolna)" },
+    "summary": "Szkicujesz od ręki (afisze ściganych, dzienniki rysunkowe). **Sztuka (Dowolna)** na liście każdej Profesji; jeśli już jest – Rozwinięcia **−5 PD**.",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Talent Artystyczny Maksimum", "to": "Tarczownik Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-tarczownik",
+    "title": "Tarczownik",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "tarcza", "przewaga"],
+    "facts": { "Maksimum": "Bonus z Siły" },
+    "summary": "Bronisz się **tarczą** i przegrywasz Test Przeciwstawny – mimo to **+Przewaga = wykupienia**.",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Tarczownik Maksimum", "to": "Towarzyski Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-towarzyski",
+    "title": "Towarzyski",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "plotkowanie"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Plotkowanie z wędrowcami" },
+    "summary": "Możesz **odwrócić kości** nieudanego Testu Plotkowania, jeśli da to sukces.",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Towarzyski Maksimum", "to": "Tragarz Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-tragarz",
+    "title": "Tragarz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["obciążenie", "siła"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Siła przy podnoszeniu" },
+    "summary": "Udźwig (punkty Obciążenia) **+2 za wykupienie**.",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Tragarz Maksimum", "to": "Traper Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-traper",
+    "title": "Traper",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["pułapki", "dzicz", "percepcja"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Percepcja (pułapki), Zastawianie Pułapek" },
+    "summary": "Test **Percepcji** na wnyki i pułapki **bez deklarowania szukania** (MG może rzucać za ciebie).",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Traper Maksimum", "to": "Twardziel Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-twardziel",
+    "title": "Twardziel",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rany", "żywotność"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości" },
+    "summary": "**Żywotność + BWt** na wykupienie (rośnie razem z BWt).",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Twardziel Maksimum", "to": "Ulicznik Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-ulicznik",
+    "title": "Ulicznik",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["miasto", "skradanie", "przestępstwo"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Skradanie (Miasto)" },
+    "summary": "Możesz **odwrócić kości** nieudanego Testu Skradania (Miasto), jeśli da to sukces.",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Ulicznik Maksimum", "to": "Urodzony w Siodle Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-urodzony-w-siodle",
+    "title": "Urodzony w Siodle",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka konna", "jeździectwo"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Jeździectwo (Konie) w walce" },
+    "summary": "Z Jeździectwem kierujesz koniem tak, by wykonał **Akcję** (nie tylko Ruch) – **bez Testu**.",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Urodzony w Siodle Maksimum", "to": "Urodzony Wojownik Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-urodzony-wojownik",
+    "title": "Urodzony Wojownik",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Walka Wręcz +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 144, "from": "Urodzony Wojownik Maksimum", "to": "Urodzony Żeglarz Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-urodzony-zeglarz",
+    "title": "Urodzony Żeglarz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podróż wodna"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "opieranie się chorobie morskiej" },
+    "summary": "W spokojne dni **bez Testów choroby morskiej**; w sztorm lub przy magii – bez kar do opierania się jej.",
+    "refs": [
+      { "src": "core", "page": 144, "pageEnd": 145, "from": "Urodzony Żeglarz Maksimum", "to": "Waleczne Serce Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-waleczne-serce",
+    "title": "Waleczne Serce",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["strach", "panika"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Opanowanie przeciw Panice" },
+    "summary": "Test Opanowania, by zrzucić **Panikę**, także **na koniec swojej Tury** (oprócz końca Rundy).",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Waleczne Serce Maksimum", "to": "Walka w Ciasnocie Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-walka-w-ciasnocie",
+    "title": "Walka w Ciasnocie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "podziemia", "unik"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Unik w ciasnej przestrzeni" },
+    "summary": "**Brak kar** do Broni Białej w ciasnocie (tunele, okopy, jamy); możesz **Unikać** nawet bez miejsca.",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Walka w Ciasnocie Maksimum", "to": "Widzenie w Ciemności Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-widzenie-w-ciemnosci",
+    "title": "Widzenie w Ciemności",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ciemność", "percepcja"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Percepcja przy słabym świetle" },
+    "summary": "Przy choćby słabym świetle (gwiazdy, księżyc) **widzisz wyraźnie na 20 m za wykupienie**; każde źródło światła sięga dla ciebie **+20 m dalej**.",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Widzenie w Ciemności Maksimum", "to": "Wieża Pamięci Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wieza-pamieci",
+    "title": "Wieża Pamięci",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["wiedza", "gry"],
+    "facts": { "Maksimum": "Bonus z Inteligencji" },
+    "summary": "Technika kultu Vereny z korzeni Hoeth. Ciąg faktów **do wartości Int** – bez Testu; każde kolejne 10 – Test Int: **+60 / +40 / +20…**. Hazard: **+20 do +60** gdy pamięć pomaga. Każde wykupienie = dodatkowy ciąg.",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Wieża Pamięci Maksimum", "to": "Wilk Morski Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wilk-morski",
+    "title": "Wilk Morski",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podróż wodna", "żeglarstwo"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Żeglarstwo (statki morskie)" },
+    "summary": "Bez kar za pogodę i kołysanie; liczysz się za **dwóch członków załogi** na morzu.",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Wilk Morski Maksimum", "to": "Władcza Postura Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wladcza-postura",
+    "title": "Władcza Postura",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["społeczne", "dowodzenie", "status"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Dowodzenie" },
+    "summary": "Niżsi Statusem **nie mogą przeciwstawić SW** twojemu Dowodzeniu.",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Władcza Postura Maksimum", "to": "Włóczykij Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wloczykij",
+    "title": "Włóczykij",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["dzicz", "skradanie"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Testy": "Skradanie na wsi" },
+    "summary": "W dziczy **brak biernych Testów Percepcji** przeciw twojemu Skradaniu (chyba że ktoś stoi na straży lub szuka).",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Włóczykij Maksimum", "to": "Wodniak Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wodniak",
+    "title": "Wodniak",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podróż wodna", "rzeka", "żeglarstwo"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Żeglarstwo na rzece" },
+    "summary": "Na jednostkach rzecznych bez kar za fale i kołysanie; liczysz się za **dwóch członków załogi**.",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Wodniak Maksimum", "to": "Woltyżerka Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-woltyzerka",
+    "title": "Woltyżerka",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka konna", "jeździectwo", "unik"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Unik na koniu, Jeździectwo (Konie)" },
+    "summary": "W siodle możesz testować **Kuglarstwo**, **bez kary do Uniku**; Ruch na koniu możesz wykonać **na początku Rundy**.",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Woltyżerka Maksimum", "to": "Wódz Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wodz",
+    "title": "Wódz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["bitwa", "dowodzenie", "wojsko"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Dowodzenie podczas wojny" },
+    "summary": "Widzący cię podkomendni: w jednym Teście **SW na Rundę +PS = wykupienia**. Żołnierz korzysta tylko z jednego dowódcy.",
+    "refs": [
+      { "src": "core", "page": 145, "from": "Wódz Maksimum", "to": "Wróżba Losu Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wrozba-losu",
+    "title": "Wróżba Losu",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["śmierć", "religijne"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Czarnowidz Morra przepowiedział twą zgubę (ustalcie z MG). Jeśli postać zginie w okolicznościach podobnych do przepowiedni, **następna postać dostaje połowę PD** zdobytych przez nią w grze.",
+    "refs": [
+      { "src": "core", "page": 145, "pageEnd": 146, "from": "Wróżba Losu Maksimum", "to": "Wstrzemięźliwy Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wstrzemiezliwy",
+    "title": "Wstrzemięźliwy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przetrwanie", "głód"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "Odporność przeciw głodowi" },
+    "summary": "Pół racji bez skutków głodu; Testy głodu **co 3 dni** zamiast co 2.",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wstrzemięźliwy Maksimum", "to": "Wściekły Atak Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wsciekly-atak",
+    "title": "Wściekły Atak",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "przewaga"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Broń Biała przy dodatkowych atakach" },
+    "summary": "Raz na Rundę po trafieniu wręcz: wydaj **Przewagę albo Ruch** → od razu **dodatkowy atak**.",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wściekły Atak Maksimum", "to": "Wtargnięcie z Włamaniem Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wtargniecie-z-wlamaniem",
+    "title": "Wtargnięcie z Włamaniem",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przestępstwo", "obrażenia"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Broń Biała przy niszczeniu przedmiotów" },
+    "summary": "**+1 Obrażeń za wykupienie** przy wybijaniu okien, wyważaniu drzwi, podważaniu skrzyń.",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wtargnięcie z Włamaniem Maksimum", "to": "Wyborny Wspinacz Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wyborny-wspinacz",
+    "title": "Wyborny Wspinacz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ruch", "wspinaczka"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Wspinaczka" },
+    "summary": "Wspinasz się na pozornie niezdobyte ściany; **brak kar** za trudną powierzchnię.",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wyborny Wspinacz Maksimum", "to": "Wyczucie Kierunku Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wyczucie-kierunku",
+    "title": "Wyczucie Kierunku",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["podróż", "nawigacja"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Nawigacja" },
+    "summary": "Zawsze wiesz, gdzie północ, mając jakąkolwiek wskazówkę (gwiazdy, drzewa).",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wyczucie Kierunku Maksimum", "to": "Wyczulony Zmysł Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wyczulony-zmysl",
+    "title": "Wyczulony Zmysł",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["percepcja", "śledztwo"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Percepcja tym zmysłem" },
+    "summary": "Jeden zmysł nadludzko wyostrzony: Test Percepcji wykrywa to, co umyka innym (daleki orzeł, ślad trucizny, bicie serca myszy).",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wyczulony Zmysł Maksimum", "to": "Wykrywanie Magii Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wykrywanie-magii",
+    "title": "Wykrywanie Magii",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["magiczne", "intuicja"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Intuicja przy wykrywaniu czarodziejów" },
+    "summary": "Przeciętny (+20) Test **Intuicji** przy spotkaniu = wyczuwasz zdolności magiczne; **+6 PS** – też najwyższą Specjalizację Splatania Magii.",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wykrywanie Magii Maksimum", "to": "Wytrwały Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wytrwaly",
+    "title": "Wytrwały",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["przetrwanie", "podróż"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "Odporność przy trudach" },
+    "summary": "**Podwajasz czas** wytrzymania trudów zapewniony przez udany Test Odporności (jazda, pogoda, rytuały).",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wytrwały Maksimum", "to": "Wytwórca Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-wytworca",
+    "title": "Wytwórca",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rzemiosło"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Testy": "Rzemiosło (dowolne)" },
+    "summary": "Dane **Rzemiosło** na liście Profesji; jeśli już jest – Rozwinięcia **−5 PD**.",
+    "refs": [
+      { "src": "core", "page": 146, "from": "Wytwórca Maksimum", "to": "Z Bata Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-z-bata",
+    "title": "Z Bata",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["pościg", "powożenie", "jeździectwo"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Testy": "Powożenie/Jeździectwo przy Ucieczce lub Biegu" },
+    "summary": "Zwierzę popędzane batem przy Ucieczce lub Biegu: **Szybkość +1**.",
+    "refs": [
+      { "src": "core", "page": 146, "pageEnd": 147, "from": "Z Bata Maksimum", "to": "Zabójca Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zabojca",
+    "title": "Zabójca",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "rozmiar", "rany krytyczne", "potwory"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Do Obrażeń możesz użyć **BWt wroga zamiast swojej BS**, jeśli wyższa. Krytyk na **większym** wrogu: **Obrażenia × liczba kategorii Rozmiaru różnicy** (po wszystkich modyfikatorach).",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Zabójca Maksimum", "to": "Zbicie Broni Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zbicie-broni",
+    "title": "Zbicie Broni",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "przewaga", "szermierka"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała przy zbijaniu broni" },
+    "summary": "Akcja, deklarowana przed rzutem: **Test Broni Białej** (nie przeciwstawny) – wróg traci **1 Przewagę + 1 za każdy PS**. Nie na nieuzbrojonych i większych.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Zbicie Broni Maksimum", "to": "Zejście z Linii Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zejscie-z-linii",
+    "title": "Zejście z Linii",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "unik", "związanie walką"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Unik przy tym Talencie" },
+    "summary": "Wygrany Przeciwstawny Test **Uniku** = przesuwasz się **do 2 m**, **nie jesteś Związany** i wrogowie nie mają darmowych ataków.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Zejście z Linii Maksimum", "to": "Zimna krew Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zimna-krew",
+    "title": "Zimna krew",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Siła Woli +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Zimna krew Maksimum", "to": "Złota Rączka Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zlota-raczka",
+    "title": "Złota Rączka",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rzemiosło"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Testy": "Rzemiosło przy naprawach" },
+    "summary": "Przy **naprawach** wszystkie niemagiczne Rzemiosła traktujesz jak **Podstawowe**.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Złota Rączka Maksimum", "to": "Zmysł Bitewny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zmysl-bitewny",
+    "title": "Zmysł Bitewny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "zaskoczenie", "percepcja"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Percepcja w walce" },
+    "summary": "Wymagający (+0) Test **Percepcji** = **nie jesteś Zaskoczony**.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Zmysł Bitewny Maksimum", "to": "Zmysł Magii Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zmysl-magii",
+    "title": "Zmysł Magii",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["czarowanie", "magiczne"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Splatanie Magii (dowolny Wiatr)" },
+    "summary": "**Dublet przy udanym** Splataniu Magii **nie wywołuje Manifestacji**.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Zmysł Magii Maksimum", "to": "Znawca (Wiedza) Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-znawca-wiedza",
+    "title": "Znawca (Wiedza)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["wiedza"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Wiedza (wybrana)" },
+    "summary": "Bez Testu przytaczasz **tyle prawdziwych faktów, ile wykupień**; udany Test daje więcej.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Znawca (Wiedza) Maksimum", "to": "Zręczny Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zreczny",
+    "title": "Zręczny",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["rozwój postaci", "cechy"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Początkowa **Zręczność +5** na stałe.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Zręczny Maksimum", "to": "Żelazna Szczęka Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zelazna-szczeka",
+    "title": "Żelazna Szczęka",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "stany"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "Odporność przeciw Oszołomieniu" },
+    "summary": "Gdy coś nakłada **Oszołomienie**: Wymagający (+0) Test **Wytrzymałości** = ignorujesz 1 poziom + 1 za każdy PS.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Żelazna Szczęka Maksimum", "to": "Żelazna Wola Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zelazna-wola",
+    "title": "Żelazna Wola",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["strach", "zastraszanie", "psychika"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Opanowanie przeciw Zastraszaniu" },
+    "summary": "Zastraszanie **nie wywołuje u ciebie Strachu** i nie ucisza cię.",
+    "refs": [
+      { "src": "core", "page": 147, "from": "Żelazna Wola Maksimum", "to": "Żyłka Handlowa Maksimum" }
+    ]
+  },
+  {
+    "id": "talent-zylka-handlowa",
+    "title": "Żyłka Handlowa",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["handel", "targowanie", "ekonomia"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Targowanie" },
+    "summary": "Targując się, zmieniasz cenę o **dodatkowe 10%** (MG może ograniczyć poniżej kosztów kupca).",
+    "refs": [
+      { "src": "core", "page": 147, "pageEnd": 148, "from": "Żyłka Handlowa Maksimum", "to": "• ZASADY •" }
+    ]
+  }
+]

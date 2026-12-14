@@ -1,0 +1,415 @@
+[
+  {
+    "id": "wydarzenie-sprzymierzeniec-przed-sadem",
+    "title": "Sprzymierzeniec przed sądem",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "sąd i kara", "przysługi"],
+    "facts": { "k100": "01–03" },
+    "summary": "Sprzymierzeniec (wybór MG) oskarżony o straszną zbrodnię. Prawnik z licencją: 1 Zajęcie + Przeciętny (+20) Test **Wiedzy (Prawo)**; inaczej **3 Zajęcia drużyny**. Uwolnienie = **Duża Przysługa** u was; porażka = sprzymierzeniec zawiśnie.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "01–03: Sprzymierzeniec przed sądem", "to": "04–06: Tajemnicza aukcja" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-tajemnicza-aukcja",
+    "title": "Tajemnicza aukcja",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "handel"],
+    "groups": ["uczeni"],
+    "facts": { "k100": "04–06" },
+    "summary": "Stara książka z majątku zmarłego za **10 zk**. Korzyści wg MG; każdy Uczony z Zajęciem Zgłębianie wiedzy **+20** do Testu.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "04–06: Tajemnicza aukcja", "to": "07–10: Zdrada!" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-zdrada",
+    "title": "Zdrada!",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami"],
+    "facts": { "k100": "07–10" },
+    "summary": "Przyjaciel, krewny lub sprzymierzeniec obraca się przeciw tobie – skutki w następnej przygodzie. Bez bliskich – spokój i nuda.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "07–10: Zdrada!", "to": "11–14: Ucieczka konia" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-ucieczka-konia",
+    "title": "Ucieczka konia",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "zwierzęta"],
+    "facts": { "k100": "11–14" },
+    "summary": "Wierzchowiec uciekł. Przeciętny (+20) Test **Tresury (Konie)** – wraca; porażka – przepadł. Bez konia: bolesny odcisk.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "11–14: Ucieczka konia", "to": "15–18: Ej! Rozlałeś mi piwo!" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-ej-rozlales-mi-piwo",
+    "title": "Ej! Rozlałeś mi piwo!",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "karczma"],
+    "facts": { "k100": "15–18" },
+    "summary": "Sprzeczka przerodziła się w zatarg; MG wybiera urażonego – zemści się, zapewne w następnej przygodzie.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "15–18: Ej! Rozlałeś mi piwo!", "to": "19–21: Wojna z przestępczością" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-wojna-z-przestepczoscia",
+    "title": "Wojna z przestępczością",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "przestępstwo"],
+    "groups": ["lotry"],
+    "facts": { "k100": "19–21" },
+    "summary": "Łotry: **0 z Dochodu**; Oszczędzanie tylko depozyt wysokiego ryzyka.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "19–21: Wojna z przestępczością", "to": "22–25: Wizyta poborcy podatków" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-wizyta-poborcy-podatkow",
+    "title": "Wizyta poborcy podatków",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "ekonomia"],
+    "facts": { "k100": "22–25" },
+    "summary": "Wszyscy tracą **30% funduszy** przed Zajęciami.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "22–25: Wizyta poborcy podatków", "to": "26–29: Fałszywa moneta" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-falszywa-moneta",
+    "title": "Fałszywa moneta",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "ekonomia"],
+    "facts": { "k100": "26–29" },
+    "summary": "Co piąta moneta fałszywa: Oszczędzanie w banku **−20%**, Dochód **−20%**.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "26–29: Fałszywa moneta", "to": "30–33: Płynność finansowa" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-plynnosc-finansowa",
+    "title": "Płynność finansowa",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "ekonomia"],
+    "groups": ["wodniacy"],
+    "facts": { "k100": "30–33" },
+    "summary": "Wodniacy: **+50%** z każdego Dochodu w tych Zajęciach.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "30–33: Płynność finansowa", "to": "34–36: Uśmiech losu" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-usmiech-losu",
+    "title": "Uśmiech losu",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "szczęście"],
+    "facts": { "k100": "34–36" },
+    "summary": "Omen: w następnej przygodzie **maks. Szczęście +1**.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "34–36: Uśmiech losu", "to": "37–40: Święto" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-swieto",
+    "title": "Święto",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami"],
+    "facts": { "k100": "37–40" },
+    "summary": "Wesele, dożynki, egzekucja… Tracisz **1 Zajęcie**.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "37–40: Święto", "to": "41–44: Paskudna pogoda" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-paskudna-pogoda",
+    "title": "Paskudna pogoda",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "pogoda", "społeczne"],
+    "facts": { "k100": "41–44" },
+    "summary": "Następna przygoda: Testy Umiejętności społecznych **−10**, ceny jedzenia **+20%**.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "41–44: Paskudna pogoda", "to": "45–48: Wspaniała pogoda" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-wspaniala-pogoda",
+    "title": "Wspaniała pogoda",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "pogoda", "ambicje"],
+    "facts": { "k100": "45–48" },
+    "summary": "Możesz dodać nową **Ambicję Krótkoterminową** (po wypełnieniu nie zastępujesz jej).",
+    "refs": [
+      { "src": "core", "page": 193, "from": "45–48: Wspaniała pogoda", "to": "49–52: Nieurodzaj w okolicy" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-nieurodzaj-w-okolicy",
+    "title": "Nieurodzaj w okolicy",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "głód", "ekonomia"],
+    "groups": ["pospolstwo"],
+    "facts": { "k100": "49–52" },
+    "summary": "Pospólstwo **nie może** wziąć Dochodu; ceny jedzenia **×2** na następną przygodę.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "49–52: Nieurodzaj w okolicy", "to": "53–56: Złośliwa choroba" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-zlosliwa-choroba",
+    "title": "Złośliwa choroba",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "choroba"],
+    "facts": { "k100": "53–56" },
+    "summary": "Epidemia Czerwonki: Łatwy (+40) Test **Odporności** albo **Czerwonka**.",
+    "refs": [
+      { "src": "core", "page": 193, "from": "53–56: Złośliwa choroba", "to": "57–60: Potworne komplikacje" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-potworne-komplikacje",
+    "title": "Potworne komplikacje",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "walka"],
+    "facts": { "k100": "57–60" },
+    "summary": "Potwór (z Bestiariusza) – **Dochód nic nie daje**, dopóki trwa zagrożenie. Każdy może poświęcić 1 Zajęcie (scena do rozegrania): sukces = darmowy Dochód i uczta; inaczej potwór odchodzi lub zabija go rywal drużyny.",
+    "refs": [
+      { "src": "core", "page": 193, "pageEnd": 194, "from": "57–60: Potworne komplikacje", "to": "61–63: W objęciach Morra" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-w-objeciach-morra",
+    "title": "W objęciach Morra",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "śmierć"],
+    "groups": ["kult-morra"],
+    "facts": { "k100": "61–63" },
+    "summary": "Umiera krewny, przyjaciel lub sprzymierzeniec – może to początek czegoś złowieszczego.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "61–63: W objęciach Morra", "to": "64–65: Księżyc w nowiu" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-ksiezyc-w-nowiu",
+    "title": "Księżyc w nowiu",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "przestępstwo", "ciemność"],
+    "groups": ["lotry"],
+    "facts": { "k100": "64–65" },
+    "summary": "Łotry z Dochodem: **+20%** pieniędzy.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "64–65: Księżyc w nowiu", "to": "66–67: Stare długi" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-stare-dlugi",
+    "title": "Stare długi",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "przysługi"],
+    "facts": { "k100": "66–67" },
+    "summary": "Ktoś żąda zaległej Dużej lub Znaczącej **Przysługi** (może być częścią przygody). Tracisz **1 Zajęcie**.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "66–67: Stare długi", "to": "68–69: Okazja na zarobek" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-okazja-na-zarobek",
+    "title": "Okazja na zarobek",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "ekonomia"],
+    "groups": ["mieszczanie", "pospolstwo"],
+    "facts": { "k100": "68–69" },
+    "summary": "Bogaci przyjezdni: Mieszczanie i Pospólstwo **+50%** z Dochodu.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "68–69: Okazja na zarobek", "to": "70–71: Cisza i spokój" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-cisza-i-spokoj",
+    "title": "Cisza i spokój",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami"],
+    "facts": { "k100": "70–71" },
+    "summary": "Dobry sen i ser. Zaczynasz przygodę zadowolony z siebie.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "70–71: Cisza i spokój", "to": "72–73: Domokrążca" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-domokrazca",
+    "title": "Domokrążca",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "plotkowanie"],
+    "facts": { "k100": "72–73" },
+    "summary": "Za dzban ale (**3 p**): **+10** do Zajęć Najnowsze wieści.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "72–73: Domokrążca", "to": "74–76: Chory pupil" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-chory-pupil",
+    "title": "Chory pupil",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "zwierzęta"],
+    "facts": { "k100": "74–76" },
+    "summary": "Wymagający (+0) Test **Opieki nad Zwierzętami** – porażka: zwierzę zdycha. Bez zwierząt: złe omeny.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "74–76: Chory pupil", "to": "77–79: Grabież" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-grabiez",
+    "title": "Grabież",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "przestępstwo"],
+    "facts": { "k100": "77–79" },
+    "summary": "Przed Oszczędzaniem ktoś zabiera **wszystkie oszczędności**; przy sumie < 1 zk także najcenniejszy przedmiot.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "77–79: Grabież", "to": "80–82: Zamieszki" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-zamieszki",
+    "title": "Zamieszki",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "tłum", "bank"],
+    "groups": ["dworzanie"],
+    "facts": { "k100": "80–82" },
+    "summary": "Dworzanie **bez Dochodu**; depozyty w bankach – sprawdź bankructwo; Sianie zamętu **+10**.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "80–82: Zamieszki", "to": "83–85: Lepkie palce" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-lepkie-palce",
+    "title": "Lepkie palce",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "przestępstwo"],
+    "facts": { "k100": "83–85" },
+    "summary": "Kradzież sakiewki: tracisz **połowę pieniędzy** z ostatniej przygody.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "83–85: Lepkie palce", "to": "86–88: Podejrzenie o herezję" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-podejrzenie-o-herezje",
+    "title": "Podejrzenie o herezję",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "chaos", "charyzma"],
+    "groups": ["lowcy-czarownic"],
+    "facts": { "k100": "86–88" },
+    "summary": "Łowca czarownic podejrzewa konszachty z Chaosem. Bardzo Trudny (−30) Test **Charyzmy** – porażka: nieprzejednany osobisty wróg.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "86–88: Podejrzenie o herezję", "to": "89–91: W cieniu podejrzeń" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-w-cieniu-podejrzen",
+    "title": "W cieniu podejrzeń",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "status"],
+    "groups": ["lotry"],
+    "facts": { "k100": "89–91" },
+    "summary": "Zazdrość kogoś znaczącego: każdy traci **1 Zajęcie**; Łotry **bez Dochodu** do końca następnej przygody.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "89–91: W cieniu podejrzeń", "to": "92–94: Nic się nie dzieje" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-nic-sie-nie-dzieje",
+    "title": "Nic się nie dzieje",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami"],
+    "facts": { "k100": "92–94" },
+    "summary": "Nuda podsyca apetyt na ryzyko.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "92–94: Nic się nie dzieje", "to": "95–97: Nieoczekiwana nagroda" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-nieoczekiwana-nagroda",
+    "title": "Nieoczekiwana nagroda",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami"],
+    "facts": { "k100": "95–97" },
+    "summary": "Ktoś, komu pomogłeś, odwdzięcza się – od przedmiotu wysokiej jakości po mieszek srebra (na początku przygody). Nie każdy dar jest tym, czym się wydaje.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "95–97: Nieoczekiwana nagroda", "to": "98–00: Egzotyczni najemnicy" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  },
+  {
+    "id": "wydarzenie-egzotyczni-najemnicy",
+    "title": "Egzotyczni najemnicy",
+    "category": "pomiedzy",
+    "kind": "wydarzenie",
+    "tags": ["pomiędzy przygodami", "walka", "najemnicy"],
+    "facts": { "k100": "98–00" },
+    "summary": "Np. tileański zwadźca, Ptasznicy z Catrazzy, ogry z niziołkowym kapitanem. Szkolenie/Szlifowanie talentów bojowych **−20% kosztów**; Trening walki **+20**.",
+    "refs": [
+      { "src": "core", "page": 194, "from": "98–00: Egzotyczni najemnicy" }
+    ],
+    "see": ["pomiedzy-wydarzenia"]
+  }
+]
