@@ -1,0 +1,2059 @@
+[
+  {
+    "id": "tradycja-cieni",
+    "title": "Tradycja Cieni (Ulgu) – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "skradanie"],
+    "groups": ["magowie"],
+    "summary": "Zaklęcia dyskretne – Lingua Praestantia **szeptem**; ochronne rozmywają cel w cieniu. **Obrażenia ignorują niemagiczne PP.** Składniki: przedmioty do zasłaniania i ukrywania (kosmetyki, perfumy, szale, lustra, peruki), atrybuty dyplomacji, ostrza.\n\n**Zaklęcia:** Całun niewidzialności, Dusiciel, Sobowtór, Iluzja, Krok przez cienie, Luka w pamięci, Rumak z cieni, Strefa zamętu.",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Tradycja Cieni", "to": "Całun niewidzialności PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-metalu",
+    "title": "Tradycja Metalu (Chamon) – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "pancerz"],
+    "groups": ["magowie"],
+    "summary": "Złote światło i ciepło. Obrażenia **ignorują PP metalowych zbroi** i zadają **dodatkowo tyle, ile PP metalu** na trafionej lokacji. Składniki: ciężkie metale z ezoterycznymi wzorami, części miechów, kowadeł, pieców.\n\n**Zaklęcia:** Kuźnia Chamonu, Lśniąca szata, Pancerz z ołowiu, Przekształcenie metalu, Transmutacja Chamonu, Tygiel Chamonu, Umagicznienie broni, Złoto głupców.",
+    "refs": [
+      { "src": "core", "page": 246, "from": "Tradycja Metalu", "to": "Kuźnia Chamonu PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-niebios",
+    "title": "Tradycja Niebios (Azyr) – cecha, składniki, Prorocy",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "szczęście"],
+    "groups": ["magowie"],
+    "summary": "Trzask błyskawic i ozon. Zaklęcia z Obrażeniami **ignorują PP metalu** i **przeskakują na wszystkich w promieniu 2 m** (poza magami Niebios) – Obrażenia BSW jak pocisk. Składniki: instrumenty astronomiczne, soczewki, wnętrzności, kule, pióra. **Prorocy** (Mistyk, poziom Prorok) mogą wziąć Magię Tajemną (Niebiosa), ale rzucają tylko: Łaska losu, Pod nieszczęśliwą gwiazdą i trzy proroctwa Amul.\n\n**Zaklęcia:** Błyskawica T’Essli, Kometa Kasandory, Łaska losu, Niebiańska tarcza, Pod nieszczęśliwą gwiazdą, Pierwsze proroctwo Amul, Drugie proroctwo Amul, Trzecie proroctwo Amul.",
+    "refs": [
+      { "src": "core", "page": 247, "from": "Tradycja Niebios", "to": "Błyskawica T’Essli PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-ognia",
+    "title": "Tradycja Ognia (Aqshy) – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "ogień"],
+    "groups": ["magowie"],
+    "summary": "Spektakularna i gorąca. Każdemu celowi (poza magami Ognia) możesz zadać **+1 Podpalenie**. Każdy poziom Podpalenia w promieniu BSW m daje **+10 do Rzucania i Splatania Aqshy**. Składniki: palne (węgiel, oleje, tłuszcz, suche drewno) i ognioodporne (żelazne klucze, fragmenty rusztów, kamienie z palenisk).\n\n**Zaklęcia:** Gorejący miecz Rhuin, Ognista korona, Oczyszczający płomień, Płomienna zasłona, Pożoga zagłady U’zhula, Przypalenie, Tarcza Aqshy, Żar serc.",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Tradycja Ognia", "to": "Gorejący miecz Rhuin PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-smierci",
+    "title": "Tradycja Śmierci (Shyish) – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "śmierć"],
+    "groups": ["magowie"],
+    "summary": "Suchy wiatr i szelest klepsydry. Każdemu żywemu celowi możesz zadać **+1 Zmęczenie** (maks. 1 na zaklęcie). Składniki: kości istot myślących, drewno i gwoździe z trumien, płyny balsamujące, klepsydry, srebrne monety, ziemia z grobów, fioletowe kamienie i róże.\n\n**Zaklęcia:** Dotyk śmierci, Kosa żniwiarza, Krąg śmierci, Ostatnie słowa, Pieszczota Laniph, Posłaniec śmierci, Purpurowy całun, Wyssanie życia.",
+    "refs": [
+      { "src": "core", "page": 249, "from": "Tradycja Śmierci", "to": "Dotyk śmierci PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-swiatla",
+    "title": "Tradycja Światła (Hysh) – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "groups": ["magowie", "nieumarli", "demony"],
+    "summary": "Oślepiające promienie. Celom (poza magami Światła) możesz zadać **+1 Oślepienie**; **Demoniczni i Ożywieńcy** otrzymują dodatkowo **BInt Obrażeń** (ignoruje BWt i PP). Zaklęcia trzeba **śpiewać**. Składniki: artefakty święte, kryształy, szkło, piramidiony, posążki, białe świece, srebro.\n\n**Zaklęcia:** Jasność umysłu, Leczące światło, Natchnienie, Ochrona Phâ, Rozbłysk, Sieć Amyntoka, Wypędzenie, Zguba demonów.",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Tradycja Światła", "to": "Jasność umysłu PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-zwierzat",
+    "title": "Tradycja Zwierząt (Ghur) – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "zwierzęta", "strach"],
+    "groups": ["magowie"],
+    "summary": "Pierwotna wściekłość. Po każdym udanym zaklęciu możesz zyskać Cechę **Strach (1)** na 1k10 Rund. Bez kar za pancerz skórzany. Składniki: futra, skóry, kości, pazury, pióra, organy, wydzieliny.\n\n**Zaklęcia:** Bursztynowa włócznia, Dzika postać Wissana, Głos pana, Mowa zwierząt, Skóra łowcy, Szpony furii, Uczta kruków, Zwierzęca postać.",
+    "refs": [
+      { "src": "core", "page": 251, "from": "Tradycja Zwierząt", "to": "Bursztynowa włócznia PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-zycia",
+    "title": "Tradycja Życia (Ghyran) – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "dzicz", "rany i leczenie"],
+    "groups": ["magowie", "nieumarli"],
+    "summary": "Zielone światło i natura. **+10 do Rzucania i Splatania na wsi i w dziczy.** Żywe cele tracą **Krwawienie i Zmęczenie**; **Ożywieńcy** otrzymują dodatkowo **BSW Obrażeń** (ignoruje BWt i PP). Składniki: ziarna, orzechy, soki drzew, żyzna gleba, źródlana woda, rośliny, małe zwierzęta.\n\n**Zaklęcia:** Krew ziemi, Pole cierniowe, Rozkwitanie, Regeneracja, Skóra z kory, Wrota ziemi, Ziemia karmicielka, Ziemia przewodniczka.",
+    "refs": [
+      { "src": "core", "page": 252, "pageEnd": 253, "from": "Tradycja Życia", "to": "Krew ziemi PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-guslarstwa",
+    "title": "Tradycja Guślarstwa – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "czarownice", "dzicz"],
+    "summary": "„Nieliczni wybrańcy”: **bez składnika nie rzucają czarów**. Składniki: udany Test **Wiedzy (Zielarstwo)** daje **1 + PS** (jak zbieractwo) albo kupno po **5 p** sztuka. Przykłady: skrzydła ważki zabitej srebrną szpilą, kije topolowe woskowane w Sonnstill, kości zakopane pod żywopłotem.\n\n**Zaklęcia:** Dobra wola, Eliksir zapomnienia, Panaceum, Spojrzenie przez zasłonę, Talizman, Wędrówka ducha.",
+    "refs": [
+      { "src": "core", "page": 254, "from": "Tradycja Guślarstwa", "to": "Dobra wola PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-czarownictwa",
+    "title": "Tradycja Czarownictwa – cecha i składniki",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "czarownice", "zepsucie"],
+    "summary": "Miesza dowolne Wiatry. **Każda Manifestacja = +1 PZ.** Każde zaklęcie może zadać celom **+1 Krwawienie**. Bez składnika **każde rzucenie i splatanie = automatyczna Manifestacja** (składnik nie chroni przed późniejszymi). Składniki: części ciał małych zwierząt, cena **PZ w brązowych pensach**, albo Sztuka Przetrwania (1 + PS).\n\n**Zaklęcia:** Klątwa pecha, Klątwa porażającego bólu, Nieurodzaj, Pełzające paskudztwo, Złe oko, Zmora.",
+    "refs": [
+      { "src": "core", "page": 254, "pageEnd": 255, "from": "Tradycja Czarownictwa", "to": "Klątwa pecha PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-demonologii",
+    "title": "Tradycja Demonologii (Mroczna Magia)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "groups": ["demony", "kultysci-chaosu"],
+    "summary": "Zakazana: przyzywanie, wiązanie i kontrola demonów; zwykle kończy się upadkiem demonologa i narodzinami **Czarnoksiężnika Chaosu**. W podręczniku głównie dla BN.\n\n**Zaklęcia:** Oktagram, Przyzwanie pomniejszego demona, Wykrycie demona, Zniszczenie pomniejszego demona.",
+    "refs": [
+      { "src": "core", "page": 256, "from": "Tradycja Demonologii", "to": "Oktagram PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-nekromancji",
+    "title": "Tradycja Nekromancji (Mroczna Magia)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "śmierć"],
+    "groups": ["nieumarli"],
+    "summary": "Starożytna, krwawa magia śmierci i poszukiwania nieśmiertelności, babranie się w zwłokach; jedna z najbardziej heretyckich. W podręczniku głównie dla BN.\n\n**Zaklęcia:** Ożywienie, Ożywienie umarłych, Wrzeszcząca czaszka, Zew Vanhela.",
+    "refs": [
+      { "src": "core", "page": 256, "from": "Tradycja Nekromancji", "to": "Ożywienie PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-nurgla",
+    "title": "Tradycja Nurgla (Magia Chaosu)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "chaos", "choroba"],
+    "groups": ["nurgle"],
+    "summary": "Choroby i zepsucie – nadmiar Jadeitu zmieszany ze spaczeniem. Khorne nie ma własnej Tradycji (gardzi magią).\n\n**Zaklęcia:** Struga zepsucia.",
+    "refs": [
+      { "src": "core", "page": 257, "from": "Tradycja Nurgla", "to": "Struga zepsucia PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-slaanesha",
+    "title": "Tradycja Slaanesha (Magia Chaosu)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "groups": ["slaanesh"],
+    "summary": "Tortury i nieumiarkowanie – perwersyjna mieszanka Ametystu, Złota i Jadeitu.\n\n**Zaklęcia:** Idylla.",
+    "refs": [
+      { "src": "core", "page": 257, "from": "Tradycja Slaanesha", "to": "Idylla PZ:" }
+    ]
+  },
+  {
+    "id": "tradycja-tzeentcha",
+    "title": "Tradycja Tzeentcha (Magia Chaosu)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "groups": ["tzeentch"],
+    "summary": "Pan Magii, Zdrady i Kłamstw – zaklęcia przemiany z Szarego, Ametystowego i Białego Wiatru.\n\n**Zaklęcia:** Zdradliwość Tzeentcha.",
+    "refs": [
+      { "src": "core", "page": 257, "from": "Tradycja Tzeentcha", "to": "Zdradliwość Tzeentcha PZ:" }
+    ]
+  },
+  {
+    "id": "zaklecie-as-w-rekawie",
+    "title": "As w rękawie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Teleportujesz do dłoni **mały przedmiot** (≤ pięść), który masz przy sobie.",
+    "refs": [
+      { "src": "core", "page": 240, "from": "As w rękawie PZ:", "to": "Błędne ogniki PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-bledne-ogniki",
+    "title": "Błędne ogniki",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ciemność"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Tworzysz do **BInt** światełek jak pochodnie; Akcja + Przeciętny (+20) Test Splatania – przesuwasz je w tempie chodu.",
+    "refs": [
+      { "src": "core", "page": 240, "from": "Błędne ogniki PZ:", "to": "Daleki szept PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-daleki-szept",
+    "title": "Daleki szept",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "społeczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Twój głos rozlega się w wybranym punkcie do **SW metrów** (także poza wzrokiem).",
+    "refs": [
+      { "src": "core", "page": 240, "from": "Daleki szept PZ:", "to": "Drganie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-drganie",
+    "title": "Drganie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Mały przedmiot lekko się porusza; trzymający – Przeciętny (+20) Test Zręczności albo go upuszcza.",
+    "refs": [
+      { "src": "core", "page": 240, "from": "Drganie PZ:", "to": "Jak kamień w wodę PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-jak-kamien-w-wode",
+    "title": "Jak kamień w wodę",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "skradanie", "dzicz"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Nie zostawiasz śladów na roślinności – tropiący cię na wsi **−30**.",
+    "refs": [
+      { "src": "core", "page": 240, "from": "Jak kamień w wodę PZ:", "to": "Królik z kapelusza PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-krolik-z-kapelusza",
+    "title": "Królik z kapelusza",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "zwierzęta"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Wyciągasz **małe lokalne zwierzątko** (królik, gołąb, szczur); humor zwierzęcia nieznany.",
+    "refs": [
+      { "src": "core", "page": 240, "from": "Królik z kapelusza PZ:", "to": "Magiczny płomień PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-magiczny-plomien",
+    "title": "Magiczny płomień",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ogień"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Płomyk na dłoni – grzeje, podpala jak zwykły ogień, nie parzy ciebie.",
+    "refs": [
+      { "src": "core", "page": 240, "pageEnd": 241, "from": "Magiczny płomień PZ:", "to": "Magiczne żądło PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-magiczne-zadlo",
+    "title": "Magiczne żądło",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "**Magiczny pocisk +0**.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Magiczne żądło PZ:", "to": "Ochrona przed deszczem PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-ochrona-przed-deszczem",
+    "title": "Ochrona przed deszczem",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "pogoda", "podróż"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Wytrzymałości" },
+    "summary": "**Nie mokniesz** od opadów (nie od wody stojącej) przez BWt godzin.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Ochrona przed deszczem PZ:", "to": "Oczyszczenie wody PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-oczyszczenie-wody",
+    "title": "Oczyszczenie wody",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "trucizna", "przetrwanie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "1 metr", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Pojemnik wody (także piwo, wino) staje się **czystą wodą** bez trucizn i zanieczyszczeń. Bez alkoholu!",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Oczyszczenie wody PZ:", "to": "Odgłosy PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-odglosy",
+    "title": "Odgłosy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "skradanie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cichy dźwięk w wybranym miejscu (kroki, szept); Przeciętny (+20) Test Splatania – przesuwasz go lub zmieniasz głośność.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Odgłosy PZ:", "to": "Orientacja PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-orientacja",
+    "title": "Orientacja",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "podróż", "nawigacja"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Natychmiast" },
+    "summary": "Wiesz, **gdzie jest północ**.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Orientacja PZ:", "to": "Ostrzeżenie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-ostrzezenie",
+    "title": "Ostrzeżenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "pułapki", "trucizna"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "1 metr", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Wiesz od razu, czy przedmiot jest **zatruty lub ma pułapkę**.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Ostrzeżenie PZ:", "to": "Oślepienie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-oslepienie",
+    "title": "Oślepienie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "stany"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Dotyk: **1 Oślepienie** i kolejne na początku każdej Rundy trwania.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Oślepienie PZ:", "to": "Otwarcie zamka PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-otwarcie-zamka",
+    "title": "Otwarcie zamka",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "przestępstwo", "otwieranie zamków"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Dotknięty **niemagiczny zamek** otwiera się.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Otwarcie zamka PZ:", "to": "Podsłuch PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-podsluch",
+    "title": "Podsłuch",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "śledztwo"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba minut równa Bonusowi z Inicjatywy" },
+    "summary": "Słyszysz cel jak z bliska (do SW metrów) przez BI minut.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Podsłuch PZ:", "to": "Podmuch PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-podmuch",
+    "title": "Podmuch",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Krótki podmuch – gasi świece, zatrzaskuje drzwi, zwiewa papiery.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Podmuch PZ:", "to": "Porażenie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-porazenie",
+    "title": "Porażenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "stany"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "Dotyk: **1 Oszołomienie**.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Porażenie PZ:", "to": "Przyjaciel zwierząt PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-przyjaciel-zwierzat",
+    "title": "Przyjaciel zwierząt",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "zwierzęta"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "1 metr", "Cel": "1", "Czas": "1 godzina" },
+    "summary": "Mniejsze od ciebie **Zwierzę** całkowicie ci ufa przez godzinę.",
+    "refs": [
+      { "src": "core", "page": 241, "from": "Przyjaciel zwierząt PZ:", "to": "Poblask PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-poblask",
+    "title": "Poblask",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ciemność"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Światło jak pochodnia z dłoni lub laski; Przeciętny (+20) Test Splatania – zmiana jasności (świeca–latarnia).",
+    "refs": [
+      { "src": "core", "page": 241, "pageEnd": 242, "from": "Poblask PZ:", "to": "Uśpienie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-uspienie",
+    "title": "Uśpienie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "utrata przytomności"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Dotyk: cel **zasypia** (Powalony → Utrata Przytomności); budzi go hałas, potrząśnięcie; stojący pada.",
+    "refs": [
+      { "src": "core", "page": 242, "from": "Uśpienie PZ:", "to": "Wyssanie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-wyssanie",
+    "title": "Wyssanie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "Dotyk: **magiczny pocisk +0 ignorujący PP**; leczysz **1 Ranę**.",
+    "refs": [
+      { "src": "core", "page": 242, "from": "Wyssanie PZ:", "to": "Zgnilizna PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-zgnilizna",
+    "title": "Zgnilizna",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "1 metr", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Organiczny materiał wielkości pięści **gnije** (jedzenie, ubranie; skóra −1 PP w jednym miejscu).",
+    "refs": [
+      { "src": "core", "page": 242, "from": "Zgnilizna PZ:", "to": "Żelazne racje PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-zelazne-racje",
+    "title": "Żelazne racje",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "prowiant", "podróż"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "1 metr", "Cel": "1", "Czas": "Liczba dni równa Bonusowi z Siły Woli" },
+    "summary": "Racja na dzień **nie psuje się** przez BSW dni.",
+    "refs": [
+      { "src": "core", "page": 242, "from": "Żelazne racje PZ:", "to": "Źródełko PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-zrodelko",
+    "title": "Źródełko",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "przetrwanie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Z ziemi wypływa woda – **½ l na Rundę**, maks. ½ BI litrów.",
+    "refs": [
+      { "src": "core", "page": 242, "from": "Źródełko PZ:", "to": "Powszechna Magia Tajemna" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-aura-codziennosci",
+    "title": "Aura codzienności",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "skradanie", "przebranie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Ukrywasz **magiczną aurę** swoją i dobytku przed Percepcją Magiczną; w tym czasie nie rzucasz czarów (Splatanie przerywa).",
+    "refs": [
+      { "src": "core", "page": 242, "from": "Aura codzienności PZ:", "to": "Dekoncentracja PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-dekoncentracja",
+    "title": "Dekoncentracja",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zyskujesz Cechę **Dekoncentrujący**.",
+    "refs": [
+      { "src": "core", "page": 242, "from": "Dekoncentracja PZ:", "to": "Dotyk na odległość PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-dotyk-na-odleglosc",
+    "title": "Dotyk na odległość",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "1 Runda" },
+    "summary": "Telekineza: przedmiot (nie istota) ≤ twój rozmiar, Siła = twoja SW, przesuwasz o **BSW m** (+BSW m za 2 PS); zatrzymanie – Przeciwstawny SW/S.",
+    "refs": [
+      { "src": "core", "page": 242, "pageEnd": 243, "from": "Dotyk na odległość PZ:", "to": "Kopuła PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-kopula",
+    "title": "Kopuła",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "walka dystansowa", "obrona"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "7", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Kopuła o promieniu BSW m: wszyscy w środku – **Ochrona (6+)** przed atakami dystansowymi i magicznymi z zewnątrz.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Kopuła PZ:", "to": "Lot PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-lot",
+    "title": "Lot",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ruch"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zyskujesz Cechę **Latanie (Zwinność)**.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Lot PZ:", "to": "Magiczna broń PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-magiczna-bron",
+    "title": "Magiczna broń",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "2", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Tworzysz magiczną broń białą o Obrażeniach **+BSW**, dowolnej formy, używaną dowolną Bronią Białą.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Magiczna broń PZ:", "to": "Magiczna ochrona PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-magiczna-ochrona",
+    "title": "Magiczna ochrona",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrona"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zyskujesz Cechę **Ochrona (9+)**.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Magiczna ochrona PZ:", "to": "Magiczna tarcza PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-magiczna-tarcza",
+    "title": "Magiczna tarcza",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "obrona"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**+BSW do PS** przy każdej próbie rozpraszania magii.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Magiczna tarcza PZ:", "to": "Most PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-most",
+    "title": "Most",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ruch", "eksploracja"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (patrz opis)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Magiczny most do **BSW × BSW m** (+BSW m za 2 PS).",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Most PZ:", "to": "Niezdarność PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-niezdarnosc",
+    "title": "Niezdarność",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "1", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "Cel Wymagającym (+0) Testem Zręczności (−10 za każde 2 PS) **utrzymuje** trzymany przedmiot – inaczej go upuszcza.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Niezdarność PZ:", "to": "Niszczyciel strzał PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-niszczyciel-strzal",
+    "title": "Niszczyciel strzał",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka dystansowa", "obrona"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Pociski **organiczne** (strzały, bełty) wlatujące w promień BSW m **niszczą się**; nie działa na noże i kule.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Niszczyciel strzał PZ:", "to": "Odepchnięcie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-odepchniecie",
+    "title": "Odepchnięcie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Natychmiast" },
+    "summary": "Żywe istoty w promieniu **BSW m** odrzucone o BSW m i **Powalone**; uderzenie w przeszkodę = Obrażenia równe pozostałym metrom.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Odepchnięcie PZ:", "to": "Pancerz Eteru PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-pancerz-eteru",
+    "title": "Pancerz Eteru",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrona", "pancerz"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "2", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**+1 PP na wszystkich lokacjach**.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Pancerz Eteru PZ:", "to": "Pochwycenie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-pochwycenie",
+    "title": "Pochwycenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "pochwycenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "3", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Specjalny" },
+    "summary": "Cel: **1 Pochwycenie** o Sile = twoja Int (+1 poziom za 2 PS); trwa do zrzucenia wszystkich poziomów.",
+    "refs": [
+      { "src": "core", "page": 243, "from": "Pochwycenie PZ:", "to": "Pocisk PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-pocisk",
+    "title": "Pocisk",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "**Magiczny pocisk +4** w stylu Tradycji.",
+    "refs": [
+      { "src": "core", "page": 243, "pageEnd": 244, "from": "Pocisk PZ:", "to": "Przerażający wygląd PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-przerazajacy-wyglad",
+    "title": "Przerażający wygląd",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "strach", "groza"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "7", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zyskujesz Cechę **Groza (1)**.",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Przerażający wygląd PZ:", "to": "Przeskok PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-przeskok",
+    "title": "Przeskok",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ruch"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Natychmiast" },
+    "summary": "**Teleport** do BSW m (+BSW m za 2 PS), ignorując przeszkody.",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Przeskok PZ:", "to": "Seria pocisków PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-seria-pociskow",
+    "title": "Seria pocisków",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "**Magiczne pociski +4**; jeśli cel spadnie do 0 Żywotności, przeskakują na kolejny w promieniu BSW m (do BSW razy, +1 za 2 PS).",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Seria pocisków PZ:", "to": "Straszny wygląd PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-straszny-wyglad",
+    "title": "Straszny wygląd",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "strach"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zyskujesz **Strach (1)** (+1 za 3 PS).",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Straszny wygląd PZ:", "to": "Widzenie w ciemności PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-widzenie-w-ciemnosci",
+    "title": "Widzenie w ciemności",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ciemność"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "1", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zyskujesz Cechę **Widzenie w Ciemności**.",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Widzenie w ciemności PZ:", "to": "Wybuch PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-wybuch",
+    "title": "Wybuch",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast" },
+    "summary": "**Magiczny pocisk +3** wszystkim w promieniu BSW m.",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Wybuch PZ:", "to": "Zionięcie PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-zioniecie",
+    "title": "Zionięcie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "6", "Zasięg": "1 metr", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Natychmiastowe **Zionięcie** jak Cecha Stworzenia (za 2 Przewagi): magiczny pocisk **+BWt**; rodzaj wg Tradycji.",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Zionięcie PZ:", "to": "Żrąca krew PZ:" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-zraca-krew",
+    "title": "Żrąca krew",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zyskujesz Cechę **Kwasowa Krew**.",
+    "refs": [
+      { "src": "core", "page": 244, "from": "Żrąca krew PZ:", "to": "Tradycja Cieni" }
+    ],
+    "see": ["magia-dodatkowe-ps"]
+  },
+  {
+    "id": "zaklecie-calun-niewidzialnosci",
+    "title": "Całun niewidzialności",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "skradanie", "śledztwo"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "8", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cel **niewidzialny**: bez Percepcji Magicznej – nie do wykrycia; z nią – Wymagający Test Percepcji, by wyczuć obecność (bez położenia). Przerywa głośny dźwięk lub atak.",
+    "refs": [
+      { "src": "core", "page": 244, "pageEnd": 245, "from": "Całun niewidzialności PZ:", "to": "Dusiciel PZ:" }
+    ],
+    "see": ["tradycja-cieni"]
+  },
+  {
+    "id": "zaklecie-dusiciel",
+    "title": "Dusiciel",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "duszenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cienie duszą cel: **1 Zmęczenie**, nie mówi, zasady **Duszenia** (s. 181).",
+    "refs": [
+      { "src": "core", "page": 245, "from": "Dusiciel PZ:", "to": "Sobowtór PZ:" }
+    ],
+    "see": ["tradycja-cieni"]
+  },
+  {
+    "id": "zaklecie-sobowtor",
+    "title": "Sobowtór",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "przebranie", "dwór i intryga"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "10", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Inteligencji" },
+    "summary": "Przybierasz wygląd **znanego humanoida**; z Percepcją Magiczną – Trudny (−10) Test Percepcji, by wyczuć fortel; prawdziwa forma widoczna tylko po rozproszeniu.",
+    "refs": [
+      { "src": "core", "page": 245, "from": "Sobowtór PZ:", "to": "Iluzja PZ:" }
+    ],
+    "see": ["tradycja-cieni"]
+  },
+  {
+    "id": "zaklecie-iluzja",
+    "title": "Iluzja",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "skradanie", "śledztwo"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Inicjatywy)", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "**Statyczna iluzja** w promieniu BI m; z Percepcją Magiczną – Trudny (−10) Test Percepcji; ruch iluzji – Akcja + Trudny (−20) Test Splatania.",
+    "refs": [
+      { "src": "core", "page": 245, "from": "Iluzja PZ:", "to": "Krok przez cienie PZ:" }
+    ],
+    "see": ["tradycja-cieni"]
+  },
+  {
+    "id": "zaklecie-krok-przez-cienie",
+    "title": "Krok przez cienie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ruch", "walka", "zaskoczenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Rzucający", "Czas": "Natychmiast" },
+    "summary": "Teleport przez Eter do **SW metrów**; wrogowie Związani z tobą (teraz lub po pojawieniu się) – **Zaskoczeni**.",
+    "refs": [
+      { "src": "core", "page": 245, "from": "Krok przez cienie PZ:", "to": "Luka w pamięci PZ:" }
+    ],
+    "see": ["tradycja-cieni"]
+  },
+  {
+    "id": "zaklecie-luka-w-pamieci",
+    "title": "Luka w pamięci",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "dwór i intryga"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "1 metr", "Cel": "1", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Cel traci pamięć na czas zaklęcia; potem Przeciętny (+20) Test Int albo **utrata trwała** (do rozproszenia).",
+    "refs": [
+      { "src": "core", "page": 245, "from": "Luka w pamięci PZ:", "to": "Rumak z cieni PZ:" }
+    ],
+    "see": ["tradycja-cieni"]
+  },
+  {
+    "id": "zaklecie-rumak-z-cieni",
+    "title": "Rumak z cieni",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "podróż", "jeździectwo"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Do następnego wschodu słońca" },
+    "summary": "Cienisty rumak do świtu: poza słońcem Cechy **Eteryczny, Magiczny, Nie Czuje Bólu, Skryty, Strach (1), Ochrona (9+), Widzenie w Ciemności**; nie męczy się. Jeździectwo +20 dla magów Cieni, −20 dla innych; po zniknięciu – Upadek.",
+    "refs": [
+      { "src": "core", "page": 245, "from": "Rumak z cieni PZ:", "to": "Strefa zamętu PZ:" }
+    ],
+    "see": ["tradycja-cieni"]
+  },
+  {
+    "id": "zaklecie-strefa-zametu",
+    "title": "Strefa zamętu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "stany"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Mgła w promieniu BSW m: nie-magowie Cieni – **Ogłuszenie, Oślepienie, Zmęczenie**, Wymagający Test Percepcji albo Powalenie; po rozproszeniu Łatwy (+40) Test I albo Oszołomienie.",
+    "refs": [
+      { "src": "core", "page": 245, "pageEnd": 246, "from": "Strefa zamętu PZ:", "to": "Tradycja Metalu" }
+    ],
+    "see": ["tradycja-cieni"]
+  },
+  {
+    "id": "zaklecie-kuznia-chamonu",
+    "title": "Kuźnia Chamonu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "wyposażenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "9", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Specjalny", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Metalowy przedmiot: **+1 Zaleta lub −1 Wada** (+1 za 2 PS) na czas zaklęcia.",
+    "refs": [
+      { "src": "core", "page": 246, "from": "Kuźnia Chamonu PZ:", "to": "Lśniąca szata PZ:" }
+    ],
+    "see": ["tradycja-metalu"]
+  },
+  {
+    "id": "zaklecie-lsniaca-szata",
+    "title": "Lśniąca szata",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrona"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Wytrzymałości" },
+    "summary": "Cecha **Ochrona (9+)** przeciw atakom i czarom; każdy odparty atak poprawia ją o 1 (do 3+).",
+    "refs": [
+      { "src": "core", "page": 246, "from": "Lśniąca szata PZ:", "to": "Pancerz z ołowiu PZ:" }
+    ],
+    "see": ["tradycja-metalu"]
+  },
+  {
+    "id": "zaklecie-pancerz-z-olowiu",
+    "title": "Pancerz z ołowiu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obciążenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Wszyscy w promieniu BSW m: **Przeciążenie +2 stopnie** albo **ignorują Przeciążenie**.",
+    "refs": [
+      { "src": "core", "page": 246, "from": "Pancerz z ołowiu PZ:", "to": "Przekształcenie metalu PZ:" }
+    ],
+    "see": ["tradycja-metalu"]
+  },
+  {
+    "id": "zaklecie-przeksztalcenie-metalu",
+    "title": "Przekształcenie metalu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "rzemiosło"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Niemagiczny metal mięknie: zginasz go Przeciętnym (+20) Testem Siły albo kształtujesz Testem Rzemiosła.",
+    "refs": [
+      { "src": "core", "page": 246, "from": "Przekształcenie metalu PZ:", "to": "Transmutacja Chamonu PZ:" }
+    ],
+    "see": ["tradycja-metalu"]
+  },
+  {
+    "id": "zaklecie-transmutacja-chamonu",
+    "title": "Transmutacja Chamonu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "12", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cele w promieniu BSW m: **magiczny pocisk +BSW** (ignoruje BWt), **Ogłuszenie, Oszołomienie, Oślepienie**, +1 PP, **Duszenie**; zmarły zostaje złotym posągiem.",
+    "refs": [
+      { "src": "core", "page": 246, "from": "Transmutacja Chamonu PZ:", "to": "Tygiel Chamonu PZ:" }
+    ],
+    "see": ["tradycja-metalu"]
+  },
+  {
+    "id": "zaklecie-tygiel-chamonu",
+    "title": "Tygiel Chamonu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "pancerz"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "7", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "Niemagiczny metalowy przedmiot **topi się**: trzymany – wypada; noszony – magiczny pocisk **+BSW** (ignoruje BWt). Metal zachowuje wartość.",
+    "refs": [
+      { "src": "core", "page": 246, "from": "Tygiel Chamonu PZ:", "to": "Umagicznienie broni PZ:" }
+    ],
+    "see": ["tradycja-metalu"]
+  },
+  {
+    "id": "zaklecie-umagicznienie-broni",
+    "title": "Umagicznienie broni",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "6", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Broń: **Magiczna**, **Niełamliwa**, **+BSW Obrażeń**; +1 Zaleta lub −1 Wada za 3 PS.",
+    "refs": [
+      { "src": "core", "page": 246, "pageEnd": 247, "from": "Umagicznienie broni PZ:", "to": "Złoto głupców PZ:" }
+    ],
+    "see": ["tradycja-metalu"]
+  },
+  {
+    "id": "zaklecie-zloto-glupcow",
+    "title": "Złoto głupców",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "przestępstwo", "handel"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Metalowe części przedmiotu stają się **prawdziwym złotem** na czas zaklęcia (psuje broń, obciąża pancerz…).",
+    "refs": [
+      { "src": "core", "page": 247, "from": "Złoto głupców PZ:", "to": "Tradycja Niebios" }
+    ],
+    "see": ["tradycja-metalu"]
+  },
+  {
+    "id": "zaklecie-blyskawica-t-essli",
+    "title": "Błyskawica T’Essli",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "**Magiczny pocisk +10** i **1 Oślepienie**.",
+    "refs": [
+      { "src": "core", "page": 247, "from": "Błyskawica T’Essli PZ:", "to": "Kometa Kasandory PZ:" }
+    ],
+    "see": ["tradycja-niebios"]
+  },
+  {
+    "id": "zaklecie-kometa-kasandory",
+    "title": "Kometa Kasandory",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia", "bitwa"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "10", "Zasięg": "Liczba metrów równa Inicjatywie", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Inicjatywy)", "Czas": "Specjalny" },
+    "summary": "Wybierasz punkt; na koniec następnej Rundy Przeciętny (+20) Test Percepcji koryguje trafienie (±BI m za PS). **Magiczny pocisk +12** w promieniu BI m, **Powalenie** i **Podpalenie**.",
+    "refs": [
+      { "src": "core", "page": 247, "from": "Kometa Kasandory PZ:", "to": "Łaska losu PZ:" }
+    ],
+    "see": ["tradycja-niebios"]
+  },
+  {
+    "id": "zaklecie-laska-losu",
+    "title": "Łaska losu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "szczęście"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Inicjatywy)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Szczęście sojuszników w promieniu BI m trafia do **wspólnej puli** (kto pierwszy, ten lepszy); po zaklęciu rozdzielasz resztę.",
+    "refs": [
+      { "src": "core", "page": 247, "pageEnd": 248, "from": "Łaska losu PZ:", "to": "Niebiańska tarcza PZ:" }
+    ],
+    "see": ["tradycja-niebios"]
+  },
+  {
+    "id": "zaklecie-niebianska-tarcza",
+    "title": "Niebiańska tarcza",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrona"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**PP = PS Testu** przeciw atakom wręcz na wszystkich lokacjach; atakujący metalową bronią – **BSW Obrażeń**.",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Niebiańska tarcza PZ:", "to": "Pod nieszczęśliwą gwiazdą PZ:" }
+    ],
+    "see": ["tradycja-niebios"]
+  },
+  {
+    "id": "zaklecie-pod-nieszczesliwa-gwiazda",
+    "title": "Pod nieszczęśliwą gwiazdą",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "szczęście", "przerzut"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy" },
+    "summary": "Wydajesz **swoje Szczęście**, by zmusić cel do **przerzutu** Testu.",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Pod nieszczęśliwą gwiazdą PZ:", "to": "Pierwsze proroctwo Amul PZ:" }
+    ],
+    "see": ["tradycja-niebios"]
+  },
+  {
+    "id": "zaklecie-pierwsze-proroctwo-amul",
+    "title": "Pierwsze proroctwo Amul",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "szczęście"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy" },
+    "summary": "**+1 Punkt Szczęścia** (+1 za 2 PS); niewykorzystane przepadają.",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Pierwsze proroctwo Amul PZ:", "to": "Drugie proroctwo Amul PZ:" }
+    ],
+    "see": ["tradycja-niebios"]
+  },
+  {
+    "id": "zaklecie-drugie-proroctwo-amul",
+    "title": "Drugie proroctwo Amul",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "szczęście"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy" },
+    "summary": "**+Szczęście = PS** Testu (+1 za 2 PS); niewykorzystane przepadają.",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Drugie proroctwo Amul PZ:", "to": "Trzecie proroctwo Amul PZ:" }
+    ],
+    "see": ["tradycja-niebios"]
+  },
+  {
+    "id": "zaklecie-trzecie-proroctwo-amul",
+    "title": "Trzecie proroctwo Amul",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "przeznaczenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "12", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy" },
+    "summary": "**+1 Punkt Przeznaczenia** na czas zaklęcia.",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Trzecie proroctwo Amul PZ:", "to": "Tradycja Ognia" }
+    ],
+    "see": ["tradycja-niebios"]
+  },
+  {
+    "id": "zaklecie-gorejacy-miecz-rhuin",
+    "title": "Gorejący miecz Rhuin",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "ogień"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Miecz: **+6 Obrażeń**, Zaleta **Druzgocząca**, każdy trafiony **+1 Podpalenie**; władający spoza Tradycji Ognia przy Pechu sam się podpala.",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Gorejący miecz Rhuin PZ:", "to": "Ognista korona PZ:" }
+    ],
+    "see": ["tradycja-ognia"]
+  },
+  {
+    "id": "zaklecie-ognista-korona",
+    "title": "Ognista korona",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "bitwa", "strach", "dowodzenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**Strach (1)** i 1 poziom Talentu **Wódz** (+1 do jednego z nich za 2 PS); **+10 do Rzucania i Splatania Aqshy**.",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Ognista korona PZ:", "to": "Oczyszczający płomień PZ:" }
+    ],
+    "see": ["tradycja-ognia"]
+  },
+  {
+    "id": "zaklecie-oczyszczajacy-plomien",
+    "title": "Oczyszczający płomień",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "spaczenie", "ogień"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "10", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Obszar BSW m staje w ogniu: istoty **Podpalenie = PS**; **wypala spaczeń i przedmioty Chaosu** (podtrzymanie: Wymagający Test Splatania; mały kawałek ~10 − BSW Rund, większy ×2, artefakt – godziny).",
+    "refs": [
+      { "src": "core", "page": 248, "from": "Oczyszczający płomień PZ:", "to": "Płomienna zasłona PZ:" }
+    ],
+    "see": ["tradycja-ognia"]
+  },
+  {
+    "id": "zaklecie-plomienna-zaslona",
+    "title": "Płomienna zasłona",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "ogień"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (specjalny)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**Ściana ognia** BSW m × 1 m (+BSW m za 2 PS); przechodzący – **Podpalenie** i Obrażenia BSW (magiczny pocisk).",
+    "refs": [
+      { "src": "core", "page": 248, "pageEnd": 249, "from": "Płomienna zasłona PZ:", "to": "Pożoga zagłady U’zhula PZ:" }
+    ],
+    "see": ["tradycja-ognia"]
+  },
+  {
+    "id": "zaklecie-pozoga-zaglady-u-zhula",
+    "title": "Pożoga zagłady U’zhula",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia", "ogień", "bitwa"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "10", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Pierwszy cel: **pocisk +10 ignorujący PP**, Podpalenie, Powalenie; reszta w promieniu BSW m: **+5** (ignoruje PP) i Unik albo Podpalenie; potem co Rundę wszyscy **1k10+6** (ignoruje PP) i +1 Podpalenie.",
+    "refs": [
+      { "src": "core", "page": 249, "from": "Pożoga zagłady U’zhula PZ:", "to": "Przypalenie PZ:" }
+    ],
+    "see": ["tradycja-ognia"]
+  },
+  {
+    "id": "zaklecie-przypalenie",
+    "title": "Przypalenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "rany i leczenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "Dotyk: leczy **1k10 Ran**, usuwa Krwawienie, rany się nie zakażają; cel spoza Ognia – Wymagający Test Opanowania (krzyk), **−6 PS** = Utrata Przytomności na 1k10 h i blizna na całe życie.",
+    "refs": [
+      { "src": "core", "page": 249, "from": "Przypalenie PZ:", "to": "Tarcza Aqshy PZ:" }
+    ],
+    "see": ["tradycja-ognia"]
+  },
+  {
+    "id": "zaklecie-tarcza-aqshy",
+    "title": "Tarcza Aqshy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "obrona", "ogień"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**Pełna odporność na niemagiczny ogień** (także zionięcia), ignorujesz Podpalenie; **Ochrona (9+)** przed magią Tradycji Ognia.",
+    "refs": [
+      { "src": "core", "page": 249, "from": "Tarcza Aqshy PZ:", "to": "Żar serc PZ:" }
+    ],
+    "see": ["tradycja-ognia"]
+  },
+  {
+    "id": "zaklecie-zar-serc",
+    "title": "Żar serc",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "bitwa", "strach", "panika"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Sojusznicy w promieniu BSW m tracą **Panikę i Zmęczenie** i zyskują +1 poziom **Musztry, Nieustraszonego, Walecznego Serca**.",
+    "refs": [
+      { "src": "core", "page": 249, "from": "Żar serc PZ:", "to": "Tradycja Śmierci" }
+    ],
+    "see": ["tradycja-ognia"]
+  },
+  {
+    "id": "zaklecie-dotyk-smierci",
+    "title": "Dotyk śmierci",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "śmierć", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Dotyk celu z **0 Żywotności i ≥2 Ranami Krytycznymi** = natychmiastowa śmierć; nie da się go ożywić jako nieumarłego.",
+    "refs": [
+      { "src": "core", "page": 249, "from": "Dotyk śmierci PZ:", "to": "Kosa żniwiarza PZ:" }
+    ],
+    "see": ["tradycja-smierci"]
+  },
+  {
+    "id": "zaklecie-kosa-zniwiarza",
+    "title": "Kosa żniwiarza",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie", "nieumarli"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Magiczna kosa (Broń Biała (Drzewcowa)), Obrażenia **+BSW+3**; **Ożywieńcy nie zdobywają Przewagi** w walce z tobą.",
+    "refs": [
+      { "src": "core", "page": 249, "from": "Kosa żniwiarza PZ:", "to": "Krąg śmierci PZ:" }
+    ],
+    "see": ["tradycja-smierci"]
+  },
+  {
+    "id": "zaklecie-krag-smierci",
+    "title": "Krąg śmierci",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "obrona"],
+    "groups": ["magowie", "nieumarli"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "10", "Zasięg": "Dotyk", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Krąg o promieniu BSW m: **Ożywieńcy nie wejdą ani nie wyjdą**.",
+    "refs": [
+      { "src": "core", "page": 249, "from": "Krąg śmierci PZ:", "to": "Ostatnie słowa PZ:" }
+    ],
+    "see": ["tradycja-smierci"]
+  },
+  {
+    "id": "zaklecie-ostatnie-slowa",
+    "title": "Ostatnie słowa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "śledztwo", "śmierć"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Dotyk zwłok sprzed **≤ doby** – rozmawiasz z duszą; nie musi odpowiadać, ale **zmarli nie kłamią**.",
+    "refs": [
+      { "src": "core", "page": 249, "pageEnd": 250, "from": "Ostatnie słowa PZ:", "to": "Pieszczota Laniph PZ:" }
+    ],
+    "see": ["tradycja-smierci"]
+  },
+  {
+    "id": "zaklecie-pieszczota-laniph",
+    "title": "Pieszczota Laniph",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "7", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Dotyk: **pocisk +6 ignorujący BWt i PP**; za każde 2 zadane Rany leczysz 1 swoją.",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Pieszczota Laniph PZ:", "to": "Posłaniec śmierci PZ:" }
+    ],
+    "see": ["tradycja-smierci"]
+  },
+  {
+    "id": "zaklecie-poslaniec-smierci",
+    "title": "Posłaniec śmierci",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "strach"],
+    "groups": ["magowie", "nieumarli"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast" },
+    "summary": "Cele w promieniu BSW m: **+1 Panika**; dla **Ożywieńców** – pocisk **+10 ignorujący BWt i PP**.",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Posłaniec śmierci PZ:", "to": "Purpurowy całun PZ:" }
+    ],
+    "see": ["tradycja-smierci"]
+  },
+  {
+    "id": "zaklecie-purpurowy-calun",
+    "title": "Purpurowy całun",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrona", "strach"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "9", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**PP = BSW** na wszystkich lokacjach i **Strach (1)** (+1 za 2 PS).",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Purpurowy całun PZ:", "to": "Wyssanie życia PZ:" }
+    ],
+    "see": ["tradycja-smierci"]
+  },
+  {
+    "id": "zaklecie-wyssanie-zycia",
+    "title": "Wyssanie życia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "7", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "**Pocisk +6 ignorujący BWt i PP** i +1 Zmęczenie celu; ty tracisz Zmęczenie i leczysz **połowę zadanych Ran**.",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Wyssanie życia PZ:", "to": "Tradycja Światła" }
+    ],
+    "see": ["tradycja-smierci"]
+  },
+  {
+    "id": "zaklecie-jasnosc-umyslu",
+    "title": "Jasność umysłu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "psychika"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba minut równa Inteligencji" },
+    "summary": "Cel **ignoruje ujemne modyfikatory myślenia** (Stany, mutacje umysłu, Psychologia…) przez Int minut.",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Jasność umysłu PZ:", "to": "Leczące światło PZ:" }
+    ],
+    "see": ["tradycja-swiatla"]
+  },
+  {
+    "id": "zaklecie-leczace-swiatlo",
+    "title": "Leczące światło",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "rany i leczenie", "zepsucie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "9", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "Leczy **BInt + BSW Ran**; Bardzo Trudny (−20) Test Odporności celu = −1 PZ zdobyty w ostatniej godzinie.",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Leczące światło PZ:", "to": "Natchnienie PZ:" }
+    ],
+    "see": ["tradycja-swiatla"]
+  },
+  {
+    "id": "zaklecie-natchnienie",
+    "title": "Natchnienie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**+20 do Inteligencji i Inicjatywy**.",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Natchnienie PZ:", "to": "Ochrona Phâ PZ:" }
+    ],
+    "see": ["tradycja-swiatla"]
+  },
+  {
+    "id": "zaklecie-ochrona-pha",
+    "title": "Ochrona Phâ",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "obrona"],
+    "groups": ["magowie", "nieumarli"],
+    "facts": { "Tradycja": "Światła", "PZ": "10", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Aura o promieniu BSW m: istoty **Demoniczne, Ożywieńcy, zmutowani** i z PZ > BWt+BSW **nie wejdą**; obecni w środku – **Panika**; nikt w środku **nie zdobywa PZ**.",
+    "refs": [
+      { "src": "core", "page": 250, "from": "Ochrona Phâ PZ:", "to": "Rozbłysk PZ:" }
+    ],
+    "see": ["tradycja-swiatla"]
+  },
+  {
+    "id": "zaklecie-rozblysk",
+    "title": "Rozbłysk",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "stany"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Rzucający", "Czas": "Natychmiast" },
+    "summary": "Patrzący na ciebie (poza magami Światła): **Oślepienie = PS** Testu.",
+    "refs": [
+      { "src": "core", "page": 250, "pageEnd": 251, "from": "Rozbłysk PZ:", "to": "Sieć Amyntoka PZ:" }
+    ],
+    "see": ["tradycja-swiatla"]
+  },
+  {
+    "id": "zaklecie-siec-amyntoka",
+    "title": "Sieć Amyntoka",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "stany"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "8", "Zasięg": "Liczba metrów równa Bonusowi z Inteligencji", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Inteligencji celu" },
+    "summary": "Cel: **+1 Oszołomienie** nieusuwalne do końca czaru (usuwa się Testem Int); Zwierzęta odporne.",
+    "refs": [
+      { "src": "core", "page": 251, "from": "Sieć Amyntoka PZ:", "to": "Wypędzenie PZ:" }
+    ],
+    "see": ["tradycja-swiatla"]
+  },
+  {
+    "id": "zaklecie-wypedzenie",
+    "title": "Wypędzenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "walka"],
+    "groups": ["magowie", "nieumarli"],
+    "facts": { "Tradycja": "Światła", "PZ": "12", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast" },
+    "summary": "Krąg BSW m: **Demoniczni i Ożywieńcy** z Wt < twoja SW zyskują Cechę **Niestabilny**; jeśli już ją mają – Żywotność **0**.",
+    "refs": [
+      { "src": "core", "page": 251, "from": "Wypędzenie PZ:", "to": "Zguba demonów PZ:" }
+    ],
+    "see": ["tradycja-swiatla"]
+  },
+  {
+    "id": "zaklecie-zguba-demonow",
+    "title": "Zguba demonów",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "10", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast" },
+    "summary": "Przeciwstawny Test vs SW celu – wygrana **unicestwia istotę Demoniczną**; patrzący (poza magami Światła) – Oślepienie = przewaga PS.",
+    "refs": [
+      { "src": "core", "page": 251, "from": "Zguba demonów PZ:", "to": "Tradycja Zwierząt" }
+    ],
+    "see": ["tradycja-swiatla"]
+  },
+  {
+    "id": "zaklecie-bursztynowa-wlocznia",
+    "title": "Bursztynowa włócznia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Włócznia w linii: **pocisk +12**, ignoruje PP skóry/futra, Rana = +1 Krwawienie; przebija kolejne cele z −1 Obrażeń, aż nie zrani.",
+    "refs": [
+      { "src": "core", "page": 251, "from": "Bursztynowa włócznia PZ:", "to": "Dzika postać Wissana PZ:" }
+    ],
+    "see": ["tradycja-zwierzat"]
+  },
+  {
+    "id": "zaklecie-dzika-postac-wissana",
+    "title": "Dzika postać Wissana",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "szał bojowy"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cechy: **Broń (BS+2), Duży, Mieszkaniec Lasu, Magiczny, Pancerz (2), Strach (1), Szał Bojowy, Ugryzienie (BS+1), Wojowniczy**; bez Języków i Wiedzy.",
+    "refs": [
+      { "src": "core", "page": 251, "from": "Dzika postać Wissana PZ:", "to": "Głos pana PZ:" }
+    ],
+    "see": ["tradycja-zwierzat"]
+  },
+  {
+    "id": "zaklecie-glos-pana",
+    "title": "Głos pana",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "zwierzęta"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "10", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Liczba dni równa Bonusowi z Siły Woli" },
+    "summary": "**Zwierzę** uznaje cię za przewodnika stada i walczy za ciebie do śmierci przez BSW dni; potem nadal cię szanuje.",
+    "refs": [
+      { "src": "core", "page": 251, "from": "Głos pana PZ:", "to": "Mowa zwierząt PZ:" }
+    ],
+    "see": ["tradycja-zwierzat"]
+  },
+  {
+    "id": "zaklecie-mowa-zwierzat",
+    "title": "Mowa zwierząt",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "zwierzęta", "oswajanie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Rozmawiasz ze **Zwierzętami**; **+20 do Oswajania i Tresury**; nie mówisz ludzkimi językami i nie rzucasz czarów.",
+    "refs": [
+      { "src": "core", "page": 251, "pageEnd": 252, "from": "Mowa zwierząt PZ:", "to": "Skóra łowcy PZ:" }
+    ],
+    "see": ["tradycja-zwierzat"]
+  },
+  {
+    "id": "zaklecie-skora-lowcy",
+    "title": "Skóra łowcy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "**+20 Wytrzymałości**, Cechy **Widzenie w Ciemności** i **Strach (1)**, Talent **Wyczulony Zmysł (Węch)**.",
+    "refs": [
+      { "src": "core", "page": 252, "from": "Skóra łowcy PZ:", "to": "Szpony furii PZ:" }
+    ],
+    "see": ["tradycja-zwierzat"]
+  },
+  {
+    "id": "zaklecie-szpony-furii",
+    "title": "Szpony furii",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "bijatyka"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Bijatyka: ataki **Magiczne**, **+BSW Obrażeń**, każda Rana = **+1 Krwawienie**.",
+    "refs": [
+      { "src": "core", "page": 252, "from": "Szpony furii PZ:", "to": "Uczta kruków PZ:" }
+    ],
+    "see": ["tradycja-zwierzat"]
+  },
+  {
+    "id": "zaklecie-uczta-krukow",
+    "title": "Uczta kruków",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Stado ptaków w promieniu BSW m: **+7 Obrażeń** co Rundę wszystkim (poza magami Zwierząt) i **+1 Oślepienie**; przeniesienie – Przeciętny Test Oswajania.",
+    "refs": [
+      { "src": "core", "page": 252, "from": "Uczta kruków PZ:", "to": "Zwierzęca postać PZ:" }
+    ],
+    "see": ["tradycja-zwierzat"]
+  },
+  {
+    "id": "zaklecie-zwierzeca-postac",
+    "title": "Zwierzęca postać",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "zwierzęta", "przebranie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Przemiana w zwierzę ze Zwierzyńca Reiklandu: jego podstawowe Cechy (bez Zwierzęcy; +1 opcjonalna za 2 PS), **zamiana S, Wt, Zw, Zr**; bez mowy i czarów; Rany przechodzą na twoją Żywotność.",
+    "refs": [
+      { "src": "core", "page": 252, "pageEnd": 253, "from": "Zwierzęca postać PZ:", "to": "Tradycja Życia" }
+    ],
+    "see": ["tradycja-zwierzat"]
+  },
+  {
+    "id": "zaklecie-krew-ziemi",
+    "title": "Krew ziemi",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "rany i leczenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Stojąc boso: wszyscy dotykający ziemi w promieniu BSW m leczą **BSW Ran na początku każdej Rundy**.",
+    "refs": [
+      { "src": "core", "page": 253, "from": "Krew ziemi PZ:", "to": "Pole cierniowe PZ:" }
+    ],
+    "see": ["tradycja-zycia"]
+  },
+  {
+    "id": "zaklecie-pole-cierniowe",
+    "title": "Pole cierniowe",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "pochwycenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Ciernie w promieniu BSW m: przejście – Trudny (−20) Test Zwinności (poza magami Życia); porażka = **+1 Krwawienie i +1 Pochwycenie** (S = twoja SW).",
+    "refs": [
+      { "src": "core", "page": 253, "from": "Pole cierniowe PZ:", "to": "Rozkwitanie PZ:" }
+    ],
+    "see": ["tradycja-zycia"]
+  },
+  {
+    "id": "zaklecie-rozkwitanie",
+    "title": "Rozkwitanie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "przetrwanie", "choroba"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "8", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Specjalny", "Czas": "Specjalny" },
+    "summary": "Ożywia wymarłe: **rzeka płynie, studnia czysta, plony dojrzewają, chore zwierzęta zdrowieją**.",
+    "refs": [
+      { "src": "core", "page": 253, "from": "Rozkwitanie PZ:", "to": "Regeneracja PZ:" }
+    ],
+    "see": ["tradycja-zycia"]
+  },
+  {
+    "id": "zaklecie-regeneracja",
+    "title": "Regeneracja",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "rany i leczenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cel zyskuje Cechę **Regeneracja**.",
+    "refs": [
+      { "src": "core", "page": 253, "from": "Regeneracja PZ:", "to": "Skóra z kory PZ:" }
+    ],
+    "see": ["tradycja-zycia"]
+  },
+  {
+    "id": "zaklecie-skora-z-kory",
+    "title": "Skóra z kory",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "obrona"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "3", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cel: **BWt +2**, ale **−10 Zręczności i Zwinności**.",
+    "refs": [
+      { "src": "core", "page": 253, "from": "Skóra z kory PZ:", "to": "Wrota ziemi PZ:" }
+    ],
+    "see": ["tradycja-zycia"]
+  },
+  {
+    "id": "zaklecie-wrota-ziemi",
+    "title": "Wrota ziemi",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "ruch", "zaskoczenie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Natychmiast" },
+    "summary": "Znikasz w ziemi i na początku następnej Rundy wyłaniasz się do **SW metrów** dalej (+SW m za 2 PS); związani tobą wrogowie – **Zaskoczeni**. Przez wodę tak, przez kamień nie.",
+    "refs": [
+      { "src": "core", "page": 253, "from": "Wrota ziemi PZ:", "to": "Ziemia karmicielka PZ:" }
+    ],
+    "see": ["tradycja-zycia"]
+  },
+  {
+    "id": "zaklecie-ziemia-karmicielka",
+    "title": "Ziemia karmicielka",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "przetrwanie", "prowiant"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba dni równa Bonusowi z Siły Woli" },
+    "summary": "Cel **nie musi jeść ani pić** przez BSW dni (wydzieliny zielone).",
+    "refs": [
+      { "src": "core", "page": 253, "from": "Ziemia karmicielka PZ:", "to": "Ziemia przewodniczka PZ:" }
+    ],
+    "see": ["tradycja-zycia"]
+  },
+  {
+    "id": "zaklecie-ziemia-przewodniczka",
+    "title": "Ziemia przewodniczka",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "podróż", "nawigacja", "dzicz"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "5", "Zasięg": "Liczba kilometrów równa Bonusowi z Inicjatywy +2", "Cel": "Rzucający", "Czas": "Specjalny" },
+    "summary": "Po minucie: **mentalna mapa** naturalnego terenu (pola, lasy, rzeki – bez osad) w promieniu BI+2 km.",
+    "refs": [
+      { "src": "core", "page": 253, "pageEnd": 254, "from": "Ziemia przewodniczka PZ:", "to": "Tradycja Guślarstwa" }
+    ],
+    "see": ["tradycja-zycia"]
+  },
+  {
+    "id": "zaklecie-dobra-wola",
+    "title": "Dobra wola",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "społeczne", "czarownice"],
+    "facts": { "Tradycja": "Guślarstwa", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Ogłady)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Obszar BOgd m: **+10 do Testów Ogłady**, Nienawiść i Wrogość ignorowane.",
+    "refs": [
+      { "src": "core", "page": 254, "from": "Dobra wola PZ:", "to": "Eliksir zapomnienia PZ:" }
+    ],
+    "see": ["tradycja-guslarstwa"]
+  },
+  {
+    "id": "zaklecie-eliksir-zapomnienia",
+    "title": "Eliksir zapomnienia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "społeczne", "czarownice"],
+    "facts": { "Tradycja": "Guślarstwa", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zaklęty napar – pijący może **trwale zapomnieć jedną osobę**.",
+    "refs": [
+      { "src": "core", "page": 254, "from": "Eliksir zapomnienia PZ:", "to": "Panaceum PZ:" }
+    ],
+    "see": ["tradycja-guslarstwa"]
+  },
+  {
+    "id": "zaklecie-panaceum",
+    "title": "Panaceum",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "rany i leczenie", "choroba", "czarownice"],
+    "facts": { "Tradycja": "Guślarstwa", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Zaklęta mikstura leczy **BSW Ran i 1 chorobę** (+1 choroba za 2 PS).",
+    "refs": [
+      { "src": "core", "page": 254, "from": "Panaceum PZ:", "to": "Spojrzenie przez zasłonę PZ:" }
+    ],
+    "see": ["tradycja-guslarstwa"]
+  },
+  {
+    "id": "zaklecie-spojrzenie-przez-zaslone",
+    "title": "Spojrzenie przez zasłonę",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "śledztwo", "czarownice"],
+    "groups": ["nieumarli"],
+    "facts": { "Tradycja": "Guślarstwa", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Widzisz **niewidzialne istoty, duchy i demony**.",
+    "refs": [
+      { "src": "core", "page": 254, "from": "Spojrzenie przez zasłonę PZ:", "to": "Talizman PZ:" }
+    ],
+    "see": ["tradycja-guslarstwa"]
+  },
+  {
+    "id": "zaklecie-talizman",
+    "title": "Talizman",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "obrona", "czarownice"],
+    "facts": { "Tradycja": "Guślarstwa", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba dni równa Bonusowi z Siły Woli" },
+    "summary": "Noszący talizman zyskuje Talent **Odporność na Magię** przez BSW dni.",
+    "refs": [
+      { "src": "core", "page": 254, "from": "Talizman PZ:", "to": "Wędrówka ducha PZ:" }
+    ],
+    "see": ["tradycja-guslarstwa"]
+  },
+  {
+    "id": "zaklecie-wedrowka-ducha",
+    "title": "Wędrówka ducha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "śledztwo", "czarownice"],
+    "facts": { "Tradycja": "Guślarstwa", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli" },
+    "summary": "Dusza opuszcza ciało: **niewidzialny świadek** przenikający niemagiczne bariery; ciało bezbronne – jego śmierć = dusza błąka się wiecznie.",
+    "refs": [
+      { "src": "core", "page": 254, "pageEnd": 255, "from": "Wędrówka ducha PZ:", "to": "Tradycja Czarownictwa" }
+    ],
+    "see": ["tradycja-guslarstwa"]
+  },
+  {
+    "id": "zaklecie-klatwa-pecha",
+    "title": "Klątwa pecha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "szczęście", "czarownice"],
+    "facts": { "Tradycja": "Czarownictwa", "PZ": "8", "Zasięg": "Liczba kilometrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Liczba dni równa Bonusowi z Siły Woli" },
+    "summary": "Z osobistym przedmiotem lub włosami celu, do BSW km: **−10 do wszystkich Testów** i **brak Szczęścia** przez BSW dni.",
+    "refs": [
+      { "src": "core", "page": 255, "from": "Klątwa pecha PZ:", "to": "Klątwa porażającego bólu PZ:" }
+    ],
+    "see": ["tradycja-czarownictwa"]
+  },
+  {
+    "id": "zaklecie-klatwa-porazajacego-bolu",
+    "title": "Klątwa porażającego bólu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "stany", "czarownice"],
+    "facts": { "Tradycja": "Czarownictwa", "PZ": "10", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Lalka celu: **noga/ręka** bezużyteczna (jak Amputacja; biegnący pada), **korpus** +1 Zmęczenie i Trudny Test Odporności albo Powalenie, **głowa** Oszołomienie i Przeciętny Test Odporności albo Utrata Przytomności. Kolejne miejsce – Akcja i Test Splatania.",
+    "refs": [
+      { "src": "core", "page": 255, "from": "Klątwa porażającego bólu PZ:", "to": "Nieurodzaj PZ:" }
+    ],
+    "see": ["tradycja-czarownictwa"]
+  },
+  {
+    "id": "zaklecie-nieurodzaj",
+    "title": "Nieurodzaj",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "przetrwanie", "głód", "czarownice"],
+    "facts": { "Tradycja": "Czarownictwa", "PZ": "14", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Specjalny", "Czas": "Specjalny" },
+    "summary": "Plaga: studnia – słona, stojąca woda; pole – plony gniją w noc; zwierzę – choruje, nic nie daje i **umiera w 10 − PS dni**.",
+    "refs": [
+      { "src": "core", "page": 255, "from": "Nieurodzaj PZ:", "to": "Pełzające paskudztwo PZ:" }
+    ],
+    "see": ["tradycja-czarownictwa"]
+  },
+  {
+    "id": "zaklecie-pelzajace-paskudztwo",
+    "title": "Pełzające paskudztwo",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "zwierzęta", "czarownice"],
+    "facts": { "Tradycja": "Czarownictwa", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cele Związane Walką z **rojami** szczurów, pająków lub węży (Cecha Rój); przekierowanie – Wymagający Test Oswajania.",
+    "refs": [
+      { "src": "core", "page": 255, "from": "Pełzające paskudztwo PZ:", "to": "Złe oko PZ:" }
+    ],
+    "see": ["tradycja-czarownictwa"]
+  },
+  {
+    "id": "zaklecie-zle-oko",
+    "title": "Złe oko",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "strach", "stany", "czarownice"],
+    "facts": { "Tradycja": "Czarownictwa", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Przeciwstawny Test **Zastraszania/Opanowania** + PS rzucenia: **1 Zmęczenie za każde 2 PS** przewagi; ≥6 PS – też **Panika**.",
+    "refs": [
+      { "src": "core", "page": 255, "from": "Złe oko PZ:", "to": "Zmora PZ:" }
+    ],
+    "see": ["tradycja-czarownictwa"]
+  },
+  {
+    "id": "zaklecie-zmora",
+    "title": "Zmora",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "strach", "ciemność", "czarownice"],
+    "facts": { "Tradycja": "Czarownictwa", "PZ": "8", "Zasięg": "Dotyk", "Cel": "Obszarowy (jedno miejsce)", "Czas": "Liczba dni równa Sile Woli" },
+    "summary": "Nawiedzone miejsce na SW dni: wchodzący (poza czarownicami) **+1 Zmęczenie**, Wymagający Test Opanowania albo kolejne Zmęczenie i **Panika** do opuszczenia miejsca.",
+    "refs": [
+      { "src": "core", "page": 255, "pageEnd": 256, "from": "Zmora PZ:", "to": "Tradycja Demonologii" }
+    ],
+    "see": ["tradycja-czarownictwa"]
+  },
+  {
+    "id": "zaklecie-oktagram",
+    "title": "Oktagram",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "obrona"],
+    "groups": ["demony"],
+    "facts": { "Tradycja": "Demonologii", "PZ": "10", "Zasięg": "Dotyk", "Cel": "Obszarowy (maksymalna szerokość w metrach równa Bonusowi z Siły Woli)", "Czas": "Liczba minut równa Sile Woli" },
+    "summary": "Oktagram o średnicy BSW m: **istoty Demoniczne nie wejdą ani nie wyjdą**, chyba że mają SW ≥ 2× twoja.",
+    "refs": [
+      { "src": "core", "page": 256, "from": "Oktagram PZ:", "to": "Przyzwanie pomniejszego demona PZ:" }
+    ],
+    "see": ["tradycja-demonologii"]
+  },
+  {
+    "id": "zaklecie-przyzwanie-pomniejszego-demona",
+    "title": "Przyzwanie pomniejszego demona",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "groups": ["demony"],
+    "facts": { "Tradycja": "Demonologii", "PZ": "8", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Przez wyrwę przychodzi **pomniejszy demon** (np. Demonetka, Krwiopuszcz); Przeciwstawny Splatanie (Dhar)/SW – wygrana: wykona **jedno polecenie** dosłownie; przegrana – **atakuje**.",
+    "refs": [
+      { "src": "core", "page": 256, "from": "Przyzwanie pomniejszego demona PZ:", "to": "Wykrycie demona PZ:" }
+    ],
+    "see": ["tradycja-demonologii"]
+  },
+  {
+    "id": "zaklecie-wykrycie-demona",
+    "title": "Wykrycie demona",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "śledztwo"],
+    "groups": ["demony"],
+    "facts": { "Tradycja": "Demonologii", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Wiesz, czy w promieniu SW m jest **demon** (przyzwany, w przedmiocie, opętujący).",
+    "refs": [
+      { "src": "core", "page": 256, "from": "Wykrycie demona PZ:", "to": "Zniszczenie pomniejszego demona PZ:" }
+    ],
+    "see": ["tradycja-demonologii"]
+  },
+  {
+    "id": "zaklecie-zniszczenie-pomniejszego-demona",
+    "title": "Zniszczenie pomniejszego demona",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "walka"],
+    "groups": ["demony"],
+    "facts": { "Tradycja": "Demonologii", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Demon o SW < twoja: **BSW Obrażeń** (ignoruje BWt i PP); ty **+10 do jednej Cechy** na czas czaru.",
+    "refs": [
+      { "src": "core", "page": 256, "from": "Zniszczenie pomniejszego demona PZ:", "to": "Tradycja Nekromancji" }
+    ],
+    "see": ["tradycja-demonologii"]
+  },
+  {
+    "id": "zaklecie-ozywienie",
+    "title": "Ożywienie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["nieumarli"],
+    "facts": { "Tradycja": "Nekromancji", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Do wschodu słońca" },
+    "summary": "Do świtu wstaje **1 + PS szkieletów** pod twoją kontrolą (proste rozkazy); twoja śmierć lub nieprzytomność kończy czar.",
+    "refs": [
+      { "src": "core", "page": 256, "from": "Ożywienie PZ:", "to": "Ożywienie umarłych PZ:" }
+    ],
+    "see": ["tradycja-nekromancji"]
+  },
+  {
+    "id": "zaklecie-ozywienie-umarlych",
+    "title": "Ożywienie umarłych",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["nieumarli"],
+    "facts": { "Tradycja": "Nekromancji", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Do wschodu słońca" },
+    "summary": "Do świtu ożywiasz **BSW + PS zwłok** (zombie lub szkielety) pod kontrolą; twoja śmierć lub nieprzytomność kończy czar.",
+    "refs": [
+      { "src": "core", "page": 256, "pageEnd": 257, "from": "Ożywienie umarłych PZ:", "to": "Wrzeszcząca czaszka PZ:" }
+    ],
+    "see": ["tradycja-nekromancji"]
+  },
+  {
+    "id": "zaklecie-wrzeszczaca-czaszka",
+    "title": "Wrzeszcząca czaszka",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka", "strach"],
+    "groups": ["nieumarli"],
+    "facts": { "Tradycja": "Nekromancji", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "Czaszka leci w linii przez przeszkody: **pocisk +BSW** dla nie-Ożywieńców; zranieni – Wymagający Test Opanowania albo **Panika**.",
+    "refs": [
+      { "src": "core", "page": 257, "from": "Wrzeszcząca czaszka PZ:", "to": "Zew Vanhela PZ:" }
+    ],
+    "see": ["tradycja-nekromancji"]
+  },
+  {
+    "id": "zaklecie-zew-vanhela",
+    "title": "Zew Vanhela",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["nieumarli"],
+    "facts": { "Tradycja": "Nekromancji", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "**BInt Ożywieńców** zyskuje od razu dodatkowy **Ruch albo Akcję**.",
+    "refs": [
+      { "src": "core", "page": 257, "from": "Zew Vanhela PZ:", "to": "Tradycja Nurgla" }
+    ],
+    "see": ["tradycja-nekromancji"]
+  },
+  {
+    "id": "zaklecie-struga-zepsucia",
+    "title": "Struga zepsucia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "choroba", "walka"],
+    "groups": ["nurgle"],
+    "facts": { "Tradycja": "Nurgla", "PZ": "9", "Zasięg": "Specjalny", "Cel": "Specjalny", "Czas": "Natychmiast" },
+    "summary": "**Zionięcie** (jak Cecha, 2 Przewagi): pocisk **+BWt** ignorujący PP, z Kwasem i Trucizną; rana > BWt – Wymagający Test Odporności albo **Zatrucie Krwi**; +2 Obrażeń za 2 PS.",
+    "refs": [
+      { "src": "core", "page": 257, "from": "Struga zepsucia PZ:", "to": "Tradycja Slaanesha" }
+    ],
+    "see": ["tradycja-nurgla"]
+  },
+  {
+    "id": "zaklecie-idylla",
+    "title": "Idylla",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos", "psychika"],
+    "groups": ["slaanesh"],
+    "facts": { "Tradycja": "Slaanesha", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cel: **Inicjatywa 10**, ruch losowy (MG), Akcja tylko po Wymagającym Teście Opanowania – lamentuje nad niespełnionym życiem.",
+    "refs": [
+      { "src": "core", "page": 257, "from": "Idylla PZ:", "to": "Tradycja Tzeentcha" }
+    ],
+    "see": ["tradycja-slaanesha"]
+  },
+  {
+    "id": "zaklecie-zdradliwosc-tzeentcha",
+    "title": "Zdradliwość Tzeentcha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "groups": ["tzeentch"],
+    "facts": { "Tradycja": "Tzeentcha", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
+    "summary": "Cel testuje **tylko gołe Cechy** – bez Talentów i Rozwinięć Umiejętności.",
+    "refs": [
+      { "src": "core", "page": 257, "pageEnd": 258, "from": "Zdradliwość Tzeentcha PZ:", "to": "• MISTRZ GRY" }
+    ],
+    "see": ["tradycja-tzeentcha"]
+  }
+]

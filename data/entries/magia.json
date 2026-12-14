@@ -1,0 +1,203 @@
+[
+  {
+    "id": "magia-wstep",
+    "title": "Magia w Imperium – Eter, Wiatry Magii, Język Magiczny",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["magiczne", "wiatry magii", "kolegia magii", "sąd i kara"],
+    "places": ["altdorf"],
+    "groups": ["magowie", "lowcy-czarownic"],
+    "summary": "Magiczny talent nie jest nielegalny, ale **rzucanie czarów bez licencji – tak**; uzdolnieni muszą uczyć się w **Kolegiach Magii w Altdorfie**. Nawet licencjonowanych czarodziejów lud się boi.\n- **Eter** – wymiar demonów i duchów; z rany na północy świata wypływa magia jako **Wiatry Magii**, rozszczepione jak światło na **8 kolorów**.\n- Elfy przekazały ludziom wiedzę pod warunkiem: **człowiek splata tylko jeden Wiatr**. Krasnoludy gardzą magią (są na nią częściowo odporne) – nie ma krasnoludzkich czarodziejów; niziołki są obojętne.\n- Wiatry są nieszkodliwe, dopóki nie splecie ich **Język Magiczny** – w Kolegiach **Lingua Praestantia**, uproszczona elfia mowa **Anoqeyán**. Znają go też duchy, demony i instynktownie czarownice.\n- Poza systemem: Lodowe Wiedźmy z Kisleva, szamani zielonoskórych; nielicencjonowani często zwracają się ku Mrocznej Magii.",
+    "refs": [
+      { "src": "core", "page": 229, "pageEnd": 230, "from": "Zostawcie te działa", "to": "Osiem Tradycji Każdy" }
+    ]
+  },
+  {
+    "id": "magia-osiem-tradycji",
+    "title": "Osiem Tradycji Kolegiów Magii",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["magiczne", "wiatry magii", "kolegia magii"],
+    "groups": ["magowie"],
+    "summary": "| Tradycja | Wiatr | Kolor | Magowie | Charakter |\n|---|---|---|---|---|\n| **Cieni** | Ulgu | szary | Szarzy Strażnicy | iluzje, zmylenie, dyplomacja; pociski przenikają pancerz |\n| **Metalu** | Chamon | złoty | Alchemicy Zakonu Złota | transmutacja, rdza, ciężar pancerzy |\n| **Niebios** | Azyr | niebieski | Astromanci | los, przepowiednie, błyskawice, spadające gwiazdy |\n| **Ognia** | Aqshy | czerwony | Piromanci | zniszczenie, kule ognia, morale |\n| **Śmierci** | Shyish | fioletowy (ametyst) | czarodzieje Ametystu | wysysanie życia, strach, duchy; wrogowie nekromancji |\n| **Światła** | Hysh | biały | Hierofanci | promienie, wygnanie demonów i nieumarłych, leczenie |\n| **Zwierząt** | Ghur | bursztynowy | Szamani | mowa i przyzywanie zwierząt, zmiennokształtność |\n| **Życia** | Ghyran | jadeitowy | Druidzi | leczenie, wzrost, pnącza |\n\nKażde Kolegium uczy jednej Tradycji; budynki skupiają jej Wiatr.",
+    "refs": [
+      { "src": "core", "page": 230, "pageEnd": 233, "from": "Osiem Tradycji Każdy", "to": "Magia elfów" }
+    ]
+  },
+  {
+    "id": "magia-elfy-dhar-spaczen",
+    "title": "Magia elfów, Mroczna Magia (Dhar) i spaczeń",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["magiczne", "chaos", "spaczenie", "wiatry magii"],
+    "groups": ["wysokie-elfy", "lesne-elfy", "skaveni", "kultysci-chaosu"],
+    "summary": "- **Wysoka Magia (Qhaysh):** elfi magowie uczą się kilku lub wszystkich Wiatrów, potem splatają je w jeden – trudne, ale bezpieczne; poza zasięgiem ludzi. Leśni **Pieśniarze** – głównie Jadeit i Bursztyn.\n- **Mroczna Magia (Dhar):** niebezpieczne łączenie Wiatrów; kusi złych czarodziejów, nekromantów, czarownice – spacza ciało i umysł. Zbiera się jak bagno przy menhirach zwierzoludzi, bożkach kultystów.\n- **Spaczeń:** skrystalizowany Dhar – zielono świecące, ostre bryłki; boli od patrzenia, mutuje otoczenie; połknięcie = zguba. Skaveni i kultyści cenią go ponad złoto.",
+    "refs": [
+      { "src": "core", "page": 233, "from": "Magia elfów", "to": "Inne Tradycje W mniej" }
+    ],
+    "see": ["magia-spaczen-uzywanie", "zepsucie-zrodla"]
+  },
+  {
+    "id": "magia-guslarstwo-czarownictwo-lore",
+    "title": "Guślarstwo i Czarownictwo – dawne tradycje wiejskie",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["magiczne", "czarownice", "dzicz", "sąd i kara"],
+    "summary": "Poza Kolegiami, na wsi, wciąż praktykuje się dawne formy magii – karane banicją lub śmiercią.\n- **Guślarstwo:** żyją na skraju osad, magia duchów, folkloru i natury na pomoc wsi; ponad 200 lat prześladowań prawie ich wytępiło.\n- **Czarownictwo:** samouki, wiele Wiatrów bez dyscypliny, ciągłe ryzyko spaczenia; odrzucenie przez ludzi czyni czarownice zgorzkniałymi i mściwymi.",
+    "refs": [
+      { "src": "core", "page": 233, "from": "Inne Tradycje W mniej", "to": "REGUŁY MAGII" }
+    ]
+  },
+  {
+    "id": "magia-percepcja",
+    "title": "Percepcja Magiczna (postrzeganie Wiatrów)",
+    "category": "magia",
+    "tags": ["magiczne", "wiatry magii", "percepcja", "tropienie"],
+    "summary": "Talent **Percepcja Magiczna** pozwala widzieć Wiatry – każdym zmysłem, zależnie od osoby (Aqshy jako zapach cynamonu, swędzenie uszu…). Pozwala używać **Intuicji, Percepcji, Tropienia** na magii (np. tropić ślad Dhar uciekającej czarownicy). **Nie da się jej wyłączyć** – MG może testować za postać.",
+    "refs": [
+      { "src": "core", "page": 233, "from": "REGUŁY MAGII Percepcja Magiczna" }
+    ],
+    "see": ["talent-percepcja-magiczna"]
+  },
+  {
+    "id": "magia-rzucanie",
+    "title": "Zaklęcia, zapamiętywanie i Test Rzucania Zaklęcia",
+    "category": "magia",
+    "tags": ["czarowanie", "magiczne", "poziomy sukcesu", "język"],
+    "summary": "**Typy zaklęć:** Proste, Tajemne (wszyscy z Magią Tajemną lub Chaosu), Tradycji (tylko z Talentem tej Tradycji), Chaosu.\n- **Zapamiętanie** kosztuje PD wg Talentu (Magia Prosta / Tajemna / Chaosu); zostaje na zawsze.\n- **Test Języka (Magicznego):** sukces i **PS ≥ PZ** = zaklęcie działa. Porażka = nic.\n- **Fuks (Krytyczne rzucenie):** bez Talentu **Precyzyjne Inkantowanie** – rzut na **Mniejsze Manifestacje**, ale wybierasz: **Krytyczne splecenie** (zaklęcie z Obrażeniami zadaje Ranę Krytyczną), **Pełna moc** (działa niezależnie od PZ, ale można je Rozproszyć) albo **Niepowstrzymana siła** (jeśli PS wystarczą – nie da się Rozproszyć).\n- **Pech** = **Mniejsza Manifestacja**.\n- **Złowrogie wpływy:** przy źródle spaczenia **8 na kości jedności** = Mniejsza Manifestacja (a Mniejsza zmienia się w **Większą**).\n- Zaklęcie trwa swój Czas – **nie da się go przerwać**, tylko Rozproszyć.",
+    "refs": [
+      { "src": "core", "page": 234, "from": "Zaklęcia Istnieją", "to": "TABELA MNIEJSZYCH MANIFESTACJI" },
+      { "src": "core", "page": 236, "from": "Pechowe rzucenie zaklęcia", "to": "Księgi zaklęć Niektórzy" }
+    ],
+    "see": ["magia-manifestacje-mniejsze", "talent-precyzyjne-inkantowanie"]
+  },
+  {
+    "id": "magia-manifestacje-mniejsze",
+    "title": "Tabela Mniejszych Manifestacji",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "magiczne", "chaos", "zepsucie"],
+    "summary": "| k100 | Efekt |\n|---|---|\n| 01–05 | **Wiedźmi znak** – pierwsza istota urodzona w promieniu 2 km będzie zmutowana |\n| 06–10 | mleko kwaśnieje w promieniu 1k100 m |\n| 11–15 | **Nieurodzaj** – BSW pól w promieniu BSW km gnije w nocy |\n| 16–20 | **Woskowina** – Ogłuszenie do oczyszczenia uszu (Test Leczenia) |\n| 21–25 | **Wiedźmi blask** jak ognisko przez 1k10 Rund |\n| 26–30 | **Szepty** – Przeciętny Test SW albo **1 PZ** |\n| 31–35 | **Krwotok** – 1k10 poziomów Krwawienia |\n| 36–40 | **Powalenie** |\n| 41–45 | rozpinają się klamry i troki (spadają pasy, pancerz) |\n| 46–50 | ubranie ożywa – **Pochwycenie** (S 1k10×5) |\n| 51–55 | alkohol w promieniu 1k100 m psuje się |\n| 56–60 | **Zmęczenie** na 1k10 godzin |\n| 61–65 | w walce **Zaskoczenie**, poza walką – chwila paniki |\n| 66–70 | bluźniercze wizje – **Oślepienie** (+1 przy porażce Wymagającego Testu Opanowania) |\n| 71–75 | **Język w supeł** – Testy językowe i rzucania −10 na 1k10 Rund |\n| 76–80 | **Zgroza!** – Trudny (−20) Test Opanowania albo Panika |\n| 81–85 | **1 Punkt Zepsucia** |\n| 86–90 | efekt zaklęcia pojawia się **2k10 km** dalej |\n| 91–95 | dwa rzuty (przerzut 91–100) |\n| 96–00 | **Fala Chaosu** – rzut na Większe Manifestacje |",
+    "refs": [
+      { "src": "core", "page": 234, "from": "TABELA MNIEJSZYCH MANIFESTACJI" }
+    ]
+  },
+  {
+    "id": "magia-manifestacje-wieksze",
+    "title": "Tabela Większych Manifestacji",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "magiczne", "chaos", "zepsucie"],
+    "summary": "| k100 | Efekt |\n|---|---|\n| 01–05 | **Upiorne głosy** – wszyscy w promieniu SW m: Przeciętny Test Opanowania albo **1 PZ** |\n| 06–10 | oczy w kolorze Tradycji – **Oślepienie** 1k10 h (nieusuwalne) |\n| 11–15 | **Wstrząs Eteru** – 1k10 Obrażeń (bez BWt i PP), Test Odporności albo Oszołomienie |\n| 16–20 | rośliny przy tobie usychają 1k10 h |\n| 21–25 | wypróżnienie – Zmęczenie do kąpieli i zmiany ubrania |\n| 26–30 | **Ogień duszy** – Podpalenie |\n| 31–35 | bełkot 1k10 Rund – bez mowy i zaklęć |\n| 36–40 | **Rój** eterycznych szczurów/pająków/węży na 1k10 Rund |\n| 41–45 | **Szmaciana lalka** – lot 1k10 m, 1k10 Obrażeń (bez PP), Powalenie |\n| 46–50 | zamrożona kończyna 1k10 h (jak Amputacja) |\n| 51–55 | utrata Percepcji Magicznej 1k10 h, Splatanie −20 |\n| 56–60 | 1k10 dodatkowych Punktów Szczęścia – każde użycie = **1 PZ** |\n| 61–65 | **Lewitacja** 1k10 m przez 1k10 min |\n| 66–70 | wymioty – Oszołomienie 1k10 Rund |\n| 71–75 | wszyscy w promieniu 1k100 m: Przeciętny Test Atletyki albo Powalenie |\n| 76–80 | **Zdrada w sercu** – zdradź sojusznika, by odzyskać Szczęście/Przeznaczenie |\n| 81–85 | 1 PZ, Zmęczenie, Powalenie |\n| 86–90 | odór – Cecha **Dekoncentrujący** 1k10 h |\n| 91–95 | brak Talentów magicznych 1k10 min |\n| 96–00 | **Reakcja Eteru** – wszyscy w promieniu BSW m: 1k10 Obrażeń i Powalenie; **brak celów = głowa czarodzieja eksploduje** |",
+    "refs": [
+      { "src": "core", "page": 235, "from": "TABELA WIĘKSZYCH MANIFESTACJI" }
+    ]
+  },
+  {
+    "id": "magia-ksiegi-pociski-dotyk",
+    "title": "Księgi zaklęć, magiczne pociski, zaklęcia dotykowe",
+    "category": "magia",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "summary": "- **Księga zaklęć:** czar z księgi (swojej Tradycji) można rzucić bez zapamiętania – **PZ ×2**, księga w obu dłoniach (ryzyko zniszczenia/kradzieży). Na start MG daje zwykle **≥4 zaklęcia** w księdze; 8+ to rzadkość.\n- **Magiczny pocisk:** lokacja = **odwrócony** rzut Testu Języka (Magicznego); **Obrażenia = wartość zaklęcia + PS + BSW**, minus BWt i PP celu.\n- **Zaklęcie dotykowe w walce** (lub na niechętnym): najpierw Przeciwstawny Test **Broni Białej (Bijatyki)** (vs Broń Biała/Unik); przy pocisku lokacja z tego Testu.",
+    "refs": [
+      { "src": "core", "page": 236, "from": "Księgi zaklęć Niektórzy", "to": "Składniki zaklęć Rzucający" },
+      { "src": "core", "page": 238, "from": "KSIĘGI ZAKLĘĆ Jeśli" }
+    ]
+  },
+  {
+    "id": "magia-skladniki",
+    "title": "Składniki zaklęć",
+    "category": "magia",
+    "tags": ["czarowanie", "magiczne", "ekonomia"],
+    "summary": "Składnik przejmuje magiczne konsekwencje: **Większa Manifestacja → Mniejsza, Mniejsza → brak skutków**. Zużywa się przy każdym rzuceniu (nawet bez Manifestacji). Cena: **PZ srebrnych szylingów**; każdy składnik pasuje do konkretnego zaklęcia (zapisz na karcie). Przykłady – w opisach Tradycji.",
+    "refs": [
+      { "src": "core", "page": 236, "from": "Składniki zaklęć Rzucający", "to": "Ograniczenia Zaklęcia są" }
+    ]
+  },
+  {
+    "id": "magia-ograniczenia",
+    "title": "Ograniczenia zaklęć i Przewaga w magii",
+    "category": "magia",
+    "tags": ["czarowanie", "magiczne", "przewaga"],
+    "summary": "- Zaklęcia trzeba **wyraźnie i głośno wypowiedzieć** (Tradycja Światła – śpiewać); knebel, woda – wyższa Trudność; im wyższy PZ, tym głośniej.\n- Jedno zaklęcie działa **raz naraz**; premie i kary z zaklęć **nie kumulują się** – liczy się najwyższa.\n- Rzucający **musi widzieć** cel (chyba że opis mówi inaczej).\n- **Przewaga** działa na Testy Rzucania (nie Splatania); dodatkowo **+1 Przewagi**, jeśli cel był już w tej Rundzie celem zaklęcia tej samej Tradycji.",
+    "refs": [
+      { "src": "core", "page": 236, "from": "Ograniczenia Zaklęcia są" }
+    ]
+  },
+  {
+    "id": "magia-splatanie",
+    "title": "Splatanie Magii (Wydłużony Test)",
+    "category": "magia",
+    "tags": ["czarowanie", "magiczne", "test wydłużony", "splatanie magii"],
+    "summary": "Dla potężnych czarów: **Wydłużony Test Splatania Magii** aż **PS ≥ PZ**; w następnej Rundzie rzucasz zaklęcie z **PZ 0**. Porażka tego rzucenia = **Mniejsza Manifestacja**.\n- **Fuks:** możesz rzucić w następnej Rundzie od razu, ale bez Talentu **Zmysł Magii** – Mniejsza Manifestacja.\n- **Pech:** dublety **oraz każde 0 na jedności** (00, 99, 90, 88…) → **Większa Manifestacja**.\n- **Zakłócenia** (hałas, obrażenia, błysk): Trudny (−20) Test Opanowania – porażka = Mniejsza Manifestacja i **utrata zebranych PS**.",
+    "refs": [
+      { "src": "core", "page": 237, "from": "Testy Splatania Magii", "to": "Odpychanie Wiatrów Magii" }
+    ],
+    "see": ["talent-zmysl-magii"]
+  },
+  {
+    "id": "magia-odpychanie-pancerz",
+    "title": "Odpychanie Wiatrów – stroje i pancerz",
+    "category": "magia",
+    "tags": ["czarowanie", "magiczne", "pancerz"],
+    "summary": "- Brak ubioru w kolorach swojej Tradycji (wg MG): **−1 PS** do Rzucania i Splatania.\n- Pancerz: **−1 PS za każdy PP** na najlepiej chronionej lokacji.\n- Wyjątki: Magia Tajemna (**Metal**) – metalowe pancerze bez kar; (**Zwierzęta**) – skórzane bez kar.",
+    "refs": [
+      { "src": "core", "page": 237, "from": "Odpychanie Wiatrów Magii", "to": "Rozpraszanie magii Jeśli" }
+    ]
+  },
+  {
+    "id": "magia-rozpraszanie",
+    "title": "Rozpraszanie magii",
+    "category": "magia",
+    "tags": ["czarowanie", "magiczne", "test przeciwstawny", "test wydłużony"],
+    "summary": "- **Kontrzaklęcie:** gdy jesteś celem albo cel jest w promieniu **SW metrów** – Przeciwstawny Test **Języka (Magicznego)**. Wygrana = rozproszone; przegrana = rzucający sprawdza sukces wg PS z Testu Przeciwstawnego. **Raz na Rundę**.\n- **Zaklęcia trwałe:** Akcja + **Wydłużony Test Języka (Magicznego)** do PZ zaklęcia. Kilku czarodziejów rzuca osobno; ta sama Tradycja – mogą Testem Łączonym.",
+    "refs": [
+      { "src": "core", "page": 237, "from": "Rozpraszanie magii Jeśli", "to": "Używanie spaczenia" }
+    ],
+    "see": ["walka-defensywa"]
+  },
+  {
+    "id": "magia-spaczen-uzywanie",
+    "title": "Używanie spaczenia do czarów",
+    "category": "magia",
+    "tags": ["czarowanie", "chaos", "spaczenie", "zepsucie"],
+    "summary": "Czarodziej używający spaczenia w Teście Rzucania lub Splatania **podwaja PS** – ale to zgubne i wypaczające (Zepsucie, Złowrogie wpływy). Oficjalnie Kolegia nigdy go nie używały…",
+    "refs": [
+      { "src": "core", "page": 237, "pageEnd": 238, "from": "Używanie spaczenia", "to": "ŁĄCZENIE TRADYCJI" }
+    ],
+    "see": ["zepsucie-zrodla", "magia-rzucanie"]
+  },
+  {
+    "id": "magia-laczenie-tradycji",
+    "title": "Łączenie Tradycji (elfy) i Mroczna Tradycja",
+    "category": "magia",
+    "tags": ["czarowanie", "magiczne", "elfy"],
+    "groups": ["wysokie-elfy", "lesne-elfy"],
+    "summary": "**Elf** może poznać tyle Tradycji, ile **BSW** (SW 65 → 6 z 8). Nowy Talent Magia Tajemna dopiero po mistrzostwie w poprzedniej: **≥8 zaklęć** tej Tradycji i **≥20 Rozwinięć** jej Splatania. Każdy czarodziej może (głupio) uczyć się też **Mrocznej Tradycji**, jeśli znajdzie nauczyciela lub zakazaną księgę.",
+    "refs": [
+      { "src": "core", "page": 238, "from": "ŁĄCZENIE TRADYCJI", "to": "ZASADA OPCJONALNA: WIRY" }
+    ]
+  },
+  {
+    "id": "magia-wiry-wiatrow",
+    "title": "Wiry Wiatrów",
+    "category": "magia",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "czarowanie", "wiatry magii"],
+    "summary": "Przed sceną (lub Rundą w niestabilnych miejscach: po potężnych czarach, przy portalach Chaosu, w pełnię **Morrslieba**) MG rzuca k10 – modyfikator do Rzucania i Splatania:\n\n| k10 | Mod. |\n|---|---|\n| 1 | −30 |\n| 2–3 | −10 |\n| 4–7 | 0 |\n| 8–9 | +10 |\n| 10 | +30 |\n\nZ Percepcją Magiczną: Łatwy (+40) Test Percepcji, by zauważyć zakłócenia.",
+    "refs": [
+      { "src": "core", "page": 238, "from": "ZASADA OPCJONALNA: WIRY WIATRÓW", "to": "LISTA ZAKLĘĆ" }
+    ]
+  },
+  {
+    "id": "magia-dodatkowe-ps",
+    "title": "Format zaklęcia i dodatkowe PS",
+    "category": "magia",
+    "tags": ["czarowanie", "poziomy sukcesu"],
+    "summary": "Zaklęcie: **PZ**, **Zasięg** (Rzucający / Dotyk / metry), **Cel** (osoby, Obszarowy, Specjalny), **Czas** (Natychmiast albo Bonus Cechy w Rundach/minutach…).\n\nZa każde **+2 PS ponad PZ**: dodatkowy Zasięg, Obszar, Czas lub Cele równe wartości bazowej (powtarzalne). „Rzucający” i „Dotyk” – bez zwiększania Zasięgu/Celów; bez Czasu – bez przedłużania.\n\n**Magia Prosta** („sztuczki”) to formalnie Guślarstwo – w Imperium nielegalna; Kolegia przymykają oko, łowcy czarownic – nie.",
+    "refs": [
+      { "src": "core", "page": 238, "from": "Dodatkowe Poziomy Sukcesu", "to": "KSIĘGI ZAKLĘĆ" },
+      { "src": "core", "page": 239, "from": "FORMAT OPISU ZAKLĘCIA" }
+    ]
+  }
+]
