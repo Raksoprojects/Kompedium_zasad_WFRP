@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "test": "vitest run --config vitest.config.ts",
-    "data": "node tools/build-data.mjs"
+    "data": "node tools/build-data.mjs",
+    "fmt": "node tools/fmt-entries.mjs"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^4.0.4",

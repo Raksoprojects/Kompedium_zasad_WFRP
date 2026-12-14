@@ -1,0 +1,509 @@
+[
+  {
+    "id": "mutacja-zwierzece-nogi",
+    "title": "Zwierzęce nogi",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "01–05" },
+    "summary": "Szybkość +1.\n\nWynik **01–05** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "01–05 Zwierzęce nogi", "to": "06–10 Otyłość" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-otylosc",
+    "title": "Otyłość",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "06–10" },
+    "summary": "Szybkość −1, Siła +5, Wytrzymałość +5.\n\nWynik **06–10** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "06–10 Otyłość", "to": "11–15 Wydłużone palce" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-wydluzone-palce",
+    "title": "Wydłużone palce",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "11–15" },
+    "summary": "Zręczność +10.\n\nWynik **11–15** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "11–15 Wydłużone palce", "to": "16–20 Wychudzone ciało" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-wychudzone-cialo",
+    "title": "Wychudzone ciało",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "16–20" },
+    "summary": "Siła −10, Zwinność +5.\n\nWynik **16–20** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "16–20 Wychudzone ciało", "to": "21–25 Ogromne oko" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-ogromne-oko",
+    "title": "Ogromne oko",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "21–25" },
+    "summary": "+10 do Testów Percepcji związanych ze wzrokiem.\n\nWynik **21–25** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "21–25 Ogromne oko", "to": "26–30 Dodatkowe stawy w nogach" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-dodatkowe-stawy-w-nogach",
+    "title": "Dodatkowe stawy w nogach",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "26–30" },
+    "summary": "Zwinność +5.\n\nWynik **26–30** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "26–30 Dodatkowe stawy w nogach", "to": "31–35 Dodatkowe usta" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-dodatkowe-usta",
+    "title": "Dodatkowe usta",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "31–35" },
+    "summary": "Miejsce Trafienia, w którym się pojawiają, wyznacza rzut.\n\nWynik **31–35** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "31–35 Dodatkowe usta", "to": "36–40 Mięsista macka" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-miesista-macka",
+    "title": "Mięsista macka",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "36–40" },
+    "summary": "Cecha Stworzenia **Macki** (s. 339).\n\nWynik **36–40** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "36–40 Mięsista macka", "to": "41–45 Świecąca skóra" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-swiecaca-skora",
+    "title": "Świecąca skóra",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "41–45" },
+    "summary": "Blask porównywalny z płomieniem świecy.\n\nWynik **41–45** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "41–45 Świecąca skóra", "to": "46–50 Nieludzka uroda" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-nieludzka-uroda",
+    "title": "Nieludzka uroda",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "46–50" },
+    "summary": "Ogłada +10, rany zawsze goją się bez blizn.\n\nWynik **46–50** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "46–50 Nieludzka uroda", "to": "51–55 Odwrócona twarz" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-odwrocona-twarz",
+    "title": "Odwrócona twarz",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "51–55" },
+    "summary": "−20 do Testów Ogłady.\n\nWynik **51–55** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "51–55 Odwrócona twarz", "to": "56–60 Stalowa skóra" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-stalowa-skora",
+    "title": "Stalowa skóra",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "56–60" },
+    "summary": "+2 PP na wszystkich lokacjach, Zwinność −10.\n\nWynik **56–60** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "56–60 Stalowa skóra", "to": "61–65 Zwisający jęzor" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-zwisajacy-jezor",
+    "title": "Zwisający jęzor",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "61–65" },
+    "summary": "−10 do Testów Języka wymagających mówienia.\n\nWynik **61–65** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "61–65 Zwisający jęzor", "to": "66–70 Niejednolite opierzenie" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-niejednolite-opierzenie",
+    "title": "Niejednolite opierzenie",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "66–70" },
+    "summary": "Dwa rzuty na Miejsce Trafienia porośnięte pierzem.\n\nWynik **66–70** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "66–70 Niejednolite opierzenie", "to": "71–75 Krótkie nogi" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-krotkie-nogi",
+    "title": "Krótkie nogi",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "71–75" },
+    "summary": "Szybkość −1.\n\nWynik **71–75** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "71–75 Krótkie nogi", "to": "76–80 Kolczaste łuski" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-kolczaste-luski",
+    "title": "Kolczaste łuski",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "76–80" },
+    "summary": "+1 PP na wszystkich lokacjach.\n\nWynik **76–80** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "76–80 Kolczaste łuski", "to": "81–85 Nierówne rogi" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-nierowne-rogi",
+    "title": "Nierówne rogi",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "81–85" },
+    "summary": "+1 PP na głowie; Cecha Stworzenia **Broń** o Obrażeniach +BS (s. 343).\n\nWynik **81–85** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "81–85 Nierówne rogi", "to": "86–90 Sącząca się ropa" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-saczaca-sie-ropa",
+    "title": "Sącząca się ropa",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "86–90" },
+    "summary": "Miejsce Trafienia, z którego się sączy, wyznacza rzut k100.\n\nWynik **86–90** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "86–90 Sącząca się ropa", "to": "91–95 Wibrysy" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-wibrysy",
+    "title": "Wibrysy",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "facts": { "Rodzaj": "fizyczna", "k100": "91–95" },
+    "summary": "+10 do Tropienia.\n\nWynik **91–95** w Tabeli Spaczenia Fizycznego.",
+    "refs": [
+      { "src": "core", "page": 184, "from": "91–95 Wibrysy", "to": "96–00 Decyzja MG" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "mutacja-odrazajace-zachcianki",
+    "title": "Odrażające zachcianki",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "01–05" },
+    "summary": "Ogłada −5, Siła Woli −5.\n\nWynik **01–05** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "01–05 Odrażające zachcianki", "to": "06–10 Wewnętrzna bestia" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-wewnetrzna-bestia",
+    "title": "Wewnętrzna bestia",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "06–10" },
+    "summary": "Siła Woli +10, Ogłada −5, Inteligencja −5.\n\nWynik **06–10** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "06–10 Wewnętrzna bestia", "to": "11–15 Chaotyczne sny" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-chaotyczne-sny",
+    "title": "Chaotyczne sny",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "11–15" },
+    "summary": "Przez 2 godziny po śnie postać jest Zmęczona.\n\nWynik **11–15** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "11–15 Chaotyczne sny", "to": "16–20 Nieustanne dreszcze" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-nieustanne-dreszcze",
+    "title": "Nieustanne dreszcze",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "16–20" },
+    "summary": "Inicjatywa −5, Zręczność −5.\n\nWynik **16–20** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "16–20 Nieustanne dreszcze", "to": "21–25 Mitomania" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-mitomania",
+    "title": "Mitomania",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "21–25" },
+    "summary": "Inicjatywa −5, Siła Woli −5.\n\nWynik **21–25** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "21–25 Mitomania", "to": "26–30 Straszny niepokój" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-straszny-niepokoj",
+    "title": "Straszny niepokój",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "26–30" },
+    "summary": "Siła Woli −10.\n\nWynik **26–30** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "26–30 Straszny niepokój", "to": "31–35 Nienawistne popędy" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-nienawistne-popedy",
+    "title": "Nienawistne popędy",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "31–35" },
+    "summary": "**Wrogość** wobec wszystkich istot poza własną rasą.\n\nWynik **31–35** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "31–35 Nienawistne popędy", "to": "36–40 Bezduszność" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-bezdusznosc",
+    "title": "Bezduszność",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "36–40" },
+    "summary": "Siła Woli +10, Ogłada −10.\n\nWynik **36–40** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "36–40 Bezduszność", "to": "41–45 Zazdrosne myśli" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-zazdrosne-mysli",
+    "title": "Zazdrosne myśli",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "41–45" },
+    "summary": "Ogłada −10.\n\nWynik **41–45** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "41–45 Zazdrosne myśli", "to": "46–50 Strach przed samotnością" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-strach-przed-samotnoscia",
+    "title": "Strach przed samotnością",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "46–50" },
+    "summary": "−10 do Testów wykonywanych w samotności.\n\nWynik **46–50** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "46–50 Strach przed samotnością", "to": "51–55 Blokada psychiczna" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-blokada-psychiczna",
+    "title": "Blokada psychiczna",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "51–55" },
+    "summary": "Inteligencja −10.\n\nWynik **51–55** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "51–55 Blokada psychiczna", "to": "56–60 Bluźniercze popędy" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-bluzniercze-popedy",
+    "title": "Bluźniercze popędy",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "56–60" },
+    "summary": "Siła Woli −10, Zwinność +10.\n\nWynik **56–60** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "56–60 Bluźniercze popędy", "to": "61–65 Chwiejne morale" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-chwiejne-morale",
+    "title": "Chwiejne morale",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "61–65" },
+    "summary": "Każdy nieudany Test Siły Woli = +1 poziom Paniki.\n\nWynik **61–65** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "61–65 Chwiejne morale", "to": "66–70 Paranoja" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-paranoja",
+    "title": "Paranoja",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "66–70" },
+    "summary": "Inicjatywa −5, Inteligencja −5.\n\nWynik **66–70** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "66–70 Paranoja", "to": "71–75 Uzależnienie od adrenaliny" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-uzaleznienie-od-adrenaliny",
+    "title": "Uzależnienie od adrenaliny",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "71–75" },
+    "summary": "Siła Woli +10, Inicjatywa −10.\n\nWynik **71–75** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "71–75 Uzależnienie od adrenaliny", "to": "76–80 Dręczące wizje" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-dreczace-wizje",
+    "title": "Dręczące wizje",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "76–80" },
+    "summary": "Inicjatywa −10.\n\nWynik **76–80** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "76–80 Dręczące wizje", "to": "81–85 Kompletny świr" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-kompletny-swir",
+    "title": "Kompletny świr",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "81–85" },
+    "summary": "Ogłada −20, Siła Woli +10.\n\nWynik **81–85** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "81–85 Kompletny świr", "to": "86–90 Złe zamiary" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-zle-zamiary",
+    "title": "Złe zamiary",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "86–90" },
+    "summary": "−10 do Testów bez zamiaru krzywdy; +10, gdy celem jest wyrządzenie krzywdy.\n\nWynik **86–90** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "86–90 Złe zamiary", "to": "91–95 Bezbożny szał" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-bezbozny-szal",
+    "title": "Bezbożny szał",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "91–95" },
+    "summary": "**Szał Bojowy** (Psychologia), Walka Wręcz +10.\n\nWynik **91–95** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "91–95 Bezbożny szał", "to": "96–00 Drżączka" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "mutacja-drzaczka",
+    "title": "Drżączka",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja psychiczna", "psychika"],
+    "facts": { "Rodzaj": "psychiczna", "k100": "96–00" },
+    "summary": "Zwinność +5, Ogłada −5.\n\nWynik **96–00** w Tabeli Zepsucia Psychicznego.",
+    "refs": [
+      { "src": "core", "page": 185, "from": "96–00 Drżączka", "to": null }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  }
+]

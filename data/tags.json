@@ -1,0 +1,58 @@
+{
+  "_opis": "Słownik tagów. Każdy tag wpisu musi tu być – build odrzuca nieznane. Id tagu = nazwa małymi literami. Fasety: sytuacja (kontekst sesji), typ (rodzaj zasad), temat (szczegóły). Formy wpisu (kind) osobno.",
+  "facets": [
+    {
+      "id": "sytuacja",
+      "label": "Sytuacja",
+      "icon": "🎲"
+    },
+    {
+      "id": "typ",
+      "label": "Typ zasad",
+      "icon": "📐"
+    },
+    {
+      "id": "temat",
+      "label": "Temat",
+      "icon": "#"
+    }
+  ],
+  "kinds": {
+    "zasada": "Zasada",
+    "tabela": "Tabela",
+    "lore": "Wiedza o świecie",
+    "profesja": "Profesja",
+    "talent": "Talent",
+    "umiejetnosc": "Umiejętność",
+    "zaklecie": "Zaklęcie",
+    "cud": "Cud",
+    "blogoslawienstwo": "Błogosławieństwo",
+    "bron": "Broń",
+    "pancerz": "Pancerz",
+    "przedmiot": "Przedmiot",
+    "artefakt": "Artefakt",
+    "stworzenie": "Stworzenie",
+    "cecha-stworzenia": "Cecha stworzenia",
+    "bn": "Bohater niezależny",
+    "choroba": "Choroba",
+    "mutacja": "Mutacja",
+    "zaburzenie": "Zaburzenie psychiczne",
+    "stan": "Stan",
+    "rana-krytyczna": "Rana krytyczna",
+    "kult": "Kult",
+    "miejsce": "Miejsce",
+    "organizacja": "Organizacja",
+    "objaw": "Objaw choroby",
+    "zajecie": "Zajęcie",
+    "wydarzenie": "Wydarzenie",
+    "przygoda": "Przygoda / zaczepka",
+    "rasa": "Rasa",
+    "cecha-broni": "Cecha oręża",
+    "runa": "Runa"
+  },
+  "tags": {
+    "sytuacja": ["walka", "walka dystansowa", "walka konna", "pościg", "podróż", "podróż wodna", "dzicz", "obóz", "miasto", "karczma", "dwór i intryga", "śledztwo", "przestępstwo", "sąd i kara", "handel", "pomiędzy przygodami", "czarowanie", "modlitwa", "rany i leczenie", "choroba", "strach", "chaos", "pogoda", "ciemność", "woda", "podziemia", "oblężenie", "bitwa", "przetrwanie", "pułapki"],
+    "typ": ["społeczne", "eksploracja", "ruch", "zdrowie", "ekonomia", "magiczne", "religijne", "rozwój postaci", "prowadzenie gry", "psychika", "zasada opcjonalna", "zasada domowa"],
+    "temat": ["akcja", "akcja darmowa", "akrobatyka", "amputacja", "aptekarstwo", "atak", "atletyka", "automatyczny sukces", "bandaże", "bezbronny cel", "bieg", "bijatyka", "bn", "bohater", "broń prochowa", "burza", "chirurgia", "chód", "cyrulik", "darmowy atak", "demony", "determinacja", "drabina", "dublet", "duszenie", "dwie bronie", "dystans", "fuks", "głód", "gorąco", "groza", "grupowa przewaga", "hr-011", "hr-020", "hr-025", "inicjatywa", "jeździectwo", "kwarantanna", "leczenie", "lekarz", "łubki", "miejsce trafienia", "mutacja fizyczna", "mutacja psychiczna", "mutacje", "obciążenie", "obrażenia", "obrona", "oddech", "odpoczynek", "odporność", "odwrócenie", "ogień", "ogłada", "opanowanie", "panika", "pech", "percepcja", "pływanie", "pochwycenie", "pomoc", "pomoc medyczna", "powalenie", "powożenie", "poziomy sukcesu", "pragnienie", "protezy", "prowiant", "przerzut", "przeszkody", "przewaga", "przewaga liczebna", "przeznaczenie", "pula przewagi", "rany", "rany krytyczne", "rasy", "rozmiar", "rozrzut", "runda", "rzeka", "siatka", "skok", "skradanie", "spaczenie", "stany", "szał bojowy", "szarża", "szczęście", "szczury", "szybka walka", "szybkość", "śmierć", "test cechy", "test łączony", "test prosty", "test przeciwstawny", "test ryzykowny", "test wydłużony", "tonięcie", "trucizna", "trudność", "unik", "uprzedzenia", "utrata przytomności", "wojsko", "wspinaczka", "wyborny wspinacz", "zakażony", "zapasy", "zaskoczenie", "zepsucie", "zerwanie mięśni", "zimno", "złamanie", "zmęczenie", "związanie walką", "zwierzęta", "żywotność"]
+  }
+}

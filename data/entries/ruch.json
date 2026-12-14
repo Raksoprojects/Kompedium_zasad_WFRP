@@ -3,87 +3,105 @@
     "id": "ruch-szybkosc",
     "title": "Ruch w walce i Tabela Szybkości",
     "category": "ruch",
-    "tags": ["walka", "szybkość", "siatka", "chód", "bieg"],
+    "tags": ["ruch", "walka", "szybkość", "siatka", "chód", "bieg"],
     "summary": "- **Chód** = Szybkość × 2 m, **Bieg** = Szybkość × 4 m (na Turę, bez Testu).\n- Siatka: pole 2,5 cm = **2×2 m**; człowiek zajmuje 1 pole, większe stworzenia więcej (zależnie od Rozmiaru, s. 340).\n- Domyślnie „teatr umysłu” – MG opisuje odległości.\n\n| Szyb. | Chód | Bieg |\n|---|---|---|\n| 3 | 6 | 12 |\n| 4 | 8 | 16 |\n| 5 | 10 | 20 |\n| 6 | 12 | 24 |\n| 8 | 16 | 32 |",
-    "refs": [{ "src": "core", "page": 164, "pageEnd": 165, "from": "PORUSZANIE SIĘ", "to": "Szarża Jeśli twoja postać" }],
+    "refs": [
+      { "src": "core", "page": 164, "pageEnd": 165, "from": "PORUSZANIE SIĘ", "to": "Szarża Jeśli twoja postać" }
+    ],
     "see": ["ruch-szarza", "ruch-bieganie"]
   },
   {
     "id": "ruch-szarza",
     "title": "Szarża",
     "category": "ruch",
-    "tags": ["walka", "przewaga", "atak"],
+    "tags": ["ruch", "walka", "przewaga", "atak"],
     "summary": "- Tylko gdy postać **nie jest Związana walką**. Ruch = Szarża, potem jedyna Akcja to atak (Walka Wręcz / Broń Biała).\n- Cel w odległości **między Szybkością a Biegiem** (w metrach) → Szarża z impetem: **+1 Przewagi**.",
-    "refs": [{ "src": "core", "page": 165, "from": "Szarża Jeśli twoja postać", "to": "Odwrót Jeśli postać" }],
+    "refs": [
+      { "src": "core", "page": 165, "from": "Szarża Jeśli twoja postać", "to": "Odwrót Jeśli postać" }
+    ],
     "see": ["walka-przewaga"]
   },
   {
     "id": "ruch-odwrot",
     "title": "Odwrót z walki",
     "category": "ruch",
-    "tags": ["walka", "przewaga", "unik", "związanie walką"],
+    "tags": ["ruch", "walka", "przewaga", "unik", "związanie walką"],
     "summary": "Wycofanie się, gdy postać jest Związana walką:\n- **Przewagą:** masz więcej Przewagi niż przeciwnik → Przewaga spada do 0, odchodzisz bez kar (możesz np. zaszarżować na innego).\n- **Unikiem:** Akcja na Przeciwstawny Test Uniku/Broni Białej. Wygrana: +1 Przewagi i swobodny Ruch. Przegrana: każdy wygrywający wróg +1 Przewagi, a Ruch grozi ciosem w plecy.",
-    "refs": [{ "src": "core", "page": 165, "from": "Odwrót Jeśli postać", "to": "Ucieczka Jeśli postać" }],
+    "refs": [
+      { "src": "core", "page": 165, "from": "Odwrót Jeśli postać", "to": "Ucieczka Jeśli postać" }
+    ],
     "see": ["ruch-ucieczka"]
   },
   {
     "id": "ruch-ucieczka",
     "title": "Ucieczka z walki",
     "category": "ruch",
-    "tags": ["walka", "panika", "groza", "darmowy atak"],
+    "tags": ["ruch", "walka", "panika", "groza", "darmowy atak"],
     "summary": "Odwrócenie się plecami i bieg (często wymuszone Grozą lub czarem):\n1. Przeciwnik od razu **+1 Przewagi** i **darmowy atak** – Test Prosty bronią w ręku z **+20**, PS liczą się do Obrażeń; trafienie = kolejne +1 Przewagi.\n2. Uciekający: **Wymagający (+0) Test Opanowania** – porażka = 1 poziom **Paniki** + 1 za każdy PS poniżej 0.\n3. Potem uciekający kontynuuje Ruch z prędkością Biegu, w linii prostej od wroga.",
-    "refs": [{ "src": "core", "page": 165, "from": "Ucieczka Jeśli postać", "to": "Bieganie W trakcie" }],
+    "refs": [
+      { "src": "core", "page": 165, "from": "Ucieczka Jeśli postać", "to": "Bieganie W trakcie" }
+    ],
     "see": ["stany-panika", "ruch-odwrot"]
   },
   {
     "id": "ruch-bieganie",
     "title": "Bieganie (sprint)",
     "category": "ruch",
-    "tags": ["atletyka", "akcja"],
+    "tags": ["ruch", "atletyka", "akcja"],
     "summary": "Akcja + **Przeciętny (+20) Test Atletyki** po wykonaniu Ruchu → dodatkowo dystans **Biegu + PS** metrów (PS ujemne zmniejszają). Np. Szybkość 4, −2 PS → 16 − 2 = **14 m**.",
-    "refs": [{ "src": "core", "page": 165, "from": "Bieganie W trakcie", "to": "ZASADY V" }]
+    "refs": [
+      { "src": "core", "page": 165, "from": "Bieganie W trakcie", "to": "ZASADY V" }
+    ]
   },
   {
     "id": "ruch-wspinaczka",
     "title": "Wspinaczka",
     "category": "ruch",
-    "tags": ["wspinaczka", "drabina", "wyborny wspinacz"],
+    "tags": ["ruch", "eksploracja", "wspinaczka", "drabina", "wyborny wspinacz"],
     "summary": "- **Drabina / łatwa powierzchnia:** bez Testu, połowa prędkości (2 m drabiny = 4 m ruchu). Szybciej: Akcja + **Przeciętny (+20) Test Wspinaczki** → Szybkość + PS metrów.\n- **Trudna powierzchnia** (obie ręce wolne): Akcja + Test Wspinaczki, trudność wg MG → ½ Szybkości + PS metrów.\n- Często niemożliwa bez Talentu **Wyborny Wspinacz** (s. 146).",
-    "refs": [{ "src": "core", "page": 166, "from": "Wspinaczka Większość", "to": "Skoki i upadki" }]
+    "refs": [
+      { "src": "core", "page": 166, "from": "Wspinaczka Większość", "to": "Skoki i upadki" }
+    ]
   },
   {
     "id": "ruch-skoki",
     "title": "Skoki",
     "category": "ruch",
-    "tags": ["atletyka", "akrobatyka", "skok"],
+    "tags": ["ruch", "atletyka", "akrobatyka", "skok"],
     "summary": "- Bez Testu: skok na **½ Szybkości** metrów.\n- Dalej: **Przeciętny (+20) Test Atletyki** z rozbiegiem (bez rozbiegu **Wymagający +0**). Każdy PS = **+0,5 m**; 0 PS = +15 cm.\n- Ogólne akrobacje: Prosty Test Atletyki lub Kuglarstwa (Akrobatyki).",
-    "refs": [{ "src": "core", "page": 166, "from": "Skoki i upadki", "to": "Upadki Po upadku" }]
+    "refs": [
+      { "src": "core", "page": 166, "from": "Skoki i upadki", "to": "Upadki Po upadku" }
+    ]
   },
   {
     "id": "ruch-upadki",
     "title": "Upadki",
     "category": "ruch",
-    "tags": ["obrażenia", "atletyka", "powalenie"],
+    "tags": ["ruch", "eksploracja", "obrażenia", "atletyka", "powalenie"],
     "summary": "- Obrażenia: **3 za każdy metr + 1k10**. Odejmij BWt, **PP pomija się**.\n- Zeskok celowy: **Przeciętny (+20) Test Atletyki**, każdy PS skraca wysokość o 1 m (do 0 = bez szwanku).\n- Rany z upadku > BWt → Stan **Powalenie**.",
-    "refs": [{ "src": "core", "page": 166, "from": "Upadki Po upadku", "to": "Pościg Sceny" }],
+    "refs": [
+      { "src": "core", "page": 166, "from": "Upadki Po upadku", "to": "Pościg Sceny" }
+    ],
     "see": ["stany-powalenie"]
   },
   {
     "id": "ruch-poscig",
     "title": "Pościg",
     "category": "ruch",
-    "tags": ["pościg", "atletyka", "jeździectwo", "powożenie", "dystans"],
     "topic": "poscig",
+    "tags": ["ruch", "pościg", "atletyka", "jeździectwo", "powożenie", "dystans"],
     "summary": "1. **Dystans** wg MG: 1 = na wyciągnięcie ręki, 4 = spora przewaga, 8 = prawie nie do odrobienia.\n2. Każdy uczestnik: Test ruchu – **Atletyka / Jeździectwo / Powożenie**.\n3. Porównaj **najniższe PS uciekających** z **najwyższymi PS ścigających**; różnica zmienia Dystans na korzyść lepszych.\n4. **Dystans ≤ 0** → dogonieni: uciekający mogą porzucić najwolniejszego albo stanąć do walki. **Dystans 10+** → zgubiono pościg. 1–9 → kolejna Runda.\n\n**Modyfikator Szybkości:** szybszy uczestnik dostaje **+PS równe różnicy Szybkości** (względem pozostałych).",
-    "refs": [{ "src": "core", "page": 166, "pageEnd": 167, "from": "Pościg Sceny", "to": "ZASADA OPCJONALNA: KOMPLIKACJE" }],
+    "refs": [
+      { "src": "core", "page": 166, "pageEnd": 167, "from": "Pościg Sceny", "to": "ZASADA OPCJONALNA: KOMPLIKACJE" }
+    ],
     "see": ["ruch-poscig-komplikacje"]
   },
   {
     "id": "ruch-poscig-skomplikowany",
     "title": "Skomplikowane pościgi (Pod Bronią)",
     "category": "ruch",
-    "tags": ["pościg", "atletyka", "jeździectwo", "powożenie", "dystans", "przeszkody", "zmęczenie"],
     "topic": "poscig",
+    "tags": ["ruch", "pościg", "atletyka", "jeździectwo", "powożenie", "dystans", "przeszkody", "zmęczenie"],
     "summary": "Dla pościgów z różnymi Szybkościami albo gdy liczy się wynik każdego uczestnika. Każdy jest śledzony osobno.\n1. **Dystans** między najbliższymi uciekającym i ścigającym; **1 punkt = 10 m**, min. 0 (złapany). Kto oddali się >16 m od grupy, ma własny Dystans.\n2. **Testy w kolejności Inicjatywy:** Przeciętny (+20) Atletyka / Jeździectwo / Powożenie. Szybkość 3: Wymagający (+0), 2: Trudny (−20), 1: Bardzo Trudny (−30) Atletyki.\n\n| PS | Pokonany Dystans |\n|---|---|\n| +4 i więcej | Bieg ÷ 10 (min. 1) **+1** |\n| +0 do +3 | Bieg ÷ 10 (min. 1) |\n| −0 do −2 | Bieg ÷ 10 (min. 1) **−1** |\n| −3 do −4 | 0 |\n| −5 i mniej | upadek (Obrażenia jak PG s. 166) + **Powalenie** |\n\n3. Ścigający, który zbił Dystans do 0, wybiera: walka albo bieg dalej za innym.\n\n**Dystans potrzebny do ucieczki:** zatłoczone ulice, kanały **3**; urwiska, gęsty las, wrzosowiska **5**; wioska, rzadki las, bagno **7**; łąka, wzgórza, plaża **10**; pustkowie, step, brukowana droga **13**.\n\n**Ograniczony ruch:** Powalenie, Pochwycenie itp. = traci następny Test.\n**Przeszkody:** stają się nieruchomymi uczestnikami; uciekający tworzy je Testem Percepcji + Wymagającym (+0) Testem Atletyki.\n**Wyczerpanie:** co kilka Rund Test Odporności (tabela s. 132); porażka = Zmęczenie. Zwierzęta zwalniają od 1. poziomu Zmęczenia.",
     "refs": [
       { "src": "pb", "page": 128, "pageEnd": 130, "from": "SKOMPLIKOWANE POŚCIGI", "to": "eszkodę. Musi zdać Test Percepcji, by zauwawiedniego" }
@@ -94,18 +112,22 @@
     "id": "ruch-poscig-komplikacje",
     "title": "Komplikacje podczas pościgu (opcjonalne)",
     "category": "ruch",
-    "tags": ["pościg", "opcjonalne", "przeszkody"],
+    "status": "opcjonalne",
+    "tags": ["ruch", "pościg", "zasada opcjonalna", "przeszkody"],
     "summary": "- **Przeszkody:** kto ma najwięcej PS w Rundzie, tworzy Przeszkodę – wybrany przeciwnik ma **−1 PS** w następnej Rundzie.\n- **Otoczenie:** MG zmienia wymagany Test co Rundę (np. Atletyka → Dowodzenie/Zastraszanie przy bramie → Atletyka przez strumień).",
-    "refs": [{ "src": "core", "page": 167, "from": "ZASADA OPCJONALNA: KOMPLIKACJE", "to": "STANY Stany odzwierciedlają" }],
-    "status": "opcjonalne"
+    "refs": [
+      { "src": "core", "page": 167, "from": "ZASADA OPCJONALNA: KOMPLIKACJE", "to": "STANY Stany odzwierciedlają" }
+    ]
   },
   {
     "id": "ruch-plywanie",
     "title": "Pływanie",
     "category": "ruch",
-    "tags": ["pływanie", "woda", "umiejętność", "rzeka"],
+    "tags": ["ruch", "woda", "pływanie", "rzeka"],
     "summary": "- Umiejętność zaawansowana (S). Kto ją ma, **nie testuje** w spokojnej wodzie.\n- Test potrzebny przy rwącym prądzie, ucieczce itp.; trudność zależy od wody i obciążenia (odzież, pancerz, dobytek).\n- W walce w wodzie Pływanie **zastępuje Atletykę** przy Ruchu; pływając poruszasz się z **½ Szybkości**.\n- Wstrzymanie oddechu i tonięcie → zob. *Utonięcie i Uduszenie*.",
-    "refs": [{ "src": "core", "page": 126, "from": "Pływanie (S) zaawansowana", "to": "Powożenie (Zw)" }],
+    "refs": [
+      { "src": "core", "page": 126, "from": "Pływanie (S) zaawansowana", "to": "Powożenie (Zw)" }
+    ],
     "see": ["urazy-utoniecie"]
   }
 ]

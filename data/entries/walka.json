@@ -1,20 +1,264 @@
 [
   {
+    "id": "walka-runda",
+    "title": "Runda, Tura i Inicjatywa",
+    "category": "walka",
+    "tags": ["walka", "runda", "inicjatywa"],
+    "summary": "- **Runda** – kilka sekund; każdy wykonuje swoją **Turę**: **Ruch + Akcja**.\n- Kolejność wg **Inicjatywy** (malejąco); remis → wyższa **Zwinność**; dalej remis → Przeciwstawny Test Zwinności.\n\n**Przebieg walki:**\n1. **Zaskoczenie** (zwykle tylko 1. Runda).\n2. **Początek Rundy** – efekty „na początku Rundy”.\n3. **Tury** wg Inicjatywy.\n4. **Koniec Rundy** – efekty „na koniec Rundy”.\n5. Powtarzaj 2–4 do ucieczki lub pokonania jednej strony.\n\nPoza walką Rundy też się przydają, np. 1 Test Wydłużony = 1 Runda.",
+    "refs": [
+      { "src": "core", "page": 156, "from": "WALKA Prędzej czy później", "to": "RZUĆ NA INICJATYWĘ!" },
+      { "src": "core", "page": 156, "from": "RUNDY POZA WALKĄ", "to": "Zaskoczenie Wzięcie" }
+    ],
+    "see": ["walka-inicjatywa-losowa", "walka-zaskoczenie", "walka-tura"]
+  },
+  {
+    "id": "walka-inicjatywa-losowa",
+    "title": "Rzuć na Inicjatywę! (losowa kolejność)",
+    "category": "walka",
+    "status": "opcjonalne",
+    "tags": ["walka", "zasada opcjonalna", "inicjatywa"],
+    "summary": "Warianty losowej Inicjatywy (wybierz jeden):\n- Test Inicjatywy – kolejność wg PS.\n- **1k10 + Inicjatywa**.\n- **1k10 + Bonus ze Zwinności + Bonus z Inicjatywy**.\n\nWyniki malejąco. Lista na całą scenę (szybciej) albo rzut przed każdą Rundą (więcej zmienności).",
+    "refs": [
+      { "src": "core", "page": 156, "from": "RZUĆ NA INICJATYWĘ!", "to": "RUNDY POZA WALKĄ" }
+    ]
+  },
+  {
+    "id": "walka-zaskoczenie",
+    "title": "Zaskoczenie i zasadzki",
+    "category": "walka",
+    "tags": ["walka", "zaskoczenie", "skradanie", "percepcja"],
+    "summary": "Sposoby: **ukrycie się** (Test Skradania; czujni wrogowie – Przeciwstawny Test Percepcji), **podstęp** (od tyłu, w mroku, mgle, z góry – MG może dać Test Percepcji), **rozproszenie uwagi**, **nieprzygotowani obrońcy** (automatyczne zaskoczenie), inny plan za zgodą MG.\n- Gdy wykrycie możliwe: **Przeciwstawny Test Skradania/Percepcji** – czatownik z najgorszym Skradaniem vs wszyscy obserwatorzy.\n- Wygrana czatowników → każdy z ofiar ma Stan **Zaskoczenie** (s. 169).\n- Niektóre Talenty (np. Zmysł Bitewny) chronią przed zaskoczeniem; Zaskoczenie można usunąć **Determinacją**.",
+    "refs": [
+      { "src": "core", "page": 156, "pageEnd": 157, "from": "Zaskoczenie Wzięcie", "to": "Twoja Tura walki" }
+    ],
+    "see": ["stany-zaskoczenie"]
+  },
+  {
+    "id": "walka-tura",
+    "title": "Twoja Tura: Ruch, Akcja, Akcje Darmowe",
+    "category": "walka",
+    "tags": ["walka", "akcja", "akcja darmowa", "szarża"],
+    "summary": "- W Turze: **Ruch i Akcja w dowolnej kolejności** (można opisać jako jeden manewr). Pominiętych nie odzyskasz.\n- **Ruch:** wg Szybkości; wspinaczka/skok wymagające Testu zużywają **Akcję**. Niezwiązany walką może **Szarżować** (+1 Przewagi).\n- **Akcja:** dowolna czynność; MG decyduje, czy potrzebny Test.\n- **Akcja Darmowa:** okrzyk, dobycie broni, wypicie mikstury – decyduje MG. Zasada: **wymaga Testu → to raczej Akcja**.\n- Barwne opisy mogą dać premię od MG.",
+    "refs": [
+      { "src": "core", "page": 157, "pageEnd": 158, "from": "Twoja Tura walki", "to": "ZASADA OPCJONALNA: DEFENSYWA" }
+    ],
+    "see": ["ruch-szybkosc", "ruch-szarza"]
+  },
+  {
+    "id": "walka-defensywa",
+    "title": "Defensywa",
+    "category": "walka",
+    "status": "opcjonalne",
+    "tags": ["walka", "zasada opcjonalna", "unik", "obrona"],
+    "summary": "Akcja: wybierz Umiejętność do obrony (Unik, Broń Biała, Język Magiczny do rozpraszania czarów…) → **+20 do Testów obronnych tą Umiejętnością** do początku swojej następnej Tury.",
+    "refs": [
+      { "src": "core", "page": 158, "from": "ZASADA OPCJONALNA: DEFENSYWA", "to": "Atakowanie Jedną" }
+    ]
+  },
+  {
+    "id": "walka-atak",
+    "title": "Atak – 4 kroki (trafienie, lokacja, Obrażenia, Rany)",
+    "category": "walka",
+    "tags": ["walka", "walka dystansowa", "atak", "miejsce trafienia", "obrażenia", "rany", "test przeciwstawny"],
+    "summary": "Domyślna Trudność w walce: **Wymagający (+0)**. Zwarcie: broń w ręku i cel obok. Dystans: cel w zasięgu i widoczny.\n\n1. **Trafienie.** *Zwarcie:* Przeciwstawny Test (Walka Wręcz / Broń Biała). Więcej PS wygrywa i **+1 Przewagi** (obrońca też +1, jeśli wygra); remis = pudło, bez Przewagi. *Dystans:* Test Umiejętności Strzeleckich / Broni Zasięgowej; sukces = trafienie i +1 Przewagi; **cel nie zdobywa Przewagi**.\n2. **Miejsce Trafienia** – **odwróć** rzut na trafienie (23 → 32).\n3. **Obrażenia = Obrażenia broni + PS.**\n4. **Rany = Obrażenia − BWt celu − PP lokacji**, min. **1**. Rany ponad Żywotność → **Rana Krytyczna** i Stan **Powalenie**.\n\n| k100 | Lokacja |\n|---|---|\n| 01–09 | Głowa |\n| 10–24 | Lewe ramię (prawe u leworęcznych) |\n| 25–44 | Prawe ramię (lewe u leworęcznych) |\n| 45–79 | Korpus |\n| 80–89 | Lewa noga |\n| 90–00 | Prawa noga |\n\nInne tabele lokacji (jeźdźcy, dziwne stwory) – Bestiariusz.",
+    "refs": [
+      { "src": "core", "page": 158, "pageEnd": 159, "from": "Atakowanie Jedną", "to": "OBRONA PRZED ATAKIEM" }
+    ],
+    "see": ["walka-fuks", "urazy-krytyczne", "walka-trudnosc"]
+  },
+  {
+    "id": "walka-obrona-zwiazanie",
+    "title": "Obrona w zwarciu i Związanie Walką",
+    "category": "walka",
+    "tags": ["walka", "obrona", "unik", "związanie walką"],
+    "summary": "- Bronić się można nie tylko Bronią Białą: **Unik**, a także Charyzma, Dowodzenie, Zastraszanie itd. (rozdz. 4) – kosztem szansy na Trafienie Krytyczne.\n- **Związanie Walką:** postacie atakujące się/broniące w zwarciu. Przestają być Związane, gdy **przez pełną Rundę** nie walczą ze sobą.",
+    "refs": [
+      { "src": "core", "page": 159, "from": "OBRONA PRZED ATAKIEM", "to": "POZIOMY SUKCESU W WALCE" }
+    ],
+    "see": ["ruch-odwrot"]
+  },
+  {
+    "id": "walka-fuks",
+    "title": "Fuks (Trafienie Krytyczne)",
+    "category": "walka",
+    "tags": ["walka", "fuks", "dublet", "rany krytyczne", "poziomy sukcesu"],
+    "summary": "- W walce PS służą do Obrażeń – **bez Tabeli Wyników**.\n- **Fuks:** udany Test walki z **dubletem** – nawet gdy jesteś obrońcą. Cios trafia i cel **od razu otrzymuje Ranę Krytyczną**. PS liczy się normalnie.",
+    "refs": [
+      { "src": "core", "page": 159, "pageEnd": 160, "from": "POZIOMY SUKCESU W WALCE", "to": "ZASADA OPCJONALNA: ŚMIERTELNY CIOS" }
+    ],
+    "see": ["walka-pech", "urazy-krytyczne"]
+  },
+  {
+    "id": "walka-smiertelny-cios",
+    "title": "Śmiertelny cios",
+    "category": "walka",
+    "status": "opcjonalne",
+    "tags": ["walka", "zasada opcjonalna", "atak"],
+    "summary": "Zabicie wroga **jednym ciosem** w walce wręcz → wejdź na jego miejsce i od razu zaatakuj kolejnego w zasięgu. Maks. tyle razy, ile **Bonus z Walki Wręcz**. Niektóre wielkie potwory robią to nawet bez zabicia.",
+    "refs": [
+      { "src": "core", "page": 160, "from": "ZASADA OPCJONALNA: ŚMIERTELNY CIOS", "to": "PECH W TESTACH" }
+    ]
+  },
+  {
+    "id": "walka-pech",
+    "title": "Pech i Tabela „Ożeż!”",
+    "category": "walka",
+    "kind": "tabela",
+    "tags": ["walka", "pech", "dublet", "broń prochowa"],
+    "summary": "**Pech:** nieudany Test walki z dubletem → rzut k100 na tabelę. Można jednocześnie mieć Pecha i wygrać Test Przeciwstawny (więcej PS, ale rzut ponad Umiejętność).\n\n| k100 | Efekt |\n|---|---|\n| 01–20 | Trafiasz sam siebie: **1 Rana** (ignoruje BWt i PP) |\n| 21–40 | Broń **+1 Punkt Uszkodzeń**; w następnej Rundzie działasz **ostatni** |\n| 41–60 | Odsłaniasz się: następna Runda **−10 do każdej Akcji** |\n| 61–70 | Potknięcie: następna Runda **bez Ruchu** |\n| 71–80 | Broń/amunicja wypada: następna Runda **bez Akcji** |\n| 81–90 | Skręcona kostka: **Zerwanie Mięśni (pomniejsze)** – liczy się jako Rana Krytyczna |\n| 91–00 | Trafiasz **losowego sojusznika** w zasięgu (rzut określa PS); jeśli nie ma – cios w głowę, **Oszołomienie** |\n\n**Wybuchowo:** broń prochowa, eksperymentalna, materiały wybuchowe – Pech z **parzystym** dubletem (00, 88…) = broń wybucha: pełne Obrażenia broni dla strzelca (PS = cyfra jedności), broń zniszczona.",
+    "refs": [
+      { "src": "core", "page": 160, "from": "PECH W TESTACH", "to": "Walka dystansowa W przypadku" }
+    ],
+    "see": ["walka-fuks", "urazy-zerwanie"]
+  },
+  {
+    "id": "walka-dystansowa",
+    "title": "Walka dystansowa – zasady szczególne",
+    "category": "walka",
+    "tags": ["walka", "walka dystansowa", "obrona", "związanie walką"],
+    "summary": "- Ataków dystansowych **nie paruje się Bronią Białą** – chyba że z **tarczą** albo w **zasięgu bezpośrednim** (wtedy też Unik).\n- Związany Walką **nie strzela**, chyba że ma broń z Zaletą **Pistolet**.\n- Strzał do celu, z którym jesteś Związany → cel broni się dowolną Bronią Białą.",
+    "refs": [
+      { "src": "core", "page": 160, "pageEnd": 161, "from": "Walka dystansowa W przypadku", "to": "Trudność w Walce Testy" }
+    ],
+    "see": ["walka-strzelanie-zwiazani", "walka-trudnosc"]
+  },
+  {
+    "id": "walka-trudnosc",
+    "title": "Trudność w walce (tabela modyfikatorów)",
+    "category": "walka",
+    "kind": "tabela",
+    "tags": ["walka", "walka dystansowa", "trudność", "pogoda", "ciemność", "rozmiar"],
+    "summary": "Taktyczna przewaga to raczej **Przewaga**, nie niższa Trudność.\n\n| Trudność | Przykłady |\n|---|---|\n| **+60** Bardzo Łatwy | strzał do Monstrualnego celu; do tłumu 13+ |\n| **+40** Łatwy | strzał w zasięgu bezpośrednim (<4 m, nie Związany); Wielki cel; atak przy przewadze 3:1; grupa 7–12 |\n| **+20** Przeciętny | Duży cel; bliski dystans (< ½ zasięgu); grupa 3–6; po Akcji **celowania**; atak od tyłu/flanki na Związanego; przewaga 2:1; cel **Powalony** (zwarcie) |\n| **+0** Wymagający | standardowy atak; cel wielkości człowieka |\n| **−10** Problematyczny | atakujący **Powalony**; błoto, ulewa, trudny teren; długi dystans (do 2× zasięgu); strzał po Ruchu; Mały cel; **miękka osłona** |\n| **−20** Trudny | **atak mierzony** w wybraną lokację; ciasnota z bronią dłuższą niż Średnia; mgła/dym/cień; sztorm, śnieżyca; **Unik** Powalonego lub na wierzchowcu; walka wręcz w ciemności; Niewielki cel; **słabsza ręka**; średnia osłona |\n| **−30** Bardzo Trudny | atak/unik w głębokim śniegu, wodzie; Drobny cel; bardzo daleki zasięg (do 3×); strzał w ciemności; **twarda osłona** |\n\n**Łączenie:** sumuj modyfikatory, ale **maks. −30 / +60**; premie i kary się znoszą (np. −30 śnieg + 20 Powalony = −10).",
+    "refs": [
+      { "src": "core", "page": 161, "pageEnd": 162, "from": "Trudność w Walce Testy", "to": "Przypadki wyjątkowe" }
+    ],
+    "see": ["testy-trudnosc", "walka-rozmiar"]
+  },
+  {
+    "id": "walka-bezbronni",
+    "title": "Bezbronne cele",
+    "category": "walka",
+    "tags": ["walka", "atak", "utrata przytomności"],
+    "summary": "Testy Broni Białej przeciw **śpiącym, nieprzytomnym i innym bezbronnym** celom to **automatyczne sukcesy**.",
+    "refs": [
+      { "src": "core", "page": 162, "from": "Bezbronne cele", "to": "Strzelanie do grupy" }
+    ]
+  },
+  {
+    "id": "walka-strzelanie-grupa",
+    "title": "Strzelanie do grupy",
+    "category": "walka",
+    "tags": ["walka", "walka dystansowa"],
+    "summary": "Grupa **3–6: +20**, **7–12: +40**, **13+: +60**. Jeśli trafienie wynika tylko z tej premii → trafienie za **+0 PS**. Trafienia przydziela losowo MG.",
+    "refs": [
+      { "src": "core", "page": 162, "from": "Strzelanie do grupy", "to": "Przewaga liczebna" }
+    ]
+  },
+  {
+    "id": "walka-przewaga-liczebna",
+    "title": "Przewaga liczebna",
+    "category": "walka",
+    "tags": ["walka", "przewaga", "przewaga liczebna", "związanie walką"],
+    "summary": "Strona z przewagą **2:1** – wszyscy jej członkowie **+20 do ataku**; **3:1 – +40**. Otoczony traci **1 Przewagi na koniec Rundy**. Liczy się, kto z kim jest Związany Walką; rozstrzyga MG.",
+    "refs": [
+      { "src": "core", "page": 162, "from": "Przewaga liczebna", "to": "ZASADA OPCJONALNA: STRZELANIE" }
+    ],
+    "see": ["walka-przewaga"]
+  },
+  {
+    "id": "walka-strzelanie-zwiazani",
+    "title": "Strzelanie do Związanych Walką",
+    "category": "walka",
+    "status": "opcjonalne",
+    "tags": ["walka", "walka dystansowa", "zasada opcjonalna", "związanie walką"],
+    "summary": "Strzał do wroga Związanego z sojusznikami: **−20** za celowanie w konkretny cel (albo premia jak za grupę, jeśli trafienie kogokolwiek ci nie przeszkadza). Porażka, która **bez kary byłaby trafieniem** → pocisk trafia innego walczącego (losuje MG).",
+    "refs": [
+      { "src": "core", "page": 162, "from": "ZASADA OPCJONALNA: STRZELANIE DO ZWIĄZANYCH", "to": "Rozmiar Rozmiar jest" }
+    ]
+  },
+  {
+    "id": "walka-rozmiar",
+    "title": "Rozmiar celu (strzelanie)",
+    "category": "walka",
+    "kind": "tabela",
+    "tags": ["walka", "walka dystansowa", "rozmiar"],
+    "summary": "Trafienie wynikające tylko z premii za Rozmiar = **+0 PS**.\n\n| Rozmiar | Wielkość | Przykład | Mod. |\n|---|---|---|---|\n| Drobny | < 30 cm | gołąb, mysz | −30 |\n| Niewielki | do 60 cm | kot, jastrząb | −20 |\n| Mały | do 120 cm | dziecko, niziołek | −10 |\n| Średni | do 2 m | człowiek, elf, krasnolud | 0 |\n| Duży | do 3,5 m | koń, ogr, troll | +20 |\n| Wielki | do 6 m | gryf, mantikora | +40 |\n| Monstrualny | > 6 m | olbrzym, smok | +60 |",
+    "refs": [
+      { "src": "core", "page": 162, "from": "Rozmiar Rozmiar jest" }
+    ]
+  },
+  {
+    "id": "walka-dwie-bronie",
+    "title": "Walka dwoma orężami",
+    "category": "walka",
+    "tags": ["walka", "dwie bronie", "atak"],
+    "summary": "- Dowolne bronie jednoręczne lub pistolety.\n- Atak dowolną ręką; **słabsza ręka −20**.\n- Atak **obiema** broniami tylko z Talentem **Dwie Bronie**.",
+    "refs": [
+      { "src": "core", "page": 163, "from": "Walka dwoma orężami", "to": "Rozrzut Jeżeli" }
+    ]
+  },
+  {
+    "id": "walka-rozrzut",
+    "title": "Rozrzut (chybiony rzut bronią miotaną)",
+    "category": "walka",
+    "kind": "tabela",
+    "tags": ["walka", "walka dystansowa", "rozrzut"],
+    "summary": "Porażka Testu Broni Zasięgowej (Miotanej) → rzuć **1k10**:\n\n| | | |\n|---|---|---|\n| 1 | 2 | 3 |\n| 4 | **Cel** | 5 |\n| 6 | 7 | 8 |\n\n**1–8:** w tym kierunku, **2k10 m** od celu (maks. ½ odległości rzucający–cel). **9:** tuż przy rzucającym. **10:** u stóp celu. Tabela nadaje się do każdego losowego kierunku.",
+    "refs": [
+      { "src": "core", "page": 163, "from": "Rozrzut Jeżeli", "to": "Walka bez broni" }
+    ]
+  },
+  {
+    "id": "walka-zapasy",
+    "title": "Walka bez broni i Zapasy",
+    "category": "walka",
+    "tags": ["walka", "zapasy", "pochwycenie", "bijatyka"],
+    "summary": "Bijatyka = normalny atak w zwarciu, plus opcja **Zapasów** (deklaruj **przed** rzutem na trafienie).\n- Wygrana → zaczynacie Zapasy, wróg otrzymuje Stan **Pochwycenie**.\n- **Na początku swojej Tury** w Zapasach: przy wyższej Przewadze możesz się wyrwać (w fazie Ruchu nie jesteś Związany).\n- Walka w Zapasach: Akcja + **Przeciwstawny Test Siły**. Wygrana: **Obrażenia = PS + BS** (lokacja z rzutu na Siłę, **ignoruje PP**) **albo** +1 poziom Pochwycenia wroga / zdjęcie z siebie Pochwycenia (+1 poziom za każdy PS przewagi). Przegrana: tylko się siłujesz, wróg +1 Przewagi.\n- Postronni: **+20** do trafienia zapaśnika z niższą Przewagą, **+10** – z wyższą.",
+    "refs": [
+      { "src": "core", "page": 163, "from": "Walka bez broni", "to": "ZASADA OPCJONALNA: ZAPASY" }
+    ],
+    "see": ["walka-zapasy-umiejetnosci", "stany-pochwycenie"]
+  },
+  {
+    "id": "walka-zapasy-umiejetnosci",
+    "title": "Zapasy a Umiejętności",
+    "category": "walka",
+    "status": "opcjonalne",
+    "tags": ["walka", "zasada opcjonalna", "zapasy", "pochwycenie"],
+    "summary": "Za zgodą MG w Zapasach zamiast Siły: Język Magiczny (czar), Charyzma (przekonanie), Dowodzenie (rozkaz). Porażka → MG może dodać **+1 poziom Pochwycenia**.",
+    "refs": [
+      { "src": "core", "page": 163, "from": "ZASADA OPCJONALNA: ZAPASY A UMIEJĘTNOŚCI", "to": "Walka z wierzchowca" }
+    ]
+  },
+  {
+    "id": "walka-konna",
+    "title": "Walka z wierzchowca (podstawka)",
+    "category": "walka",
+    "topic": "walka-konna",
+    "tags": ["walka", "walka konna", "jeździectwo", "rozmiar", "szarża"],
+    "summary": "- Szybkość jeźdźca = **Szybkość wierzchowca**; zasięgi Szarży, Skoku itd. wg wierzchowca wymagają Testów **Jeździectwa**.\n- Atak na cel **mniejszy niż wierzchowiec: +20**.\n- Atakujący jeźdźca wybiera przed rzutem: jeździec czy wierzchowiec. Atak w zwarciu na jeźdźca, gdy jesteś mniejszy od jego wierzchowca: **−10**.\n- Wierzchowiec bez Cechy **Płochliwy** walczy normalnie, własną Akcją.\n- Obrażenia **Szarży** – można użyć **Siły i Rozmiaru wierzchowca**.\n- Jeździec: **−20 do Uniku**, chyba że ma Talent **Woltyżerka**.\n- Wierzchowce często wywołują Strach/Grozę (s. 323).",
+    "refs": [
+      { "src": "core", "page": 163, "from": "Walka z wierzchowca" }
+    ]
+  },
+  {
     "id": "walka-przewaga",
     "title": "Przewaga (podstawka)",
     "category": "walka",
-    "tags": ["przewaga", "psychologia", "test przeciwstawny"],
     "topic": "przewaga",
+    "tags": ["walka", "przewaga", "psychika", "test przeciwstawny"],
     "summary": "**Daje:** +10 za punkt do Testów **w walce i Psychologii** (nie do innych Testów).\n\n**Zyskujesz +1 za:** atak na Zaskoczonych, Szarżę, ocenę sytuacji Umiejętnością, wygrany Test Przeciwstawny, Obrażenia zadane bez Testu Przeciwstawnego (wymanewrowanie), pokonanie ważnego BN (nemezis: **+2**) i inne korzystne zwroty wg MG.\n\n**Tracisz wszystko**, gdy przegrasz Test Przeciwstawny, otrzymasz Stan lub Rany, oraz po walce. **−1**, gdy Runda minie bez zdobycia Przewagi albo jesteś otoczony przez liczniejszych.",
-    "refs": [{ "src": "core", "page": 164, "from": "Przewaga Przewaga odzwierciedla", "to": "PORUSZANIE SIĘ" }],
+    "refs": [
+      { "src": "core", "page": 164, "from": "Przewaga Przewaga odzwierciedla", "to": "PORUSZANIE SIĘ" }
+    ],
     "see": ["walka-limity-przewagi", "ruch-odwrot"]
   },
   {
     "id": "walka-przewaga-grupowa",
     "title": "Grupowa Przewaga (Pod Bronią)",
     "category": "walka",
-    "tags": ["przewaga", "pula przewagi", "grupowa przewaga"],
     "topic": "przewaga",
+    "tags": ["walka", "przewaga", "pula przewagi", "grupowa przewaga"],
     "summary": "Przewaga **nie jest już automatyczną premią** – to zasób drużyny do wydawania.\n- **Dwie pule:** Sojuszników (BG i sojuszniczy BN) oraz Przeciwników.\n- **Zdobywanie** (zmienia PG s. 164): Zaskoczenie +1, **Ocena sytuacji +2** (6+ PS: +3), Zwycięstwo +1 (nemezis +2 za zgodą MG), Wygrana +1 tylko w Teście Przeciwstawnym, który *sam zainicjowałeś*, Wymanewrowanie +1 (maks. 1 na działanie).\n\n| Koszt | Efekt |\n|---|---|\n| 1 | **Grzmotnięcie** – Przeciwstawny S/S; wygrana: +1 Przewagi i wróg Powalony |\n| 1 | **Sztuczka** – Przeciwstawny Zw/Zw; wygrana: +1, MG może dać Podpalenie, Oślepienie lub Pochwycenie |\n| 2+ | **Dodatkowy wysiłek** – +10 do Testu (każdy kolejny punkt +10), bez Przewagi z tego Testu |\n| 2 | **Ucieczka przed zagrożeniem** – odejście bez kar, ignoruje Odwrót |\n| 4 | **Dodatkowa Akcja** – raz na Turę, bez Przewagi |\n\n- **Utrata:** koniec Rundy – strona pokonywana (mniej walczących, przy remisie gorsza pozycja) oddaje 1 punkt dominującej; pusta pula = dominująca po prostu +1.\n- **Opcjonalnie:** startowa Przewaga za okoliczności (manewrowość, liczebność, zaskoczenie, teren, zagrożenie) – z każdej kategorii najwyższa premia.\n- Zmienione Talenty (s. 140) i Cecha **Niestabilny**.",
     "refs": [
       { "src": "pb", "page": 133, "pageEnd": 135, "from": "Przewaga odzwierciedla spryt", "to": "ZMIANY W TALENTACH" }
@@ -25,8 +269,8 @@
     "id": "walka-przewaga-kampania",
     "title": "Przewaga Grupowa – zasady kampanii (Kompendium MG)",
     "category": "walka",
-    "tags": ["przewaga", "pula przewagi", "grupowa przewaga", "hr-011", "hr-020", "hr-025"],
     "topic": "przewaga",
+    "tags": ["walka", "przewaga", "pula przewagi", "grupowa przewaga", "hr-011", "hr-020", "hr-025"],
     "summary": "Grupowa Przewaga z Pod Bronią **plus zasady domowe**:\n- 🏠 **HR-011 Ocena Sytuacji:** sukces **+1**, 3+ PS **+2**, 6+ PS **+3** (PB: +2 / +3).\n- 🏠 **HR-020:** **Przewaga na start liczona przed każdą walką** (tabela PB s. 135).\n- 🏠 **HR-025:** Przewaga Grupowa bez innych poprawek.\n- Po walce obie pule wracają do 0. Talent Musztra: postać liczy się jako dwóch walczących przy ocenie dominacji.\n- Ocena Sytuacji to Test Ryzykowny (liczą się PS), domyślnie Wymagający (+0).",
     "refs": [
       { "src": "kmg", "page": 4, "from": "DWIE PULE", "to": "STANY – ŚCIĄGA" },
@@ -38,9 +282,11 @@
     "id": "walka-limity-przewagi",
     "title": "Limity Przewagi (opcjonalne)",
     "category": "walka",
-    "tags": ["przewaga", "opcjonalne"],
+    "status": "opcjonalne",
+    "tags": ["walka", "przewaga", "zasada opcjonalna"],
     "summary": "Do wyboru: maks. Przewaga = **Bonus z Inicjatywy** albo **stały limit** (np. 2, 4 lub 10 – wygodne na k10). Dotyczy Przewagi z podstawki.",
-    "refs": [{ "src": "core", "page": 164, "from": "ZASADA OPCJONALNA: LIMITY PRZEWAGI", "to": "Uzyskanie Przewagi" }],
-    "status": "opcjonalne"
+    "refs": [
+      { "src": "core", "page": 164, "from": "ZASADA OPCJONALNA: LIMITY PRZEWAGI", "to": "Uzyskanie Przewagi" }
+    ]
   }
 ]

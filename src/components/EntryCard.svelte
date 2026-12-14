@@ -28,9 +28,11 @@
     <span class="title">{entry.title}</span>
     {#if user.favorites[entry.id]?.v}<span title="Ulubione">★</span>{/if}
   </div>
-  {#if !compact}<p class="preview muted small">{preview}</p>{/if}
+  {#if !compact}<p class="preview muted small">{entry.spoiler ? "🔒 Spoiler – treść ukryta na karcie." : preview}</p>{/if}
   <div class="row meta">
     <TierBadge {tier} />
+    {#if entry.kind && entry.kind !== "zasada"}<span class="chip kind">{data.taxonomy.kinds[entry.kind]}</span>{/if}
+    {#if entry.spoiler}<span class="chip warn" title="Zdradza fabułę przygody">spoiler</span>{/if}
     {#if srcShort}<span class="muted small">{srcShort} s. {src?.page}</span>{/if}
     {#if compact && cat}<span class="chip">{cat.icon} {cat.label}</span>{/if}
     {#if entry.status === "opcjonalne"}<span class="chip">opcjonalne</span>{/if}
@@ -49,4 +51,5 @@
   .meta { gap: 0.4rem; margin-top: 0.3rem; }
   .superseded { opacity: 0.6; }
   .warn { color: var(--warn); border-color: var(--warn); }
+  .kind { color: var(--accent); border-color: var(--accent); }
 </style>

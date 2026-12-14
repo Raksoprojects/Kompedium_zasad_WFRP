@@ -75,6 +75,7 @@
     </a>
     <a href="#/miejsca" class:active={route.view === "miejsca"}>🗺️ Miejsca</a>
     <a href="#/grupy" class:active={route.view === "grupy"}>🛡️ Grupy i kulty</a>
+    <a href="#/tag/" class:active={route.view === "tag"}>🏷️ Tagi</a>
     {#each groupsOfCats as g (g)}
       <div class="nav-head">{g}</div>
       {#each app.data?.categories.filter((c) => c.group === g) ?? [] as c (c.id)}

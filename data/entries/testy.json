@@ -1,0 +1,187 @@
+[
+  {
+    "id": "testy-zlota-zasada",
+    "title": "Złota Zasada",
+    "category": "testy",
+    "tags": ["prowadzenie gry"],
+    "summary": "Jeśli jakakolwiek zasada psuje zabawę – **zmieńcie ją lub zignorujcie**. Ale ryzyko i realna szansa porażki budują dramatyzm; „dobra zabawa” ≠ „wszystko się udaje”. Zasady opcjonalne z tego rozdziału pozwalają zbudować własny zestaw reguł.",
+    "refs": [
+      { "src": "core", "page": 149, "from": "ZŁOTA ZASADA", "to": "TESTY Ano, czasami" }
+    ]
+  },
+  {
+    "id": "testy-proste",
+    "title": "Test Prosty",
+    "category": "testy",
+    "tags": ["test prosty", "test cechy"],
+    "summary": "MG prosi o Test tylko, gdy wynik jest niepewny, sytuacja niebezpieczna albo ważna – inaczej po prostu orzeka.\n- Rzuć **k100** i porównaj z najlepiej pasującą Cechą lub Umiejętnością (po modyfikatorze Trudności).\n- **Wynik ≤ wartość** = sukces, **wynik > wartość** = porażka. Odpowiedź „tak/nie”.\n- Gdy porażka mocno wpływa na przygodę – użyj **Testu Ryzykownego**.\n- **Test Cechy:** gdy żadna Umiejętność nie pasuje, MG wskazuje Cechę; Test wykonuje się normalnie.",
+    "refs": [
+      { "src": "core", "page": 149, "from": "Testy Proste Testy Proste są", "to": "TALENTY I TESTY" },
+      { "src": "core", "page": 153, "from": "TESTY CECH", "to": "Trudność Testów" }
+    ],
+    "see": ["testy-trudnosc", "testy-ryzykowne"]
+  },
+  {
+    "id": "testy-automatyczne",
+    "title": "Automatyczny sukces i porażka (01–05 / 96–00)",
+    "category": "testy",
+    "tags": ["automatyczny sukces", "poziomy sukcesu"],
+    "summary": "- **01–05** = zawsze sukces, **96–00** = zawsze porażka – niezależnie od wartości po modyfikatorach.\n- W Teście Ryzykownym: auto-sukces daje **co najmniej +1 PS** (lub więcej, jeśli wynika z rzutu); auto-porażka **co najwyżej −1 PS**.",
+    "refs": [
+      { "src": "core", "page": 150, "from": "Automatyczne Sukcesy i Porażki", "to": "ZASADA OPCJONALNA: AUTOMATYCZNY" },
+      { "src": "core", "page": 153, "from": "Jeśli uzyskasz automatyczny sukces", "to": "ZASADA OPCJONALNA: FUKS" }
+    ],
+    "see": ["testy-auto-opcja"]
+  },
+  {
+    "id": "testy-auto-opcja",
+    "title": "Automatyczny sukces? Nie przy moim stole!",
+    "category": "testy",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "automatyczny sukces"],
+    "summary": "Dostosuj progi 5% do gustu. Najczęstszy wariant: **96–00 zawsze porażka, tylko 01 zawsze sukces**.",
+    "refs": [
+      { "src": "core", "page": 150, "from": "AUTOMATYCZNY SUKCES? NIE PRZY MOIM STOLE!", "to": "PRAWA PRAWDOPODOBIEŃSTWA" }
+    ]
+  },
+  {
+    "id": "testy-dublet-przerzut",
+    "title": "Dublet, przerzut, odwrócenie, modyfikatory",
+    "category": "testy",
+    "tags": ["dublet", "przerzut", "odwrócenie", "trudność"],
+    "summary": "Pojęcia rzutu k100 używane w całych zasadach:\n- **Dublet** – ta sama cyfra na obu kościach (11, 22… 00).\n- **Przerzut** – rzucasz ponownie i **musisz przyjąć drugi wynik**; zwykle nie ma trzeciego rzutu.\n- **Odwrócenie** – zamiana cyfr (58 → 85); dublet się nie zmienia.\n- **Modyfikatory** – dodawane do/odejmowane od wartości testowanej, najczęściej z Trudności.",
+    "refs": [
+      { "src": "core", "page": 150, "from": "PRAWA PRAWDOPODOBIEŃSTWA", "to": "ROZSTRZYGANIE AKCJI" }
+    ]
+  },
+  {
+    "id": "testy-rozstrzyganie",
+    "title": "Rozstrzyganie akcji – kiedy jaki Test",
+    "category": "testy",
+    "tags": ["prowadzenie gry", "test prosty", "test ryzykowny"],
+    "summary": "Schemat MG dla akcji o niepewnym wyniku:\n1. Sukces lub porażka **ważne, emocjonujące, dramatyczne**? Nie → czy wynik musi być losowy? Nie → **MG decyduje** na podstawie statystyk; Tak → **Test Prosty**.\n2. Tak → czy trzeba wiedzieć, **jak dobrze** poszło? Tak → **Test Ryzykowny** (PS), Nie → **Test Prosty**.",
+    "refs": [
+      { "src": "core", "page": 150, "from": "ROZSTRZYGANIE AKCJI" }
+    ],
+    "see": ["testy-proste", "testy-ryzykowne"]
+  },
+  {
+    "id": "testy-reguly-stolu",
+    "title": "Podstawowe reguły gry przy stole",
+    "category": "mg",
+    "tags": ["prowadzenie gry"],
+    "summary": "Zasady współpracy graczy: każdy ma prawo się bawić; szanuj **treści zakazane** (bez tłumaczenia się); bez zabawy cudzym kosztem; ustalcie zasady stołu (jedzenie, telefony, alkohol); dawaj innym zabłysnąć; nie rozbijaj drużyny bez powodu; **spory o zasady – po sesji**, zasady to odpowiedzialność MG; rozwijaj przygodę i postać; graj dla historii, nie wygranej; opiekuj się młodszymi graczami.",
+    "refs": [
+      { "src": "core", "page": 151, "from": "PODSTAWOWE REGUŁY GRY", "to": "ZASADA OPCJONALNA: TESTY POWYŻEJ" }
+    ]
+  },
+  {
+    "id": "testy-powyzej-100",
+    "title": "Testy powyżej 100%",
+    "category": "testy",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "poziomy sukcesu"],
+    "summary": "Udany Test zyskuje **+1 PS za każde pełne 10% ponad 100%** w testowanej Cesze/Umiejętności. Np. Charyzma 115% → +1 PS przy sukcesie.",
+    "refs": [
+      { "src": "core", "page": 151, "from": "ZASADA OPCJONALNA: TESTY POWYŻEJ 100%" }
+    ]
+  },
+  {
+    "id": "testy-ryzykowne",
+    "title": "Test Ryzykowny i Poziomy Sukcesu (PS)",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["test ryzykowny", "poziomy sukcesu"],
+    "summary": "Gdy liczy się, **jak dobrze** postać sobie poradziła, lub od Testu zależy postęp przygody. Porażka nie zatrzymuje przygody – utrudnia ją.\n\n**PS = dziesiątki wartości testowanej (z modyfikatorami) − dziesiątki rzutu.** Np. Jeździectwo 49, rzut 21 → 4 − 2 = **+2 PS**; Percepcja 39, rzut 82 → **−5 PS**. 0 PS = sukces/porażka o włos.\n\n| PS | Rezultat | Znaczenie |\n|---|---|---|\n| +6 i więcej | Zdumiewający Sukces | Tak! Idealnie! |\n| +4 do +5 | Imponujący Sukces | Tak, i… |\n| +2 do +3 | Sukces | Tak |\n| +0 do +1 | Znikomy Sukces | Tak, ale… |\n| −1 do −0 | Znikoma Porażka | Nie, ale… |\n| −2 do −3 | Porażka | Nie |\n| −4 do −5 | Krytyczna Porażka | Nie, i… |\n| −6 i mniej | Zdumiewająca Porażka | Nie, nie ma mowy! |",
+    "refs": [
+      { "src": "core", "page": 152, "from": "TABELA WYNIKÓW", "to": "ZASADA OPCJONALNA: SZYBKIE PS" },
+      { "src": "core", "page": 153, "from": "Opis tego, jak PS wpływają", "to": "Jeśli uzyskasz automatyczny sukces" }
+    ],
+    "see": ["testy-automatyczne", "testy-szybkie-ps", "testy-przeciwstawne"]
+  },
+  {
+    "id": "testy-szybkie-ps",
+    "title": "Szybkie PS",
+    "category": "testy",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "poziomy sukcesu"],
+    "summary": "Przy **udanym** Teście PS = **cyfra dziesiątek rzutu** (36 → 3 PS) – im bliżej wartości Umiejętności, tym lepiej. Przy porażce PS liczy się normalnie.",
+    "refs": [
+      { "src": "core", "page": 152, "from": "ZASADA OPCJONALNA: SZYBKIE PS" }
+    ]
+  },
+  {
+    "id": "testy-fuks-pech",
+    "title": "Fuks i Pech w każdym Teście",
+    "category": "testy",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "fuks", "pech", "dublet"],
+    "summary": "Przeniesienie zasady z walki na wszystkie Testy: **udany Test z dubletem = Fuks** (Zdumiewający Sukces), **nieudany z dubletem = Pech** (Zdumiewająca Porażka). Można stosować też w Testach Prostych.",
+    "refs": [
+      { "src": "core", "page": 153, "from": "ZASADA OPCJONALNA: FUKS I PECH", "to": "TESTY CECH" }
+    ]
+  },
+  {
+    "id": "testy-trudnosc",
+    "title": "Trudność Testów",
+    "category": "testy",
+    "tags": ["trudność", "prowadzenie gry"],
+    "summary": "MG ustala Trudność **każdego** Testu (Prostego i Ryzykownego). Większe premie/kary niż w tabeli – rzadko.\n\n| Trudność | Modyfikator |\n|---|---|\n| Bardzo Łatwy | +60 |\n| Łatwy | +40 |\n| Przeciętny | +20 |\n| Wymagający | +0 |\n| Problematyczny | −10 |\n| Trudny | −20 |\n| Bardzo Trudny | −30 |",
+    "refs": [
+      { "src": "core", "page": 153, "from": "Trudność Testów Nie wszystkie", "to": "Testy Przeciwstawne Czasami" }
+    ]
+  },
+  {
+    "id": "testy-przeciwstawne",
+    "title": "Test Przeciwstawny",
+    "category": "testy",
+    "tags": ["test przeciwstawny", "test ryzykowny", "poziomy sukcesu"],
+    "summary": "Test Ryzykowny, w którym **rzucają obie strony**; zapis np. *Skradanie/Percepcja*.\n- Wygrywa **więcej PS** – niezależnie od tego, czy ktoś zdał.\n- Remis PS → wygrywa **wyższa wartość** testowanej Cechy/Umiejętności. Pełny remis → impas albo powtórka (wybór MG).\n- Margines zwycięstwa = różnica PS.\n- Modyfikatory zwykle dla obu stron; bez podanej Trudności = **Wymagający (+0)**.",
+    "refs": [
+      { "src": "core", "page": 153, "pageEnd": 154, "from": "Testy Przeciwstawne Czasami", "to": "Testy Wydłużone" }
+    ]
+  },
+  {
+    "id": "testy-wydluzone",
+    "title": "Test Wydłużony",
+    "category": "testy",
+    "tags": ["test wydłużony", "poziomy sukcesu"],
+    "summary": "Czasochłonne zadanie: trzeba **zebrać określoną sumę PS** w serii Testów Ryzykownych (często z limitem czasu/Rund).\n- PS kolejnych Testów się sumują.\n- **Suma spada poniżej 0** → błąd, zaczynasz od nowa.\n- Np. zamek: 5 PS w Wymagających Testach Otwierania Zamków w 3 Rundy.",
+    "refs": [
+      { "src": "core", "page": 154, "pageEnd": 155, "from": "Testy Wydłużone Czasami", "to": "ZASADA OPCJONALNA: TESTY WYDŁUŻONE" }
+    ],
+    "see": ["testy-wydluzone-0ps"]
+  },
+  {
+    "id": "testy-wydluzone-0ps",
+    "title": "Testy Wydłużone i 0 PS",
+    "category": "testy",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "test wydłużony"],
+    "summary": "Normalnie 0 PS nic nie zmienia. Opcjonalnie: **udany Test dodaje +1 PS** do puli, **nieudany odejmuje 1 PS**.",
+    "refs": [
+      { "src": "core", "page": 155, "from": "ZASADA OPCJONALNA: TESTY WYDŁUŻONE I 0 PS", "to": "Pomoc W niektórych" }
+    ]
+  },
+  {
+    "id": "testy-pomoc",
+    "title": "Pomoc w Teście",
+    "category": "testy",
+    "tags": ["pomoc", "społeczne"],
+    "summary": "Za zgodą MG rzuca postać z **największą szansą**; **każdy pomagający: +10**.\n\n**Ograniczenia:**\n- Pomagający muszą mieć testowaną Umiejętność (min. 1 Rozwinięcie) i być blisko.\n- **Nie można** pomagać w opieraniu się chorobom, truciznom, strachowi, czynnikom naturalnym itp.\n- Maks. pomagających = **Bonus odpowiedniej Cechy testującego**.",
+    "refs": [
+      { "src": "core", "page": 155, "from": "Pomoc W niektórych", "to": "ZASADA OPCJONALNA: ŁĄCZENIE" }
+    ]
+  },
+  {
+    "id": "testy-laczone",
+    "title": "Łączenie Umiejętności (Test Łączony)",
+    "category": "testy",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "test łączony"],
+    "summary": "Jeden rzut porównany z **dwiema** Umiejętnościami naraz: niżej od obu = pełny sukces; tylko jedna = sukces częściowy; żadna = porażka. Szybsze i uczciwsze niż dwa Testy z rzędu. Brak Umiejętności → używasz Cechy.",
+    "refs": [
+      { "src": "core", "page": 155, "from": "ZASADA OPCJONALNA: ŁĄCZENIE UMIEJĘTNOŚCI" }
+    ]
+  }
+]

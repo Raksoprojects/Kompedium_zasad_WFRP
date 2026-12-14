@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app, byId, isSuperseded, setContext, user } from "../lib/app.svelte";
-  import { contextScore, SITUATIONS } from "../lib/context";
+  import { contextScore, tagLabel } from "../lib/context";
   import EntryCard from "../components/EntryCard.svelte";
   import PlaceSelect from "../components/PlaceSelect.svelte";
   import type { Entry } from "../lib/types";
@@ -46,8 +46,8 @@
     <PlaceSelect value={ctx.place} onchange={(p) => setContext(p, ctx.tags)} />
   </div>
   <div class="row sits">
-    {#each SITUATIONS as s (s.id)}
-      <button class="chip" class:on={ctx.tags.includes(s.id)} onclick={() => toggleSituation(s.id)}>{s.label}</button>
+    {#each data.taxonomy.situations as s (s)}
+      <button class="chip" class:on={ctx.tags.includes(s)} onclick={() => toggleSituation(s)}>{tagLabel(s)}</button>
     {/each}
   </div>
   {#if relevant.length}

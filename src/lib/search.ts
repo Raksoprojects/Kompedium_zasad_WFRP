@@ -34,6 +34,8 @@ export function buildEntryIndex(data: DataIndex): MiniSearch<EntryDoc> {
       summary: e.summary.replace(/[*|#_-]/g, " "),
       meta: [
         cat.get(e.category),
+        e.kind ? data.taxonomy?.kinds[e.kind] : "",
+        ...Object.values(e.facts ?? {}),
         ...(e.places ?? []).map((p) => place.get(p)),
         ...(e.groups ?? []).map((g) => group.get(g))
       ].join(" ")

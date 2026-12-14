@@ -73,6 +73,27 @@ export interface Entry {
   topic?: string;
   status?: "opcjonalne" | "dom" | "do-sprawdzenia";
   conflict?: Conflict;
+  /** Forma wpisu (talent, zaklęcie, profesja…); brak = zasada. */
+  kind?: string;
+  /** Treść z przygody zdradzająca fabułę – domyślnie zwinięta. */
+  spoiler?: boolean;
+  /** Krótkie dane w formie tabeli (np. Maks., Testy, PZ, Zasięg). */
+  facts?: Record<string, string>;
+}
+
+export interface Facet {
+  id: string;
+  label: string;
+  icon: string;
+}
+
+export interface Taxonomy {
+  facets: Facet[];
+  kinds: Record<string, string>;
+  /** tag -> id fasety */
+  tagFacet: Record<string, string>;
+  /** Tagi fasety „sytuacja” w kolejności ze słownika. */
+  situations: string[];
 }
 
 export interface CryptoMeta {
@@ -91,6 +112,7 @@ export interface DataIndex {
   groups: Group[];
   entries: Entry[];
   topics: Record<string, string[]>;
+  taxonomy: Taxonomy;
   crypto: CryptoMeta | null;
 }
 

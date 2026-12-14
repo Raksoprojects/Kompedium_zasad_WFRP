@@ -1,0 +1,269 @@
+[
+  {
+    "id": "choroby-zasady",
+    "title": "Choroby – schemat opisu i stosowanie w grze",
+    "category": "choroby",
+    "tags": ["choroba", "zdrowie", "prowadzenie gry"],
+    "summary": "Każda choroba ma: **Zarażenie** (jak się szerzy), **Inkubację** (do pierwszych objawów), **Czas trwania** (nieleczona mija sama), **Objawy** (s. 188–189), czasem **Skutki trwałe**.\n\nMG decyduje, jak mocno używać chorób – uwaga na sytuację, gdy jeden BG leży w łóżku, a reszta gra dalej. Choroby dowartościowują Aptekarzy, Guślarki, Zielarzy, Medyków, kapłanów i czarodziejów.",
+    "refs": [
+      { "src": "core", "page": 186, "from": "CHOROBY I INFEKCJE", "to": "Czarna Dżuma Historycy" },
+      { "src": "core", "page": 186, "from": "KORZYSTANIE Z CHORÓB" }
+    ]
+  },
+  {
+    "id": "choroba-czarna-dzuma",
+    "title": "Czarna Dżuma",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "szczury", "kwarantanna"],
+    "groups": ["kult-shallyi"],
+    "facts": { "Zarażenie": "co godzinę Przeciętny (+20) Test Odporności w okolicy zarażonych pcheł lub po kontakcie ze skażonymi płynami", "Inkubacja": "1k10 minut", "Czas trwania": "3k10 dni", "Objawy": "Apatia, Dymienica, Gangrena, Gorączka, Uwiąd (umiarkowany)" },
+    "summary": "Przyniesiona przed wiekami przez szczury, wybiła **90% ludzi** Imperium; wybuchy zdarzają się do dziś. Kult Shallyi stawia otoczone **białymi linami szpitale-izolatki** – nikt nie wchodzi ani nie wychodzi do opanowania epidemii.",
+    "refs": [
+      { "src": "core", "page": 186, "from": "Czarna Dżuma Historycy", "to": "Zatrucie Krwi Krew" }
+    ]
+  },
+  {
+    "id": "choroba-zatrucie-krwi",
+    "title": "Zatrucie Krwi",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "rany krytyczne", "śmierć"],
+    "facts": { "Zarażenie": "powikłanie innej choroby lub Rany Krytycznej", "Inkubacja": "natychmiastowa", "Czas trwania": "1k10 dni", "Objawy": "Apatia, Gorączka (wysoka), Uwiąd" },
+    "summary": "Infekcja krwi; **nieleczona jest śmiertelna**. Leczenie: pijawki, upuszczanie krwi, picie zdrowej krwi.",
+    "refs": [
+      { "src": "core", "page": 186, "from": "Zatrucie Krwi Krew", "to": "Czerwonka Czerwonka" }
+    ]
+  },
+  {
+    "id": "choroba-czerwonka",
+    "title": "Czerwonka",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "wojsko"],
+    "facts": { "Zarażenie": "porażka w Łatwym (+40) Teście Odporności, gdy zakażony przedmiot trafi do ust", "Inkubacja": "2k10 dni", "Czas trwania": "1k10 dni", "Objawy": "Apatia, Biegunka (poważna), Gorączka, Nawroty (częste), Nudności" },
+    "summary": "Endemiczna w armiach Imperium – podobno zabija więcej żołnierzy niż wróg. Uważana za karę bogów dla bezbożników.",
+    "refs": [
+      { "src": "core", "page": 186, "from": "Czerwonka Czerwonka", "to": "KORZYSTANIE Z CHORÓB" }
+    ]
+  },
+  {
+    "id": "choroba-pomniejsza-infekcja",
+    "title": "Pomniejsza Infekcja",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "rany krytyczne"],
+    "facts": { "Zarażenie": "porażka w Bardzo Łatwym (+60) Teście Odporności po otrzymaniu Rany Krytycznej", "Inkubacja": "1k10 dni", "Czas trwania": "1k10 dni", "Objawy": "Apatia, Nawroty (sporadyczne), Uciążliwa rana" },
+    "summary": "Wolno gojąca się rana z opuchlizną i gorączką; powszechna jak powietrze, zwykle mija sama.",
+    "refs": [
+      { "src": "core", "page": 187, "from": "Pomniejsza Infekcja Pomniejsze", "to": "Ropiejąca Rana Zakażone" }
+    ]
+  },
+  {
+    "id": "choroba-ropiejaca-rana",
+    "title": "Ropiejąca Rana",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "zakażony"],
+    "facts": { "Zarażenie": "porażka w Łatwym (+40) Teście Odporności po walce ze stworzeniem o Cesze Zakażony; powikłanie Pomniejszej Infekcji", "Inkubacja": "1k10 dni (powikłanie: natychmiast)", "Czas trwania": "1k10 dni", "Objawy": "Apatia, Gorączka, Nawroty (częste), Uciążliwa rana" },
+    "summary": "Zakażone cięcie lub otarcie. Mnóstwo zabobonnych „kuracji” (liście, gnój, skóra ropuch, ziemia ze świątyń Sigmara).",
+    "refs": [
+      { "src": "core", "page": 187, "from": "Ropiejąca Rana Zakażone", "to": "Smrodliwe Wiatry Jedynie" }
+    ]
+  },
+  {
+    "id": "choroba-smrodliwe-wiatry",
+    "title": "Smrodliwe Wiatry",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "miasto"],
+    "places": ["altdorf"],
+    "facts": { "Zarażenie": "porażka w Łatwym (+40) Teście Odporności, gdy zakażony przedmiot trafi do ust", "Inkubacja": "1k10 godzin", "Czas trwania": "1k10 dni", "Objawy": "Apatia, Biegunka (umiarkowana), Mdłości" },
+    "summary": "Skutek kuchennej higieny Imperium – np. tanich pasztecików niziołków ze straganów Altdorfu.",
+    "refs": [
+      { "src": "core", "page": 187, "from": "Smrodliwe Wiatry Jedynie", "to": "Świerzbospa Epidemie" }
+    ]
+  },
+  {
+    "id": "choroba-swierzbospa",
+    "title": "Świerzbospa",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "miasto"],
+    "facts": { "Zarażenie": "porażka w Przeciętnym (+20) Teście Odporności po dotknięciu chorego lub gdy chory kicha/kaszle obok (zwykle co godzinę)", "Inkubacja": "1k10 dni", "Czas trwania": "1k10+7 dni", "Objawy": "Kaszel i katar, Wysypka", "Skutki trwałe": "po przechorowaniu całkowita odporność" },
+    "summary": "Coroczne epidemie w miastach; swędzące pęcherze, łagodna. Świątynie Shallyi dają białą maść na swędzenie.",
+    "refs": [
+      { "src": "core", "page": 187, "from": "Świerzbospa Epidemie", "to": "Sierściawka To powszechna" }
+    ]
+  },
+  {
+    "id": "choroba-sierosciawka",
+    "title": "Sierściawka",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "zwierzęta"],
+    "facts": { "Zarażenie": "porażka w Łatwym (+40) Teście Odporności po kontakcie z chorym bydłem/owcami, ich skórą, wełną lub padliną", "Inkubacja": "1k10 dni", "Czas trwania": "5k10 dni", "Objawy": "Nawroty, Wysypka" },
+    "summary": "Choroba myśliwych, kuśnierzy i handlarzy; różowe głębokie pęcherze głównie na korpusie i ramionach. Długotrwała, czasem śmiertelna.",
+    "refs": [
+      { "src": "core", "page": 187, "from": "Sierściawka To powszechna", "to": "Szczurza Gorączka Do zakażenia" }
+    ]
+  },
+  {
+    "id": "choroba-szczurza-goraczka",
+    "title": "Szczurza Gorączka („Mielonka”)",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "zdrowie", "szczury", "zakażony", "miasto"],
+    "places": ["altdorf", "talabheim"],
+    "groups": ["skaveni"],
+    "facts": { "Zarażenie": "porażka w Przeciętnym (+20) Teście Odporności po obrażeniach od Zakażonych gryzoni (także skavenów); Łatwy (+40) po zjedzeniu skażonego jedzenia", "Inkubacja": "3k10+5 dni", "Czas trwania": "3k10+10 dni", "Objawy": "Apatia, Gorączka, Konwulsje, Nawroty (umiarkowane), Wysypka" },
+    "summary": "Od zakażonych gryzoni; wysypka, owrzodzenia, gorączka, konwulsje. Rzadko zabija, ale długo osłabia. Altdorf: samobiczowanie; Talabheim: kozi ser z kislevskimi papryczkami.",
+    "refs": [
+      { "src": "core", "page": 187, "from": "Szczurza Gorączka Do zakażenia" }
+    ]
+  },
+  {
+    "id": "objaw-kociol-nurgla",
+    "title": "Mieszanie w kotle Nurgla – tworzenie chorób",
+    "category": "choroby",
+    "tags": ["choroba", "prowadzenie gry"],
+    "groups": ["nurgle"],
+    "summary": "Własna choroba: wymyśl nazwę, sposób zarażenia (np. Przeciętny +20 Test Odporności), Inkubację i Czas trwania, przypisz objawy z listy 12. Przykład: Kaszel Zbożowy – 1k10 dni, Kaszel i katar + Apatia.",
+    "refs": [
+      { "src": "core", "page": 188, "from": "Objawy W tym podrozdziale", "to": "Apatia No cóż" }
+    ]
+  },
+  {
+    "id": "objaw-apatia",
+    "title": "Apatia (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "zmęczenie"],
+    "summary": "**1 poziom Zmęczenia**, nieusuwalny do wyleczenia choroby.\n\n**Leczenie:** lek skuteczny w **75%**, od miedziaków do garści srebra. Po zażyciu Wymagający (+0) Test Odporności – sukces = tego dnia bez Apatii.",
+    "refs": [
+      { "src": "core", "page": 188, "from": "Apatia No cóż", "to": "Biegunka Najpierw" }
+    ]
+  },
+  {
+    "id": "objaw-biegunka",
+    "title": "Biegunka (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba"],
+    "summary": "MG może w dowolnej chwili wezwać zew natury: postać ma **BWt Rund** na znalezienie wygódki. **Umiarkowana: 2× na sesję, poważna: 3×.** Każda wizyta = **1 Rana** (odwodnienie).\n\n**Leczenie:** tylko ~**10%** leków działa; skuteczny wstrzymuje objawy na **BWt godzin**.",
+    "refs": [
+      { "src": "core", "page": 188, "from": "Biegunka Najpierw", "to": "Dymienica Postać ma" }
+    ]
+  },
+  {
+    "id": "objaw-dymienica",
+    "title": "Dymienica (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "chirurgia", "ogłada"],
+    "summary": "Bolesne, ropiejące obrzęki węzłów chłonnych: **−10 do Testów fizycznych i Ogłady** (gdy widać/czuć).\n\n**Leczenie:** udany Test **Leczenia z Talentem Chirurgia** wycina zmiany i usuwa kary; porażka = **Ropiejąca Rana**. Po wycięciu codziennie Trudny (−10) Test Odporności – porażka = nawrót.",
+    "refs": [
+      { "src": "core", "page": 188, "from": "Dymienica Postać ma", "to": "Gangrena Ciało staje" }
+    ]
+  },
+  {
+    "id": "objaw-gangrena",
+    "title": "Gangrena (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "amputacja", "ogłada"],
+    "summary": "Rzut na Miejsce Trafienia: **korpus = brak gangreny**; głowa – nos, ramię – palce, noga – stopa.\n- Codziennie Przeciętny (+20) Test Odporności; **porażek = BWt** → obszar bezużyteczny (jak **Amputacja**).\n- Do amputacji: **−10 Ogłada**, rana Uciążliwa, objaw **Uwiąd** (trwa też po wyleczeniu choroby źródłowej).\n\n**Leczenie:** tylko **amputacja**.",
+    "refs": [
+      { "src": "core", "page": 188, "from": "Gangrena Ciało staje", "to": "Gorączka Postać ma" }
+    ],
+    "see": ["urazy-amputacje"]
+  },
+  {
+    "id": "objaw-goraczka",
+    "title": "Gorączka (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "utrata przytomności"],
+    "summary": "**−10 do Testów cielesnych i Ogłady.** **Poważna:** przykuwa do łóżka = **Utrata Przytomności** (Punkt Determinacji przywraca przytomność na kilka minut).\n\n**Leczenie:** ~**10%** leków działa; Test Leczenia mówi tylko, ile potrwa. Skuteczny lek + Wymagający (+0) Test Odporności usuwa zwykłą gorączkę (nie poważną).",
+    "refs": [
+      { "src": "core", "page": 188, "pageEnd": 189, "from": "Gorączka Postać ma", "to": "Kaszel i katar Postać" }
+    ]
+  },
+  {
+    "id": "objaw-kaszel",
+    "title": "Kaszel i katar (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba"],
+    "summary": "Chory zaraża: wszyscy w otoczeniu testują zarażenie **co najmniej raz na godzinę**. **Leczenie:** brak znanego skutecznego leku.",
+    "refs": [
+      { "src": "core", "page": 189, "from": "Kaszel i katar Postać", "to": "Konwulsje Ciało" }
+    ]
+  },
+  {
+    "id": "objaw-konwulsje",
+    "title": "Konwulsje (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "aptekarstwo"],
+    "summary": "**−10** do Testów fizycznych; **umiarkowane −20**; **poważne** – postać przywiązana do łóżka, obezwładniona.\n\n**Leczenie:** zioła/mikstury (Rzemiosło (Aptekarstwo), od 10 s za dawkę) obniżają stopień na dzień. Prawdziwy lek **Rzadki**, skuteczny w **80%**, ok. **1 zk** za porcję.",
+    "refs": [
+      { "src": "core", "page": 189, "from": "Konwulsje Ciało", "to": "Mdłości Postać czuje" }
+    ]
+  },
+  {
+    "id": "objaw-mdlosci",
+    "title": "Mdłości (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "stany"],
+    "summary": "Każdy nieudany Test ruchu fizycznego = wymioty i **1 poziom Oszołomienia**.\n\n**Leczenie:** leki **Powszechne**, skuteczne w **60%**, ok. **30 p**. Po zażyciu Wymagający (+0) Test Odporności – sukces = bez mdłości przez **BWt godzin**.",
+    "refs": [
+      { "src": "core", "page": 189, "from": "Mdłości Postać czuje", "to": "Nawroty Ta choroba" }
+    ]
+  },
+  {
+    "id": "objaw-nawroty",
+    "title": "Nawroty (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba"],
+    "summary": "Po końcu choroby Test Odporności: **umiarkowane +20**, **sporadyczne +40**, **częste +0**.\n- **0 PS (Znikoma porażka):** choroba +1k10 dni.\n- **−2 PS (Porażka):** przechodzi w **Ropiejącą Ranę**.\n- **−6 PS (Zdumiewająca Porażka):** **Zatrucie Krwi**.\n\n**Leczenie:** tanie leki (≤1 s), skuteczne w **10%**; trzeba je wziąć właściwego dnia (Test Leczenia).",
+    "refs": [
+      { "src": "core", "page": 189, "from": "Nawroty Ta choroba", "to": "Uciążliwa Rana Rana lub" }
+    ]
+  },
+  {
+    "id": "objaw-uciazliwa-rana",
+    "title": "Uciążliwa Rana (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "rany", "leczenie"],
+    "summary": "Każda Uciążliwa Rana blokuje wyleczenie **1 Rany**. Codziennie Przeciętny (+20) Test Odporności – porażka = **Ropiejąca Rana**.\n\n**Leczenie:** codzienny udany Test **Leczenia** (przemywanie, opatrunek) zwalnia z Testu Odporności.",
+    "refs": [
+      { "src": "core", "page": 189, "from": "Uciążliwa Rana Rana lub", "to": "Uwiąd Postać jest" }
+    ]
+  },
+  {
+    "id": "objaw-uwiad",
+    "title": "Uwiąd (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "śmierć"],
+    "summary": "Codziennie (zwykle we śnie) Test Odporności – **porażka = śmierć**. Zwykły **+60**, umiarkowany **+40**, poważny **+20**. **Leczenie:** brak znanego leku.",
+    "refs": [
+      { "src": "core", "page": 189, "from": "Uwiąd Postać jest", "to": "Wysypka Ciało pokrywa" }
+    ]
+  },
+  {
+    "id": "objaw-wysypka",
+    "title": "Wysypka (objaw)",
+    "category": "choroby",
+    "kind": "objaw",
+    "tags": ["choroba", "ogłada", "opanowanie"],
+    "summary": "**−10 Ogłada.** Nie drapać się = Przeciętny (+20) Test Opanowania. Po chorobie Test Opanowania (+20): porażka = blizna (odwrócony rzut = lokacja); **głowa = −1 Ogłady na stałe**.\n\n**Leczenie:** maści – w dużych świątyniach Shallyi za darmo (datki mile widziane), u aptekarzy 6–7 p za tydzień, skuteczne w **90%**; Test Opanowania staje się Bardzo Łatwy (+60).",
+    "refs": [
+      { "src": "core", "page": 189, "from": "Wysypka Ciało pokrywa" }
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "psychologia-testy",
+    "title": "Testy Psychologii",
+    "category": "psychologia",
+    "tags": ["strach", "psychika", "opanowanie"],
+    "summary": "Postać narażona na Czynnik Psychologiczny może się mu oprzeć **Testem Opanowania na początku Rundy** (Trudność wg MG). Udany Test działa **do końca sceny**; zmiana okoliczności może wymagać nowego Testu. Determinacja daje odporność na Psychologię do końca następnej Rundy.",
+    "refs": [
+      { "src": "core", "page": 190, "from": "PSYCHOLOGIA Emocje", "to": "Czynniki Psychologiczne Poniżej" }
+    ],
+    "see": ["przeznaczenie-determinacja"]
+  },
+  {
+    "id": "psychologia-groza",
+    "title": "Groza (x)",
+    "category": "psychologia",
+    "topic": "psychologia-groza",
+    "tags": ["strach", "walka", "psychika", "groza", "panika"],
+    "summary": "Spotkanie stworzenia z Grozą → **Test Psychologii**. Porażka: **x poziomów Paniki + 1 za każdy PS poniżej 0**. Po rozstrzygnięciu Grozy stworzenie dalej wywołuje **Strach (x)**.",
+    "refs": [
+      { "src": "core", "page": 190, "from": "Groza (współczynnik)", "to": "Nienawiść (x)" }
+    ],
+    "see": ["stany-panika", "psychologia-strach"]
+  },
+  {
+    "id": "psychologia-nienawisc",
+    "title": "Nienawiść (x)",
+    "category": "psychologia",
+    "tags": ["walka", "psychika", "uprzedzenia"],
+    "summary": "Postać **nigdy nie współpracuje** z „x”. Spotkanie → Test Psychologii; porażka = napad: natychmiast próbuje zniszczyć grupę najszybszym, najbardziej zabójczym sposobem.\n- **+1 PS** do Testów walki przeciw „x”; odporna na **Strach i Zastraszanie** (nie na Grozę) od „x”.\n- Koniec napadu: Test Psychologii na koniec każdej Rundy, ucieczka/śmierć wszystkich widocznych „x” albo Utrata Przytomności.",
+    "refs": [
+      { "src": "core", "page": 190, "from": "Nienawiść (x)", "to": "Strach (x)" }
+    ]
+  },
+  {
+    "id": "psychologia-strach",
+    "title": "Strach (x)",
+    "category": "psychologia",
+    "topic": "psychologia-strach",
+    "tags": ["strach", "walka", "psychika", "test wydłużony", "panika"],
+    "summary": "- **Wydłużony Test Opanowania** – trzeba zebrać **x PS**; powtarzasz na koniec każdej Rundy.\n- Do tego czasu: **−1 PS** do Testów wpływających na źródło Strachu.\n- Podejście do źródła wymaga Wymagającego (+0) Testu Opanowania.\n- Gdy źródło się zbliża: Wymagający (+0) Test Opanowania – porażka = **+1 Panika**.",
+    "refs": [
+      { "src": "core", "page": 190, "from": "Strach (x)", "to": "Szał Bojowy Dzięki" }
+    ],
+    "see": ["psychologia-groza", "stany-panika"]
+  },
+  {
+    "id": "psychologia-szal-bojowy",
+    "title": "Szał Bojowy",
+    "category": "psychologia",
+    "tags": ["walka", "psychika", "szał bojowy"],
+    "summary": "Wejście: udany **Test Siły Woli** (wycie, gryzienie tarczy…).\n- Odporność na **wszystkie inne** Czynniki Psychologiczne; nie ucieka ani się nie wycofuje.\n- Musi biec pełną prędkością do najbliższego widocznego wroga; Akcje tylko: Broń Biała w zwarciu lub Atletyka.\n- **Akcja Darmowa: dodatkowy atak wręcz** co Rundę; **BS +1**.\n- Koniec: brak widocznych wrogów, ≥1 poziom **Oszołomienia** albo Utrata Przytomności → od razu **+1 Zmęczenie**.",
+    "refs": [
+      { "src": "core", "page": 190, "from": "Szał Bojowy Dzięki", "to": "Uprzedzenie (x)" }
+    ]
+  },
+  {
+    "id": "psychologia-uprzedzenie",
+    "title": "Uprzedzenie (x)",
+    "category": "psychologia",
+    "tags": ["psychika", "społeczne", "uprzedzenia", "ogłada"],
+    "summary": "Spotkanie „x” → Test Psychologii. **Sukces:** zachowuje się normalnie, **−10 do Testów Ogłady** wobec „x”. **Porażka:** musi natychmiast i głośno **obrazić i zbesztać** obiekt uprzedzeń. Koniec: Test na koniec każdej Rundy, odejście wszystkich „x”, Oszołomienie, Utrata Przytomności lub inny Czynnik.",
+    "refs": [
+      { "src": "core", "page": 190, "pageEnd": 191, "from": "Uprzedzenie (x)", "to": "Wrogość (x)" }
+    ]
+  },
+  {
+    "id": "psychologia-wrogosc",
+    "title": "Wrogość (x)",
+    "category": "psychologia",
+    "tags": ["psychika", "społeczne", "uprzedzenia", "ogłada", "bijatyka"],
+    "summary": "Spotkanie „x” → Test Psychologii. **Sukces:** klnie i pluje, **−20 do Testów Ogłady** wobec „x”. **Porażka:** musi natychmiast zaatakować – słownie (obelgi, **+1 PS** do takich prób) lub fizycznie (zwykle pięści). Koniec: Test na koniec Rundy, ucieczka/spacyfikowanie „x”, Oszołomienie, Utrata Przytomności; **Strach i Groza od razu przerywają** napad.",
+    "refs": [
+      { "src": "core", "page": 191, "from": "Wrogość (x)", "to": "Psychologia w innym świetle" }
+    ]
+  },
+  {
+    "id": "psychologia-wlasne",
+    "title": "Własne Czynniki Psychologiczne (Fobia, Miłość, Więź, Trauma)",
+    "category": "psychologia",
+    "tags": ["psychika", "prowadzenie gry", "opanowanie"],
+    "summary": "MG może tworzyć nowe Czynniki – z taktem, bez urażania graczy. Typowe efekty: ±1 PS do wybranych Testów, odporność na Czynniki, nakaz/zakaz Akcji, nadanie Stanów.\n- **Fobia (rzecz):** źródło działa jak **Strach (1)** (więcej przy silnej fobii).\n- **Miłość (osoba):** musi bronić kochanej osoby; odporność na Strach i Zastraszanie w jej obronie, **+1 PS** do związanych Testów.\n- **Więź (grupa):** musi wspierać grupę; **+1 PS** do Testów jej obrony/wsparcia.\n- **Trauma:** np. widok Podpalonej postaci → Wymagający Test Opanowania, porażka = Oszołomienie (+1 za każdy PS poniżej 0); co noc Łatwy (+40) Test Opanowania albo koszmary i Zmęczenie.",
+    "refs": [
+      { "src": "core", "page": 191, "from": "Psychologia w innym świetle" }
+    ]
+  }
+]

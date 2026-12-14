@@ -10,7 +10,7 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, rmSync
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
-import { webcrypto as crypto } from "node:crypto";
+import { webcrypto as crypto, createHash } from "node:crypto";
 import { reflow, sliceSection } from "./text.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -33,6 +33,7 @@ const { sources, _tiers: tiers } = readJson(join(DATA, "sources.json"));
 const categories = readJson(join(DATA, "categories.json"));
 const places = readJson(join(DATA, "places.json"));
 const groups = readJson(join(DATA, "groups.json"));
+const tagDict = readJson(join(DATA, "tags.json"));
 const entries = readdirSync(join(DATA, "entries"))
   .filter((f) => f.endsWith(".json"))
   .sort()
@@ -44,6 +45,23 @@ const placeIds = new Set(places.map((p) => p.id));
 const groupIds = new Set(groups.map((g) => g.id));
 
 // ---------- walidacja ----------
+const tagFacet = {};
+for (const [facet, list] of Object.entries(tagDict.tags)) {
+  if (!tagDict.facets.some((f) => f.id === facet)) fail(`tags.json: nieznana faseta ${facet}`);
+  for (const t of list) {
+    if (tagFacet[t]) fail(`tags.json: tag "${t}" w dwóch fasetach (${tagFacet[t]}, ${facet})`);
+    if (t !== t.toLowerCase()) fail(`tags.json: tag "${t}" musi być małymi literami`);
+    tagFacet[t] = facet;
+  }
+}
+const taxonomy = {
+  facets: tagDict.facets,
+  kinds: tagDict.kinds,
+  tagFacet,
+  situations: tagDict.tags.sytuacja ?? []
+};
+const FACT_KEYS_MAX = 12;
+
 const seen = new Set();
 for (const s of sources) if (!tiers[s.tier]) fail(`źródło ${s.id}: nieznany tier ${s.tier}`);
 for (const p of places) if (p.parent && !placeIds.has(p.parent)) fail(`miejsce ${p.id}: brak rodzica ${p.parent}`);
@@ -59,6 +77,12 @@ for (const e of entries) {
   if (!e.summary?.trim()) fail(`${where}: brak skrótu (summary)`);
   if (!e.refs?.length && e.status !== "dom") fail(`${where}: brak źródła (refs) – oznacz status "dom" dla homebrew`);
   for (const r of e.refs ?? []) if (!srcById.has(r.src)) fail(`${where}: nieznane źródło ${r.src}`);
+  for (const t of e.tags ?? []) if (!tagFacet[t]) fail(`${where}: tag "${t}" spoza słownika data/tags.json`);
+  if (new Set(e.tags ?? []).size !== (e.tags ?? []).length) fail(`${where}: powtórzony tag`);
+  if (e.kind && !tagDict.kinds[e.kind]) fail(`${where}: nieznana forma (kind) ${e.kind}`);
+  if (e.facts && Object.keys(e.facts).length > FACT_KEYS_MAX) fail(`${where}: za dużo pól facts`);
+  const srcTier = srcById.get(e.refs?.[0]?.src)?.tier;
+  if (srcTier === "przygoda" && e.spoiler === undefined) fail(`${where}: wpis z przygody – ustaw "spoiler": true/false`);
 }
 for (const e of entries) for (const id of e.see ?? []) if (!seen.has(id)) warn.push(`${e.id}: odnośnik do nieistniejącego ${id}`);
 
@@ -182,24 +206,35 @@ async function main() {
       cryptoMeta = { salt: b64(crypto.getRandomValues(new Uint8Array(16))), iterations: KDF_ITERATIONS };
     }
     const key = await deriveKey(pass, Buffer.from(cryptoMeta.salt, "base64"));
-    cryptoMeta.check = b64(await seal(key, "kompendium-ok"));
-    writeFileSync(cryptoPath, JSON.stringify(cryptoMeta, null, 1) + "\n");
+    // Skróty jawnego tekstu trzymamy lokalnie (Sources/ jest gitignored): bez zmian treści nie szyfrujemy
+    // ponownie – nowy IV zmieniałby plik i puchłoby repozytorium.
+    const hashPath = join(ROOT, "Sources", "_cache", "enc-hashes.json");
+    const oldHashes = existsSync(hashPath) ? readJson(hashPath) : {};
+    const keyId = createHash("sha256").update(cryptoMeta.salt + pass).digest("hex").slice(0, 16);
+    const sameKey = oldHashes._key === keyId && cryptoMeta.check;
+    if (!sameKey) cryptoMeta.check = b64(await seal(key, "kompendium-ok"));
+    const hashes = { _key: keyId };
 
-    rmSync(join(OUT, "orig"), { recursive: true, force: true });
-    mkdirSync(join(OUT, "orig"), { recursive: true });
     // Pełny tekst książek (wyszukiwarka) – tylko szyfrowany, bo to praktycznie kopia źródła.
     const files = {};
+    let sealed = 0;
     for (const s of sources) {
       if (!FULLTEXT_TIERS.has(s.tier)) continue;
       const ft = fullText(s);
       if (!ft) continue;
       const name = `s-${s.id}.bin`;
-      writeFileSync(join(OUT, "orig", name), await seal(key, ft));
+      const h = createHash("sha256").update(JSON.stringify(ft)).digest("hex");
+      hashes[name] = h;
       files[`s:${s.id}`] = name;
+      if (sameKey && oldHashes[name] === h && existsSync(join(OUT, "orig", name))) continue;
+      writeFileSync(join(OUT, "orig", name), await seal(key, ft));
+      sealed++;
     }
+    for (const f of readdirSync(join(OUT, "orig"))) if (!Object.values(files).includes(f)) rmSync(join(OUT, "orig", f));
     cryptoMeta.files = files;
     writeFileSync(cryptoPath, JSON.stringify(cryptoMeta, null, 1) + "\n");
-    console.log(`Zaszyfrowano ${Object.keys(files).length} plików oryginałów.`);
+    writeFileSync(hashPath, JSON.stringify(hashes, null, 1));
+    console.log(`Pełny tekst: ${Object.keys(files).length} plików, zaszyfrowano ponownie ${sealed}.`);
   } else {
     console.log("Pominięto oryginały (brak hasła w .env.local albo brak Sources/_cache) – zostają poprzednie pliki.");
   }
@@ -213,6 +248,7 @@ async function main() {
     categories, places, groups,
     entries: entries.map(({ _file, ...e }) => e),
     topics: Object.fromEntries(topics),
+    taxonomy,
     crypto: cryptoMeta
   };
   writeFileSync(join(OUT, "index.json"), JSON.stringify(index));

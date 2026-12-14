@@ -17,23 +17,13 @@ export function descendants(placeId: string, places: Place[]): string[] {
   return out;
 }
 
-/** Sytuacje do szybkiego wyboru; każda dopasowuje kategorie i tagi wpisów. */
-export const SITUATIONS: { id: string; label: string; match: string[] }[] = [
-  { id: "walka", label: "Walka", match: ["walka", "przewaga", "atak"] },
-  { id: "poscig", label: "Pościg", match: ["pościg", "ucieczka"] },
-  { id: "woda", label: "Woda / rzeka", match: ["pływanie", "woda", "tonięcie", "rzeka"] },
-  { id: "podroz", label: "Podróż", match: ["podroze", "podróż", "pogoda", "głód"] },
-  { id: "pogoda", label: "Zła pogoda", match: ["pogoda", "zimno", "gorąco", "burza"] },
-  { id: "leczenie", label: "Leczenie", match: ["urazy", "leczenie", "chirurgia", "choroby"] },
-  { id: "zakupy", label: "Zakupy", match: ["zakupy", "pieniądze", "targowanie"] },
-  { id: "magia", label: "Magia", match: ["magia", "zaklęcie", "eter"] },
-  { id: "wiara", label: "Wiara", match: ["religia", "modlitwa", "kult"] },
-  { id: "strach", label: "Strach / groza", match: ["psychologia", "strach", "groza", "panika"] }
-];
+/** Etykieta tagu do wyświetlenia: pierwsza litera wielka. */
+export const tagLabel = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 
 /**
  * Wynik dopasowania wpisu do kontekstu (0 = nieistotny). Miejsce: bezpośrednie trafienie albo
- * przodek/potomek; grupy związane z miejscem też się liczą. Sytuacje: kategoria lub tag.
+ * przodek/potomek; grupy związane z miejscem też się liczą. Sytuacje: tagi fasety „sytuacja”
+ * (data/tags.json) – wpis musi mieć dany tag.
  */
 export function contextScore(e: Entry, data: DataIndex, place: string | null, situations: string[]): number {
   let score = 0;
@@ -44,10 +34,7 @@ export function contextScore(e: Entry, data: DataIndex, place: string | null, si
     const groupHere = data.groups.filter((g) => g.places?.some((p) => near.has(p))).map((g) => g.id);
     if (e.groups?.some((g) => groupHere.includes(g))) score += 1;
   }
-  const words = new Set([e.category, ...(e.tags ?? [])].map(fold));
-  for (const id of situations) {
-    const sit = SITUATIONS.find((s) => s.id === id);
-    if (sit?.match.some((m) => words.has(fold(m)))) score += 2;
-  }
+  const tags = new Set((e.tags ?? []).map(fold));
+  for (const s of situations) if (tags.has(fold(s))) score += 2;
   return score;
 }

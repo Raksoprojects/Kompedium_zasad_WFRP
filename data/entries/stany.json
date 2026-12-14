@@ -1,0 +1,175 @@
+[
+  {
+    "id": "stany-zasady",
+    "title": "Stany – zasady ogólne i kumulacja",
+    "category": "stany",
+    "tags": ["walka", "stany", "przewaga", "determinacja"],
+    "summary": "- **Otrzymanie Stanu zwykle = utrata całej Przewagi.**\n- **Poziomy tego samego Stanu sumują się** (Krwawienie 3 = 3 Rany/Rundę; Zmęczenie 3 = −30).\n- **Różne Stany nie kumulują kar** – liczy się najwyższa (Zmęczenie + Powalenie = −20, nie −30).\n- Każdy Stan można usunąć **Punktem Determinacji**.\n- Lista: Krwawienie, Ogłuszenie, Oszołomienie, Oślepienie, Panika, Pochwycenie, Podpalenie, Powalenie, Utrata Przytomności, Zatrucie, Zaskoczenie, Zmęczenie.",
+    "refs": [
+      { "src": "core", "page": 167, "from": "STANY Stany odzwierciedlają", "to": "Krwawienie Bohater krwawi" }
+    ],
+    "see": ["przeznaczenie-determinacja"]
+  },
+  {
+    "id": "stany-krwawienie",
+    "title": "Krwawienie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-krwawienie",
+    "tags": ["walka", "rany i leczenie", "stany", "rany", "utrata przytomności", "leczenie"],
+    "summary": "- **1 Rana na koniec każdej Rundy** (na poziom), bez modyfikatorów.\n- **−10** do Testów odporności na Ropiejące Rany, Pomniejsze Infekcje i Zatrucie Krwi.\n- Żywotność **0** → zamiast Ran: **Utrata Przytomności** i co Rundę **10% szansy na śmierć za poziom** (3 poziomy: 01–30). **Dublet** w tym rzucie = −1 poziom. Przytomność wraca dopiero po usunięciu całego Krwawienia.\n- **Usuwanie:** udany Test **Leczenia** (−1 poziom + 1 za każdy PS); czar/modlitwa lecząca: −1 poziom za każdą wyleczoną Ranę.\n- Po usunięciu wszystkich poziomów: **+1 Zmęczenie**.",
+    "refs": [
+      { "src": "core", "page": 167, "pageEnd": 168, "from": "Krwawienie Bohater krwawi", "to": "Ogłuszenie Głośny huk" }
+    ],
+    "see": ["urazy-smierc", "choroba-ropiejaca-rana", "choroba-zatrucie-krwi"]
+  },
+  {
+    "id": "stany-ogluszenie",
+    "title": "Ogłuszenie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-ogluszenie",
+    "tags": ["walka", "stany"],
+    "summary": "Postać nie słyszy: **−10** do Testów opartych na słuchu; atakujący **z flanki lub od tyłu +10** do trafienia (premia nie rośnie z poziomami). Mija samo: **−1 poziom na koniec każdej Rundy**.",
+    "refs": [
+      { "src": "core", "page": 168, "from": "Ogłuszenie Głośny huk", "to": "Oszołomienie Postać potężnie" }
+    ]
+  },
+  {
+    "id": "stany-oszolomienie",
+    "title": "Oszołomienie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-oszolomienie",
+    "tags": ["walka", "stany", "przewaga"],
+    "summary": "- **Brak Akcji**; Ruch z **połową Szybkości**.\n- Może się bronić w Testach Przeciwstawnych, ale **nie Językiem (Magicznym)**.\n- **−10** do wszystkich Testów; atakujący wręcz **+1 Przewagi przed rzutem**.\n- **Koniec Rundy:** Wymagający (+0) Test **Odporności** – sukces −1 poziom, +1 za każdy PS.\n- Po usunięciu: **+1 Zmęczenie**, jeśli postać go nie miała.",
+    "refs": [
+      { "src": "core", "page": 168, "from": "Oszołomienie Postać potężnie", "to": "Oślepienie Czy to przez" }
+    ]
+  },
+  {
+    "id": "stany-oslepienie",
+    "title": "Oślepienie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-oslepienie",
+    "tags": ["walka", "stany", "ciemność"],
+    "summary": "**−10** do Testów opartych na wzroku; **wszyscy atakujący +10** do trafienia. Mija samo: **−1 poziom na koniec co drugiej Rundy**.",
+    "refs": [
+      { "src": "core", "page": 168, "from": "Oślepienie Czy to przez", "to": "Panika Przerażenie" }
+    ]
+  },
+  {
+    "id": "stany-panika",
+    "title": "Panika",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-panika",
+    "tags": ["walka", "strach", "stany", "panika", "opanowanie", "psychika"],
+    "summary": "- Ruch i Akcja **tylko na ucieczkę** jak najdalej i ukrycie się poza wzrokiem wroga; potem tylko na lepsze ukrycie.\n- **−10** do Testów niezwiązanych z ucieczką/ukrywaniem.\n- **Związany Walką – nie może** testować wyjścia z Paniki.\n- **Koniec Rundy** (niezwiązany): Test **Opanowania** – −1 poziom, +1 za PS; Trudność wg sytuacji.\n- **Pełna Runda w ukryciu** poza wzrokiem wroga: −1 poziom.\n- Po usunięciu: **+1 Zmęczenie**.",
+    "refs": [
+      { "src": "core", "page": 168, "from": "Panika Przerażenie", "to": "Pochwycenie Postać została" }
+    ],
+    "see": ["ruch-ucieczka", "psychologia-strach"]
+  },
+  {
+    "id": "stany-pochwycenie",
+    "title": "Pochwycenie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-pochwycenie",
+    "tags": ["walka", "stany", "pochwycenie", "zapasy"],
+    "summary": "Liny, sieć, uścisk: **brak Ruchu**; Akcje wymagające ruchu (także Zapasy) **−10**. Akcja: **Przeciwstawny Test Siły** ze źródłem – wygrana −1 poziom, +1 za każdy PS.",
+    "refs": [
+      { "src": "core", "page": 168, "from": "Pochwycenie Postać została", "to": "ZASADA OPCJONALNA: ZADYSZKA" }
+    ],
+    "see": ["walka-zapasy"]
+  },
+  {
+    "id": "stany-zadyszka",
+    "title": "Zadyszka",
+    "category": "stany",
+    "status": "opcjonalne",
+    "tags": ["zasada opcjonalna", "stany", "zmęczenie", "odporność"],
+    "summary": "Wysiłek trwający **więcej Rund niż BWt** → Test **Odporności**; porażka = **+1 Zmęczenie**. Każdy PS wydłuża czas do następnego Testu.",
+    "refs": [
+      { "src": "core", "page": 168, "from": "ZASADA OPCJONALNA: ZADYSZKA", "to": "Podpalenie Postać naprawdę" }
+    ]
+  },
+  {
+    "id": "stany-podpalenie",
+    "title": "Podpalenie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-podpalenie",
+    "tags": ["walka", "stany", "ogień", "obrażenia", "atletyka"],
+    "summary": "- **Koniec Rundy: 1k10 Ran − BWt − PP najsłabiej chronionej lokacji**, min. 1. Każdy kolejny poziom **+1** (poziom 3 = 1k10+2).\n- **Gaszenie:** udany Test **Atletyki** – −1 poziom, +1 za PS; Trudność wg otoczenia.",
+    "refs": [
+      { "src": "core", "page": 168, "pageEnd": 169, "from": "Podpalenie Postać naprawdę", "to": "Powalenie Postać pada" }
+    ]
+  },
+  {
+    "id": "stany-powalenie",
+    "title": "Powalenie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-powalenie",
+    "tags": ["walka", "stany", "powalenie"],
+    "summary": "- **Bez poziomów.** Ruch tylko na **wstanie** albo czołganie o **½ Szybkości** (przy Żywotności 0 – tylko czołganie).\n- Testy ruchowe **−20**; atakujący wręcz **+20** do trafienia.\n- Usuwa się **tylko wstając**.",
+    "refs": [
+      { "src": "core", "page": 169, "from": "Powalenie Postać pada", "to": "Utrata Przytomności Ten Stan" }
+    ]
+  },
+  {
+    "id": "stany-utrata-przytomnosci",
+    "title": "Utrata Przytomności",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-utrata-przytomnosci",
+    "tags": ["walka", "stany", "utrata przytomności", "bezbronny cel"],
+    "summary": "- **Bez poziomów.** Nokaut, sen, magia – postać nic nie robi i nic nie wie.\n- Atak na nieprzytomnego: wynik **jak przy „Nie zawiodę!”** (wybierasz rzut) albo – przy brutalnym MG – **każdy atak wręcz zabija**; dystansowe podobnie z bliska.\n- Odzyskanie zależy od przyczyny (Urazy, s. 172). Determinacja usuwa Stan **tylko do końca Rundy**, jeśli przyczyna trwa.\n- Po ocknięciu: automatycznie **Powalenie i Zmęczenie**.",
+    "refs": [
+      { "src": "core", "page": 169, "from": "Utrata Przytomności Ten Stan", "to": "Zaskoczenie Postać została" }
+    ],
+    "see": ["walka-bezbronni", "urazy-smierc"]
+  },
+  {
+    "id": "stany-zaskoczenie",
+    "title": "Zaskoczenie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-zaskoczenie",
+    "tags": ["walka", "stany", "zaskoczenie"],
+    "summary": "**Bez poziomów.** Brak Akcji i Ruchu; **brak obrony** w Testach Przeciwstawnych; atakujący wręcz **+20**. Mija **na koniec Rundy lub po pierwszym ataku** na postać.",
+    "refs": [
+      { "src": "core", "page": 169, "from": "Zaskoczenie Postać została", "to": "ILE TRZEBA ODPOCZYWAĆ?" }
+    ],
+    "see": ["walka-zaskoczenie"]
+  },
+  {
+    "id": "stany-zatrucie",
+    "title": "Zatrucie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-zatrucie",
+    "tags": ["walka", "rany i leczenie", "stany", "trucizna", "odporność", "leczenie"],
+    "summary": "- **1 Rana na koniec Rundy** (bez modyfikatorów) i **−10** do wszystkich Testów. Trudność Testów zależy od trucizny.\n- Żywotność 0 → **Ran nie można leczyć**, dopóki trwa Zatrucie.\n- Utrata Przytomności przez Zatrucie → po **BWt Rund** Test **Odporności**; porażka = **śmierć**.\n- **Koniec Rundy:** Test Odporności (lub Leczenia) – −1 poziom, +1 za PS.\n- Po usunięciu: **+1 Zmęczenie**.",
+    "refs": [
+      { "src": "core", "page": 169, "from": "Zatrucie Postać została", "to": "Zmęczenie Postać jest" }
+    ]
+  },
+  {
+    "id": "stany-zmeczenie",
+    "title": "Zmęczenie",
+    "category": "stany",
+    "kind": "stan",
+    "topic": "stan-zmeczenie",
+    "tags": ["stany", "zmęczenie", "odpoczynek", "obciążenie"],
+    "summary": "**−10 do wszystkich Testów** (na poziom). Usuwa się wypoczynkiem, zaklęciem, boską interwencją – albo zmianą warunków (np. zdjęcie nadmiernego ciężaru przy przeciążeniu).\n\n**Ile odpoczywać?** Decyzja stołu: od realistycznego długiego odpoczynku, przez **godzinę spokoju = −1 poziom**, po jedną Rundę złapania oddechu.",
+    "refs": [
+      { "src": "core", "page": 169, "from": "Zmęczenie Postać jest" },
+      { "src": "core", "page": 169, "from": "ILE TRZEBA ODPOCZYWAĆ?", "to": "Zatrucie Postać została" }
+    ],
+    "see": ["stany-zadyszka"]
+  }
+]

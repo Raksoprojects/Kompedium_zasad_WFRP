@@ -18,8 +18,30 @@
   { "id": "kult-ulryka", "name": "Kult Ulryka", "type": "kult", "parent": "kulty", "places": ["middenland"], "ref": { "src": "core", "page": 204 } },
   { "id": "kult-vereny", "name": "Kult Vereny", "type": "kult", "parent": "kulty" },
 
+  { "id": "klasy", "name": "Klasy profesji", "type": "kategoria" },
+  { "id": "uczeni", "name": "Uczeni", "type": "klasa", "parent": "klasy" },
+  { "id": "mieszczanie", "name": "Mieszczanie", "type": "klasa", "parent": "klasy" },
+  { "id": "dworzanie", "name": "Dworzanie", "type": "klasa", "parent": "klasy" },
+  { "id": "pospolstwo", "name": "Pospólstwo", "type": "klasa", "parent": "klasy" },
+  { "id": "wedrowcy", "name": "Wędrowcy", "type": "klasa", "parent": "klasy" },
+  { "id": "wodniacy", "name": "Wodniacy", "type": "klasa", "parent": "klasy" },
+  { "id": "lotry", "name": "Łotry", "type": "klasa", "parent": "klasy" },
+  { "id": "wojownicy", "name": "Wojownicy", "type": "klasa", "parent": "klasy" },
+
   { "id": "magowie", "name": "Kolegia Magii", "type": "kategoria" },
+  { "id": "organizacje", "name": "Organizacje", "type": "kategoria" },
+  { "id": "lowcy-czarownic", "name": "Łowcy Czarownic", "type": "organizacja", "parent": "organizacje" },
+
   { "id": "chaos", "name": "Chaos", "type": "kategoria" },
+  { "id": "khorne", "name": "Khorne", "type": "bóg Chaosu", "parent": "chaos" },
+  { "id": "nurgle", "name": "Nurgle", "type": "bóg Chaosu", "parent": "chaos" },
+  { "id": "slaanesh", "name": "Slaanesh", "type": "bóg Chaosu", "parent": "chaos" },
+  { "id": "tzeentch", "name": "Tzeentch", "type": "bóg Chaosu", "parent": "chaos" },
+  { "id": "kultysci-chaosu", "name": "Kultyści Chaosu", "type": "wrogowie", "parent": "chaos" },
+  { "id": "mutanci", "name": "Mutanci", "type": "wrogowie", "parent": "chaos" },
+  { "id": "zwierzoludzie", "name": "Zwierzoludzie", "type": "wrogowie", "parent": "chaos" },
+  { "id": "skaveni", "name": "Skaveni", "type": "wrogowie", "parent": "chaos" },
+  { "id": "demony", "name": "Demony", "type": "wrogowie", "parent": "chaos" },
   { "id": "zielonoskorzy", "name": "Zielonoskórzy", "type": "kategoria" },
   { "id": "nieumarli", "name": "Nieumarli", "type": "kategoria" }
 ]

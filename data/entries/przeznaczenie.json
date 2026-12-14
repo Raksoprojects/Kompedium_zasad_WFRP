@@ -1,0 +1,57 @@
+[
+  {
+    "id": "przeznaczenie-ogolne",
+    "title": "Przeznaczenie, Szczęście, Bohater, Determinacja – zasady ogólne",
+    "category": "przeznaczenie",
+    "tags": ["przeznaczenie", "szczęście", "bohater", "determinacja", "bn"],
+    "summary": "- Dwie trwałe pule z pulami odnawialnymi: **Przeznaczenie → limit Szczęścia**, **Bohater → limit Determinacji**.\n- Wydanie punktu Przeznaczenia/Bohatera **trwale** obniża też limit Szczęścia/Determinacji. Odzyskuje się je bardzo rzadko.\n- Startowe wartości – tworzenie postaci (s. 34).\n- MG może dać te pule wyjątkowym BN (nemezis, przywódca kultu).",
+    "refs": [
+      { "src": "core", "page": 170, "from": "PRZEZNACZENIE I BOHATER", "to": "Przeznaczenie i Szczęście" }
+    ]
+  },
+  {
+    "id": "przeznaczenie-szczescie",
+    "title": "Punkty Szczęścia",
+    "category": "przeznaczenie",
+    "tags": ["szczęście", "przerzut", "inicjatywa"],
+    "summary": "Wydaj 1 Punkt Szczęścia, by:\n- **przerzucić nieudany Test**,\n- **dodać +1 PS** po rzucie,\n- na początku Rundy **wybrać moment swojej Tury** niezależnie od Inicjatywy.\n\n**Odnowienie:** do pełna (= Przeznaczenie) **na każdej sesji**; wydarzenia mogą dodać lub zabrać. Długie sesje: odnawiaj **mniej więcej co 4 godziny** w ważnym momencie.",
+    "refs": [
+      { "src": "core", "page": 170, "from": "Używanie Punktów Szczęścia", "to": "Używanie Punktów Przeznaczenia" },
+      { "src": "core", "page": 171, "from": "Odzyskiwanie Punktów Przeznaczenia i Szczęścia", "to": "Bohater i Determinacja" }
+    ]
+  },
+  {
+    "id": "przeznaczenie-punkty",
+    "title": "Punkty Przeznaczenia",
+    "category": "przeznaczenie",
+    "tags": ["przeznaczenie", "śmierć"],
+    "summary": "Trwały punkt wydany, by uniknąć śmierci – wybierz:\n- **„To jeszcze nie dziś”** – zamiast umrzeć postać zostaje ogłuszona, porwana przez nurt, zostawiona na śmierć… **przeżywa na pewno**, ale **wypada z bieżącej sceny** (wraca następnego dnia, poturbowana, może pojmana).\n- **„Jakim cudem?”** – **nie otrzymuje Obrażeń** z tego ciosu i działa dalej bez kar, ale bez gwarancji na kolejne Rundy.\n\nJak postać przeżyje, decyduje **MG**. MG przyznaje Punkt Przeznaczenia za wybitny heroizm, zwykle po ważnej przygodzie.",
+    "refs": [
+      { "src": "core", "page": 170, "pageEnd": 171, "from": "Używanie Punktów Przeznaczenia", "to": "Odzyskiwanie Punktów Przeznaczenia" },
+      { "src": "core", "page": 171, "from": "MG może przyznać Punkt Przeznaczenia", "to": "DŁUGIE SESJE" }
+    ],
+    "see": ["urazy-smierc"]
+  },
+  {
+    "id": "przeznaczenie-determinacja",
+    "title": "Punkty Determinacji",
+    "category": "przeznaczenie",
+    "tags": ["walka", "determinacja", "psychika", "stany", "rany krytyczne"],
+    "summary": "Wydaj 1 Punkt Determinacji, by:\n- do końca następnej Rundy być **odpornym na Psychologię**,\n- do początku następnej Rundy **ignorować modyfikatory Ran Krytycznych**,\n- **usunąć jeden Stan** (Powalenie: wstajesz i **+1 Żywotności**).",
+    "refs": [
+      { "src": "core", "page": 171, "from": "Bohater i Determinacja", "to": "Używanie Punktów Bohatera" }
+    ],
+    "see": ["stany-zasady"]
+  },
+  {
+    "id": "przeznaczenie-bohater",
+    "title": "Punkty Bohatera",
+    "category": "przeznaczenie",
+    "tags": ["bohater", "mutacje", "zepsucie", "test przeciwstawny", "rany krytyczne"],
+    "summary": "Trwały punkt wydany na:\n- **„Odrzucam cię!”** – oprzyj się wylosowanej **mutacji**; mutacja nie zachodzi, ale **Punkty Zepsucia zostają**.\n- **„Nie zawiodę!”** – **wybierz wynik rzutu** zamiast rzucać (także po nieudanym Teście). W Teście Przeciwstawnym wygrywasz **co najmniej o 1 PS**. Przy Ranie Krytycznej wybierasz lokację i rzucasz tylko na efekt. Wybór dubletu (np. 11) daje Fuksa.",
+    "refs": [
+      { "src": "core", "page": 171, "from": "Używanie Punktów Bohatera" }
+    ],
+    "see": ["zepsucie-poddanie"]
+  }
+]

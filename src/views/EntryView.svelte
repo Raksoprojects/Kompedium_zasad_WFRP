@@ -20,13 +20,23 @@
   let originals = $state<OriginalPart[] | null>(null);
   let origError = $state("");
   let loading = $state(false);
+  let revealed = $state(false);
 
   $effect(() => {
     void id;
     showOrig = false;
     originals = null;
     origError = "";
+    revealed = false;
   });
+
+  const hidden = $derived(Boolean(entry?.spoiler) && !revealed);
+  /** Tagi pogrupowane wg faset słownika (sytuacja, typ, temat). */
+  const tagGroups = $derived(
+    data.taxonomy.facets
+      .map((f) => ({ f, tags: (entry?.tags ?? []).filter((t) => data.taxonomy.tagFacet[t] === f.id) }))
+      .filter((g) => g.tags.length)
+  );
 
   async function toggleOriginal() {
     showOrig = !showOrig;
@@ -69,6 +79,8 @@
   </div>
   <div class="row">
     <TierBadge tier={entryTier(entry, data)} />
+    {#if entry.kind && entry.kind !== "zasada"}<span class="chip kind">{data.taxonomy.kinds[entry.kind]}</span>{/if}
+    {#if entry.spoiler}<span class="chip warn">spoiler</span>{/if}
     {#if entry.status === "opcjonalne"}<span class="chip">zasada opcjonalna</span>{/if}
     {#if entry.status === "dom"}<span class="chip">[dom] zasada domowa</span>{/if}
     {#if entry.status === "do-sprawdzenia"}<span class="chip">do sprawdzenia</span>{/if}
@@ -97,12 +109,27 @@
     </div>
   {/if}
 
+  {#if hidden}
+    <div class="banner warn gap">
+      🔒 <b>Spoiler.</b> Ten wpis zdradza fabułę przygody.
+      <button class="btn small" onclick={() => (revealed = true)}>Pokaż treść</button>
+    </div>
+  {:else}
+  {#if entry.facts}
+    <table class="facts gap">
+      <tbody>
+        {#each Object.entries(entry.facts) as [k, v] (k)}<tr><th>{k}</th><td>{v}</td></tr>{/each}
+      </tbody>
+    </table>
+  {/if}
+
   <article class="card summary gap">
     <Markdown text={entry.summary} />
   </article>
+  {/if}
 
   <section class="gap">
-    <button class="btn" aria-expanded={showOrig} onclick={toggleOriginal}>
+    <button class="btn" aria-expanded={showOrig} disabled={hidden} onclick={toggleOriginal}>
       📜 {showOrig ? "Ukryj" : "Pokaż"} oryginalny tekst <span class="muted small">(O)</span>
     </button>
     {#if showOrig}
@@ -165,8 +192,13 @@
     </section>
   {/if}
 
+  {#each tagGroups as g (g.f.id)}
+    <div class="gap row tagrow">
+      <span class="muted small facet">{g.f.icon} {g.f.label}:</span>
+      {#each g.tags as t (t)}<a class="chip" href="#/tag/{encodeURIComponent(t)}">{t}</a>{/each}
+    </div>
+  {/each}
   <section class="gap row">
-    {#each entry.tags ?? [] as t (t)}<a class="chip" href="#/tag/{encodeURIComponent(t)}">#{t}</a>{/each}
     {#each entry.places ?? [] as p (p)}<a class="chip" href="#/miejsca/{p}">🗺️ {data.places.find((x) => x.id === p)?.name}</a>{/each}
     {#each entry.groups ?? [] as g (g)}<a class="chip" href="#/grupy/{g}">🛡️ {data.groups.find((x) => x.id === g)?.name}</a>{/each}
   </section>
@@ -209,4 +241,11 @@
   .variant { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.7rem; }
   .variant.current { border-color: var(--accent); }
   .note { resize: vertical; }
+  .kind { color: var(--accent); border-color: var(--accent); }
+  .warn.chip { color: var(--warn); border-color: var(--warn); }
+  .facts { border-collapse: collapse; font-size: 0.95rem; }
+  .facts th { text-align: left; padding: 0.2rem 0.9rem 0.2rem 0; color: var(--muted); font-weight: 600; vertical-align: top; }
+  .facts td { padding: 0.2rem 0; }
+  .tagrow { gap: 0.35rem; margin-top: 0.5rem; }
+  .facet { min-width: 6.5rem; }
 </style>

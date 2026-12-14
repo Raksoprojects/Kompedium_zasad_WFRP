@@ -104,7 +104,8 @@ describe("kontekst", () => {
     expect(contextScore(e("b", "core", { places: ["reikland"] }), data, "altdorf", [])).toBe(2);
     expect(contextScore(e("c", "core", { places: ["ostland"] }), data, "altdorf", [])).toBe(0);
     expect(contextScore(e("d", "core", { groups: ["kult-sigmara"] }), data, "altdorf", [])).toBe(1);
-    expect(contextScore(e("w", "core", { category: "ruch", tags: ["pływanie"] }), data, null, ["woda"])).toBe(2);
+    expect(contextScore(e("w", "core", { category: "ruch", tags: ["woda", "pływanie"] }), data, null, ["woda"])).toBe(2);
+    expect(contextScore(e("x", "core", { category: "ruch", tags: ["pływanie"] }), data, null, ["woda"])).toBe(0);
   });
 });
 
