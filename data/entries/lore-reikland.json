@@ -1,0 +1,566 @@
+[
+  {
+    "id": "reikland-opis",
+    "title": "Reikland – serce Imperium",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["historia"],
+    "places": ["reikland", "altdorf", "rzeka-reik"],
+    "groups": ["kult-sigmara"],
+    "summary": "Najbogatsza i najpotężniejsza prowincja Imperium, miejsce narodzin kultu Sigmara; słynie z inżynierów, czarodziejów i kupców. Z Altdorfu **Imperator Karl-Franz I** (zarazem Wielki Książę Reiklandu) rządzi całym Imperium.\n\nLeży w cieniu **Gór Szarych**, od wybrzeża daleko, ale ma **Reik** – największą rzekę Starego Świata (granica północna i wschodnia). Nad Reikiem bagna (**Bagno Grootscher**); w głębi **Wzgórza Skaag** i nawiedzone **Hägerkryby**; u stóp Gór Szarych żyzny **Vorbergland**. Resztę pokrywa puszcza **Reikwald**.",
+    "refs": [
+      { "src": "core", "page": 266, "from": "Reikland, najbogatsza i najpotężniejsza" },
+      { "src": "core", "page": 267, "from": "OPISANIE KRAINY", "to": "Góry, wzgórza i Vorbergland" }
+    ]
+  },
+  {
+    "id": "miejsce-gory-szare",
+    "title": "Góry Szare (od strony Reiklandu)",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["podróż", "podziemia", "dzicz"],
+    "places": ["gory-szare", "reikland", "karak-azgaraz", "karak-ziflin", "przelecz-uderzajacego-topora", "przelecz-szarej-pani", "koslawy-korytarz", "bretonnia", "parravon"],
+    "groups": ["krasnoludy", "zielonoskorzy", "skaveni"],
+    "summary": "Pozostałości krasnoludzkiej epoki: zasypane tunele i mosty. Bronią się nieliczne klany – **Karak Azgaraz** (niedawno odzyskany) i **Karak Ziflin** (największy). Pod ziemią orki, gobliny, górskie trolle, **skaveni**. Południowi władykowie Reiklandu drążą tu kopalnie żelaza i kruszców.\n\nGranica z Bretonią – bezpieczne przejścia tylko dwa: **Przełęcz Uderzającego Topora** (zamki **Helmgart** i **Monfort**) i **Przełęcz Szarej Pani** (Ubersreik–**Parravon**); oba z patrolami i wysokim mytem. Przemytnicy chodzą **Koślawym Korytarzem** i **Drogą Duraka**.",
+    "refs": [
+      { "src": "core", "page": 267, "from": "Góry Szare Budzące grozę", "to": "Hägerkryby W samym" }
+    ]
+  },
+  {
+    "id": "miejsce-hagerkryby",
+    "title": "Hägerkryby",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dzicz"],
+    "places": ["hagerkryby", "reikland"],
+    "summary": "Mgliste góry w środku Reiklandu, od Altdorfu po Ubersreik; las tak gęsty, że **żadna droga nie przecina ich ze wschodu na zachód**. Pogórze – pasterze owiec. Według uczonych – **ziemie Unberogenów** i miejsce pochówku ich wodzów (kopce, menhiry); w mgłach podobno słychać zmarłych. Władcy drążą tu kopalnie rzadkich metali – górnicy często znikają.",
+    "refs": [
+      { "src": "core", "page": 267, "from": "Hägerkryby W samym", "to": "Wzgórza Skaag Kamieniste" }
+    ]
+  },
+  {
+    "id": "miejsce-wzgorza-skaag",
+    "title": "Wzgórza Skaag",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dzicz", "przestępstwo"],
+    "places": ["wzgorza-skaag", "reikland"],
+    "summary": "Kamieniste wzgórza na zachód od Bögen, wzdłuż południowego brzegu Reiku, aż po lasy hrabstwa **Gorland**; skaliste wyżyny wokół **Grani Prie**. Jedna droga na południe: **Trosreut** (zamek **Grauenberg**) – **Holthausen**. Wyczerpane kopalnie srebra i żelaza, opuszczone osady – kryjówki banitów i gorszych.",
+    "refs": [
+      { "src": "core", "page": 267, "from": "Wzgórza Skaag Kamieniste", "to": "Vorbergland Pomiędzy" }
+    ]
+  },
+  {
+    "id": "miejsce-vorbergland",
+    "title": "Vorbergland i Suden Vorbergland",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dzicz", "handel"],
+    "places": ["vorbergland", "reikland"],
+    "groups": ["zielonoskorzy"],
+    "summary": "Wzgórza, żyzne doliny i pastwiska między Górami Szarymi a Reikwaldem – **spichlerz Reiklandu**. **Suden Vorbergland** (Böhrn, Ubersreik, Stimmigen, Dunkelberg) – najżyźniejszy, ludny, pełen winnic – „**Ogród Ranalda**”. Dalej na zachód – rzadko zaludniony, nękany przez orki i gobliny; tereny łowieckie dla myśliwych i badaczy z **Imperialnego Zwierzyńca** (tylko z obstawą).",
+    "refs": [
+      { "src": "core", "page": 267, "pageEnd": 268, "from": "Vorbergland Pomiędzy", "to": "Drachenberg Wysoko" }
+    ]
+  },
+  {
+    "id": "miejsce-drachenberg",
+    "title": "Drachenberg (Smoczy Szczyt)",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dzicz", "potwory", "wspinaczka"],
+    "places": ["drachenberg", "vorbergland"],
+    "summary": "Postrzępiony szczyt nad środkowym Vorberglandem; mieszkańcy **Wheburga** robią znak komety, gdy dzieje się źle. Tereny łowne **smoków**, bazyliszków, wywern i mantikor. Niegdyś leże czerwonego smoka **Caledaira** („Ognisty Kosiarz”) – niewidziany od ponad wieku: martwy czy śpi? Strome, sypkie zbocza, kuszące skarby.",
+    "refs": [
+      { "src": "core", "page": 268, "from": "Drachenberg Wysoko", "to": "Ponure ciemne lasy" }
+    ]
+  },
+  {
+    "id": "miejsce-reikwald",
+    "title": "Reikwald",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dzicz", "przestępstwo", "magiczne"],
+    "places": ["reikwald", "reikland"],
+    "groups": ["zwierzoludzie"],
+    "summary": "Puszcza pokrywająca prawie cały Reikland (poza Vorberglandem, okolicami Skaag i polanami miast). Podróżni wolą rzekę: w lesie **rabusie** i w głębi **bandy zwierzoludzi**; strażników dróg za mało, armia urządza wypady na ruiny. Mgły przy rzece. **Ogamy** – kręgi kamieni Unberogenów i zapomnianych plemion; odizolowane sioła trzymają przedsigmaryckie obrzędy; magistrowie chętnie finansują wyprawy do kamieni.",
+    "refs": [
+      { "src": "core", "page": 268, "pageEnd": 269, "from": "Ponure ciemne lasy", "to": "Las Krwawych Sosen" }
+    ]
+  },
+  {
+    "id": "miejsce-las-krwawych-sosen",
+    "title": "Las Krwawych Sosen",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dzicz", "handel"],
+    "places": ["las-krwawych-sosen", "bursztynowe-wzgorza", "reikwald", "altdorf"],
+    "groups": ["zielonoskorzy"],
+    "summary": "Sosny o bordowym drewnie na południowych zboczach magicznych **Bursztynowych Wzgórz** (na południe od Altdorfu) – cenione przez stolarzy (rynki Marienburga i Nuln). Opanowane przez **leśne gobliny z plemienia Pajęczego Pazura** na wielkich pająkach; drwale znikają, cena drewna rośnie, kupcy wynajmują najemników.",
+    "refs": [
+      { "src": "core", "page": 269, "from": "Las Krwawych Sosen", "to": "Grissenwald Najbardziej" }
+    ]
+  },
+  {
+    "id": "miejsce-grissenwald",
+    "title": "Grissenwald",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dzicz", "chaos"],
+    "places": ["grissenwald", "reikwald", "nuln", "stirland"],
+    "groups": ["zwierzoludzie", "mutanci"],
+    "summary": "Południowo-zachodni skraj Reikwaldu przy granicy ze Stirlandem, ku Nuln. Gęsty, powykręcany las pełen **zwierzoludzi, czarownic i plemion dzikich mutantów**; drwale chodzą grupami, drzewa oklejone ogłoszeniami o zaginionych.",
+    "refs": [
+      { "src": "core", "page": 269, "from": "Grissenwald Najbardziej", "to": "Rzeki, kanały i jeziora" }
+    ]
+  },
+  {
+    "id": "miejsce-reik",
+    "title": "Reik i Mierzeje Altdorfskie",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["podróż wodna", "woda", "handel"],
+    "places": ["rzeka-reik", "mierzeje-altdorfskie", "altdorf", "reikland"],
+    "summary": "Rzeki z Gór Szarych spływają do Reiku – klucz do bogactwa; kanały arystokratów i kupców przyspieszają handel, ale ich straż bywa nie lepsza od bandytów. **Po Reiku pływa więcej statków niż po wszystkich innych rzekach Starego Świata**; niesie połowę słodkiej wody kontynentu, u granic szeroki jak jezioro – bez tradycyjnych mostów. Pod Altdorfem łączy się z **Talabekiem** w **Mierzeje Altdorfskie** – jedyne przejście w promieniu setek km. Dalej na zachód głęboki dla statków morskich; okręty **Floty Imperatorskiej** z **Reiksportu**. Wysepki z fortami – siedliska piratów i przemytników.\n\n**Mierzeje Altdorfskie:** setki strug, trzcin i błota, okropny smród, rzeczne trolle; sześć głównych cieków z mostami (część krasnoludzka z czasów Sigmara); patrole na wodzie i lądzie.",
+    "refs": [
+      { "src": "core", "page": 269, "from": "Rzeki, kanały i jeziora", "to": "Bögen Mieszkańcy" },
+      { "src": "core", "page": 271, "from": "Mierzeje Altdorfskie", "to": "Moczary Reiker" }
+    ]
+  },
+  {
+    "id": "miejsce-bogen",
+    "title": "Bögen (rzeka)",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["podróż wodna", "przestępstwo"],
+    "places": ["rzeka-bogen", "bogenhafen"],
+    "summary": "Spokojna, głęboka rzeka (patron **Bögenauer**) z Gór Szarych przez Vorbergland – wody się ogrzewają, wieczorami gęste **mgły** ułatwiają złodziejom i przemytnikom.",
+    "refs": [
+      { "src": "core", "page": 269, "from": "Bögen Mieszkańcy", "to": "Kanał Grünberg Kanał" }
+    ]
+  },
+  {
+    "id": "miejsce-kanaly",
+    "title": "Kanały Reiklandu: Grünberg, Vorberglandzkie, Weissebruck",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["podróż wodna", "handel", "inżynieria"],
+    "places": ["kanal-grunberg", "kanaly-vorberglandzkie", "kanal-weissebruck", "grunburg", "karak-azgaraz", "moczary-reiker"],
+    "groups": ["krasnoludy"],
+    "summary": "- **Kanał Grünberg** (2506 KI, posag od Imperatora Luitpolda) – prosto do Altdorfu z ominięciem **Moczarów Reiker**; myto wg długości barki w Grünburgu; strażnicy dróg w **Prieze** pobierają „podatek od bezpieczeństwa” – kto nie płaci, wkrótce spotyka „bandytów”.\n- **Kanały Vorberglandzkie** – pięć kanałów łączy pięć dopływów Reiku: z Nuln do Carroburga bez myt Altdorfu. Krasnoludy z **Karak Azgaraz** żądają ich zamknięcia (złamane umowy, tandeta) – oburzenie absolwentów **Imperialnej Akademii Inżynieryjnej**.\n- **Kanał Weissebruck** – Bögen–Reik z ominięciem Carroburga, ruch cały rok, płatny. Krasnoludy wykopały przy nim artefakty sprzed Unberogenów; podobno w pełnię **Morrslieba** z północnego ujścia wypływa się na „inne wody”.",
+    "refs": [
+      { "src": "core", "page": 269, "from": "Kanał Grünberg Kanał", "to": "WSPANIAŁY REIKLAND" },
+      { "src": "core", "page": 270, "from": "Kanały Vorberglandzkie", "to": "Przeklęte i cuchnące mokradła" }
+    ]
+  },
+  {
+    "id": "miejsce-teufel",
+    "title": "Teufel (rzeka)",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["podróż wodna", "przestępstwo"],
+    "places": ["rzeka-teufel", "ubersreik", "auerswald", "grunburg"],
+    "summary": "Z gór do Ubersreiku, potem na północ do Reiku przez Auerswald i Grünburg. **Czerwona woda** (żelazo w mule – albo krew krasnoludów i goblinów); częste powodzie, gospody na wzniesieniach. Bandyci w Reikwaldzie, podejrzliwi strażnicy dróg.",
+    "refs": [
+      { "src": "core", "page": 270, "from": "Teufel Teufel toczy", "to": "Kanały Vorberglandzkie" }
+    ]
+  },
+  {
+    "id": "miejsce-bagna",
+    "title": "Mokradła: Bagna Grootscher, Moczary Reiker, Trzęsawiska Uhland",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dzicz", "woda", "potwory"],
+    "places": ["bagna-grootscher", "moczary-reiker", "trzesawiska-uhland", "jalowa-kraina", "reikland"],
+    "summary": "- **Bagna Grootscher** – po obu brzegach Reiku na granicy z Jałową Krainą, 80 km w głąb; tu Imperium przegrało z Marienburgiem (2429 KI). **Rzeczne trolle** (w chude lata porywają ludzi z łodzi); patrol tu – jedna z najgorszych kar w armii; zza mgły dziwne rogi.\n- **Moczary Reiker** – zbieg Reiku i Teufelu; mielizny, za mało oznaczeń; piloci „**pyszałki**” w Prieze, Babenborn, Buxhead; najgorszy odcinek – „**Mrzonka Leopolda**”. Rozsądni płacą za Kanał Grünberg.\n- **Trzęsawiska Uhland** – torfowiska na południe od Marchii Zachodniej, granica z Jałową Krainą na rzece **Westerfluss**; torf na opał; prastare głazy wyznawców Rhyi; złowrogie **Krukogłazy** – omijać w Geheimistag i Hexenstag.",
+    "refs": [
+      { "src": "core", "page": 270, "pageEnd": 271, "from": "Przeklęte i cuchnące mokradła", "to": "Mierzeje Altdorfskie" },
+      { "src": "core", "page": 271, "from": "Moczary Reiker", "to": "GRZYBNE ZATRZĘSIENIE" },
+      { "src": "core", "page": 271, "from": "Trzęsawiska Uhland" }
+    ]
+  },
+  {
+    "id": "zaczepka-grzybne-zatrzesienie",
+    "title": "Grzybne zatrzęsienie (Bagna Grootscher)",
+    "category": "lore",
+    "kind": "przygoda",
+    "tags": ["dzicz", "handel", "potwory"],
+    "places": ["bagna-grootscher"],
+    "groups": ["zielonoskorzy"],
+    "summary": "Na Bagnach Grootscher znaleziono kolonie najcenniejszych grzybów (Demonie zęby, Krucypurchawki, Wielogrzybnie). Ponury kupiec **Klaes Adaans** z **Oberseert** wynajmuje zbieraczy – nie wspomina o trollach i goblinach, które ich łapią.",
+    "refs": [
+      { "src": "core", "page": 271, "from": "GRZYBNE ZATRZĘSIENIE", "to": "Trzęsawiska Uhland" }
+    ]
+  },
+  {
+    "id": "reikland-historia",
+    "title": "Historia Reiklandu (kalendarium)",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["historia"],
+    "places": ["reikland", "altdorf"],
+    "groups": ["kult-sigmara", "magowie"],
+    "summary": "| Rok KI | Wydarzenie |\n|---|---|\n| ok. −500 | Unberogenowie umacniają **Reichsdorf** → Reikdorf |\n| −30 | kometa o dwóch ogonach – narodziny **Sigmara**, syna Björna |\n| −15 | Sigmar uwalnia króla **Kurgana Żelaznobrodego** – dostaje **Ghal-Maraz** |\n| −1 | **Przełęcz Czarnego Ognia** – koniec Wojen Goblińskich |\n| 0 | koronacja Sigmara – powstaje Imperium; Alaryk Szalony kuje 12 Runicznych Kłów |\n| 1 | pokonanie **Morkara**, Wszechwybrańca Chaosu |\n| 11 | Drachenfels pobity na Moczarach Draken |\n| 15 | Sigmar powala **Nagasha** nad Reikiem |\n| 50 | Sigmar znika; Imperatorem Siegrich – początek Elektorów |\n| 73 | Johann Helstrum – pierwszy Wielki Teogonista |\n| 990 | Wielki Teogonista zyskuje głos elektorski |\n| 1000 | Reikdorf przemianowany na **Altdorf** |\n| 1106–1124 | Powstanie w Drakwaldzie, **Czarna Zaraza**, **Szczurze Wojny**; Mandred Szczurobójca |\n| 1152–1359 | **Wiek Wojen** – bezkrólewie |\n| 1359–1979 | Dwóch, potem **Trzech Imperatorów** (Elektorski, Ottiliański, Wilczy) |\n| 1681 | Noc Niespokojnych Zmarłych |\n| 1707–1712 | **Gorbad Żelazny Pazur**, pierwsze oblężenie Altdorfu |\n| 1940 | Zatruta Uczta Drachenfelsa |\n| 1979–2303 | **Ciemne Wieki**; 2010–2146 **Wampirze Wojny** (oblężenia Altdorfu 2051, 2135) |\n| 2203 | szczelina Chaosu w Zamku Drachenfels |\n| 2302–2304 | **Wielka Wojna przeciw Chaosowi** – Magnus von Bildhofen pod Bramami Kisleva |\n| 2304–2369 | **Magnus Pobożny** – reformy, **Kolegia Magii** |\n| 2308–2310, 2402–2405 | wojny z **Parravonem** |\n| 2415 | Noc Tysiąca Magicznych Pojedynków – Kolegia zamknięte |\n| 2420–2424 | **Grom Brzuchacz** |\n| 2429 | secesja **Jałowej Krainy**, klęska na Bagnach Grootscher; dynastia Holswig-Schliestein |\n| 2430–2431 | ponowne otwarcie Kolegiów; Wielki Pożar Altdorfu |\n| 2453 | Arkhan Czarny kradnie Liber Mortis |\n| 2480 | śmierć Drachenfelsa z ręki Oswalda von Konigswalda |\n| 2502 | koronacja **Karla-Franza I** |\n| 2508 | smok **Malathrax** zabity przez Markusa Wulfharta |",
+    "refs": [
+      { "src": "core", "page": 272, "pageEnd": 276, "from": "około –500 wg Kalendarza", "to": "POLITYKA Reikland jawi" }
+    ]
+  },
+  {
+    "id": "reikland-polityka",
+    "title": "Polityka Reiklandu – Wielki Książę, Rada, Zgromadzenie, Domeny",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["polityka", "dwór i intryga", "status"],
+    "places": ["reikland", "altdorf"],
+    "summary": "**Wielki Książę Reiklandu** (elektor) rządzi przez wasali – „**Domeny Reiklandzkie**” hrabiów, diuków, margrabiów, opatów. Korona ma prawo do: armii, nadzwyczajnych podatków, bicia monety i **Najwyższego Sądu Włodarzy**.\n- **Rada Reiklandu** – 10 dostojników, co tydzień w Komnacie Wilhelmińskiej w **Volkshalle**.\n- **Zgromadzenie Reiklandu** (Komnata Holzkruga) zatwierdza dekrety – zwykle formalność.\n- **Domeny:** wasale dzielą ziemię, ale nowe tytuły zatwierdza Książę i Rada; każda wystawia **co najmniej jeden regiment Armii Prowincji**. Przykład: **Baronia Böhrn** (stolica Siedlung, baronowa Agetta, 6 wasali).",
+    "refs": [
+      { "src": "core", "page": 276, "from": "POLITYKA Reikland jawi", "to": "Wysocy dostojnicy Reiklandu" },
+      { "src": "core", "page": 277, "from": "Zgromadzenie Reiklandu" },
+      { "src": "core", "page": 278, "from": "PRZYKŁADOWE DOMENY REIKLANDZKIE", "to": "X" }
+    ],
+    "see": ["reikland-dostojnicy"]
+  },
+  {
+    "id": "reikland-dostojnicy",
+    "title": "Wysocy dostojnicy Reiklandu",
+    "category": "lore",
+    "kind": "bn",
+    "tags": ["polityka", "dwór i intryga", "bn"],
+    "places": ["reikland", "altdorf"],
+    "groups": ["kult-sigmara", "kult-vereny"],
+    "summary": "| Urząd | Obecnie | Uwagi |\n|---|---|---|\n| Dostojny Opiekun Tronu | graf **Archibold von Lilahalle** | przewodzi Radzie; uratował Luitpolda, na parowym wózku |\n| Dostojny Namiestnik | arcyksiążę **Adelbert von Bögenberg** | sądzi władców majątków; zarządza prowincją na co dzień |\n| Dostojny Skarbnik | grafina **Elena von Midwald** | finanse i podatki; lubi wino i przystojnych mężczyzn |\n| Dostojny Ambasador | graf **Liepmund Holzkrug** | polityka zagraniczna i **Czarna Izba** (wywiad); mściwy rywal Holswig-Schliestein |\n| Dostojny Sędzia | **Agatha von Böhrn**, Lektorka Vereny | też Najwyższa Sędzia Imperium; wie, od kogo brać łapówki |\n| Dostojny Kanclerz | **Halma Habermann**, Najwyższa Kapłanka Sigmara | Srebrna Pieczęć; wroga Kolegiom; plotki z czasów Zakonu Srebrnego Młota |\n| Dostojny Szambelan | księżna **Elza von Skaag** | pałac i Volkshalle; nocne wypady na miasto |\n| Dostojny Wielki Marszałek | książę **Kurt Helborg** | armie; mistrz miecza, nauczyciel Karla-Franza |\n| Dostojnik Wielkiej Heroldii | grafina **Matrella von Achern** | genealogia – w praktyce intrygi; okrutna pod maską |\n| Dostojny Admirał | **Adalmann von Hopfberg** | od 15 lat w Wielkim Hospicjum; flotą rządzi Admiralicja |",
+    "refs": [
+      { "src": "core", "page": 276, "pageEnd": 277, "from": "Wysocy dostojnicy Reiklandu", "to": "Zgromadzenie Reiklandu" }
+    ]
+  },
+  {
+    "id": "miejsce-altdorf",
+    "title": "Altdorf – stolica Imperium",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "kulty", "kolegia magii", "inżynieria"],
+    "places": ["altdorf", "reikland", "mierzeje-altdorfskie"],
+    "groups": ["kult-sigmara", "magowie", "wysokie-elfy", "krasnoludy", "niziolki", "ogry"],
+    "summary": "Dwór **Karla-Franza I**; u zbiegu Reiku i Talabeku – największe i najbogatsze miasto Imperium. Parowe mosty zwodzone, wysepki, kamienice, tłum. Kosmopolityczne: **elfia dzielnica przy Reiksporcie** (kupcy z Marienburga), krasnoludy (murarze), niziołki (jadło i piwo, karczmy strzeżone przez **ogry**); zoo z Plugastwem ze Stirlandu. Latem **Wielki Fetor** znad Mierzei; skory do zamieszek motłoch.\n\n**Uniwersytet**, świątynia Vereny, **Akademia Inżynierii** (Leonardo da Miragliano, odbudowywana ~12 razy), **Kolegia Magii** (Teclis; budynki podobno ukryte). Więcej świątyń Sigmara niż w reszcie Imperium – „ciśnij w heretyka kamieniem, a trafisz w świątynię Sigmara”.",
+    "refs": [
+      { "src": "core", "page": 278, "pageEnd": 279, "from": "OSADY Reikland szczyci", "to": "„SPECJALNA” PRZESYŁKA" }
+    ],
+    "see": ["reikland-polityka"]
+  },
+  {
+    "id": "zaczepka-specjalna-przesylka",
+    "title": "„Specjalna” przesyłka (Altdorf)",
+    "category": "lore",
+    "kind": "przygoda",
+    "tags": ["miasto", "kolegia magii"],
+    "places": ["altdorf"],
+    "groups": ["magowie"],
+    "summary": "Kupiec płaci dużo za doręczenie ciepłej, wibrującej paczki do **Kolegium Światła** – którego położenia nikt nie zna (ponoć poza „normalną przestrzenią”).",
+    "refs": [
+      { "src": "core", "page": 279, "from": "„SPECJALNA” PRZESYŁKA", "to": "Auerswald Pełne" }
+    ]
+  },
+  {
+    "id": "miejsce-auerswald",
+    "title": "Auerswald",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "przestępstwo"],
+    "places": ["auerswald", "rzeka-teufel"],
+    "summary": "U zbiegu **Teufelu, Tranig i Ober**; uparci, cięci w języku mieszczanie. Rządzi rada w imieniu grafa **Ferdinanda von Wallensteina** (woli Altdorf i Nuln); jego wuj **Adelbert** tępi gobliny i bandytów. Domy na **palach**, plątanina kładek – pijacy toną. Plotki o gangu szantażystów – świadkowie nie dożywają procesów.",
+    "refs": [
+      { "src": "core", "page": 279, "pageEnd": 280, "from": "Auerswald Pełne", "to": "Bögenhafen Największe" }
+    ]
+  },
+  {
+    "id": "miejsce-bogenhafen",
+    "title": "Bögenhafen",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "handel", "przestępstwo", "podziemia"],
+    "places": ["bogenhafen", "vorbergland", "rzeka-bogen"],
+    "summary": "Największe miasto targowe Vorberglandu, w pół drogi z Altdorfu do **Monfort** (Bretonia). Ziemie grafa **Wilhelma von Saponatheima**, rządy rajców z gildii kupieckiej i cechów przewoźników, dokerów, woźniców. Przeładunek z wozów na barki, pełne magazyny.\n\n**Brudne interesy:** kanalizacja (cech murarski) służy gangowi przemytników; straż najmuje krzepkich do przeczesywania kanałów – i nie tylko łotry tam czyhają…",
+    "refs": [
+      { "src": "core", "page": 280, "from": "Bögenhafen Największe", "to": "Diesdorf Diesdorf" }
+    ]
+  },
+  {
+    "id": "miejsce-diesdorf",
+    "title": "Diesdorf",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "kulty"],
+    "places": ["diesdorf", "rzeka-reik"],
+    "groups": ["kult-sigmara"],
+    "summary": "Zbożowe miasto nad Reikiem między Altdorfem a Nuln; tu **Magnus Pobożny** wygłosił płomienne kazanie – odtąd **cel pielgrzymek** sigmarytów; w święta populacja się podwaja, wiele świątyń.",
+    "refs": [
+      { "src": "core", "page": 280, "pageEnd": 281, "from": "Diesdorf Diesdorf", "to": "Dunkelberg Dunkelberg" }
+    ]
+  },
+  {
+    "id": "miejsce-dunkelberg",
+    "title": "Dunkelberg (i Białe sieroty)",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "handel"],
+    "places": ["dunkelberg", "vorbergland"],
+    "groups": ["zielonoskorzy", "kult-shallyi"],
+    "summary": "Najdalej na południe wysunięty ośrodek handlowy, na wzgórzach nad rzeką **Grissen**; targi, wina owocowe, „**wybielane pola**” z tkaninami. Blisko Gór Szarych i puszczy **Graugrissen** – najazdy goblinów; tylko bogata część obwarowana.\n\n**Białe sieroty:** sierocińce władyki – dzieci w białych mundurkach harują przy wybielaniu; **siostra Alella** (Shallya) szuka śmiałków, bo dzieci znikają.",
+    "refs": [
+      { "src": "core", "page": 281, "from": "Dunkelberg Dunkelberg", "to": "Eilhart Otaczające" }
+    ]
+  },
+  {
+    "id": "miejsce-eilhart",
+    "title": "Eilhart",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "alkohol", "handel"],
+    "places": ["eilhart"],
+    "summary": "Winnice – **eilhart**, jedno z najlepszych białych win Reiklandu (lekki kac); ostatnio też kwaśne piwa. Cel winnych wycieczek; podobno piwo z konieczności, bo Bretończycy wypijają wino.",
+    "refs": [
+      { "src": "core", "page": 281, "from": "Eilhart Otaczające", "to": "Grünburg Choć" }
+    ]
+  },
+  {
+    "id": "miejsce-grunburg",
+    "title": "Grünburg i Rzeźne Pola",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "podróż wodna", "historia"],
+    "places": ["grunburg", "kanal-grunberg"],
+    "summary": "Bogactwo ze **szkutnictwa** – stocznie barek rzecznych. Na południowy wschód **Rzeźne Pola** – zatrzymano tu **Gorbada Żelaznego Pazura** w bitwie niemal całkiem kawaleryjskiej; przyciągają archeologów i rabusiów.",
+    "refs": [
+      { "src": "core", "page": 281, "from": "Grünburg Choć", "to": "Holthusen Usadowione" }
+    ]
+  },
+  {
+    "id": "miejsce-holthusen",
+    "title": "Holthusen i Szadziowe Drzewo",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "alkohol", "magiczne"],
+    "places": ["holthusen", "szadziowe-drzewo", "reikwald"],
+    "groups": ["zwierzoludzie", "kult-ulryka", "lowcy-czarownic", "magowie"],
+    "summary": "Nad **Schilder**, na szlaku Eilhart–Marienburg; słynne beczki – **Holthuseńskie Oksefty** (wytrzymują kulę armatnią), przechowywane głęboko w piwnicach. Kilka kręgów palisad – **zwierzoludzie** z Reikwaldu; mieszczanie zostawiają im beczki sikacza (łowcy czarownic nie byliby zachwyceni).\n\n**Szadziowe Drzewo** (kilka km na NE): wiecznie oszroniona sosna, siekiery pękają; święte dla **kultu Ulryka** (pielgrzymki); Wysoki Magister **Schlotter** (Kolegium Płomienia) płaci za kawałek kory.",
+    "refs": [
+      { "src": "core", "page": 281, "pageEnd": 282, "from": "Holthusen Usadowione", "to": "Kemperbad Ta pradawna" }
+    ]
+  },
+  {
+    "id": "miejsce-kemperbad",
+    "title": "Kemperbad",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "alkohol", "polityka"],
+    "places": ["kemperbad", "rzeka-reik", "talabekland", "stirland"],
+    "summary": "Wielki **Freistadt** na wschodnim brzegu Reiku; najlepsza **brandy** Reiklandu. O miasto spierali się możni Talabeklandu, Stirlandu i Reiklandu; w **1066 KI** Borys Złotobierny nadał mu status wolnego miasta. Własne myta = bogactwo, pstrokato odziani kupcy; sąsiedzi nasyłają szpiegów i prowokatorów.",
+    "refs": [
+      { "src": "core", "page": 282, "from": "Kemperbad Ta pradawna", "to": "Schädelheim Miasto" }
+    ]
+  },
+  {
+    "id": "miejsce-schadelheim",
+    "title": "Schädelheim",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "karczma", "kulty"],
+    "places": ["schadelheim", "bagna-grootscher", "rzeka-reik"],
+    "groups": ["kult-morra"],
+    "summary": "Przy Bagnie Grootscher u zbiegu **Mos** i Reiku, na szlaku Marienburg–Altdorf: tawerny, noclegownie, promy. Prastara, sypiąca się **świątynia Morra** – mieszkańcy silnie związani z Morrem (rzadkość poza Ostermarkiem), co nie podoba się sigmarytom.",
+    "refs": [
+      { "src": "core", "page": 282, "from": "Schädelheim Miasto", "to": "Schilderheim Miasto" }
+    ]
+  },
+  {
+    "id": "miejsce-schilderheim",
+    "title": "Schilderheim",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "handel", "przestępstwo"],
+    "places": ["schilderheim", "rzeka-reik"],
+    "summary": "Zbieg **Schilderu** i Reiku; ważny port handlowy, kolonie ptaków (czerwone żurawie rozbijające małże kamieniami). Cech dokerów podniósł opłaty; kupcy handlują z pokładów barek – i nękają ich pożary, kradzieże, zatonięcia. Gildia kupiecka zapłaci za dowody winy dokerów.",
+    "refs": [
+      { "src": "core", "page": 282, "from": "Schilderheim Miasto", "to": "Stimmigen Źródłem" }
+    ]
+  },
+  {
+    "id": "miejsce-stimmigen",
+    "title": "Stimmigen",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "handel"],
+    "places": ["stimmigen", "vorbergland", "kanaly-vorberglandzkie"],
+    "groups": ["niziolki"],
+    "summary": "Most nad **Ober** i kanały Vorberglandu – ruchliwe centrum handlu Suden Vorberglandu. Jabłka **ernwald** (rosną tylko tu) – liczni niziołkowie, szarlotki i cydr; jesienią **Święto Ciasta**.",
+    "refs": [
+      { "src": "core", "page": 282, "from": "Stimmigen Źródłem", "to": "Ubersreik Miasto" }
+    ]
+  },
+  {
+    "id": "miejsce-ubersreik",
+    "title": "Ubersreik",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "handel"],
+    "places": ["ubersreik", "przelecz-szarej-pani", "rzeka-teufel"],
+    "groups": ["krasnoludy"],
+    "summary": "Przy **Przełęczy Szarej Pani** do Bretonii – kupcy z całego Starego Świata; strzeże go forteca **Czarna Skała** połączona z murami. Wielowiekowy sojusz z krasnoludami Gór Szarych – **krasnoludy w radzie miejskiej**; krasnoludzki most na Teufelu (czasy Magnusa). Słynie z rud i krasnoludzkiej stali. Pełny opis – Zestaw Startowy WFRP.",
+    "refs": [
+      { "src": "core", "page": 282, "pageEnd": 283, "from": "Ubersreik Miasto", "to": "Weissbruck Miejscowość" }
+    ]
+  },
+  {
+    "id": "miejsce-weissbruck",
+    "title": "Weissbruck",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "tłum"],
+    "places": ["weissbruck", "rzeka-bogen", "wzgorza-skaag", "kanal-weissebruck"],
+    "summary": "Dawna wieś rybacka nad Bögen, dziś tłoczny port Bögenhafen–Altdorf. Bogactwo rodu **Gruberów** z kopalń Wzgórz Skaag; kanał (2462 KI) zbudowany przez krasnoludów. Kopalnie się wyczerpują – napięcia dokerów z górnikami, bezrobotni szukają zaczepki.",
+    "refs": [
+      { "src": "core", "page": 283, "from": "Weissbruck Miejscowość", "to": "Wheburg Wheburg" }
+    ]
+  },
+  {
+    "id": "miejsce-wheburg",
+    "title": "Wheburg",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasto", "karczma", "wojsko"],
+    "places": ["wheburg", "vorbergland", "helmgart", "drachenberg"],
+    "summary": "Pierwsze miasto po zejściu z gór drogą **Helmgart–Bögenhafen**; duże koszary, ciągły ruch żołnierzy. Oberże, szulernie, przybytki – gościnność dla płacących; bójki codzienne, ale patrole tłumią. Tradycja wieczorów kawalerskich: „**Co zaszło w Wheburgu, zostaje w Wheburgu**”.",
+    "refs": [
+      { "src": "core", "page": 283, "from": "Wheburg Wheburg" }
+    ]
+  },
+  {
+    "id": "miejsce-wieza-czarny-kamien",
+    "title": "Wieża Czarny Kamień",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["wojsko", "polityka"],
+    "places": ["wieza-czarny-kamien", "koslawy-korytarz", "karak-ziflin"],
+    "groups": ["krasnoludy"],
+    "summary": "Warownia nad **Koślawym Korytarzem** (wąski przesmyk przy granicy z Jałową Krainą, zimą nieprzejezdny) – zbudowana z rozkazu Mattheusa II po najazdach zielonoskórych. Stoi na ziemi roszczonej przez **Karak Ziflin** – Imperator oddał ją krasnoludom (ku złości margrabiego **Geetburga**). Ludzki garnizon służy pod krasnoludzką komendą – punkt zapalny.",
+    "refs": [
+      { "src": "core", "page": 284, "from": "Twierdze i warownie", "to": "Dwór Steirlicha" }
+    ]
+  },
+  {
+    "id": "miejsce-dwor-steirlicha",
+    "title": "Dwór Steirlicha",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["dwór i intryga", "chaos"],
+    "places": ["dwor-steirlicha", "hagerkryby"],
+    "summary": "Ufortyfikowany dwór rodu **von Bruner** w księstwie **Grauwerk** (południowe Hägerkryby), nadany przez Mandreda Szczurobójcę (1138 KI). Graf **Steirlich** – bezwzględny, niepokojąco przystojny, tępi bandytów i „nadnaturalne zagrożenia” – podobno przez **spaczenie dziedziców rodu**. Szuka ludzi o żelaznej woli.",
+    "refs": [
+      { "src": "core", "page": 284, "from": "Dwór Steirlicha" }
+    ]
+  },
+  {
+    "id": "miejsce-helmgart",
+    "title": "Helmgart",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["wojsko", "handel", "miasto"],
+    "places": ["helmgart", "przelecz-uderzajacego-topora", "bretonnia"],
+    "groups": ["krasnoludy"],
+    "summary": "Ufortyfikowane miasto strzegące **Przełęczy Uderzającego Topora** od wschodu; wykute przez krasnoludy, trzy pasma granitowych murów, jedna brama z tunelem na bretońską stronę. Garnizon m.in. **Maruderzy Mackensena** (strzelcy). Targ: bretońska brandy, wino, tkaniny, broń; krasnoludzkie sztabki i wyroby; złodziei jak pcheł.",
+    "refs": [
+      { "src": "core", "page": 285, "from": "Helmgart Wysoko", "to": "Kamień W pobliżu" }
+    ]
+  },
+  {
+    "id": "miejsce-kamien",
+    "title": "Kamień – tajne więzienie",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["sąd i kara", "dwór i intryga"],
+    "places": ["kamien", "rzeka-reik"],
+    "summary": "Skalisty cypel na Reiku przy **Essel** z niskim zamkiem; kapitanowie omijają go i składają Dziadkowi Reikowi sól i żelazo. Mało kto wie, że to **więzienie** dla politycznie niewygodnych: szlachty, zakładników, ludzi wiedzących za dużo.",
+    "refs": [
+      { "src": "core", "page": 285, "from": "Kamień W pobliżu", "to": "Wsie, sioła i miejsca święte" }
+    ]
+  },
+  {
+    "id": "miejsce-wsie-sacrum",
+    "title": "Wsie, sioła i miejsca święte Reiklandu",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["religijne"],
+    "places": ["reikland"],
+    "groups": ["kult-sigmara"],
+    "summary": "Setki osad wokół miast (w Suden Vorberglandzie – rozrzucone wśród pól). Kruczek prawny kultu Sigmara: **wieś** ma obiekt kultu Sigmara, **sioło** – nie (zwykle mniejsze). Klasztory, opactwa i świątynie także w miejscach niezwykłych – na zboczach, w lasach, na jeziorach.",
+    "refs": [
+      { "src": "core", "page": 285, "from": "Wsie, sioła i miejsca święte", "to": "Klasztor Świętego Słowa Głęboko" }
+    ]
+  },
+  {
+    "id": "miejsce-klasztor-swietego-slowa",
+    "title": "Klasztor Świętego Słowa",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["religijne", "kulty"],
+    "places": ["klasztor-swietego-slowa", "reikwald"],
+    "groups": ["kult-sigmara"],
+    "summary": "W Reikwaldzie na zachód od Altdorfu; pieczę sprawuje **Zakon Kowadła**. Przechowuje **Testament Sigmara** – relacje znających Go osobiście; nikt nie może go czytać ani dotknąć. Pielgrzymi pytają mnichów (w zieleni i czerni) o Prawa Sigmara; szlachta czasem może rzucić okiem na stronę.",
+    "refs": [
+      { "src": "core", "page": 285, "from": "Klasztor Świętego Słowa Głęboko", "to": "Rottfurt Większość" }
+    ]
+  },
+  {
+    "id": "miejsce-rottfurt",
+    "title": "Rottfurt",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["wiedza", "zwierzęta"],
+    "places": ["rottfurt", "rzeka-teufel"],
+    "summary": "Wieś pasterzy nad Teufelem, słynna z pergaminu **Rottfurdzkie Srebrne** (gładki, chłonie inkaust, pismo blaknie wolniej) – ceniony przez czarodziejów i uczonych. Blade owce na **Wzgórzach Hammastrat** pilnowane przez milicję. Ostatnio owce **znikają**, a wartownicy dziwnie zasypiają.",
+    "refs": [
+      { "src": "core", "page": 285, "pageEnd": 286, "from": "Rottfurt Większość", "to": "Wörlin Niewielkie" }
+    ]
+  },
+  {
+    "id": "miejsce-worlin",
+    "title": "Wörlin",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": true,
+    "tags": ["rzeka", "religijne"],
+    "places": ["worlin", "rzeka-reik"],
+    "groups": ["zwierzoludzie"],
+    "summary": "Ukryte rybackie sioło wśród wysepek i wierzb nad Reikiem.\n\n**Korzenie kłopotów:** w święto **Sonnstill** „krąg sielski” starszych „podlewa wierzby” – **podrzyna gardło obcemu mężczyźnie**, by jego krew napoiła **Królową Wierzbę**; inaczej wezwie ona z lasu zwierzoludzi.",
+    "refs": [
+      { "src": "core", "page": 286, "from": "Wörlin Niewielkie", "to": "Zahnstadt Zahnstadt" }
+    ]
+  },
+  {
+    "id": "miejsce-zahnstadt",
+    "title": "Zahnstadt",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": true,
+    "tags": ["ciemność", "karczma"],
+    "places": ["zahnstadt", "vorbergland", "sylvania"],
+    "groups": ["nieumarli", "lowcy-czarownic"],
+    "summary": "„Ostatnia wieś Vorberglandu” w ciemnej dolinie nad **Mos** – zimą bez słońca; jaskrawo malowane domy, gospoda **Zbłąkane Słońce** z wiecznym ogniem i wymuszoną wesołością.\n\n**Grzechy przeszłości:** od 300 lat rządzi tu wampir **Janos von Carstein** (zbiegł z armii Manfreda w trzeciej wojnie wampirzej); śpi w trumnie pod gospodą i każe śpiewać o Sylvanii. Nadciągają łowcy czarownic i wysłannicy **Manfreda von Carsteina**.",
+    "refs": [
+      { "src": "core", "page": 286, "from": "Zahnstadt Zahnstadt" }
+    ]
+  },
+  {
+    "id": "miejsce-ruiny-reiklandu",
+    "title": "Pradawne miejsca i przerażające ruiny Reiklandu",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["chaos", "magiczne"],
+    "places": ["krag-czarnego-kamienia", "zamek-drachenfels", "helspire", "lorlay", "spiewajace-kamienie", "reikland", "gory-szare"],
+    "groups": ["zwierzoludzie", "kultysci-chaosu", "nieumarli"],
+    "summary": "- **Krąg Czarnego Kamienia** – na północ od **Blutroch** przy szlaku Bögenhafen–Altdorf; sześć kamieni świeci w świetle Morrslieba, ołtarz przesiąknięty krwią; zwierzoludzie i kultyści zwłaszcza w **Geheimnisnacht**.\n- **Zamek Drachenfels** – siedem wież leża **Konstanta Drachenfelsa**, Wielkiego Zaklinacza sprzed Imperium; podobno już nie tak opuszczony…\n- **Helspire** – twierdza obłożona kośćmi nad Przełęczą Uderzającego Topora; w okultystyczne noce szarżują stamtąd **nieumarli rycerze**; nekromanci? wampir? licz?\n- **Lorlay** – skała nad rwącym Reikiem 65 km za Grissenwaldem; legenda o kąpiącej się elfiej dziewie; wieczory kawalerskie i gospody.\n- **Śpiewające Kamienie** – dolmeny na zachód od Schädelheim; przy zachodnim wietrze zawodzą – podobno dają mądrość; przeciwnicy guseł bywają brutalni.",
+    "refs": [
+      { "src": "core", "page": 287, "from": "PRADAWNE MIEJSCA" }
+    ]
+  }
+]
