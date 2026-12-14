@@ -176,9 +176,21 @@ async function bundle<T>(name: string): Promise<T | null> {
   return bundleCache.get(name) as Promise<T>;
 }
 
+// Cytaty do wpisów są jawne – bez hasła, jeden plik na kategorię.
+const quoteCache = new Map<string, Promise<Record<string, OriginalPart[]>>>();
 export async function originalsFor(e: Entry): Promise<OriginalPart[] | null> {
-  const map = await bundle<Record<string, OriginalPart[]>>(`e:${e.category}`);
-  return map?.[e.id] ?? null;
+  if (!quoteCache.has(e.category)) {
+    quoteCache.set(
+      e.category,
+      fetch(`${BASE}data/quotes/${e.category}.json`)
+        .then((r) => (r.ok ? r.json() : {}))
+        .catch((err) => {
+          quoteCache.delete(e.category);
+          throw err;
+        })
+    );
+  }
+  return (await quoteCache.get(e.category)!)[e.id] ?? null;
 }
 
 // ---------- pełny tekst źródeł ----------

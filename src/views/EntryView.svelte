@@ -107,10 +107,8 @@
     </button>
     {#if showOrig}
       <div class="card orig-box">
-        {#if !app.unlocked}
-          <p class="muted">Oryginały są zaszyfrowane. <a href="#/ustawienia">Odblokuj je hasłem w Ustawieniach</a>.</p>
-        {:else if loading}
-          <p class="muted">Odszyfrowywanie…</p>
+        {#if loading}
+          <p class="muted">Wczytywanie…</p>
         {:else if origError}
           <p class="muted">Błąd: {origError}</p>
         {:else if originals?.length}

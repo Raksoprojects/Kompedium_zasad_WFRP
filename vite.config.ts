@@ -35,6 +35,11 @@ export default defineConfig({
             options: { cacheName: "oryginaly", expiration: { maxEntries: 400 } }
           },
           {
+            urlPattern: ({ url }) => url.pathname.includes("/data/quotes/"),
+            handler: "StaleWhileRevalidate",
+            options: { cacheName: "cytaty", expiration: { maxEntries: 100 } }
+          },
+          {
             urlPattern: ({ url }) => url.pathname.endsWith("/data/index.json"),
             handler: "NetworkFirst",
             options: { cacheName: "indeks", networkTimeoutSeconds: 3 }

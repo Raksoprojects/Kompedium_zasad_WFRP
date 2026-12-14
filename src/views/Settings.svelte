@@ -57,14 +57,14 @@
 <h1>⚙️ Ustawienia</h1>
 
 <section class="card stack">
-  <h2>🔐 Oryginalne teksty</h2>
+  <h2>🔐 Pełny tekst książek i synchronizacja</h2>
   {#if !app.data?.crypto}
-    <p class="muted">Ta wersja danych nie zawiera zaszyfrowanych oryginałów.</p>
+    <p class="muted">Ta wersja danych nie zawiera zaszyfrowanego pełnego tekstu.</p>
   {:else if app.unlocked}
-    <p>🔓 Odblokowane na tym urządzeniu. Oryginały i pełny tekst źródeł są dostępne (także offline po pierwszym otwarciu).</p>
+    <p>🔓 Odblokowane na tym urządzeniu: wyszukiwanie w pełnym tekście książek i synchronizacja działają.</p>
     <button class="btn" onclick={lock}>Zablokuj i zapomnij hasło</button>
   {:else}
-    <p class="muted">Dosłowne teksty podręczników są publicznie dostępne tylko w postaci zaszyfrowanej. Wpisz hasło ustawione przy budowie danych (<code>.env.local</code>).</p>
+    <p class="muted">Cytaty przy wpisach działają bez hasła. Pełny tekst całych książek (wyszukiwarka) i synchronizacja wymagają hasła z <code>.env.local</code>.</p>
     <form class="row" onsubmit={doUnlock}>
       <input class="input pw" type="password" bind:value={pass} placeholder="Hasło" autocomplete="current-password" />
       <button class="btn primary" disabled={busy || !pass}>{busy ? "Sprawdzam…" : "Odblokuj"}</button>

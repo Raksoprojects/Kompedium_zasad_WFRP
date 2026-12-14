@@ -40,9 +40,10 @@
     }
   }
 
-  const conflictCount = $derived(
+  const variantCount = $derived(
     app.data ? Object.values(app.data.topics).filter((ids) => ids.length > 1).length : 0
   );
+  const conflictCount = $derived(app.data?.entries.filter((e) => e.conflict).length ?? 0);
   const quick = $derived(app.data?.categories.filter((c) => c.quick) ?? []);
   const groupsOfCats = $derived(
     app.data ? [...new Set(app.data.categories.map((c) => c.group))] : []
@@ -66,8 +67,11 @@
 
   <nav class="side" class:open={navOpen}>
     <a href="#/" class:active={route.view === "start"}>🏠 Start {#if ctxActive}<span class="dot" title="Aktywny kontekst sesji"></span>{/if}</a>
+    <a href="#/warianty" class:active={route.view === "warianty"}>
+      ⚖️ Warianty zasad {#if variantCount}<span class="count">{variantCount}</span>{/if}
+    </a>
     <a href="#/konflikty" class:active={route.view === "konflikty"}>
-      ⚖️ Warianty i konflikty {#if conflictCount}<span class="count">{conflictCount}</span>{/if}
+      ⚠️ Konflikty {#if conflictCount}<span class="count">{conflictCount}</span>{/if}
     </a>
     <a href="#/miejsca" class:active={route.view === "miejsca"}>🗺️ Miejsca</a>
     <a href="#/grupy" class:active={route.view === "grupy"}>🛡️ Grupy i kulty</a>
@@ -105,8 +109,8 @@
       <GroupView id={route.arg} />
     {:else if route.view === "tag"}
       <TagView tag={route.arg} />
-    {:else if route.view === "konflikty"}
-      <Conflicts />
+    {:else if route.view === "warianty" || route.view === "konflikty"}
+      <Conflicts mode={route.view} />
     {:else if route.view === "zrodla"}
       <Sources />
     {:else if route.view === "ustawienia"}
@@ -122,7 +126,7 @@
     {#each quick.slice(0, 2) as c (c.id)}
       <a href="#/k/{c.id}" class:active={route.arg === c.id}>{c.icon}<span>{c.label.split(" ")[0]}</span></a>
     {/each}
-    <a href="#/konflikty" class:active={route.view === "konflikty"}>⚖️<span>Warianty</span></a>
+    <a href="#/warianty" class:active={route.view === "warianty"}>⚖️<span>Warianty</span></a>
   </nav>
 </div>
 

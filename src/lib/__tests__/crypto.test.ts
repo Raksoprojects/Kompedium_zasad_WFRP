@@ -1,6 +1,6 @@
 // Zgodność: pliki zaszyfrowane przez tools/build-data.mjs otwiera kod przeglądarkowy (crypto.ts).
 // Test lokalny – wymaga .env.local z hasłem; w CI (bez hasła) jest pomijany.
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { deriveKey, open, seal, verifyKey } from "../crypto";
@@ -21,13 +21,21 @@ describe("szyfrowanie oryginałów", () => {
     expect(await verifyKey(await deriveKey("zle-haslo", meta), meta)).toBe(false);
   });
 
-  it.skipIf(!pass)("otwiera pliki z build-data", async () => {
+  it.skipIf(!pass)("otwiera pełny tekst z build-data", async () => {
     const key = await deriveKey(pass!, meta);
     expect(await verifyKey(key, meta)).toBe(true);
-    const file = meta.files["e:ruch"];
-    const bytes = new Uint8Array(readFileSync(join(ROOT, "public", "data", "orig", file)));
-    const map = await open<Record<string, OriginalPart[]>>(key, bytes);
+    const bytes = new Uint8Array(readFileSync(join(ROOT, "public", "data", "orig", meta.files["s:core"])));
+    const ft = await open<{ sections: { text: string }[] }>(key, bytes);
+    expect(ft.sections.some((s) => /Dystans/.test(s.text))).toBe(true);
+    expect(JSON.stringify(ft)).not.toMatch(/Order #/);
+  }, 30000);
+});
+
+describe("jawne cytaty", () => {
+  it("są dla każdego wpisu ze źródłem i bez znaków wodnych", () => {
+    const dir = join(ROOT, "public", "data", "quotes");
+    const map = JSON.parse(readFileSync(join(dir, "ruch.json"), "utf8")) as Record<string, OriginalPart[]>;
     expect(map["ruch-poscig"][0].text).toMatch(/Dystans/);
-    expect(JSON.stringify(map)).not.toMatch(/Order #/);
-  }, 20000);
+    for (const f of readdirSync(dir)) expect(readFileSync(join(dir, f), "utf8")).not.toMatch(/Order\s*#/);
+  });
 });

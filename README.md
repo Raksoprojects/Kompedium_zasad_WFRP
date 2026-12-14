@@ -21,7 +21,8 @@ Sprzeczności materiałów fanowskich z kanonem są oznaczane w aplikacji i zbie
 ## Prawa autorskie i bezpieczeństwo
 
 - `Sources/` (PDF-y, cache tekstu) jest w `.gitignore` i nigdy nie trafia do repozytorium.
-- Dosłowny tekst podręczników trafia do `public/data/orig/` **wyłącznie zaszyfrowany** (AES-GCM 256, klucz z hasła przez PBKDF2-SHA256). Bez hasła to szum.
+- Dosłowne cytaty fragmentów, na których opiera się wpis, są jawne (`public/data/quotes/<kategoria>.json`) – za zgodą autorów.
+- Pełny tekst całych podręczników (wyszukiwanie pełnotekstowe) trafia do `public/data/orig/` **wyłącznie zaszyfrowany** (AES-GCM 256, klucz z hasła przez PBKDF2-SHA256). Bez hasła to szum.
 - Hasło jest w `.env.local` (gitignored). Na urządzeniu wpisujesz je raz; przeglądarka trzyma tylko nieeksportowalny klucz w IndexedDB.
 - Ekstrakcja usuwa znaki wodne sklepu z danymi kupującego.
 

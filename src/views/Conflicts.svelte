@@ -5,6 +5,8 @@
   import Markdown from "../components/Markdown.svelte";
   import TierBadge from "../components/TierBadge.svelte";
 
+  let { mode }: { mode: "warianty" | "konflikty" } = $props();
+
   const data = $derived(app.data!);
   const topics = $derived(
     Object.entries(data.topics)
@@ -33,7 +35,8 @@
     "zasada domowa";
 </script>
 
-<h1>⚖️ Warianty i konflikty</h1>
+{#if mode === "warianty"}
+<h1>⚖️ Warianty zasad</h1>
 <p class="muted">
   Tu zbierają się zasady opisane w kilku źródłach. Ustal politykę dla wszystkich naraz, a potem popraw pojedyncze wyjątki.
   Wybory synchronizują się między urządzeniami.
@@ -81,9 +84,13 @@
 {:else}
   <p class="muted">Brak tematów z wieloma wariantami – pojawią się w miarę opracowywania źródeł.</p>
 {/each}
+{:else}
 
-<h2 class="sec">⚠️ Sprzeczności do sprawdzenia <span class="muted small">({conflicts.length})</span></h2>
-<p class="muted small">Materiały fanowskie i przygody, które przeczą kanonowi. Lista jest też w pliku <code>KONFLIKTY.md</code> w repozytorium.</p>
+<h1>⚠️ Konflikty do sprawdzenia <span class="muted small">({conflicts.length})</span></h1>
+<p class="muted">
+  Materiały fanowskie i przygody, które zmieniają albo przeczą kanonowi – ze źródłem, ścieżką i stroną obu stron.
+  Lista jest też w pliku <code>KONFLIKTY.md</code> w repozytorium.
+</p>
 {#each conflicts as e (e.id)}
   <div class="banner warn item">
     <a href="#/e/{e.id}"><b>{e.title}</b></a> <span class="small">({srcLine(e)})</span>
@@ -93,6 +100,7 @@
 {:else}
   <p class="muted">Brak oznaczonych sprzeczności.</p>
 {/each}
+{/if}
 
 <style>
   .stack h3 { margin-top: 0.5rem; }
@@ -107,6 +115,5 @@
   }
   .variant.current { border-color: var(--accent); background: var(--accent-soft); }
   .vt { display: block; font-weight: 600; margin: 0.3rem 0; }
-  .sec { margin: 2rem 0 0.4rem; }
   .item { margin-bottom: 0.6rem; }
 </style>

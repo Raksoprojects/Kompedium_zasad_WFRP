@@ -1,10 +1,11 @@
-// Buduje public/data z data/*.json (jawne) i Sources/_cache (dosłowne teksty -> szyfrowane).
+// Buduje public/data z data/*.json i Sources/_cache.
 //
-//   npm run data            walidacja + index.json + zaszyfrowane oryginały (gdy jest cache i hasło)
+//   npm run data            walidacja + index.json + cytaty + zaszyfrowany pełny tekst (gdy jest cache i hasło)
 //   npm run data -- --check sama walidacja, nic nie zapisuje
 //
-// Hasło do szyfrowania: plik .env.local -> KOMPENDIUM_PASS=...  (gitignored)
-// Dosłowny tekst podręczników NIGDY nie trafia do public/ bez szyfrowania.
+// Cytaty do wpisów (public/data/quotes) są jawne – zgoda autorów.
+// Pełny tekst całych książek (public/data/orig) tylko zaszyfrowany – nie publikujemy kopii źródeł.
+// Hasło: plik .env.local -> KOMPENDIUM_PASS=...  (gitignored)
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -158,6 +159,19 @@ async function main() {
   }
   if (CHECK_ONLY) return;
 
+  // Cytaty do wpisów: jawne (zgoda autorów), jeden plik na kategorię. Bez znaków wodnych.
+  if (haveCache) {
+    const qdir = join(OUT, "quotes");
+    rmSync(qdir, { recursive: true, force: true });
+    mkdirSync(qdir, { recursive: true });
+    for (const [cat, map] of Object.entries(entryOriginals)) {
+      const json = JSON.stringify(map);
+      if (/\(\s*Order\s*#\s*\d+/.test(json)) throw new Error(`Znak wodny w cytatach kategorii ${cat} – przerwano.`);
+      writeFileSync(join(qdir, `${cat}.json`), json);
+    }
+    console.log(`Zapisano cytaty: ${Object.keys(entryOriginals).length} kategorii.`);
+  }
+
   mkdirSync(join(OUT, "orig"), { recursive: true });
   const cryptoPath = join(DATA, "crypto.json");
   const pass = loadPass();
@@ -173,12 +187,8 @@ async function main() {
 
     rmSync(join(OUT, "orig"), { recursive: true, force: true });
     mkdirSync(join(OUT, "orig"), { recursive: true });
+    // Pełny tekst książek (wyszukiwarka) – tylko szyfrowany, bo to praktycznie kopia źródła.
     const files = {};
-    for (const [cat, map] of Object.entries(entryOriginals)) {
-      const name = `e-${cat}.bin`;
-      writeFileSync(join(OUT, "orig", name), await seal(key, map));
-      files[`e:${cat}`] = name;
-    }
     for (const s of sources) {
       if (!FULLTEXT_TIERS.has(s.tier)) continue;
       const ft = fullText(s);
