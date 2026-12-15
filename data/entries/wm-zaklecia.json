@@ -497,9 +497,10 @@
     "tags": ["czarowanie", "magiczne"],
     "groups": ["magowie"],
     "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
-    "summary": "",
+    "summary": "Wirujące liście, ciało giętkie jak brzozowa gałąź: ataki dystansowe na ciebie **−2 PS**, zyskujesz Talent **Człowiek Guma**; Obrażenia od upadku i broni miażdżącej lub obuchowej (pałki, młoty) **−3**.",
     "refs": [
-      { "src": "wm", "page": 86, "from": "Jesienne liście PZ:", "to": "Almanach PZ:" }
+      { "src": "wm", "page": 86, "from": "Jesienne liście PZ:" },
+      { "src": "wm", "page": 87, "from": "Otaczasz się wirującymi", "to": "Krew ziemi" }
     ],
     "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
   },
@@ -1393,9 +1394,10 @@
     "tags": ["czarowanie", "magiczne"],
     "groups": ["magowie"],
     "facts": { "Tradycja": "Ognia", "PZ": "2", "Zasięg": "Liczba metrów równa połowie Inicjatywy", "Cel": "1", "Czas": "Liczba godzin albo dni, albo tygodni równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
-    "summary": "",
+    "summary": "Cel zaczyna nie lubić wskazanej (wymienionej z imienia albo pokazanej) istoty – Cecha **Uprzedzenie** wobec niej na **BSW godzin**. **+4 PS**: zamiast tego **Wrogość** na BSW dni; **+8 PS**: **Nienawiść** na BSW tygodni. Jeśli wskazana istota jest przyjacielem celu, może on się oprzeć Przeciętnym (+20) Testem **Opanowania**.",
     "refs": [
-      { "src": "wm", "page": 134, "from": "Gniew PZ:", "to": "Burza magmy PZ:" }
+      { "src": "wm", "page": 134, "from": "Gniew PZ:" },
+      { "src": "wm", "page": 135, "from": "Sprawiasz, że cel zaczyna nie lubić", "to": "Gorejący miecz Rhuin" }
     ],
     "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
   },
@@ -1799,9 +1801,9 @@
     "tags": ["czarowanie", "magiczne"],
     "groups": ["magowie"],
     "facts": { "Tradycja": "Zwierząt", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
-    "summary": "",
+    "summary": "Przyzywasz wielkiego brązowego robaka, który automatycznie łapie cel w **Zapasy** (Pochwycenie; robak ma Siłę 50). Gdy wygra Test Przeciwstawny Siły: +1 poziom Pochwycenia **albo** enzym rozpuszcza 1 PP skórzanej zbroi na wszystkich lokacjach (i skórzane przedmioty). Robak nie zadaje Obrażeń i nie da się go zranić; uwolnienie z Zapasów kończy czar.",
     "refs": [
-      { "src": "wm", "page": 149, "from": "Wij PZ:" }
+      { "src": "wm", "page": 149, "to": "Zimowy płaszcz PZ:" }
     ],
     "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
   }
