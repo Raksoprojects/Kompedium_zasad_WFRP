@@ -1,0 +1,1808 @@
+[
+  {
+    "id": "zaklecie-idealne-zrozumienie",
+    "title": "Idealne zrozumienie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "W pełni rozumiesz każdy język, niezależnie od tego, czy ktoś nim mówi, czy został zapisany albo zakomunikowany w inny sposób. Jesteś również w stanie zrozumieć zakodowane czy zniekształcone bądź przekręcone formy porozumiewania się. MG może zrobić wyjątek w przypadku starożytnych zapomnianych języków, takich jak te używane przez slannów czy Pradawnych. Mroczna Mowa również opiera się działaniu tego zaklęcia.",
+    "refs": [
+      { "src": "wm", "page": 62, "from": "Idealne zrozumienie PZ:", "to": "Jasność umysłu PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-kamienny-atak",
+    "title": "Kamienny atak",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "12", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Czerpiesz ze zgromadzonego w ziemi Hysh, by zmienić kształt podłoża. Piętrząca się gleba i kamienie formują pagórek o średnicy około dwudziestu metrów i wysokości pięciu. Bohaterowie stojący na podnoszącej się ziemi muszą zdać Wymagający (+0) Test Uniku albo otrzymują 20 Obrażeń w losowo wybrane Miejsce Trafienia. Nawet ci, którym powiedzie się Test, otrzymują 10 Obrażeń. Pagórek na stałe pozostaje w tym miejscu.",
+    "refs": [
+      { "src": "wm", "page": 62, "from": "Kamienny atak PZ:", "to": "Kula Hysh PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-kula-hysh",
+    "title": "Kula Hysh",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Kompresujesz światło w stałą materię, skupioną wokół jednego obiektu dowolnych rozmiarów, co umożliwia ci telekinetyczną manipulację tym obiektem. Możesz przesuwać, obracać albo podnosić obiekt o maksymalnym Obciążeniu równym twojemu Bonusowi z Siły Woli + PS osiągniętym",
+    "refs": [
+      { "src": "wm", "page": 62, "from": "Kula Hysh PZ:", "to": "Amok czasu PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-amok-czasu",
+    "title": "Amok czasu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "11", "Zasięg": "Rzucający", "Cel": "Obszarowy (Liczba metrów równa Sile Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Zmieniasz tempo przepływu czasu przez gobelin przeznaczenia. Wszyscy sojusznicy otrzymują dodatkową Akcję (ale nie dodatkowy Ruch). Dodatkowe Akcje są rozstrzygane zgodnie z kolejnością Inicjatywy, pomijając wrogów i neutralne postaci. Kiedy wszystkie dodatkowe Akcje zostaną przeprowadzone, działanie podejmuje następna postać, która jest po tobie w normalnej kolejności Inicjatywy.",
+    "refs": [
+      { "src": "wm", "page": 62, "from": "Amok czasu PZ:", "to": "Błyszczący płaszcz PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-blyszczacy-plaszcz",
+    "title": "Błyszczący płaszcz",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "9", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Otaczasz się magicznym polem ochronnym. Ataki wykonywane bronią dystansową i białą tracą wartość swoich Obrażeń i zadają jedynie PS osiągnięte w Teście ataku. Całkowicie ignorujesz wszelkie inne źródła Obrażeń (takie jak ogień, upadek i tym podobne). Efekt działania Błyszczącego płaszcza nie wpływa na ataki magiczne. W trakcie działania tego zaklęcia nie możesz się ukrywać.",
+    "refs": [
+      { "src": "wm", "page": 62, "from": "Błyszczący płaszcz PZ:", "pageEnd": 63, "to": "Ochrona Phâ PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-oczyszczajace-swiatlo",
+    "title": "Oczyszczające światło",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "6", "Zasięg": "Specjalny", "Cel": "1 (maksymalnie)", "Czas": "Specjalny", "Źródło": "Wiatry Magii" },
+    "summary": "Napełniasz jedno źródło światła oczyszczającą magią. Wszyscy w zasięgu tego światła otrzymują Talent Odporny na (Choroby). Co więcej, czarodzieje dostają premię do rozpraszania zaklęć Magii Czarnoksięskiej i Chaosu równą liczbie PS uzyskanych w twoim Teście Rzucenia Zaklęcia.",
+    "refs": [
+      { "src": "wm", "page": 63, "from": "Oczyszczające światło PZ:", "to": "Leczące światło PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-motywacja",
+    "title": "Motywacja",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Obdarzasz umysł celu jasnością i determinacją, zapewniając mu premię +2 PS do Testów przeciwko Charyzmie i Zastraszaniu. Kiedy rzucasz to zaklęcie na siebie, możesz zamiast tego otrzymać premię +2 PS do Testów Charyzmy, o ile będziesz mówił tylko prawdę. Kolegium Światła z dezaprobatą patrzy, gdy używa się tego zaklęcia w ten sposób, aby dodać sobie animuszu.",
+    "refs": [
+      { "src": "wm", "page": 63, "from": "Motywacja PZ:", "to": "Natchnienie PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-natychmiastowy-bibliotekarz-meissnera",
+    "title": "Natychmiastowy bibliotekarz Meissnera",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "2", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Inteligencji)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Lokalizujesz zwój, księgę czy grymuar. Poszukiwana przez ciebie pozycja zaczyna świecić przez liczbę Rund równą Bonusowi z Siły Woli + PS. Jeśli nie znasz tytułu książki, możesz zamiast tego określić jej temat w maksymalnie dziesięciu słowach. Im bardziej szczegółowo to zrobisz, tym IV WIATRY MAGII czarodziej musi zadeklarować chęć uduszenia swoich ofiar, kiedy rzuca zaklęcie.",
+    "refs": [
+      { "src": "wm", "page": 63, "from": "Natychmiastowy bibliotekarz Meissnera PZ:", "pageEnd": 64, "to": "Rozbłysk PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-rozswietlenie-gmachu",
+    "title": "Rozświetlenie gmachu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1 (maksymalnie)", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Rozświetlasz wnętrze domu blaskiem światła dnia. Możesz oświetlić wieżę albo dużą posiadłość po osiągnięciu +2 PS, natomiast zamek, jeśli osiągniesz +4 PS w Teście Rzucania Zaklęcia. Każde pomieszczenie wypełnia się światłem, które przenika przez szczeliny. Aby móc wejść do tego budynku, demony i nieumarli muszą wykonać Wymagający (+0) Test Siły Woli.",
+    "refs": [
+      { "src": "wm", "page": 64, "from": "Rozświetlenie gmachu PZ:", "to": "Sidła Abulli PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-sidla-abulli",
+    "title": "Sidła Abulli",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "5", "Zasięg": "Liczba metrów równa Inicjatywie", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Ciskasz magicznymi sidłami, które przyznają wybranemu celowi 2 poziomy Stanu Pochwycenie z Siłą równą twojej Sile Woli. Sidła unoszą cel w powietrze na wysokość dwóch metrów. W następnej Rundzie cel jest przyciągany w twoją stronę i zawisa około pięciu metrów nad ziemią i dwóch metrów przed twoją głową, do momentu aż zaklęcie się skończy – w tym czasie porusza się razem z tobą.",
+    "refs": [
+      { "src": "wm", "page": 64, "from": "Sidła Abulli PZ:", "to": "Sieć Amyntoka PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-oczy-volansa",
+    "title": "Oczy Volansa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Twoje oczy stają się całkowicie białe i zaczynasz postrzegać Wiatry Magii wyraźniej niż fizyczną rzeczywistość. Otrzymujesz karę −2 PS do Testów Percepcji opartych na wzroku, chyba że korzystasz z Talentu Percepcja Magiczna, by czytać z Wiatrów – w takim wypadku otrzymujesz zamiast tego premię +20. Widzisz zepsucie i rozpoznajesz mutacje u ludzi i innych cywilizowanych ras, ale nie u roślin czy zwierząt.",
+    "refs": [
+      { "src": "wm", "page": 64, "from": "Oczy Volansa PZ:", "to": "Oślepiająca jasność PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-oslepiajaca-jasnosc",
+    "title": "Oślepiająca jasność",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Wywołujesz wybuch najczystszego światła. Wszyscy na Obszarze otrzymują 1 poziom Stanu Oślepienie, chyba że mają Talent Magia Tajemna (Światła). Demony otrzymują również 1 poziom Stanu Oszołomienie.",
+    "refs": [
+      { "src": "wm", "page": 64, "from": "Oślepiająca jasność PZ:", "to": "Przebicie zasłony PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-przebicie-zaslony",
+    "title": "Przebicie zasłony",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Otrzymujesz zdolność widzenia poprzez ciemność, mgłę, dym i opary, tak jakbyś widział w pełnym świetle dnia. Możesz również przejrzeć magiczną ciemność, niewidzialność i iluzje, jeśli wygrasz Wymagający (+0) Test Przeciwstawny Siły Woli przeciwko temu, kto rzucił te zaklęcia.",
+    "refs": [
+      { "src": "wm", "page": 64, "from": "Przebicie zasłony PZ:", "to": "Ręce Karkory PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-rece-karkory",
+    "title": "Ręce Karkory",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "U stóp celów zaklęcia z ziemi wyrastają blade ręce. Ofiary na Obszarze muszą wykonać Wymagający (+0) Test Uniku, aby ich uniknąć. W przypadku niepowodzenia cel zostaje pochwycony zgodnie z zasadami Zapasów (WFRP, strona 163), z Siłą równą twojej Sile Woli. Zamiast zadawać Obrażenia w kolejnych Rundach, ręce mogą wciągnąć ofiary pod ziemię, gdzie grozi im Uduszenie (WFRP, strona 181).",
+    "refs": [
+      { "src": "wm", "page": 64, "from": "Ręce Karkory PZ:", "pageEnd": 65, "to": "Zguba demonów PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-szczelina",
+    "title": "Szczelina",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Otwierasz z hurgotem szczelinę w ziemi. Szczelina jest szeroka, długa i głęboka na trzy metry. Możesz zwiększyć jej długość i głębokość o +1 metr za każde +2 PS, do maksymalnie 10 metrów głębokości. Cele stojące na szczelinie albo znajdujące się obok niej muszą zdać Wymagający (+0) Test Uniku, aby uniknąć wpadnięcia do dziury. Znikoma Porażka pozwala postaci chwycić się krawędzi.",
+    "refs": [
+      { "src": "wm", "page": 65, "from": "Szczelina PZ:", "to": "Wypędzenie PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wzniesienie-gmachu",
+    "title": "Wzniesienie gmachu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "9", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Specjalny", "Czas": "Specjalny", "Źródło": "Wiatry Magii" },
+    "summary": "Wznosisz prymitywną ścianę z ziemi i kamieni. Dokładny skład zależy od okolicy, w której przebywasz. Ściana jest długa na pięć metrów, wysoka na metr i gruba na piętnaście centymetrów. Ściana zapewnia Twardą Osłonę (WFRP, strona 161). Za każde +2 PS możesz poświęcić dodatkową Rundę na zwiększenie ściany o pięć metrów długości albo jeden metr wysokości.",
+    "refs": [
+      { "src": "wm", "page": 65, "from": "Wzniesienie gmachu PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "wm-kolegium-swiatla", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-meteorytowy-pancerz",
+    "title": "Meteorytowy pancerz",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "7", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "1 Runda", "Źródło": "Wiatry Magii" },
+    "summary": "Otaczasz cele magicznym pancerzem, dzięki czemu stają się niewrażliwe na większość ataków. Cele otrzymują Cechę Stworzenia Ochrona (7+) (WFRP, strona 340). Magiczny pancerz nic nie waży i może być łączony z normalną zbroją.",
+    "refs": [
+      { "src": "wm", "page": 74, "from": "Meteorytowy pancerz PZ:", "to": "Metoda prób i błędów PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-metoda-prob-i-bledow",
+    "title": "Metoda prób i błędów",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "3", "Zasięg": "Liczba metrów równa Inteligencji", "Cel": "1", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Kierujesz magią logiki, by pomóc sobie albo sojusznikowi. W momencie rzucania zaklęcia wybierz jedną Umiejętność, którą chcesz wzmocnić. Twój cel otrzymuje premię +2 PS do swojego następnego Testu tej Umiejętności. Jeżeli uzyskasz +2 PS, cel otrzymuje dodatkowo jeden przerzut Testu tej Umiejętności.",
+    "refs": [
+      { "src": "wm", "page": 74, "from": "Metoda prób i błędów PZ:", "to": "Inskrypcja PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-inskrypcja",
+    "title": "Inskrypcja",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "2", "Zasięg": "1 metr", "Cel": "Specjalny", "Czas": "Specjalny", "Źródło": "Wiatry Magii" },
+    "summary": "Grawerujesz na metalowej powierzchni słowa albo obraz, po prostu przesuwając nad nią ręką. Zapisanie każdych dwunastu słów wymaga jednej Rundy. Jeśli osiągniesz +2 PS, grawerunek może zostać zakodowany jako tajemna runa. Inny czarodziej Tradycji Złota może odkryć tajemną runę po rzuceniu tego zaklęcia na grawerowaną powierzchnię. W przeciwnym razie tekst jest niewidzialny.",
+    "refs": [
+      { "src": "wm", "page": 74, "from": "Inskrypcja PZ:", "to": "Korozja PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-korozja",
+    "title": "Korozja",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1 przedmiot mający 1 Obc.", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Sprawiasz, że niemagiczny metalowy przedmiot rdzewieje, przez co staje się nieodwracalnie bezużyteczny. Jeśli osiągniesz +4 PS, zaklęcie może również zadziałać na przedmiot niewykonany z metalu, który stanie się kruchy niczym szkło V CHAMON – TRADYCJA METALU MG ustala czas trwania zaklęcia w sekrecie, więc nie jesteś w stanie przewidzieć, kiedy przedmiot zniknie.",
+    "refs": [
+      { "src": "wm", "page": 74, "from": "Korozja PZ:", "pageEnd": 75, "to": "Poznanie tajemnic PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-poznanie-tajemnic",
+    "title": "Poznanie tajemnic",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "4", "Zasięg": "Liczba metrów równa Inicjatywie", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Odkrywasz fizyczne właściwości obiektu albo istoty. Przedmiot zostaje poznany, tak jakbyś studiował go dokładnie przez cały dzień. W przypadku stworzenia poznajesz jego stan zdrowia oraz wartość najwyższej fizycznej Cechy. Za każde +2 PS dowiadujesz się jednego dodatkowego faktu, który nie jest wyraźnie widoczny (na przykład poznajesz trującą lub leczniczą właściwość, Cechę Stworzenia i tym podobne).",
+    "refs": [
+      { "src": "wm", "page": 75, "from": "Poznanie tajemnic PZ:", "to": "Pryzmatyczne załamanie Habermasa PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-pryzmatyczne-zalamanie-habermasa",
+    "title": "Pryzmatyczne załamanie Habermasa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Obszarowy (liczba metrów równa Sile Woli)", "Cel": "Rzucający", "Czas": "1 Runda", "Źródło": "Wiatry Magii" },
+    "summary": "Przyciągasz Wiatry Magii do środka obszaru i przekształcasz je w innego rodzaju energię. Wszystkie Testy Splatania Magii oraz Testy Rzucania Zaklęcia na Obszarze (włącznie z twoimi) otrzymują karę −1 PS. Kiedy zaklęcie się kończy, zebrane Wiatry Magii ulatują z twoich dłoni w postaci niegroźnego kolorowego światła.",
+    "refs": [
+      { "src": "wm", "page": 75, "from": "Pryzmatyczne załamanie Habermasa PZ:", "to": "Naprawa metalu PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-naprawa-metalu",
+    "title": "Naprawa metalu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1 przedmiot", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Naprawiasz uszkodzony metalowy przedmiot dowolnego rozmiaru, przywracając go do pierwotnego stanu. Brakujące elementy są magicznie uzupełniane, o ile uszkodzony przedmiot był kompletny w trzech czwartych podczas rzucania zaklęcia. Zamiast tego zaklęcie to może zapiec dwa metalowe obiekty i połączyć je.",
+    "refs": [
+      { "src": "wm", "page": 75, "from": "Naprawa metalu PZ:", "to": "Pancerz z cyny PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-pancerz-z-cyny",
+    "title": "Pancerz z cyny",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Sprawiasz, że metalowy pancerz staje się miękki i łamliwy. Metalowe zbroje noszone przez każdą istotę na Obszarze działania zaklęcia tracą 2 Punkty Pancerza na każdym Miejscu Trafienia.",
+    "refs": [
+      { "src": "wm", "page": 75, "from": "Pancerz z cyny PZ:", "to": "Pancerz z ołowiu PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-powielenie-levorga",
+    "title": "Powielenie Levorga",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Specjalny", "Czas": "1k10 godzin", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz z powietrza dowolny nieruchomy, niemagiczny przedmiot. Maksymalne Obciążenie obiektu wynosi 4, plus 1 za każde +2 PS. Przedmiot funkcjonuje normalnie, ale wprawny rzemieślnik rozpozna w nim podróbkę. Kiedy zaklęcie się kończy, przedmiot znika. V WIATRY MAGII",
+    "refs": [
+      { "src": "wm", "page": 75, "from": "Powielenie Levorga PZ:", "pageEnd": 76, "to": "Tarcza ze złotej stali PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-tarcza-ze-zlotej-stali",
+    "title": "Tarcza ze złotej stali",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "10", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz cienką powłokę złotej stali, aby wzmocnić przedmiot, budynek albo powierzchnię. Co do zasady, każda zewnętrzna ściana małego, dwukondygnacyjnego budynku to mniej więcej 4 na 4 metry powierzchni. Aby wzmocnić cały budynek, możliwe, że zaklęcie trzeba będzie rzucić kilkukrotnie.",
+    "refs": [
+      { "src": "wm", "page": 76, "from": "Tarcza ze złotej stali PZ:", "to": "Transmutacja Chamonu PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-rozplatanie-wezla",
+    "title": "Rozplątanie węzła",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Otrzymujesz wiedzę na temat łamigłówki, zagadki, pułapki albo tajemnicy, które da się rozwiązać jedynie za pomocą dedukcji. MG musi dać ci jedną wskazówkę, jak je rozwiązać, oraz dodatkową za każde +2 PS. Związane z tym Testy Wiedzy także otrzymują premię +2 PS.",
+    "refs": [
+      { "src": "wm", "page": 76, "from": "Rozplątanie węzła PZ:", "to": "Skaza PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-skaza",
+    "title": "Skaza",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "2", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1 broń", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy", "Źródło": "Wiatry Magii" },
+    "summary": "Zmieniasz skład broni, przez co staje się ona mniej skuteczna. Wybrana broń musi być przynajmniej częściowo zrobiona z metalu. Traci wszystkie Zalety, a jej użytkownik otrzymuje karę −1 PS do testów trafienia tym orężem.",
+    "refs": [
+      { "src": "wm", "page": 76, "from": "Skaza PZ:", "to": "Srebrny kompas Puchty PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-srebrny-kompas-puchty",
+    "title": "Srebrny kompas Puchty",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "2", "Zasięg": "Obszarowy (liczba metrów równa Sile Woli)", "Cel": "1 kompas", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Napełniasz zwykły kompas meteorytowym srebrem. Na czas trwania zaklęcia kompas działa jak kompas z meteorytowego srebra (strona 53). V CHAMON – TRADYCJA METALU",
+    "refs": [
+      { "src": "wm", "page": 76, "from": "Srebrny kompas Puchty PZ:", "pageEnd": 77, "to": "Złota kopuła gehenny PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zlota-kopula-gehenny",
+    "title": "Złota kopuła gehenny",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "13", "Zasięg": "Losowy wir", "Cel": "Obszarowy (liczba metrów równa podwojonemu Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Tworzysz magiczną, złotą sferę, która przemienia wszystkich, których dotknie, w posągi. Cele na Obszarze padają ofiarą zaklęcia Złoty dotyk (patrz poniżej). To zaklęcie korzysta z zasad losowych wirów.",
+    "refs": [
+      { "src": "wm", "page": 77, "from": "Złota kopuła gehenny PZ:", "to": "Złoto głupców PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zloty-dotyk",
+    "title": "Złoty dotyk",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "7", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba minut równa Sile Woli ×1k10", "Źródło": "Wiatry Magii" },
+    "summary": "Po rzuceniu tego zaklęcia następne żywe stworzenie, którego dotkniesz w trakcie Czasu trwania zaklęcia, zamienia się w złoty posąg. Cel może spróbować zdać Wymagający (+0) Test Siły Woli, aby oprzeć się petryfikacji. Jako posąg ofiara nie widzi, nie słyszy ani nie czuje niczego, ale się nie dusi. MG ustala Czas trwania zaklęcia w sekrecie.",
+    "refs": [
+      { "src": "wm", "page": 77, "from": "Złoty dotyk PZ:", "to": "Umagicznienie broni PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zlota-klatka",
+    "title": "Złota klatka",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "9", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz wyrastające z ziemi złote kraty, by zamknąć cele w klatce. Pręty krat są grube na centymetr i Bohater może je wygiąć dzięki zdanemu Trudnemu (−20) Testowi Siły albo przeciąć je za pomocą odpowiednich narzędzi. Drobni i Niewielcy więźniowie mogą przecisnąć się przez szerokie na 15 centymetrów szpary między kratami.",
+    "refs": [
+      { "src": "wm", "page": 77, "from": "Złota klatka PZ:" }
+    ],
+    "see": ["tradycja-metalu", "wm-kolegium-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-cialo-w-kamien",
+    "title": "Ciało w kamień",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "9", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Zamieniasz cel w żywy kamień. Ofiary, które tego nie chcą, mogą oprzeć się zaklęciu, jeśli wygrają z tobą w Teście Przeciwstawnym Siły Woli. Poddane działaniu tego zaklęcia cele mogą poruszać się i walczyć, ale nie mówić, a ich Szybkość zostaje zmniejszona o połowę. Cel otrzymuje modyfikator +30 do Siły i Wytrzymałości oraz 4 dodatkowe Punkty Pancerza na każdym Miejscu Trafienia.",
+    "refs": [
+      { "src": "wm", "page": 86, "from": "Ciało w kamień PZ:", "to": "Gejzer PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-gejzer",
+    "title": "Gejzer",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz potężny gejzer, który tryska z ziemi. Cele na Obszarze otrzymują trafienie magicznym pociskiem z Siłą +4, zostają odrzucone w wybranym przez ciebie kierunku na liczbę metrów równą twojemu Bonusowi z Siły Woli oraz otrzymują Stan Powalenie. Za każde dodatkowe +2 PS możesz przyznać dowolnemu trafionemu celowi 1 poziom Stanu Oszołomienie. Po erupcji gejzeru na jego miejscu pojawia się staw ze świeżą wodą.",
+    "refs": [
+      { "src": "wm", "page": 86, "from": "Gejzer PZ:", "to": "Jadeitowa trumna PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-jadeitowa-trumna",
+    "title": "Jadeitowa trumna",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Otaczasz trupa świecącą, zieloną magią, by wskrzesić go jako swego sługę. Cel musi być martwy nie dłużej niż godzinę. Stworzenie powstaje, mając wszystkie punkty Żywotności. Możesz wydawać mu proste polecenia, a poza tym cel będzie instynktownie chronił cię przed zagrożeniami. Cel zachowuje wszystkie swoje niemagiczne Umiejętności, Cechy i Talenty, ale nie może mówić.",
+    "refs": [
+      { "src": "wm", "page": 86, "from": "Jadeitowa trumna PZ:", "to": "Jesienne liście PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-jesienne-liscie",
+    "title": "Jesienne liście",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "",
+    "refs": [
+      { "src": "wm", "page": 86, "from": "Jesienne liście PZ:", "to": "Almanach PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-almanach",
+    "title": "Almanach",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "1 dzień", "Źródło": "Wiatry Magii" },
+    "summary": "Spędzasz jeden dzień na dostrojeniu się do naturalnego przepływu magii w okolicy. Pod koniec tego dnia możesz przewidzieć ważne sezonowe i pogodowe wydarzenia mające nadejść w ciągu roku (takie jak ostatni przymrozek, dobre albo kiepskie zbiory, suche lato, wielka burza i tym podobne).",
+    "refs": [
+      { "src": "wm", "page": 86, "from": "Almanach PZ:", "to": "Apoteoza życia PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-apoteoza-zycia",
+    "title": "Apoteoza życia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "16", "Zasięg": "Zasięg wzroku", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz ogromne ilości Ghyranu, by przywrócić życie niedawno zabitych postaci, wciągając ich dusze z powrotem do świata śmiertelników. Cele, które zginęły w przeciągu ostatniej minuty, budzą się niczym z głębokiego snu. Po doświadczeniu królestwa śmierci żyły geomancyjne. Z daleka nie możesz odróżnić konkretnych kolorów magii, ale wyczuwasz ogólną siłę każdej żyły (rozróżniasz mniejsze i większe).",
+    "refs": [
+      { "src": "wm", "page": 86, "from": "Apoteoza życia PZ:", "pageEnd": 87, "to": "Ożywczy rozrost PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-ozywczy-rozrost",
+    "title": "Ożywczy rozrost",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "7", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Napełniasz jedną roślinę albo drzewo Wiatrem Ghyran, wywołując jej gwałtowny rozrost. Cel rośnie do maksymalnej naturalnej wysokości. Możesz ją podwoić za +2 PS i dodatkową Rundę koncentracji na zaklęciu, potroić za +4 PS i 2 dodatkowe Rundy koncentracji albo pomnożyć czterokrotnie za +6 PS i 3 dodatkowe Rundy koncentracji.",
+    "refs": [
+      { "src": "wm", "page": 87, "from": "Ożywczy rozrost PZ:", "to": "Ożywczy śpiew PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-ozywczy-spiew",
+    "title": "Ożywczy śpiew",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Liczba metrów równa podwojonemu Bonusowi z Ogłady", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Ogłady)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przebudzasz albo napełniasz ożywczą energią roślinne istoty, takie jak driady, drzewce, bestie bagienne czy mięsożerne rośliny (zakładając, że tego typu stworzenia znajdują się na Obszarze). Istoty, które spały albo były w stanie spoczynku, muszą spędzić 1 Rundę na wybudzaniu się, zanim zaczną działać.",
+    "refs": [
+      { "src": "wm", "page": 87, "from": "Ożywczy śpiew PZ:", "to": "Pole cierniowe PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-mieszkancy-podziemi",
+    "title": "Mieszkańcy podziemi",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "13", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz setki małych, pomarszczonych duszków ziemi, które zabierają twoich wrogów. Na Obszarze z ziemi wyrastają niewielkie pagórki, a w każdym z nich otwiera się przejście. Przez nie wylegają na powierzchnię hordy duszków, które chwytają cele zaklęcia za nogi. Każdy cel musi zdać Test Siły albo zostanie wciągnięty pod ziemię.",
+    "refs": [
+      { "src": "wm", "page": 87, "from": "Mieszkańcy podziemi PZ:", "to": "Odszukanie żył geomancyjnych PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-odszukanie-zyl-geomancyjnych",
+    "title": "Odszukanie żył geomancyjnych",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "5", "Zasięg": "Liczba kilometrów równa półtorakrotnemu Bonusowi z Inicjatywy", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Sięgasz ku strumieniowi podziemnej magii i w umyśle formuje ci się dokładna mapa wszystkich żył geomancyjnych oraz kamiennych kręgów znajdujących się w Zasięgu. Wiedza ta zapewnia ci premię +2 PS do wszystkich Testów Nawigacji wykonywanych, by znaleźć zaplanowane lub naturalne liczbę metrów równą Sile Woli za każde +2 PS, do maksymalnie 200 metrów.",
+    "refs": [
+      { "src": "wm", "page": 87, "from": "Odszukanie żył geomancyjnych PZ:", "pageEnd": 88, "to": "Szept natury PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-szept-natury",
+    "title": "Szept natury",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Ogłady", "Źródło": "Wiatry Magii" },
+    "summary": "Komunikujesz się telepatycznie z pomniejszymi duchami rzeki czy drzewa. Aby rzucić to zaklęcie, musisz mieć bezpośredni kontakt z wybraną rzeką bądź drzewem. Odpowiedzi duchów mogą być niejasne, jeśli pytanie jest zbyt skomplikowane. Rzeczne duchy zazwyczaj odpowiedzą na pytania dotyczące wydarzeń, które miały miejsce do 2 kilometrów w górę albo w dół rzeki.",
+    "refs": [
+      { "src": "wm", "page": 88, "from": "Szept natury PZ:", "to": "Ścieżka Paranotha PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-sciezka-paranotha",
+    "title": "Ścieżka Paranotha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "4", "Zasięg": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Twoi sojusznicy bez wysiłku poruszają się w lesie. Każda istota na Obszarze otrzymuje Talent Doświadczony Wędrowiec (Lasy) (WFRP, strona 134). Jeśli ktoś już go posiada, może dodać tymczasowy +1 poziom tego Talentu oraz dodatkowy +1 za każde +2 PS. Co więcej, jeśli osiągniesz +4 PS, twoi sojusznicy poruszają się, nie zostawiając śladów, więc niemożliwe jest ich tropienie.",
+    "refs": [
+      { "src": "wm", "page": 88, "from": "Ścieżka Paranotha PZ:", "to": "Wrota ziemi PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-spiralne-schody",
+    "title": "Spiralne schody",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Zostajesz wyniesiony bezpośrednio w górę przez mgliste, spiralne schody na wysokość równą twojej Sile Woli w metrach. Wysokość schodów może zostać zwiększona o kolejną",
+    "refs": [
+      { "src": "wm", "page": 88, "from": "Spiralne schody PZ:", "pageEnd": 89, "to": "Ziemia karmicielka PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wspaniala-przemiana-colchisa",
+    "title": "Wspaniała przemiana Colchisa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Sile Woli)", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Subtelnie zmieniasz właściwości materii na Obszarze, sprawiając, że wszystkie postaci i powierzchnie stają się niepalne. Ogień na tym terenie natychmiast gaśnie, a Stany Podpalenie zostają usunięte. Przenośne źródła ognia, jak pochodnie, mogą być wniesione na obszar, ale nic, co pierwotnie padło ofiarą zaklęcia, nie może zostać podpalone czy otrzymać Obrażeń od ognia.",
+    "refs": [
+      { "src": "wm", "page": 89, "from": "Wspaniała przemiana Colchisa PZ:", "to": "Zaklęte drzewo PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zaklete-drzewo",
+    "title": "Zaklęte drzewo",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "8", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przekształcasz w drzewo siebie albo cel chcący poddać się działaniu zaklęcia. Cel widzi i słyszy normalnie, można go też zranić toporami, ogniem i innymi atakami, które uszkodziłyby drzewo. Cele, które nie chcą poddać się działaniu zaklęcia, mogą zdać Przeciętny (+20) Test Siły Woli, aby oprzeć się magii.",
+    "refs": [
+      { "src": "wm", "page": 89, "from": "Zaklęte drzewo PZ:", "to": "Zew bojowy ogrodnika PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zew-bojowy-ogrodnika",
+    "title": "Zew bojowy ogrodnika",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "9", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Sile Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Zaklęcie to można rzucić jedynie na połać ziemi. Przyzywasz niewielki krwawy las, który pokrywa Obszar. Każdy, kto znajduje się na tym terenie, natychmiast otrzymuje 10 punktów Obrażeń (modyfikowanych przez Bonus z Wytrzymałości i Punkty Pancerza) oraz Stan Krwawienie od uderzających go gałęzi i cierni. Krwawy las pozostaje w tym miejscu, dopóki nie zostanie wycięty albo spalony.",
+    "refs": [
+      { "src": "wm", "page": 89, "from": "Zew bojowy ogrodnika PZ:" }
+    ],
+    "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-blekitne-ostrza",
+    "title": "Błękitne ostrza",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Otaczasz się sferą wirujących, ostrych jak brzytwa ostrzy. Przeciwnicy Związani Walką z tobą otrzymują 3 trafienia, każde zadające 8 Obrażeń w losowe Miejsca Trafienia, rzucane w każdej Rundzie podczas Tury danego przeciwnika. Tych trafień nie można unikać ani parować. Broń o Długości Bardzo Długa albo Ogromna może zadawać ciosy z bezpiecznego dystansu, jej użytkownik nie jest wystawiony na ataki wirujących ostrzy.",
+    "refs": [
+      { "src": "wm", "page": 98, "from": "Błękitne ostrza PZ:", "to": "Błyskawica T’Essli PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-burza-shemtek",
+    "title": "Burza Shemtek",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "11", "Zasięg": "Liczba metrów równa połowie Siły Woli albo podwojony Bonus z Siły Woli", "Cel": "Podwojony Bonus z Inicjatywy albo Bonus z Inicjatywy", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Twoje ciało staje się piorunochronem mistycznej mocy. Magiczne światło wylewa się z twoich oczu i ust, kiedy twoje ciało sztywnieje z rozłożonymi szeroko rękami. Z twojego ciała strzelają błyskawice w liczbie równej dwukrotności Bonusu z Inicjatywy. Każda błyskawica to magiczny pocisk zadający +6 Obrażeń, który uderza w różne cele przed tobą. Natychmiast otrzymujesz Stan Oszołomienie.",
+    "refs": [
+      { "src": "wm", "page": 98, "from": "Burza Shemtek PZ:", "pageEnd": 99, "to": "Kometa Kasandory PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-mistral-ze-stratosfery",
+    "title": "Mistral ze stratosfery",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Promieniujesz lodowatym Wiatrem Azyr ze swojej wyciągniętej dłoni. Wybierz kierunek. Wszystkie cele w tym kierunku i w Zasięgu zaklęcia otrzymują 12 Obrażeń (ignorujących Punkty Pancerza, ale nie Bonus z Wytrzymałości). Muszą również wykonać Trudny (−20) Test Odporności z powodu wystawienia na zimno. W przypadku niepowodzenia otrzymują kary jak za pierwszą porażkę, opisane w WFRP, strona 181.",
+    "refs": [
+      { "src": "wm", "page": 99, "from": "Mistral ze stratosfery PZ:", "to": "Drugie proroctwo Amul PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-fantastyczna-przezornosc",
+    "title": "Fantastyczna przezorność",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Obszarowy (liczba metrów równa Sile Woli)", "Cel": "Rzucający", "Czas": "1 Runda", "Źródło": "Wiatry Magii" },
+    "summary": "Twoje ciało migocze i zamienia się w łącznik między sprzymierzonymi czarodziejami a niebiańskimi sferami. Każdy sojuszniczy czarodziej znajdujący się na Obszarze (nie licząc ciebie) może przerzucić pierwszy nieudany Test Splatania Magii, Rzucania Zaklęcia bądź Rozpraszania Magii. Odwrócona wersja tego zaklęcia jest nazywana Osłupieniem Solmanna.",
+    "refs": [
+      { "src": "wm", "page": 99, "from": "Fantastyczna przezorność PZ:", "to": "Gwiezdny blask PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-gwiezdny-blask",
+    "title": "Gwiezdny blask",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "8", "Zasięg": "Obszarowy (liczba metrów równa Sile Woli)", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Ściągasz światło gwiazd, by łagodnym blaskiem oświetlić okolicę wokół siebie. Niewidzialne cele na Obszarze zostają ujawnione, a ciemności (normalne i magiczne) rozproszone. Zaklęcie ujawnia również ukryte istoty i przejścia. Oświetlony gwiezdnym blaskiem obszar przemieszcza się wraz z tobą w czasie trwania zaklęcia.",
+    "refs": [
+      { "src": "wm", "page": 99, "from": "Gwiezdny blask PZ:", "to": "Klątwa losu PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-klatwa-losu",
+    "title": "Klątwa losu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "8", "Zasięg": "Liczba metrów równa połowie Siły Woli", "Cel": "1", "Czas": "1 dzień", "Źródło": "Wiatry Magii" },
+    "summary": "Na czas trwania zaklęcia twój cel otrzymuje karę −10 do wszystkich Testów. Na cel nie można rzucić więcej niż jednej klątwy jednocześnie. Musisz widzieć swój cel w czasie rzucania zaklęcia. Możesz rzucić potężniejszą wersję tego zaklęcia, zwaną Nieuchronnością przeznaczenia, jeśli osiągniesz +6 PS. Zasięg zostaje zwiększony do półtora kilometra, a twój cel traci",
+    "refs": [
+      { "src": "wm", "page": 99, "from": "Klątwa losu PZ:", "pageEnd": 100, "to": "Niechaj wieją cztery wiatry! PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-niechaj-wieja-cztery-wiatry",
+    "title": "Niechaj wieją cztery wiatry!",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "9", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "4 x Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz duchy wiatru, by powstrzymać kilka równoczesnych zagrożeń. Wybierz 4 losowe wiry (patrz strona 20) albo grupy przeciwników w Zasięgu czaru. Odpychasz każdego z nich od siebie o liczbę metrów równą twojemu Bonusowi z Siły Woli. Możesz zwiększyć ten dystans o Bonus z Siły Woli za każde +2 PS.",
+    "refs": [
+      { "src": "wm", "page": 100, "from": "Niechaj wieją cztery wiatry! PZ:", "to": "Pierwsze proroctwo Amul PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-projekcja-astralna",
+    "title": "Projekcja astralna",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Wytrzymałości", "Źródło": "Wiatry Magii" },
+    "summary": "Oddzielasz swojego ducha od ciała, które pozostaje w głębokim transie. Twój duch jest niewidzialny i może się normalnie poruszać. W tej formie możesz widzieć i słyszeć, ale nie potrafisz rzucać zaklęć ani się komunikować. Nie możesz manipulować fizycznymi przedmiotami, ale możesz przechodzić przez lite przeszkody, takie jak drzwi czy ściany.",
+    "refs": [
+      { "src": "wm", "page": 100, "from": "Projekcja astralna PZ:", "to": "Mistyczne zwierciadło PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-mistyczne-zwierciadlo",
+    "title": "Mistyczne zwierciadło",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Liczba kilometrów równa półtorakrotności Siły Woli", "Cel": "1 (maksymalnie)", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Źródło": "Wiatry Magii" },
+    "summary": "Komunikujesz się z odległym celem za pomocą zwierciadeł albo dających odbicie powierzchni, takich jak spokojna woda. Musisz znać imię celu albo sam spotkać go wcześniej. Twoje odbicie staje się widoczne w lustrze, w którym przegląda się cel, a twój głos – słyszalny. Ty z kolei możesz podobnie widzieć i słyszeć swój cel przez swoje zwierciadło.",
+    "refs": [
+      { "src": "wm", "page": 100, "from": "Mistyczne zwierciadło PZ:", "to": "Niebiańska luneta PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-niebianska-luneta",
+    "title": "Niebiańska luneta",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Inicjatywy", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz kryształowy dysk, który lewituje obok twojej głowy i porusza się wraz z tobą. Spojrzenie przez dysk pozwala ci zobaczyć wyraźnie przedmioty i stworzenia znajdujące się do pięciu kilometrów od ciebie. Dysk zapewnia również premię +2 PS do Testów Percepcji dotyczących dalekich dystansów. Soczewki negują kary za chmury czy mgłę, ale nie za ciemności.",
+    "refs": [
+      { "src": "wm", "page": 100, "from": "Niebiańska luneta PZ:", "to": "Niebiańska tarcza PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wrozba",
+    "title": "Wróżba",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Spoglądasz poprzez czas i przestrzeń. Wybierz jeden spośród trzech poniższych efektów: • Poznajesz najbardziej obiecujący moment na wykonanie przyszłego działania. MG w sekrecie rzuca za ciebie Wymagający (+0) Test Inteligencji, by określić trafność przepowiedni. Na przykład może chodzić o prognozowanie Wiatrów Magii, dobrej pogody albo zmiany warty strażników.",
+    "refs": [
+      { "src": "wm", "page": 101, "from": "Wróżba PZ:", "to": "Wyjaśnienie losu PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wyjasnienie-losu",
+    "title": "Wyjaśnienie losu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "5", "Zasięg": "Liczba metrów równa połowie Inteligencji albo Dotyk", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Zdobywasz wiedzę na temat intencji lub przeznaczenia celu. Możesz zadać MG jedno pytanie, na które da się odpowiedzieć „tak” albo „nie”, na temat tego, co cel zamierza zrobić w ciągu najbliższej godziny. Przykładowo: „Czy on zamierza coś ukraść?” albo „Czy ona zacznie walczyć w razie eskalacji sytuacji?”. Pytania typu: „Czy on ma przy sobie broń?” nie mogą być zadane, ponieważ nie są związane z intencjami celu.",
+    "refs": [
+      { "src": "wm", "page": 101, "from": "Wyjaśnienie losu PZ:", "to": "Przewidziany przeciwnik PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-przewidziany-przeciwnik",
+    "title": "Przewidziany przeciwnik",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Nie możesz otrzymać Stanu Zaskoczenie. MG musi ostrzec cię przed niebezpieczeństwem tyle Rund wcześniej, ile wynosi twój Bonus z Inicjatywy, przed wpadnięciem w zasadzkę albo znalezieniem się w podobnej sytuacji. Możesz wykorzystać ten czas, by uciec albo przygotować własną niespodziankę.",
+    "refs": [
+      { "src": "wm", "page": 101, "from": "Przewidziany przeciwnik PZ:", "to": "Pucowanie na błysk PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-pucowanie-na-blysk",
+    "title": "Pucowanie na błysk",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "1", "Zasięg": "Dotyk", "Cel": "1 przedmiot", "Czas": "Liczba minut równa Bonusowi z Inicjatywy", "Źródło": "Wiatry Magii" },
+    "summary": "Czyścisz szklany przedmiot na błysk. Jeśli obiekt to soczewki albo okno, może otrzymać tymczasowe magiczne właściwości. Za +2 PS szkło przyznaje premię +20 do Testów Wiedzy (Astronomia) podczas obserwacji nieba. Za +4 PS przyznaje premię +20 do Testów Percepcji opartej na wzroku podczas używania Talentu Percepcja Magiczna.",
+    "refs": [
+      { "src": "wm", "page": 101, "from": "Pucowanie na błysk PZ:", "to": "Szafirowy łuk PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-szafirowy-luk",
+    "title": "Szafirowy łuk",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "6", "Zasięg": "Liczba metrów równa połowie Siły Woli", "Cel": "Specjalny", "Czas": "1 Runda", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz ogromny łuk z czystego szafiru. Jest on szeroki na cztery metry i wysoki na trzy. Wszystkie stworzenia czy przedmioty, które przejdą pod łukiem, znikają w wymiarze limbo. Potem, na koniec twojej następnej Tury, znika sam łuk. Kiedy rzucisz ponownie to zaklęcie, każdy, kto wcześniej wszedł pod łuk, pojawia się z powrotem, nie zauważając upływu czasu.",
+    "refs": [
+      { "src": "wm", "page": 101, "from": "Szafirowy łuk PZ:", "to": "Sztorm Thorsena PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-sztorm-thorsena",
+    "title": "Sztorm Thorsena",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Niebios", "PZ": "11", "Zasięg": "Losowy wir", "Cel": "Obszarowy (liczba metrów równa podwojonemu Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz tornado siejące niszczycielskie spustoszenie. Cele na Obszarze otrzymują trafienie od magicznego pocisku ze współczynnikiem Obrażeń +8. Cele są również zdmuchnięte w losowych kierunkach zgodnie z zasadami zaklęcia Niechaj wieją cztery wiatry! (strona 100). To zaklęcie korzysta z zasad losowego wiru (patrz strona 20). Ulgu to oszukańczy Wiatr. Myli, przesłania i oszukuje.",
+    "refs": [
+      { "src": "wm", "page": 101, "from": "Sztorm Thorsena PZ:" }
+    ],
+    "see": ["tradycja-niebios", "wm-kolegium-niebios", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-czarne-koszmary",
+    "title": "Czarne koszmary",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz widmowy cień, by nawiedzał zacieniony obszar. Cień wywołuje Strach (1), ale nie atakuje. Za każde +2 PS możesz zwiększyć wartość Strachu o 1, do maksymalnie Strach (4). Po rzuceniu zaklęcia poddany mu cień staje się magiczny i pozostaje na miejscu, nawet jeżeli zostanie oświetlony.",
+    "refs": [
+      { "src": "wm", "page": 110, "from": "Czarne koszmary PZ:", "to": "Dezorientowanie PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-dezorientowanie",
+    "title": "Dezorientowanie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Jeżeli cel nie zda Wymagającego (+0) Testu Siły Woli, popadnie w konfuzję. Rzuć 1k10, aby określić zachowanie celu na czas trwania zaklęcia:",
+    "refs": [
+      { "src": "wm", "page": 110, "from": "Dezorientowanie PZ:", "to": "Dusiciel PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-glebokie-kieszenie",
+    "title": "Głębokie kieszenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "5", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Umieszczasz jeden przedmiot w kieszonkowym wymiarze, przez co staje się on pozbawiony wagi i niewidzialny. Pojemniki liczą się jako jeden przedmiot, nawet jeśli są pełne.",
+    "refs": [
+      { "src": "wm", "page": 110, "from": "Głębokie kieszenie PZ:", "to": "Całun niewidzialności PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-cienisty-zagajnik",
+    "title": "Cienisty zagajnik",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Inicjatywie)", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Tworzysz obszar, na którym wszystkie cienie są widoczne, nawet te rzucane przez niewidzialne istoty albo eteryczne manifestacje. Niewidzialnych przeciwników można więc dostrzec zwykłymi zmysłami. Ataki przeciwko tak odkrytym przeciwnikom otrzymują karę −10. Istoty opętane przez demony albo duchy rzucają kilka cieni – jeden swój, a drugi swojego posiadacza.",
+    "refs": [
+      { "src": "wm", "page": 110, "from": "Cienisty zagajnik PZ:", "pageEnd": 111, "to": "Luka w pamięci PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-materia-cienia",
+    "title": "Materia cienia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "9", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Specjalny", "Źródło": "Wiatry Magii" },
+    "summary": "Sprawiasz, że cel staje się niewidzialny i częściowo nierzeczywisty. Cel musi stać całkowicie w cieniu, powstałym przez zablokowanie źródła światła jakimś przedmiotem. Całkowite ciemności się nie liczą. Celu nie da się fizycznie zaatakować, popchnąć ani dotknąć w żaden sposób. Magiczne ataki są rozpatrywane normalnie. Cel może atakować i dotykać fizyczne obiekty bez żadnych problemów.",
+    "refs": [
+      { "src": "wm", "page": 111, "from": "Materia cienia PZ:", "to": "Most z cieni PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-most-z-cieni",
+    "title": "Most z cieni",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "1 Runda", "Źródło": "Wiatry Magii" },
+    "summary": "Przenosisz grupę zgadzających się na to celów przez powietrze. Cele, otulone cieniami, lecą do wybranego przez ciebie miejsca, które widzisz, znajdującego się nie dalej niż liczba metrów równa twojej Sile Woli. Dystans jest odmierzany od początkowej pozycji przenoszonych osób. Możesz lecieć wraz z grupą, jeśli znajdujesz się na Obszarze zaklęcia.",
+    "refs": [
+      { "src": "wm", "page": 111, "from": "Most z cieni PZ:", "to": "Retroaktywna iluzja Ribaulda PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-retroaktywna-iluzja-ribaulda",
+    "title": "Retroaktywna iluzja Ribaulda",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "11", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Obiekt musi mieć maksymalne Obciążenie równe 1, plus 1 za każde +2 PS osiągnięte w twoim Teście Rzucania Zaklęcia. Przedmiotu nie da się znaleźć za pomocą Testu Percepcji. Można go wyjąć w ramach Akcji. Jeżeli zaklęcie skończy się, zanim przedmiot zostanie wyjęty z kieszonkowego wymiaru, obiekt przepada na zawsze.",
+    "refs": [
+      { "src": "wm", "page": 111, "from": "Retroaktywna iluzja Ribaulda PZ:", "to": "Iluzja PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-jama-tarnusa",
+    "title": "Jama Tarnusa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Powodujesz, że w ziemi otwiera się czarna jama, głęboka i szeroka na wielkość Obszaru. Cele stojące na dziurze albo przy niej muszą zdać Wymagający (+0) Test Uniku, by nie wpaść do środka. Znikoma Porażka pozwala ofierze chwycić się krawędzi jamy. Kiedy zaklęcie się kończy, dziura zamyka się, a ofiary w środku zostają zmiażdżone i otrzymują 20 punktów Obrażeń.",
+    "refs": [
+      { "src": "wm", "page": 111, "from": "Jama Tarnusa PZ:", "to": "Krok przez cienie PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-szare-skrzydla",
+    "title": "Szare skrzydła",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1 (maksymalnie)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz stado szarych ptaków, które teleportują ciebie albo wybrany pojedynczy cel na dystans nie większy niż sto metrów od obecnej pozycji celu. Cel może przemieścić się przez lite przedmioty, nawet jeśli nie widzisz miejsca, do którego ma dotrzeć. Za każde +2 PS osiągnięte w twoim Teście Rzucania Zaklęcia możesz zwiększyć zasięg teleportacji o 100 metrów.",
+    "refs": [
+      { "src": "wm", "page": 112, "from": "Szare skrzydła PZ:", "to": "Róg Andara PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-rog-andara",
+    "title": "Róg Andara",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "5", "Zasięg": "Obszarowy (liczba metrów równa Ogładzie)", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz potężny huk rogu, który wpływa na każdego w Obszarze zaklęcia. Przyjazne cele otrzymują premię +2 PS do Testów Opanowania i Dowodzenia dzięki zwiększonemu morale. Wrogowie dostają karę −2 PS do Testów Opanowania i Dowodzenia z powodu ogarniającej ich rozpaczy. Wrogowie muszą też natychmiast spróbować oprzeć się Strachowi (1). Neutralne cele nie odczuwają żadnych skutków zaklęcia.",
+    "refs": [
+      { "src": "wm", "page": 112, "from": "Róg Andara PZ:", "to": "Rumak z cieni PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zdrajca-tarn",
+    "title": "Zdrajca Tarn",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "12", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przekonujesz wroga do zmiany stron. Jeżeli cel przegra Test Przeciwstawny Siły Woli, zaczyna uważać cię za sojusznika, a swoich dawnych sojuszników – za wrogów. Za każdym razem, kiedy cel zostaje poproszony, by zaatakować dawnego sojusznika, może wykonać Wymagający (+0) Test Opanowania, aby spróbować przełamać zaklęcie. Cele zaklęcia nie wykonują poleceń, które w oczywisty sposób miałyby charakter samobójczy.",
+    "refs": [
+      { "src": "wm", "page": 113, "from": "Zdrajca Tarn PZ:", "to": "Zwodniczy wygląd PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zwodniczy-wyglad",
+    "title": "Zwodniczy wygląd",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Zmieniasz wygląd celu. Cele, które nie chcą się poddać działaniu tego zaklęcia, mogą oprzeć się, wygrawszy Wymagający (+0) Test Przeciwstawny Siły Woli. Wybierz jeden z poniższych efektów: • Zwiększasz lub zmniejszasz atrakcyjność celu, zmieniając jego Ogładę o +10 lub −10. • Cel wydaje się martwy, nawet przy dokładnym zbadaniu. Jego zmysły wciąż działają, ale nie może mówić ani się poruszać.",
+    "refs": [
+      { "src": "wm", "page": 113, "from": "Zwodniczy wygląd PZ:", "to": "Taniec rozpaczy PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-taniec-rozpaczy",
+    "title": "Taniec rozpaczy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "13", "Zasięg": "Obszarowy (liczba metrów równa Sile Woli)", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz pozbawione strun skrzypce, które sprawiają, że na przekór wszystkiemu twoi wrogowie rzucają się w wir niekontrolowanego tańca. Cele mogą spróbować zdać Wymagający (+0) Test Siły Woli, aby oprzeć się tej potrzebie. Poddani działaniu zaklęcia wrogowie nie mogą wykonywać Ruchu ani Akcji, o ile wcześniej nie zdadzą Trudnego (−20) Testu Atletyki albo Wymagającego (+0) Testu Kuglarstwa (Taniec).",
+    "refs": [
+      { "src": "wm", "page": 113, "from": "Taniec rozpaczy PZ:", "to": "Uciszenie PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-uciszenie",
+    "title": "Uciszenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "3", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1 i Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Tworzysz wygłuszającą dźwięki aurę Ulgu, która otacza cel i przemieszcza się wraz z nim. Zaklęcie nie może być rzucone na cel, który tego nie chce, ale może być rzucone na przedmiot, który da się podnieść i przenosić po rzuceniu zaklęcia. Czar ma trzy odmiany; rzucając zaklęcie, należy wybrać jedną z nich: • Żaden dźwięk nie może opuścić Obszaru, ale dźwięki wciąż dostają się do środka.",
+    "refs": [
+      { "src": "wm", "page": 113, "from": "Uciszenie PZ:", "to": "Wędrujący cień PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wedrujacy-cien",
+    "title": "Wędrujący cień",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Twój cień oddziela się od ciała i kierowany przez ciebie samodzielnie przemieszcza się w tempie wynikającym z twojej Szybkości. Musisz poświęcić Akcję, aby nim pokierować, w przeciwnym razie będzie stał w miejscu. Możesz widzieć, słyszeć i czuć zapachy z miejsca, w którym znajduje się twój cień, ale nie możesz stamtąd rzucać zaklęć.",
+    "refs": [
+      { "src": "wm", "page": 113, "from": "Wędrujący cień PZ:", "to": "Większa iluzja PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wieksza-iluzja",
+    "title": "Większa iluzja",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "14", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Inicjatywy)", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "• SHYISH • Ametystowy Wiatr Magii i Tradycja Śmierci O nie, znowu? Tylko nie to, Otha! Myślałem, że zaprosiłaś mnie na miłą popołudniową herbatkę pośród nagrobków, a nie na kolejną interwencję. Słuchaj, ja rozumiem – istnieją „wątpliwości” wobec ścieżki, którą podążam, a twoi mentorzy pewnie opowiedzieli ci o kilku sprawach – sprawach, które nie mają nic wspólnego z prawdą! Nie uciszaj mnie!",
+    "refs": [
+      { "src": "wm", "page": 113, "from": "Większa iluzja PZ:" }
+    ],
+    "see": ["tradycja-cieni", "wm-kolegium-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-dziki-krewniak-zandoxa",
+    "title": "Dziki krewniak Zandoxa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "5", "Zasięg": "Specjalny", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz dwa ogary stróżujące, stworzone z fioletowego cienia. Psów nie da się dostrzec, po prostu na nie patrząc, ale postać, która zda Trudny (−20) Test Percepcji, może na chwilę ujrzeć ogary jako śliniące się bestie o ostrych jak igły kłach. W twojej Turze psy mogą zaatakować wrogów znajdujących się w promieniu 4 metrów od ciebie.",
+    "refs": [
+      { "src": "wm", "page": 122, "from": "Dziki krewniak Zandoxa PZ:", "to": "Kosa żniwiarza PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-krysztalowy-labirynt",
+    "title": "Kryształowy labirynt",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "13", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Więzisz wrogów w legendarnym kryształowym labiryncie, który istnieje w Eterze. Cele znikają i nie można ich skrzywdzić ani wpłynąć na nie w żaden sposób. Każda uwięziona ofiara musi rzucić 1k10 na koniec każdej swojej kolejnej Tury i sprawdzić wynik w tabeli:",
+    "refs": [
+      { "src": "wm", "page": 122, "from": "Kryształowy labirynt PZ:", "to": "Akceptacja przeznaczenia PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-akceptacja-przeznaczenia",
+    "title": "Akceptacja przeznaczenia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Obszarowy (liczba metrów równa podwojonemu Bonusowi z Siły Woli)", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Swoimi słowami dodajesz towarzyszom śmiałości. Sojusznicy na Obszarze działania zaklęcia stają się niewrażliwi na Strach na czas trwania zaklęcia, a jeśli znajdą się pod wpływem Grozy, zamiast tego stosuje się zasady Strachu. Co więcej, wszystkie Czynniki Psychologiczne wywołane przez żal zostają trwale usunięte.",
+    "refs": [
+      { "src": "wm", "page": 122, "from": "Akceptacja przeznaczenia PZ:", "to": "Amarant PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-amarant",
+    "title": "Amarant",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "7", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Twoja skóra przybiera delikatny fioletowy odcień, kiedy stajesz się bardziej odporny na śmierć i spaczenie. Wyniki w Tabeli Ran Krytycznych są w twoim przypadku modyfikowane o −10, otrzymujesz również Talenty Odporny na (Trucizny), Odporny na (Choroby), Odporny na (Chaos). Jeżeli posiadasz już któryś z tych Talentów, otrzymujesz +1 jego poziom za każde osiągnięte +2 PS.",
+    "refs": [
+      { "src": "wm", "page": 122, "from": "Amarant PZ:", "pageEnd": 123, "to": "Pieszczota Laniph PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-podporzadkowanie-duchow",
+    "title": "Podporządkowanie duchów",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Do wschodu słońca", "Źródło": "Wiatry Magii" },
+    "summary": "Podporządkowujesz sobie istoty posiadające zarówno Cechę Stworzenia Ożywieniec, jak i Eteryczny. Wybierz jeden z poniższych efektów: • Możesz rozkazywać wszystkim celom, które przegrają Wymagający (+0) Test Przeciwstawny Siły Woli, i nakazać duchom uciec lub walczyć, ale jedynie zaklęcie Ukojenie ducha (strona 125) może je ułożyć na spoczynek. • Przyzywasz tyle duchów (WFRP, strona 331), ile osiągnąłeś PS.",
+    "refs": [
+      { "src": "wm", "page": 123, "from": "Podporządkowanie duchów PZ:", "to": "Popiół i pył PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-popiol-i-pyl",
+    "title": "Popiół i pył",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "9", "Zasięg": "Losowy wir", "Cel": "Obszarowy (liczba metrów równa podwojonemu Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz wirującą chmurę duszącego pyłu. Cele na Obszarze działania otrzymują 8 Obrażeń, które ignorują Punkty Pancerza, i zaczynają się dusić (WFRP, strona 181) do momentu, aż wyjdą z chmury. Zaklęcie korzysta z zasad losowych wirów (strona 20). Jeśli osiągniesz +4 PS, możesz w środku chmury przyzwać Purpurowe Słońce Xereusa.",
+    "refs": [
+      { "src": "wm", "page": 123, "from": "Popiół i pył PZ:", "to": "Odrętwienie PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-odretwienie",
+    "title": "Odrętwienie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba minut albo dni równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Powodujesz, że jedna z kończyn celu obumiera. Wybierasz kończynę, która staje się kompletnie bezużyteczna na liczbę minut równą twojemu Bonusowi z Siły Woli i jest traktowana jak amputowana (WFRP, strona 180). Zaklęcie można zamiast tego rzucić na grób jako glif ochronny. Pierwsza osoba, która naruszy miejsce pochówku, pada ofiarą „klątwy hien cmentarnych”. Wylosuj kończynę ofiary, która padnie efektem zaklęcia.",
+    "refs": [
+      { "src": "wm", "page": 123, "from": "Odrętwienie PZ:", "to": "Odsłonięty Shyish PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-odsloniety-shyish",
+    "title": "Odsłonięty Shyish",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "4", "Zasięg": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Inicjatywy", "Źródło": "Wiatry Magii" },
+    "summary": "Stajesz się świadom wszelkiej śmierci, do której doszło na Obszarze zaklęcia w przeciągu ostatniego miesiąca. Każde +1 PS wydłuża ten okres o kolejny miesiąc. Poznajesz liczbę i rodzaj stworzeń oraz to, kiedy umarły, ale nie ich imiona ani przyczynę śmierci. Jeśli znasz imię osoby, która zmarła na tym Obszarze, możesz zadać jej jedno pytanie za każde +2 PS.",
+    "refs": [
+      { "src": "wm", "page": 123, "from": "Odsłonięty Shyish PZ:", "to": "Ostatnie słowa PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-przeznaczenie-bjuny",
+    "title": "Przeznaczenie Bjuny",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "8", "Zasięg": "Liczba metrów równa połowie Siły Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Źródło": "Wiatry Magii" },
+    "summary": "Cel zaczyna się histerycznie śmiać i przez to może się nawet zadławić na śmierć. W każdej Rundzie musi zdać Wymagający (+0) Test Opanowania albo otrzymuje Stan Oszołomienie oraz Obrażenia równe jego Bonusowi z Siły +6, które ignorują Punkty Pancerza. Te Obrażenia mają 50% szansy na trafienie w głowę i 50% szansy na trafienie w korpus.",
+    "refs": [
+      { "src": "wm", "page": 124, "from": "Przeznaczenie Bjuny PZ:", "to": "Purpurowy całun PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-telepatia",
+    "title": "Telepatia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "1", "Zasięg": "100 metrów", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Wykorzystując plan duchowy, wysyłasz telepatyczną wiadomość innemu czarodziejowi Tradycji Ametystu. Zaklęcie Uwięzienie duszy niweluje ograniczenie zasięgu. Próby komunikacji są niełatwe. Postać, która otrzyma telepatyczną wiadomość, musi zdać Wymagający (+0) Test Intuicji, by zrozumieć przekaz. Zamiast tego zaklęcie może zostać wykorzystane do odczytania powierzchownych myśli innego czarodzieja Kolegium Ametystu.",
+    "refs": [
+      { "src": "wm", "page": 124, "from": "Telepatia PZ:", "to": "Posłaniec śmierci PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-posmak-smierci",
+    "title": "Posmak śmierci",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "7", "Zasięg": "Liczba metrów równa połowie Siły Woli", "Cel": "1 + Obszarowy (Specjalny)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Sprawiasz, że żywi przeciwnicy stają się w pełni świadomi swojej własnej śmiertelności. Twój główny cel musi wykonać Test z powodu zetknięcia się z Pomniejszym Źródłem Spaczenia (WFRP, strona 182), a następnie zdać Wymagający (+0) Test Opanowania, albo otrzymuje Stan Utrata Przytomności.",
+    "refs": [
+      { "src": "wm", "page": 124, "from": "Posmak śmierci PZ:", "to": "Prędkość Lykos PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-predkosc-lykos",
+    "title": "Prędkość Lykos",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "3", "Zasięg": "Liczba metrów równa połowie Inicjatywy", "Cel": "1", "Czas": "1 Runda", "Źródło": "Wiatry Magii" },
+    "summary": "Napełniasz siebie albo inny cel nadnaturalną szybkością. Cel może w swojej następnej Turze przemieścić się na odległość 100 metrów i wciąż wykonać swoją Akcję. Przeszkody i teren normalnie ograniczają wykonywanie Ruchu. Cele, które zginą, będąc pod działaniem tego zaklęcia, mogą natychmiast wykonać dodatkową Akcję, zanim umrą.",
+    "refs": [
+      { "src": "wm", "page": 124, "from": "Prędkość Lykos PZ:", "pageEnd": 125, "to": "Uświęcenie PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-uswiecenie",
+    "title": "Uświęcenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "10", "Zasięg": "Dotyk", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Rozrysowujesz magiczny krąg, nasycony Shyish, tworząc nieprzeniknioną barierę dla ożywieńców. Istoty z Cechą Stworzenia Ożywieniec nie mogą wejść do środka kręgu ani go opuścić.",
+    "refs": [
+      { "src": "wm", "page": 125, "from": "Uświęcenie PZ:", "to": "Uwięzienie duszy PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-uwiezienie-duszy",
+    "title": "Uwięzienie duszy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "12", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Specjalny", "Źródło": "Wiatry Magii" },
+    "summary": "Więzisz duszę celu w butelce, fiolce albo sakiewce. Ciało celu pozostaje w niekończącej się śpiączce, dopóki zbiornik z duszą nie zostanie otwarty w jego pobliżu przez czarodzieja Tradycji Ametystu albo kapłana Morra. Pogrążone w śpiączce ciała muszą być karmione i pojone albo w końcu umrą. Możesz porozumiewać się telepatycznie z uwięzioną duszą.",
+    "refs": [
+      { "src": "wm", "page": 125, "from": "Uwięzienie duszy PZ:", "to": "Wyssanie życia PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-ukojenie-ducha",
+    "title": "Ukojenie ducha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "5", "Zasięg": "Liczba metrów równa połowie Inicjatywy", "Cel": "1", "Czas": "3 Rundy", "Źródło": "Wiatry Magii" },
+    "summary": "Otaczasz zjawę Shyish, by skruszyć więzi łączące ją ze światem. Istoty posiadające zarówno Cechę Stworzenia Ożywieniec, jak i Eteryczny muszą w każdej Rundzie zdać Wymagający (+0) Test Opanowania albo otrzymują Stan Oszołomienie, kiedy są zmuszone skonfrontować się z naturą swojej egzystencji. Duchy, które mają 3 poziomy Stanu Oszołomienie, odchodzą ze świata śmiertelników.",
+    "refs": [
+      { "src": "wm", "page": 125, "from": "Ukojenie ducha PZ:", "to": "Upływ lat PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-uplyw-lat",
+    "title": "Upływ lat",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "3", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Możesz sprawić, że niemagiczny przedmiot gwałtownie się starzeje i rozpada w pył. Maksymalne Obciążenie takiego przedmiotu wynosi 2 plus 1 za każde +2 PS osiągnięte w Teście Rzucania Zaklęcia. Przedmioty z Zaletą Wytrzymały nie rozpadają się, ale zamiast tego tracą wszystkie Zalety. Możesz rzucić to zaklęcie na żywe stworzenie, jeśli osiągniesz przynajmniej +4 PS.",
+    "refs": [
+      { "src": "wm", "page": 125, "from": "Upływ lat PZ:", "to": "Uścisk Iyrtu PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-uscisk-iyrtu",
+    "title": "Uścisk Iyrtu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Na twoich rękach pojawiają się rękawice Shyish, dające ci niezwykłą miażdżącą moc. Twoja Siła rośnie o +10 za każdy +1 PS. Automatycznie zdajesz Testy ataków w Zapasach (jeśli nie zdasz Testu, przyjmij, że osiągnąłeś +0 PS). Widzę, że zebrane przede mną młode umysły są niczym procesja akolitów niosących migoczące świece przez pełną przeciągów świątynię. Wy jednak macie w swoich sercach bardzo liche płomyki.",
+    "refs": [
+      { "src": "wm", "page": 125, "from": "Uścisk Iyrtu PZ:" }
+    ],
+    "see": ["tradycja-smierci", "wm-kolegium-smierci", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-cialo-z-plomieni",
+    "title": "Ciało z płomieni",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Wytrzymałości", "Źródło": "Wiatry Magii" },
+    "summary": "Twoje ciało otaczają płomienie, a twoja krew staje się piroforyczna. Cele próbujące cię pochwycić lub wejść z tobą w Zapasy otrzymują 8+PS Obrażeń i w każdej Rundzie muszą zdać Trudny (−20) Test Opanowania, a w przypadku niepowodzenia będą musiały cię puścić. W każdej Rundzie przeciwnik, z którym jesteś w Zapasach, otrzymuje 1 poziom Stanu Podpalenie oraz 8+PS dodatkowych Obrażeń.",
+    "refs": [
+      { "src": "wm", "page": 134, "from": "Ciało z płomieni PZ:", "to": "Fascynujący płomień PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-fascynujacy-plomien",
+    "title": "Fascynujący płomień",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "3", "Zasięg": "Liczba metrów równa połowie Siły Woli", "Cel": "1 ogień", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Powodujesz, że płomienie zaczynają tańczyć i hipnotyzują obserwatorów. Celem zaklęcia nie może być źródło ognia większe niż pochodnia. Jedna wybrana losowo postać, która patrzy w kierunku płomieni, musi zdać Wymagający (+0) Test Opanowania albo otrzymuje 3 poziomy Stanu Oszołomienie.",
+    "refs": [
+      { "src": "wm", "page": 134, "from": "Fascynujący płomień PZ:", "to": "Gniew PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-gniew",
+    "title": "Gniew",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "2", "Zasięg": "Liczba metrów równa połowie Inicjatywy", "Cel": "1", "Czas": "Liczba godzin albo dni, albo tygodni równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "",
+    "refs": [
+      { "src": "wm", "page": 134, "from": "Gniew PZ:", "to": "Burza magmy PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-burza-magmy",
+    "title": "Burza magmy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "13", "Zasięg": "Losowy wir", "Cel": "Obszarowy (liczba metrów równa podwojonemu Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Podpalasz ziemię i przyzywasz niszczycielski wir stopionej skały. Cele na Obszarze działania zaklęcia otrzymują 2 poziomy Stanu Podpalenie i zostają trafione przez magiczny pocisk o współczynniku Obrażeń +12. Zaklęcie korzysta z zasad losowych wirów (strona 20). W każdej Rundzie, w której wir przemieści się o 8 lub mniej metrów, tworzy dodatkowy 1 mniejszy wir za każde +2 PS (maksymalnie 3 wiry).",
+    "refs": [
+      { "src": "wm", "page": 134, "from": "Burza magmy PZ:", "to": "Burza ognia PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-burza-ognia",
+    "title": "Burza ognia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Specjalny", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz kolumnę ognia, która wystrzeliwuje z ziemi. Burza ma 2 metry średnicy i 2 metry wysokości. Za każde osiągnięte +2 PS możesz zwiększyć średnicę burzy o 1 metr i jej wysokość o 2 metry. Cele stojące w miejscu, w którym pojawia się ogień, otrzymują trafienie magicznym pociskiem o współczynniku Obrażeń +8 i dostają 3 poziomy Stanu Podpalenie.",
+    "refs": [
+      { "src": "wm", "page": 134, "from": "Burza ognia PZ:", "pageEnd": 135, "to": "Kuźnia Tarnusa PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-kuznia-tarnusa",
+    "title": "Kuźnia Tarnusa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1 kuźnia", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Kładziesz dłonie na nierozpalonych węglach kuźni, napełniając je Aqshy i sprawiając, że zaczynają palić się z nadnaturalną intensywnością. Każdy Test Rzemiosła (Kowalstwo) wykonywany w czasie trwania tego zaklęcia otrzymuje premię +1 PS, wliczając w to Testy konieczne do tworzenia magicznych przedmiotów (patrz Archiwa Imperium tom II).",
+    "refs": [
+      { "src": "wm", "page": 135, "from": "Kuźnia Tarnusa PZ:", "to": "Niegasnący płomień PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-niegasnacy-plomien",
+    "title": "Niegasnący płomień",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "3", "Zasięg": "Liczba metrów równa połowie Inicjatywy", "Cel": "1 ogień", "Czas": "Liczba godzin albo dni, albo tygodni, albo miesięcy równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Sprawiasz, że wybranego przez ciebie zwykłego ognia nie da się ugasić żadnym sposobem. Cel może być rozmiaru ogniska i będzie palił się przez liczbę godzin równą twojemu Bonusowi z Siły Woli. Czas trwania zaklęcia można zwiększyć do liczby dni przy +2 PS, liczby tygodni przy +4 PS albo liczby miesięcy przy +6 PS osiągniętych w Teście Rzucania Zaklęcia. W czasie trwania zaklęcia ogień nie pochłania paliwa.",
+    "refs": [
+      { "src": "wm", "page": 135, "from": "Niegasnący płomień PZ:", "to": "Oczyszczający płomień PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-krwawe-miecze",
+    "title": "Krwawe miecze",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz magiczny czerwony miecz, który zawisa w powietrzu przed tobą. Za każde osiągnięte +2 PS w Teście Rzucania Zaklęcia możesz przyzwać dodatkowy miecz (maksymalnie 6 mieczy). W każdej kolejnej Rundzie możesz wydać swoją Akcję, by pokierować miecze przeciwko widzianym przez ciebie celom w Zasięgu. Dany cel może być zaatakowany jednocześnie przez jeden miecz.",
+    "refs": [
+      { "src": "wm", "page": 135, "from": "Krwawe miecze PZ:", "pageEnd": 136, "to": "Płonąca głowa PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-plonaca-glowa",
+    "title": "Płonąca głowa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Ciskasz kulą ognia o średnicy nieco ponad pół metra i kształcie płonącej głowy. Ognisty czerep przelatuje w linii prostej, śmiejąc się obłąkańczo, i trafia we wszystkie cele na swojej drodze, dopóki nie dotrze do krańca zasięgu zaklęcia. Cele otrzymują trafienie magicznym pociskiem o współczynniku Obrażeń +4 bądź +0, jeśli cel zda Wymagający (+0) Test Uniku.",
+    "refs": [
+      { "src": "wm", "page": 136, "from": "Płonąca głowa PZ:", "to": "Pokrewne dusze PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-pokrewne-dusze",
+    "title": "Pokrewne dusze",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "4", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz pomniejszego żywiołaka, by bronił twojego obozu. Musisz włożyć ręce w ognisko i otrzymać przez to 6 Obrażeń pomniejszonych o twój Bonus z Wytrzymałości, by wyciągnąć z niego niewielką, humanoidalną, płomienistą istotę o węgielkowych oczach. Żywiołak ma Szybkość 3, Walkę Wręcz równą twojej Sile Woli i atakuje, zadając Obrażenia +6, posiada również Cechę Stworzenia Strach (1).",
+    "refs": [
+      { "src": "wm", "page": 136, "from": "Pokrewne dusze PZ:", "to": "Pożoga zagłady U’zhula PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-ognisty-posmak",
+    "title": "Ognisty posmak",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "2", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1 garnek, dzban albo butelka", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Sprawiasz, że wybrane jedzenie albo płyn przybierają stan bardziej termogeniczny. Wybierz jeden z poniższych efektów: • Jedzenie w garnku staje się niezwykle ostre. Zjedzenie go wymaga Łatwego (+40) Testu Odporności, by uniknąć późniejszych problemów żołądkowych. • Litr płynu w dzbanie zmienia się w mocny alkohol. Płyn zachowuje nutkę pierwotnego posmaku.",
+    "refs": [
+      { "src": "wm", "page": 136, "from": "Ognisty posmak PZ:", "to": "Płomienista nawałnica Ygethmora PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-plomienista-nawalnica-ygethmora",
+    "title": "Płomienista nawałnica Ygethmora",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "12", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Sile Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Tworzysz potężną nawałnicę iskier i żaru. Cele na Obszarze działania zaklęcia otrzymują w każdej Rundzie 8+PS Obrażeń i muszą zdać Wymagający (+0) Test Atletyki albo otrzymują Stan Powalenie. Łatwopalne przedmioty i elementy terenu na Obszarze mają w każdej Rundzie 25% szans na zapalenie się. Jedynie twarda osłona zapewnia schronienie przed efektami ognistej nawałnicy.",
+    "refs": [
+      { "src": "wm", "page": 136, "from": "Płomienista nawałnica Ygethmora PZ:", "to": "Płomienna zasłona PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wrzaca-krew",
+    "title": "Wrząca krew",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "5", "Zasięg": "Dotyk", "Cel": "1", "Czas": "1 Runda", "Źródło": "Wiatry Magii" },
+    "summary": "Sprawiasz, że krew celu, który nie zda Problematycznego (−10) Testu Odporności, zaczyna się gotować. Ofiara natychmiast dostaje 2 poziomy Stanu Oślepienie z powodu bólu i na początku swojej Tury otrzymuje 10 +PS Obrażeń (które ignorują Punkty Pancerza, ale nie Bonus z Wytrzymałości).",
+    "refs": [
+      { "src": "wm", "page": 137, "from": "Wrząca krew PZ:", "to": "Wzniecenie płomieni PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wzniecenie-plomieni",
+    "title": "Wzniecenie płomieni",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "2", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "1 Runda", "Źródło": "Wiatry Magii" },
+    "summary": "Subtelnie zmieniasz właściwości fizyczne obiektów, sprawiając, że stają się one bardziej łatwopalne. Wszystko na Obszarze, co normalnie nie byłoby łatwopalne, może się zapalić, nawet woda czy kamień. Wszystko na Obszarze, co już było łatwopalne, otrzymuje dodatkowe +PS Obrażeń od ognia oraz dodatkowy poziom Stanu Podpalenie, kiedy miałoby je otrzymać.",
+    "refs": [
+      { "src": "wm", "page": 137, "from": "Wzniecenie płomieni PZ:", "to": "Zapłon PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zaplon",
+    "title": "Zapłon",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "3", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Powodujesz, że wybrany przedmiot lub osoba zaczyna się palić. Cel otrzymuje 2 poziomy Stanu Podpalenie. Jeśli rzucisz Zapłon na cel, który już ma Stan Podpalenie, możesz zamiast tego przenieść ogień na innych. Rozdziel 3 poziomy Stanu Podpalenie między osoby znajdujące się w promieniu 2 metrów od celu.",
+    "refs": [
+      { "src": "wm", "page": 137, "from": "Zapłon PZ:", "to": "Żar serc PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-prazacy-gorac",
+    "title": "Prażący gorąc",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "6", "Zasięg": "Obszarowy (liczba metrów równa Sile Woli)", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przeklinasz twoich przeciwników, zsyłając na nich wysuszającą gorączkę. Wrogie cele na Obszarze działania zaklęcia otrzymują co Rundę Stan Zmęczenie za każdym razem, kiedy próbują biec, szarżować albo uciekać. Zdjęcie pancerza i ubrania pozwala na usunięcie 1 poziomu Stanu Zmęczenie otrzymanego w ten sposób.",
+    "refs": [
+      { "src": "wm", "page": 137, "from": "Prażący gorąc PZ:", "to": "Przypalenie PZ:" }
+    ],
+    "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-klatwa-anraheir",
+    "title": "Klątwa Anraheir",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz z ziemi niewielkie duszki, które prześladują i odwracają uwagę twoich wrogów. Duszki nie powodują Obrażeń, ale wrogie cele znajdujące się na Obszarze działania zaklęcia otrzymują karę −2 do Szybkości oraz −20 do Walki Wręcz, Umiejętności Strzeleckich i Zwinności. Złośliwe duszki podążają za celami, które opuszczą Obszar działania zaklęcia, ale takie ofiary otrzymują jedynie karę −1 i −10 do Atrybutów.",
+    "refs": [
+      { "src": "wm", "page": 146, "from": "Klątwa Anraheir PZ:", "to": "Bursztynowa włócznia PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-bursztynowy-trans",
+    "title": "Bursztynowy trans",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "4", "Zasięg": "Liczba metrów równa Inicjatywie", "Cel": "1", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przemieniasz swój cel w posąg zrobiony z przezroczystego bursztynu. Cel może spróbować odeprzeć zaklęcie dzięki zdanemu Trudnemu (−20) Testowi Opanowania. Bursztynowego posągu nie można przesunąć ani uszkodzić, nawet przez choroby czy trucizny, ale może się on leczyć, zarówno naturalnie, jak i magicznie. Zaklęcie kończy się, jeśli posąg zostanie zaatakowany, ale pierwszy cios nie zadaje mu żadnych Obrażeń.",
+    "refs": [
+      { "src": "wm", "page": 146, "from": "Bursztynowy trans PZ:", "pageEnd": 147, "to": "Oczy watahy PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-oczy-watahy",
+    "title": "Oczy watahy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "3", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Pozwalasz celowi na patrzenie przez twoje oczy. Cel może dowolnie decydować, którą parą oczu chce w danej chwili widzieć, zmieniając perspektywę, kiedy tylko chce, niezależnie od dzielącej was odległości. Twój zasięg wzroku może być pomocny przy rzucaniu zaklęć takich jak teleportacja. Cel nie może jednak rzucać czarów poprzez twoje ciało.",
+    "refs": [
+      { "src": "wm", "page": 147, "from": "Oczy watahy PZ:", "to": "Podążanie za tropem PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-podazanie-za-tropem",
+    "title": "Podążanie za tropem",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Inicjatywie", "Źródło": "Wiatry Magii" },
+    "summary": "Twój zmysł węchu się wyostrza i dostosowuje do naturalnego środowiska. Otrzymujesz premię +20 do Testów Tropienia i Percepcji opartych na węchu, wliczając w to Testy związane z Talentem Percepcja Magiczna, by wywęszyć magię. Możesz wywęszyć Zepsucie i mutacje w roślinach, zwierzętach oraz zwierzęcych odchodach.",
+    "refs": [
+      { "src": "wm", "page": 147, "from": "Podążanie za tropem PZ:", "to": "Księżyce łowcy PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-ksiezyce-lowcy",
+    "title": "Księżyce łowcy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Sile Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Wyjesz do krwistoczerwonych księżyców, by dodać sił sobie i swoim sojusznikom. Wszyscy sojusznicy na Obszarze działania zaklęcia otrzymują premię +1 do Szybkości oraz +10 do Siły i Wytrzymałości.",
+    "refs": [
+      { "src": "wm", "page": 147, "from": "Księżyce łowcy PZ:", "to": "Mowa zwierząt PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-msciwy-kaptur",
+    "title": "Mściwy kaptur",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "7", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa podwojonemu Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Otacza cię kaptur bursztynowego światła, który osłabia i przekierowuje niemagiczne ataki. Jeśli atak miałby cię trafić, wykonaj Wymagający (+0) Test Opanowania. Jeżeli ci się powiedzie, Obrażenia ataku zostają pomniejszone o twój Bonus z Siły Woli +PS. W przypadku gdy Obrażenia ataku miałyby zostać zredukowane do 0, zostanie on zamiast tego odbity.",
+    "refs": [
+      { "src": "wm", "page": 147, "from": "Mściwy kaptur PZ:", "to": "Nieujarzmione zwierzę PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-nieujarzmione-zwierze",
+    "title": "Nieujarzmione zwierzę",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Sprawiasz, że udomowione zwierzę staje się dzikie i nieposłuszne. MG decyduje, czy zwierzę ucieka w dzicz, czy zwraca",
+    "refs": [
+      { "src": "wm", "page": 147, "from": "Nieujarzmione zwierzę PZ:", "pageEnd": 148, "to": "Przyzwanie wierzchowca PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-przyzwanie-wierzchowca",
+    "title": "Przyzwanie wierzchowca",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przyzywasz dzikie zwierzę, by służyło ci za wierzchowca. MG wybiera zwykłe, niebędące potworną bestią zwierzę, które żyje w tej okolicy. Wśród przykładów zwykle znajdują się jelenie, dziki czy niedźwiedzie. Otrzymujesz tymczasowo odpowiednią Umiejętność Jeździectwo równą twojej Umiejętności Język (Magiczny). Wierzchowiec będzie walczył dla ciebie, ale zachowuje swój instynkt samozachowawczy.",
+    "refs": [
+      { "src": "wm", "page": 148, "from": "Przyzwanie wierzchowca PZ:", "to": "Rozpylenie piżma PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-rozpylenie-pizma",
+    "title": "Rozpylenie piżma",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "2", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Tryskasz strumieniem cuchnącego piżma ze swoich dłoni. Wybierz jeden z poniższych efektów: • Spryskujesz postać albo przedmiot łatwo rozpoznawalnym zapachem. Testy, by go znaleźć, otrzymują premię +2 PS. • Oznaczasz obszar o maksymalnej średnicy równej twojemu Bonusowi z Siły Woli w metrach jako swoje terytorium.",
+    "refs": [
+      { "src": "wm", "page": 148, "from": "Rozpylenie piżma PZ:", "to": "Skóra łowcy PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-stojacy-wol",
+    "title": "Stojący wół",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Sile Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Wykrzykujesz słowa zachęty do swoich sprzymierzeńców. Sojusznicy znajdujący się na Obszarze działania zaklęcia",
+    "refs": [
+      { "src": "wm", "page": 148, "from": "Stojący wół PZ:", "to": "Potworny regiment Merciwa PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-potworny-regiment-merciwa",
+    "title": "Potworny regiment Merciwa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "13", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły", "Źródło": "Wiatry Magii" },
+    "summary": "Obdarzasz swoich sojuszników siłą dzikiej przyrody. Przyjazne cele znajdujące się na Obszarze działania zaklęcia otrzymują premię +30 do Siły i Wytrzymałości, do maksymalnie 100. Zaklęcie nie działa na ciebie.",
+    "refs": [
+      { "src": "wm", "page": 148, "from": "Potworny regiment Merciwa PZ:", "to": "Przebudzenie lasu PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-przebudzenie-lasu",
+    "title": "Przebudzenie lasu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Sile Woli)", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Budzisz okoliczny las, powodując, że gałęzie i splątane ciernie zaczynają smagać tych, których mogą dosięgnąć. Cele na Obszarze działania zaklęcia otrzymują trafienie magicznym pociskiem o współczynniku Obrażeń równym +4. Ofiary, które nie zdadzą Przeciętnego (+20) Testu Uniku, otrzymują również Stan Krwawienie i Stan Pochwycenie z Siłą równą 30.",
+    "refs": [
+      { "src": "wm", "page": 148, "from": "Przebudzenie lasu PZ:", "to": "Przemiana Kadona PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-przemiana-kadona",
+    "title": "Przemiana Kadona",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "14", "Zasięg": "Rzucający albo Dotyk", "Cel": "Rzucający albo 1 (maksymalnie)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przemieniasz się w potworną bestię. Stworzenie musi być Rozmiaru Dużego albo Wielkiego. Rodzaj potwora ustala MG. Wśród przykładów znajdują się: • Brązowy lub elficki czarodziej: półgryf, smok, hipogryf, wielki orzeł, gryf; • Zwierzoludzki szaman, czarownica, czarownik Chaosu: mantikora, hydra, dżabersmok, wywerna.",
+    "refs": [
+      { "src": "wm", "page": 148, "from": "Przemiana Kadona PZ:", "pageEnd": 149, "to": "Zimowy płaszcz PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zimowy-plaszcz",
+    "title": "Zimowy płaszcz",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "2", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Porastasz grubym futrem, które chroni cię zarówno przed żywiołami, jak i ostrzami. Stajesz się niewrażliwy na zimne warunki pogodowe (WFRP, str. 181). Wszystkie rzuty w Tabelach Ran Krytycznych dla Ran, które masz otrzymać, są wykonywany z karą −10. Jednakże, na czas trwania zaklęcia, tracisz 10 punktów Zwinności i Ogłady.",
+    "refs": [
+      { "src": "wm", "page": 149, "from": "Zimowy płaszcz PZ:", "to": "Zwierzęca postać PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-szybkie-przejscie",
+    "title": "Szybkie przejście",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Z łatwością przemierzasz dziką okolicę. Otrzymujesz premię +1 do Szybkości, a także Talenty Doświadczony Wędrowiec (Dowolny) i Wyborny Wspinacz (WFRP, strony 134 i 146). Jeśli posiadasz już któryś z tych Talentów, otrzymujesz w nim +1 tymczasowy poziom i dodatkowo +1 tymczasowy poziom za każde +2 PS osiągnięte w Teście Rzucania Zaklęcia.",
+    "refs": [
+      { "src": "wm", "page": 149, "from": "Szybkie przejście PZ:", "to": "Uczta kruków PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wij",
+    "title": "Wij",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "",
+    "refs": [
+      { "src": "wm", "page": 149, "from": "Wij PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  }
+]
