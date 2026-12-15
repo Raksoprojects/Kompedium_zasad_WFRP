@@ -1,0 +1,148 @@
+[
+  {
+    "id": "pb-najemnicy",
+    "title": "Najemnicy – psy wojny",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wojsko", "najemnicy"],
+    "places": ["tilea", "imperium", "kislev", "ksiestwa-graniczne"],
+    "groups": ["wojownicy"],
+    "summary": "Kompanie najemnicze – od zdyscyplinowanych weteranów po bandy zbójów – powstają zwłaszcza po wielkich kampaniach. Droższe od zwykłego wojska, ale doświadczone i na krótkie kontrakty; w pokoju często stają się bandytami (albo poszukiwaczami przygód). Ambitni ruszają do Kisleva i Księstw Granicznych.\n\n**Pochodzenie:** Tilea – kupcy od zawsze najmowali zbrojnych. W **475 KI** najazd orków; Czarny Hrabia Zelucco najął gobliny. Kapłan Myrmidii **Rienzi „Wspaniały”** wyszkolił za kontrakt „Orły Remas”, rozbił Czarnego Hrabiego w Bitwie o Krwawy Bród, potem **wynajął połowę armii orków przeciw drugiej**. Tak narodził się tileański „towar eksportowy”.\n\n**Rola:** szybka armia płatna tylko za okres kontraktu; specjaliści (saperzy, inżynierowie). **Szylingowy żołnierz** (Bögenhafen): Cech Krawców zapłacił grafowi „szylinga od głowy” (potem koronę) zamiast odsługiwać – bogaci wykupują się od służby.\n\n**Tilea:** miasta wolą najmować obcych niż uzbrajać buntowników. Miragliano – tylko najemnicy (też Szczurołapy w kanałach); Remas sprzedaje prawo zaciągu condottieri; Luccini bierze każdego dla Monte Castello; Tobaro – saperzy, wojownicy tunelowi, żołnierze okrętowi; Sartosa – korsarze, a za rok piraci (zasada: nie atakuje się statku chronionego przez innego sartoskiego kapitana).\n\n**Imperium:** najemnicy wspierają wojska, nie zastępują ich. Middenland i Talabekland (ulrykanie) – najmniej; zachód i południe – więcej. Reikland: najemnicy Wielkiego Księcia + Armia Prowincji; Nuln – trzon armii to psy wojny na długich kontraktach.",
+    "refs": [
+      { "src": "pb", "page": 40, "from": "Mówią na nas psy wojny" },
+      { "src": "pb", "page": 41, "from": "KRAINA NAJEMNIKÓW" },
+      { "src": "pb", "page": 42, "from": "Armia najemników pomaszerowała" },
+      { "src": "pb", "page": 43, "from": "Luccini wynajmuje sartoskie", "to": "ZATRUDNIANIE NAJEMNIKÓW" }
+    ],
+    "see": ["pb-najemnicy-zatrudnianie", "pb-tilea", "profesja-pikinier", "profesja-lekki-kawalerzysta", "profesja-specjalista-oblezniczy"]
+  },
+  {
+    "id": "pb-najemnicy-zatrudnianie",
+    "title": "Zatrudnianie najemników – gildia, licencja rekrutera",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["wojsko", "najemnicy", "prawo", "ekonomia"],
+    "groups": ["kult-myrmidii"],
+    "summary": "**Tilea:** każdy może pójść do **Gildii Najemników** – zwykle w najbliższej świątyni Myrmidii. Po datku miejscowy mistrz (często były najemnik, dziś kapłan) kojarzy strony i spisuje **kontrakt**; świątynia trzyma kopię i **mediuje w sporach**. Kapłani biorą parę koron za mediację, ale przyjmą barter (owce, udział w zbiorach, przysięgę służby), a nawet miedziaki w słusznej sprawie – albo **nowe taktyki i strategie** zamiast złota.\n\n**Imperium:** władze podejrzliwie patrzą na najmowanie więcej niż kilku zbrojnych. Potrzebna **licencja rekrutera** od władcy, szlachcica lub rady miasta – im wyższy wystawca, tym większy obszar; glejt na całą Wielką Prowincję daje tylko dwór Elektora (drogo i długo). Korupcja: szlachta najmuje w jednym miejscu, by napaść w innym, a władze „nie wiedzą”, kto wydał zgodę.",
+    "refs": [
+      { "src": "pb", "page": 43, "from": "OPŁATY Chociaż", "to": "Luccini wynajmuje" },
+      { "src": "pb", "page": 43, "from": "ZATRUDNIANIE NAJEMNIKÓW" }
+    ],
+    "see": ["pb-najemnicy", "zakupy-najmici"]
+  },
+  {
+    "id": "pb-kompanie-pikinierow",
+    "title": "Pikinierzy i słynne kompanie Tilei",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wojsko", "najemnicy", "bitwa"],
+    "places": ["tilea", "remas", "luccini", "nuln", "reikland"],
+    "summary": "**Falanga** pikinierów: wielkie kwadraty, trzy pierwsze szeregi pik ku wrogowi, reszta uniesiona przeciw strzałom – mało które zwierzę szarżuje na las grotów. Słabości: mała mobilność, panika przy ataku z flanki lub tyłu – stąd osłona kawalerii i kuszników. W Imperium rzadsi (Armia Prowincji Reiklandu i Nuln); w pokoju „oczyszczają ulice z protestujących”.\n\n- **Drużyna Alcatani** – farmer Rodrigo Delmonte po zniszczeniu plonów poprowadził robotników do Remas; tania, skuteczna falanga (walki z orkami koło Buccoli).\n- **Republikańska Gwardia Ricco** – z rewolucji w Remas (głowa księcia Mondo na pice); elitarna falanga.\n- **Kompania Lampartów** – Leopold di Lucci przegrał o tron Luccini z Lorenzem Lupo, wrzucił zdradzieckich kapłanów Świątyni Lamparta do morza; prześladował ich pech, dopóki nie oddał części łupów świątyni.\n\n**Nauczka (1711 KI):** elektor Nuln Maksymilian III, rozbity przez pikinierów Miragliano, wysłał ich kapitanowi… ofertę pracy: „Jeżeli nie możesz ich pokonać, kup ich!”.",
+    "refs": [
+      { "src": "pb", "page": 49 }
+    ],
+    "see": ["profesja-pikinier", "pb-najemnicy"]
+  },
+  {
+    "id": "pb-tilea",
+    "title": "Tilea – kraina i ludzie",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["historia", "polityka", "handel"],
+    "places": ["tilea", "luccini", "remas", "miragliano", "tobaro", "sartosa", "duszne-bagna", "ksiestwa-graniczne"],
+    "groups": ["kult-myrmidii", "kult-ranalda", "kult-morra"],
+    "summary": "Na południowy zachód od Imperium, za Przeskokiem. Wąski pas żyznej, kamienistej ziemi u stóp Gór Apuccini i Irrana, aż po **Duszne Bagna** (podobno stolica skavenów). Oliwki, owce, cytrusy, wino, ryby („miłość Mananna do Myrmidii”).\n\n**Miasta-państwa:** ponure **Luccini** (kult Morra), **Remas** (jedyna prawdziwa republika), **Miragliano** (największa flota, strażnik bagien), niezdobyte **Tobaro**, piracka **Sartosa**.\n\nDla Imperium Tileańczycy są „cwani i nieszczerzy” – naprawdę cenią **bystrość, przebiegłość i argumentację**; walczą manewrem i podstępem wg nauk Myrmidii, a gdy już muszą – zażarcie jak gryfy. Miasta stoją na ruinach elfich kolonii. **Ranald** popularny jako bóg okazji, nie złodziei. Zagrożenie: piraci Sartosy (kult Stromfelsa – „Stromfalo”).",
+    "refs": [
+      { "src": "pb", "page": 50, "from": "TILEA, KRAINA I JEJ LUDZIE" }
+    ],
+    "see": ["pb-tilea-miasta", "pb-tilea-historia", "pb-tilea-bohater", "pb-myrmidia"]
+  },
+  {
+    "id": "pb-tilea-miasta",
+    "title": "Tilea – ustroje i władcy miast-państw",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["polityka", "szlachta"],
+    "places": ["tilea", "luccini", "miragliano", "pavona", "remas", "sartosa", "tobaro", "trantio", "verezzo"],
+    "summary": "| Miasto | Ustrój | Władca |\n|---|---|---|\n| Luccini | księstwo; potomkowie bliźniąt Lucana albo Lucciny, liczne wojny domowe | Lorenzo Lupo (twierdzi, że pochodzi od obojga) |\n| Miragliano | księstwo; po śmierci księcia Borgio regencja z radą kupców | księżna wdowa Dolchellata Belladonna |\n| Pavona | księstwo | księżna wdowa Lucrezzia Belladonna (plotki: czarownica lub trucicielka) |\n| Remas | republika – Rada Pięćdziesięciu, co roku losowany triumwirat | Alfeo Romeo, Marco Telli, Imelda Mondo |\n| Sartosa | kodeks piracki; kapitanowie co roku wybierają władcę | „Piracka Księżniczka” |\n| Tobaro | księstwo, książę wybierany spośród rodów kupieckich | Tibaldus Marsarius di Vela (bankierzy) |\n| Trantio | księstwo kupieckie (od Marco Colombo) | kupiecki książę Ettore Rinaldo |\n| Verezzo | republika frakcji barw (Czerwoni, Zieloni, Niebiescy, Żółci) | Żółci (Groccolo); rośnie Bastino Battaz Czerwonych |",
+    "refs": [
+      { "src": "pb", "page": 51, "from": "MIASTO USTRÓJ OBECNY WŁADCA" }
+    ],
+    "see": ["pb-tilea-miejscowosci"]
+  },
+  {
+    "id": "pb-tilea-miejscowosci",
+    "title": "Wykaz miejscowości Tilei",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["handel", "polityka", "wojsko"],
+    "places": ["tilea", "luccini", "miragliano", "pavona", "remas", "sartosa", "tobaro", "trantio", "verezzo", "monte-castello"],
+    "summary": "Rozmiar: 1 przysiółek, 2 wieś, 3 miasteczko, 4 miasto; Z = Zamożność (Niezbędnik Śmierci na Rzece Reik, s. 71); garnizon/milicja: a – dobrze wyszkoleni, b – przeciętni, c – słabi. Garnizony tileańskie są liczniejsze niż imperialne.\n\n| Miejscowość | Rozm. | Populacja | Z | Wytwarza | Uwagi |\n|---|---|---|---|---|---|\n| **LUCCINI** | 4 | 30 000 | 4 | handel, rząd, żywność, wełna, ser | najstarsze miasto Tilei |\n| Anducci | 1 | 88 | 1 | solone ryby | elfy niemile widziane |\n| **MIRAGLIANO** | 4 | 25 000 | 4 | handel, perły, rząd, ryby | słynni kusznicy; spadek populacji (żółta febra) |\n| Campogrotta | 2 | 350 | 2 | żywność, wełna | koniec Tunelu Alimento, krasnoludy |\n| Cammaro, Mironia, Parmis | 2/1/2 | 0 | – | – | mieszkańcy zniknęli (2510–2512) |\n| Ravola | 3 | 9 500 | 3 | wino | najlepsze winnice |\n| Toscania | 2 | 365 | 1 | metale | krasnoludzka faktoria |\n| Udolpho | 1 | 100 | 2 | ubóstwo | znienawidzone, nawiedzone |\n| Zeluco | 2 | 500 | 4 | rząd | forteca z lochami-labiryntem |\n| **MONTE CASTELLO** | 2 | 500 | 4 | rząd | forteca graniczna, wojska ze wszystkich miast |\n| **PAVONA** | 4 | 35 000 | 4 | handel, rząd, oliwki | |\n| Lambrusco | 3 | 256 | – | – | ufortyfikowany dwór nieumarłych (Ennio Mordini) |\n| **REMAS** | 4 | 40 000 | 4 | handel, rząd, ryby | |\n| Ciarascura | 3 | 445 | 4 | rząd | krzywa wieża, kasztelan Dellecta |\n| Monte Negro | 3 | 450 | 3 | rząd | morrycki Zakon Całunu |\n| Zorasta | 3 | 6 250 | 3 | żywność, ryby, handel, wełna | ufortyfikowane nabrzeże |\n| **SARTOSA** | 3 | 15 500 | 3 | „handel” | kryjówka piratów |\n| **TOBARO** | 4 | 35 000 | 4 | kamień, srebro, klejnoty, handel | odcięte Górami Abasko i Skałami Głupców |\n| Vedenza | 3 | 10 500 | 3 | kamień, oliwki | republika wyzwolona spod Estalii |\n| **TRANTIO** | 4 | 27 500 | 4 | handel, różowy marmur, rząd | |\n| Ducieso | 3 | 12 500 | 3 | kamień, oliwki | książę Frenzo – astromanta |\n| **VEREZZO** | 4 | 36 000 | 4 | handel, rząd, żywność | |\n| Nonucci | 1 | 260 | 1 | ubóstwo | kolonia karna |\n\nPełna tabela (władcy, garnizony, pozostałe wsie) – w cytacie.\n\n**Nowe towary** (Niezbędnik Śmierci na Rzece Reik), ZK za 10 Obc.: cytrusy 3/1/0,5/1, oliwki 3/2/2/3, solone ryby 0,5/0,5/0,5/1, kamień 5 (wiosna/lato/jesień/zima). Dostępność: cytrusy, oliwki, ryby jak Żywność; kamień jak Metale.",
+    "refs": [
+      { "src": "pb", "page": 52, "from": "WYKAZ MIEJSCOWOŚCI TILEI" },
+      { "src": "pb", "page": 53, "from": "Miejscowość Rozmiar" },
+      { "src": "pb", "page": 54, "from": "TABELA BAZOWYCH" }
+    ],
+    "see": ["pb-tilea-miasta"]
+  },
+  {
+    "id": "pb-tilea-najemnicy-w-imperium",
+    "title": "Tileańscy najemnicy w Imperium",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wojsko", "najemnicy"],
+    "places": ["imperium", "nuln", "tilea", "miragliano", "talabekland"],
+    "summary": "Służą od Wieku Wojen. Rzadsi na północy i wschodzie (ulrykanie gardzą „słabowitymi” myrmidianami), na zachodzie i południu niektóre kompanie są niemal jednostkami Armii Prowincji – w **Nuln** Błękitne Czaple z Miragliano to książęca gwardia konna od pokoleń. W czasie Niepokojów: Kompania Lampartów dla Emmanuelle von Liebwitz (Sudenland), Ptasznicy z Catrazzy – zwiadowcy Talabeklandu. Poza bitwą: elitarne jednostki porządkowe; bez kontraktów – bandyci.",
+    "refs": [
+      { "src": "pb", "page": 55, "from": "TILEAŃSCY NAJEMNICY", "to": "IMPERIALNI TILEAŃCZYCY" }
+    ],
+    "see": ["pb-najemnicy"]
+  },
+  {
+    "id": "pb-tilea-bohater",
+    "title": "Tworzenie bohatera z Tilei",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["rozwój postaci", "rasy", "umiejętności", "talenty", "profesje"],
+    "places": ["tilea", "luccini"],
+    "groups": ["ludzie"],
+    "facts": { "Umiejętności": "Broń Biała (Podstawowa), Broń Zasięgowa (Kusza), Charyzma, Język (Arabski), Język (Estalijski), Język (Reikspiel), Opanowanie, Plotkowanie, Targowanie, Wiedza (Tilea), Wycena, Żeglarstwo", "Talenty": "Przekonujący albo Rybak, Zimna Krew albo Charyzmatyczny, 3 losowe" },
+    "summary": "Człowiek z Tilei – Rozdział 2 podstawki, ale z tą listą: **3 Umiejętności po 5 Rozwinięć**, **3 po 3**.\n\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Zasięgowa (Kusza), Charyzma, Język (Arabski), Język (Estalijski), Język (Reikspiel), Opanowanie, Plotkowanie, Targowanie, Wiedza (Tilea), Wycena, Żeglarstwo.\n- **Talenty:** Przekonujący albo Rybak; Zimna Krew albo Charyzmatyczny; 3 losowe.\n- **Luccini:** można zamienić jeden Talent startowy na **Wróżbę Losu**.\n- **Tileańczyk urodzony w Imperium:** zasady z s. 36 podstawki, ale Język (Jałowej Krainy) → **Język (Tileański)**.\n- Krasnoludy, elfy, niziołki – bez zmian.\n\n**Profesje:** Biczownik → zamiast tego Mniszka albo Kapłan Myrmidii, Morra, Vereny, Shallyi albo Ranalda; Kawalerzysta może zostać Lekkim Kawalerzystą; Żołnierz – Pikinierem; Kapłan Bitewny – Kapłanką Bitewną Myrmidii.\n\n**Wróżby Losu w Tilei:** tylko w Luccini (zwyczaj przywieziony z Reiklandu) – dziesięciolatkom przepowiadają los **veggenti**, mistyczki Morra w Wielkim Mauzoleum.",
+    "refs": [
+      { "src": "pb", "page": 55, "from": "IMPERIALNI TILEAŃCZYCY", "to": "zazostali" },
+      { "src": "pb", "page": 56, "from": "PROFESJE Kiedy", "to": "TILEAŃSKIE IMIONA" },
+      { "src": "pb", "page": 56, "from": "WRÓŻBY LOSU W TILEI" }
+    ],
+    "see": ["rasa-ludzie", "pb-tilea-imiona", "postac-tworzenie"]
+  },
+  {
+    "id": "pb-tilea-imiona",
+    "title": "Tileańskie imiona i nazwiska",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["imiona"],
+    "places": ["tilea"],
+    "groups": ["ludzie"],
+    "summary": "**Żeńskie:** Agnese, Agnola, Altapasqua, Amellina, Antonia, Belcolore, Bianca, Cherubina, Cicilia, Corelia, Ermellina, Flaminea, Flora, Foscarina, Francesca, Ghisolabella, Julietta, Junipera, Liona, Lucretia, Mathilda, Mira, Olympia, Pantasilea, Pia, Pomellina, Rigarda, Smeralda, Sofia, Vannozza, Vermilia, Veronica, Zebaina.\n\n**Męskie:** Ambrogio, Antonius, Balsamo, Bartolommeo, Bonanno, Brancaleone, Ettore, Franchino, Galasso, Grifo, Guglielmo, Jacobello, Lenuzo, Luchinus, Marino, Melmoth, Mercuzio, Montoni, Oliverotto, Paganinus, Pantaleo, Pintaldi, Ravaglioli, Rinaldo, Saraceno, Scarletto, Schedoni, Smarra, Torchitorio, Vatheck, Ysidro, Zenobio, Zschokke.\n\n**Nazwiska:** Acciaioli, Acerbi, Albano, Alberti, d’Amoto, Barbacia, Barbigia, Barbolini, Bellegno, Bianco, Boccole, Calbo, Calcagnini, Calvis, Capello, Corbo, Fabbro, Figino, Filago, Filiarchi, Fiolo, Firavanti, Foscari, Fulci, Guerra, Malatesta, Marsillach, Molino, Pentangeli, Rosso, Udolpho, Vitelli, Zeluco.",
+    "refs": [
+      { "src": "pb", "page": 56, "from": "TILEAŃSKIE IMIONA", "to": "WRÓŻBY LOSU" }
+    ],
+    "see": ["postac-imiona"]
+  },
+  {
+    "id": "pb-tilea-historia",
+    "title": "Historia Tilei – kalendarium",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["historia"],
+    "places": ["tilea", "luccini", "remas", "miragliano", "tobaro", "sartosa", "trantio", "verezzo", "monte-castello", "duszne-bagna"],
+    "summary": "Kroniki miast przeczą sobie nawzajem; daty wg kalendarza Imperium.\n\n- **ok. −1780** zagłada Tylos na Dusznych Bagnach; **−1500** elfy opuszczają kolonie.\n- **ok. −25 / 1 KI** bliźnięta Lucan i Luccina (lampart o dwóch głowach) zakładają **Luccini**; potem Remas, Sartosa, Tobaro – na elfich ruinach.\n- **20–60** wg części myrmidian bogini żyje jako śmiertelniczka i tworzy południowe imperium.\n- **451** floty Settry i mrocznych elfów; **475** najazd orków – odkrycie najemników; **491–978** wypieranie orków, Monte Castello.\n- **1017** Norsmeni na Sartosie; **1240–1501** arabscy korsarze; **1366** Tileańczycy po obu stronach wojen domowych Imperium.\n- **1425** turniej w Ravoli kończy pretensje Bretonii; **1448** udział w wyzwoleniu Estalii.\n- **1492** Marco Colombo z Lustrii – kupiecki książę Trantio; **1563–65** skaveni w Tobaro, ratunek Meldo Marcellego z morskimi elfami.\n- **1681** Noc Niespokojnych Zmarłych; **1699** Ricco i Robbio docierają do Kataju (Jedwabny Szlak).\n- **1722** Erghal Skrwawiony i plaga Nurgla w Zorastrze; **1757** Sartosa w anarchii; **1812** czerwona ospa (Szczurołapy w Miragliano); **1877–1890** w Tobaro księciem zostaje **świnia** Piggolo I.\n- **2000** Epoka Oświecenia – Leonardo di Miragliano (pochyłe wieże), **2012** jego przyjazd do Imperium (Akademia Inżynierii).\n- **2192** Alfonzo z Miragliano spycha skaveny na Duszne Bagna; **2243** Czarne Łabędziątko buduje Udolpho; **2283** Upiorna Panna Młoda.\n- **2321–2399** plaga myszy; rewolucje w Remas (Rada Pięćdziesięciu, triumwirat) i Verezzo (frakcje barw).\n- **2401** oblężenie Monte Castello – Mana-Lisa; **2406–2416** Ennio Mordini – zdradzony, wraca jako armia szkieletów i zajmuje Lambrusco.\n- **2418–2430** Otranto Udolpho z nieumarłymi i demonetkami; Melmoth Udolpho sprzedaje duszę Slaaneshowi.\n- **2485–2503** Borgio Oblężnik – książę Miragliano, pokonuje Remas, Verezzo i Trantio, zamordowany w kąpieli; jego regimenty (Oblężnicy Braganzy, Wendeta Vespero, Pędzące Działa Bronzino) rozchodzą się.\n- **2488–2513** Lucrezzia Belladonna z Pavony traci kolejnych mężów (siódmy – Poggio).\n- **2505–2509** Lorenzo Lupo zostaje księciem Luccini; Leopold di Lucci i Kompania Lampartów.\n- **2506–2507** Ysidro d’Amato, „Wodny Czarodziej” – żółta febra w Miragliano.",
+    "refs": [
+      { "src": "pb", "page": 57, "from": "HISTORIA TILEI" },
+      { "src": "pb", "page": 58 },
+      { "src": "pb", "page": 59 },
+      { "src": "pb", "page": 60 }
+    ],
+    "see": ["pb-tilea"]
+  }
+]

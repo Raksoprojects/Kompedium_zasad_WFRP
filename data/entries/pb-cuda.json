@@ -1,0 +1,128 @@
+[
+  {
+    "id": "cud-dowodzenie-legionem",
+    "title": "Dowodzenie legionem",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "dowodzenie", "bitwa"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Patrz opis", "Cel": "Dowolny sojusznik", "Czas": "Natychmiast", "Kult": "Myrmidii" },
+    "summary": "Wydajesz rozkaz **dowolnemu sojusznikowi w zasięgu wzroku** (związany z walką lub strategią). Wynikające z niego Testy **Dowodzenia** mają **+10**.",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "DOWODZENIE LEGIONEM", "to": "MŚCIWY GNIEW" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  },
+  {
+    "id": "cud-msciwy-gniew",
+    "title": "Mściwy gniew",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "szarża", "przerzut"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "6 Rund", "Kult": "Myrmidii" },
+    "summary": "Musisz **szarżować i atakować najbliższego nieskruszonego wroga**; możesz **przerzucać** każdy Test Broni Białej.",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "MŚCIWY GNIEW", "to": "NA ZABÓJCZEJ ZIEMI" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  },
+  {
+    "id": "cud-na-zabojczej-ziemi",
+    "title": "Na zabójczej ziemi",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "panika", "strach"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy (metry = SW, tylko sojusznicy)", "Czas": "Rundy = Bonus z SW", "Kult": "Myrmidii" },
+    "summary": "Sojusznicy w obszarze **nie mogą dostać Stanu Panika**.",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "NA ZABÓJCZEJ ZIEMI", "to": "ODDANIE TARCZOWNICZKI" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  },
+  {
+    "id": "cud-oddanie-tarczowniczki",
+    "title": "Oddanie tarczowniczki",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "strach", "talenty"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy (metry = SW, tylko sojusznicy)", "Czas": "4 Rundy", "Kult": "Myrmidii" },
+    "summary": "Wszyscy **myrmidianie** w zasięgu: **+1 wykupienie Talentu Nieustraszony (Wróg)** – konkretna osoba albo rasa.",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "ODDANIE TARCZOWNICZKI", "to": "PRZERAŻENIE WROGA" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  },
+  {
+    "id": "cud-przerazenie-wroga",
+    "title": "Przerażenie wroga",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "groza", "strach"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "1 Runda", "Kult": "Myrmidii" },
+    "summary": "Zyskujesz Cechę Stworzenia **Groza (1)**.",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "PRZERAŻENIE WROGA", "to": "SZYBKI CIOS" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  },
+  {
+    "id": "cud-szybki-cios",
+    "title": "Szybki cios",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "inicjatywa", "darmowy atak"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "3 Rundy", "Kult": "Myrmidii" },
+    "summary": "Na początku każdej Rundy **Wymagający (+0) Test Inicjatywy** – sukces: natychmiastowy **darmowy atak** poza kolejnością (bronią w dominującej ręce).",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "SZYBKI CIOS", "to": "UMIEJĘTNOŚCI BOJOWE" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  },
+  {
+    "id": "cud-umiejetnosci-bojowe",
+    "title": "Umiejętności bojowe",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "walka dystansowa"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy (metry = SW, tylko sojusznicy)", "Czas": "4 Rundy", "Kult": "Myrmidii" },
+    "summary": "Sojusznicy w obszarze: **+10 WW i US**.",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "UMIEJĘTNOŚCI BOJOWE", "to": "Z ZACHOWANIEM PORZĄDKU" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  },
+  {
+    "id": "cud-z-zachowaniem-porzadku",
+    "title": "Z zachowaniem porządku",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "ucieczka", "przewaga"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy (metry = SW, tylko sojusznicy)", "Czas": "Rundy = Bonus z SW", "Kult": "Myrmidii" },
+    "summary": "Każdy sojusznik może **wycofać się z walki** bez dawania Przewagi i bez darmowego ataku wroga (Ucieczka, s. 165).",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "Z ZACHOWANIEM PORZĄDKU", "to": "ZNAJ WROGA SWEGO" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  },
+  {
+    "id": "cud-znaj-wroga-swego",
+    "title": "Znaj wroga swego",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "walka", "wiedza"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Zasięg": "metry = SW", "Cel": "1", "Czas": "Natychmiast", "Kult": "Myrmidii" },
+    "summary": "MG pokazuje ci **profil celu**: Cechy, Umiejętności, Talenty.",
+    "refs": [
+      { "src": "pb", "page": 79, "from": "ZNAJ WROGA SWEGO" }
+    ],
+    "see": ["religia-cuda-zasady", "pb-myrmidia"]
+  }
+]

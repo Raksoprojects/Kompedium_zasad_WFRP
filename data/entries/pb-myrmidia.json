@@ -1,0 +1,114 @@
+[
+  {
+    "id": "pb-myrmidia",
+    "title": "Kult Myrmidii – wiara w wojnę (Pod Bronią)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religijne", "kulty", "wojsko", "bitwa"],
+    "places": ["tilea", "estalia", "remas", "imperium", "talabheim", "nuln"],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Siedziba władz": "Archecclesiastium, główna świątynia w Magritcie", "Głowa kultu": "La Aguila Ultima (Najwyższa Orlica) Isabella Giovanna Luccelli", "Główne zakony": "Płonącego Słońca, Orła, Sprawiedliwej Włóczni", "Święta": "brak stałych; obchody na początku i końcu kampanii, ofiary przed i po bitwie", "Księgi": "Bellona Myrmidia, Bellum Strategia, Księga Wojny", "Symbole": "włócznia za tarczą, orzeł" },
+    "summary": "Pocieszenie żołnierza przed bitwą, odwaga mieszczanina w ciemnej uliczce, chłopa przeciw najeźdźcom. Posągi: kobieta w panoplii klasycznego Remas, włócznia, tarcza z **orłem**, u stóp **lew**.\n\nMyrmidia nie lubi brutalności ani bezmyślnego rozlewu krwi – patronka **sztuki i nauki wojennej**, od pojedynku po wielką strategię, a także przebiegłych podstępów i zasadzek. Nie jest okrutna: poddający się dostaje łaskę, zdobyte miasta oszczędza się od grabieży; bezwzględna wobec pysznych zdobywców.\n\n**W Imperium:** niewielkie wpływy – „bogini oficerów”; przyniesiona przez najemników ok. 1000 KI, przygasła w wojnach domowych, odrodzona po **krucjatach 1448 KI** (bitwa o Magrittę – narodziny Rycerzy Płonącego Słońca, kaplica w Talabheim). Popularna wśród kobiet: „Sigmar prowadzi na wojnę, ale to Myrmidia cię z niej sprowadza”. **Myrmidoni** – 12 szlachciców dawnego Sollandu strzegących jego korony (powiązania z Leitdorfami z Averlandu).",
+    "refs": [
+      { "src": "pb", "page": 61 },
+      { "src": "pb", "page": 62, "from": "Posągi bogini", "to": "PODSTAWY KULTU" },
+      { "src": "pb", "page": 65, "from": "KULT W IMPERIUM" }
+    ],
+    "see": ["kult-myrmidii-opis", "pb-myrmidia-schizma", "pb-myrmidia-wierzenia", "pb-myrmidia-zakony", "profesja-kaplanka-bitewna-myrmidii"]
+  },
+  {
+    "id": "pb-myrmidia-schizma",
+    "title": "Myrmidia – tradycja tileańska i estalijska (schizma)",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "kulty", "historia"],
+    "places": ["tilea", "estalia", "remas", "duszne-bagna"],
+    "groups": ["kult-myrmidii"],
+    "summary": "Kult łączy fakty historyczne z legendą, a trzy święte księgi podają różne wersje początków – stąd spór **Remas** (Wielka Świątynia) z **Magrittą** (Archecclesiastium).\n\n**Tradycja tileańska (Bellona Myrmidia):** bogini cywilizacji pomogła królowi **Tylosowi** zbudować miasto i porzuciła je przez jego pychę – Tylos upadł (ok. −1780 KI, dziś Duszne Bagna). Myrmidia narodziła się jako śmiertelniczka w Remas (pęknięty **Omphalos** nad ołtarzem), przybrane dziecko pasterzy, sprzedana okrutnemu księciu – przebiła go ceremonialną włócznią i porzuciła pacyfizm. Zbudowała południowe imperium; zdradzona przez estalijskiego kochanka **Ottokara** (zatruta strzałka; bogowie przeklęli go nieśmiertelnością bez zdrowia i zmysłów).\n\n**Tradycja estalijska (Bellum Strategia):** Myrmidia to córka Morra i Vereny, zstąpiła z nieba w Magritcie – odcisk stopy w skale Archecclesiastium (Tileańczycy: „to kapiąca deszczówka”).\n\n| Kwestia | Tileańczycy | Estalijczycy |\n|---|---|---|\n| Siedziba | powinna być w Remas | Archecclesiastium w Magritcie |\n| Bellona Myrmidia | dosłowna prawda | baśnie o wartości duchowej |\n| Bellum Strategia | apokryf | święte objawienie |\n| Księga Wojny | reguły + 12 bitew bogini | reguły + 12 bitew jej generałów |\n| Bogini cywilizacji i Tylos | fakt lub szanowana legenda | bezwartościowy mit |\n| Epoka klasyczna | z Remas, podbój Estalii | z Magritty, podbój Tilei |\n| Ulubiony zakon | Orła | Płonącego Słońca |\n| Śmiertelne życie bogini | kluczowe | drugorzędne |\n\nSpór bywał krwawy (pojedynki czempionów, armie). Najwyższa Orlica – Tileanka – przeniosła radę do Magritty, by łagodzić napięcia; wielu Tileańczyków uznało to za upokorzenie. Uczeni Imperium po cichu wątpią w południowe imperium; posążki wojowniczki z kurhanów.",
+    "refs": [
+      { "src": "pb", "page": 62, "from": "PODSTAWY KULTU" },
+      { "src": "pb", "page": 63 },
+      { "src": "pb", "page": 64 }
+    ],
+    "see": ["pb-myrmidia", "pb-tilea-historia"]
+  },
+  {
+    "id": "pb-myrmidia-osobistosci",
+    "title": "Osobistości ważne dla kultu Myrmidii",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["historia", "wojsko", "inżynieria"],
+    "places": ["tilea", "miragliano", "nuln", "tobaro", "monte-castello", "ulthuan"],
+    "groups": ["kult-myrmidii"],
+    "summary": "- **Allurian** (−3567 do −967 KI) – najlepsza taktyczka wysokich elfów, doradczyni Królów Feniksów; jej *Studia elfich wojen* czytają wszyscy poważni myrmidianie: „Zrozum Allurian, a żaden wróg nie przeżyje spotkania z twoimi planami”.\n- **Berndt Lawowa Włócznia** (−1842 do −1621 KI) – krasnoludzki strateg Wojny o Zemstę; *Krasnoludzka sztuka wojny* to polemika z Allurian.\n- **Czarna Panna** (ok. 30 KI) – ostrzegła Myrmidię przed zasadzką (Masakra w Trzech Wąwozach); trzy zakony rycerskie i dwa pustelnicze zgromadzenia w jej imieniu.\n- **Leonardo di Miragliano** (1978–2027) – geniusz, wyznawca Myrmidii: freski w Wurtbadzie, **12 czołgów parowych** jako wota. W Imperialnej Akademii Inżynierii wielu myrmidian.\n- **Mana-Lisi Galeazzo** (2369–2401) – w zbroi poległego ojca broniła Monte Castello przed Uglutem Paskudnym, by orkowie nie zniszczyli fresku *Pięć pór roku*; jej twarz na sztandarach najemników.\n- **Ennio Mordini** (2369–2411, od 2416 jako nieumarły) – zdradzony generał, wrócił z armią szkieletów i zajął Lambrusco.\n- **Borgio Oblężnik** (2452–2503) – książę Miragliano, zwycięzca Villa Vennia, Via Veddia, Vittoria Vicca; zadźgany zatrutym widelcem w kąpieli.\n- **Valancourt z Nuln** (od 2455) – najsłynniejszy nauczyciel szermierki (uczniowie: Johann von Mecklenburg, Leos von Liebwitz, podobno skrytobójca Vespero „Osa”); drogie lekcje, zarobki dla świątyni.\n- **Giovanni Marmalodi** (od 2477) – kapłan z Tobaro, *Traktat o zdobywaniu zamków*; radzi bramy niższe niż 120 cm (przeciw olbrzymom i ogrom) – pośmiewisko.",
+    "refs": [
+      { "src": "pb", "page": 66, "from": "ALLURIAN", "to": "OSOBISTOŚCI WAŻNE" },
+      { "src": "pb", "page": 67 },
+      { "src": "pb", "page": 68, "from": "BORGIO OBLĘŻNIK" }
+    ],
+    "see": ["pb-myrmidia"]
+  },
+  {
+    "id": "pb-myrmidia-wierzenia",
+    "title": "Myrmidia – wierzenia, przykazania, przesądy",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["religijne", "kulty", "modlitwa", "grzech"],
+    "groups": ["kult-myrmidii"],
+    "summary": "Trzy wartości: **honor, wiedza, estetyka** (z Księgi Wojny – 12 bitew z komentarzem).\n\n- **Honor** – nie marnuj życia żołnierzy; plan, manewr i podstęp są honorowe. Bez litości dla dręczących słabych i cywilów. Odzyskuj i chowaj poległych, honoruj dzielnego wroga. Posłuszeństwo przełożonemu – ale rozkaz niegodziwy trzeba odrzucić, a wydającego ukarać.\n- **Wiedza** – szukaj traktatów wojennych (oryginały do bibliotek Archecclesiastium lub Wielkiej Świątyni – kto zapłaci więcej) i przeciwników, od których się nauczysz.\n- **Estetyka** – wypolerowana zbroja i ostrze; arcydzieło płatnerza zawiera esencję bogini.\n\n**Święta rodzina:** córka **Morra** (intuicja) i **Vereny** (mądrość), siostra **Shallyi** (litość); śmielsi łączą ją z **Ranaldem** (podstęp).\n\n**Przykazania (z interpretacją PB):**\n- **Działaj z honorem i godnością** – nakaz osobisty; podstęp całej armii jest dozwolony, jeśli usprawiedliwiony wynikiem.\n- **Szanuj jeńców, nie zabijaj poddających się** – zwykle dotyczy ludzi, krasnoludów, elfów, niziołków; egzekucja orków czy skavenów rzadko gniewa boginię, zbędne okrucieństwo – tak.\n- **Bez miłosierdzia dla nieskruszonych wrogów ludzkości** – Chaos, orki, gobliny, skaveni; byle opanowanie i skutecznie.\n- **Wykonuj honorowe rozkazy** – rozkaz szkodliwy można odrzucić, wyjaśniwszy dlaczego; bogini karała jednak tych, którzy nie dostrzegli większego planu.\n- **Chroń słabych przed grozą wojny** – zwykle tylko cywile.\n\n**Przesądy** (głównie tileańskie): zabicie lub widok martwego orła = pech; poranne dopasowywanie zbroi; broń zawsze pod ręką; jasny łańcuch dowodzenia nawet w tawernie; ślepe zaułki i pokoje z jednym wejściem przynoszą pecha.",
+    "refs": [
+      { "src": "pb", "page": 69 },
+      { "src": "pb", "page": 70 },
+      { "src": "pb", "page": 71, "from": "PRZESĄDY KULTU", "to": "RELACJE" }
+    ],
+    "see": ["kult-myrmidii-opis", "religia-punkty-grzechu", "pb-myrmidia-relacje"]
+  },
+  {
+    "id": "pb-myrmidia-relacje",
+    "title": "Myrmidia a inne kulty",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "kulty", "polityka"],
+    "groups": ["kult-myrmidii", "kult-ulryka", "kult-sigmara", "kult-ranalda"],
+    "summary": "Ciepło: **Verena, Morr, Shallya**; neutralnie: Taal, Rhya; szacunek: Pani Jeziora (bez ewangelizacji Bretonii). Wrogo: Bogowie Chaosu, Khaine, Stromfels.\n\n- **Ulryk** – myrmidianie widzą w ulrykanach dzikusów, ci w nich oszustów i słabeuszy; ulrykanin wybiera pole, gdzie wróg walczy całą siłą, myrmidianin – gdzie ma przewagę. Rozsądni ulrykanie mają problem raczej z „obcą boginią” rywalizującą o domenę.\n- **Sigmar** – sigmaryci chętnie czytają w świątyniach Myrmidii Berndta i wspominają wspólne zwycięstwa (czasem by zirytować ulrykan). Rośnie ruch **profesora Pfaffa** (Uniwersytet Altdorfski): tylko Sigmar, bo żył jako śmiertelnik.\n- **Handrich** – kupcy sponsorują wojsko i stosują strategię w handlu; część kapłanów boi się o honor kultu.\n- **Ranald** – oficjalnie pogarda (oszukał Shallyę, hazard przeciw planowi); umiarkowani cenią podstęp i sprzeciw wobec niesprawiedliwości, ale nie niechęć do arystokracji.\n- **Solkan** – bóg zemsty, też słońce i Remas; być może wspólne korzenie. Solkanici twierdzą, że to ich bóg uczynił Myrmidię wojowniczą.",
+    "refs": [
+      { "src": "pb", "page": 71, "from": "RELACJE Z INNYMI KULTAMI" },
+      { "src": "pb", "page": 72 },
+      { "src": "pb", "page": 73, "from": "MYRMIDIA I SOLKAN", "to": "WYZNAWCY" }
+    ],
+    "see": ["pb-myrmidia"]
+  },
+  {
+    "id": "pb-myrmidia-wyznawcy",
+    "title": "Myrmidia – wyznawcy, inicjacja, świątynie, relikwie, pielgrzymka",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "kulty", "wojsko", "szlachta"],
+    "places": ["imperium", "talabheim", "estalia", "remas"],
+    "groups": ["kult-myrmidii"],
+    "summary": "Żołnierze, ochroniarze, poszukiwacze przygód noszą jej symbole (włócznia za tarczą, orzeł, lew, słońce z twarzą); rodziny palą świece przed posążkiem; płatnerze wieszają jej znak nad kuźnią. Kapłani i rycerze – głównie szlachta i ambitne rody kupieckie, ale ocena **wg zasług, nie pochodzenia**; złoto „na dach świątyni” nie pomoże niegodnemu. Imperialni oficerowie wysyłają synów do Rycerzy Płonącego Słońca (Talabheim), młodsze dzieci – na akolitów za granicę.\n\n**Inicjacja:** bez testu walki – kandydaci są wcześniej sprawdzani. Nowicjusze w bieli, z gołą głową, w **kluczach** po czterech pod opieką kapłana (więź na całe życie). Najlepszy z klucza zostaje **Pierwszym Orłem**, a po teście odwagi, siły lub bystrości – kapłanem.\n\n**Świątynie:** w każdym mieście Imperium i wielu miasteczkach (zwłaszcza na południu); kaplice to złocone kamienne filary. Styl tileański/estalijski: kopuły, mury z blankami, barbakan z broną, posągi; mury patroluje Sprawiedliwa Włócznia. Najważniejszy jest **plac treningowy**; też biblioteki i sale wykładowe (pytania do kongregacji). Freski z boginią w samych szarfach gorszą mieszkańców Imperium.\n\n**Relikwie:** święta broń, pancerze, sztandary czempionów w gablotach; czasem wypożyczane wyznawcom idącym na wojnę. Czaszki świętych jako relikwie – niesmaczne, barbarzyńskie.\n\n**Pielgrzymka:** raz w życiu do krain, gdzie stąpała bogini – w białych szatach splamionych **własną krwią**; trasy do Magritty i Remas strzegą Rycerze Płonącego Serca (za datki).",
+    "refs": [
+      { "src": "pb", "page": 73, "from": "WYZNAWCY" },
+      { "src": "pb", "page": 76, "from": "ŚWIĄTYNIE Od", "to": "LORENZO DI MARCO" },
+      { "src": "pb", "page": 77 }
+    ],
+    "see": ["pb-myrmidia", "pb-myrmidia-zakony"]
+  },
+  {
+    "id": "pb-myrmidia-zakony",
+    "title": "Zakony Myrmidii i fanatycy",
+    "category": "religia",
+    "kind": "organizacja",
+    "tags": ["religijne", "kulty", "wojsko"],
+    "places": ["imperium", "tilea", "estalia", "reikland"],
+    "groups": ["kult-myrmidii", "organizacje"],
+    "summary": "- **Zakon Orła** (z Tilei) – prowadzi świątynie: trenerzy walki, bibliotekarze, zbrojmistrzowie; adepci szukają wiedzy wojskowej i zaginionych relikwii. Hierarchia: Orły (terytoria) → kapłan świątynny → sierżanci (do 10 kapłanów) → kapłani (do 5 akolitów). Strój w Imperium: niebieski kaptur obszyty szkarłatem, biel, złota brosza-orzeł, spinki-szpony oznaczają rangę.\n- **Zakon Sprawiedliwej Włóczni** – strażnicy świątyń w płytach i białej tunice; służba do śmierci (starzec odchodzi w dzicz z włócznią). Mogą ruszać na misje i pojedynki. W Estalii nadzorują Zakon Orła. Siostrzane: **Bezlitosny Tytan**, **Gwiaździsta Tarcza** (pustelnicy).\n- **Błogosławiony Zakon Prawdziwego Oświecenia** – starcy powołani wizją; kontemplacja w odosobnionych świątyniach; ich proroctwa mogą wstrzymać lub rozpocząć kampanię.\n- **Zakon Furii** – szał i przemoc w walce (tarczowniczka Furia z bitwy w Górach Abasko); w Reiklandzie 4 świątynie od kazań Janosa Enescu z Delberz; wymaga ogromnej samokontroli, wielu członków to ludzie po tragediach.\n- **Rycerze Płonącego Słońca** – czarno-złote płyty, słońce na hełmie; ruszają, gdy Imperium (lub Tilea i Estalia) w potrzebie.\n\n**Fanatycy:** **Myrmidia Perfecta** – czczą pierwotną boginię cywilizacji, oficjalny kult uważają za wroga (herezja, ścigani). **Remasanie i Magrittanie** – ekstremiści schizmy (łapówki, oszczerstwa, morderstwa), ostatnio przenieśli działania do Imperium.\n\n**Lorenzo di Marco, Orzeł Północy** (Nuln) – dowodzi północnym regimentem Zakonu Orła (10 jednostek: prowincje + Kislev). Uważa, że Ulryk i Sigmar zawiedli; nawraca generałów dworu Imperatora i wysyła myrmidian na każdą wojnę. Przeszkoda: Zakon Orła słucha Bellony Myrmidii i Tilei, a rycerze Płonącego Słońca – Magritty i Bellum Strategii.",
+    "refs": [
+      { "src": "pb", "page": 74 },
+      { "src": "pb", "page": 75 },
+      { "src": "pb", "page": 76, "from": "Remasanie wierzą", "to": "ŚWIĄTYNIE Od" },
+      { "src": "pb", "page": 76, "from": "LORENZO DI MARCO" }
+    ],
+    "see": ["zakon-plonace-slonce", "zakon-sprawiedliwa-wlocznia", "profesja-rycerz-plonacego-slonca", "pb-myrmidia"]
+  }
+]
