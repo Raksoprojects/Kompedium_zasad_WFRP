@@ -1,0 +1,953 @@
+[
+  {
+    "id": "cecha-stworzenia-atak-jezykiem",
+    "title": "Atak Językiem",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "pochwycenie", "darmowy atak"],
+    "summary": "Zapis: **Atak Językiem +Obrażenia (Zasięg)**. Za **1 Przewagę** – Darmowy Atak **dystansowy** na podany zasięg. Trafienie: 1 Stan **Pochwycenie**; cel mniejszego Rozmiaru zostaje **przyciągnięty** i Związany Walką. Potem: puść (Darmowy Atak cechą Broń) albo trzymaj – **Chwyt** (s. 163).",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Atak Językiem +Obrażenia", "to": "Atak Ogonem +Obrażenia" }
+    ],
+    "see": ["stany-pochwycenie", "walka-zapasy"]
+  },
+  {
+    "id": "cecha-stworzenia-atak-ogonem",
+    "title": "Atak Ogonem",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "powalenie", "darmowy atak"],
+    "summary": "W profilach jako **Ogon +X**. Za **1 Przewagę** – Darmowy Atak ogonem (Obrażenia zawierają BS). Przeciwnik **mniejszego Rozmiaru**, który odniesie Rany, dostaje Stan **Powalenie**.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Atak Ogonem +Obrażenia", "to": "Bagnołaz Stworzenie" }
+    ],
+    "see": ["stany-powalenie"]
+  },
+  {
+    "id": "cecha-stworzenia-bagnolaz",
+    "title": "Bagnołaz",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "ruch", "dzicz"],
+    "summary": "Brak kar do ruchu na **bagnistym** podłożu.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Bagnołaz Stworzenie", "to": "Błogosławiony (różne)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-blogoslawiony",
+    "title": "Błogosławiony",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "modlitwa", "błogosławieństwa"],
+    "summary": "Udziela **Błogosławieństw** bóstwa podanego w nawiasie.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Błogosławiony (różne)", "to": "Broń +Obrażenia" }
+    ],
+    "see": ["religia-blogoslawienstwa-zasady"]
+  },
+  {
+    "id": "cecha-stworzenia-bron",
+    "title": "Broń",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "obrażenia"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "Broń biała, zęby, pazury itp. Zapis **Broń +X** – Obrażenia **już zawierają BS** (zwykle 4 + BS = broń ręczna).",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Broń +Obrażenia", "to": "Choroba (typ)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-choroba",
+    "title": "Choroba",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "choroba"],
+    "summary": "Przenosi chorobę z nawiasu – inni wykonują odpowiedni Test, by się nie zarazić (s. 186).",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Choroba (typ)", "to": "Cuda (różne)" }
+    ],
+    "see": ["choroby-zasady"]
+  },
+  {
+    "id": "cecha-stworzenia-cuda",
+    "title": "Cuda",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "modlitwa", "cuda"],
+    "summary": "Może czynić **Cuda** bóstwa podanego w nawiasie.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Cuda (różne)", "to": "Czempion Stworzenie" }
+    ],
+    "see": ["religia-cuda-zasady"]
+  },
+  {
+    "id": "cecha-stworzenia-czempion",
+    "title": "Czempion",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "obrona"],
+    "summary": "Gdy **wygra Test Przeciwstawny w obronie** w walce wręcz, zadaje Obrażenia, jakby to ono atakowało.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Czempion Stworzenie", "to": "DARMOWE ATAKI" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-dekoncentrujacy",
+    "title": "Dekoncentrujący",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "summary": "Wszystkie żywe cele w promieniu **BWt metrów** mają **−20 do wszystkich Testów**. Kara działa raz, niezależnie od liczby takich wrogów.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Dekoncentrujący Stworzenie", "to": "Demoniczny (Próg)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-demoniczny",
+    "title": "Demoniczny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "chaos", "walka"],
+    "summary": "Zapis **Demoniczny X+**. Nie potrzebuje jedzenia, wody, powietrza; **wszystkie ataki Magiczne**. Po każdym trafieniu rzut k10: wynik **≥ progu** = cios zignorowany (także Krytyk). Przy 0 Żywotności dusza wraca do Królestw Chaosu – stwór znika.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Demoniczny (Próg)", "to": "Długi Krok Stworzenie" }
+    ],
+    "see": ["stwor-krwiopuszcze-khorna"]
+  },
+  {
+    "id": "cecha-stworzenia-dlugi-krok",
+    "title": "Długi Krok",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "ruch", "bieg"],
+    "summary": "Szybkość **Biegu ×1,5**.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Długi Krok Stworzenie", "to": "Dusiciel Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-dusiciel",
+    "title": "Dusiciel",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "pochwycenie", "zapasy"],
+    "summary": "Każdy udany rzut na trafienie = Stan **Pochwycenie**; potem może wejść w **Chwyt** (s. 163).",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Dusiciel Stworzenie", "to": "Duży Stworzenie" }
+    ],
+    "see": ["stany-pochwycenie", "walka-zapasy"]
+  },
+  {
+    "id": "cecha-stworzenia-duzy",
+    "title": "Duży",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "Duży okaz gatunku: **S +10, Wt +10, Zw −5**.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Duży Stworzenie", "to": "Elita Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-elita",
+    "title": "Elita",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "Weteran: **+20 do WW, US i SW**.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Elita Stworzenie", "to": "Eteryczny Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-eteryczny",
+    "title": "Eteryczny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "groups": ["nieumarli"],
+    "summary": "Niematerialny – przenika przez obiekty; ranić go mogą **tylko ataki magiczne**.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Eteryczny Stworzenie", "to": "Furia Stworzenie" }
+    ],
+    "see": ["cecha-stworzenia-magiczny"]
+  },
+  {
+    "id": "cecha-stworzenia-furia",
+    "title": "Furia",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "przewaga"],
+    "summary": "Wydaje wszystkie Przewagi (min. 1) – **Nienawiść** do wrogów w walce wręcz. Przy **3+ Przewagach** może wydać wszystkie i wpaść w **Szał Bojowy** (s. 190).",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Furia Stworzenie", "to": "Głupi Chociaż" }
+    ],
+    "see": ["psychologia-nienawisc", "psychologia-szal-bojowy"]
+  },
+  {
+    "id": "cecha-stworzenia-glupi",
+    "title": "Głupi",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "inteligencja"],
+    "summary": "Przy sojusznikach bez tej cechy – prowadzony przez nich. Sam: na początku Rundy **Łatwy (+40) Test Inteligencji**; porażka – dezorientacja, **traci Ruch i Akcję**.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "Głupi Chociaż" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-groza",
+    "title": "Groza",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "strach", "psychika", "groza"],
+    "summary": "Wywołuje **Grozę** o podanej wartości (s. 190).",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Groza (wartość)", "to": "Konstrukt Stworzenie" }
+    ],
+    "see": ["psychologia-groza"]
+  },
+  {
+    "id": "cecha-stworzenia-konstrukt",
+    "title": "Konstrukt",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "magiczne"],
+    "groups": ["nieumarli"],
+    "summary": "Bezrozumny twór magii: **brak Int, SW, Ogd** (nie testuje ich). Bez kontrolującego czarodzieja i bez cechy Terytorialny – błąka się za nurtami magii. Do Żywotności zamiast BSW używa **BS**. **Wszystkie ataki Magiczne.**",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Konstrukt Stworzenie", "to": "Kwasowa Krew" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-kwasowa-krew",
+    "title": "Kwasowa Krew",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "obrażenia"],
+    "summary": "Gdy zostanie zraniony, wszyscy związani z nim walką dostają **1k10 Ran** (minus BWt i PP, min. 1).",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Kwasowa Krew", "to": "Jad (poziom" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-jad",
+    "title": "Jad",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "trucizna"],
+    "summary": "Zraniony przeciwnik dostaje Stan **Zatrucie**. Domyślna trudność oparcia się: **Wymagający (+0)** (s. 169).",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Jad (poziom Trudności)", "to": "Latanie (wartość)" }
+    ],
+    "see": ["stany-zatrucie"]
+  },
+  {
+    "id": "cecha-stworzenia-latanie",
+    "title": "Latanie",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "ruch", "walka dystansowa"],
+    "summary": "Ruchem przelatuje **(wartość) m**, ignorując przeszkody i postacie; może Szarżować. Lecący na początku Tury musi znów latać (inaczej spada – s. 166). Strzał do lecącego: zasięg **o 1 poziom dalej** (Bardzo daleki = poza zasięgiem). Lecący ma **−20** do walki dystansowej.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Latanie (wartość)", "to": "Lęk (Obiekt)" }
+    ],
+    "see": ["walka-trudnosc"]
+  },
+  {
+    "id": "cecha-stworzenia-lek",
+    "title": "Lęk",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "strach", "psychika"],
+    "summary": "Odczuwa **Strach (0)** wobec Obiektu (s. 190).",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Lęk (Obiekt)", "to": "Lodowaty Uścisk Dotyk" }
+    ],
+    "see": ["psychologia-strach"]
+  },
+  {
+    "id": "cecha-stworzenia-lodowaty-uscisk",
+    "title": "Lodowaty Uścisk",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "groups": ["nieumarli"],
+    "summary": "**2 Przewagi + Akcja:** Test Przeciwstawny Walka Wręcz / Broń Biała albo Unik. Wygrana – cel traci **1k10+PS Żywotności** (bez BWt i PP). Atak Magiczny.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Lodowaty Uścisk Dotyk", "to": "Macki (wartość)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-macki",
+    "title": "Macki",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "pochwycenie", "darmowy atak"],
+    "summary": "Zapis **#× Macki +X**. **Darmowy Atak na każdą mackę** (Obrażenia z BS). Zadane Obrażenia mogą dać Stan **Pochwycenie** – Chwyt tą macką; Chwyt rozstrzyga jej Darmowy Atak, nie Akcja.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Macki (wartość)", "to": "Magiczny Stworzenie" }
+    ],
+    "see": ["stany-pochwycenie"]
+  },
+  {
+    "id": "cecha-stworzenia-magiczny",
+    "title": "Magiczny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "magiczne", "walka"],
+    "summary": "Wszystkie ataki **Magiczne** – rani istoty wrażliwe tylko na magię.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Magiczny Stworzenie", "to": "Mieszkaniec Lasu Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-mieszkaniec-lasu",
+    "title": "Mieszkaniec Lasu",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "dzicz", "skradanie", "wspinaczka"],
+    "summary": "W lesie dodaje **BZw do PS** Testów **Wspinaczki** i **Skradania**.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Mieszkaniec Lasu Stworzenie", "to": "Mutacja Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-mutacja",
+    "title": "Mutacja",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "chaos", "mutacje"],
+    "summary": "Rzut w **Tabeli Spaczenia Fizycznego** (s. 184).",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Mutacja Stworzenie", "to": "Nie Czuje Bólu Stworzenie" }
+    ],
+    "see": ["zepsucie-tabela-fizyczna"]
+  },
+  {
+    "id": "cecha-stworzenia-nie-czuje-bolu",
+    "title": "Nie Czuje Bólu",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "rany krytyczne", "zdrowie"],
+    "summary": "Ignoruje **kary z Ran Krytycznych** (poza Amputacjami); Stany dostaje normalnie.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Nie Czuje Bólu Stworzenie", "to": "Nie do Zdarcia Bez" }
+    ],
+    "see": ["urazy-krytyczne"]
+  },
+  {
+    "id": "cecha-stworzenia-nie-do-zdarcia",
+    "title": "Nie do Zdarcia",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "rany krytyczne", "śmierć"],
+    "summary": "Każdą niezabijającą Ranę Krytyczną da się „wyleczyć” przymocowując części ciała (klamry, kołki) – nawet „śmierć”. Po zgonie z kompletnym ciałem: co Rundę (przez **BWt Rund**) Wymagający (+0) Test **Odporności** z PS 6 – sukces = wstaje z **1 Żywotności**.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Nie do Zdarcia Bez", "to": "Nienawiść (Obiekt)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-nienawisc",
+    "title": "Nienawiść",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "psychika"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**Nienawidzi** Obiektu (s. 190).",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Nienawiść (Obiekt)", "to": "Niestabilny Ciało" }
+    ],
+    "see": ["psychologia-nienawisc"]
+  },
+  {
+    "id": "cecha-stworzenia-niestabilny",
+    "title": "Niestabilny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "przewaga"],
+    "groups": ["nieumarli"],
+    "summary": "Kończy Rundę związany walką z wrogiem o **wyższej Przewadze** – otrzymuje tyle **Ran, ile wynosi różnica Przewag**. Przy 0 Ran magia się rozprasza i stwór „umiera”.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Niestabilny Ciało", "to": "Niewrażliwość (rodzaj)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-niewrazliwosc",
+    "title": "Niewrażliwość",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "obrażenia"],
+    "summary": "Ignoruje wszystkie Obrażenia danego rodzaju (trucizna, magia, elektryczność…), **także Rany Krytyczne**.",
+    "refs": [
+      { "src": "core", "page": 339, "from": "Niewrażliwość (rodzaj)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-niewrazliwosc-na-psychologie",
+    "title": "Niewrażliwość na Psychologię",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "psychika", "strach"],
+    "summary": "Ignoruje zasady **Psychologii** (s. 190).",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Niewrażliwość na Psychologię", "to": "Ochrona (wartość)" }
+    ],
+    "see": ["psychologia-testy"]
+  },
+  {
+    "id": "cecha-stworzenia-ochrona",
+    "title": "Ochrona",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "obrona"],
+    "summary": "Po każdym otrzymanym ciosie rzut k10: wynik **≥ wartości** = cios zignorowany (także Krytyk).",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Ochrona (wartość)", "to": "Odporność na Magię (wartość)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-odpornosc-na-magie",
+    "title": "Odporność na Magię",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "czarowanie", "magiczne"],
+    "summary": "PS każdego czaru wpływającego na stwora **−(wartość)**.",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Odporność na Magię (wartość)", "to": "Ożywieniec Ożywieńcy" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-ozywieniec",
+    "title": "Ożywieniec",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory"],
+    "groups": ["nieumarli"],
+    "summary": "Ani żywy, ani martwy – nie potrzebuje powietrza, jedzenia, wody. Ważne dla czarów i cudów działających tylko na Ożywieńców.",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Ożywieniec Ożywieńcy", "to": "Pancerz (wartość)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-pancerz",
+    "title": "Pancerz",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "pancerz"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**(wartość) PP na wszystkich Miejscach Trafienia** (pancerz lub gruba skóra).",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Pancerz (wartość)", "to": "Petryfikujące Spojrzenie Spojrzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-petryfikujace-spojrzenie",
+    "title": "Petryfikujące Spojrzenie",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "stany"],
+    "summary": "Akcja + wszystkie Przewagi (min. 1): Test Przeciwstawny **US / Inicjatywa**, +1 PS za każdą Przewagę. Cel: **1 Oszołomienie za każde 2 PS** przewagi; **6+ PS** – zamiana w **kamień** na zawsze. Czarujący może bronić się Językiem (Magicznym).",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Petryfikujące Spojrzenie Spojrzenie", "to": "Płochliwy Stworzenie" }
+    ],
+    "see": ["stany-oszolomienie"]
+  },
+  {
+    "id": "cecha-stworzenia-plochliwy",
+    "title": "Płochliwy",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "panika", "zwierzęta"],
+    "summary": "Magia lub głośny hałas – **+3 Stany Panika**.",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Płochliwy Stworzenie", "to": "Przebiegły Stworzenie" }
+    ],
+    "see": ["stany-panika"]
+  },
+  {
+    "id": "cecha-stworzenia-przebiegly",
+    "title": "Przebiegły",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "bn"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**+10 do Ogd, Int i I**.",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Przebiegły Stworzenie", "to": "Przywódca Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-przywodca",
+    "title": "Przywódca",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "bn", "dowodzenie"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**+10 do Ogd i SW**. Niedostępna dla stworzeń **Zwierzęcych**.",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Przywódca Stworzenie", "to": "Regeneracja Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-regeneracja",
+    "title": "Regeneracja",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "rany", "ogień"],
+    "summary": "Na początku Rundy: przy **> 0 Żywotności** odzyskuje **1k10**; przy 0 – jedną Ranę na **8+** (k10). Wyrzucone **10** – regeneruje też Ranę Krytyczną. Rany i Krytyki od **ognia** nie regenerują się (notuj osobno).",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Regeneracja Stworzenie", "to": "Rogi +Obrażenia" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-rogi",
+    "title": "Rogi",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "szarża", "darmowy atak"],
+    "summary": "Rogi, kły lub inne wyrostki (typ w nawiasie). Gdy zyska Przewagę z **Szarży** – Darmowy Atak rogami (Obrażenia z BS).",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Rogi +Obrażenia (typ)", "to": "KORZYSTANIE Z ROZMIARU" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-rozmiar",
+    "title": "Rozmiar",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "rozmiar", "żywotność"],
+    "summary": "Siedem poziomów: **Drobny** (gołąb), **Niewielki** (kot), **Mały** (dziecko, niziołek), **Średni** (człowiek), **Duży** (koń, ogr, troll), **Wielki** (gryf, wywerna), **Monstrualny** (olbrzym, smok).\n\n**Większy stwór:** broń zyskuje **Przebijającą** (+1 poziom) albo **Druzgoczącą** (+2); Obrażenia **× liczba poziomów różnicy**; każdy udany atak na mniejszego = **Śmiertelny cios**; ignoruje Odwrót (spycha mniejszych); wywołuje **Strach** (Grozę przy 2+ poziomach) o sile = różnica; **Tupnięcie** za 1 Przewagę (Darmowy Atak, BS+0, Bijatyka).\n**Mniejszy:** **+10** do trafienia.\n**Obrona Bronią Białą** przed większym: **−2 PS za poziom**.\n**Przeciwstawna Siła:** +2 poziomy wygrywa automatycznie; +1 poziom – mniejszy wygrywa tylko z **Fuksem**.\n\n**Żywotność:** Drobny 1; Niewielki BWt; Mały 2×BWt + BSW; Średni BS + 2×BWt + BSW; Duży ×2; Wielki ×4; Monstrualny ×8.",
+    "refs": [
+      { "src": "core", "page": 340, "from": "Rozmiar (różne)" },
+      { "src": "core", "page": 341, "from": "Jeśli stwór jest mniejszy", "to": "Rój Roje" }
+    ],
+    "see": ["walka-rozmiar", "walka-smiertelny-cios", "bestiariusz-korzystanie-z-rozmiaru"]
+  },
+  {
+    "id": "cecha-stworzenia-roj",
+    "title": "Rój",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "tłum"],
+    "summary": "Wiele stworów jako **jeden**: ignoruje Psychologię i może ignorować Związanie Walką przy Ruchu; trafienie = **Śmiertelny cios**; związani z nim dostają **1 Ranę** na koniec każdej Rundy. **Żywotność ×5**, **+10 WW**; strzały do roju **+40**. Ignoruje zasady Rozmiaru.",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Rój Roje", "to": "Rzucanie Czarów (różne)" }
+    ],
+    "see": ["walka-smiertelny-cios"]
+  },
+  {
+    "id": "cecha-stworzenia-rzucanie-czarow",
+    "title": "Rzucanie Czarów",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "czarowanie"],
+    "summary": "Rzuca **wszystkie zaklęcia** Tradycji z nawiasu.",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Rzucanie Czarów (różne)", "to": "Sieć (wartość)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-siec",
+    "title": "Sieć",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "pochwycenie", "siatka"],
+    "summary": "Trafieni dostają **1 Stan Pochwycenie** o Sile równej wartości (s. 168).",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Sieć (wartość)", "to": "Siłacz Stworzenie" }
+    ],
+    "see": ["stany-pochwycenie"]
+  },
+  {
+    "id": "cecha-stworzenia-silacz",
+    "title": "Siłacz",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**Sz −1, Zw −10, S +10, Wt +10**.",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Siłacz Stworzenie", "to": "Skoczny Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-skoczny",
+    "title": "Skoczny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "ruch", "szarża", "skok"],
+    "summary": "Szarżując lub biegnąc – **podwaja Szybkość** i przeskakuje przeszkody i postacie.",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Skoczny Stworzenie", "to": "Skryty Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-skryty",
+    "title": "Skryty",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "skradanie"],
+    "summary": "Dodaje **BZw do PS** Testów **Skradania**.",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Skryty Stworzenie", "to": "Spaczenie Umysłu Umysł" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-spaczenie-umyslu",
+    "title": "Spaczenie Umysłu",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "chaos", "mutacje"],
+    "summary": "Rzut w **Tabeli Zepsucia Psychicznego** (s. 185).",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Spaczenie Umysłu Umysł", "to": "Spaczenie (siła)" }
+    ],
+    "see": ["zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "cecha-stworzenia-spaczenie",
+    "title": "Spaczenie",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "chaos", "zepsucie"],
+    "summary": "Napiętnowany Chaosem / mroczną magią – siła spaczenia w nawiasie (Pomniejsze, Średnie, Większe); ekspozycja na Zepsucie (s. 182).",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Spaczenie (siła)", "to": "Sprytny Stworzenie" }
+    ],
+    "see": ["zepsucie-zrodla"]
+  },
+  {
+    "id": "cecha-stworzenia-sprytny",
+    "title": "Sprytny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "bn", "inteligencja"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**+20 Int, +10 I**.",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Sprytny Stworzenie", "to": "Staje Dęba" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-staje-deba",
+    "title": "Staje Dęba",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "rozmiar"],
+    "summary": "W ramach **Ruchu** może wykonać atak **Tupnięciem**, jeśli jest większy od przeciwnika (Rozmiar).",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Staje Dęba", "to": "Strach (wartość)" }
+    ],
+    "see": ["cecha-stworzenia-rozmiar"]
+  },
+  {
+    "id": "cecha-stworzenia-strach",
+    "title": "Strach",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "strach", "psychika"],
+    "summary": "Wywołuje **Strach** o podanej wartości (s. 190).",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Strach (wartość)", "to": "Strzelanie +Obrażenia" }
+    ],
+    "see": ["psychologia-strach"]
+  },
+  {
+    "id": "cecha-stworzenia-strzelanie",
+    "title": "Strzelanie",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka dystansowa"],
+    "summary": "Broń dystansowa: **+Obrażenia**, zasięg w metrach w nawiasie.",
+    "refs": [
+      { "src": "core", "page": 341, "from": "Strzelanie +Obrażenia (Zasięg)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-szal-bojowy",
+    "title": "Szał Bojowy",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "psychika", "szał bojowy"],
+    "summary": "Może wpadać w **Szał Bojowy** (s. 190).",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Szał Bojowy Stworzenie", "to": "Szybki Stworzenie" }
+    ],
+    "see": ["psychologia-szal-bojowy"]
+  },
+  {
+    "id": "cecha-stworzenia-szybki",
+    "title": "Szybki",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "ruch", "szybkość"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**Sz +1, Zw +10**.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Szybki Stworzenie", "to": "Terytorialny To" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-terytorialny",
+    "title": "Terytorialny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "summary": "Strzeże obszaru – walczy w jego obronie **do śmierci**; zwykle nie ściga uciekających poza teren.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Terytorialny To", "to": "Tropiciel Tropiciele" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-tropiciel",
+    "title": "Tropiciel",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "tropienie"],
+    "summary": "Dodaje **BI do PS** Testów **Tropienia**.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Tropiciel Tropiciele", "to": "Twardy Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-twardy",
+    "title": "Twardy",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**+10 Wt i SW**.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Twardy Stworzenie", "to": "Twardziel Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-twardziel",
+    "title": "Twardziel",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "żywotność"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "**Żywotność + BWt** (przed modyfikatorami Rozmiaru).",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Twardziel Stworzenie", "to": "Ugryzienie +Obrażenia" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-ugryzienie",
+    "title": "Ugryzienie",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "darmowy atak"],
+    "summary": "Za **1 Przewagę** – Darmowy Atak ugryzieniem (Obrażenia z BS).",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Ugryzienie +Obrażenia", "to": "Upiorne Wycie Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-upiorne-wycie",
+    "title": "Upiorne Wycie",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "panika"],
+    "groups": ["nieumarli"],
+    "summary": "Wszystkie Przewagi (min. 2), Darmowy Atak. Żywi w promieniu **I metrów**: **3 Stany Ogłuszenie** i **1k10 Ran** (bez BWt i PP), plus Przeciętny (+20) Test **Odporności** albo **Panika**.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Upiorne Wycie Stworzenie", "to": "Uprzedzenie (Obiekt)" }
+    ],
+    "see": ["stany-ogluszenie", "stany-panika"]
+  },
+  {
+    "id": "cecha-stworzenia-uprzedzenie",
+    "title": "Uprzedzenie",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "psychika", "uprzedzenia"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "Nie lubi Obiektu – **Uprzedzenie** (s. 190).",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Uprzedzenie (Obiekt)", "to": "Wampiryczny Stworzenie" }
+    ],
+    "see": ["psychologia-uprzedzenie"]
+  },
+  {
+    "id": "cecha-stworzenia-wampiryczny",
+    "title": "Wampiryczny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "leczenie"],
+    "groups": ["nieumarli"],
+    "summary": "Udane **Ugryzienie** leczy tyle Żywotności, ile traci ofiara. **Jedyny** sposób leczenia.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Wampiryczny Stworzenie", "to": "Widzenie w Ciemności Stworzenie" }
+    ],
+    "see": ["cecha-stworzenia-ugryzienie"]
+  },
+  {
+    "id": "cecha-stworzenia-widzenie-w-ciemnosci",
+    "title": "Widzenie w Ciemności",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "ciemność"],
+    "summary": "Ma Talent **Widzenie w Ciemności** (s. 145).",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Widzenie w Ciemności Stworzenie", "to": "Widzenie w Mroku Stworzenie" }
+    ],
+    "see": ["talent-widzenie-w-ciemnosci"]
+  },
+  {
+    "id": "cecha-stworzenia-widzenie-w-mroku",
+    "title": "Widzenie w Mroku",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "ciemność"],
+    "summary": "Widzi w ciemności **jak w świetle dziennym**.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Widzenie w Mroku Stworzenie", "to": "Wojowniczy Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-wojowniczy",
+    "title": "Wojowniczy",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "przewaga", "psychika"],
+    "summary": "Dopóki ma **więcej Przewag** niż przeciwnik – niewrażliwy na efekty psychologiczne.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Wojowniczy Stworzenie", "to": "Wrogość (Obiekt)" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-wrogosc",
+    "title": "Wrogość",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "psychika"],
+    "facts": { "Dostępność": "Powszechna Cecha Stworzeń – dla każdego stwora" },
+    "summary": "Naprawdę nie lubi Obiektu – **Wrogość** (s. 191).",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Wrogość (Obiekt)", "to": "Wspinacz Stworzenie" }
+    ],
+    "see": ["psychologia-wrogosc"]
+  },
+  {
+    "id": "cecha-stworzenia-wspinacz",
+    "title": "Wspinacz",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "ruch", "wspinaczka"],
+    "summary": "Chodzi po pionowych ścianach i sufitach z **pełną Szybkością**; **automatycznie** zdaje Testy Wspinaczki.",
+    "refs": [
+      { "src": "core", "page": 342, "from": "Wspinacz Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-wymiot",
+    "title": "Wymiot",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "uszkodzenia"],
+    "summary": "**3 Przewagi**, Darmowy Atak na cel w promieniu **BWt m** + wszyscy w 2 m od niego. Test Przeciwstawny **US / Unik** (stwór zwykle Łatwy +40, cele Wymagający +0). Przegrani: Obrażenia **BWt+4** i Stan **Oszołomienie**; pancerz i broń **+1 Uszkodzenie**.",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Wymiot Stworzenie", "to": "Wyszkolony (wyuczone" }
+    ],
+    "see": ["stany-oszolomienie"]
+  },
+  {
+    "id": "cecha-stworzenia-wyszkolony",
+    "title": "Wyszkolony",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "zwierzęta", "tresura", "jeździectwo"],
+    "summary": "Zwierzę wyszkolone **Tresurą**; umiejętności w nawiasie:\n- **Aportujący** – aportuje.\n- **Bojowy** – **+10 WW**, ignoruje Płochliwość wobec hałasu.\n- **Maskotka** – +10 do Testów Muzyki, Sztuki, Występów.\n- **Magiczny** – ignoruje Płochliwość wobec magii (konie dla czarodziejów).\n- **Pociągowy** – ciągnie wóz, pług.\n- **Powracający** – wraca do domu.\n- **Stróżujący** – zyskuje cechę **Terytorialny**.\n- **Ujarzmiony** – ignoruje cechę **Zwierzęcy**, dostaje **2k10 Ogd**.\n- **Wierzchowiec** – można go dosiadać (gryf wymaga Jeździectwa (Gryfy)).",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Wyszkolony (wyuczone", "to": "Zakażony Skóra" }
+    ],
+    "see": ["umiejetnosc-tresura"]
+  },
+  {
+    "id": "cecha-stworzenia-zakazony",
+    "title": "Zakażony",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "choroba"],
+    "summary": "Pchły i inne pasożyty: przeciwnicy mają **−10 do trafienia** w walce wręcz.",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Zakażony Skóra", "to": "Zaraza Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-zaraza",
+    "title": "Zaraza",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "choroba", "zakażony"],
+    "summary": "Gdy odbierze Żywotność żywemu przeciwnikowi, ten zdaje **Łatwy (+40) Test Odporności** albo nabawia się **Ropiejącej Rany** (s. 187).",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Zaraza Stworzenie", "to": "Ziemnowodny Stworzenie" }
+    ],
+    "see": ["choroba-ropiejaca-rana"]
+  },
+  {
+    "id": "cecha-stworzenia-ziemnowodny",
+    "title": "Ziemnowodny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "woda", "pływanie"],
+    "summary": "Dodaje **BZw do PS** Testów **Pływania**; w wodzie porusza się z pełną Szybkością.",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Ziemnowodny Stworzenie", "to": "Zimnokrwisty Stworzenie" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-zimnokrwisty",
+    "title": "Zimnokrwisty",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "psychika", "odwrócenie"],
+    "summary": "Może **odwrócić** wszystkie nieudane Testy **Siły Woli**.",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Zimnokrwisty Stworzenie", "to": "Zionięcie +Obrażenia" }
+    ]
+  },
+  {
+    "id": "cecha-stworzenia-zioniecie",
+    "title": "Zionięcie",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "ogień", "stany"],
+    "summary": "**2 Przewagi**, Darmowy Atak na cel w promieniu **20 + BWt m**; trafia wszystkich w promieniu **BS m** od celu i na linii. Test Przeciwstawny **US / Unik**; przegrani dostają Obrażenia. Typy: **Dym** (zasłona na BWt Rund), **Elektryczność** (ignoruje PP, Oszołomienie), **Kwas** (pancerz i broń +1 Uszkodzenie), **Ogień** (ignoruje PP, Podpalenie), **Trucizna** (ignoruje PP, Zatrucie), **Zimno** (1 Oszołomienie za każde 5 Ran, min. 1). Stwór odporny na własne Zionięcie; atak Magiczny.",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Zionięcie +Obrażenia (typ)", "to": "Zwierzęcy Stworzenie" }
+    ],
+    "see": ["stany-podpalenie", "stany-zatrucie", "stany-oszolomienie"]
+  },
+  {
+    "id": "cecha-stworzenia-zwierzecy",
+    "title": "Zwierzęcy",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "zwierzęta", "panika"],
+    "summary": "Nierozumny lub niemówiący. Unika ognia – kontakt z ogniem = **Panika**. Broni się **tylko Unikiem**. Poniżej **połowy Żywotności** ucieka (chyba że broni młodych, jest osaczony albo Terytorialny – wtedy **Szał Bojowy**). **Brak Ogłady.**",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Zwierzęcy Stworzenie", "to": "Żarłoczny Stworzenie" }
+    ],
+    "see": ["stany-panika", "psychologia-szal-bojowy"]
+  },
+  {
+    "id": "cecha-stworzenia-zarloczny",
+    "title": "Żarłoczny",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka"],
+    "summary": "Gdy zabije lub unieruchomi żywego wroga (albo znajdzie świeże ciało): **Przeciętny (+20) Test SW** albo ucztuje – **traci następną Akcję i Ruch**.",
+    "refs": [
+      { "src": "core", "page": 343, "from": "Żarłoczny Stworzenie" }
+    ]
+  }
+]

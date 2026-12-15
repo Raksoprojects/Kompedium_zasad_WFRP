@@ -1,0 +1,802 @@
+[
+  {
+    "id": "stwor-ludzie",
+    "title": "Ludzie – profil BN",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["bn", "rasy"],
+    "groups": ["ludzie"],
+    "facts": { "Cechy": "Broń +7, Uprzedzenie (wybierz jedno)", "Opcjonalne": "Choroba, Rzucanie Czarów (Dowolne), Strzelanie +8 (50)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 12 |\n\n**Cechy:** Broń +7, Uprzedzenie (wybierz jedno)\n\n**Opcjonalne:** Choroba, Rzucanie Czarów (Dowolne), Strzelanie +8 (50)",
+    "refs": [
+      { "src": "core", "page": 311, "from": "Ludzie Sz WW US", "to": "Krasnoludy" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-uprzedzenie", "cecha-stworzenia-choroba", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-strzelanie"]
+  },
+  {
+    "id": "stwor-krasnoludy",
+    "title": "Krasnoludy – profil BN",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["bn", "rasy"],
+    "groups": ["krasnoludy"],
+    "facts": { "Cechy": "Broń +7, Nienawiść (Zielonoskórzy), Odporność na Magię (1), Uprzedzenie (wybierz jedno), Widzenie w Ciemności, Wrogość (wybierz jedną)", "Opcjonalne": "Furia, Strzelanie +8 (50)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 40 | 30 | 30 | 40 | 30 | 20 | 40 | 30 | 50 | 20 | 16 |\n\n**Cechy:** Broń +7, Nienawiść (Zielonoskórzy), Odporność na Magię (1), Uprzedzenie (wybierz jedno), Widzenie w Ciemności, Wrogość (wybierz jedną)\n\n**Opcjonalne:** Furia, Strzelanie +8 (50)",
+    "refs": [
+      { "src": "core", "page": 311, "from": "Krasnoludy Sz WW US", "to": "Niziołki" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-nienawisc", "cecha-stworzenia-odpornosc-na-magie", "cecha-stworzenia-uprzedzenie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wrogosc", "cecha-stworzenia-furia", "cecha-stworzenia-strzelanie"]
+  },
+  {
+    "id": "stwor-niziolki",
+    "title": "Niziołki – profil BN",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["bn", "rasy"],
+    "groups": ["niziolki"],
+    "facts": { "Cechy": "Broń +5, Rozmiar (Mały), Widzenie w Ciemności", "Opcjonalne": "Skryty, Strzelanie +7 (25)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 20 | 40 | 20 | 30 | 30 | 30 | 40 | 30 | 40 | 40 | 10 |\n\n**Cechy:** Broń +5, Rozmiar (Mały), Widzenie w Ciemności\n\n**Opcjonalne:** Skryty, Strzelanie +7 (25)",
+    "refs": [
+      { "src": "core", "page": 311, "from": "Niziołki Sz WW US", "to": "Elfy (Leśne i Wysokie)" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-skryty", "cecha-stworzenia-strzelanie"]
+  },
+  {
+    "id": "stwor-elfy",
+    "title": "Elfy – profil BN",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["bn", "rasy", "elfy"],
+    "groups": ["wysokie-elfy", "lesne-elfy"],
+    "facts": { "Cechy": "Broń +7, Uprzedzenie (wybierz dwa), Widzenie w Ciemności, Wrogość (wybierz jedną)", "Opcjonalne": "Magiczny, Mieszkaniec Lasu, Odporność na Magię, Rzucanie Czarów (Dowolne), Skryty, Strzelanie +9 (150), Tropiciel" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 40 | 30 | 30 | 50 | 40 | 40 | 40 | 40 | 30 | 13 |\n\n**Cechy:** Broń +7, Uprzedzenie (wybierz dwa), Widzenie w Ciemności, Wrogość (wybierz jedną)\n\n**Opcjonalne:** Magiczny, Mieszkaniec Lasu, Odporność na Magię, Rzucanie Czarów (Dowolne), Skryty, Strzelanie +9 (150), Tropiciel",
+    "refs": [
+      { "src": "core", "page": 311, "from": "Elfy (Leśne i Wysokie) Sz WW US" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-uprzedzenie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wrogosc", "cecha-stworzenia-magiczny", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-odpornosc-na-magie", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-skryty", "cecha-stworzenia-strzelanie", "cecha-stworzenia-tropiciel"]
+  },
+  {
+    "id": "stwor-ogry",
+    "title": "Ogry",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["rasy"],
+    "groups": ["ogry"],
+    "facts": { "Cechy": "Broń +8, Pancerz (1), Rozmiar (Duży), Uprzedzenie (Szczupłe Osoby), Widzenie w Ciemności, Żarłoczny", "Opcjonalne": "Tropiciel, Wojowniczy, Zaraza" },
+    "summary": "Są wielkie, hałaśliwe, brutalne i niezwykle porywcze. Życiową motywacją ogrów jest potrzeba napełniania swoich ogromnych, muskularnych brzuchów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 30 | 20 | 45 | 45 | 10 | 25 | 20 | 20 | 30 | 20 | 30 |\n\n**Cechy:** Broń +8, Pancerz (1), Rozmiar (Duży), Uprzedzenie (Szczupłe Osoby), Widzenie w Ciemności, Żarłoczny\n\n**Opcjonalne:** Tropiciel, Wojowniczy, Zaraza",
+    "refs": [
+      { "src": "core", "page": 312, "from": "Ogry Są wielkie, hałaśliwe," }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-uprzedzenie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zarloczny", "cecha-stworzenia-tropiciel", "cecha-stworzenia-wojowniczy", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-pol-dankels",
+    "title": "Pol Dankels – czarownik (przykład BN)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "czarownice"],
+    "groups": ["ludzie"],
+    "facts": { "Cechy": "Broń +5, Przebiegły, Rzucanie Czarów (Tradycji Czarownic), Sprytny, Twardy, Uprzedzenie (Sigmaryci)" },
+    "summary": "Pol myślał, że pójdzie w ślady rodziców i będzie prowadził Piekarnię pod Zbawiennym Bertramem w Tahme, lecz bogowie mieli inne plany.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 24 | 26 | 27 | 46 | 49 | 26 | 34 | 65 | 47 | 44 | 14 |\n\n**Cechy:** Broń +5, Przebiegły, Rzucanie Czarów (Tradycji Czarownic), Sprytny, Twardy, Uprzedzenie (Sigmaryci)",
+    "refs": [
+      { "src": "core", "page": 313, "from": "Pol Dankels – człowiek, czarownik Pol myślał, że", "to": "Czarna Bella – człowiek," }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-przebiegly", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-sprytny", "cecha-stworzenia-twardy", "cecha-stworzenia-uprzedzenie"]
+  },
+  {
+    "id": "stwor-czarna-bella",
+    "title": "Czarna Bella – bandytka (przykład BN)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "przestępstwo"],
+    "groups": ["ludzie", "lotry"],
+    "facts": { "Cechy": "Broń +8, Mieszkaniec Lasu, Pancerz (Lekki 2), Siłacz, Strzelanie +8 (50), Twardziel, Uprzedzenie (Prawnicy, Zarządcy), Wrogość (Bogacze, Zwierzoludzie)" },
+    "summary": "Męża Bethildy zaszlachtowali zwierzoludzie, którzy napadli wioskę Reikherz. Cztery miesiące później kobieta została wyrzucona z domu, ponieważ nie była w stanie płacić czynszu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 32 | 35 | 41 | 45 | 30 | 25 | 29 | 27 | 34 | 33 | 19 |\n\n**Cechy:** Broń +8, Mieszkaniec Lasu, Pancerz (Lekki 2), Siłacz, Strzelanie +8 (50), Twardziel, Uprzedzenie (Prawnicy, Zarządcy), Wrogość (Bogacze, Zwierzoludzie)",
+    "refs": [
+      { "src": "core", "page": 313, "from": "Czarna Bella – człowiek, bandyta Męża Bethildy zaszlachtowali" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-pancerz", "cecha-stworzenia-silacz", "cecha-stworzenia-strzelanie", "cecha-stworzenia-twardziel", "cecha-stworzenia-uprzedzenie", "cecha-stworzenia-wrogosc"]
+  },
+  {
+    "id": "stwor-dziki",
+    "title": "Dziki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "dzicz"],
+    "facts": { "Cechy": "Broń +6, Długi Krok, Pancerz (1, Skóra), Płochliwy, Rogi (Kły), Widzenie w Ciemności, Zwierzęcy", "Opcjonalne": "Rozmiar (Duży), Szał Bojowy, Terytorialny, Wojowniczy, Wyszkolony (Bojowy, Magiczny, Ujarzmiony, Wierzchowiec), Zakażony, Zaraza" },
+    "summary": "Buszujące po lasach dziki to stworzenia skryte, ale osaczone walczą, używając ostrych kłów z zaciekłością, która szokuje nieprzygotowanych.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 35 | - | 33 | 35 | 33 | 35 | - | 10 | 10 | - | 10 |\n\n**Cechy:** Broń +6, Długi Krok, Pancerz (1, Skóra), Płochliwy, Rogi (Kły), Widzenie w Ciemności, Zwierzęcy\n\n**Opcjonalne:** Rozmiar (Duży), Szał Bojowy, Terytorialny, Wojowniczy, Wyszkolony (Bojowy, Magiczny, Ujarzmiony, Wierzchowiec), Zakażony, Zaraza",
+    "refs": [
+      { "src": "core", "page": 314, "from": "Dziki Buszujące po lasach", "to": "Niedźwiedzie" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-pancerz", "cecha-stworzenia-plochliwy", "cecha-stworzenia-rogi", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-terytorialny", "cecha-stworzenia-wojowniczy", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zakazony", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-niedzwiedzie",
+    "title": "Niedźwiedzie",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "dzicz"],
+    "facts": { "Cechy": "Broń +8, Długi Krok, Pancerz (1, Skóra), Płochliwy, Rozmiar (Duży), Ugryzienie +9, Widzenie w Ciemności, Zwierzęcy", "Opcjonalne": "Rozmiar (Wielki), Terytorialny, Wyszkolony (Bojowy, Maskotka, Ujarzmiony), Zakażony, Zaraza, Żarłoczny" },
+    "summary": "To wędrowcy po bezdrożach Reiklandu. Niedźwiedzie zwykle są nieśmiałymi samotnikami.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | - | 55 | 45 | 20 | 25 | 15 | 10 | 15 | - | 28 |\n\n**Cechy:** Broń +8, Długi Krok, Pancerz (1, Skóra), Płochliwy, Rozmiar (Duży), Ugryzienie +9, Widzenie w Ciemności, Zwierzęcy\n\n**Opcjonalne:** Rozmiar (Wielki), Terytorialny, Wyszkolony (Bojowy, Maskotka, Ujarzmiony), Zakażony, Zaraza, Żarłoczny",
+    "refs": [
+      { "src": "core", "page": 314, "from": "Niedźwiedzie To wędrowcy po" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-pancerz", "cecha-stworzenia-plochliwy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-terytorialny", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zakazony", "cecha-stworzenia-zaraza", "cecha-stworzenia-zarloczny"]
+  },
+  {
+    "id": "stwor-psy",
+    "title": "Psy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta"],
+    "facts": { "Cechy": "Broń +5, Długi Krok, Płochliwy, Rozmiar (Mały), Widzenie w Ciemności, Zwierzęcy", "Opcjonalne": "Pancerz (1), Rozmiar (Niewielki do Średniego), Szał Bojowy, Terytorialny, Tropiciel, Wyszkolony (Aportujący, Bojowy, Maskotka, Magiczny, Stróżujący, Ujarzmiony), Zaraza" },
+    "summary": "Psy hodowane są w całym Starym Świecie z przeznaczeniem do niezliczonych zadań.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | - | 20 | 20 | 35 | 30 | - | 15 | 10 | 15 | 5 |\n\n**Cechy:** Broń +5, Długi Krok, Płochliwy, Rozmiar (Mały), Widzenie w Ciemności, Zwierzęcy\n\n**Opcjonalne:** Pancerz (1), Rozmiar (Niewielki do Średniego), Szał Bojowy, Terytorialny, Tropiciel, Wyszkolony (Aportujący, Bojowy, Maskotka, Magiczny, Stróżujący, Ujarzmiony), Zaraza",
+    "refs": [
+      { "src": "core", "page": 315, "from": "Psy Psy hodowane są", "to": "Olbrzymie szczury" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-plochliwy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-pancerz", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-terytorialny", "cecha-stworzenia-tropiciel", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-olbrzymie-szczury",
+    "title": "Olbrzymie szczury",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "szczury", "miasto"],
+    "facts": { "Cechy": "Broń +4, Długi Krok, Płochliwy, Rozmiar (Mały), Widzenie w Ciemności, Zaraza, Zwierzęcy", "Opcjonalne": "Choroba (Czarna Zaraza lub Szczurza Gorączka), Pancerz (1), Rozmiar (Niewielki do Średniego), Rój, Wyszkolony (Bojowy)" },
+    "summary": "Szczury przedostają się wszędzie. Szczególnie rozpowszechnione są w miastach i miasteczkach.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | - | 30 | 25 | 25 | 35 | - | 15 | 15 | - | 5 |\n\n**Cechy:** Broń +4, Długi Krok, Płochliwy, Rozmiar (Mały), Widzenie w Ciemności, Zaraza, Zwierzęcy\n\n**Opcjonalne:** Choroba (Czarna Zaraza lub Szczurza Gorączka), Pancerz (1), Rozmiar (Niewielki do Średniego), Rój, Wyszkolony (Bojowy)",
+    "refs": [
+      { "src": "core", "page": 315, "from": "Olbrzymie szczury Szczury przedostają się", "to": "Olbrzymie pająki" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-plochliwy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-choroba", "cecha-stworzenia-pancerz", "cecha-stworzenia-roj", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-olbrzymie-pajaki",
+    "title": "Olbrzymie pająki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "dzicz", "podziemia"],
+    "facts": { "Cechy": "Broń +3, Rozmiar (Niewielki), Sieć (40), Widzenie w Ciemności, Wspinacz, Zwierzęcy", "Opcjonalne": "Jad (Przeciętny), Mieszkaniec Lasu, Pancerz (1), Rozmiar (Niewielki do Wielkiego), Rój, Ugryzienie, Wyszkolony (Bojowy, Magiczny, Stróżujący, Ujarzmiony, Wierzchowiec)" },
+    "summary": "Olbrzymie pająki czają się głęboko w lasach i jaskiniach Imperium, ale mogą żyć gdziekolwiek, włącznie z zakurzonymi strychami i ciemnymi piwnicami.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 35 | 25 | 15 | 25 | 10 | 35 | 30 | 5 | 25 | - | 2 |\n\n**Cechy:** Broń +3, Rozmiar (Niewielki), Sieć (40), Widzenie w Ciemności, Wspinacz, Zwierzęcy\n\n**Opcjonalne:** Jad (Przeciętny), Mieszkaniec Lasu, Pancerz (1), Rozmiar (Niewielki do Wielkiego), Rój, Ugryzienie, Wyszkolony (Bojowy, Magiczny, Stróżujący, Ujarzmiony, Wierzchowiec)",
+    "refs": [
+      { "src": "core", "page": 315, "from": "Olbrzymie pająki Olbrzymie pająki czają" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-rozmiar", "cecha-stworzenia-siec", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wspinacz", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-jad", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-pancerz", "cecha-stworzenia-roj", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-konie",
+    "title": "Konie",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "jeździectwo"],
+    "facts": { "Cechy": "Broń +7, Długi Krok, Płochliwy, Rozmiar (Duży), Zwierzęcy", "Opcjonalne": "Pancerz, Wyszkolony (Bojowy, Magiczny, Maskotka, Pociągowy, Ujarzmiony, Wierzchowiec)" },
+    "summary": "Konie hodowane są z przeznaczeniem do wykonywania rozmaitych prac. Należą do nich chyże wierzchowce kurierów, krzepkie rumaki rycerzy i wielkie konie ciągnące wozy farmerów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 25 | - | 45 | 35 | 15 | 30 | - | 10 | 10 | 10 | 22 |\n\n**Cechy:** Broń +7, Długi Krok, Płochliwy, Rozmiar (Duży), Zwierzęcy\n\n**Opcjonalne:** Pancerz, Wyszkolony (Bojowy, Magiczny, Maskotka, Pociągowy, Ujarzmiony, Wierzchowiec)",
+    "refs": [
+      { "src": "core", "page": 316, "from": "Konie Konie hodowane są", "to": "Gołębie" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-plochliwy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-pancerz", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-golebie",
+    "title": "Gołębie",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta"],
+    "facts": { "Cechy": "Broń +0, Latanie 100, Płochliwy, Rozmiar (Drobny), Zwierzęcy", "Opcjonalne": "Rozmiar (Mały), Wyszkolony (Powracający, Ujarzmiony)" },
+    "summary": "Gołębie hodowane są w całym Reiklandzie w celu dostarczania wszelkiego rodzaju wiadomości. Ostatnio zasłynęły z przenoszenia bardziej zabójczych ładunków.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2 | 15 | - | 5 | 15 | 25 | 40 | - | 10 | 20 | 10 | 1 |\n\n**Cechy:** Broń +0, Latanie 100, Płochliwy, Rozmiar (Drobny), Zwierzęcy\n\n**Opcjonalne:** Rozmiar (Mały), Wyszkolony (Powracający, Ujarzmiony)",
+    "refs": [
+      { "src": "core", "page": 316, "from": "Gołębie Gołębie hodowane są", "to": "Węże" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-plochliwy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-weze",
+    "title": "Węże",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "dzicz"],
+    "facts": { "Cechy": "Broń +5, Pancerz (1), Rozmiar (Mały), Szybki, Zwierzęcy, Zimnokrwisty", "Opcjonalne": "Bagnołaz, Dusiciel, Jad (Bardzo Łatwy do Bardzo Trudnego), Rozmiar (Drobny do Wielkiego), Rój" },
+    "summary": "Węże można znaleźć w całym Imperium, zwłaszcza w głębi lasów. Większość jest niegroźna, ale niektóre mają zabójczy jad lub potrafią udusić swoją ofiarę.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 40 | - | 30 | 25 | 25 | 40 | - | 5 | 45 | - | 8 |\n\n**Cechy:** Broń +5, Pancerz (1), Rozmiar (Mały), Szybki, Zwierzęcy, Zimnokrwisty\n\n**Opcjonalne:** Bagnołaz, Dusiciel, Jad (Bardzo Łatwy do Bardzo Trudnego), Rozmiar (Drobny do Wielkiego), Rój",
+    "refs": [
+      { "src": "core", "page": 316, "from": "Węże Węże można znaleźć" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-szybki", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-zimnokrwisty", "cecha-stworzenia-bagnolaz", "cecha-stworzenia-dusiciel", "cecha-stworzenia-jad", "cecha-stworzenia-roj"]
+  },
+  {
+    "id": "stwor-wilki",
+    "title": "Wilki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "dzicz"],
+    "facts": { "Cechy": "Broń +6, Długi Krok, Pancerz (1), Płochliwy, Tropiciel, Widzenie w Ciemności, Zwierzęcy", "Opcjonalne": "Rozmiar (Duży), Szał Bojowy, Terytorialny, Wyszkolony (Aportujący, Bojowy, Magiczny, Pociągowy, Stróżujący, Ujarzmiony, Wierzchowiec), Zaraza" },
+    "summary": "Wilki zazwyczaj polują w stadach i znane są jako zacięci łowcy, którzy ścigają swoją ofiarę przez dziesiątki kilometrów bez odpoczynku czy wytchnienia.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | - | 35 | 30 | 35 | 30 | - | 15 | 15 | - | 10 |\n\n**Cechy:** Broń +6, Długi Krok, Pancerz (1), Płochliwy, Tropiciel, Widzenie w Ciemności, Zwierzęcy\n\n**Opcjonalne:** Rozmiar (Duży), Szał Bojowy, Terytorialny, Wyszkolony (Aportujący, Bojowy, Magiczny, Pociągowy, Stróżujący, Ujarzmiony, Wierzchowiec), Zaraza",
+    "refs": [
+      { "src": "core", "page": 317, "from": "Wilki Wilki zazwyczaj polują", "to": "POTWORNE BESTIE REIKLANDU" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-pancerz", "cecha-stworzenia-plochliwy", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-terytorialny", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-bazyliszki",
+    "title": "Bazyliszki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "places": ["vorbergland"],
+    "groups": ["chaos"],
+    "facts": { "Cechy": "Broń +9, Długi Krok, Jad, Niewrażliwość (Trucizna), Ogon +8, Pancerz (2), Petryfikujące Spojrzenie, Rozmiar (Wielki), Ugryzienie +9, Widzenie w Ciemności, Zimnokrwisty, Zaraza, Zwierzęcy", "Opcjonalne": "Mutacja, Terytorialny" },
+    "summary": "Te ośmionogie, gadzie stwory są samotnicze i nieuchwytne. Podobno należą do najstarszych stworzeń Chaosu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 35 | 55 | 55 | 25 | 15 | - | 15 | 15 | - | 64 |\n\n**Cechy:** Broń +9, Długi Krok, Jad, Niewrażliwość (Trucizna), Ogon +8, Pancerz (2), Petryfikujące Spojrzenie, Rozmiar (Wielki), Ugryzienie +9, Widzenie w Ciemności, Zimnokrwisty, Zaraza, Zwierzęcy\n\n**Opcjonalne:** Mutacja, Terytorialny",
+    "refs": [
+      { "src": "core", "page": 317, "from": "Bazyliszki Te ośmionogie, gadzie" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-jad", "cecha-stworzenia-niewrazliwosc", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-pancerz", "cecha-stworzenia-petryfikujace-spojrzenie", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zimnokrwisty", "cecha-stworzenia-zaraza", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-mutacja", "cecha-stworzenia-terytorialny"]
+  },
+  {
+    "id": "stwor-bagienne-osmiornice",
+    "title": "Bagienne ośmiornice",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "woda"],
+    "facts": { "Cechy": "Bagnołaz, Dusiciel, 8x Macki +9, Rozmiar (Duży), Skryty, Ziemnowodny, Zwierzęcy", "Opcjonalne": "Rozmiar (Wielki do Monstrualnego), Terytorialny" },
+    "summary": "Bagienne ośmiornice czają się w płytkich wodach, zazwyczaj w bagnach i na moczarach. Czekają na ofiarę w całkowitym bezruchu, zdolne wyczuć wibracje powodowane przez zbliżające się stworzenia.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 35 | - | 80 | 75 | 15 | 55 | - | 5 | 65 | 0 | 56 |\n\n**Cechy:** Bagnołaz, Dusiciel, 8x Macki +9, Rozmiar (Duży), Skryty, Ziemnowodny, Zwierzęcy\n\n**Opcjonalne:** Rozmiar (Wielki do Monstrualnego), Terytorialny",
+    "refs": [
+      { "src": "core", "page": 318, "from": "Bagienne ośmiornice Bagienne ośmiornice czają", "to": "Zębacze jaskiniowe" }
+    ],
+    "see": ["cecha-stworzenia-bagnolaz", "cecha-stworzenia-dusiciel", "cecha-stworzenia-macki", "cecha-stworzenia-rozmiar", "cecha-stworzenia-skryty", "cecha-stworzenia-ziemnowodny", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-terytorialny"]
+  },
+  {
+    "id": "stwor-zebacze-jaskiniowe",
+    "title": "Zębacze jaskiniowe",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "podziemia"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Cechy": "Broń +9, Skoczny, Widzenie w Ciemności, Zaraza, Zwierzęcy", "Opcjonalne": "Furia, Rogi, Rozmiar (Drobny do Wielkiego), Szał Bojowy, Widzenie w Mroku, Ziemnowodny, Zionięcie (Gaz albo Kwas)" },
+    "summary": "Zębacze to duże, okrągławe, grzybowate stwory, które żyją głęboko pod ziemią w najwilgotniejszych, najciemniejszych jaskiniach.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | - | 50 | 30 | 10 | 40 | - | 5 | 15 | - | 12 |\n\n**Cechy:** Broń +9, Skoczny, Widzenie w Ciemności, Zaraza, Zwierzęcy\n\n**Opcjonalne:** Furia, Rogi, Rozmiar (Drobny do Wielkiego), Szał Bojowy, Widzenie w Mroku, Ziemnowodny, Zionięcie (Gaz albo Kwas)",
+    "refs": [
+      { "src": "core", "page": 318, "from": "Zębacze jaskiniowe Zębacze to duże,", "to": "Półgryfy" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-skoczny", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-furia", "cecha-stworzenia-rogi", "cecha-stworzenia-rozmiar", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-ziemnowodny", "cecha-stworzenia-zioniecie"]
+  },
+  {
+    "id": "stwor-polgryfy",
+    "title": "Półgryfy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "jeździectwo"],
+    "facts": { "Cechy": "Broń +9, Długi Krok, Pancerz (1), Rozmiar (Duży), Ugryzienie +9, Widzenie w Ciemności, Zwierzęcy", "Opcjonalne": "Wyszkolony (Bojowy, Pociągowy, Stróżujący, Ujarzmiony, Wierzchowiec)" },
+    "summary": "Posiadające głowę orła i korpus lwa półgryfy to potężne stworzenia o szlachetnym wyglądzie. Wędrują po lasach i łąkach Imperium, zwykle trzymając się z dala od ludzkich osad.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 35 | - | 55 | 40 | 30 | 45 | - | 15 | 25 | - | 30 |\n\n**Cechy:** Broń +9, Długi Krok, Pancerz (1), Rozmiar (Duży), Ugryzienie +9, Widzenie w Ciemności, Zwierzęcy\n\n**Opcjonalne:** Wyszkolony (Bojowy, Pociągowy, Stróżujący, Ujarzmiony, Wierzchowiec)",
+    "refs": [
+      { "src": "core", "page": 318, "from": "Półgryfy Posiadające głowę orła" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-smoki",
+    "title": "Smoki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "facts": { "Cechy": "Broń +10, Latanie (80), Pancerz (5), Ogon +9, Rozmiar (Wielki), Ugryzienie +10, Widzenie w Ciemności, Zionięcie +15 (różne)", "Opcjonalne": "Bagnołaz, Jad, Magiczny, Mieszkaniec Lasu, Mutacja, Niewrażliwość (wybierz jedną), Ożywieniec, Rozmiar (Monstrualny), Rzucanie Czarów (różne), Spaczenie Umysłu, Wyszkolony, (Wierzchowiec), Zakażony" },
+    "summary": "Smoki rządziły niebiosami na długo przed tym, zanim starsze rasy pojawiły się w Znanym Świecie. Podczas gdy współczesne smoki są ledwie cieniem swoich prastarych braci, pozostają jednymi z najpotężniejszych stworzeń znanych Imperium.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 65 | 60 | 65 | 65 | 60 | 25 | 15 | 45 | 85 | 25 | 104 |\n\n**Cechy:** Broń +10, Latanie (80), Pancerz (5), Ogon +9, Rozmiar (Wielki), Ugryzienie +10, Widzenie w Ciemności, Zionięcie +15 (różne)\n\n**Opcjonalne:** Bagnołaz, Jad, Magiczny, Mieszkaniec Lasu, Mutacja, Niewrażliwość (wybierz jedną), Ożywieniec, Rozmiar (Monstrualny), Rzucanie Czarów (różne), Spaczenie Umysłu, Wyszkolony, (Wierzchowiec), Zakażony",
+    "refs": [
+      { "src": "core", "page": 319, "from": "Smoki Smoki rządziły niebiosami", "to": "Bestie bagienne" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zioniecie", "cecha-stworzenia-bagnolaz", "cecha-stworzenia-jad", "cecha-stworzenia-magiczny", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-mutacja", "cecha-stworzenia-niewrazliwosc", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie-umyslu", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zakazony"]
+  },
+  {
+    "id": "stwor-bestie-bagienne",
+    "title": "Bestie bagienne",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "kolegia magii"],
+    "places": ["altdorf"],
+    "groups": ["magowie"],
+    "facts": { "Cechy": "Bagnołaz, Broń +8, Głupi, Konstrukt, Nie do Zdarcia, Niestabilny, Regeneracja, Rozmiar (Duży), Widzenie w Mroku, Zaraza", "Opcjonalne": "Szał Bojowy, Terytorialny, Zakażony, Żarłoczny" },
+    "summary": "Tworzone przez czarodziejów z mułu bagnisk i moczarów bestie bagienne to praktycznie bezmyślne automaty spajane siłą magii.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 35 | - | 50 | 55 | 10 | 15 | 10 | - | - | - | 40 |\n\n**Cechy:** Bagnołaz, Broń +8, Głupi, Konstrukt, Nie do Zdarcia, Niestabilny, Regeneracja, Rozmiar (Duży), Widzenie w Mroku, Zaraza\n\n**Opcjonalne:** Szał Bojowy, Terytorialny, Zakażony, Żarłoczny",
+    "refs": [
+      { "src": "core", "page": 319, "from": "Bestie bagienne Tworzone przez czarodziejów" }
+    ],
+    "see": ["cecha-stworzenia-bagnolaz", "cecha-stworzenia-bron", "cecha-stworzenia-glupi", "cecha-stworzenia-konstrukt", "cecha-stworzenia-nie-do-zdarcia", "cecha-stworzenia-niestabilny", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-zaraza", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zakazony", "cecha-stworzenia-zarloczny"]
+  },
+  {
+    "id": "stwor-fimiry",
+    "title": "Fimiry",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "places": ["reikland"],
+    "groups": ["demony"],
+    "facts": { "Cechy": "Bagnołaz, Broń +8, Pancerz (2), Rozmiar (Duży), Widzenie w Ciemności, Zimnokrwisty", "Opcjonalne": "Ogon +7, Rzucanie Czarów (Demonologia)" },
+    "summary": "Fimiry to tajemnicze, jednookie, podobne do gadów stworzenia, które grasują w najciemniejszych zakątkach wilgotnych bagien i trzęsawisk zachodniego Reiklandu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 35 | 20 | 45 | 40 | 30 | 20 | 20 | 30 | 30 | 15 | 30 |\n\n**Cechy:** Bagnołaz, Broń +8, Pancerz (2), Rozmiar (Duży), Widzenie w Ciemności, Zimnokrwisty\n\n**Opcjonalne:** Ogon +7, Rzucanie Czarów (Demonologia)",
+    "refs": [
+      { "src": "core", "page": 320, "from": "Fimiry Fimiry to tajemnicze,", "to": "Olbrzymy" }
+    ],
+    "see": ["cecha-stworzenia-bagnolaz", "cecha-stworzenia-bron", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zimnokrwisty", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-rzucanie-czarow"]
+  },
+  {
+    "id": "stwor-olbrzymy",
+    "title": "Olbrzymy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "facts": { "Cechy": "Broń +10, Długi Krok, Pancerz (1), Rozmiar (Wielki), Twardy, Widzenie w Ciemności", "Opcjonalne": "Głupi, Rozmiar (Monstrualny), Zaraza, Zakażony, Zionięcie (Pijackie Rzygnięcie), Zwierzęcy, Żarłoczny" },
+    "summary": "Olbrzymy to samotnicze stworzenia, które zwykle unikają cywilizacji. Większość czatuje w niedostępnych i wysoko położonych miejscach wokół Imperium.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 30 | 30 | 65 | 55 | 30 | 20 | 15 | 25 | 25 | 20 | 72 |\n\n**Cechy:** Broń +10, Długi Krok, Pancerz (1), Rozmiar (Wielki), Twardy, Widzenie w Ciemności\n\n**Opcjonalne:** Głupi, Rozmiar (Monstrualny), Zaraza, Zakażony, Zionięcie (Pijackie Rzygnięcie), Zwierzęcy, Żarłoczny",
+    "refs": [
+      { "src": "core", "page": 320, "from": "Olbrzymy Olbrzymy to samotnicze", "to": "Spędzaliśmy miesiąc miodowy w" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-twardy", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-glupi", "cecha-stworzenia-zaraza", "cecha-stworzenia-zakazony", "cecha-stworzenia-zioniecie", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-zarloczny"]
+  },
+  {
+    "id": "stwor-gryfy",
+    "title": "Gryfy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "jeździectwo"],
+    "places": ["altdorf"],
+    "facts": { "Cechy": "Broń +9, Latanie (80), Pancerz (1), Rozmiar (Wielki), Ugryzienie +9, Widzenie w Ciemności, Zwierzęcy", "Opcjonalne": "Wyszkolony (Bojowy, Magiczny, Stróżujący, Ujarzmiony, Wierzchowiec)" },
+    "summary": "Posiadające przód ciała i skrzydła orła oraz zad wielkiego kota gryfy to eleganckie bestie o naturalnie dumnym i królewskim wyglądzie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 50 | - | 50 | 50 | 45 | 60 | - | 20 | 40 | - | 76 |\n\n**Cechy:** Broń +9, Latanie (80), Pancerz (1), Rozmiar (Wielki), Ugryzienie +9, Widzenie w Ciemności, Zwierzęcy\n\n**Opcjonalne:** Wyszkolony (Bojowy, Magiczny, Stróżujący, Ujarzmiony, Wierzchowiec)",
+    "refs": [
+      { "src": "core", "page": 321, "from": "Gryfy Posiadające przód ciała", "to": "Hipogryfy" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-hipogryfy",
+    "title": "Hipogryfy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "places": ["gory-szare"],
+    "facts": { "Cechy": "Broń +9, Długi Krok, Latanie (120), Rozmiar (Duży), Ugryzienie +9, Widzenie w Ciemności, Wojowniczy, Wrogość (Wszystko), Terytorialny, Zwierzęcy", "Opcjonalne": "Furia, Nienawiść (Wszystko), Szał Bojowy, Ujarzmiony, Wyszkolony (Ujarzmiony, Wierzchowiec)" },
+    "summary": "Niezwykle zaciekłe i terytorialne hipogryfy mają głowę i skrzydła orła, przednią część ciała lwa oraz koński zad.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 45 | - | 55 | 50 | 20 | 55 | - | 5 | 35 | - | 72 |\n\n**Cechy:** Broń +9, Długi Krok, Latanie (120), Rozmiar (Duży), Ugryzienie +9, Widzenie w Ciemności, Wojowniczy, Wrogość (Wszystko), Terytorialny, Zwierzęcy\n\n**Opcjonalne:** Furia, Nienawiść (Wszystko), Szał Bojowy, Ujarzmiony, Wyszkolony (Ujarzmiony, Wierzchowiec)",
+    "refs": [
+      { "src": "core", "page": 321, "from": "Hipogryfy Niezwykle zaciekłe i" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-latanie", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wojowniczy", "cecha-stworzenia-wrogosc", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-furia", "cecha-stworzenia-nienawisc", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-hydry",
+    "title": "Hydry",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "facts": { "Cechy": "Broń +9, Długi Krok, Dusiciel, Pancerz (3), Regeneracja, Rozmiar (Wielki), Skryty, Tropiciel, Widzenie w Ciemności, Zionięcie +10 (Ogień), Zwierzęcy", "Opcjonalne": "Jad, Terytorialny, Wojowniczy" },
+    "summary": "Wielogłowa, przypominająca jaszczura hydra ma ciężkie ciało podtrzymujące plątaninę szyi i łbów, które zioną dymiącym ogniem i wściekle kąsają.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | - | 50 | 55 | 15 | 35 | - | 15 | 25 | - | 68 |\n\n**Cechy:** Broń +9, Długi Krok, Dusiciel, Pancerz (3), Regeneracja, Rozmiar (Wielki), Skryty, Tropiciel, Widzenie w Ciemności, Zionięcie +10 (Ogień), Zwierzęcy\n\n**Opcjonalne:** Jad, Terytorialny, Wojowniczy",
+    "refs": [
+      { "src": "core", "page": 322, "from": "Hydry Wielogłowa, przypominająca jaszczura", "to": "Dżabersmoki" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-dusiciel", "cecha-stworzenia-pancerz", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-skryty", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zioniecie", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-jad", "cecha-stworzenia-terytorialny", "cecha-stworzenia-wojowniczy"]
+  },
+  {
+    "id": "stwor-dzabersmoki",
+    "title": "Dżabersmoki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["chaos"],
+    "facts": { "Cechy": "Atak Językiem +5 (12), Broń +9, Dekoncentrujący, Jad (+0), Kwasowa Krew, Ogon +8, Pancerz (3), Rozmiar (Wielki), Skoczny, Ugryzienie +9, Widzenie w Ciemności, Zaraza, Zwierzęcy", "Opcjonalne": "Mutacja, Terytorialny" },
+    "summary": "Dżabersmoki to prastare stwory Chaosu, które czają się pod cienistymi okapami najgłębszych, najciemniejszych lasów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 45 | 40 | 55 | 50 | 20 | 35 | - | 10 | 20 | - | 68 |\n\n**Cechy:** Atak Językiem +5 (12), Broń +9, Dekoncentrujący, Jad (+0), Kwasowa Krew, Ogon +8, Pancerz (3), Rozmiar (Wielki), Skoczny, Ugryzienie +9, Widzenie w Ciemności, Zaraza, Zwierzęcy\n\n**Opcjonalne:** Mutacja, Terytorialny",
+    "refs": [
+      { "src": "core", "page": 322, "from": "Dżabersmoki Dżabersmoki to prastare" }
+    ],
+    "see": ["cecha-stworzenia-atak-jezykiem", "cecha-stworzenia-bron", "cecha-stworzenia-dekoncentrujacy", "cecha-stworzenia-jad", "cecha-stworzenia-kwasowa-krew", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-skoczny", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-mutacja", "cecha-stworzenia-terytorialny"]
+  },
+  {
+    "id": "stwor-mantikory",
+    "title": "Mantikory",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "facts": { "Cechy": "Broń +9, Jad, Latanie (80), Ogon +8, Pancerz (2), Rozmiar (Wielki), Terytorialny, Ugryzienie +9, Zwierzęcy", "Opcjonalne": "Mutant, Nienawiść (Drapieżniki), Wyszkolony (Magiczny, Ujarzmiony, Wierzchowiec)" },
+    "summary": "Na szczęście występują rzadko. Mantikory są niemiłosiernie zawzięte, z niezwykłą brutalnością dążąc do usunięcia ze swojego terytorium drapieżnych rywali.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | - | 55 | 55 | 50 | 65 | - | 10 | 35 | - | 72 |\n\n**Cechy:** Broń +9, Jad, Latanie (80), Ogon +8, Pancerz (2), Rozmiar (Wielki), Terytorialny, Ugryzienie +9, Zwierzęcy\n\n**Opcjonalne:** Mutant, Nienawiść (Drapieżniki), Wyszkolony (Magiczny, Ujarzmiony, Wierzchowiec)",
+    "refs": [
+      { "src": "core", "page": 323, "from": "Mantikory Na szczęście występują", "to": "Pegazy" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-jad", "cecha-stworzenia-latanie", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-terytorialny", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-mutacja", "cecha-stworzenia-nienawisc", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-pegazy",
+    "title": "Pegazy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "jeździectwo"],
+    "facts": { "Cechy": "Broń +7, Długi Krok, Latanie (100), Rozmiar (Duży)", "Opcjonalne": "Wyszkolony (Bojowy, Magiczny, Pociągowy, Ujarzmiony, Wierzchowiec)" },
+    "summary": "Pegazy to urodziwe białe konie z wielkimi, łabędzimi skrzydłami. Są wytrwałymi i niestrudzonymi lotnikami.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 35 | - | 45 | 40 | 30 | 45 | - | 20 | 25 | - | 28 |\n\n**Cechy:** Broń +7, Długi Krok, Latanie (100), Rozmiar (Duży)\n\n**Opcjonalne:** Wyszkolony (Bojowy, Magiczny, Pociągowy, Ujarzmiony, Wierzchowiec)",
+    "refs": [
+      { "src": "core", "page": 323, "from": "Pegazy Pegazy to urodziwe", "to": "Gdy podróżowałem z elfami" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-latanie", "cecha-stworzenia-rozmiar", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-trolle",
+    "title": "Trolle",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "places": ["gory-szare", "rzeka-reik"],
+    "facts": { "Cechy": "Broń +9, Głupi, Nie do Zdarcia, Pancerz (2), Regeneracja, Rozmiar (Duży), Twardy, Ugryzienie +8, Wymiot, Zaraza", "Opcjonalne": "Bagnołaz, Mutacja, Nie Czuje Bólu, Odporność na Magię, Skryty, Szał Bojowy, Widzenie w Ciemności, Zakażony, Ziemnowodny, Zwierzęcy, Żarłoczny" },
+    "summary": "Trolle to brudne, wstrętne stwory, które nękają wszystkie zakątki Starego Świata. Szybko dostosowują się do otoczenia i występują w różnych odmianach.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 30 | 15 | 55 | 45 | 10 | 15 | 15 | 10 | 20 | 5 | 30 |\n\n**Cechy:** Broń +9, Głupi, Nie do Zdarcia, Pancerz (2), Regeneracja, Rozmiar (Duży), Twardy, Ugryzienie +8, Wymiot, Zaraza\n\n**Opcjonalne:** Bagnołaz, Mutacja, Nie Czuje Bólu, Odporność na Magię, Skryty, Szał Bojowy, Widzenie w Ciemności, Zakażony, Ziemnowodny, Zwierzęcy, Żarłoczny\n\n**Odmiany:** trolle **Chaosu** (mutacje), **kamienne** (skalna skóra, Góry Szare), **rzeczne** (moczary Reiku, udają kępy wodorostów).",
+    "refs": [
+      { "src": "core", "page": 324, "from": "Trolle Trolle to brudne,", "to": "Zapewniam, sir, że przeprowadziliśmy" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-glupi", "cecha-stworzenia-nie-do-zdarcia", "cecha-stworzenia-pancerz", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-twardy", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-wymiot", "cecha-stworzenia-zaraza", "cecha-stworzenia-bagnolaz", "cecha-stworzenia-mutacja", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-odpornosc-na-magie", "cecha-stworzenia-skryty", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zakazony", "cecha-stworzenia-ziemnowodny", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-zarloczny"]
+  },
+  {
+    "id": "stwor-wywerny",
+    "title": "Wywerny",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "facts": { "Cechy": "Broń +10, Jad, Latanie (90), Pancerz (2), Rozmiar (Wielki), Zwierzęcy", "Opcjonalne": "Ogon +9, Rogi, Wyszkolony (Bojowy, Magiczny, Stróżujący, Ujarzmiony, Wierzchowiec), Zionięcie (Jad)" },
+    "summary": "Chociaż niedouczeni często mylą je ze smokami, poza powierzchownym podobieństwem cuchnące wywerny w niczym nie przypominają tych dostojnych stworzeń.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 55 | - | 60 | 55 | 15 | 45 | - | 10 | 50 | - | 84 |\n\n**Cechy:** Broń +10, Jad, Latanie (90), Pancerz (2), Rozmiar (Wielki), Zwierzęcy\n\n**Opcjonalne:** Ogon +9, Rogi, Wyszkolony (Bojowy, Magiczny, Stróżujący, Ujarzmiony, Wierzchowiec), Zionięcie (Jad)",
+    "refs": [
+      { "src": "core", "page": 325, "from": "Wywerny Chociaż niedouczeni często", "to": "HORDY ZIELONOSKÓRYCH" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-jad", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-rogi", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zioniecie"]
+  },
+  {
+    "id": "stwor-orki",
+    "title": "Orki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Cechy": "Broń +8, Nie do Zdarcia, Pancerz (3), Widzenie w Ciemności, Wojowniczy, Wrogość (Zielonoskórzy), Zaraza", "Opcjonalne": "Nie Czuje Bólu, Rozmiar (Duży), Strzelanie+8 (50)" },
+    "summary": "Orki są wstrętne, brutalne, wojownicze i niemal niewrażliwe na ból. Mają muskularne, krępe ciała, szerokie, potężne barki i nie pozwolą, by drobnostka w rodzaju straconej ręki przeszkodziła im w dobrym łomocie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | 30 | 35 | 45 | 20 | 25 | 20 | 25 | 35 | 20 | 14 |\n\n**Cechy:** Broń +8, Nie do Zdarcia, Pancerz (3), Widzenie w Ciemności, Wojowniczy, Wrogość (Zielonoskórzy), Zaraza\n\n**Opcjonalne:** Nie Czuje Bólu, Rozmiar (Duży), Strzelanie+8 (50)",
+    "refs": [
+      { "src": "core", "page": 325, "from": "Orki Orki są wstrętne,", "to": "My som najlepsze. My" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-nie-do-zdarcia", "cecha-stworzenia-pancerz", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wojowniczy", "cecha-stworzenia-wrogosc", "cecha-stworzenia-zaraza", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-rozmiar", "cecha-stworzenia-strzelanie"]
+  },
+  {
+    "id": "stwor-gobliny",
+    "title": "Gobliny",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Cechy": "Broń +7, Lęk (Elfy), Pancerz (1), Widzenie w Ciemności, Wrogość (Zielonoskórzy), Zaraza", "Opcjonalne": "Jad, Mieszkaniec Lasu, Nienawiść (Krasnoludy), Strzelanie +7 (25), Widzenie w Mroku" },
+    "summary": "Są wychudzone, złośliwe, zwinne i inteligentne. Błędem jest niedocenianie instynktu samozachowawczego goblinów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | 30 | 30 | 30 | 20 | 35 | 30 | 30 | 20 | 20 | 11 |\n\n**Cechy:** Broń +7, Lęk (Elfy), Pancerz (1), Widzenie w Ciemności, Wrogość (Zielonoskórzy), Zaraza\n\n**Opcjonalne:** Jad, Mieszkaniec Lasu, Nienawiść (Krasnoludy), Strzelanie +7 (25), Widzenie w Mroku",
+    "refs": [
+      { "src": "core", "page": 326, "from": "Gobliny Są wychudzone, złośliwe,", "to": "Snotlingi" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-lek", "cecha-stworzenia-pancerz", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wrogosc", "cecha-stworzenia-zaraza", "cecha-stworzenia-jad", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-nienawisc", "cecha-stworzenia-strzelanie", "cecha-stworzenia-widzenie-w-mroku"]
+  },
+  {
+    "id": "stwor-snotlingi",
+    "title": "Snotlingi",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Cechy": "Broń +4, Rozmiar (Mały), Widzenie w Mroku, Zaraza, Zwierzęcy", "Opcjonalne": "Jad, Rój, Wyszkolony (Aportujący, Stróżujący, Ujarzmiony)" },
+    "summary": "Stwory o mózgu wielkości orzeszka, podobne do podekscytowanych, niekontrolowanych szczeniąt. Snotlingi to zbieracze i urodzeni imitatorzy.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | 15 | 25 | 20 | 20 | 30 | - | 15 | 30 | - | 7 |\n\n**Cechy:** Broń +4, Rozmiar (Mały), Widzenie w Mroku, Zaraza, Zwierzęcy\n\n**Opcjonalne:** Jad, Rój, Wyszkolony (Aportujący, Stróżujący, Ujarzmiony)",
+    "refs": [
+      { "src": "core", "page": 326, "from": "Snotlingi Stwory o mózgu" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-zaraza", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-jad", "cecha-stworzenia-roj", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "stwor-szkielety",
+    "title": "Szkielety",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +7, Konstrukt, Nie Czuje Bólu, Niestabilny, Ożywieniec, Pancerz (2), Strach (2), Widzenie w Mroku", "Opcjonalne": "Spaczenie (Pomniejsze), Terytorialny, Zaraza" },
+    "summary": "Szkielety to pozbawione ciała kości dawno umarłych, poruszane mroczną magią, która zmusza je, by chodziły po ziemi, szydząc z żywych.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | 25 | 30 | 30 | 20 | 20 | 25 | - | - | - | 12 |\n\n**Cechy:** Broń +7, Konstrukt, Nie Czuje Bólu, Niestabilny, Ożywieniec, Pancerz (2), Strach (2), Widzenie w Mroku\n\n**Opcjonalne:** Spaczenie (Pomniejsze), Terytorialny, Zaraza\n\n**Same kości (opcja):** broń bez Zalety **Ogłuszająca** zadaje szkieletom **−1 Obrażeń**.",
+    "refs": [
+      { "src": "core", "page": 327, "from": "Szkielety Szkielety to pozbawione", "to": "TO ŻYJE! ŻYJE!" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-konstrukt", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-niestabilny", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-pancerz", "cecha-stworzenia-strach", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-spaczenie", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-zombi",
+    "title": "Zombi",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +7, Konstrukt, Nie Czuje Bólu, Niestabilny, Ożywieniec, Strach (2), Widzenie w Mroku", "Opcjonalne": "Choroba, Dekoncentrujący, Pancerz, Spaczenie (Pomniejsze), Terytorialny, Zakażony, Zaraza" },
+    "summary": "Podobnie jak szkielety, zombi to ożywione zwłoki spajane przez plugawą magię. W odróżnieniu od szkieletów zombi to niedawno umarli i większość ich ciała nadal istnieje.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 15 | - | 30 | 30 | 5 | 10 | 15 | - | - | - | 12 |\n\n**Cechy:** Broń +7, Konstrukt, Nie Czuje Bólu, Niestabilny, Ożywieniec, Strach (2), Widzenie w Mroku\n\n**Opcjonalne:** Choroba, Dekoncentrujący, Pancerz, Spaczenie (Pomniejsze), Terytorialny, Zakażony, Zaraza",
+    "refs": [
+      { "src": "core", "page": 328, "from": "Zombi Podobnie jak szkielety,", "to": "Upiorne wilki" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-konstrukt", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-niestabilny", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-strach", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-choroba", "cecha-stworzenia-dekoncentrujacy", "cecha-stworzenia-pancerz", "cecha-stworzenia-spaczenie", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zakazony", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-upiorne-wilki",
+    "title": "Upiorne wilki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "places": ["hagerkryby"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +6, Długi Krok, Konstrukt, Niestabilny, Ożywieniec, Pancerz (1), Rozmiar (Duży), Strach (2), Tropiciel, Widzenie w Mroku", "Opcjonalne": "Dekoncentrujący, Nie Czuje Bólu, Spaczenie (Pomniejsze), Terytorialny, Zaraza" },
+    "summary": "Gdy ziemia oddaje zmarłych, powstają nie tylko ludzie. W imieniu swoich mrocznych panów na nocne łowy wyruszają makabryczne parodie olbrzymich basiorów z lśniącymi ślepiami i strzępami ciała odpadającymi od gnijących, butwiejących ścierw – upiorne wilki.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 9 | 30 | - | 35 | 35 | 30 | 30 | - | - | - | - | 24 |\n\n**Cechy:** Broń +6, Długi Krok, Konstrukt, Niestabilny, Ożywieniec, Pancerz (1), Rozmiar (Duży), Strach (2), Tropiciel, Widzenie w Mroku\n\n**Opcjonalne:** Dekoncentrujący, Nie Czuje Bólu, Spaczenie (Pomniejsze), Terytorialny, Zaraza",
+    "refs": [
+      { "src": "core", "page": 328, "from": "Upiorne wilki Gdy ziemia oddaje", "to": "NIESPOKOJNI I NIEUMARLI" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-konstrukt", "cecha-stworzenia-niestabilny", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-strach", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-dekoncentrujacy", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-spaczenie", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-ghule-z-krypt",
+    "title": "Ghule z krypt",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +6, Ugryzienie +5, Widzenie w Ciemności, Zaraza", "Opcjonalne": "Jad, Nie Czuje Bólu, Zwierzęcy" },
+    "summary": "Należą do najżałośniejszych stworzeń w Starym Świecie. Ghule to brzydkie, zgarbione stwory o bladej, brudnej skórze i ostrych, żółtych zębach, którymi zdzierają ciało z kości ofiar.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 30 | - | 35 | 30 | 30 | 35 | 25 | 20 | 20 | 5 | 11 |\n\n**Cechy:** Broń +6, Ugryzienie +5, Widzenie w Ciemności, Zaraza\n\n**Opcjonalne:** Jad, Nie Czuje Bólu, Zwierzęcy",
+    "refs": [
+      { "src": "core", "page": 329, "from": "Ghule z krypt Należą do najżałośniejszych", "to": "Varghulfy" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-jad", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-zwierzecy"]
+  },
+  {
+    "id": "stwor-varghulfy",
+    "title": "Varghulfy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +9, Groza (3), Nienawiść (Żywe Istoty), Ożywieniec, Pancerz (1), Regeneracja, Rozmiar (Duży), Strach (4), Ugryzienie +8, Wampiryczny, Widzenie w Mroku, Zwierzęcy, Żarłoczny", "Opcjonalne": "Furia, Latanie, Spaczenie (Pomniejsze), Szał Bojowy, Terytorialny, Tropiciel" },
+    "summary": "Większość wampirów utrzymuje w równowadze swoje nieumarłe łaknienie krwi z ułudą obycia i przyzwoitości, pozując na arystokrację ożywieńców.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 55 | - | 55 | 55 | 30 | 50 | 20 | 10 | 60 | - | 42 |\n\n**Cechy:** Broń +9, Groza (3), Nienawiść (Żywe Istoty), Ożywieniec, Pancerz (1), Regeneracja, Rozmiar (Duży), Strach (4), Ugryzienie +8, Wampiryczny, Widzenie w Mroku, Zwierzęcy, Żarłoczny\n\n**Opcjonalne:** Furia, Latanie, Spaczenie (Pomniejsze), Szał Bojowy, Terytorialny, Tropiciel",
+    "refs": [
+      { "src": "core", "page": 329, "from": "Varghulfy Większość wampirów utrzymuje", "to": "Widma z kurhanu" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-groza", "cecha-stworzenia-nienawisc", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-pancerz", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-strach", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-wampiryczny", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-zarloczny", "cecha-stworzenia-furia", "cecha-stworzenia-latanie", "cecha-stworzenia-spaczenie", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-terytorialny", "cecha-stworzenia-tropiciel"]
+  },
+  {
+    "id": "stwor-widma-z-kurhanu",
+    "title": "Widma z kurhanu",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "places": ["hagerkryby"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +9, Eteryczny, Groza (3), Lodowaty Uścisk, Niestabilny, Ożywieniec, Widzenie w Mroku", "Opcjonalne": "Nie Czuje Bólu, Terytorialny, Czempion, Zwierzęcy" },
+    "summary": "Widma z kurhanu to wyjątkowo potężne duchy, eteryczne pozostałości ambitnych nekromantów, którzy usiłowali przedłużyć swoje istnienie za pomocą mrocznej magii.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 35 | - | 35 | 30 | 15 | 30 | 25 | 25 | 50 | 15 | 14 |\n\n**Cechy:** Broń +9, Eteryczny, Groza (3), Lodowaty Uścisk, Niestabilny, Ożywieniec, Widzenie w Mroku\n\n**Opcjonalne:** Nie Czuje Bólu, Terytorialny, Czempion, Zwierzęcy",
+    "refs": [
+      { "src": "core", "page": 329, "from": "Widma z kurhanu Widma z kurhanu" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-eteryczny", "cecha-stworzenia-groza", "cecha-stworzenia-lodowaty-uscisk", "cecha-stworzenia-niestabilny", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-terytorialny", "cecha-stworzenia-czempion", "cecha-stworzenia-zwierzecy"]
+  },
+  {
+    "id": "stwor-upiorne-placzki",
+    "title": "Upiorne Płaczki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +7, Eteryczny, Groza (3), Niestabilny, Ożywieniec, Upiorne Wycie, Widzenie w Mroku", "Opcjonalne": "Furia, Latanie, Nie Czuje Bólu, Terytorialny, Zwierzęcy" },
+    "summary": "Płaczki to widmowe pozostałości niegdyś potężnych wiedźm, których duchy przesiąknięte są plugawą energią Dhar.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 30 | - | 30 | 30 | 20 | 30 | 30 | 25 | 40 | 20 | 13 |\n\n**Cechy:** Broń +7, Eteryczny, Groza (3), Niestabilny, Ożywieniec, Upiorne Wycie, Widzenie w Mroku\n\n**Opcjonalne:** Furia, Latanie, Nie Czuje Bólu, Terytorialny, Zwierzęcy",
+    "refs": [
+      { "src": "core", "page": 330, "from": "Upiorne Płaczki Płaczki to widmowe", "to": "Wampiry" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-eteryczny", "cecha-stworzenia-groza", "cecha-stworzenia-niestabilny", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-upiorne-wycie", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-furia", "cecha-stworzenia-latanie", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zwierzecy"]
+  },
+  {
+    "id": "stwor-wampiry",
+    "title": "Wampiry",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +9, Ożywieniec, Ugryzienie +8, Wampiryczny, Widzenie w Ciemności", "Opcjonalne": "Czempion, Dekoncentrujący, Furia, Latanie, Nie Czuje Bólu, Nie Do Zdarcia, Petryfikujące Spojrzenie, Regeneracja, Rzucanie Czarów (Nekromancja lub Śmierć), Spaczenie (Pomniejsze), Spaczenie Umysłu, Strach, Szał Bojowy, Tropiciel, Widzenie w Mroku, Wspinacz, Zwierzęcy, Żarłoczny" },
+    "summary": "Wampiry postrzegają same siebie jako władców nocy. Wiele z nich może podawać się za ludzi, a niektóre rzeczywiście przez długi czas przebywały pośród żywych.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 60 | 40 | 50 | 40 | 50 | 70 | 40 | 40 | 60 | 40 | 19 |\n\n**Cechy:** Broń +9, Ożywieniec, Ugryzienie +8, Wampiryczny, Widzenie w Ciemności\n\n**Opcjonalne:** Czempion, Dekoncentrujący, Furia, Latanie, Nie Czuje Bólu, Nie Do Zdarcia, Petryfikujące Spojrzenie, Regeneracja, Rzucanie Czarów (Nekromancja lub Śmierć), Spaczenie (Pomniejsze), Spaczenie Umysłu, Strach, Szał Bojowy, Tropiciel, Widzenie w Mroku, Wspinacz, Zwierzęcy, Żarłoczny",
+    "refs": [
+      { "src": "core", "page": 330, "from": "Wampiry Wampiry postrzegają same" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-wampiryczny", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-czempion", "cecha-stworzenia-dekoncentrujacy", "cecha-stworzenia-furia", "cecha-stworzenia-latanie", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-nie-do-zdarcia", "cecha-stworzenia-petryfikujace-spojrzenie", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie", "cecha-stworzenia-spaczenie-umyslu", "cecha-stworzenia-strach", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-wspinacz", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-zarloczny"]
+  },
+  {
+    "id": "stwor-duchy",
+    "title": "Duchy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["nieumarli"],
+    "facts": { "Cechy": "Broń +6, Eteryczny, Niestabilny, Ożywieniec, Strach (2), Widzenie w Mroku", "Opcjonalne": "Furia, Nienawiść, Rój, Terytorialny, Zwierzęcy" },
+    "summary": "Duchy to pozostałości udręczonych istot, które umarły, za życia nie ukończywszy swoich spraw. Podobnie jak szkielety i zombi, duchy mogą być wzywane przez wampiry lub nekromantów albo nawiedzać obszary przesycone Dhar.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 30 | - | 30 | 30 | 10 | 30 | 20 | 15 | 15 | - | 10 |\n\n**Cechy:** Broń +6, Eteryczny, Niestabilny, Ożywieniec, Strach (2), Widzenie w Mroku\n\n**Opcjonalne:** Furia, Nienawiść, Rój, Terytorialny, Zwierzęcy",
+    "refs": [
+      { "src": "core", "page": 331, "from": "Duchy Duchy to pozostałości", "to": "NIEWOLNICY CIEMNOŚCI" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-eteryczny", "cecha-stworzenia-niestabilny", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-strach", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-furia", "cecha-stworzenia-nienawisc", "cecha-stworzenia-roj", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zwierzecy"]
+  },
+  {
+    "id": "stwor-gory",
+    "title": "Gory (zwierzoludzie)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Cechy": "Broń +7, Furia, Mieszkaniec Lasu, Pancerz (1), Rogi +6, Widzenie w Ciemności", "Opcjonalne": "Choroba (Ospa Zwierzęca), Mutacja, Pancerz (2), Rozmiar (Duży), Rzucanie Czarów (Zwierząt), Spaczenie (Pomniejsze), Zakażony, Zaraza" },
+    "summary": "Gory, najpowszechniejsze ze zwierzoludzi, są zakałą niemal każdego lasu w Starym Świecie. Znacznie różnią się między sobą wyglądem, ale wszystkie łączą cechy zwierzęce i ludzkie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 30 | 35 | 45 | 30 | 35 | 25 | 25 | 30 | 25 | 14 |\n\n**Cechy:** Broń +7, Furia, Mieszkaniec Lasu, Pancerz (1), Rogi +6, Widzenie w Ciemności\n\n**Opcjonalne:** Choroba (Ospa Zwierzęca), Mutacja, Pancerz (2), Rozmiar (Duży), Rzucanie Czarów (Zwierząt), Spaczenie (Pomniejsze), Zakażony, Zaraza",
+    "refs": [
+      { "src": "core", "page": 331, "from": "Gory Gory, najpowszechniejsze ze" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-furia", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-pancerz", "cecha-stworzenia-rogi", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-choroba", "cecha-stworzenia-mutacja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie", "cecha-stworzenia-zakazony", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-ungory",
+    "title": "Ungory (zwierzoludzie)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Cechy": "Broń +6, Mieszkaniec Lasu, Widzenie w Ciemności", "Opcjonalne": "Choroba (Ospa Zwierzęca), Mutacja, Pancerz (1), Rozmiar (Mały), Spaczenie (Pomniejsze), Strzelanie +7 (25), Zakażony, Zaraza" },
+    "summary": "Ungory mają szczątkowe lub bardzo krótkie rogi, a zatem rzadko uważane są za „gory” przez resztę stada. Niektóre odznaczają się niemal ludzką twarzą, dzięki czemu są skutecznymi wywiadowcami, ale także stają się przedmiotem szykan.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | 30 | 30 | 35 | 30 | 35 | 25 | 25 | 35 | 25 | 12 |\n\n**Cechy:** Broń +6, Mieszkaniec Lasu, Widzenie w Ciemności\n\n**Opcjonalne:** Choroba (Ospa Zwierzęca), Mutacja, Pancerz (1), Rozmiar (Mały), Spaczenie (Pomniejsze), Strzelanie +7 (25), Zakażony, Zaraza",
+    "refs": [
+      { "src": "core", "page": 332, "from": "Ungory Ungory mają szczątkowe", "to": "Minotaury" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-choroba", "cecha-stworzenia-mutacja", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-spaczenie", "cecha-stworzenia-strzelanie", "cecha-stworzenia-zakazony", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-minotaury",
+    "title": "Minotaury",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Cechy": "Broń +9, Rogi +9, Rozmiar (Duży), Widzenie w Ciemności, Żarłoczny", "Opcjonalne": "Choroba (Ospa Zwierzęca), Furia, Mieszkaniec Lasu, Mutacja, Spaczenie (Pomniejsze), Wojowniczy, Zakażony, Zaraza" },
+    "summary": "Potężne i zwaliste, przypominające byki minotaury górują nawet nad największymi bestigorami. Stada z dużą grupą minotaurów uważają się za szczególnie pobłogosławione przez Mrocznych Bogów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | 25 | 44 | 45 | 20 | 35 | 25 | 20 | 30 | 15 | 30 |\n\n**Cechy:** Broń +9, Rogi +9, Rozmiar (Duży), Widzenie w Ciemności, Żarłoczny\n\n**Opcjonalne:** Choroba (Ospa Zwierzęca), Furia, Mieszkaniec Lasu, Mutacja, Spaczenie (Pomniejsze), Wojowniczy, Zakażony, Zaraza",
+    "refs": [
+      { "src": "core", "page": 332, "from": "Minotaury Potężne i zwaliste," }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-rogi", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zarloczny", "cecha-stworzenia-choroba", "cecha-stworzenia-furia", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-mutacja", "cecha-stworzenia-spaczenie", "cecha-stworzenia-wojowniczy", "cecha-stworzenia-zakazony", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-szamani-rykowcow",
+    "title": "Szamani rykowców (zwierzoludzie)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "czarowanie"],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Cechy": "Broń +7, Mieszkaniec Lasu, Spaczenie (Pomniejsze), Furia, Rogi +6, Widzenie w Ciemności, Rzucanie Czarów (Cienia, Śmierci lub Zwierząt albo dowolna Tradycja Chaosu)", "Opcjonalne": "Choroba (Ospa Zwierzęca), Mutacja, Rozmiar (Duży), Zakażony, Zaraza" },
+    "summary": "Szamani rykowców rodzą się z instynktowną umiejętnością władania mocami Chaosu, z której korzystają z przerażającą skutecznością.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 30 | 30 | 45 | 40 | 35 | 25 | 30 | 50 | 30 | 16 |\n\n**Cechy:** Broń +7, Mieszkaniec Lasu, Spaczenie (Pomniejsze), Furia, Rogi +6, Widzenie w Ciemności, Rzucanie Czarów (Cienia, Śmierci lub Zwierząt albo dowolna Tradycja Chaosu)\n\n**Opcjonalne:** Choroba (Ospa Zwierzęca), Mutacja, Rozmiar (Duży), Zakażony, Zaraza",
+    "refs": [
+      { "src": "core", "page": 332, "from": "Szamani rykowców Szamani rykowców rodzą" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-spaczenie", "cecha-stworzenia-furia", "cecha-stworzenia-rogi", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-choroba", "cecha-stworzenia-mutacja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-zakazony", "cecha-stworzenia-zaraza"]
+  },
+  {
+    "id": "stwor-mutanci",
+    "title": "Mutanci",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["mutacje", "bn"],
+    "groups": ["mutanci"],
+    "facts": { "Cechy": "Broń +7, Mutacja, Spaczenie (Pomniejsze)", "Opcjonalne": "Wszystkie Cechy Stworzeń" },
+    "summary": "Jednym z najtragiczniejszych losów, jaki może stać się udziałem człowieka, jest ulegnięcie mutagennemu wpływowi Chaosu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 12 |\n\n**Cechy:** Broń +7, Mutacja, Spaczenie (Pomniejsze)\n\n**Opcjonalne:** Wszystkie Cechy Stworzeń",
+    "refs": [
+      { "src": "core", "page": 333, "from": "Mutanci Jednym z najtragiczniejszych", "to": "ZASADA OPCJONALNA: WEWNĘTRZNI WROGOWIE" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-mutacja", "cecha-stworzenia-spaczenie"]
+  },
+  {
+    "id": "stwor-kultysci",
+    "title": "Kultyści",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["bn", "kulty"],
+    "groups": ["kultysci-chaosu"],
+    "facts": { "Cechy": "Broń +6", "Opcjonalne": "Mutacja, Pancerz (1), Rzucanie Czarów (Chaos), Spaczenie (Pomniejsze)" },
+    "summary": "Dla tych, których nie dotknęła plaga Chaosu, jego piętno wydaje się przerażająco obce. Jednak tacy, którzy zostali wystawieni na jego wpływ, każdy krok ku potępieniu, każdy pomysł zbliżający ich do Chaosu uważają nie tylko za logiczny, ale i nieunikniony.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 12 |\n\n**Cechy:** Broń +6\n\n**Opcjonalne:** Mutacja, Pancerz (1), Rzucanie Czarów (Chaos), Spaczenie (Pomniejsze)",
+    "refs": [
+      { "src": "core", "page": 333, "from": "Kultyści Dla tych, których" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-mutacja", "cecha-stworzenia-pancerz", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie"]
+  },
+  {
+    "id": "stwor-wojownicy-chaosu",
+    "title": "Wojownicy Chaosu",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory"],
+    "groups": ["chaos"],
+    "facts": { "Cechy": "Czempion, Broń +8, Pancerz (5), Spaczenie (Pomniejsze)", "Opcjonalne": "Choroba, Dekoncentrujący, Mutacja, Rzucanie Czarów (Chaos), Spaczenie Umysłu, Szał Bojowy, Wojowniczy" },
+    "summary": "Ciężko uzbrojone i zwaliste brutale w pancerzach ozdobionych kolcami i symbolami swoich bóstw wywołującymi zabobonny strach– wojownicy Chaosu zdecydowanie nie są już ludźmi.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 55 | 30 | 45 | 45 | 45 | 55 | 30 | 35 | 55 | 25 | 17 |\n\n**Cechy:** Czempion, Broń +8, Pancerz (5), Spaczenie (Pomniejsze)\n\n**Opcjonalne:** Choroba, Dekoncentrujący, Mutacja, Rzucanie Czarów (Chaos), Spaczenie Umysłu, Szał Bojowy, Wojowniczy",
+    "refs": [
+      { "src": "core", "page": 334, "from": "Wojownicy Chaosu Ciężko uzbrojone i", "to": "Największe zagrożenie leży na" }
+    ],
+    "see": ["cecha-stworzenia-czempion", "cecha-stworzenia-bron", "cecha-stworzenia-pancerz", "cecha-stworzenia-spaczenie", "cecha-stworzenia-choroba", "cecha-stworzenia-dekoncentrujacy", "cecha-stworzenia-mutacja", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie-umyslu", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-wojowniczy"]
+  },
+  {
+    "id": "stwor-krwiopuszcze-khorna",
+    "title": "Krwiopuszcze Khorna",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "demony"],
+    "groups": ["demony", "khorne"],
+    "facts": { "Cechy": "Broń +9, Czempion, Demoniczny 8+, Nie Czuje Bólu, Niestabilny, Pancerz (5), Pazury, Rogi +8, Spaczenie (Średnie), Strach (3), Szał Bojowy" },
+    "summary": "Wybrańcy Khorna, krwiopuszcze, grasują na polach bitew Starego Świata, zbierając czaszki i odbierając żywoty ku czci Boga Krwi.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 55 | 35 | 45 | 35 | 60 | 40 | 30 | 25 | 70 | 15 | 17 |\n\n**Cechy:** Broń +9, Czempion, Demoniczny 8+, Nie Czuje Bólu, Niestabilny, Pancerz (5), Pazury, Rogi +8, Spaczenie (Średnie), Strach (3), Szał Bojowy",
+    "refs": [
+      { "src": "core", "page": 335, "from": "Krwiopuszcze Khorna Wybrańcy Khorna, krwiopuszcze,", "to": "Demonetki Slaanesha" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-czempion", "cecha-stworzenia-demoniczny", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-niestabilny", "cecha-stworzenia-pancerz", "cecha-stworzenia-rogi", "cecha-stworzenia-spaczenie", "cecha-stworzenia-strach", "cecha-stworzenia-szal-bojowy"]
+  },
+  {
+    "id": "stwor-demonetki-slaanesha",
+    "title": "Demonetki Slaanesha",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "demony"],
+    "groups": ["demony", "slaanesh"],
+    "facts": { "Cechy": "Broń +9, Czempion, Dekoncentrujący, Demoniczny 8+, Niestabilny, Spaczenie (Średnie), Strach (2), Widzenie w Ciemności" },
+    "summary": "Podobnie jak wszystkie stwory Księcia Bólu i Rozkoszy, demonetki Slaanesha są jednocześnie piękne i budzące grozę.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 60 | 50 | 40 | 30 | 65 | 60 | 35 | 30 | 70 | 45 | 17 |\n\n**Cechy:** Broń +9, Czempion, Dekoncentrujący, Demoniczny 8+, Niestabilny, Spaczenie (Średnie), Strach (2), Widzenie w Ciemności",
+    "refs": [
+      { "src": "core", "page": 335, "from": "Demonetki Slaanesha Podobnie jak wszystkie" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-czempion", "cecha-stworzenia-dekoncentrujacy", "cecha-stworzenia-demoniczny", "cecha-stworzenia-niestabilny", "cecha-stworzenia-spaczenie", "cecha-stworzenia-strach", "cecha-stworzenia-widzenie-w-ciemnosci"]
+  },
+  {
+    "id": "stwor-smukloudy-jezobicz",
+    "title": "Smukłoudy Jęzobicz – książę demonów Slaanesha",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["potwory", "demony"],
+    "groups": ["demony", "slaanesh"],
+    "facts": { "Cechy": "Broń +16, Czempion, Dekoncentrujący, Demoniczny 8+, Groza (3), Niestabilny, Pancerz (1), Rogi +15, Rozmiar (Duży), Rzucanie Czarów (Slaanesh), Spaczenie (Większe), Widzenie w Ciemności" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 95 | 110 | 115 | 120 | 100 | 95 | 40 | 70 | 85 | 85 | 86 |\n\n**Cechy:** Broń +16, Czempion, Dekoncentrujący, Demoniczny 8+, Groza (3), Niestabilny, Pancerz (1), Rogi +15, Rozmiar (Duży), Rzucanie Czarów (Slaanesh), Spaczenie (Większe), Widzenie w Ciemności",
+    "refs": [
+      { "src": "core", "page": 336, "from": "Smukłoudy Jęzobicz – książę demonów Slaanesha Sz WW US", "to": "Fr’hough Żałobny Oddech –" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-czempion", "cecha-stworzenia-dekoncentrujacy", "cecha-stworzenia-demoniczny", "cecha-stworzenia-groza", "cecha-stworzenia-niestabilny", "cecha-stworzenia-pancerz", "cecha-stworzenia-rogi", "cecha-stworzenia-rozmiar", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie", "cecha-stworzenia-widzenie-w-ciemnosci"]
+  },
+  {
+    "id": "stwor-fr-hough-zalobny-oddech",
+    "title": "Fr’hough Żałobny Oddech – książę demonów Nurgla",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["potwory", "demony"],
+    "groups": ["demony", "nurgle"],
+    "facts": { "Cechy": "Broń +15, Choroba (Ospa Swędząca), Demoniczny 7+, Groza (3), Niestabilny, Pancerz (4), Rogi +14, Rozmiar (Duży), Rzucanie Czarów (Nurgle), Spaczenie (Większe), Widzenie w Mroku, Zakażony, Zaraza, Zionięcie +12 (Kwas)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 70 | 35 | 120 | 150 | 50 | 20 | 30 | 85 | 120 | 50 | 108 |\n\n**Cechy:** Broń +15, Choroba (Ospa Swędząca), Demoniczny 7+, Groza (3), Niestabilny, Pancerz (4), Rogi +14, Rozmiar (Duży), Rzucanie Czarów (Nurgle), Spaczenie (Większe), Widzenie w Mroku, Zakażony, Zaraza, Zionięcie +12 (Kwas)",
+    "refs": [
+      { "src": "core", "page": 336, "from": "Fr’hough Żałobny Oddech – książę demonów Nurgla Sz WW US", "to": "WSTRĘTNI SZCZUROLUDZIE" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-choroba", "cecha-stworzenia-demoniczny", "cecha-stworzenia-groza", "cecha-stworzenia-niestabilny", "cecha-stworzenia-pancerz", "cecha-stworzenia-rogi", "cecha-stworzenia-rozmiar", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-zakazony", "cecha-stworzenia-zaraza", "cecha-stworzenia-zioniecie"]
+  },
+  {
+    "id": "stwor-klanbracia",
+    "title": "Klanbracia (skaveni)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "szczury"],
+    "groups": ["skaveni"],
+    "facts": { "Cechy": "Broń +7, Pancerz (2), Widzenie w Ciemności, Zaraza", "Opcjonalne": "Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel" },
+    "summary": "Większość skavenów stanowią klanbracia pochodzący z jednego z wielu złożonych skaveńskich klanów, które nieustannie kłócą się, politykują, wbijają sobie noże w plecy i w końcu wojują między sobą.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 30 | 30 | 30 | 40 | 35 | 30 | 30 | 20 | 20 | 11 |\n\n**Cechy:** Broń +7, Pancerz (2), Widzenie w Ciemności, Zaraza\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel",
+    "refs": [
+      { "src": "core", "page": 337, "from": "Klanbracia Większość skavenów stanowią", "to": "Szturmoszczury" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-pancerz", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-choroba", "cecha-stworzenia-mutacja", "cecha-stworzenia-plochliwy", "cecha-stworzenia-skryty", "cecha-stworzenia-tropiciel"]
+  },
+  {
+    "id": "stwor-szturmoszczury",
+    "title": "Szturmoszczury (skaveni)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "szczury"],
+    "groups": ["skaveni"],
+    "facts": { "Cechy": "Broń +8, Pancerz (4), Widzenie w Ciemności, Zaraza", "Opcjonalne": "Choroba (Szczurza Gorączka), Mutacja, Tropiciel" },
+    "summary": "Elitarnymi wojownikami skavenów są szturmoszczury: większe, silniejsze, twardsze i bardziej zdyscyplinowane od klanbraci.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 45 | 35 | 35 | 35 | 55 | 50 | 30 | 30 | 25 | 20 | 11 |\n\n**Cechy:** Broń +8, Pancerz (4), Widzenie w Ciemności, Zaraza\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Tropiciel",
+    "refs": [
+      { "src": "core", "page": 337, "from": "Szturmoszczury Elitarnymi wojownikami skavenów", "to": "Szczurogry" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-pancerz", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-choroba", "cecha-stworzenia-mutacja", "cecha-stworzenia-tropiciel"]
+  },
+  {
+    "id": "stwor-szczurogry",
+    "title": "Szczurogry (skaveni)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "szczury"],
+    "groups": ["skaveni"],
+    "facts": { "Cechy": "Broń +9, Głupi, Pancerz (1), Rozmiar (Duży), Widzenie w Ciemności, Zaraza", "Opcjonalne": "Choroba (Szczurza Gorączka), Mutacja, Ogon +8, Spaczenie (Pomniejsze), Tropiciel, Widzenie w Mroku, Wyszkolony (Bojowy, Stróżujący, Ujarzmiony, Wierzchowiec), Zakażony" },
+    "summary": "Szczurogry to zwaliste brutale hodowane w ciemnych jaskiniach Podimperium przez obłąkanych poganiaczy klanu Moulder.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 35 | 10 | 55 | 45 | 35 | 45 | 25 | 10 | 25 | 15 | 30 |\n\n**Cechy:** Broń +9, Głupi, Pancerz (1), Rozmiar (Duży), Widzenie w Ciemności, Zaraza\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Ogon +8, Spaczenie (Pomniejsze), Tropiciel, Widzenie w Mroku, Wyszkolony (Bojowy, Stróżujący, Ujarzmiony, Wierzchowiec), Zakażony",
+    "refs": [
+      { "src": "core", "page": 337, "from": "Szczurogry Szczurogry to zwaliste" }
+    ],
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-glupi", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-choroba", "cecha-stworzenia-mutacja", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-spaczenie", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zakazony"]
+  }
+]

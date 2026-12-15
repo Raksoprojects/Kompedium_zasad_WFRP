@@ -1,0 +1,178 @@
+[
+  {
+    "id": "bestiariusz-format",
+    "title": "Bestiariusz – jak czytać profile i tworzyć stwory",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry", "potwory", "bn"],
+    "summary": "Profile to **przeciętne okazy** – przerabiaj je, dodawaj Umiejętności, Talenty, a nawet pełne Profesje.\n\n- **Atrybuty:** 12 Cech (Sz, WW, US, S, Wt, I, Zw, Zr, Int, SW, Ogd, Żyw).\n- **Cechy:** Cechy Stworzeń występujące prawie zawsze.\n- **Opcjonalne:** częste odmiany – możesz dać stworowi dowolną cechę.\n\n**Powszechne Cechy Stworzeń** – dostępne dla każdego: Broń, Duży, Elita, Nienawiść, Pancerz, Przebiegły, Przestraszony, Przywódca, Siłacz, Sprytny, Szybki, Twardy, Twardziel, Uprzedzenie, Wrogość. Sugerowaną Broń i Pancerz możesz zmieniać.\n\n**Losowe Cechy:** wartość − 10 + **2k10** (30 → 2k10+20); Cecha 5 → **1k10**. Tak można też losować postaci graczy nietypowych ras (ogr żołnierz, skaven inżynier) – z naginaniem zasad.",
+    "refs": [
+      { "src": "core", "page": 310, "from": "Stwory przedstawione w Bestiariuszu", "to": "MIEJSCA TRAFIEŃ" },
+      { "src": "core", "page": 310, "from": "POWSZECHNE CECHY STWORZEŃ" },
+      { "src": "core", "page": 314, "from": "LOSOWE CECHY STWORZEŃ" }
+    ],
+    "see": ["cecha-stworzenia-bron", "bestiariusz-ludy-reiklandu", "bestiariusz-darmowe-ataki"]
+  },
+  {
+    "id": "bestiariusz-miejsca-trafien",
+    "title": "Miejsca Trafień stworzeń",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "tags": ["walka", "miejsce trafienia", "potwory", "rozmiar"],
+    "facts": { "Węże": "01–19 głowa, 20–00 korpus", "Pająki": "01–09 głowa, 10–79 nogi, 80–00 korpus" },
+    "summary": "- **Czworonogi:** ramię = łapa przednia, noga = łapa tylna. **Ptaki:** ramię = skrzydło.\n- **Węże:** 01–19 głowa, 20–00 korpus. **Pająki:** 01–09 głowa, 10–79 nogi, 80–00 korpus.\n- Stwór **większy o 2+ poziomy Rozmiaru** od bohatera: trafiasz w **najbliższe** Miejsce (albo na linii strzału).\n- Miejsca spoza Tabeli Trafień Krytycznych (macka, ogon, skrzydło) – rzuć w tabeli **Ramię** i opisz odpowiednio.",
+    "refs": [
+      { "src": "core", "page": 310, "from": "MIEJSCA TRAFIEŃ STWORZENIA", "to": "POWSZECHNE CECHY STWORZEŃ" }
+    ],
+    "see": ["urazy-krytyczne", "cecha-stworzenia-rozmiar"]
+  },
+  {
+    "id": "bestiariusz-ludy-reiklandu",
+    "title": "Ludy Reiklandu – szybkie BN",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry", "bn", "rasy"],
+    "summary": "Ważne postacie – pełne zasady tworzenia postaci. Szybki BN: weź **profil standardowy** rasy (ludzie, krasnoludy, niziołki, elfy, ogry) i dodaj Cechy Stworzeń – najpierw **Powszechne**. Przykłady: Pol Dankels (czarownik), Czarna Bella (bandytka).\n\n**Nekromanta:** profil człowieka + **Rzucanie Czarów (Nekromancja)**.\n\n**Wewnętrzni wrogowie (opcja):** kultyści i mutanci to często zwykli członkowie społeczności – zacznij od profili ludów Reiklandu.",
+    "refs": [
+      { "src": "core", "page": 311, "from": "LUDY REIKLANDU", "to": "Ludzie Sz WW" },
+      { "src": "core", "page": 313, "from": "Przykłady Poniżej" },
+      { "src": "core", "page": 327, "from": "TO ŻYJE! ŻYJE!", "to": "ZASADA OPCJONALNA: SAME" },
+      { "src": "core", "page": 333, "from": "ZASADA OPCJONALNA: WEWNĘTRZNI", "to": "Kultyści Dla" }
+    ],
+    "see": ["stwor-ludzie", "stwor-pol-dankels", "stwor-czarna-bella", "stwor-kultysci", "stwor-mutanci"]
+  },
+  {
+    "id": "bestiariusz-niziolki-i-ogry",
+    "title": "Niziołki i ogry",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["rasy", "najemnicy"],
+    "places": ["kraina-zgromadzenia"],
+    "groups": ["niziolki", "ogry"],
+    "summary": "Ogry przybyły z dalekiego wschodu; wędrują za jedzeniem, przyjmują lokalne stroje i zwyczaje, służą w Armii Prowincji i jako osiłki do wynajęcia. **Niziołkowa Gildia Majstrów** zdominowała rynek taniej ogrzej siły roboczej.\n\nNiziołki i ogry się dogadują: starszyzna niziołków ma ogrzych ochroniarzy (Starszy Krainy Zgromadzenia – stary ogr Zorarth Nogogryz), bandy ogrów zatrudniają niziołki jako kucharzy. Słynny wyjątek: **Golgfag Ludojad** uznał, że kucharze smakują lepiej niż ich potrawy.",
+    "refs": [
+      { "src": "core", "page": 312, "from": "Ogry Są wielkie", "to": "Sz WW US" },
+      { "src": "core", "page": 312, "from": "NIZIOŁKI I OGRY" }
+    ],
+    "see": ["stwor-ogry"]
+  },
+  {
+    "id": "bestiariusz-trolle-odmiany",
+    "title": "Wyprawa na trolla – odmiany trolli",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["potwory", "dzicz"],
+    "places": ["gory-szare", "rzeka-reik"],
+    "summary": "- **Trolle Chaosu:** jedna lub więcej mutacji; służą bandom Chaosu i stadom zwierzoludzi – im bardziej zmutowane, tym cenniejsze.\n- **Trolle kamienne:** skóra jak skalne płyty (ochrona i kamuflaż); jaskinie, częste w **Górach Szarych**.\n- **Trolle rzeczne:** moczary **Reiku**; udają kępy wodorostów, czyhają na łodzie i podróżnych.",
+    "refs": [
+      { "src": "core", "page": 324, "from": "WYPRAWA NA TROLLA" }
+    ],
+    "see": ["stwor-trolle"]
+  },
+  {
+    "id": "bestiariusz-same-kosci",
+    "title": "Same kości – szkielety (opcja)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["walka", "zasada opcjonalna", "obrażenia"],
+    "groups": ["nieumarli"],
+    "summary": "Broń **bez Zalety Ogłuszająca** zadaje szkieletom **−1 Obrażeń**.",
+    "refs": [
+      { "src": "core", "page": 327, "from": "ZASADA OPCJONALNA: SAME KOŚCI", "to": "Uniosłem ciężką" }
+    ],
+    "see": ["stwor-szkielety", "cecha-broni-ogluszajaca"]
+  },
+  {
+    "id": "bestiariusz-nieumarli",
+    "title": "Niespokojni umarli – nieumarli w Reiklandzie",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["potwory", "magiczne"],
+    "groups": ["nieumarli"],
+    "summary": "Ożywieńcy to trupy ożywione **nekromancją** – od zombi i szkieletów po duchy, płaczki i wampirzych lordów. Kto nie został pochowany wg rytuałów **Morra**, może zostać wskrzeszony.\n\nKażdy Ożywieniec z cechą **Konstrukt** to bezmyślny automat spajany mroczną magią: ożywiony przez nekromantę albo powstały tam, gdzie zbiera się **Shyish** (wiatr śmierci) lub **Dhar** (czarna magia). Ghule ściągają do tych energii – cmentarze, krypty, pola bitew.",
+    "refs": [
+      { "src": "core", "page": 327, "from": "NIESPOKOJNI UMARLI", "to": "Szkielety Szkielety" },
+      { "src": "core", "page": 328, "from": "NIESPOKOJNI I NIEUMARLI" }
+    ],
+    "see": ["cecha-stworzenia-konstrukt", "cecha-stworzenia-ozywieniec", "stwor-szkielety", "stwor-wampiry"]
+  },
+  {
+    "id": "bestiariusz-zielonoskorzy",
+    "title": "Hordy zielonoskórych",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["potwory", "bitwa"],
+    "groups": ["zielonoskorzy"],
+    "summary": "Orki i gobliny najczęściej walczą między sobą – słabi giną, silni zyskują szacunek. Gdy wyłoni się **wódz** i zjednoczy plemiona, zielona fala zalewa wsie i miasta. Orki: brutalni wojownicy niemal niewrażliwi na ból, im więksi, tym ważniejsi; niektórzy dosiadają dzików. Gobliny: tchórzliwe, sprytne, liczne. Snotlingi: najmniejsi, walczą rojami.",
+    "refs": [
+      { "src": "core", "page": 325, "from": "HORDY ZIELONOSKÓRYCH", "to": "Orki Orki" }
+    ],
+    "see": ["stwor-orki", "stwor-gobliny", "stwor-snotlingi"]
+  },
+  {
+    "id": "bestiariusz-chaos",
+    "title": "Niewolnicy ciemności – zwierzoludzie, kultyści, mutanci",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["chaos", "potwory", "kulty"],
+    "groups": ["chaos", "zwierzoludzie", "kultysci-chaosu", "mutanci"],
+    "summary": "Obywatele boją się inwazji Chaosu i zwierzoludzi, ale **prawdziwe zagrożenie jest wewnątrz**: kultyści w piwnicach, szlachta paktująca z demonami, wieśniacy porzucający zmutowane dzieci.\n\n**Zwierzoludzie** uważają się za prawdziwe dzieci Chaosu; stada w lasach, ołtarze z ekskrementów. Rogi wyznaczają status (gory, bestigory; ungory – szczątkowe rogi).\n\n**Kultyści** uwiedzeni obietnicą władzy, wiedzy, siły lub wyzwolenia; najgorliwsi dostają „dary” – mutacje. **Mutanci** – często niewinni, odrzuceni i zgorzkniali, wielu przechodzi na stronę Mrocznych Bogów.",
+    "refs": [
+      { "src": "core", "page": 331, "from": "NIEWOLNICY CIEMNOŚCI", "to": "Gory Gory" },
+      { "src": "core", "page": 333, "from": "KULTYŚCI, ZAGUBIENI I PRZEKLĘCI", "to": "Mutanci Jednym" }
+    ],
+    "see": ["stwor-gory", "stwor-kultysci", "stwor-mutanci", "stwor-wojownicy-chaosu"]
+  },
+  {
+    "id": "bestiariusz-demony",
+    "title": "Demony – mamroczące zastępy",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["chaos", "potwory", "demony"],
+    "groups": ["demony"],
+    "summary": "Koszmary z Królestw Chaosu. W Reiklandzie pojawiają się prawie wyłącznie **wezwane przez kultystów**; świat materialny ich nie znosi, więc zwykle nie trwają długo – ale sieją ogromne spustoszenie. Większość służy jednemu z czterech Bogów Chaosu; niektóre to bezwolne bestie eteru. Innych demonów twórz z **Cech Stworzeń**.\n\n**Książęta demonów** – czempioni Chaosu wyniesieni do wiecznej służby; unikają ich nawet najwięksi bohaterowie.",
+    "refs": [
+      { "src": "core", "page": 335, "from": "DEMONY, MAMROCZĄCE ZASTĘPY", "to": "Krwiopuszcze Khorna Wybrańcy" },
+      { "src": "core", "page": 336, "from": "Książęta demonów Ostatecznym", "to": "Smukłoudy Jęzobicz" }
+    ],
+    "see": ["cecha-stworzenia-demoniczny", "stwor-krwiopuszcze-khorna", "stwor-demonetki-slaanesha"]
+  },
+  {
+    "id": "bestiariusz-skaveni",
+    "title": "Wstrętni szczuroludzie – skaveni",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["potwory", "podziemia", "szczury", "miasto"],
+    "groups": ["skaveni"],
+    "summary": "Szczuroludzie z kanałów i tuneli pod miastami; rzadko widziani, brani za zwierzoludzi lub mutantów. **Podimperium** łączy wszystkie miasta Starego Świata. Społeczność na grzbietach niewolników; zdrajcy na powierzchni dostarczają niewolników i spaczeń za przysługi i wiedzę – sieć szpiegowska skavenów jest wszechobecna. Kto mówi o nich otwarcie, ginie w „nieszczęśliwym wypadku”.",
+    "refs": [
+      { "src": "core", "page": 336, "from": "WSTRĘTNI SZCZUROLUDZIE", "to": "Niczego nie widziałam" }
+    ],
+    "see": ["stwor-klanbracia", "stwor-szturmoszczury", "stwor-szczurogry"]
+  },
+  {
+    "id": "bestiariusz-darmowe-ataki",
+    "title": "Darmowe Ataki stworzeń",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["walka", "darmowy atak", "przewaga"],
+    "summary": "**Darmowy Atak** = zwykły Test **US** albo **Walki Wręcz**, który **nie zużywa Akcji** w Turze. Wiele Cech Stworzeń (Ugryzienie, Ogon, Macki, Zionięcie, Tupnięcie…) pozwala go wykonać za Przewagę.",
+    "refs": [
+      { "src": "core", "page": 338, "from": "DARMOWE ATAKI", "to": "Dekoncentrujący Stworzenie" }
+    ],
+    "see": ["cecha-stworzenia-ugryzienie", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-zioniecie"]
+  },
+  {
+    "id": "bestiariusz-korzystanie-z-rozmiaru",
+    "title": "Zmiana Rozmiaru stwora",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry", "rozmiar", "potwory"],
+    "summary": "Powiększenie o każdy poziom Rozmiaru (np. olbrzymi → gigantyczny pająk): **S +10, Wt +10, Zw −5**. Pomniejszenie – odwrotnie.",
+    "refs": [
+      { "src": "core", "page": 340, "from": "KORZYSTANIE Z ROZMIARU", "to": "Rozmiar (różne)" }
+    ],
+    "see": ["cecha-stworzenia-rozmiar"]
+  }
+]

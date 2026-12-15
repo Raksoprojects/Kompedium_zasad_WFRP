@@ -1,0 +1,18 @@
+# Uwagi do źródeł
+
+Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania Kompendium. Nie są to konflikty między źródłami (te są w `KONFLIKTY.md`), tylko usterki pojedynczego tekstu. Wpisy w aplikacji podają tekst źródła bez zmian; tu jest informacja, jak go potraktowano.
+
+## Podstawka (Ponury Świat Niebezpiecznych Przygód)
+
+| Strona | Miejsce | Uwaga | Jak potraktowano |
+|---|---|---|---|
+| 294 | Broń biała, Broń Improwizowana | Kolumna Dostępność ma wartość „inwencja” (prawdopodobnie błąd składu). | Przepisano bez zmian. |
+| 308 | Wyposażenie różne, Patelnia | Cena „7 s 6 s” – podwójny szyling, zapewne miało być „7 s 6 p”. | W cenniku z dopiskiem „(sic)”. |
+| 310 | Powszechne Cechy Stworzeń | Na liście jest „Przestraszony”, ale ta Cecha nie ma opisu na s. 338–343. Najbliższa jest „Lęk”. | Wymieniona na liście, bez osobnego wpisu. |
+| 318 | Zębacze jaskiniowe | Opcjonalne „Zionięcie (Gaz albo Kwas)” – typ „Gaz” nie jest opisany przy Zionięciu. | Bez zmian; MG decyduje. |
+| 319 | Smoki | „Wyszkolony, (Wierzchowiec)” – zbędny przecinek. | Bez zmian. |
+| 320 | Olbrzymy | Opcjonalne „Zionięcie (Pijackie Rzygnięcie)” – typ nieopisany. | Bez zmian. |
+| 323 | Mantikory | Opcjonalne „Mutant” – Cecha nazywa się „Mutacja”. | Odnośnik do Cechy Mutacja. |
+| 333 | Zasada opcjonalna: Wewnętrzni wrogowie | Odsyła do „Ludy Reiklandu na stronie 314”, a sekcja jest na s. 311. | Wpis podaje s. 311. |
+| 335 | Krwiopuszcze Khorna | Cecha „Pazury” nie jest opisana na s. 338–343 (zapewne odpowiednik Broni). | Bez odnośnika. |
+| 339 | Macki | Odsyła do Chwytu „na stronie 338”; zasady Chwytu są na s. 163. | Bez zmian. |
