@@ -16,3 +16,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 333 | Zasada opcjonalna: Wewnętrzni wrogowie | Odsyła do „Ludy Reiklandu na stronie 314”, a sekcja jest na s. 311. | Wpis podaje s. 311. |
 | 335 | Krwiopuszcze Khorna | Cecha „Pazury” nie jest opisana na s. 338–343 (zapewne odpowiednik Broni). | Bez odnośnika. |
 | 339 | Macki | Odsyła do Chwytu „na stronie 338”; zasady Chwytu są na s. 163. | Bez zmian. |
+| 181 | Głód i pragnienie | Woda testuje „Wytrzymałość”, prowiant „Odporność” – niespójne nazwy Testu. | Bez zmian; zgłoszone wcześniej. |
+
+## Pod Bronią
+
+| Strona | Miejsce | Uwaga | Jak potraktowano |
+|---|---|---|---|
+| 21 | Ciura Obozowa, 3. poziom | Przy wyposażeniu („dobrej jakości ubranie”) stoi etykieta „Umiejętności:” zamiast „Wyposażenie:”. | Potraktowano jako wyposażenie; adnotacja we wpisie. |
+| 39 | Ramka na stronie 39 | Tekst w PDF jest w nieczytelnym kodowaniu czcionki – nie da się go wyciągnąć. | Pominięto. |
+| 91 | Tabela broni podstawowych, Pałka | Cena „4 ss”. | Przyjęto 4 s; adnotacja we wpisie. |
+| 135 | Zmiany w Talentach | Lista zmienionych Talentów nie wymienia Dowódcy Załogi, który jest nowy (opisany w Dodatku 3). | Wpis jako nowy Talent. |

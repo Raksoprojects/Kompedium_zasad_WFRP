@@ -13,6 +13,71 @@ _Brak._
 - [Modyfikacje podstawki] **Niestabilny (Grupowa Przewaga)** – Pod Bronią, s. 135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Niestabilny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 339 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### magia-percepcja
+
+- [Modyfikacje podstawki] **Percepcja Magiczna (Wiatry Magii)** – Wiatry Magii, s. 19 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Percepcja Magiczna (postrzeganie Wiatrów)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 233 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-rzucanie
+
+- [Modyfikacje podstawki] **Test Rzucania Zaklęcia, Krytyczne Rzucenie, Pech (Wiatry Magii)** – Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Zaklęcia, zapamiętywanie i Test Rzucania Zaklęcia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 234 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-manifestacje-mniejsze
+
+- [Modyfikacje podstawki] **Tabela Mniejszych Manifestacji (Wiatry Magii)** – Wiatry Magii, s. 24 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Tabela Mniejszych Manifestacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 234 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-manifestacje-wieksze
+
+- [Modyfikacje podstawki] **Tabela Większych Manifestacji (Wiatry Magii)** – Wiatry Magii, s. 25 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Tabela Większych Manifestacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 235 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-ksiegi-pociski-dotyk
+
+- [Modyfikacje podstawki] **Księgi zaklęć, magiczne pociski, losowe wiry, zaklęcia dotykowe (Wiatry Magii)** – Wiatry Magii, s. 19 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Księgi zaklęć, magiczne pociski, zaklęcia dotykowe** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 238 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-skladniki
+
+- [Modyfikacje podstawki] **Składniki, ograniczenia czarowania, Przewagi i magia (Wiatry Magii)** – Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Składniki zaklęć** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-ograniczenia
+
+- [Modyfikacje podstawki] **Ograniczenia czarowania (Wiatry Magii)** – Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Ograniczenia zaklęć i Przewaga w magii** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-splatanie
+
+- [Modyfikacje podstawki] **Splatanie Magii (Wiatry Magii)** – Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Splatanie Magii (Wydłużony Test)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 237 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-odpychanie-pancerz
+
+- [Modyfikacje podstawki] **Pancerz a czarowanie (Wiatry Magii)** – Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Odpychanie Wiatrów – stroje i pancerz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 237 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-rozpraszanie
+
+- [Modyfikacje podstawki] **Rozpraszanie magii (Wiatry Magii)** – Wiatry Magii, s. 23 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Rozpraszanie magii** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 237 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-spaczen-uzywanie
+
+- [Modyfikacje podstawki] **Spaczeń w czarowaniu (Wiatry Magii)** – Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Używanie spaczenia do czarów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 237–238 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-laczenie-tradycji
+
+- [Modyfikacje podstawki] **Łączenie Tradycji (Wiatry Magii)** – Wiatry Magii, s. 23 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Łączenie Tradycji (elfy) i Mroczna Tradycja** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 238 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### magia-dodatkowe-ps
+
+- [Modyfikacje podstawki] **Nadczarowanie (Wiatry Magii)** – Wiatry Magii, s. 23 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Format zaklęcia i dodatkowe PS** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 238 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 239 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
 ### talent-artylerzysta
 
 - [Modyfikacje podstawki] **Artylerzysta (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)

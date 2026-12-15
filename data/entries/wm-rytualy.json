@@ -1,0 +1,454 @@
+[
+  {
+    "id": "zaklecie-cisza",
+    "title": "Cisza",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Rzucający", "Cel": "Obszarowy (metry = BSW)", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Sfera, przez którą **nie przechodzi żaden dźwięk** w żadną stronę. Rzucanie zaklęć w niej: **−3 PS**.\n\nPowszechna Magia Tajemna – wariant dla każdej Tradycji; uczą się jej tylko posiadacze tego samego Talentu Magia Tajemna.",
+    "refs": [
+      { "src": "wm", "page": 26, "from": "Cisza PZ: 4", "to": "Wojowniczość Krwawych Bagien" }
+    ],
+    "see": ["wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wojowniczosc-krwawych-bagien",
+    "title": "Wojowniczość Krwawych Bagien",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "2", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Dowolna jedna bestia bagienna", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Bestia bagienna dostaje Cechę **Szał Bojowy** (jeśli jej nie ma).\n\nPowszechna Magia Tajemna – wariant dla każdej Tradycji; uczą się jej tylko posiadacze tego samego Talentu Magia Tajemna.",
+    "refs": [
+      { "src": "wm", "page": 26, "from": "Czas: Liczba minut równa Bonusowi z Siły Woli Napełniasz", "to": "Wsparcie magicznego sługi" }
+    ],
+    "see": ["wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wsparcie-magicznego-slugi",
+    "title": "Wsparcie magicznego sługi",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "2", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Jeden z twoich chowańców lub konstruktów", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Chowaniec lub konstrukt leczy **BWt Ran**; przy **+3 PS** – dwa razy więcej.\n\nPowszechna Magia Tajemna – wariant dla każdej Tradycji; uczą się jej tylko posiadacze tego samego Talentu Magia Tajemna.",
+    "refs": [
+      { "src": "wm", "page": 26, "from": "Wsparcie magicznego sługi", "to": "Zakłócenie magii" }
+    ],
+    "see": ["wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zaklocenie-magii",
+    "title": "Zakłócenie magii",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Agresywne rozpraszanie: rzucone, **zanim inny czarodziej dokończy** czar lub rytuał – Test Przeciwstawny **SW**; wygrana: jego zaklęcie się nie udaje, a on dostaje **Mniejszą Manifestację**.\n\nPowszechna Magia Tajemna – wariant dla każdej Tradycji; uczą się jej tylko posiadacze tego samego Talentu Magia Tajemna.",
+    "refs": [
+      { "src": "wm", "page": 26, "from": "Zakłócenie magii PZ: 8", "to": "Zgniłe i pełne much korzenie" }
+    ],
+    "see": ["wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zgnile-i-pelne-much-korzenie",
+    "title": "Zgniłe i pełne much korzenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Dowolna jedna bestia bagienna", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Roje much wokół bestii bagiennej – Cecha **Dekoncentrujący**.\n\nPowszechna Magia Tajemna – wariant dla każdej Tradycji; uczą się jej tylko posiadacze tego samego Talentu Magia Tajemna.",
+    "refs": [
+      { "src": "wm", "page": 26, "from": "Zgniłe i pełne much korzenie", "to": "Zidentyfikowanie klątwy" }
+    ],
+    "see": ["wm-nadczarowanie", "wm-bestia-bagienna"]
+  },
+  {
+    "id": "zaklecie-zidentyfikowanie-klatwy",
+    "title": "Zidentyfikowanie klątwy",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Dowolny przedmiot", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Ujawnia, czy przedmiot jest **przeklęty**, jego Dary, Skazy i sposób wyzwolenia klątwy. Dodatkowo Wymagający (+0) Test **Int** – porażka: **Umiarkowane Źródło Spaczenia** (pułapki twórcy). Klątwa nadal działa – zdejmuje ją rytuał **Zdjęcie klątwy**.\n\nPowszechna Magia Tajemna – wariant dla każdej Tradycji; uczą się jej tylko posiadacze tego samego Talentu Magia Tajemna.",
+    "refs": [
+      { "src": "wm", "page": 26, "from": "Zidentyfikowanie klątwy", "to": "NOWE ZAKLĘCIA" }
+    ],
+    "see": ["wm-nadczarowanie", "rytual-zdjecie-klatwy"]
+  },
+  {
+    "id": "zaklecie-zniszczenie-konstruktu",
+    "title": "Zniszczenie konstruktu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "6", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Dowolny jeden konstrukt", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Rozplatasz magię konstruktu: Test Przeciwstawny **SW / Wt konstruktu** – wygrana: konstrukt zamiera.\n\nPowszechna Magia Tajemna – wariant dla każdej Tradycji; uczą się jej tylko posiadacze tego samego Talentu Magia Tajemna.",
+    "refs": [
+      { "src": "wm", "page": 27, "from": "Zniszczenie konstruktu", "to": "Żywotny muł" }
+    ],
+    "see": ["wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-zywotny-mul",
+    "title": "Żywotny muł",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (powszechna)", "PZ": "4", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Dowolna jedna bestia bagienna", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Bestia bagienna regeneruje **dwa razy więcej** Żywotności.\n\nPowszechna Magia Tajemna – wariant dla każdej Tradycji; uczą się jej tylko posiadacze tego samego Talentu Magia Tajemna.",
+    "refs": [
+      { "src": "wm", "page": 27, "from": "Żywotny muł", "to": "MAGIA RYTUALNA" }
+    ],
+    "see": ["wm-nadczarowanie", "wm-bestia-bagienna"]
+  },
+  {
+    "id": "wm-powszechna-magia-tajemna",
+    "title": "Nowe zaklęcia Powszechnej Magii Tajemnej (Wiatry Magii)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "summary": "Wybór z ogromnej liczby czarów – MG może wymyślać kolejne o podobnej mocy. Jak w podstawce: warianty dla każdej Tradycji, korzystają z jej cech; uczą się ich tylko posiadacze tego samego Talentu Magia Tajemna.\n\nCzęść zaklęć wzmacnia **bestię bagienną** – wzór, jak łączyć Powszechną Magię Tajemną i rytuały z konstruktami (np. analogiczne czary ulepszające zombi nekromanty, przypisane do Powszechnej Magii albo Tradycji – decyzja MG).\n\n**Zaklęcia:** Cisza, Wojowniczość Krwawych Bagien, Wsparcie magicznego sługi, Zakłócenie magii, Zgniłe i pełne much korzenie, Zidentyfikowanie klątwy, Zniszczenie konstruktu, Żywotny muł.",
+    "refs": [
+      { "src": "wm", "page": 26, "from": "NOWE ZAKLĘCIA", "to": "Cisza PZ" }
+    ],
+    "see": ["zaklecie-cisza", "zaklecie-wojowniczosc-krwawych-bagien", "zaklecie-wsparcie-magicznego-slugi", "zaklecie-zaklocenie-magii", "zaklecie-zgnile-i-pelne-much-korzenie", "zaklecie-zidentyfikowanie-klatwy", "zaklecie-zniszczenie-konstruktu", "zaklecie-zywotny-mul"]
+  },
+  {
+    "id": "rytual-materializacja-zyjacego-bagna",
+    "title": "Materializacja żyjącego bagna",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "40", "Rodzaj": "Tradycja Cieni, Śmierci, Życia, Guślarstwa, Czarownictwa", "PD": "400", "Składniki": "kamień serca + odpowiednia ilość materii organicznej", "Warunki": "Duże, Ekstremalne albo Spaczone Nasycenie, Magiczny Punkt Zawieszenia albo Burza Magii", "Ofiary": "co Rundę Splatania Przeciętny (+20) Test Odporności albo na stałe −1 S lub Wt (losowo)", "Konsekwencje": "rytuał się nie udaje" },
+    "summary": "Błoto i roślinność formują **bestię bagienną**, która żyje **BSW dni** (×2 w Ekstremalnym Nasyceniu) i wykonuje rozkazy; możesz ją odwołać (rozpada się).",
+    "refs": [
+      { "src": "wm", "page": 28 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-nadanie-wlasciwosci-magicznemu-obeliskowi",
+    "title": "Nadanie właściwości magicznemu obeliskowi",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "40", "Rodzaj": "dowolna", "PD": "300", "Składniki": "brak", "Warunki": "magiczny obelisk będący częścią zaplanowanej żyły geomancyjnej", "Ofiary": "co Rundę Przeciętny (+20) Test Odporności albo Zmęczenie", "Konsekwencje": "rytuał się nie udaje" },
+    "summary": "Zmieniasz działanie obelisku: **Wzmocnienie, Zamknięcie, Wygłuszanie albo Rozszczepienie** (s. 194). Zakłócenie przepływu do Wielkiego Wiru może sprowadzić magów z **Saphery** i surową karę.",
+    "refs": [
+      { "src": "wm", "page": 28 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-nasycenie-kostura",
+    "title": "Nasycenie kostura",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "35", "Rodzaj": "dowolna z ośmiu Wiatrów", "PD": "100", "Składniki": "kostur albo metalowy drąg + akcesoria Tradycji", "Warunki": "brak", "Ofiary": "Punkt Szczęścia albo Determinacji", "Konsekwencje": "rytuał się nie udaje, składniki zniszczone" },
+    "summary": "Kostur staje się **umagicznionym kosturem** (s. 152).",
+    "refs": [
+      { "src": "wm", "page": 28 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-przeklete-rzemioslo",
+    "title": "Przeklęte rzemiosło",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["demony"],
+    "facts": { "PZ": "50 (25)", "Rodzaj": "dowolna (klątwy zwykle u wiedźm); w nawiasie – dla Czarownictwa, Demonologii, Nekromancji, Chaosu", "PD": "200 (100)", "Składniki": "przedmiot do przeklęcia", "Warunki": "brak", "Ofiary": "Rana, której nie da się uleczyć, + kontakt z **Umiarkowanym Źródłem Spaczenia**", "Konsekwencje": "rytuał się nie udaje, składniki zniszczone" },
+    "summary": "Przedmiot zyskuje magiczny **Dar** i ironiczną lub groźną **Skazę** (przykłady – Przeklęte przedmioty).",
+    "refs": [
+      { "src": "wm", "page": 28 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-przywolanie-demona",
+    "title": "Przywołanie demona",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["demony"],
+    "facts": { "PZ": "Siła Woli demona", "Rodzaj": "Tradycja Demonologii", "PD": "400", "Składniki": "co najmniej jedno imię demona; cierpienie, okaleczenia lub śmierć", "Warunki": "wcześniej rzucony **Oktagram**", "Ofiary": "co Rundę Przeciętny (+20) Test Odporności albo na stałe −1 S lub Wt", "Konsekwencje": "demon wie o próbie – zwykle poważny afront" },
+    "summary": "Demon manifestuje się w Oktagramie na **BInt dni** – nie musi odpowiadać ani słuchać; targi i ofiary wg Gracza i MG. Prawdziwe imię daje władzę, ale demon zechce zniszczyć znającego – najlepiej używać zwykłego miana i sugerować znajomość prawdziwego. Badania tożsamości: do **+3 PS**.",
+    "refs": [
+      { "src": "wm", "page": 28 },
+      { "src": "wm", "page": 29 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-przyzwanie-inkarnacji-zywiolu-smierci",
+    "title": "Przyzwanie inkarnacji żywiołu Śmierci",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "90", "Rodzaj": "Tradycja Śmierci", "PD": "500", "Składniki": "klepsydra z piaskiem ze sproszkowanych kości monarchy (staje się częścią żywiołu)", "Warunki": "Ekstremalne Nasycenie, Magiczny Punkt Zawieszenia albo Burza Magii", "Ofiary": "co Rundę Wymagający (+0) Test Odporności albo Zmęczenie", "Konsekwencje": "w promieniu BSW m wszyscy (z czarodziejem) dostają Obrażenia = BSW (bez BWt i PP) i Powalenie" },
+    "summary": "Z klepsydry wykluwa się dwugłowa, wężowa **inkarnacja żywiołu Śmierci**. Kontrola: Test Przeciwstawny **SW / S** żywiołaka; niekontrolowany atakuje najbliższych. Żyje BSW dni (×2 w Ekstremalnym Nasyceniu); kontrolowany wykonuje wyraźne rozkazy, można go odesłać.",
+    "refs": [
+      { "src": "wm", "page": 29 },
+      { "src": "wm", "page": 30 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-przyzwanie-krwawego-skornika",
+    "title": "Przyzwanie krwawego skórnika",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "85", "Rodzaj": "Tradycja Zwierząt", "PD": "500", "Składniki": "totem z kości i świeżych skór co najmniej 8 dużych zwierząt", "Warunki": "Ekstremalne Nasycenie, Magiczny Punkt Zawieszenia albo Burza Magii", "Ofiary": "co Rundę Przeciętny (+20) Test Odporności albo Zmęczenie", "Konsekwencje": "w promieniu BSW m wszyscy: 12 Obrażeń (ignorują PP ze skór i futer)" },
+    "summary": "Totem staje się **inkarnacją żywiołu Zwierząt**. Kontrola jak przy innych żywiołakach (SW / S).",
+    "refs": [
+      { "src": "wm", "page": 29 },
+      { "src": "wm", "page": 30 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-przyzwanie-ognistego-lampionu",
+    "title": "Przyzwanie ognistego lampionu",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "85", "Rodzaj": "Tradycja Ognia", "PD": "500", "Składniki": "gigantyczny, podtrzymywany płonący stos", "Warunki": "Ekstremalne Nasycenie, Magiczny Punkt Zawieszenia albo Burza Magii", "Ofiary": "co Rundę Przeciętny (+20) Test Odporności albo Zmęczenie", "Konsekwencje": "w promieniu BSW m wszyscy: 4 Podpalenia" },
+    "summary": "Z płomieni wychodzi **inkarnacja żywiołu Ognia**. Kontrola SW / S.",
+    "refs": [
+      { "src": "wm", "page": 30 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-skrzyzowane-kosy",
+    "title": "Skrzyżowane kosy",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "Siła Woli nieumarłej istoty", "Rodzaj": "Tradycja Śmierci", "PD": "400", "Składniki": "narzędzia do rycia", "Warunki": "nad wejściem wyryty symbol odwróconych kos (20 PS w Wydłużonym Wymagającym (+0) Teście **Sztuki (Grawerstwo)**); za przejściem nieumarły", "Ofiary": "co Rundę Przeciętny (+20) Test Opanowania albo 1 Obrażenie (bez BWt i PP)", "Konsekwencje": "rytuał się nie udaje, istota wie o próbie" },
+    "summary": "Pieczęć nad grobowcem: nieumarły **bez** Konstruktu – Bardzo Trudny (−30) Test **Opanowania** albo nie przejdzie i dostaje **Zmęczenie za każdy ujemny PS** (nawet odporny); próbować może co Turę; Zmęczenie zdejmuje noc odpoczynku. **Z** Konstruktem – Bardzo Trudny (−30) Test **Odporności** albo 1 Rana za ujemny PS.",
+    "refs": [
+      { "src": "wm", "page": 30 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-spaczenie-magicznego-obelisku",
+    "title": "Spaczenie magicznego obelisku",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "60", "Rodzaj": "dowolna Tradycja Czarnoksięska", "PD": "450", "Składniki": "brak", "Warunki": "dostęp do obelisku", "Ofiary": "co Rundę Przeciętny (+20) Test Odporności albo Zmęczenie", "Konsekwencje": "rytuał się nie udaje" },
+    "summary": "Wypaczasz obelisk (efekty s. 197). Na zaplanowanej żyle blokuje przepływ – magia zbiera się przy najbliższym niespaczonym obelisku „w górę strumienia”; Saphera szybko szuka winnych.",
+    "refs": [
+      { "src": "wm", "page": 30 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-spetanie-ducha-w-kamieniu-mocy",
+    "title": "Spętanie ducha w Kamieniu Mocy",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "32 (½ na Skrzyżowaniu Żył lub Magicznym Punkcie Zawieszenia)", "Rodzaj": "dowolna z ośmiu Wiatrów", "PD": "600", "Składniki": "Kamień Mocy + pomniejszy żywiołak (lub podobny duch)", "Warunki": "–", "Ofiary": "brak", "Konsekwencje": "brak" },
+    "summary": "Zaklinasz pomniejszego ducha w Kamieniu Mocy (korzyści s. 167) – żyje, dopóki kamień cały. Warianty dla duszków, duchów, demonów, inkarnacji – wg MG (te istoty nie lubią zniewolenia).",
+    "refs": [
+      { "src": "wm", "page": 31 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-spetanie-potwornej-bestii",
+    "title": "Spętanie potwornej bestii",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "Żywotność zwierzęcia", "Rodzaj": "Tradycja Zwierząt", "PD": "400", "Składniki": "czaszka lub skóra tego samego gatunku", "Warunki": "zamieszkane leże w promieniu SW m", "Ofiary": "co Rundę Przeciętny (+20) Test Odporności albo Zmęczenie", "Konsekwencje": "zwierzę wie o próbie i traktuje ją jako zagrożenie" },
+    "summary": "Test Przeciwstawny **SW** ze zwierzęciem – wygrana: służy **BSW dni** i wykonuje wyraźne polecenia; porażka – zwykle atakuje. Po wszystkim odzyskuje wolę (raczej bez sympatii).",
+    "refs": [
+      { "src": "wm", "page": 31 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-stworzenie-chowanca",
+    "title": "Stworzenie chowańca",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "45 (koncept jako naczynie ×2; drugi chowaniec 80)", "Rodzaj": "dowolna", "PD": "250", "Składniki": "naczynie: marionetka, kociak, szkielet, księga…", "Warunki": "brak", "Ofiary": "na stałe 1 Żywotność albo 1 Punkt Przeznaczenia lub Bohatera (drugi chowaniec – 2)", "Konsekwencje": "rytuał się nie udaje, naczynie zniszczone" },
+    "summary": "Tworzysz **Chowańca Mocy** (pomaga czarować), **Zaklęć** (sam czaruje) albo **Bojowego** (ochroniarz). Chowańce to samodzielni Bohaterowie (mogą ich grać inni gracze), zobowiązani chronić twórcę. Zwykle humanoidalne; inny kształt zmienia PZ: brak rąk −10, Długi Krok +10, Latanie (20) +20, brak węchu −5, niemowa −10, Ochrona (10) +30, Rozmiar Drobny −10 / Niewielki −5, Widzenie w Mroku +5, Ziemnowodny +20.",
+    "refs": [
+      { "src": "wm", "page": 31 },
+      { "src": "wm", "page": 32 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-stworzenie-kamienia-mocy",
+    "title": "Stworzenie Kamienia Mocy",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "64 (½ na Skrzyżowaniu Żył lub Magicznym Punkcie Zawieszenia)", "Rodzaj": "dowolna z ośmiu Wiatrów", "PD": "400", "Składniki": "brak", "Warunki": "co najmniej dwóch uczniów", "Ofiary": "1k10 godzin przygotowań", "Konsekwencje": "brak" },
+    "summary": "Tworzysz **Kamień Mocy** swojej Tradycji. Rytuał znają tylko nieliczni mistrzowie i arcymagowie Kolegiów.",
+    "refs": [
+      { "src": "wm", "page": 32 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-stworzenie-konstruktu",
+    "title": "Stworzenie konstruktu",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "60 + Cechy", "Rodzaj": "dowolna", "PD": "400", "Składniki": "forma konstruktu (automat, kukła, materia organiczna, pusta zbroja)", "Warunki": "brak", "Ofiary": "co Rundę Przeciętny (+20) Test Odporności albo na stałe −1 S lub Wt", "Konsekwencje": "rytuał się nie udaje" },
+    "summary": "Bazowy konstrukt: Sz 4, WW 25, S 45, Wt 45, I 10, Zw 20, Zr 10, Żyw 32; Broń +8, Konstrukt, Nie Czuje Bólu, Niestabilny, Rozmiar (Duży). Dodatkowe Cechy zmieniają PZ: Długi Krok +20, Duży +10, Czempion +10, Latanie (20) +30, Nie do Zdarcia +10, Rogi +BS+3 +5, Rozmiar Drobny −20 / Niewielki −15 / Mały −10 / Średni −5 / Wielki +60 / Monstrualny +120, Siłacz +5, Staje Dęba +5, Szybki +20, Twardziel +5, Twardy +10, Wspinacz +20.\n\n**Pomniejsze żywiołaki** – jak konstrukt, ale bez formy i **PZ ×2**; Magiczny, Dostrojony do (Wiatru), Rozmiar (Mały); kontrola SW / S; żyją BSW dni (×2 w Dużym/Ekstremalnym Nasyceniu), dłużej – spętane w Kamieniu Mocy.",
+    "refs": [
+      { "src": "wm", "page": 31 },
+      { "src": "wm", "page": 32 },
+      { "src": "wm", "page": 33 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-wyrycie-kamienia-ogham",
+    "title": "Wyrycie kamienia Ogham",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "50", "Rodzaj": "dowolna", "PD": "450", "Składniki": "granit z żyłami kwarcu, min. 1,8 m × 30 cm", "Warunki": "Czytanie/Pisanie, Problematyczny (−10) Test Języka (Magicznego) i Przeciętny (+20) Test Sztuki (Grawerstwo) na wyrycie symboli", "Ofiary": "co Rundę Przeciętny (+20) Test Odporności albo Zmęczenie", "Konsekwencje": "rytuał się nie udaje" },
+    "summary": "Kamień **Ogham** z jedną właściwością: **Przyciąganie, Zamknięcie albo Wygłuszenie** (słabszy niż obeliski elfów i krasnoludów); można ustawić **krąg druidyczny** (s. 195).",
+    "refs": [
+      { "src": "wm", "page": 32 },
+      { "src": "wm", "page": 33 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "rytual-zdjecie-klatwy",
+    "title": "Zdjęcie klątwy",
+    "category": "magia",
+    "kind": "rytual",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "40", "Rodzaj": "dowolna", "PD": "200", "Składniki": "przeklęty przedmiot", "Warunki": "przedmiot zidentyfikowany zaklęciem Zidentyfikowanie klątwy", "Ofiary": "co Rundę Przeciętny (+20) Test Opanowania albo Umiarkowane Źródło Zepsucia", "Konsekwencje": "rytuał się nie udaje" },
+    "summary": "Usuwasz z przedmiotu wszystkie **Dary i Skazy**; broń zachowuje Zaletę **Magiczna**.",
+    "refs": [
+      { "src": "wm", "page": 33 }
+    ],
+    "see": ["wm-magia-rytualna"]
+  },
+  {
+    "id": "wm-magia-rytualna",
+    "title": "Magia rytualna – zasady i format",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "summary": "Rytuały to potężne, złożone zaklęcia: zwykle wymagają miejsca i komponentów, ogromnej mocy albo ofiary z czarodzieja. Bywają spisane w księgach (zazdrośnie strzeżonych; opis potrafi zająć całą księgę). Rytuał swojej Tradycji można odprawić z księgi (obie ręce wolne) – **PZ ×4**. MG tworzy własne na wzór podanych (np. kolos nekrofeksowy na bazie Materializacji żyjącego bagna – wyższy PZ, ofiary i konsekwencje).\n\n**Format:** **PZ** (jak w zaklęciach, ale dużo wyżej); **Rodzaj** (Tradycje – inni nie mogą uczestniczyć); **PD** (koszt zapamiętania); **Składniki** (obowiązkowe, chronią przed Manifestacjami jak zwykłe, niszczone); **Warunki** (miejsce, Nasycenie); **Ofiary** (zwykle rany na początku); **Konsekwencje** (gdy nie ukończysz); **Opis**.\n\n**Odprawienie rytuału jako Zajęcie:** w spokojnym miejscu o Dużym/Ekstremalnym Nasyceniu, **PZ ½** (w górę); ryzyko – efekt może minąć przed przygodą, wrogowie mogą przeszkodzić.",
+    "refs": [
+      { "src": "wm", "page": 27, "from": "MAGIA RYTUALNA" },
+      { "src": "wm", "page": 34, "from": "Odprawienie rytuału", "to": "Ulepszenie chowańca" }
+    ],
+    "see": ["rytual-materializacja-zyjacego-bagna", "rytual-nadanie-wlasciwosci-magicznemu-obeliskowi", "rytual-nasycenie-kostura", "rytual-przeklete-rzemioslo", "rytual-przywolanie-demona", "rytual-przyzwanie-inkarnacji-zywiolu-smierci", "rytual-przyzwanie-krwawego-skornika", "rytual-przyzwanie-ognistego-lampionu", "rytual-skrzyzowane-kosy", "rytual-spaczenie-magicznego-obelisku", "rytual-spetanie-ducha-w-kamieniu-mocy", "rytual-spetanie-potwornej-bestii", "rytual-stworzenie-chowanca", "rytual-stworzenie-kamienia-mocy", "rytual-stworzenie-konstruktu", "rytual-wyrycie-kamienia-ogham", "rytual-zdjecie-klatwy"]
+  },
+  {
+    "id": "zajecie-wm-odprawienie-rytualu",
+    "title": "Odprawienie rytuału",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "czarowanie"],
+    "groups": ["magowie"],
+    "facts": { "Dostępne": "Bohaterowie rzucający zaklęcia" },
+    "summary": "Rytuał między przygodami w miejscu odpowiednim dla magii (MG i Gracz łatwo znajdą Duże czy Ekstremalne Nasycenie). Staranne przygotowania: **PZ ½** (w górę). Wady: efekt może minąć przed wznowieniem przygody, wrogowie mogą się dowiedzieć i przeszkodzić.",
+    "refs": [
+      { "src": "wm", "page": 34, "from": "Odprawienie rytuału", "to": "Ulepszenie chowańca" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "zajecie-wm-ulepszenie-chowanca",
+    "title": "Ulepszenie chowańca",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "czarowanie"],
+    "groups": ["magowie"],
+    "facts": { "Dostępne": "Bohaterowie rzucający zaklęcia" },
+    "summary": "Twórca chowańca: Trudny (−20) Test **Badań Naukowych** (chowaniec może pomagać). Sukces – chowaniec od razu podejmuje jedno Zajęcie: **Szkolenie**, **Szlifowanie Talentów** (bez Błogosławieństwa, Inwokacji, Czystej Duszy), **Trening z nietypową bronią** (Altdorf; Bojowy) albo **Badanie magicznego przedmiotu** (Altdorf; Zaklęć lub Mocy).",
+    "refs": [
+      { "src": "wm", "page": 34, "from": "Ulepszenie chowańca", "to": "Warzenie mikstury" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "zajecie-wm-warzenie-mikstury",
+    "title": "Warzenie mikstury",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "czarowanie"],
+    "groups": ["magowie"],
+    "facts": { "Dostępne": "Bohaterowie rzucający zaklęcia" },
+    "summary": "Jedna partia mikstury (zasady s. 160); składniki masz albo zdobywasz Zleceniem lub Zbieraniem składników. Potrzebne **laboratorium**, chyba że masz Talent **Przyrządzanie Mikstur**.",
+    "refs": [
+      { "src": "wm", "page": 34, "from": "Warzenie mikstury", "to": "Zbieranie składników" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "zajecie-wm-zbieranie-skladnikow",
+    "title": "Zbieranie składników",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "czarowanie"],
+    "groups": ["magowie"],
+    "facts": { "Dostępne": "Bohaterowie rzucający zaklęcia" },
+    "summary": "Zamiast tygodnia w odpowiedniej okolicy (s. 155) – Zajęcie, jeśli takie miejsce jest blisko. Porażka – można spróbować w kolejnym Zajęciu.",
+    "refs": [
+      { "src": "wm", "page": 34, "from": "Zbieranie składników", "to": "NOWE ZAJĘCIA" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "wm-nowe-profesje",
+    "title": "Nowe profesje Wiatrów Magii – rzut opcjonalny",
+    "category": "profesje",
+    "kind": "tabela",
+    "tags": ["profesje", "rozwój postaci", "czarowanie"],
+    "summary": "Po wylosowaniu Profesji (s. 30–31) możesz rzucić drugi raz (albo zostać przy pierwszej):\n\n| Profesja | Drugi rzut |\n|---|---|\n| Aptekarka | 01–75 Aptekarka, 76–100 Świecka Alchemiczka |\n| Czarodziej | 01–95 Czarodziej z podstawki **albo** specjalizacja Kolegium (Hierofant, Alchemik, Druidka, Astromanta, Iluzjonistka, Spirytysta, Piromanta, Szamanka); 96–100 Magister Rewizor |\n| Mistyczka | 01–90 Mistyczka, 91–100 Jasnowidząca |\n| Ochroniarz | 01–75 Ochroniarz, 76–100 Bedel |\n\nCzarodziej z podstawki (ogólniejsze, indywidualne podejście) **nie traci aktualności** – ale zawsze należy do Zakonu: dostaje jego tajemne piętna i studiuje jego Tradycję. Wszystkie te Profesje są powszechne – można do nich przejść.\n\n**10 Umiejętności na 1. poziomie:** wystarczy rozwinąć 8, w tym Umiejętność Zarabiania (kursywa).",
+    "refs": [
+      { "src": "wm", "page": 35 }
+    ],
+    "see": ["pb-nowe-profesje", "profesja-czarodziej"]
+  }
+]
