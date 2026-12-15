@@ -1,0 +1,287 @@
+[
+  {
+    "id": "pb-przewaga-poczatkowa",
+    "title": "Grupowa Przewaga – Przewaga początkowa (opcja)",
+    "category": "walka",
+    "kind": "tabela",
+    "status": "opcjonalne",
+    "tags": ["walka", "przewaga", "pula przewagi", "grupowa przewaga", "zasada opcjonalna", "zaskoczenie"],
+    "summary": "Zamiast pustych Pul na start MG może dać Przewagę za sytuację taktyczną (prościej niż Zaskoczenie wielu wrogów). **Z każdej kategorii tylko najwyższa premia**, do Puli strony, której sprzyjają okoliczności.\n\n| Okoliczność | Przewaga |\n|---|---|\n| Manewrowość (wierzchowce, pająki w lesie) | 2 |\n| Przewaga liczebna (do 2:1 / 2:1 / 3:1) | 1 / 2 / 3 |\n| Zaskoczenie | 2 |\n| Teren: miękka/średnia osłona, ważna pozycja (wzgórze) | 1 |\n| Teren: twarda osłona, kluczowa pozycja (most) | 2 |\n| Zagrożenie: poważne (miotacz spaczognia, ogr, troll) | 1 |\n| Zagrożenie: bardzo poważne (działo organkowe, mantikora, gryf) | 3 |\n| Zagrożenie: niezwykle poważne (smok, wielki demon) | 5 |\n\nPrzykład: 5 BG zaskakuje 10 goblinów z szamanem na mantikorze – Sojusznicy 2, Przeciwnicy 2 + 3 = 5.",
+    "refs": [
+      { "src": "pb", "page": 135, "from": "POCZĄTKOWA PRZEWAGA", "to": "ZMIANY W TALENTACH" }
+    ],
+    "see": ["walka-przewaga-grupowa"]
+  },
+  {
+    "id": "pb-akcje-walki",
+    "title": "Grupowa Przewaga – zmiany w Akcjach podczas walki",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka", "przewaga", "grupowa przewaga", "akcja", "obrona", "szarża", "bieg"],
+    "summary": "Część systemu Grupowej Przewagi:\n- **Ocena Sytuacji** – opisz, jak Umiejętność pomaga w walce, i wykonaj **Test Ryzykowny** (MG modyfikuje); sukces = **+2 Przewagi**, Zdumiewający Sukces = **+3**.\n- **Atak** – jak w podstawce (s. 158).\n- **Obrona** – wybierz Umiejętność lub Atrybut (Unik, Zwinność…): **+20** do Testów obronnych nimi do początku twojej następnej Tury.\n- **Specjalna** – Zapasy, zastraszenie, czar, Dwie Bronie, bandażowanie itp.\n- **Bieganie** – Akcją: Przeciętny (+20) Test **Atletyki**, dodatkowo przebiegasz **Bieg + PS** metrów (Sz 4, −2 PS → 14 m) niezależnie od Ruchu.\n- **Szarża** – teraz **+10** do pierwszego Testu Broni Białej po Ruchu.",
+    "refs": [
+      { "src": "pb", "page": 136, "from": "ZMIANY W AKCJACH PODCZAS WALKI", "to": "D1 136 POD BRONIĄ ZMIA" }
+    ],
+    "see": ["walka-przewaga-grupowa", "walka-tura", "walka-defensywa"]
+  },
+  {
+    "id": "pb-cecha-niestabilny",
+    "title": "Niestabilny (Grupowa Przewaga)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "topic": "cecha-stworzenia-niestabilny",
+    "tags": ["potwory", "walka", "przewaga", "grupowa przewaga"],
+    "groups": ["nieumarli"],
+    "facts": { "Źródło": "Pod Bronią – Grupowa Przewaga" },
+    "summary": "Na koniec każdej Rundy MG losuje **jedną** istotę z tą Cechą. Jeśli Pula Przewagi przeciwników jest **wyższa** niż Pula stworzenia, dostaje ono tyle **Ran, ile wynosi różnica**. Przy Żywotności 0 magia się rozprasza i stwór „umiera”.",
+    "refs": [
+      { "src": "pb", "page": 135, "from": "Niestabilny Ciało", "to": "135" }
+    ],
+    "see": ["cecha-stworzenia-niestabilny", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-artylerzysta",
+    "title": "Artylerzysta (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-artylerzysta",
+    "tags": ["talenty", "broń prochowa", "przewaga"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Źródło": "Pod Bronią" },
+    "summary": "**+PS = liczba wykupień** do każdego Wydłużonego Testu przeładowania broni prochowej. Przeładowanie w walce to Akcja **Ocena Sytuacji** – zdobywasz przy niej **+1 dodatkową Przewagę**.",
+    "refs": [
+      { "src": "pb", "page": 140, "from": "Artylerzysta Maksimum", "to": "Chodu! Maksimum" }
+    ],
+    "see": ["talent-artylerzysta", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-chodu",
+    "title": "Chodu! (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-chodu",
+    "tags": ["talenty", "pościg", "ucieczka", "szybkość"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Atletyka podczas Ucieczki albo jako ścigany w pościgu", "Źródło": "Pod Bronią" },
+    "summary": "Podczas **Ucieczki** albo gdy jesteś **ściganym** w pościgu – twoja Szybkość liczy się jako **o 1 wyższa**.",
+    "refs": [
+      { "src": "pb", "page": 140, "from": "Chodu! Maksimum", "to": "Dowódca Załogi" }
+    ],
+    "see": ["talent-chodu", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-dowodca-zalogi",
+    "title": "Dowódca Załogi",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "oblężenie", "dowodzenie"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Broń Zasięgowa przy strzale z broni z Wadą Załoga", "Źródło": "Pod Bronią" },
+    "summary": "Nowy Talent (Artylerzysta). Wymagający (+0) Test **Dowodzenia** – załoga broni z Wadą **Załoga** w zasięgu twojego głosu może przy strzale użyć **twojej** Broni Zasięgowej.",
+    "refs": [
+      { "src": "pb", "page": 140, "from": "Dowódca Załogi", "to": "Morderczy Atak" }
+    ],
+    "see": ["walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-morderczy-atak",
+    "title": "Morderczy Atak (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-morderczy-atak",
+    "tags": ["talenty", "rany krytyczne"],
+    "facts": { "Maksimum": "1", "Źródło": "Pod Bronią" },
+    "summary": "Rzucając w tabeli Ran Krytycznych, **rzuć dwa razy i wybierz** wynik.",
+    "refs": [
+      { "src": "pb", "page": 140, "from": "Morderczy Atak Maksimum", "to": "Musztra Maksimum" }
+    ],
+    "see": ["talent-morderczy-atak", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-musztra",
+    "title": "Musztra (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-musztra",
+    "tags": ["talenty", "przewaga", "wojsko"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała w pobliżu sojusznika z tym Talentem", "Źródło": "Pod Bronią" },
+    "summary": "Przy ustalaniu **utraty Przewagi** (kto dominuje) liczysz się jako **dwóch walczących**.",
+    "refs": [
+      { "src": "pb", "page": 140, "from": "Musztra Maksimum", "to": "Nieustępliwy Maksimum" }
+    ],
+    "see": ["talent-musztra", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-nieustepliwy",
+    "title": "Nieustępliwy (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-nieustepliwy",
+    "tags": ["talenty", "przewaga", "ucieczka"],
+    "facts": { "Maksimum": "1", "Źródło": "Pod Bronią" },
+    "summary": "Akcja **Ucieczka przed zagrożeniem** kosztuje cię tylko **1 Przewagę**.",
+    "refs": [
+      { "src": "pb", "page": 140, "from": "Nieustępliwy Maksimum", "to": "Odwrócenie Szans" }
+    ],
+    "see": ["talent-nieustepliwy", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-odwrocenie-szans",
+    "title": "Odwrócenie Szans (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-odwrocenie-szans",
+    "tags": ["talenty", "przewaga", "obrona"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała w obronie", "Źródło": "Pod Bronią" },
+    "summary": "Wygrany Test Przeciwstawny Walki Wręcz: zamiast +1 Przewagi możesz **zabrać 1 Przewagę z Puli Przeciwników** – wtedy nie zadajesz Obrażeń (nawet w swojej Turze).",
+    "refs": [
+      { "src": "pb", "page": 140, "from": "Odwrócenie Szans Maksimum", "to": "Rozproszenie Uwagi Maksimum" }
+    ],
+    "see": ["talent-odwrocenie-szans", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-rozproszenie-uwagi",
+    "title": "Rozproszenie Uwagi (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-rozproszenie-uwagi",
+    "tags": ["talenty", "przewaga", "atletyka"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Atletyka podczas Rozproszenia Uwagi", "Źródło": "Pod Bronią" },
+    "summary": "**Ruchem**: Test Przeciwstawny **Atletyka / Opanowanie** przeciwnika; wygrana – nie może dokładać Przewagi do swojej Puli do końca następnej Rundy.",
+    "refs": [
+      { "src": "pb", "page": 140, "from": "Rozproszenie Uwagi Maksimum", "to": "DODATEK 3" }
+    ],
+    "see": ["talent-rozproszenie-uwagi", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-szybkie-przeladowanie",
+    "title": "Szybkie Przeładowanie (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-szybkie-przeladowanie",
+    "tags": ["talenty", "walka dystansowa", "przewaga"],
+    "facts": { "Maksimum": "Bonus ze Zręczności", "Źródło": "Pod Bronią" },
+    "summary": "**+PS = liczba wykupień** do Wydłużonych Testów przeładowania broni zasięgowej; przeładowanie w walce = **Ocena Sytuacji** z **+1 dodatkową Przewagą**.",
+    "refs": [
+      { "src": "pb", "page": 141, "from": "Szybkie Przeładowanie Maksimum", "to": "Tarczownik Maksimum" }
+    ],
+    "see": ["talent-szybkie-przeladowanie", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-tarczownik",
+    "title": "Tarczownik (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-tarczownik",
+    "tags": ["talenty", "tarcza", "obrona", "przewaga"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "każdy Test obrony tarczą", "Źródło": "Pod Bronią" },
+    "summary": "Raz na Turę przy obronie tarczą wydaj **2 Przewagi**: zadaj Obrażenia, jakby to była twoja Akcja, **albo** odepchnij wroga o **2 m** (koniec Związania Walką).",
+    "refs": [
+      { "src": "pb", "page": 141, "from": "Tarczownik Maksimum", "to": "Urodzony w Siodle Maksimum" }
+    ],
+    "see": ["talent-tarczownik", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-urodzony-w-siodle",
+    "title": "Urodzony w Siodle (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-urodzony-w-siodle",
+    "tags": ["talenty", "walka konna", "jeździectwo", "strach"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Jeździectwo w walce", "Źródło": "Pod Bronią" },
+    "summary": "Z Jeździectwem kierujesz wierzchowcem tak, by wykonał **Akcję** (nie tylko Ruch) – **bez Testu**. Opierając się Strachowi i Grozie z Rozmiaru wroga, masz **Rozmiar wierzchowca** (inny jeździec na koniu nie straszy, demon – tak).",
+    "refs": [
+      { "src": "pb", "page": 141, "from": "Urodzony w Siodle Maksimum", "to": "Zbicie Broni Maksimum" }
+    ],
+    "see": ["talent-urodzony-w-siodle", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "talent-pb-zbicie-broni",
+    "title": "Zbicie Broni (Pod Bronią)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-zbicie-broni",
+    "tags": ["talenty", "przewaga", "broń biała"],
+    "facts": { "Maksimum": "Bonus z Walki Wręcz", "Testy": "Broń Biała, by zbić broń", "Źródło": "Pod Bronią" },
+    "summary": "Akcją, deklarując przed rzutem: Test **Broni Białej** (nie Przeciwstawny) – sukces: Pula Przewagi Przeciwników **−1**, Zdumiewający Sukces (6+) **−2**. Nie działa na nieuzbrojonych i większych od ciebie.",
+    "refs": [
+      { "src": "pb", "page": 141, "from": "Zbicie Broni Maksimum" }
+    ],
+    "see": ["talent-zbicie-broni", "walka-przewaga-grupowa"]
+  },
+  {
+    "id": "zajecie-pb-idealny-strzal-fanmarisa",
+    "title": "Idealny strzał Fanmarisa",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "walka dystansowa"],
+    "facts": { "Dostępne": "Wojownicy", "Spoza Klasy Wojowników": "każdy Test trudniejszy o stopień" },
+    "summary": "Problematyczny (−10) Test **Broni Zasięgowej (Łuk)** (podręcznik Allavandrela Fanmarisa). Sukces: raz w najbliższej przygodzie – po Rundzie celowania deklarujesz **Idealny Strzał** (Test z normalnymi modyfikatorami, w tym +20 za celowanie). Efekty kumulują się:\n\n| PS | Efekt |\n|---|---|\n| +1 | wybierasz Miejsce Trafienia |\n| +2–3 | broń zyskuje **Przekłuwającą** (ma ją – +2 Obrażeń) |\n| +4–5 | **Trafienie Krytyczne** |\n| +6 | broń zyskuje **Przebijającą** (ma ją – **Druzgoczącą**) |\n\nMożna powtarzać.",
+    "refs": [
+      { "src": "pb", "page": 137, "from": "IDEALNY STRZAŁ FANMARISA", "to": "OBRONA LEITDORFA" },
+      { "src": "pb", "page": 137, "from": "PS EFEKTY", "to": "Jeśli chcesz" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "zajecie-pb-obrona-leitdorfa",
+    "title": "Obrona Leitdorfa",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "walka", "broń biała"],
+    "facts": { "Dostępne": "Wojownicy", "Spoza Klasy Wojowników": "każdy Test trudniejszy o stopień" },
+    "summary": "Problematyczny (−10) Test **Broni Białej** (broszura przypisywana Mariusowi Leitdorfowi). Sukces: raz w najbliższej przygodzie – po co najmniej Rundzie walki z tym samym wrogiem – brawurowy atak: Test Przeciwstawny Broni Białej z **−10**; obrońca **nie używa Talentów ani Rozwinięć** (sama Cecha). Wygrana: trafiasz, ale sam dostajesz **1k10 Obrażeń** (ignorują PP). Przegrana: wróg zadaje ci **Trafienie Krytyczne**.",
+    "refs": [
+      { "src": "pb", "page": 137, "from": "OBRONA LEITDORFA", "to": "PS EFEKTY" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "zajecie-pb-metoda-z-alcatini",
+    "title": "Metoda z Alcatini",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "wojsko", "dowodzenie"],
+    "facts": { "Dostępne": "Wojownicy z co najmniej 2 poziomami Musztry", "Spoza Klasy Wojowników": "każdy Test trudniejszy o stopień" },
+    "summary": "Problematyczny (−10) Test **Dowodzenia** (krzyki, groźby, alkohol, łapówki). Każdy PS = **1 poziom Musztry** dla jednej postaci do końca następnej przygody (mający Musztrę – +1, maks. do twojego poziomu). **Inspirujący** zwiększa liczbę szkolonych wg tabeli z s. 135 podstawki (+3 PS i 2 poziomy Inspirującego = do 30 osób).",
+    "refs": [
+      { "src": "pb", "page": 138, "from": "METODA Z ALCATINI", "to": "AUKCJA OPOWIEŚCI" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "zajecie-pb-aukcja-opowiesci-hrabiego-punchausena",
+    "title": "Aukcja opowieści hrabiego Punchausena",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "występy", "ekonomia"],
+    "facts": { "Dostępne": "Wojownicy", "Spoza Klasy Wojowników": "każdy Test trudniejszy o stopień" },
+    "summary": "Sprzedajesz drukarzowi historię do „pensowych opowieści”: Problematyczny (−10) Test **Charyzmy** albo Wymagający (+0) **Występów (Gawędziarstwo)**. Sukces: **2k10 s** i raz w najbliższej przygodzie możesz **odwrócić kości** w Teście Charyzmy lub Występów (Gawędziarstwo) – ktoś słyszał o tobie.",
+    "refs": [
+      { "src": "pb", "page": 138, "from": "AUKCJA OPOWIEŚCI HRABIEGO", "to": "ROBOTA OD KWATERMISTRZA" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "zajecie-pb-robota-od-kwatermistrza",
+    "title": "Robota od kwatermistrza",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "wyposażenie", "jakość wykonania", "rany krytyczne"],
+    "facts": { "Dostępne": "Wojownicy", "Spoza Klasy Wojowników": "każdy Test trudniejszy o stopień" },
+    "summary": "Wybierz przedmiot z dowolnymi Zaletami (cena w górę do ZK; zwykle limit **20 ZK**). Wymagający (+0) Test **Plotkowania** – znajomy zna robotę. Potem Problematyczny (−10) Test **Broni Białej** albo **Zasięgowej**: zawsze dostajesz przedmiot **i Ranę Krytyczną** w losowe miejsce – przy sukcesie z modyfikatorem **−20**, przy porażce **+cena w ZK**. Bez Odbicia Krytycznego (Przeznaczenie może pomóc). Generator zadań: osobny wpis.",
+    "refs": [
+      { "src": "pb", "page": 138, "from": "ROBOTA OD KWATERMISTRZA" }
+    ],
+    "see": ["pomiedzy-przebieg"]
+  },
+  {
+    "id": "pb-generator-zadan",
+    "title": "Generator zadań (Robota od kwatermistrza)",
+    "category": "pomiedzy",
+    "kind": "tabela",
+    "tags": ["pomiędzy przygodami", "prowadzenie gry"],
+    "summary": "Rzuć k100 w każdej tabeli: gdzie, co, kto zleca.\n\n**Miejsce:** 01–05 złowieszcza chata na skraju lasu; 06–10 tania rzeźnia; 11–15 pasieka z terytorialnymi pszczołami; 16–20 magazyn cuchnący prochem; 21–25 imperialna wieża sygnałowa; 26–30 zajazd z zapasem wieprzowiny; 31–35 dom w stirlandzkim stylu z grubymi zasłonami; 36–40 obóz wojskowy; 41–45 stajnia z dwoma agresywnymi rumakami; 46–50 zagroda z głodnymi psami; 51–55 cuchnący kanał; 56–60 biuro pełne papierów i lamp; 61–65 polana z samotnym kamieniem; 66–70 arena w trakcie walki; 71–75 jaskinia z kośćmi; 76–80 cmentarz z rozkopanymi grobami; 81–85 wieża czarodzieja z dziwnym parterem; 86–90 opuszczona świątynia Vereny; 91–95 sekretna piwnica; 96–100 przegniły dok.\n\n**Cel:** 01–05 ciężka zamknięta skrzynia; 06–10 przyprawy z Indu; 11–15 zapieczętowany słój z Arabii; 16–20 złota tablica z Krain Południowych; 21–25 miecz złamany na trzy; 26–30 obsydianowy naszyjnik; 31–35 porwany szlachcic; 36–40 sakiewka spaczenia; 41–45 akt własności; 46–50 mikstury; 51–55 uwięziony banita; 56–60 młot kapłana Sigmara; 61–65 zakazany tom; 66–70 krasnoludzka broń palna; 71–75 zagubione dziecko; 76–80 „kryształowa” czaszka; 81–85 jadeitowy talizman z runami; 86–90 pancerz słynnego generała; 91–95 mapa sekretów; 96–100 krasnoludzka maszyneria.\n\n**Zleceniodawca:** 01–05 romantyk; 06–10 krasnoludzki inżynier; 11–15 rozpustny szlachcic; 16–20 niziołczy kucharz; 21–25 przywódca kultu; 26–30 oficer straży; 31–35 elficki dyplomata; 36–40 paranoiczny szczurołap; 41–45 sierota; 46–50 wygnany szlachcic; 51–55 zabójca trolli; 56–60 ważny kapłan; 61–65 niziołczy śledczy; 66–70 zamaskowany elf; 71–75 nerwowy kupiec; 76–80 łowca czarownic; 81–85 groźny przestępca; 86–90 drobny śledczy; 91–95 generał z armią; 96–100 imperialny poseł.",
+    "refs": [
+      { "src": "pb", "page": 139 }
+    ],
+    "see": ["zajecie-pb-robota-od-kwatermistrza"]
+  }
+]

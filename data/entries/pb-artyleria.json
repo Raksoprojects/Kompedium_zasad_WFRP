@@ -1,0 +1,112 @@
+[
+  {
+    "id": "pb-konstrukcje",
+    "title": "Konstrukcje – statystyki, osłona, atak, naprawa",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka", "oblężenie", "walka dystansowa", "pojazdy", "obrona"],
+    "summary": "Wielkie bitwy – zasady z Archiwów Imperium II; tu: szturm na posterunek, artyleria, niszczenie rzeczy zbyt wytrzymałych na Wydłużony Test Siły. (Pojazdy – lepiej Niezbędnik Wroga w Cieniach; łodzie – Niezbędnik Śmierci na Rzece Reik.)\n\n- **Obc. / Limit Obciążenia** – waga i ile udźwignie (np. ile machin zmieści; MG ocenia sens).\n- **Kara za osłonę** – strzelający do kogoś schowanego za konstrukcją ma Test o tej Trudności (+ zasięg, Rozmiar). Nie dotyczy celu Zaskoczonego lub niekorzystającego z osłony.\n- **Atak:** konstrukcja nie unika – trafienie automatyczne; ruchomy pojazd lub konkretny element = atak mierzony (**−20**). Woźnica broni się **Powożeniem** zamiast Broni Białej.\n- **Broń ręczna przeciw murom:** za każdy poziom Rozmiaru, o który konstrukcja przewyższa atakującego, **dodaj jej BWt jeszcze raz** (Wielki mur BWt 6 vs człowiek = 18). Machiny oblężnicze to ignorują.\n- **Chybiony strzał w schowanego:** −0 do −2 PS – trafia konstrukcję; −3 i mniej – nic.\n- **Krytyki:** dublet daje Uszkodzenie Krytyczne tylko, jeśli Rany ≥ ¼ pozostałej Żywotności; przy Żywotności 0 każdy udany atak = Uszkodzenie Krytyczne; „śmierć” = **Zawalenie**. Mury: statystyki na 5-metrowy odcinek.\n- **Naprawa:** Przeciętny (+20) Test **Rzemiosła (Cieśla** – drewno / **Murarstwo** – kamień): 1k10 godzin, −1k10 Ran. W walce: Wydłużony Bardzo Trudny (−30), **20 PS**, −1k10 Ran. Leczenie nie działa (twórcze czary – wg MG).\n\n| Konstrukcja | Obc. | Limit | Wt | Żyw | Osłona |\n|---|---|---|---|---|---|\n| Furmanka | 10 | 25 | 25 | 10 | Wymagający (+0) |\n| Powóz | 100 | 80 | 45 | 50 | Problematyczny (−10) |\n| Lekki / średni / ciężki wóz | 30/50/75 | 30/60/100 | 50 | 35/60/95 | −10 / −20 / −20 |\n| Łódź wiosłowa | 25 | 60 | 35 | 10 | Wymagający (+0) |\n| Typowa barka | 100 | 300 | 45 | 60 | Problematyczny (−10) |\n| Łódź patrolowa | 130 | 80 | 60 | 120 | Trudny (−20) |\n| Płot z wikliny* | – | – | 25 | 10 | Wymagający (+0) |\n| Wytrzymałe drewniane drzwi | 5 | – | 50 | 10 | – |\n| Drewniany plutej | 5 | – | 50 | 15 | Problematyczny (−10) |\n| Ściana szkieletowa* | – | 30 | 40 | 20 | Problematyczny (−10) |\n| Wał ziemny* | – | 60 | 50 | 30 | Problematyczny (−10) |\n| Murek z kamieni* | – | 30 | 60 | 20 | Problematyczny (−10) |\n| Palisada* | – | 60 | 50 | 30 | Trudny (−20) |\n| Kamienny mur* | – | 100 | 60 | 50 | Trudny (−20) |\n| Brona* | – | – | 70 | 20 | – |\n| Mur zamkowy* | – | 150 | 65 | 100 | Bardzo Trudny (−30) |\n| Mur krasnoludzkiej fortecy | – | 200 | 80 | 150 | Bardzo Trudny (−30) |\n\n\\* na odcinek 5 m. Mury Altdorfu, Ubersreiku, Marienburga utrzymują (drogo) krasnoludy.",
+    "refs": [
+      { "src": "pb", "page": 118, "from": "Większość scenariuszy", "to": "ARTYLERIA I NISZCZENIE" },
+      { "src": "pb", "page": 119 },
+      { "src": "pb", "page": 120 },
+      { "src": "pb", "page": 121, "from": "cji, więc nawet" },
+      { "src": "pb", "page": 122, "to": "MASZYNY OBLĘŻNICZE" }
+    ],
+    "see": ["pb-konstrukcje-krytyczne", "pb-maszyny-oblezicze"]
+  },
+  {
+    "id": "pb-konstrukcje-krytyczne",
+    "title": "Uszkodzenia Krytyczne konstrukcji",
+    "category": "walka",
+    "kind": "tabela",
+    "tags": ["walka", "oblężenie", "rany krytyczne", "upadki"],
+    "summary": "| k100 | Efekt | Rany | Skutek |\n|---|---|---|---|\n| 01–35 | Ukruszenie | P | losowy Bohater na/za konstrukcją dostaje Obrażenia = jej BWt |\n| 36–50 | Telepanie | 1 | wszyscy na/w: Łatwy (+40) Test Atletyki albo Powalenie |\n| 51–60 | Dziura | 1 | osłona słabsza o stopień (−10 → +0) |\n| 61–70 | Wstrząs | 2 | Przeciętny (+20) Test Atletyki albo Powalenie |\n| 71–80 | Deszcz odłamków | 2 | wszyscy na/za: Rany = BWt konstrukcji |\n| 81–90 | Częściowe zawalenie | 3 | Wymagający (+0) Test Atletyki albo upadek (s. 166); Limit Obciążenia ½ – nadmiarowa artyleria spada i jest bezużyteczna do naprawy |\n| 91–95 | Wyłom | 3 | Rany = BWt dla będących na/w; koniec osłony |\n| 96+ | Zawalenie | Zniszczenie | osłaniający się: Rany = BWt; będący na/w: Wymagający (+0) Test Atletyki albo upadek, potem Obrażenia jak od broni o Sile = pozostała Żywotność konstrukcji; artyleria spada |",
+    "refs": [
+      { "src": "pb", "page": 121, "from": "USZKODZENIA KRYTYCZNE KONSTRUKCJI", "to": "cji, więc nawet" }
+    ],
+    "see": ["pb-konstrukcje"]
+  },
+  {
+    "id": "pb-maszyny-oblezicze",
+    "title": "Maszyny oblężnicze – tabela i obsługa",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["oblężenie", "bitwa", "broń zasięgowa", "broń prochowa", "inżynieria"],
+    "summary": "Zasady jak dla zwykłej broni zasięgowej – bez właściwej Specjalizacji nie obsłużysz (kusznik nie odpali armaty). **Katapulty** – tylko Broń Zasięgowa (**Katapulta**). **Eksperymentalna** – prochowe machiny bez kar. **Balista** – Test samych US jak Kusze, ale bez Zalet. Specjalna amunicja (kule do rusznicy ani bełty do kuszy nie pasują).\n\n| Machina | Cena | Obc. | Dostęp. | Zasięg | Obr. | Zalety i Wady |\n|---|---|---|---|---|---|---|\n| Balista | 30 ZK | 20 | Ograniczona | 150 | +12 | Celna, Przeładowanie 3, Załoga 2 |\n| Armata (mała) | 40 ZK | 30 | Ograniczona | 100 | +10 | Niebezpieczna, Przeładowanie 4, Załoga 2 |\n| Armata (średnia) | 100 ZK | 50 | Egzotyczna | 125 | +14 | Niebezpieczna, Przeładowanie 6, Załoga 3 |\n| Armata (duża) | 250 ZK | 75 | Egzotyczna | 175 | +16 | Niebezpieczna, Przeładowanie 8, Załoga 4 |\n| Działo obrotowe | 20 ZK | 5 | Rzadka | 30 | +14 | Niebezpieczne, Przeładowanie 4 |\n| Moździerz | 50 ZK | 50 | Egzotyczna | 150 | – | Przeładowanie 4, Załoga 3 |\n| Katapulta (mała/średnia/duża) | 20/40/60 ZK | 25/40/65 | Ograniczona | 75/100/175 | +10/+15/+18 | Nieprecyzyjna, Przeładowanie 3/3/4, Załoga 2/3/4 |\n| Działo organkowe | 10 ZK | 5 | Egzotyczna | 50 | +9 | Niebezpieczne, Przeładowanie 4, Salwa 7 |\n| Kartaczownica „Piekielnik” | 500 ZK | 85 | Egzotyczna | 100 | +10 | Niebezpieczna, Przeładowanie 4, Salwa 9, Załoga 3 |\n| Wyrzutnia „Piekielne fajerwerki” | 500 ZK | 75 | Egzotyczna | 185 | +12 | Niebezpieczna, Nieprecyzyjna, Odłamkowa 5, Przeładowanie 6, Salwa 9, Załoga 3 |\n\nProchowe i eksperymentalne mają też Prochową i Przebijającą. **Armaty** dodatkowo Odłamkowa 2 (cele w jednym rzędzie – MG może trafić więcej). **Działo organkowe:** przy każdym strzale Przeciętny (+20) Test Odporności strzelca, −1 Żywotności za każdy ujemny PS; Zdumiewająca Porażka = Krytyk w ramię; ładuje się kulą na każdą lufę. **Piekielnik** często się zacina. **Fajerwerki** – Herman Faulkstein, wóz z 9 rakietami. **Przeładowanie przy Salwie:** każde osiągnięcie wartości Przeładowania to **+1 Salwy** (pełne „Fajerwerki” = 9× Przeładowanie 6).\n\n**Amunicja:** bełt balisty (4 s; Nadziewający, Przekłuwający); kula armatnia (8 s; Druzgocząca, Odłamkowa 2); kartacz (6 s 6 p; ¼ zasięgu, −2, Rozrzucający 5); głaz (8 s; Druzgoczący, Przebijający); ładunek zapalający (1 ZK; ½ zasięgu; 1+PS Podpaleń); **zwierzęce truchło** (darmo; +4 Obrażeń w Odłamkowej 3, a w promieniu 20 m Bardzo Łatwy (+60) Test Odporności albo Ropiejąca Rana); bomba moździerza (3 ZK; +12, Druzgocząca, Niebezpieczna, Odłamkowa 5); działo obrotowe – pocisk (2 s 2 p; +1, Rozrzucający 3) lub śrut (Rozrzucający 6); rakieta (5 ZK).",
+    "refs": [
+      { "src": "pb", "page": 122, "from": "MASZYNY OBLĘŻNICZE" },
+      { "src": "pb", "page": 123 },
+      { "src": "pb", "page": 124 },
+      { "src": "pb", "page": 125, "to": "NOWE ZALETY I WADY" }
+    ],
+    "see": ["cecha-broni-zaloga", "cecha-broni-salwa", "pb-konstrukcje", "talent-artylerzysta"]
+  },
+  {
+    "id": "cecha-broni-zaloga",
+    "title": "Załoga",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["wady", "oblężenie", "broń zasięgowa"],
+    "facts": { "Rodzaj": "Wada broni", "Źródło": "Pod Bronią" },
+    "summary": "Machinę **Załoga X** obsługuje X osób, każda z właściwą Broną Zasięgową; strzela wybrany z nich. Dodatkowi ludzie nie pomagają (najwyżej niosą lub zastępują poległych). Jeden członek załogi może pomagać w każdym Teście przeładowania. **Wybuch** dotyka całą załogę.\n\n**Niepełna załoga (kary kumulują się):**\n\n| Obsada | Załoga 2 | Załoga 3 | Załoga 4 |\n|---|---|---|---|\n| 3 | – | – | Przeładowanie ×2 |\n| 2 | – | Przeładowanie ×2 | + Nieprecyzyjna |\n| 1 | Przeładowanie ×2 | + Nieprecyzyjna | + Niebezpieczna |\n\nWada, którą broń już ma = zamiast tego **−10** do Testów strzału.",
+    "refs": [
+      { "src": "pb", "page": 125, "from": "Załoga Broń z Wadą" },
+      { "src": "pb", "page": 126, "to": "Salwa Broń" }
+    ],
+    "see": ["pb-maszyny-oblezicze"]
+  },
+  {
+    "id": "cecha-broni-salwa",
+    "title": "Salwa",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "oblężenie", "broń prochowa", "walka dystansowa"],
+    "facts": { "Rodzaj": "Zaleta broni", "Źródło": "Pod Bronią" },
+    "summary": "Broń oddaje tyle strzałów, ile wynosi wartość; każdy strzał **−1 Salwy**, przeładowanie dopiero przy 0. Można strzelać **kilka razy w Turze** – każdy strzał po pierwszym: kumulatywnie **−10**.\n\n**Wybuch** w serii: zasady Wybuchu (s. 160) + rzut k10: **1–4** cała załoga dostaje pełne Obrażenia w dominującą rękę (PS = jedności), machina zniszczona; **5–7** to samo w losowe miejsca; **8–9** pełne Obrażenia za każdy punkt pozostałej Salwy; **10** – za każdy punkt Salwy pocisk w losowym kierunku na 1k100 m (na trasie: Bardzo Trudny (−30) Unik).",
+    "refs": [
+      { "src": "pb", "page": 126, "from": "Salwa Broń" }
+    ],
+    "see": ["pb-maszyny-oblezicze", "walka-pech"]
+  },
+  {
+    "id": "pb-poscig-wycofanie",
+    "title": "Pościg po wycofaniu się z walki – Dystans początkowy",
+    "category": "ruch",
+    "kind": "tabela",
+    "tags": ["ruch", "pościg", "ucieczka", "przewaga"],
+    "summary": "Wycofujący się może ogłosić, że ucieka – zaczyna się pościg.\n\n| Sposób | Prosty pościg | Skomplikowany pościg |\n|---|---|---|\n| Przewaga | Dystans = liczba wydanych Przewag | Dystans 1 (3+ Przewag – 2) |\n| Unik | Dystans 1 | Dystans 1 |\n| Ucieczka | wróg zaatakował: 3; zrezygnował i od razu goni: 1 | Test Atletyki wg tabeli postępów; +2 PS, jeśli wróg wykonał darmowy atak |\n\nPrzypomnienie (s. 165): wycofanie za Przewagę (masz więcej – zerujesz i odchodzisz), Unikiem (Test Przeciwstawny) albo **Ucieczka** (wróg +1 Przewagi i darmowy atak z +20; ty Wymagający (+0) Test Opanowania albo Panika).",
+    "refs": [
+      { "src": "pb", "page": 127, "from": "WYCOFYWANIE SIĘ Z WALKI", "to": "POŚCIG Zasady" },
+      { "src": "pb", "page": 132, "from": "METODA PROSTY", "to": "RUNDY NA PIECHOTĘ" },
+      { "src": "pb", "page": 132, "from": "KIEDY WYCOFANIE" }
+    ],
+    "see": ["ruch-poscig", "ruch-poscig-skomplikowany", "walka-zapasy"]
+  },
+  {
+    "id": "pb-poscig-wyczerpanie",
+    "title": "Wyczerpanie w pościgu – tabela Testów Odporności",
+    "category": "ruch",
+    "kind": "tabela",
+    "tags": ["ruch", "pościg", "zmęczenie", "odporność", "jeździectwo"],
+    "summary": "Po tylu Rundach biegu z rzędu – Test Odporności (MG może zmienić wg obciążenia, ran, chorób). Porażka = **Zmęczenie**. Zwierzęta zwalniają od 1. poziomu; zmusić je: Wymagający (+0) Oswajania, Problematyczny (−10) Jeździectwa albo Trudny (−20) Powożenia.\n\n| Rundy | Pieszo | Wierzchowiec | Zwierzęta pociągowe |\n|---|---|---|---|\n| 10 | Bardzo Łatwy (+60) | – | – |\n| 15 | Łatwy (+40) | Bardzo Łatwy (+60) | – |\n| 18 | Przeciętny (+20) | – | Bardzo Łatwy (+60) |\n| 20 | Wymagający (+0) | Łatwy (+40) | – |\n| 21 | Problematyczny (−10) | – | – |\n| 22 | Trudny (−20) | Przeciętny (+20) | Łatwy (+40) |\n| 23 | Bardzo Trudny (−30) | – | – |\n| 24 | Daremny (−40) | Wymagający (+0) | – |\n| 25 | Niemożliwy (−50) | – | Przeciętny (+20) |\n| 26 | Jeszcze Bardziej Niemożliwy (−60) | Problematyczny (−10) | – |",
+    "refs": [
+      { "src": "pb", "page": 130, "from": "WYCZERPANIE Uczestnicy", "to": "ze członek grupy" },
+      { "src": "pb", "page": 132, "from": "RUNDY NA PIECHOTĘ", "to": "KIEDY WYCOFANIE" }
+    ],
+    "see": ["ruch-poscig-skomplikowany", "stany-zmeczenie"]
+  },
+  {
+    "id": "pb-poscig-przeszkody",
+    "title": "Przeszkody w pościgu – tabela",
+    "category": "ruch",
+    "kind": "tabela",
+    "tags": ["ruch", "pościg", "przeszkody", "miasto"],
+    "summary": "Przeszkoda = nieruchomy uczestnik pościgu; przy Dystansie 0 trzeba się zatrzymać albo ją pokonać (wierzchowce i pojazdy – Testy wg MG). Uciekający tworzy ją: Test Percepcji (albo upuszcza sprzęt) + Wymagający (+0) Test Atletyki.\n\n| Przeszkoda | Zauważenie | Test | Porażka |\n|---|---|---|---|\n| Duży pień | auto | Przeciętny (+20) Atletyki/Jeździectwa | Powalenie |\n| Stos siana | auto | Trudny (−20) Wspinaczki | Pochwycenie (S 2k10+20) |\n| Brudna kałuża | Przeciętny (+20) Percepcji | Przeciętny (+20) / Trudny (−20) Atletyki | −2 PS do Ogłady do umycia |\n| Skrzynie z towarami | auto | Wymagający (+0) Atletyki | Powalenie, 2k10 towarów zniszczonych |\n| Zamknięta brama | auto | Trudny (−20) Wspinaczki | stoi w miejscu; Krytyczna Porażka – upadek z 2 m |\n| Dziura | Wymagający (+0) Percepcji | Łatwy (+40) / Trudny (−20) Atletyki | Rana Krytyczna: Skręcona kostka |\n| Ruchome piaski | Wymagający (+0) Percepcji | Łatwy (+40) / Trudny (−20) Atletyki | Pochwycenie S 1k10+20, co Rundę +1k10 (6 Rund), potem Opanowanie albo tonie |\n| Stado kóz | auto | Trudny (−20) Atletyki | Broń (Rogi) +6 |\n| Wiadro z rybimi wnętrznościami | auto | Łatwy (+40) Atletyki | Powalenie; zostaje kałuża wnętrzności |\n| Kałuża rybich wnętrzności | auto | Trudny (−20) Atletyki | Powalenie, −2 PS Ogłady; otwarta rana – Test na Ropiejącą Ranę |\n| Przegniłe deski | Trudny (−20) Percepcji | Przeciętny (+20) / Bardzo Trudny (−30) Atletyki | upadek z 3 m |\n| Robotnik na drabinie | auto | Łatwy (+40) Atletyki | Powalenie; robotnik Trudny (−20) Atletyki albo spada z 1k10 m |\n| Porzucony wózek | auto | Przeciętny (+20) Wspinaczki | stoi w miejscu |\n| Wózek pełen kapusty | auto | Wymagający (+0) Wspinaczki | lawina kapusty: Przeciętny (+20) Inicjatywy albo Zaskoczenie; powstaje sterta kapusty |\n| Sterta kapusty | auto | Trudny (−20) Atletyki | upadek z 1 m, Powalenie |",
+    "refs": [
+      { "src": "pb", "page": 130, "from": "PRZESZKODY MG", "to": "WYCZERPANIE" },
+      { "src": "pb", "page": 131 }
+    ],
+    "see": ["ruch-poscig-skomplikowany"]
+  }
+]

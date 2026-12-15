@@ -1,0 +1,94 @@
+[
+  {
+    "id": "pb-walka-konna",
+    "title": "Walka z wierzchowca – zasady rozszerzone (Pod Bronią)",
+    "category": "walka",
+    "kind": "zasada",
+    "topic": "walka-konna",
+    "tags": ["walka", "walka konna", "jeździectwo", "przewaga", "panika", "szarża"],
+    "summary": "Rozszerzenie zasad z s. 163 podstawki.\n\n**Wierzchowiec** = zwierzę z co najmniej **Wyszkolony (Wierzchowiec)**. Ma własny **Ruch i Akcję**: jeździec poświęca swój Ruch, by kierować Ruchem wierzchowca (ma jego Szybkość), a Akcję – by kierować jego Akcją (niewytresowane – czasem Test, np. ostrogi do Biegu). **Urodzony w Siodle**: kierowanie Akcją wierzchowca bez Testu i bez zużywania własnej Akcji.\n\n**Atak i obrona:**\n- jeździec atakujący bronią białą cel mniejszy od wierzchowca: **+20**;\n- atakujący wybiera: jeździec czy wierzchowiec; pieszy w zwarciu przeciw jeźdźcowi na większym zwierzęciu: **−10** (nie dotyczy, gdy sam jedzie na podobnym albo ma broń Długą lub dłuższą);\n- Szarża: Obrażenia z **Siłą i Rozmiarem wierzchowca**;\n- **Unik** w siodle: **−20**, chyba że Talent **Woltyżerka**;\n- strzał z siodła: dwuręczną bronią tylko do przodu, jednoręczną – do przodu i na stronę trzymającej ręki (Woltyżerka znosi ograniczenie).\n\n**Akcje wierzchowca:**\n\n| | Płochliwy | Nie-Płochliwy |\n|---|---|---|\n| **Wyszkolony (Bojowy)** | atakuje wrogów wskazanych przez jeźdźca; ignoruje Płochliwość wobec hałasu | atakuje wrogów wskazanych przez jeźdźca |\n| **bez Bojowego** | atakuje wrogów wskazanych przez MG, zwykle dopiero gdy sam zaatakowany | atakuje wrogów wskazanych przez MG |\n\n**Przewaga:** bez Wyszkolony (Bojowy) wierzchowiec nie korzysta z Przewag. Z Bojowym + jeździec z ≥1 Rozwinięciem Jeździectwa – **wspólna pula**; zdarzenie, przez które jeden z nich traci Przewagę, **dzieli pulę na pół** (w dół).\n\n**Strach i Groza:** wierzchowiec z **Paniką** ucieka. Jeździec w swojej Turze: Wymagający (+0) Test **Jeździectwa** – −1 poziom Paniki + 1 za każdy PS; wierzchowiec sam testuje Opanowanie.",
+    "refs": [
+      { "src": "pb", "page": 105, "from": "ROZSZERZONE ZASADY", "to": "WALKA Z WIERZCHOWCA • •" },
+      { "src": "pb", "page": 106, "to": "TRENING" }
+    ],
+    "see": ["walka-konna", "pb-upadek-z-wierzchowca", "pb-trening-wierzchowca", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "pb-opieka-nad-wierzchowcem",
+    "title": "Opieka nad wierzchowcem",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka konna", "jeździectwo", "opieka nad zwierzętami", "podróż", "zwierzęta"],
+    "summary": "**Jeździectwo** to Umiejętność Podstawowa – każdy wsiądzie i pokieruje koniem. Codzienna obsługa (siodło, karmienie, czyszczenie) wymaga **Opieki nad Zwierzętami** – wystarczy 1 Rozwinięcie. W trudnych warunkach (długa kampania, brak pastwiska) MG żąda codziennie Przeciętnego (+20) albo Wymagającego (+0) Testu.\n\nOpiekun ogarnie pół tuzina zwierząt w trudnych warunkach, tuzin w dobrej stajni. **Dzień bez opieki:** wierzchowiec – Wymagający (+0) Test **Odporności**; porażka – najpierw **Zmęczenie**, z czasem zgubione podkowy, choroby i pasożyty (także dla jeźdźca), a nawet ucieczka.",
+    "refs": [
+      { "src": "pb", "page": 105, "from": "OPIEKA NAD ZWIERZĘTAMI", "to": "ROZSZERZONE ZASADY" }
+    ],
+    "see": ["umiejetnosc-opieka-nad-zwierzetami", "pb-walka-konna"]
+  },
+  {
+    "id": "pb-trening-wierzchowca",
+    "title": "Trening wierzchowca i Wyszkolony (Kawaleria Uderzeniowa)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka konna", "tresura", "zwierzęta", "szarża"],
+    "summary": "Kupując wierzchowca: Wymagający (+0) Test **Tresury** ujawnia, jakie Cechy Wyszkolony ma (albo czego mu brak); środki odurzające utrudniają Test. Nowe umiejętności – Zajęcie **Tresura**.\n\n- **Wyszkolony (Bojowy):** **+10 WW**, ignoruje Płochliwość wobec hałasu bitwy i wystrzałów (pojedynczy krzyk oprycha nie wywołuje Paniki nawet bez tej cechy). Konieczny w oddziale kawalerii.\n- **Wyszkolony (Magiczny):** ignoruje Płochliwość wobec magii.\n- **Wyszkolony (Kawaleria Uderzeniowa)** – nowa Cecha, tylko dla wierzchowców z Bojowym; szarża w zwarty szyk wroga (osobny wpis).",
+    "refs": [
+      { "src": "pb", "page": 106, "from": "TRENING Wierzchowiec" },
+      { "src": "pb", "page": 107, "to": "Nowa Cecha Stworzenia" }
+    ],
+    "see": ["cecha-stworzenia-wyszkolony-kawaleria-uderzeniowa", "cecha-stworzenia-wyszkolony", "zajecie-tresura"]
+  },
+  {
+    "id": "cecha-stworzenia-wyszkolony-kawaleria-uderzeniowa",
+    "title": "Wyszkolony (Kawaleria Uderzeniowa)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka konna", "szarża", "zwierzęta"],
+    "facts": { "Wymaga": "Wyszkolony (Bojowy)", "Źródło": "Pod Bronią" },
+    "summary": "Wierzchowiec szarżuje prosto w masę wrogów. W **Szarży** przechodzi przez istoty **mniejsze** od siebie: każda – Wymagający (+0) Test **Uniku**, porażka = Obrażenia **4 + BS wierzchowca**; każda zraniona skraca jego Ruch o **2 m**. Istota jego Rozmiaru lub większa – zatrzymuje go. Po Szarży wszyscy wrogowie w zasięgu broni białej są **Związani Walką**, a Szarża rozgrywa się, jakby jeden z nich był celem.\n\nTratowany mniejszy może zamiast Uniku wykonać **jeden atak** (w wierzchowca lub jeźdźca), jeśli w tej Rundzie nie działał; jeśli go nie zabije ani nie zatrzyma – szarża trwa dalej.",
+    "refs": [
+      { "src": "pb", "page": 107, "from": "Nowa Cecha Stworzenia", "to": "ATAKI WYMIERZONE" }
+    ],
+    "see": ["pb-trening-wierzchowca", "stwor-destrier"]
+  },
+  {
+    "id": "pb-trafienia-czworonoga",
+    "title": "Miejsca Trafienia czworonoga",
+    "category": "walka",
+    "kind": "tabela",
+    "tags": ["walka", "miejsce trafienia", "walka konna", "zwierzęta"],
+    "facts": { "01–16": "głowa", "17–56": "korpus", "57–67": "przednia lewa noga", "68–78": "przednia prawa noga", "79–89": "tylna lewa noga", "90–100": "tylna prawa noga" },
+    "summary": "| k100 | Lokacja |\n|---|---|\n| 01–16 | głowa |\n| 17–56 | korpus |\n| 57–67 | przednia lewa noga |\n| 68–78 | przednia prawa noga |\n| 79–89 | tylna lewa noga |\n| 90–100 | tylna prawa noga |\n\nDo użycia, gdy sytuacja tego wymaga (Bestiariusz podstawki traktuje ramię jako przednią, a nogę jako tylną łapę).",
+    "refs": [
+      { "src": "pb", "page": 107, "from": "ATAKI WYMIERZONE W CZWORONOGI" }
+    ],
+    "see": ["bestiariusz-miejsca-trafien"]
+  },
+  {
+    "id": "pb-upadek-z-wierzchowca",
+    "title": "Upadek z wierzchowca i Stany w siodle",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka konna", "jeździectwo", "upadki", "stany", "pochwycenie"],
+    "summary": "**Upadek:** jak z **2 m** – **1k10+6** Obrażeń minus BWt (**bez PP**); wierzchowiec większy niż Duży – +1 m za każdy poziom Rozmiaru. Wierzchowiec może zauważyć utratę jeźdźca (Przeciętny (+20) Test Percepcji) i zwykle staje po kilku minutach (szybciej przy dobrym pastwisku).\n\n**Stany:**\n- **Śmierć, Utrata Przytomności, Powalenie** jeźdźca – spada (chyba że specjalny sprzęt). To samo u wierzchowca – jeździec wylatuje z siodła.\n- **Zaskoczony** jeździec: Łatwy (+40) Test **Jeździectwa** albo spada; **Oszołomiony** – Wymagający (+0). Zaskoczony **Płochliwy** wierzchowiec – jeździec: Łatwy (+40) Test.\n- **Pochwycenie** w siodle – bez dodatkowych efektów; przy unieruchomieniu zakotwiczonym przedmiotem (lasso, bicz): Wymagający (+0) Test Jeździectwa, potem Test Przeciwstawny Siły z **Rozmiarem wierzchowca**. Pochwycony **Płochliwy** wierzchowiec – jeździec: Wymagający (+0) Test albo spada.",
+    "refs": [
+      { "src": "pb", "page": 108, "from": "PROWINCJA ZA KONIA!", "to": "EGZOTYCZNE WIERZCHOWCE" }
+    ],
+    "see": ["ruch-upadki", "pb-walka-konna"]
+  },
+  {
+    "id": "pb-rycerze-polgryfow",
+    "title": "Rycerze półgryfów – zdobycie, karmienie, półgryf wierzchowiec",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka konna", "jeździectwo", "zwierzęta", "ekonomia"],
+    "places": ["reikwald", "altdorf"],
+    "groups": ["organizacje"],
+    "summary": "Najbardziej pożądany egzotyczny wierzchowiec Imperium (ogry jeżdżą na nosorożnikach, elfy podobno na smokach). Tylko najlepsi rycerze najważniejszych zakonów; kompanie zbiera się z wielu zakonów w czasach próby.\n\n**Zdobycie:** praktycznie nie da się kupić. Trzeba pokonać półgryfa w lesie (zwłaszcza **Reikwald**) i **utrzymać się na nim dzień i noc** – wtedy się poddaje: **Wyszkolony (Ujarzmiony)**, ale nosi tylko tego jeźdźca. Wytrenowany dorosły: też Bojowy, Kawaleria Uderzeniowa, Magiczny, Wierzchowiec.\n\n**Karmienie:** tylko mięso – **min. 2 ZK tygodniowo**; raz w miesiącu okazja do polowania (inaczej się nudzi). Siodło i uprząż na zamówienie – **2× cena końskich**.\n\n**Rozmnażanie:** jaja zabrane z gniazda się nie wykluwają, w niewoli (Kreatur Hürde w Altdorfie) się nie rozmnażają – wszystkie są złapane albo spętane magią.\n\n**Półgryf wierzchowiec** (weteran; profil z Bestiariusza to młody okaz):\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 55 | – | 55 | 45 | 40 | 55 | – | 15 | 45 | 15 | 34 |\n\n**Cechy:** Broń (Pazury) +9, Długi Krok, Pancerz (3 kropierz; 1 tylne nogi), Rozmiar (Duży), Ugryzienie +9, Widzenie w Ciemności, Wojowniczy, Wyszkolony (Bojowy, Kawaleria Uderzeniowa, Ujarzmiony, Wierzchowiec). **Wyposażenie:** kropierz (2 PP na korpusie, głowie, przednich nogach).",
+    "refs": [
+      { "src": "pb", "page": 108, "from": "EGZOTYCZNE WIERZCHOWCE" },
+      { "src": "pb", "page": 109 }
+    ],
+    "see": ["stwor-polgryfy", "pb-rycerz-przygody", "zakon-furia-taala", "zakon-msciwe-slonce"]
+  }
+]

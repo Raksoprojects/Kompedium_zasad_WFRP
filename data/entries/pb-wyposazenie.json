@@ -215,7 +215,7 @@
       { "src": "pb", "page": 92, "from": "Pawęż 3", "to": "Tarcza 2" },
       { "src": "pb", "page": 92, "from": "Pawęż: Pawęż", "to": "Broń Cena Obc." }
     ],
-    "see": ["cecha-broni-tarcza", "cecha-broni-ciezka", "cecha-broni-parujaca", "cecha-broni-powolna", "cecha-broni-tepa", "pb-opcje-broni"]
+    "see": ["cecha-broni-ciezka", "cecha-broni-parujaca", "cecha-broni-powolna", "cecha-broni-tepa", "pb-opcje-broni"]
   },
   {
     "id": "bron-pb-mlot-kawaleryjski",
@@ -386,7 +386,7 @@
       { "src": "pb", "page": 95, "from": "Obciążona sieć 1", "to": "Płaszcz 10 s" },
       { "src": "pb", "page": 96, "from": "Obciążona sieć: Ten", "to": "Płaszcz: Niektórzy" }
     ],
-    "see": ["cecha-broni-parujaca", "cecha-broni-placzaca", "cecha-broni-powolna", "cecha-broni-tarcza", "cecha-broni-tepa", "cecha-broni-unieruchamiajaca", "pb-opcje-broni"]
+    "see": ["cecha-broni-parujaca", "cecha-broni-placzaca", "cecha-broni-powolna", "cecha-broni-tepa", "cecha-broni-unieruchamiajaca", "pb-opcje-broni"]
   },
   {
     "id": "bron-pb-plaszcz",
@@ -808,9 +808,10 @@
     "kind": "przedmiot",
     "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
     "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Egzotyczna", "Zasięg": "+10", "Obrażenia": "+2", "Zalety i Wady": "Nadziewający, Przekłuwający", "Źródło": "Pod Bronią" },
-    "summary": "Obrażenia **+2**; Nadziewający, Przekłuwający.\n\nProch nasycony wiatrem ognia (eksperymenty Kolegiów Magii).",
+    "summary": "Obrażenia **+2**; Nadziewający, Przekłuwający.\n\nZ piasków pustyń Nehekhary, nasycany Aqshy przez Kolegium Płomienia. Bardziej wybuchowy, ale szybko niszczy lufę: każdy **nieudany** Test z **8 lub 9** na kości dziesiątek lub jedności = **Pech**.",
     "refs": [
-      { "src": "pb", "page": 102, "from": "Nasączony Aqshy proch (12) 1", "to": "Patron (12) 5" }
+      { "src": "pb", "page": 102, "from": "Nasączony Aqshy proch (12) 1", "to": "Patron (12) 5" },
+      { "src": "pb", "page": 104, "from": "Nasączony Aqshy proch:", "to": "Patron: Są" }
     ],
     "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
   },
@@ -821,9 +822,10 @@
     "kind": "przedmiot",
     "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
     "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "5 s", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "jak broń", "Obrażenia": "+1", "Zalety i Wady": "Nadziewający, Przekłuwający", "Źródło": "Pod Bronią" },
-    "summary": "Obrażenia **+1**; Nadziewający, Przekłuwający.",
+    "summary": "Obrażenia **+1**; Nadziewający, Przekłuwający.\n\nGotowe ładunki (pocisk, proch, przybitka) – Testy przeładowania **+10**.",
     "refs": [
-      { "src": "pb", "page": 102, "from": "Patron (12) 5", "to": "Pocisk hakowy (1) 2" }
+      { "src": "pb", "page": 102, "from": "Patron (12) 5", "to": "Pocisk hakowy (1) 2" },
+      { "src": "pb", "page": 104, "from": "Patron: Są", "to": "Pociski hakowe:" }
     ],
     "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
   },
@@ -834,9 +836,10 @@
     "kind": "przedmiot",
     "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
     "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Zasięg": "połowa zasięgu broni", "Obrażenia": "+2", "Zalety i Wady": "Przekłuwający, Przeładowanie +2", "Źródło": "Pod Bronią" },
-    "summary": "Obrażenia **+2**; Przekłuwający, Przeładowanie +2.",
+    "summary": "Obrażenia **+2**; Przekłuwający, Przeładowanie +2.\n\nDla floty (abordaż, takielunek). Strzela się nim **tylko z moździerza ręcznego**: hak na ok. 20 m liny – zaczepienie albo oplątanie (trafiony dostaje 1 **Pochwycenie**). Wystrzał jest bardzo głośny.",
     "refs": [
-      { "src": "pb", "page": 102, "from": "Pocisk hakowy (1) 2", "to": "Pocisk i proch (12) 3" }
+      { "src": "pb", "page": 102, "from": "Pocisk hakowy (1) 2", "to": "Pocisk i proch (12) 3" },
+      { "src": "pb", "page": 104, "from": "Pociski hakowe:", "to": "Pociski i proch:" }
     ],
     "see": ["cecha-broni-przekluwajaca", "cecha-broni-przeladowanie", "pb-opcje-broni"]
   },
@@ -847,9 +850,10 @@
     "kind": "przedmiot",
     "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
     "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "3 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "+1", "Zalety i Wady": "Nadziewający, Precyzyjny, Przekłuwający", "Źródło": "Pod Bronią" },
-    "summary": "Obrażenia **+1**; Nadziewający, Precyzyjny, Przekłuwający.",
+    "summary": "Obrażenia **+1**; Nadziewający, Precyzyjny, Przekłuwający.\n\nDoskonały proch i wygładzone kule – celniej i pewniej.",
     "refs": [
-      { "src": "pb", "page": 102, "from": "Precyzyjny pocisk i proch 3", "to": "Śrut i proch (12) 3" }
+      { "src": "pb", "page": 102, "from": "Precyzyjny pocisk i proch 3", "to": "Śrut i proch (12) 3" },
+      { "src": "pb", "page": 104, "from": "Precyzyjne pociski i proch:", "to": "Śrut i proch:" }
     ],
     "see": ["cecha-broni-nadziewajaca", "cecha-broni-precyzyjna", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
   },
@@ -861,9 +865,10 @@
     "topic": "amunicja-srut-i-proch",
     "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
     "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "3 s 3 p", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Rozrzucający +3", "Źródło": "Pod Bronią" },
-    "summary": "Obrażenia **–**; Rozrzucający +3.\n\nW Pod Bronią śrut ma **Rozrzucający +3** zamiast Odłamkowy +1.",
+    "summary": "Obrażenia **–**; Rozrzucający +3.\n\nW Pod Bronią śrut ma **Rozrzucający +3** zamiast Odłamkowy +1. Na ptaki i drobną zwierzynę; ok. tuzin śrucin na strzał.",
     "refs": [
-      { "src": "pb", "page": 102, "from": "Śrut i proch (12) 3", "to": "Szmelc i proch (12) 2" }
+      { "src": "pb", "page": 102, "from": "Śrut i proch (12) 3", "to": "Szmelc i proch (12) 2" },
+      { "src": "pb", "page": 104, "from": "Śrut i proch: Często", "to": "Szmelc i" }
     ],
     "see": ["cecha-broni-rozrzucajaca", "amunicja-srut-i-proch", "pb-opcje-broni"]
   },
@@ -874,9 +879,10 @@
     "kind": "przedmiot",
     "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
     "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "2 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "połowa zasięgu broni", "Obrażenia": "−1", "Zalety i Wady": "Rozrzucający +3, Zaraza", "Źródło": "Pod Bronią" },
-    "summary": "Obrażenia **−1**; Rozrzucający +3, Zaraza.\n\nDo garłacza (śrut, śrut improwizowany albo szmelc).",
+    "summary": "Obrażenia **−1**; Rozrzucający +3, Zaraza.\n\nGwoździe, kawałki podków, groty ze złomu – do garłacza. Ataki mają Cechę Stworzenia **Zaraza**.",
     "refs": [
-      { "src": "pb", "page": 102, "from": "Szmelc i proch (12) 2", "to": "Ładunek zapalający 1" }
+      { "src": "pb", "page": 102, "from": "Szmelc i proch (12) 2", "to": "Ładunek zapalający 1" },
+      { "src": "pb", "page": 104, "from": "Szmelc i proch: Szmelc" }
     ],
     "see": ["cecha-broni-rozrzucajaca", "pb-opcje-broni"]
   },

@@ -8,6 +8,66 @@ _Brak._
 
 ## Tematy z kilkoma wariantami
 
+### cecha-stworzenia-niestabilny
+
+- [Modyfikacje podstawki] **Niestabilny (Grupowa Przewaga)** – Pod Bronią, s. 135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Niestabilny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 339 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-artylerzysta
+
+- [Modyfikacje podstawki] **Artylerzysta (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Artylerzysta** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-chodu
+
+- [Modyfikacje podstawki] **Chodu! (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Chodu!** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-morderczy-atak
+
+- [Modyfikacje podstawki] **Morderczy Atak (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Morderczy Atak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-musztra
+
+- [Modyfikacje podstawki] **Musztra (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Musztra** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-nieustepliwy
+
+- [Modyfikacje podstawki] **Nieustępliwy (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Nieustępliwy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-odwrocenie-szans
+
+- [Modyfikacje podstawki] **Odwrócenie Szans (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Odwrócenie Szans** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-rozproszenie-uwagi
+
+- [Modyfikacje podstawki] **Rozproszenie Uwagi (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Rozproszenie Uwagi** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-szybkie-przeladowanie
+
+- [Modyfikacje podstawki] **Szybkie Przeładowanie (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Szybkie Przeładowanie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-tarczownik
+
+- [Modyfikacje podstawki] **Tarczownik (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Tarczownik** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-urodzony-w-siodle
+
+- [Modyfikacje podstawki] **Urodzony w Siodle (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Urodzony w Siodle** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-zbicie-broni
+
+- [Modyfikacje podstawki] **Zbicie Broni (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Zbicie Broni** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
 ### rany-krytyczne
 
 - [Modyfikacje podstawki] **Rany Krytyczne – podejście alternatywne (Pod Bronią)** – Pod Bronią, s. 80 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 81 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
@@ -27,6 +87,11 @@ _Brak._
 
 - [Modyfikacje podstawki] **Krwawienie – aktualizacja (Pod Bronią)** – Pod Bronią, s. 80 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Krwawienie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 167–168 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### walka-konna
+
+- [Modyfikacje podstawki] **Walka z wierzchowca – zasady rozszerzone (Pod Bronią)** – Pod Bronią, s. 105 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 106 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Walka z wierzchowca (podstawka)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 163 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### cecha-broni-tarcza
 
@@ -90,7 +155,7 @@ _Brak._
 
 ### amunicja-srut-i-proch
 
-- [Modyfikacje podstawki] **Śrut i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Modyfikacje podstawki] **Śrut i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Śrut i proch (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### poscig

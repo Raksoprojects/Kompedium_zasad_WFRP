@@ -1,0 +1,55 @@
+[
+  {
+    "id": "pb-najmici",
+    "title": "Zatrudnianie i zwalnianie najmitów (Pod Bronią)",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["najmici", "prowadzenie gry", "ekonomia", "bn", "najemnicy"],
+    "summary": "**Przewodnicy** (zwiadowca znający ścieżki, mieszczanin wiedzący, z kim gadać), **najemne oprychy** (uliczny zbir za szyling lub dwa dziennie, tileańscy weterani – kilka ZK tygodniowo), **mózgi na wynajem** (prawnicy, tłumacze, historycy – drogo; absolwenci Kolegiów Magii – tylko dla arystokracji; **studenci** taniej, Kolegia nawet zachęcają do „prac na zlecenie” pod nadzorem). **Fanatycy** – po sukcesach drużyny ludzie mogą uznać ją za wybranych bogów i służyć niemal za darmo (nie mów im, że są tani).\n\n**Wady:** pensje (sługa – kilka szylingów tygodniowo, specjaliści – kilkanaście ZK i więcej); spóźniona lub obcięta zapłata = najmita odchodzi, czasem z kosztownościami pracodawcy. **Kontrakt** jest święty – drużyna łamiąca słowo płaci z góry albo nikt dla niej nie pracuje, kupcy podnoszą ceny. Najmita reprezentuje pracodawcę (jego wybryki spadają na drużynę).\n\n**Reputacja:** zła – pracować chcą tylko równie podejrzani (np. Hrolf Norsmeński Dusiciel); dobra – fanatyczny najmita doniesie łowcy czarownic, gdy drużyna udaje kultystów; nowy tragarz może być szpiegiem kultu.\n\n**Tworzenie najmity:** wybierz profil → rzut na **Szablon** → **Cechy fizyczne** → **Etyka pracy** → **Cechy osobowości**. Gdy drużyna starannie sprawdzi kandydata, MG może pominąć losowanie.",
+    "refs": [
+      { "src": "pb", "page": 110 },
+      { "src": "pb", "page": 111 },
+      { "src": "pb", "page": 112 },
+      { "src": "pb", "page": 113, "from": "STATYSTYKI NAJMITÓW" }
+    ],
+    "see": ["zakupy-najmici", "pb-najmici-profile", "pb-najmici-szablony", "pb-najmici-cechy"]
+  },
+  {
+    "id": "pb-najmici-profile",
+    "title": "Profile najmitów: zwiadowca, najemnik, prawnik, skryba, tragarz, doktor",
+    "category": "zakupy",
+    "kind": "bn",
+    "tags": ["najmici", "bn", "najemnicy"],
+    "summary": "| Najmita | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Miejscowy zwiadowca (Srebro 1) | 4 | 31 | 41 | 31 | 41 | 46 | 46 | 31 | 36 | 31 | 31 | 14 |\n| Doświadczony najemnik (Srebro 3) | 4 | 46 | 41 | 36 | 41 | 36 | 31 | 31 | 31 | 41 | 36 | 15 |\n| Prawnik (Srebro 3) | 4 | 31 | 31 | 31 | 36 | 41 | 31 | 41 | 46 | 36 | 36 | 12 |\n| Skryba (Srebro 2) | 4 | 31 | 31 | 31 | 41 | 31 | 31 | 36 | 46 | 41 | 36 | 15 |\n| Tragarz (Srebro 1) | 4 | 41 | 31 | 41 | 46 | 41 | 31 | 31 | 31 | 31 | 36 | 15 |\n| Doktor (Srebro 5) | 4 | 31 | 31 | 31 | 31 | 31 | 36 | 41 | 41 | 46 | 36 | 13 |\n\n- **Zwiadowca:** Percepcja 56, Atletyka, Jeździectwo, Skradanie (Wieś), Tropienie 51; łuk, miecz, kaftan kolczy (2), koń, mapa, prowiant na 2 tygodnie.\n- **Najemnik:** Broń Biała (Podstawowa) 61, (Drzewcowa) 51, Kusza 46, Opanowanie 54; Musztra, Strzelec Wyborowy; halabarda albo kusza, napierśnik i hełm (3).\n- **Prawnik:** Wiedza (Prawo), Język (Klasyczny), Badania Naukowe 56; licencja Gildii, księga prawa, szkło powiększające.\n- **Skryba:** Badania Naukowe, Język (Klasyczny), Wiedza (Historia), Hazard 56; Mól Książkowy, Talent Artystyczny.\n- **Tragarz:** Broń Biała (Podstawowa), Mocna Głowa, Odporność 56; Bardzo Silny, Mocne Plecy, Tragarz; miecz, skórzany kaftan (1), licencja Cechu.\n- **Doktor:** Leczenie 51, Opanowanie 59, Zwinne Palce 51; Chirurgia, Pierwsza Pomoc, Odporny na (Choroby); bandaże, mikstura lecznicza, narzędzia (Medycyna).\n\nWszyscy mają **Wróżbę Losu**; pełne listy Umiejętności i wyposażenia – w cytacie.",
+    "refs": [
+      { "src": "pb", "page": 113, "from": "MIEJSCOWY ZWIADOWCA", "to": "STATYSTYKI NAJMITÓW" },
+      { "src": "pb", "page": 114 }
+    ],
+    "see": ["zakupy-najmici", "pb-najmici"]
+  },
+  {
+    "id": "pb-najmici-szablony",
+    "title": "Szablony najmitów",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["najmici", "bn"],
+    "summary": "| k100 | Szablon | Modyfikatory |\n|---|---|---|\n| 01–25 | brak | – |\n| 26–40 | **Weteran Wielu Przygód** | WW +5, S +5, Wt +5, I +10; Broń Biała (Drzewcowa lub Podstawowa), Opanowanie, Unik +10; Bitewny Refleks; zbroja skórzana, Broń Ręczna albo włócznia, tarcza |\n| 41–55 | **Zniedołężniały** (nie przyzna się) | Sz −1, WW −10, US −10, S −5, Wt −5, I −10, Zw −10, Zr −10; wszystkie Umiejętności −10 |\n| 56–69 | **Bystrzak** | I +10, Int +10, SW +5, Ogd +5; Intuicja, Percepcja, Wiedza (Lokalna) +10 |\n| 70–85 | **Zreformowany Łotr** | WW +5, Zw +10, Zr +10, Ogd +5; Percepcja, Skradanie (Miasto), Zwinne Palce +10; Etykieta (Przestępcy), Przestępca; lina 10 m, wytrychy, maska |\n| 86–95 | **Wilk Morski** | S +10, Wt +10, Zw +10; Mocna Głowa, Pływanie, Wioślarstwo, Żeglarstwo +10 |\n| 96–100 | **Nieoszlifowany Diament** | WW, US, S, I, Zw, Zr, SW, Ogd +5; 3 dodatkowe losowe Talenty |\n\nUkryte zalety i wady nie muszą być widoczne od razu – MG może je zasugerować przy starannym sprawdzaniu.",
+    "refs": [
+      { "src": "pb", "page": 115 }
+    ],
+    "see": ["pb-najmici"]
+  },
+  {
+    "id": "pb-najmici-cechy",
+    "title": "Najmici – cechy fizyczne, etyka pracy, cechy osobowości",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["najmici", "bn", "odgrywanie"],
+    "summary": "**Cechy fizyczne (k100):** 01–06 nic szczególnego; 07–08 hak zamiast dłoni; 09–10 sztuczna noga; 11–12 brak oka; **13 powoli mutuje (pełna mutacja po 1k10 miesiącach)**; 14–19 niski, krępy, włochaty (brany za krasnoluda); 20–25 wysoki, smukły (brany za elfa); 26–29 ślini się; 30–32 piskliwy głos; 33–38 oszałamiająco piękny; 39–44 wiecznie chichocze; 45–55 ślady po ospie; 56–60 straszliwy odór; 61–65 wysoki i barczysty; 66–70 pół zębów; 71–75 zawsze wygląda na wściekłego; 76–79 wiek mylący; 80–83 tajemniczy magiczny tatuaż; 84–89 wspaniały wąs/broda/fryzura; 90–94 tania biżuteria; 95–99 kaszak; 100 sobowtór kogoś znajomego.\n\n**Etyka pracy (k100):** 01–25 rzetelny; 26–30 tylko na miejscu; 31–36 porzucony po obietnicy długiej współpracy – szkodzi reputacji; 37–40 ambitny i pilny; 41–55 nie pracuje w Marktag i Festag (albo podwójna stawka); **56–60 oszust – chce zapłaty z góry i nie przychodzi**; 61–72 chce +10%; 73–85 leń (bez Trudnego (−20) Testu Dowodzenia idzie na skróty); 86–89 biurokrata – wszystko na piśmie; 90–95 rozprasza się „doświadczeniami życiowymi”; 96–100 przestaje pracować, gdy nikt nie patrzy.\n\n**Cechy osobowości (k100):** 01–05 bez cech; 06–10 przypisuje sobie zasługi; 11–14 entuzjazm tylko na początku; 15–19 drobne kradzieże, zwala na niziołka; 20–24 żarliwie pobożny; 25–28 narusza przestrzeń osobistą; 29–32 middenball!; 33–36 „strateg” od historii wojskowości; 37–40 tęskni za rodziną; **41–45 Zepsucie Psychiczne (s. 185)**; 46–50 skąpiec; 51–55 przy Panice wraca do dziwnokorzenia; 56–60 pretensjonalny intelektualista; 61–65 głośne opinie społeczne; 66–71 rozstrojona lutnia; 72–75 patologiczny kłamca; 76–79 nieproszony doradca; 80–86 pełen (czasem dobrych) pomysłów; 87–92 dumny bezbożnik; 93–96 kpiarz, który sam się obraża; 97–100 nic go nie rusza.",
+    "refs": [
+      { "src": "pb", "page": 116 },
+      { "src": "pb", "page": 117 }
+    ],
+    "see": ["pb-najmici", "zepsucie-tabela-psychiczna", "przedmiot-dziwnokorzen"]
+  }
+]
