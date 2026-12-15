@@ -1,0 +1,50 @@
+[
+  {
+    "id": "wm-kolegium-cieni",
+    "title": "Kolegium Cienia i Szary Wiatr Ulgu",
+    "category": "magia",
+    "kind": "organizacja",
+    "tags": ["czarowanie", "magiczne", "kolegia magii", "wiatry magii", "pogoda"],
+    "places": ["altdorf"],
+    "groups": ["magowie", "organizacje", "kult-vereny", "skaveni"],
+    "facts": { "Symbole": "miecz (Miecz Sądu, ostrzem w dół), kaptur, chmura", "Kluczowe": "oszustwo, iluzje, oszołomienie, ciemność", "Studiuje": "Kryptoklastyczną Taumaturgię", "Tytuł": "Szary Strażnik, Iluzjonista", "Szaty": "szare; miecz u pasa pod płaszczem" },
+    "summary": "**Ulgu** – Piąta Tradycja: ciężki Wiatr, gęsta szara mgła pełznąca po ziemi; dezorientuje i mami. Zbiera się w porannym półmroku, mglistych lasach, bagnach, ciasnych zaułkach i wszędzie, gdzie się oszukuje lub ukrywa. Dla wiedźmiego wzroku ślad Ulgu często znaczy złe intencje. Ulgu podobno ukrywa fimiry i istnienie skavenów (plotka o corocznym rytuale w Skavenblight).\n\n**Ściganie cieni (zasada):** Splatanie Magii (Ulgu) **+1 PS** w burzową lub mglistą pogodę, **−1 PS** w słoneczny dzień lub gdy bryza rozwiewa chmury.\n\n**Kolegium:** rozpadający się kamienny dom w najbiedniejszej części Hexxerbezirk, labirynt zaułków; wejścia tajnymi przejściami z sąsiednich ulic. Prawdziwa uczelnia leży pod ziemią; **Sala Zapisków** (raporty wędrujących magów – sekrety rodów) i tajna biblioteka. Magowie odwiedzają Kolegium co parę lat.\n\n**Nauka:** uczeń wędruje z mistrzem, praktyka zamiast teorii; potem kilka tygodni testów w Altdorfie. **Filozofia:** unikają stanowisk władzy i polityki (zakaz zakonu); magistrowie rewizorzy ścigają nadużywających mocy. Lojalni wobec Imperium, niekoniecznie Imperatora. Dyplomaci i szpiedzy, często pod przykrywką innej profesji; regularne spotkania w umówionych miejscach.\n\n**Relacje:** tajne misje zamiast armii; dobre stosunki ze służbami (Czarna Komnata). Skaveny – podobno pomagają ukryć ich istnienie, by łatwiej je szpiegować. Kult Vereny – chłodny: nie znosi iluzji i przywłaszczenia Miecza Sprawiedliwości.",
+    "refs": [
+      { "src": "wm", "page": 103 },
+      { "src": "wm", "page": 105 },
+      { "src": "wm", "page": 106, "from": "SZARY WIATR", "to": "TAJEMNE PIĘTNA ULGU" },
+      { "src": "wm", "page": 106, "from": "Ulgu nie tylko oszukuje" },
+      { "src": "wm", "page": 107 }
+    ],
+    "see": ["tradycja-cieni", "profesja-iluzjonistka", "wm-pietna-ulgu", "wm-immanuel-ferrand"]
+  },
+  {
+    "id": "wm-pietna-ulgu",
+    "title": "Tajemne piętna Ulgu",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii"],
+    "groups": ["magowie"],
+    "summary": "| k10 | Piętno |\n|---|---|\n| 1 | **Niepewny** – −1 PS do Charyzmy i Plotkowania |\n| 2 | **Płaszcz z mgły** – Skradanie +1 PS w mgle, oparach, ciemności; −1 PS w jasnym świetle |\n| 3 | **Niechęć do światła** – w słońcu Splatanie Magii (Ulgu) i Język (Magiczny) o stopień trudniejsze |\n| 4 | **Zwierzęca niechęć** – −1 PS do Opieki nad Zwierzętami, Tresury, Oswajania, Jeździectwa |\n| 5 | **Dziwne oczy** – Talent Widzenie w Ciemności (lub kolejny poziom); −1 PS do Testów opartych na Ogładzie |\n| 6 | **Swawolny cień** – −1 PS do Testów opartych na Ogładzie; Talent Groźny |\n| 7 | **Szyfr** – Talent Niegodny Uwagi |\n| 8 | **Migotanie** – płomienie przygasają; Problematyczny (−10) Test SW gasi mały płomień do 20 m |\n| 9 | **Fantazmat** – Fuks przy obronie Językiem (Magicznym) lub Unikiem: Ochrona (9+) i Niestabilny na BSW Rund |\n| 10 | **Piętno Ulgu** – Talent **Dostrojony do Ulgu** |",
+    "refs": [
+      { "src": "wm", "page": 106, "from": "TAJEMNE PIĘTNA ULGU", "to": "Ulgu nie tylko oszukuje" }
+    ],
+    "see": ["wm-manifestacje-mniejsze", "wm-kolegium-cieni"]
+  },
+  {
+    "id": "wm-immanuel-ferrand",
+    "title": "Immanuel-Ferrand Holswig-Schliestein – Szary Strażnik i Wielki Kanclerz (patron)",
+    "category": "magia",
+    "kind": "bn",
+    "tags": ["czarowanie", "bn", "polityka", "szpiegostwo"],
+    "places": ["altdorf", "ubersreik"],
+    "groups": ["magowie", "dworzanie"],
+    "facts": { "Motywacja": "wizja centralnie zarządzanego Imperium", "Ambicja krótkoterminowa": "odzyskać względy utracone przez pochopne rady", "Ambicja długoterminowa": "osłabić wpływy zagranicznych ambasadorów i Naczelnych Domen w Altdorfie" },
+    "summary": "Wuj Imperatora, członek Rady Stanu, Wielki Kanclerz Królestwa – czyli mistrz szpiegów: dowodzi **Graukappen** (wydział Czarnej Komnaty działający poza stolicą). Członek Kolegium Cienia, ale nie mistrz Ulgu; publicznie umniejsza związki z zakonem. Popadł w niełaskę: na spreparowanych dowodach rywali z Czarnej Komnaty przekonał Karla-Franza do obalenia Jungfreudów z Ubersreiku. Naiwny mimo intelektu, głosi poglądy o władzy absolutnej. Rywal: **graf Liepmund Holzkrug** – szef Czarnej Komnaty (przełożony Immanuela w wywiadzie, podwładny w Radzie Reiklandu).\n\n**Jako patron** (spotkanie w *Imperium w Ruinie*): coraz bardziej izolowany; może zlecić śledztwo w sprawie Purpurowej Dłoni (jeśli wie o kultyście Yannie Zuntermeinie) albo szpiegowanie i sabotaż Jungfreudów. Holzkrug sam spreparował dowody i może podrzucić kolejne agentom Immanuela. Na następcę szykowany jest (bez wiedzy obu) **hrabia Siegfried von Walfen „Czarownicołap”**. Bohaterowie mogą pomóc patronowi, przekonując go, że Imperium lepiej działa jako elastyczna konfederacja.\n\n**Profil:** Człowiek, Mistrz Szpiegów (Złoto 4). Sz 4, WW 59, US 31, S 55, Wt 55, I 57, Zw 58, Zr 38, Int 64, SW 59, Ogd 64, Żyw 20. Splatanie Magii (Ulgu) 74, Język (Magiczny) 74, Charyzma 84. Talenty m.in. Magia Tajemna (Cienia), Intrygant, Majętny 7, Wróżba Losu. Broń (Miecz) +11. **Zaklęcia:** Magia Prosta – Drganie, Magiczne żądło, Magiczny płomień, Odgłosy, Otwarcie zamka, Podsłuch; Powszechna Magia Tajemna – Pochwycenie, Przerażający wygląd; Tradycja Cieni – Dusiciel, Iluzja, Strefa zamętu.",
+    "refs": [
+      { "src": "wm", "page": 108 },
+      { "src": "wm", "page": 109 }
+    ],
+    "see": ["wm-kolegium-cieni"]
+  }
+]

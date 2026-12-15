@@ -26,3 +26,11 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 39 | Ramka na stronie 39 | Tekst w PDF jest w nieczytelnym kodowaniu czcionki – nie da się go wyciągnąć. | Pominięto. |
 | 91 | Tabela broni podstawowych, Pałka | Cena „4 ss”. | Przyjęto 4 s; adnotacja we wpisie. |
 | 135 | Zmiany w Talentach | Lista zmienionych Talentów nie wymienia Dowódcy Załogi, który jest nowy (opisany w Dodatku 3). | Wpis jako nowy Talent. |
+
+## Wiatry Magii
+
+| Strona | Miejsce | Uwaga | Jak potraktowano |
+|---|---|---|---|
+| 73 | Balthasar Gelt | W wyposażeniu „Lśniąca Szata”, a opis przedmiotu ma tytuł „Lśniący Płaszcz”. | Opisano pod nazwą z opisu. |
+| 96–97 | Patron Kolegium Niebios | Imię zapisane jako „Rafael” w tekście i „Raphael” w profilu. | Przyjęto „Rafael”. |
+| różne | Skład kolumnowy | Kolumny tekstu są w PDF przeplecione, więc część automatycznie wyciągniętych opisów zaklęć bywa pomieszana. | Wpisy sprawdzane na renderach stron; streszczenia zaklęć WM są generowane i wymagają przeglądu. |

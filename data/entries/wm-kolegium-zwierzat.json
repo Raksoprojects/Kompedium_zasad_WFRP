@@ -1,0 +1,66 @@
+[
+  {
+    "id": "wm-kolegium-zwierzat",
+    "title": "Kolegium Bursztynu i Bursztynowy Wiatr Ghur",
+    "category": "magia",
+    "kind": "organizacja",
+    "tags": ["czarowanie", "magiczne", "kolegia magii", "wiatry magii", "zwierzęta", "dzicz"],
+    "places": ["altdorf", "bursztynowe-wzgorza", "middenheim", "las-laurelorn"],
+    "groups": ["magowie", "organizacje", "kult-taala", "lesne-elfy"],
+    "facts": { "Symbole": "strzała (znak Taala), pazur, pióro, kieł", "Kluczowe": "przetrwanie, dzikość, duchowość, polowanie", "Studiuje": "Taumaturgię Animalistyczną", "Tytuł": "Szaman", "Szaty": "brązowe, praktyczne, znoszone; talizmany z kłów i piór" },
+    "summary": "**Ghur** – Ósma Tradycja: zimny, dziki Wiatr, ostry jak kły; skoncentrowany – lodowaty srebrny ogień. Zbiera się w dziczy, w umysłach dzikich zwierząt, wokół drapieżników i ich leż; przyciągają go też totemy (czaszki, kości, pióra). Mętny bursztynowy kolor. Szamani z czasem upodabniają się do totemicznego zwierzęcia (niedźwiedź, orzeł, wilk).\n\n**Dzikość to wiatr (zasada):** Splatanie Magii (Ghur) **−1 PS** w miasteczkach, **−2 PS** w miastach; **+1 PS** w dziczy, **+2 PS** w prawdziwie dzikich ostępach pełnych zwierząt. Wyjątek: **Middenheim +2 PS** (źródło Ghur w skale Fauschlag).\n\n**Kolegium:** jedyne bez budynku w Altdorfie – mistrzowie mieszkają w jaskiniach na **Bursztynowych Wzgórzach** na południe od miasta (miejsce zgromadzeń i rytuałów); podobne leża w całym Imperium. W Altdorfie korzystają z kamiennego miejsca z czasów Magnusa w Kolegium Jadeitu (wieża ze wskazówkami do miejsc zgromadzeń, zapisanymi znakami szamanów). Bez formalnej hierarchii: patriarcha, ale decyzje przez konsensus; wieści krążą przez spotkania.\n\n**Uczniowie:** brak procedur – szaman układa się z rodzicami albo młody sam szuka mistrza (lub ginie od zwierzoludzi). Siedzibą może być dowolne naturalne schronienie, które z czasem nasyca się Ghur. Na wojnę stawiają się nagle, wezwani instynktem.\n\n**Relacje:** Kolegium Jadeitu – główny sojusznik (reprezentuje ich na forum Kolegiów). Kult Taala – bliska współpraca; wędrowny kapłan Taala trudny do odróżnienia od szamana. Eonirzy z Laurelorn – serdeczne kontakty, elfy ich szanują.",
+    "refs": [
+      { "src": "wm", "page": 139 },
+      { "src": "wm", "page": 141 },
+      { "src": "wm", "page": 142, "from": "barwy. W miejscach" },
+      { "src": "wm", "page": 143 }
+    ],
+    "see": ["tradycja-zwierzat", "profesja-szamanka", "wm-pietna-ghur", "wm-gregor-martak", "wm-kolegium-zycia"]
+  },
+  {
+    "id": "wm-pietna-ghur",
+    "title": "Tajemne piętna Ghur",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii"],
+    "groups": ["magowie"],
+    "summary": "| k10 | Piętno |\n|---|---|\n| 1 | **Dziki wzrok** – SW do obrony w zwarciu przed wilkami, niedźwiedziami, dzikami i szczurami; Fuks: rzut w Tabeli Ran Krytycznych Głowy, liczba Ran = poziomy Paniki zwierzęcia |\n| 2 | **Klaustrofobia** – wchodząc do budynku Łatwy (+40) Test Opanowania, porażka: Panika |\n| 3 | **Niespokojny** – w murach dużego miasta nie pozbywasz się Zmęczenia (poza Middenheim) |\n| 4 | **Brudny** – zawsze brudny |\n| 5 | **Owłosiony** – brak kar do Odporności na zimno bez odpowiedniego ubrania |\n| 6 | **Dziki** – −1 PS do Testów opartych na Ogładzie |\n| 7 | **Silny zapach** – −1 PS do Ogłady wobec osób o Statusie Złota w promieniu 5 m |\n| 8 | **Instynkt łowcy** – +1 PS do Sztuki Przetrwania przy polowaniu i łowieniu ryb |\n| 9 | **Przewodnik stada** – drobne zwierzęta zjawiają się, gdy towarzysz w promieniu 20 m ma Pecha w Teście Ogłady |\n| 10 | **Piętno Ghur** – Talent **Dostrojony do Ghur** |",
+    "refs": [
+      { "src": "wm", "page": 142, "from": "TAJEMNE PIĘTNA GHUR", "to": "barwy. W miejscach" }
+    ],
+    "see": ["wm-manifestacje-mniejsze", "wm-kolegium-zwierzat"]
+  },
+  {
+    "id": "wm-gregor-martak",
+    "title": "Gregor Martak – arcyszaman i wizjoner (patron)",
+    "category": "magia",
+    "kind": "bn",
+    "tags": ["czarowanie", "bn", "dzicz"],
+    "places": ["middenland"],
+    "groups": ["magowie"],
+    "facts": { "Motywacja": "wędrować, gdzie tylko zdoła", "Ambicja krótkoterminowa": "równowaga między wędrówką a przygotowaniami do nadchodzącego kataklizmu", "Ambicja długoterminowa": "powstrzymać spełnienie proroczych wizji" },
+    "summary": "Typowy brązowy czarodziej z middenlandzkiej wsi: rozczochrany, w skórach i futrach, kostur z czaszką orła (zwierzę totemiczne). Mruk, ale w swoim żywiole radosny i gadatliwy. Wędruje na północ i wschód od Altdorfu. Widzi fragmenty przyszłości: swoje dojście do godności patriarchy (i chyba śmierć) oraz ataki na Imperium z wielu stron. Buduje sieć sojuszników badających miejsca przyszłych najazdów.\n\n**Jako patron:** wysyła na niebezpieczne misje i akceptuje straty, ale traktuje ludzi jak przyjaciół; zaufani mogą liczyć na pełne wsparcie i przyjaciół w całym Imperium.\n\n**Profil:** Człowiek, Arcyszaman (Złoto 2). Sz 4, WW 52, US 30, S 40, Wt 42, I 38, Zw 39, Zr 28, Int 62, SW 55, Ogd 26, Żyw 17. Splatanie Magii (Ghur) 80, Język (Magiczny) 87, Jeździectwo (Gryfy) 59. Talenty m.in. Dostrojony do Ghur, Posłuch u Zwierząt, Mag Bitewny. Broń (Kostur) +8, Broń (Pięści i kopniaki) +4, Pancerz (1, Futra). Piętna: Dziki, Piętno Ghur. **Zaklęcia:** Magia Prosta – Królik z kapelusza, Orientacja, Ostrzeżenie, Przyjaciel zwierząt, Źródełko; Powszechna Magia Tajemna – Pancerz Eteru, Magiczna broń, Pochwycenie, Widzenie w ciemności, Zionięcie; Tradycja Zwierząt – Dzika postać Wissana, Głos pana, Mowa zwierząt, Szpony furii, Zimowy płaszcz, Zwierzęca postać.",
+    "refs": [
+      { "src": "wm", "page": 144, "to": "Zwierzoludzie z czeluści" },
+      { "src": "wm", "page": 144, "from": "GREGOR MARTAK" },
+      { "src": "wm", "page": 145, "to": "Stworzony do pomiarów" }
+    ],
+    "see": ["wm-kolegium-zwierzat", "wm-zaczepki-martak"]
+  },
+  {
+    "id": "wm-zaczepki-martak",
+    "title": "Zaczepki: Zwierzoludzie z czeluści, Stworzony do pomiarów, Młot i kowadło (Gregor Martak)",
+    "category": "magia",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["śledztwo", "podróż", "dzicz"],
+    "places": ["altdorf", "middenheim", "ostland", "nordland", "las-laurelorn"],
+    "groups": ["zwierzoludzie", "lesne-elfy"],
+    "summary": "- **Zwierzoludzie z czeluści:** wizje spowitych cieniem „zwierzoludzi” wyłażących spod miast (świątynia Sigmara w Altdorfie, Wielka Świątynia Ulryka w Middenheim) i porywających ludzi. Drużyna miejska ma zbadać, co kryje się w kanałach.\n- **Stworzony do pomiarów:** wizja armii Chaosu przełamującej granicę Ostlandu. Uczeni Bohaterowie mają potajemnie odnaleźć to miejsce i sporządzić szczegółową mapę – z dobrą przykrywką, bo inaczej wezmą ich za szpiegów.\n- **Młot i kowadło:** obelisk zbezczeszczony przez szamanów rykowców ma stać się punktem zbiórki zwierzoludzi przed najazdem na Nordland. Trzeba go obalić i zmielić na proch – ale stoi głęboko na ziemiach Eonirów, dla których to wciąż miejsce kultu i mocy.",
+    "refs": [
+      { "src": "wm", "page": 144, "from": "Zwierzoludzie z czeluści", "to": "GREGOR MARTAK" },
+      { "src": "wm", "page": 145, "from": "Stworzony do pomiarów" }
+    ],
+    "see": ["wm-gregor-martak"]
+  }
+]

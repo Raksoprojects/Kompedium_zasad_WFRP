@@ -1,0 +1,49 @@
+[
+  {
+    "id": "wm-kolegium-smierci",
+    "title": "Kolegium Ametystu i Fioletowy Wiatr Shyish",
+    "category": "magia",
+    "kind": "organizacja",
+    "tags": ["czarowanie", "magiczne", "kolegia magii", "wiatry magii", "ożywieńcy", "nekromancja"],
+    "places": ["altdorf"],
+    "groups": ["magowie", "organizacje", "kult-morra"],
+    "facts": { "Symbole": "kosa (skierowana do wewnątrz), klepsydra, czaszka, róża", "Kluczowe": "śmierć, czas, zakończenia", "Studiuje": "Taumaturgię Finalizacyjną", "Tytuł": "Brat", "Szaty": "fioletowe; kosa zamiast kostura" },
+    "summary": "**Shyish** – Szósta Tradycja (zwana też Tradycją Duchów, mylnie Nekromancją): najtrudniejszy do zauważenia Wiatr, wieje przez przeszłość, teraźniejszość i przyszłość. Wiatr przejścia z jednego stanu w drugi, czasu i pamięci; magistrowie widzą go jako fioletowe strzępy całunów. Zbiera się na polach bitew, cmentarzach, miejscach kaźni i w ruinach; wrażliwi widzą w nim fragmenty przeszłości. Magistrowie porozumiewają się telepatycznie, mówią szeptem.\n\n**Umierający wiatr (zasada):** Splatanie Magii (Shyish) **+1 PS** tam, gdzie jest wiele ciał lub doszło do rzezi; **−1 PS** w okolicach oszczędzonych przez przemoc i śmierć.\n\n**Kolegium:** ogromny budynek z czarnego kamienia jak mauzoleum w Hexxerbezirk, nad Nawiedzonym Cmentarzem Starego Altdorfu; brązowe wrota zawsze otwarte, ale wchodzi się tylko po dzwonku do portiera. Intruzom jawi się jako pusta ruina; wewnątrz lawendowe światło, portrety, kapliczki Morra, zakaz głośniejszych dźwięków niż szept. Plotki o „odeszłych” magistrach wracających na wykłady (zakon zaprzecza).\n\n**Uczniowie:** drobiazgowa selekcja pod kątem nekromancji; często dawni kapłani Morra lub ocaleni z bitew. Magistrowie – samotne badania, wychudli i bladzi, zimni lub posępni; dekret każe im wędrować i zwalczać ożywieńców.\n\n**Relacje:** przyjaźń z Kolegium Jadeitu (przeciwieństwa – narodziny i śmierć). Kult Morra – współpraca przeciw nekromancji, ale nieufność; zakonowi wrogi tajny **Zakon Kruczego Szponu** (fanatycy, oficjalnie ścigani przez kult).",
+    "refs": [
+      { "src": "wm", "page": 115 },
+      { "src": "wm", "page": 117 },
+      { "src": "wm", "page": 118, "from": "melancholijny sposób" },
+      { "src": "wm", "page": 119 }
+    ],
+    "see": ["tradycja-smierci", "profesja-spirytysta", "wm-pietna-shyish", "wm-elspeth-von-draken", "wm-kolegium-zycia"]
+  },
+  {
+    "id": "wm-pietna-shyish",
+    "title": "Tajemne piętna Shyish",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii"],
+    "groups": ["magowie"],
+    "summary": "| k10 | Piętno |\n|---|---|\n| 1 | **Wychudła sylwetka** – −5 początkowej Siły |\n| 2 | **Zaćma** – −1 PS do Testów opartych na Ogładzie |\n| 3 | **Trupio lodowate dłonie** – −1 PS do Testów opartych na Ogładzie wymagających dotyku (poza Zakonem Ametystu) |\n| 4 | **Przekleństwo starości** – istoty urodzone w promieniu SW metrów żyją ¾ normalnej długości |\n| 5 | **Głos zza grobu** – ochrypły szept, nie możesz krzyczeć; −1 PS do Rzucania Zaklęć |\n| 6 | **Trupi odór** – Krytyczne Porażki lub Pech drużyny w dziczy mogą zwabić większe drapieżniki; −1 PS do Ogłady wobec czujących zapach |\n| 7 | **Ponura determinacja** – Zmęczenie nie daje kar do Języka (Magicznego) ani Splatania Magii |\n| 8 | **Słyszę martwych ludzi** – Wymagający (+0) Test Percepcji: informacje od miejscowych zmarłych; Pech – Umiarkowane Źródło Spaczenia |\n| 9 | **Wyssanie** – gdy umiera istota Małego+ Rozmiaru ze Zmęczeniem od twego zaklęcia, odzyskujesz 1 Żyw |\n| 10 | **Piętno Shyish** – Talent **Dostrojony do Shyish** |",
+    "refs": [
+      { "src": "wm", "page": 118, "from": "TAJEMNE PIĘTNA SHYISH", "to": "melancholijny sposób" }
+    ],
+    "see": ["wm-manifestacje-mniejsze", "wm-kolegium-smierci"]
+  },
+  {
+    "id": "wm-elspeth-von-draken",
+    "title": "Elspeth von Draken – „Grobowa Róża” z Nuln (patronka)",
+    "category": "magia",
+    "kind": "bn",
+    "tags": ["czarowanie", "bn", "smoki"],
+    "places": ["nuln"],
+    "groups": ["magowie", "kult-morra"],
+    "facts": { "Motywacja": "być jak najlepszą, na własnych warunkach", "Ambicja krótkoterminowa": "utrzymać sojusz władz Nuln z kultem Morra", "Ambicja długoterminowa": "władza niewymagająca niczyjej licencji" },
+    "summary": "Od ponad stu lat jej wieża góruje nad Ogrodem Morra w Nuln. Z rodu naznaczonego Wiatrami; tak przesiąknięta Shyish, że balansuje między życiem a śmiercią i zmienia się w widmo. Ignoruje wezwania Kolegiów, kompulsywna eksperymentatorka, zazdrośnie strzeże zbiorów. Podporządkowała **karminowego smoka** zionącego amarantowymi piorunami; pakt z kultem Morra, przysięga wobec Emmanuelle von Liebwitz. Zabiła Błotnistego Brutala Gołokośćca (rzeka Sol) i lahmijską wampirzycę Vasharę (Pfeildorf). Najwyższy Patriarcha Thyrus Gormann śledzi ją przez agentów.\n\n**Jako patronka:** samotniczka, nie bierze uczniów. Dostęp przez łaski Emmanuelle albo jako mag-buntownik z sukcesami przeciw wrogom Imperium (schronienie i nauki, krótkotrwale).\n\n| Zajęcie | Efekt patronatu |\n|---|---|\n| Odprawienie rytuału | +1 PS (+2 PS przy rytuale Shyish) |\n| Porada u znawcy | bez Testu Plotkowania, ale Trudny (−20) Test Charyzmy, by mówiła |\n| Badanie magicznego przedmiotu | +1 PS |\n| Szkolenie | Badania Naukowe, Język (Magiczny), Splatanie Magii (Shyish), Wiedza (Magia), Wycena |\n| Szlifowanie Talentów | m.in. Magia Prosta, Magia Tajemna (Śmierci), Percepcja Magiczna, Precyzyjne Inkantowanie, Zmysł Magii – za darmo, Testy Problematyczne (−10) zamiast Trudnych (−20) |\n\nWłasnych specjalnych Zajęć nie uczy.\n\n**Profil:** Człowiek, Arcyspirytystka (Złoto 2). Sz 4, WW 47, US 32, S 33, Wt 30, I 53, Zw 53, Zr 37, Int 70, SW 65, Ogd 45, Żyw 15. Splatanie Magii (Shyish) 95, Język (Magiczny) 106, Jeździectwo (Smoki) 78. Cechy: Broń (Blada Kosa) +7, Eteryczny, Niewrażliwość na Psychologię. Zna wszystkie zaklęcia Tradycji Śmierci.\n\n- **Blada Kosa** – Drzewcowa, Obc. 2, Długa, +BS+4, Magiczna, Nadziewająca, Przebijająca.\n- **Czasomierz Śmierci** – klepsydra z prochami martwego bóstwa; posiadacz zawsze ma min. 1 Punkt Szczęścia. Nauka użycia: Zajęcie Badanie magicznego przedmiotu; porażka – dodatkowo Rana Krytyczna w losowe miejsce.",
+    "refs": [
+      { "src": "wm", "page": 120 },
+      { "src": "wm", "page": 121 }
+    ],
+    "see": ["wm-kolegium-smierci"]
+  }
+]

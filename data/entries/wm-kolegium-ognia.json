@@ -1,0 +1,66 @@
+[
+  {
+    "id": "wm-kolegium-ognia",
+    "title": "Kolegium Płomienia i Czerwony Wiatr Aqshy",
+    "category": "magia",
+    "kind": "organizacja",
+    "tags": ["czarowanie", "magiczne", "kolegia magii", "wiatry magii", "ogień"],
+    "places": ["altdorf", "nuln"],
+    "groups": ["magowie", "organizacje", "wojownicy"],
+    "facts": { "Symbole": "klucz (Klucz Tajemnic), płomień, pochodnia", "Kluczowe": "pasja, bitwa, odwaga, gniew", "Studiuje": "Taumaturgię Piromantyczną", "Tytuł": "Piromanta", "Szaty": "czerwone i pomarańczowe; czerwone tatuaże", "Przywódca": "Thyrus Gormann (też Najwyższy Patriarcha)" },
+    "summary": "**Aqshy** – Siódma Tradycja: gorący, suchy wiatr jak pustynny wicher; przyciągają go ogień, żar i emocje (pasja, gniew, ale też ciepło przyjaźni i miłości). Łatwiej go splatać za dnia i w cieple. Widziany jako czerwone migotanie, fatamorgana; po piromancji powietrze suche, ziemia wypalona. Piromanci – najlepsi magowie bojowi; ich nauka to uwolnienie pasji i nauka jej kontroli.\n\n**Kiedy wieje sirocco (zasada):** Splatanie Magii (Aqshy) **+1 PS** przy dużym ogniu (ognisko, płonący budynek), **+2 PS** przy wielkiej pożodze (czynny wulkan, płonące miasto).\n\n**Klucze Tajemnic:** osiem stopni wtajemniczenia; uczeń dostaje pierwszy klucz, kolejne za postępy (ranga i dostęp do bibliotek, laboratoriów); arcypiromanta ma wszystkie **siedem**.\n\n**Nauka:** najpierw ciężka praca (palenie w piecach, noszenie węgla, czyszczenie sadzy) dla dyscypliny i pokory; potem uczniowie trafiają do oddziałów, często z misjami – wielu nie wraca z pierwszej. Bystrzejsi dostają misje kurierskie, śledcze, odzyskiwanie artefaktów. Absolwenci: wolni magistrowie na wezwanie Kolegium albo kariera w armii (zakon zawsze pierwszy).\n\n**Kolegium:** surowy budynek z czerwonej cegły otoczony fosą wypalonych ruin (tajemnicze pożary); mur z kolcami, sześć wież-kominów z koksownikami, gargulce plujące lawą; centralna sala pod kopułą jak piec.\n\n**Relacje:** największe wpływy w armii (Gormann – doradca Imperatora); inni magowie publicznie im się podporządkowują. Rywal: **Imperialna Akademia Artylerii w Nuln**.",
+    "refs": [
+      { "src": "wm", "page": 127 },
+      { "src": "wm", "page": 129 },
+      { "src": "wm", "page": 130, "from": "manipuluje, rozjaśnia" },
+      { "src": "wm", "page": 131 }
+    ],
+    "see": ["tradycja-ognia", "profesja-piromanta", "wm-pietna-aqshy", "wm-sergov-pfeiffer", "wm-elspeth-von-draken"]
+  },
+  {
+    "id": "wm-pietna-aqshy",
+    "title": "Tajemne piętna Aqshy",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii", "ogień"],
+    "groups": ["magowie"],
+    "summary": "| k10 | Piętno |\n|---|---|\n| 1 | **Płomienne włosy** – płoną przy czarowaniu i emocjach, ciebie nie parzą |\n| 2 | **Zapach Aqshy** – zapach spalonego tostu, pasma dymu |\n| 3 | **Czerwona mgła** – przy Zaskoczeniu Przeciętny (+20) Test Opanowania; porażka: Szał Bojowy w walce, poza walką Wrogość (Wszyscy) |\n| 4 | **Wrażliwość na zimno** – Testy przy zimnych Warunkach Pogodowych o stopień trudniejsze |\n| 5 | **Hydrofobia** – Przeciętny (+20) Test Opanowania, by przekroczyć większą wodę lub wejść na łódź |\n| 6 | **Piromania** – dzień bez godziny patrzenia w ogień: Testy SW i Int o stopień trudniejsze (maks. −30) |\n| 7 | **Jasna skóra** – świecące symbole; −1 PS do Skradania, gdy ktoś może cię widzieć |\n| 8 | **Podsycanie ognia** – w promieniu 4 m każdy poziom Podpalenia zadaje +1 Obrażenie |\n| 9 | **Odporność na ogień** – podwójny BWt przeciw ogniowi, Podpaleniu i zionięciom |\n| 10 | **Piętno Aqshy** – Talent **Dostrojony do Aqshy** |",
+    "refs": [
+      { "src": "wm", "page": 130, "from": "TAJEMNE PIĘTNA AQSHY", "to": "manipuluje, rozjaśnia" }
+    ],
+    "see": ["wm-manifestacje-mniejsze", "wm-kolegium-ognia", "stany-podpalenie"]
+  },
+  {
+    "id": "wm-sergov-pfeiffer",
+    "title": "Sergov Pfeiffer – piromanta z ulicy Stu Tawern (patron)",
+    "category": "magia",
+    "kind": "bn",
+    "tags": ["czarowanie", "bn"],
+    "places": ["altdorf"],
+    "groups": ["magowie"],
+    "facts": { "Motywacja": "stać się znanym innowatorem wojskowej magii", "Ambicja krótkoterminowa": "badania podstaw Tradycji Ognia bez rezygnacji z zabawy", "Ambicja długoterminowa": "najbardziej niszczycielskie zaklęcie bitewne w Imperium (Furia Sigmara – przywołanie komety)" },
+    "summary": "Hałaśliwy, rudy, gorącokrwisty piromanta; nocami w przebraniu na ulicy Stu Tawern (bójki, hazard), w Kolegium – zawzięte badania ponad swoją rangę. Starsi rozważają zesłanie go na wschód.\n\n**Jako patron:** mało wpływów (spalił mosty), ale potrzebuje ludzi do brudnej roboty i zdobywania rzeczy; w zamian chroni przed niższymi stróżami prawa i wprowadza tam, gdzie zwykle nie wpuszczają. Spotkanie w karczmie przy ulicy Stu Tawern – i dalej przez całą noc.\n\n**Profil:** Człowiek, Piromanta (Srebro 3). Sz 4, WW 40, US 33, S 32, Wt 31, I 37, Zw 36, Zr 31, Int 58, SW 42, Ogd 39, Żyw 13. Splatanie Magii (Aqshy) 50, Język (Magiczny) 68, Wiedza (Magia) 73. Broń (Kostur) +7, Broń (Miecz) +7. **Zaklęcia:** Magia Prosta – As w rękawie, Magiczny płomień, Magiczne żądło, Oślepienie, Porażenie; Powszechna Magia Tajemna – Dekoncentracja, Straszny wygląd, Wybuch; Tradycja Ognia – Ognista korona, Płomienna zasłona, Żar serc.",
+    "refs": [
+      { "src": "wm", "page": 132, "to": "Czarna księga" },
+      { "src": "wm", "page": 132, "from": "Pfeiffera nierzadko" },
+      { "src": "wm", "page": 133, "to": "Co gorsza, pojawi" }
+    ],
+    "see": ["wm-kolegium-ognia", "wm-zaczepki-pfeiffer"]
+  },
+  {
+    "id": "wm-zaczepki-pfeiffer",
+    "title": "Zaczepki: Czarna księga, Napalony, Dwuznaczna wiadomość (Sergov Pfeiffer)",
+    "category": "magia",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["śledztwo", "podróż", "ogień"],
+    "places": ["altdorf", "carroburg"],
+    "groups": ["lowcy-czarownic", "kult-sigmara"],
+    "summary": "- **Czarna księga:** korespondent Pfeiffera, magister Flaminus z Carroburga, utopiony przez łowcę czarownic za herezję. Księga *Calidum Corpora* leży w skarbcu pod świątynią Sigmara w Carroburgu – perswazja albo włamanie; nie zdradzić pracodawcy.\n- **Napalony:** w ulubionej pijalni Pfeiffera wybuchają pożary; właściciel podejrzewa haracz. To zbiegły żywiołak ognia (Pfeiffer stworzył go po pijaku i milczy). Bohaterowie czatują i muszą dotknąć istoty żelazną sferą-pułapką; tymczasem zjawia się gang **Haki**, oburzony plotkami.\n- **Dwuznaczna wiadomość:** Pfeiffer ma zawieźć wiadomość czarodziejowi ognia w przygranicznym regimencie, ale woli zostać w mieście – płaci sowicie za posłańca udającego piromantę (podszywanie się pod licencjonowanego maga to bardzo poważne przestępstwo).",
+    "refs": [
+      { "src": "wm", "page": 132, "from": "Czarna księga", "to": "Pfeiffera nierzadko" },
+      { "src": "wm", "page": 133, "from": "Co gorsza, pojawi" }
+    ],
+    "see": ["wm-sergov-pfeiffer"]
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wm-kolegium-swiatla",
+    "title": "Kolegium Światła i Biały Wiatr Hysh",
+    "category": "magia",
+    "kind": "organizacja",
+    "tags": ["czarowanie", "magiczne", "kolegia magii", "wiatry magii", "chaos"],
+    "places": ["altdorf"],
+    "groups": ["magowie", "organizacje"],
+    "facts": { "Symbole": "wąż, świeca, lustro, kolumna", "Kluczowe": "prawda, oświecenie, czystość, ochrona", "Studiuje": "Taumaturgię Iluminacyjną", "Tytuł": "Hierofant", "Szaty": "nieskazitelna biel, wężowe laski", "Patriarcha": "Vespasian Kant" },
+    "summary": "**Hysh** – Pierwsza Tradycja, najlżejszy i najbardziej ulotny Wiatr: dryfuje aż do Arabii i Nehekhary (piramidy i obeliski go łapią); lubi biel, słońce, lustra, soczewki, harmonijne dźwięki. Trzy dziedziny: **oświecenie** (światło, prawda, rozwiewanie iluzji), **leczenie umysłu i ochrona** (strach, wiara, natchnienie), **egzorcyzmy** (wypala Chaos, przegania demony).\n\n**Trudny Wiatr (zasada):** Testy Rzucania i Splatania Tradycją Światła zwykle **−1 PS**; dostrzeganie Hysh Percepcją Magiczną (Percepcja, Intuicja, Tropienie) **−2 PS**. Znosi to **akolita** ze Splataniem Magii (Hysh), który zda Łatwy (+40) Test Języka (Magicznego) i **śpiewa nieprzerwanie** – stąd hierofanci podróżują z uczniem (i są niemile widziani w bibliotekach Vereny). Za to Hysh przenika ziemię i bywa tam, gdzie brak innych Wiatrów.\n\n**Kolegium** w Altdorfie: sfinksy, obeliski, dwie alabastrowe piramidy (Drzewo Wiedzy, Wieża Odosobnienia) i trzecia – **z czystego Hysh**, widoczna tylko dla wiedźmiego wzroku, nad skarbcami z groźnymi artefaktami; chóry akolitów śpiewają dzień i noc. Projekt Immanuela Rauenscheida (wzory z Nehekhary).\n\n**Życie:** najwięcej akolitów (dzieci z pospólstwa i sierocińców), surowe baraki, świece, kadzidła, dzwony, chóry. Nieliczni zostają czarodziejami; **Wanderjahr** – lata wędrówki; potem teoretycy, **egzorcyści**, doradcy, rzadko magowie bitewni. Patriarcha **Vespasian Kant** (sierota z Marienburga) zdemaskował w 2507 KI **Egrimma van Horstmanna** – czciciela Tzeentcha.\n\n**Relacje:** wrogowie Chaosu; ceniony przez armię i szlachtę północy; łowcy czarownic nie ufają (Horx, van Horstmann); wysokie elfy z Saphery szanują ich najbardziej z ludzi.",
+    "refs": [
+      { "src": "wm", "page": 54 },
+      { "src": "wm", "page": 55 },
+      { "src": "wm", "page": 57 },
+      { "src": "wm", "page": 58, "from": "i rytuałów biały czarodziej" },
+      { "src": "wm", "page": 59 }
+    ],
+    "see": ["tradycja-swiatla", "profesja-hierofant", "wm-pietna-hysh", "wm-ashamira-dib", "wm-van-horstmann"]
+  },
+  {
+    "id": "wm-pietna-hysh",
+    "title": "Tajemne piętna Hysh",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii"],
+    "groups": ["magowie"],
+    "summary": "Rzut k10 przy **Naznaczeniu magią** (Mniejsza Manifestacja 86–90):\n\n| k10 | Piętno |\n|---|---|\n| 1 | **Niechęć do ciemności** – w ciemności −1 PS do Splatania (Hysh) i Języka (Magicznego) |\n| 2 | **Aura światłości** – źródła światła w promieniu 20 m świecą o +2 m dalej (kumuluje się) |\n| 3 | **Poświata** – świecisz (widzisz 2 m w ciemności, +2 m za kolejne); nie da się wyłączyć |\n| 4 | **Stoicyzm** – musisz opierać się Psychologii nawet wbrew sobie; +2 PS do Testów Psychologii |\n| 5 | **Oświecona protekcjonalność** – −10 początkowej Ogłady |\n| 6 | **Białe oczy** – 3 Oślepienia, potem białe tęczówki: −1 PS do Testów opartych na Ogładzie |\n| 7 | **Wybielenie** – włosy całkiem białe |\n| 8 | **Natychmiastowe przywołanie** – Szczęście na przerzut Testu przypomnienia = automatyczny sukces (Ryzykowny: +1 PS) |\n| 9 | **Oczyszczenie** – Trudny (−20) Test Odporności albo Gorączka na 2k10 dni; potem +1 PS przeciw chorobom |\n| 10 | **Piętno Hysh** – runa na ciele, Talent **Dostrojony do Hysh** |",
+    "refs": [
+      { "src": "wm", "page": 58, "from": "TAJEMNE PIĘTNA HYSH", "to": "i rytuałów biały czarodziej" }
+    ],
+    "see": ["wm-manifestacje-mniejsze", "wm-kolegium-swiatla"]
+  },
+  {
+    "id": "wm-ashamira-dib",
+    "title": "Ashamira Dib – samouczka Hysh z Arabii (patronka)",
+    "category": "magia",
+    "kind": "bn",
+    "tags": ["czarowanie", "bn", "nieumarli"],
+    "places": ["altdorf"],
+    "groups": ["magowie"],
+    "facts": { "Ambicja krótkoterminowa": "dotrzeć do Kolegium Światła w Altdorfie", "Ambicja długoterminowa": "opanować swoją sztukę najlepiej, jak potrafi" },
+    "summary": "Arabka spod gór Atalan z wiedźmim wzrokiem (może po praprapradziadku Immanuelu Rauenscheidzie). Pustelniczka, uczona rok i dzień przez tajemniczego wędrowca w bieli; uzdrowicielka i doradczyni, dopóki armia nieumarłych nie zniszczyła jej wiosek. Śni o **piramidzie z Hysh** – zmierza do Altdorfu, by nauczyć się walczyć z ożywieńcami.\n\n**Jako patronka:** BG mogą ją eskortować (słaby reikspiel, brak licencji – grożą łowcy czarownic, nekromanci, a nawet część Zakonu Światła). W zamian: ekspertka od zagrożeń z Khemri, rozpoznawania i zwalczania nekromantów; może (nieortodoksyjnie) uczyć BG chcącego zostać czarodziejem.\n\n**Jako patronka:** kontakt do innych hierofantów; potrzebuje przewodników po imperialnym społeczeństwie i towarzyszy podróży (walka z nekromantami). Najlepsza w Altdorfie znawczyni Khemri – może zlecić odzyskanie przedmiotu z ruin Nehekhary albo zabrać Bohaterów na misję do ojczyzny.\n\n**Profil:** Człowiek, Hierofantka (Srebro 3). Sz 4, WW 26, US 28, S 28, Wt 32, I 49, Zw 43, Zr 33, Int 58, SW 53, Ogd 35, Żyw 13. Splatanie Magii (Hysh) 73, Język (Magiczny) 78, Wiedza (Nekromancja) 68. Broń (Kostur) +6. Piętna: Piętno Hysh, Stoicyzm. **Zaklęcia:** Magia Prosta – Magiczny płomień, Orientacja, Ostrzeżenie, Oślepienie, Poblask, Porażenie, Żelazne racje; Tradycja Światła – Ochrona Phâ, Oczyszczające światło, Oczy Volansa, Oślepiająca jasność, Przebicie zasłony, Zguba demonów.",
+    "refs": [
+      { "src": "wm", "page": 60 },
+      { "src": "wm", "page": 61, "from": "w Altdorfie Ashamira" }
+    ],
+    "see": ["wm-kolegium-swiatla"]
+  },
+  {
+    "id": "wm-kolegium-metalu",
+    "title": "Kolegium Złota i Złoty Wiatr Chamon",
+    "category": "magia",
+    "kind": "organizacja",
+    "tags": ["czarowanie", "magiczne", "kolegia magii", "wiatry magii", "rzemiosło", "broń prochowa"],
+    "places": ["altdorf", "rzeka-reik"],
+    "groups": ["magowie", "organizacje"],
+    "facts": { "Symbol": "szybujący orzeł", "Kluczowe": "wynalazczość, transmutacja", "Studiuje": "Taumaturgię Alchemiczną", "Tytuł": "Alchemik", "Szaty": "połyskująca żółć (często poplamione, nadpalone)", "Patriarcha": "Balthasar Gelt" },
+    "summary": "**Chamon** – Druga Tradycja: ciężki, gęsty Wiatr przyciągany przez metal, zwłaszcza złoto (stąd jego urok i chciwość). Istota: **przemiana i oczyszczanie** – transmutacja, przekuwanie, runiczne inskrypcje, płynny metal, korozja. Widziany jako żółtawy odcień albo złoty pył osiadający na przedmiotach (wskazuje złoża).\n\n**Magiczny magnetyzm (zasada):** w Starym Świecie Chamon zwykle dostępny; blisko **równika** – **−1 PS** do Splatania (Chamon); wśród dużych ilości metalu (kopalnie, skarbce, krasnoludzkie parowce) – **+1 PS**.\n\n**Kolegium – „Odlewnia”** (Hexxerbezirk, nad Reikiem): fabryka kominów z kolorowym dymem, widoczna dla każdego; ołowiane laboratoria pod ziemią; ścieki barwią Reik na kilometry. W środku przepych, posąg Handricha, Biblioteka Chamonu, wieża Casa Meijera.\n\n**Praca:** z Imperialną Akademią Artylerii – lepszy proch, **Prawdziwa Stal**, mechaniczne psy obronne; Wyższa Alchemia i poszukiwanie **duchowego Al-kahestu** (lekarstwo na mutacje). Kolegium kontroluje kopalnie, pilnuje i rekrutuje świeckich alchemików.\n\n**Relacje:** najlepsze ze społeczeństwem (alchemicy mieszkają w miłych dzielnicach), bliskie ze szlachtą i armią; napięte z **krasnoludami**; czysta wrogość z rewolucjonistami **PLANT-u** (podejrzana eksplozja w warsztacie).",
+    "refs": [
+      { "src": "wm", "page": 67 },
+      { "src": "wm", "page": 69 },
+      { "src": "wm", "page": 70, "from": "Dotyczy to również samych" },
+      { "src": "wm", "page": 71 }
+    ],
+    "see": ["tradycja-metalu", "profesja-alchemik", "wm-pietna-chamonu", "wm-balthasar-gelt", "wm-alchemia"]
+  },
+  {
+    "id": "wm-pietna-chamonu",
+    "title": "Tajemne piętna Chamonu",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii"],
+    "groups": ["magowie"],
+    "summary": "| k10 | Piętno |\n|---|---|\n| 1 | **Srebrne łzy** – łzy i pot jak rtęć |\n| 2 | **Maszyna** – zwierzęta widzą w tobie mechanizm: −2 PS do Oswajania |\n| 3 | **Blask kuźni** – delikatna poświata: −1 PS do Skradania przed wzrokiem |\n| 4 | **Złodzieje!** – Uprzedzenie (Nieznajomi) |\n| 5 | **Zgrzytliwy głos** – −1 PS do Testów mowy (Plotkowanie, Śpiew) |\n| 6 | **Sztywność kończyn** – −5 początkowej Zwinności, Szybkość −1 |\n| 7 | **Świecące kule** – 3 Oślepienia, potem złote oczy: −1 PS do Testów opartych na Ogładzie |\n| 8 | **Utwardzenie** – metalowa broń nie musi zadać ci min. 1 Rany |\n| 9 | **Pokrewieństwo z metalem** – Talent Numizmatyka (tylko metal) |\n| 10 | **Piętno Chamonu** – Talent **Dostrojony do Chamonu** |",
+    "refs": [
+      { "src": "wm", "page": 70, "from": "TAJEMNE PIĘTNA CHAMONU", "to": "Dotyczy to również samych" }
+    ],
+    "see": ["wm-manifestacje-mniejsze", "wm-kolegium-metalu"]
+  },
+  {
+    "id": "wm-balthasar-gelt",
+    "title": "Balthasar Gelt – patriarcha Zakonu Złota (patron)",
+    "category": "magia",
+    "kind": "bn",
+    "tags": ["czarowanie", "bn", "polityka"],
+    "places": ["altdorf"],
+    "groups": ["magowie"],
+    "facts": { "Motywacja": "zostać najpotężniejszym z żyjących czarodziei", "Ambicja krótkoterminowa": "zastąpić Thyrusa Gormanna jako Najwyższy Patriarcha", "Ambicja długoterminowa": "opanować techniki, by powstrzymać następną inwazję Chaosu" },
+    "summary": "Oficjalnie: syn aptekarza i lekarki z Księstw Granicznych, uczeń mistrzów alchemii z Arabii, Tilei i Estalii, przyjęty do Kolegium bez okresu uczniowskiego (matrona Magdalena Althaus), najmłodszy patriarcha od Casa Meijera. Prawda nieznana: przybył do Marienburga 15 lat temu, a jego złoto zapłacone za rejs zmieniło się w **ołów**; imię zapewne fałszywe, egzotyczny akcent.\n\n**Wypadek:** eksplozja w zamkniętym laboratorium (podobno prace nad duchowym Al-kahestem); od tamtej pory nosi **złotą maskę** i złote szaty, nigdy ich nie zdejmuje. Stał się chłodny i bezduszny („czy on jest jeszcze człowiekiem?”). Doradca Imperatora, drugi po Gormannie potęgą.\n\n**Jako patron:** zlecenia zdobycia drogich lub magicznych składników (np. złocona czaszka alchemika – kielich arabskiego szejka), dostarczenia i ochrony artefaktów, odzyskania skradzionych wyników badań, tropienia magistrów renegatów, ochrony magistrów przed radykałami. Jego rekomendacja otwiera wiele drzwi w Altdorfie.\n\n**Profil:** Człowiek, Arcyalchemik (Złoto 4). Sz 4, WW 34, US 31, S 35, Wt 58, I 59, Zw 38, Zr 75, Int 82, SW 84, Ogd 42, Żyw 21. Splatanie Magii (Chamon) 114, Język (Magiczny) 112, Badania Naukowe 112. Broń (Kostur) +7, Broń (Miecz) +7. Piętna: Świecące kule, Utwardzenie, Piętno Chamonu. **Zaklęcia:** 10 Magii Prostej, 12 Powszechnej Magii Tajemnej, 12 Tradycji Metalu; biblioteka ma resztę. Wyposażenie m.in. pegaz Rtęć, fiolki Al-kahestu i Panacea Universalis.\n\n- **Amulet Złotego Morza** – elficki; +2 PS do Rozpraszania Magii.\n- **Lśniący Płaszcz** – jeśli posiadacz wykonał w tej Rundzie Ruch, ataki dystansowe w niego lub jego wierzchowca −2 PS.",
+    "refs": [
+      { "src": "wm", "page": 72 },
+      { "src": "wm", "page": 73 }
+    ],
+    "see": ["wm-kolegium-metalu"]
+  },
+  {
+    "id": "wm-kolegium-zycia",
+    "title": "Kolegium Jadeitu i Jadeitowy Wiatr Ghyran",
+    "category": "magia",
+    "kind": "organizacja",
+    "tags": ["czarowanie", "magiczne", "kolegia magii", "wiatry magii", "dzicz", "woda"],
+    "places": ["altdorf", "las-laurelorn"],
+    "groups": ["magowie", "organizacje", "kult-rhyi"],
+    "facts": { "Symbole": "spirala (Pętla Życia), triskelion, dąb, sierp", "Kluczowe": "odżywianie, wzrost, urodzaj", "Studiuje": "Taumaturgię Agrologiczną", "Tytuł": "Druid", "Szaty": "zielone; boso; kostur z żywego drzewa; sierp: uczeń – miedziany, magister – srebrny, starszy – złoty" },
+    "summary": "**Ghyran** – Trzecia Tradycja: Wiatr spada jak deszcz, zbiera się w stawy i płynie z wodą; związany z roślinami, zwierzętami, porodem, leczeniem i… chwilą śmierci (podobno pod ogrodami spoczywają zmarli). Jasnozielony przy wzroście, szafirowy przy starości, blaknie przy chorobie. Najsilniejszy wiosną i latem.\n\n**Sezonowe różnice (zasada):** Splatanie (Ghyran) **+1 PS** przy dużej wodzie (rzeki, jeziora, morza), **−1 PS** w suchej okolicy; **+1 PS** w miesiącach **Pflugzeit i Vorgeheim**, **−1 PS** w **Ulriczeit i Vorhexen**.\n\n**Kolegium:** ogród za zielonym murem w Altdorfie – spiralne ścieżki (nieproszeni krążą w kółko i wracają pod bramę), budynek z żywych drzew, biblioteka w „pniu” ze zwojami z kory, roślinni słudzy-strażnicy. Druidzi żyją w **komunach** z rodzinami, wiosną wędrują, wracają z końcem lata; strzegą kamiennych kręgów i starych ogrodów. Niechętnie robią za „farmerów Imperium”; generałowie wolą, by coś podpalali.\n\n**Relacje:** bracia **Kolegium Bursztynu** (dają im schronienie); jedyna instytucja przychylna **guślarzom**; ostrożne kontakty z elfami z **Laurelorn** (Tor Lithanel); napięcia z **kultem Rhyi** (magia to „droga na skróty”).",
+    "refs": [
+      { "src": "wm", "page": 79 },
+      { "src": "wm", "page": 81 },
+      { "src": "wm", "page": 82, "from": "Jadeitowy Wiatr nie jest" },
+      { "src": "wm", "page": 83 }
+    ],
+    "see": ["tradycja-zycia", "profesja-druidka", "wm-pietna-ghyranu", "wm-tochter-grunfeld"]
+  },
+  {
+    "id": "wm-pietna-ghyranu",
+    "title": "Tajemne piętna Ghyranu",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii"],
+    "groups": ["magowie"],
+    "summary": "| k10 | Piętno |\n|---|---|\n| 1 | **Gwałtowny wzrost** – włosy i paznokcie rosną błyskawicznie; kolejne: roślinność na ciele |\n| 2 | **Bosy** – w butach −2 PS do Zwinności |\n| 3 | **Zimowa chandra** – w Ulriczeit i Vorhexen co rano Bardzo Łatwy (+60) Test Odporności albo Zmęczenie |\n| 4 | **Zapach Ghyranu** – mokra ziemia, skoszona trawa |\n| 5 | **Twarz Ghyran** – zielonkawa skóra, szmaragdowe oczy: −1 PS do Ogłady |\n| 6 | **Wrażliwość na ogień** – +1 Obrażenie od Podpalenia |\n| 7 | **Katalizator** – w promieniu 10 m inkubacja chorób ½, czas trwania ×2; jedzenie psuje się 2× szybciej |\n| 8 | **Aura rozkwitu** – rośliny wokół kwitną; +1 PS do szukania jedzenia (Sztuka Przetrwania) |\n| 9 | **Lasofil** – Cecha Mieszkaniec Lasu |\n| 10 | **Piętno Ghyranu** – Talent **Dostrojony do Ghyran** |",
+    "refs": [
+      { "src": "wm", "page": 82, "from": "TAJEMNE PIĘTNA GHYRANU", "to": "Jadeitowy Wiatr nie jest" }
+    ],
+    "see": ["wm-manifestacje-mniejsze", "wm-kolegium-zycia"]
+  },
+  {
+    "id": "wm-tochter-grunfeld",
+    "title": "Tochter Grunfeld – arcydruidka (patronka)",
+    "category": "magia",
+    "kind": "bn",
+    "tags": ["czarowanie", "bn", "czarownice"],
+    "places": ["altdorf", "stirland", "sylvania"],
+    "groups": ["magowie", "nieumarli"],
+    "facts": { "Motywacja": "chronić Imperium swoją mocą", "Ambicja krótkoterminowa": "zebrać informacje o wpływach wampirów w Sylwanii", "Ambicja długoterminowa": "zniszczyć wampiry z Sylwanii", "Profil": "Arcydruidka (Złoto 2); Int 72, SW 69; Splatanie (Ghyran) 94, Język (Magiczny) 102" },
+    "summary": "Ponadczasowa – raz duch drzewa, raz młoda kobieta z winoroślą we włosach, raz okrągła babcia; sławna we wschodnim Stirlandzie ponad 50 lat temu z walki z wampirami. Założyła komunę **Bluetegarten** (na wschód od Wurtbadu) z kultystkami Rhyi i **wiedźmami**; pod naciskiem Kolegium przyjęła część z nich do zakonu, reszta musiała odejść – plotki o mrocznej magii trwają. Dziś ważna w radzie Kolegium, kandydatka na Jadeitową Matkę (po magister Arburg); prowadzi sieć szpiegów w Stirlandzie i Sylwanii.\n\nPełny profil, Talenty, zaklęcia (m.in. Jesienne liście, Mieszkańcy podziemi) – w cytacie (s. 85).",
+    "refs": [
+      { "src": "wm", "page": 84, "from": "Grunfeld jest matroną" },
+      { "src": "wm", "page": 85 }
+    ],
+    "see": ["wm-kolegium-zycia", "wm-zaczepki-grunfeld"]
+  },
+  {
+    "id": "wm-zaczepki-grunfeld",
+    "title": "Zaczepki: Droga wiedźmy, Uczta krwi, Szantaż (Tochter Grunfeld)",
+    "category": "magia",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["czarownice", "śledztwo"],
+    "places": ["sylvania", "stirland", "ostermark"],
+    "summary": "- **Droga wiedźmy:** odebrać w Sylwanii informacje od starej przyjaciółki Grunfeld – mrocznej czarownicy – o baronie podejrzanym o wampiryzm; nie spłoszyć wiedźmy, nie dać się złapać szlachcicowi i zachować sprawę w sekrecie przed Zakonem.\n- **Uczta krwi:** w Hagedorn (granica Stirlandu i Ostermarku) kapłan Tobias widzi w wizjach białego jelenia w pajęczej sieci.\n- **Szantaż:** anonim grozi ujawnieniem młodości Grunfeld wśród wiedźm, żądając licencji na Uprawianie Magii – BG mają rozwiązać sprawę w jej zastępstwie.",
+    "refs": [
+      { "src": "wm", "page": 84, "from": "DROGA WIEDŹMY", "to": "Grunfeld jest matroną" }
+    ],
+    "see": ["wm-tochter-grunfeld"]
+  }
+]
