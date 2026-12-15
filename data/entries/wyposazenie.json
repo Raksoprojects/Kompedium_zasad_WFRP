@@ -1,0 +1,145 @@
+[
+  {
+    "id": "bron-zasady",
+    "title": "Broń – jak czytać tabele",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["walka", "broń biała", "broń zasięgowa", "wyposażenie"],
+    "summary": "- **Kategoria** – wymagana Specjalizacja Umiejętności; **(2R)** = dwuręczna.\n- **Cena** (przeciętny egzemplarz), **Obc.**, **Dostęp.**\n- **Długość** (biała) albo **Zasięg** w metrach (zasięgowa).\n- **Obrażenia** – dodawane do PS trafienia; **BS** = Bonus z Siły.\n- **Zalety i Wady** – osobne wpisy (Cechy oręża).\n\n„**Broń ręczna**” to wspólne zasady dla mieczy, szabel, siekier, młotów, maczug, krótkich włóczni itd.\n\n**Amunicja prochowa:** garłacz używa **śrutu** (lub improwizowanego), reszta broni prochowej i eksperymentalnej – **pocisków**.",
+    "refs": [
+      { "src": "core", "page": 293, "from": "BROŃ W Imperium" },
+      { "src": "core", "page": 296, "from": "BROŃ RĘCZNA", "to": "Uszkodzenia a obrażenia" }
+    ],
+    "see": ["bron-bron-reczna", "bron-kategorie-biala", "bron-kategorie-zasiegowa"]
+  },
+  {
+    "id": "bron-uszkodzenia",
+    "title": "Uszkodzenia i naprawa broni",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["walka", "pech", "uszkodzenia", "naprawa", "rzemiosło"],
+    "facts": { "Punkt uszkodzenia": "Obrażenia broni −1", "Naprawa u rzemieślnika": "10% ceny za punkt" },
+    "summary": "Uszkodzenie (np. **Pech**, czary): każdy punkt = **Obrażenia −1**. Spadek do **+0 / +BS+0** = broń zniszczona → szczątki to **Broń Improwizowana**; uszkodzona Broń Improwizowana jest bezużyteczna w walce wręcz.\n\n**Naprawa:** rzemieślnik – **10% ceny za każdy punkt**; zredukowanej do Improwizowanej nie da się naprawić. Samodzielnie: odpowiednie **Rzemiosło** + **Narzędzia Pracy**; przy więcej niż 1 punkcie – także **Warsztat**.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Uszkodzenia a obrażenia", "to": "Kategorie broni białej" }
+    ],
+    "see": ["walka-pech", "przedmiot-narzedzia-pracy-i-warsztat", "cecha-przedmiotu-wytrzymaly"]
+  },
+  {
+    "id": "bron-kategorie-biala",
+    "title": "Kategorie broni białej",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["walka", "broń biała", "umiejętności"],
+    "summary": "Każda Kategoria = osobna Specjalizacja **Broni Białej** (Podstawowa, Bijatyka, Dwuręczna, Drzewcowa, Kawaleryjska, Korbacze, Parująca, Szermiercza).\n\n**Brak Rozwinięć w Kategorii:** Test samej **Walki Wręcz**; działają **tylko Wady** broni, Zalety nie.\n\n- **Kawaleryjska:** dwuręczna bez wierzchowca = zwykła broń dwuręczna; jednoręczna nie do walki pieszo.\n- **Korbacze:** bez Umiejętności broń zyskuje Wadę **Niebezpieczna**.\n- **Parująca:** każdą jednoręczną broń z Zaletą Parująca można używać z Broń Biała (Parująca) – parowanie **bez kary −20** za drugą rękę (s. 161).",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Kategorie broni białej", "to": "AMUNICJA Broń Cena" },
+      { "src": "core", "page": 297, "from": "Parująca Dowolna", "to": "Długość broni Poniżej" }
+    ],
+    "see": ["umiejetnosc-bron-biala", "walka-dwie-bronie", "cecha-broni-niebezpieczna"]
+  },
+  {
+    "id": "bron-dlugosc",
+    "title": "Długość broni",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["walka", "broń biała", "długość broni", "związanie walką"],
+    "facts": { "Kontaktowa": "pięści, nogi, głowa", "Bardzo krótka": "< 30 cm", "Krótka": "do 60 cm", "Średnia": "do 90 cm", "Długa": "do 180 cm", "Bardzo długa": "do 3 m; wiąże walką do 4 m", "Ogromna": "> 3 m; wiąże walką do 6 m" },
+    "summary": "Od najkrótszej: **Kontaktowa** (kończyny, głowa) → **Bardzo krótka** (< 30 cm) → **Krótka** (do 60 cm) → **Średnia** (do 90 cm) → **Długa** (do 180 cm) → **Bardzo długa** (do 3 m; **Związanie Walką do 4 m** zamiast 2 m) → **Ogromna** (> 3 m; **do 6 m**).",
+    "refs": [
+      { "src": "core", "page": 297, "from": "Długość broni Poniżej", "to": "ZASADA OPCJONALNA: DŁUGOŚĆ" }
+    ],
+    "see": ["bron-dlugosc-opcja", "walka-obrona-zwiazanie"]
+  },
+  {
+    "id": "bron-dlugosc-opcja",
+    "title": "Długość broni i walka kontaktowa (opcja)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["walka", "zasada opcjonalna", "długość broni", "broń biała"],
+    "summary": "**Dłuższa broń:** wróg ma **−10** do prób trafienia ciebie (trzymasz go na dystans).\n\n**Walka kontaktowa:** w ramach Akcji Test Przeciwstawny **Broni Białej**, by wejść w zasięg wroga. Zwycięzca decyduje, czy walka toczy się normalnie, czy **kontaktowo**. W walce kontaktowej broń **dłuższa niż Krótka** = **Broń Improwizowana**.",
+    "refs": [
+      { "src": "core", "page": 297, "from": "ZASADA OPCJONALNA: DŁUGOŚĆ", "to": "Kategorie broni zasięgowej" }
+    ],
+    "see": ["bron-dlugosc", "bron-bron-improwizowana"]
+  },
+  {
+    "id": "bron-kategorie-zasiegowa",
+    "title": "Kategorie broni zasięgowej",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa", "umiejętności"],
+    "summary": "Broń Zasięgowa to Umiejętność **Zaawansowana** – bez właściwej Specjalizacji **nie wykonasz Testu**. Wyjątki:\n\n- **Eksperymentalna** (mechaniczna): z Broń Zasięgowa (**Prochowa**) można strzelać, ale Zalety przepadają, Wady działają.\n- **Prochowa i materiały wybuchowe:** Broń Zasięgowa (**Eksperymentalna**) pozwala ich używać **bez kary**.\n- **Kusze i miotana:** bez Specjalizacji – Test samych **US** jak Umiejętności podstawowej; Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 297, "from": "Kategorie broni zasięgowej", "to": "Zasięg broni W opisach" }
+    ],
+    "see": ["umiejetnosc-bron-zasiegowa", "walka-dystansowa"]
+  },
+  {
+    "id": "bron-zasieg",
+    "title": "Zasięg broni – zakresy",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["walka dystansowa", "broń zasięgowa", "dystans"],
+    "facts": { "Bezpośredni": "Zasięg ÷ 10", "Bliski": "Zasięg ÷ 2", "Daleki": "Zasięg × 2", "Bardzo daleki": "Zasięg × 3" },
+    "summary": "Zasięg w tabeli = **średni** zasięg w metrach. Modyfikatory zakresów – rozdział 5 (Walka).\n\n| Broń | Bezpośredni | Bliski | Średni | Daleki | Bardzo daleki |\n|---|---|---|---|---|---|\n| Łuk | 5 | 25 | 50 | 100 | 150 |\n| Ciężka kusza | 10 | 50 | 100 | 200 | 300 |\n| Pistolet | 2 | 10 | 20 | 40 | 60 |\n| Proca | 6 | 30 | 60 | 120 | 180 |\n\nBroń **Oplątująca** nie ma zakresów – działa tylko na podany dystans.",
+    "refs": [
+      { "src": "core", "page": 297, "from": "Zasięg broni W opisach", "to": "Zalety broni Niektóre" }
+    ],
+    "see": ["walka-trudnosc", "walka-dystansowa"]
+  },
+  {
+    "id": "pancerz-zasady",
+    "title": "Pancerze – jak czytać tabelę i kary",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["walka", "pancerz", "obciążenie", "skradanie", "wyposażenie"],
+    "summary": "- **Typ** (materiał, od najsłabszej ochrony), **Cena**, **Obc.**, **Dostęp.**\n- **Kara** – oprócz skutków Obciążenia (s. 293). Kary za **każdy** element: dowolny element **kolczy lub płytowy = −10 do Skradania** (za element).\n- **Lokacja** – chronione Miejsca Trafienia; **PP** – Punkty Pancerza w tej lokacji.\n- **Zalety i Wady** pancerza – osobne wpisy.\n\n**Miękka skóra** – bez kary pod dowolnym innym pancerzem. Noszony pancerz: **Obc. −1**.",
+    "refs": [
+      { "src": "core", "page": 299, "from": "PANCERZE Po pierwsze", "to": "Uszkodzenia pancerza" },
+      { "src": "core", "page": 300, "from": "* Miękka Skóra może" }
+    ],
+    "see": ["pancerz-uszkodzenia", "pancerz-szybki", "zakupy-obciazenie"]
+  },
+  {
+    "id": "pancerz-uszkodzenia",
+    "title": "Uszkodzenia pancerza, Odbicie Krytyczne i naprawa",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["walka", "pancerz", "rany krytyczne", "uszkodzenia", "naprawa"],
+    "facts": { "Uszkodzenie": "PP w lokacji −1; 0 PP = element bezużyteczny", "Naprawa": "10% ceny za PP; zniszczony – 30%" },
+    "summary": "Uszkodzenie = **−1 PP** w danej lokacji; przy **0 PP** element jest bezużyteczny. Powody: zdolność (czar, Talent) albo **Odbicie Krytyczne**.\n\n**Odbicie Krytyczne** (z wyboru): gdy trafienie w opancerzoną lokację ma dać **Ranę Krytyczną**, możesz ją **zignorować**, uszkadzając pancerz o **1 PP**. Rany zwykłe otrzymujesz normalnie (z już obniżonym PP).\n\n**Naprawa:** **10% ceny bazowej za każdy PP** (kolczuga 1 PP korpus + 1 PP ramiona = 20% = 12 s); całkiem zniszczony element – **30%** i trochę czasu. Samodzielnie: **Rzemiosło** + **Narzędzia Pracy** (płyty – także **Warsztat**).",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Uszkodzenia pancerza" },
+      { "src": "core", "page": 300, "from": "Naprawianie pancerza", "to": "Zalety pancerza Pancerze" }
+    ],
+    "see": ["urazy-krytyczne", "przedmiot-narzedzia-pracy-i-warsztat", "cecha-przedmiotu-wytrzymaly"]
+  },
+  {
+    "id": "pancerz-szybki",
+    "title": "Szybki pancerz – lekki, średni, ciężki (opcja)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "status": "opcjonalne",
+    "tags": ["walka", "pancerz", "zasada opcjonalna"],
+    "summary": "Uproszczenie: trzy klasy pancerza chroniące **wszystkie** lokacje.\n\n| Pancerz | Cena | Obc. | Dostęp. | Kara | PP | Zalety i Wady |\n|---|---|---|---|---|---|---|\n| Lekki (skóra) | 2 ZK | 1 | Powszechna | – | 1 | Giętki |\n| Średni (kolczuga) | 5 ZK | 5 | Ograniczona | −10 Percepcja, −10 Skradanie | 2 | Giętki |\n| Ciężki (płyty) | 30 ZK | 6 | Rzadka | −20 Percepcja, −20 Skradanie | 3 | Nieprzebijalny, Wrażliwe punkty |",
+    "refs": [
+      { "src": "core", "page": 301, "from": "ZASADA OPCJONALNA: SZYBKI PANCERZ" }
+    ],
+    "see": ["cecha-pancerza-gietki", "cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty"]
+  },
+  {
+    "id": "zakupy-czlonkowie-cechu",
+    "title": "Członkowie cechu – szukanie rzadkich towarów (opcja)",
+    "category": "zakupy",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["handel", "zasada opcjonalna", "dostępność", "plotkowanie"],
+    "summary": "Masz **licencję cechu/gildii** (nie do kupienia – wręczana członkom)? Po nieudanym Teście **Dostępności** wykonaj Test **Plotkowania** wśród znajomych z organizacji. Sukces – kontakt podsuwa wskazówki i możesz **powtórzyć rzut** na Dostępność.",
+    "refs": [
+      { "src": "core", "page": 305, "from": "Licencja cechu/gildii: Licencje", "to": "NARZĘDZIA PRACY" }
+    ],
+    "see": ["zakupy-dostepnosc"]
+  }
+]

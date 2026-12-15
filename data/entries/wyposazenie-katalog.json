@@ -1,0 +1,2056 @@
+[
+  {
+    "id": "cecha-broni-celna",
+    "title": "Celna",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka dystansowa"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "**+10** do Testu trafienia przy strzale z tej broni.",
+    "refs": [
+      { "src": "core", "page": 297, "from": "Celna Strzelając", "to": "Dekoncentrująca Ze względu" }
+    ]
+  },
+  {
+    "id": "cecha-broni-dekoncentrujaca",
+    "title": "Dekoncentrująca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Zamiast zadawać Obrażenia, udany atak może **odepchnąć wroga o 1 m za każdy PS**, o który wygrywasz Test Przeciwstawny (jak bicz).",
+    "refs": [
+      { "src": "core", "page": 297, "from": "Dekoncentrująca Ze względu" }
+    ]
+  },
+  {
+    "id": "cecha-broni-druzgoczaca",
+    "title": "Druzgocząca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "obrażenia"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Po trafieniu **dodaj wynik kości jedności** rzutu na atak do Obrażeń. Broń **Tępa** nigdy nie jest Druzgocząca (Tępa nadrzędna).",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Druzgocząca Pewne", "to": "Łamacz mieczy Pewne" }
+    ]
+  },
+  {
+    "id": "cecha-broni-lamacz-mieczy",
+    "title": "Łamacz mieczy",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "obrona"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Gdy przy **obronie przed bronią sieczną** uzyskasz Trafienie Krytyczne, możesz zamiast Krytyka **unieruchomić ostrze**: Test Przeciwstawny **Siły** + PS z Testu Walki Wręcz. Sukces = wróg upuszcza broń; **Zdumiewający Sukces** = ostrze pęka (chyba że Niełamliwe). Porażka = wróg uwalnia broń.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Łamacz mieczy Pewne", "to": "Nadziewająca Broń" }
+    ]
+  },
+  {
+    "id": "cecha-broni-nadziewajaca",
+    "title": "Nadziewająca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "rany krytyczne"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "**Trafienie Krytyczne** przy każdym udanym rzucie **podzielnym przez 10** (10, 20, 30…) oraz przy **dubletach**.\n\nAmunicja Nadziewająca utkwiła w ciele: wyjęcie strzały/bełtu = Wymagający (+0) Test **Leczenia**; kuli – zabieg (Talent **Chirurgia**). Za każdy pocisk w ciele postać **nie może wyleczyć 1 Rany**.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Nadziewająca Broń Nadziewająca może", "to": "Niełamliwa Broń" }
+    ]
+  },
+  {
+    "id": "cecha-broni-nielamliwa",
+    "title": "Niełamliwa",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Broń wyjątkowo mocna – w większości okoliczności **nie łamie się, nie koroduje i nie tępi**.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Niełamliwa Broń", "to": "Ogłuszająca Broń" }
+    ]
+  },
+  {
+    "id": "cecha-broni-ogluszajaca",
+    "title": "Ogłuszająca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "stany"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Trafienie w **głowę**: Test Przeciwstawny **Siły** przeciw **Odporności** celu; wygrana = cel dostaje Stan **Oszołomienie**.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Ogłuszająca Broń", "to": "Parująca Broń Parująca" }
+    ]
+  },
+  {
+    "id": "cecha-broni-parujaca",
+    "title": "Parująca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "obrona"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "**+1 PS** do każdego Testu Broni Białej, gdy **parujesz** tą bronią. Jednoręczna broń Parująca może być używana z Umiejętnością Broń Biała (Parująca) – bez kary −20 za drugą rękę.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Parująca Broń Parująca", "to": "Pistolety Można" }
+    ]
+  },
+  {
+    "id": "cecha-broni-pistolet",
+    "title": "Pistolet",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka dystansowa"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Broni można używać do ataku **w walce wręcz**.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Pistolety Można", "to": "Plącząca Broń" }
+    ]
+  },
+  {
+    "id": "cecha-broni-placzaca",
+    "title": "Plącząca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "obrona"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Testy **Broni Białej** przeciw atakowi tą bronią mają **−1 PS** (ciosy owijają się wokół ostrzy i tarcz).",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Plącząca Broń", "to": "Precyzyjna Tą bronią" }
+    ]
+  },
+  {
+    "id": "cecha-broni-precyzyjna",
+    "title": "Precyzyjna",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "poziomy sukcesu"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "**+1 PS** do każdego **udanego** Testu ataku tą bronią. Broń **Nieprecyzyjna** nigdy nie jest Precyzyjna.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Precyzyjna Tą bronią", "to": "Prochowa Huk" }
+    ]
+  },
+  {
+    "id": "cecha-broni-prochowa",
+    "title": "Prochowa",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka dystansowa", "broń prochowa", "panika"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Cel broni prochowej musi zdać **Przeciętny (+20) Test Opanowania** albo dostaje Stan **Panika** – nawet gdy strzał spudłuje. Każda broń Prochowa i Eksperymentalna ma Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Prochowa Huk", "to": "Przebijająca Aby" }
+    ]
+  },
+  {
+    "id": "cecha-broni-przebijajaca",
+    "title": "Przebijająca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "obrażenia"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Do Obrażeń dodajesz **wyższe z: wynik kości jedności albo PS**. Broń **Tępa** nigdy nie jest Przebijająca.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Przebijająca Aby", "to": "Przekłuwająca Ta broń" }
+    ]
+  },
+  {
+    "id": "cecha-broni-przekluwajaca",
+    "title": "Przekłuwająca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "pancerz"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "**Ignoruje PP warstw niemetalowych**; pozostałym pancerzom odbiera **pierwszy PP**.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Przekłuwająca Ta broń", "to": "Rąbiąca Broń" }
+    ]
+  },
+  {
+    "id": "cecha-broni-rabiaca",
+    "title": "Rąbiąca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "pancerz"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Każde trafienie **uszkadza o 1 punkt** trafiony fragment pancerza lub tarczy – i normalnie rani cel.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Rąbiąca Broń", "to": "Szybka Szybka broń" }
+    ]
+  },
+  {
+    "id": "cecha-broni-szybka",
+    "title": "Szybka",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "inicjatywa"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Atakujesz **poza kolejnością Inicjatywy** (pierwszy, ostatni lub kiedy chcesz). Obrona **Bronią Białą** przed nią ma **−10**, jeśli obrońca nie ma broni Szybkiej (inne Umiejętności – normalnie). Dwie bronie Szybkie: zwykła kolejność Inicjatywy. **Powolna** nadrzędna wobec Szybkiej.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Szybka Szybka broń", "to": "Tarcza (wartość)" }
+    ]
+  },
+  {
+    "id": "cecha-broni-tarcza",
+    "title": "Tarcza",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "obrona", "tarcza"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Parując tą bronią masz tyle **PP na wszystkich Miejscach Trafienia**, ile wynosi wartość. **Tarcza 2+**: możesz też bronić się Testem Przeciwstawnym przed **pociskami** w polu widzenia.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Tarcza (wartość)", "to": "Unieruchamiająca Twoja" }
+    ]
+  },
+  {
+    "id": "cecha-broni-unieruchamiajaca",
+    "title": "Unieruchamiająca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "pochwycenie"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Trafiony dostaje Stan **Pochwycenie** z Siłą równą twojej **Sile**. Trzymając wroga, nie możesz tą bronią atakować go inaczej. Możesz puścić w dowolnej chwili.",
+    "refs": [
+      { "src": "core", "page": 298, "from": "Unieruchamiająca Twoja" }
+    ]
+  },
+  {
+    "id": "cecha-broni-wielostrzal",
+    "title": "Wielostrzał",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka dystansowa"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Tyle strzałów, ile wynosi wartość – broń **przeładowuje się sama** po każdym. Po wyczerpaniu: pełne przeładowanie wg zwykłych zasad.",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Wielostrzał (wartość)", "to": "Odłamkowa (wartość)" }
+    ]
+  },
+  {
+    "id": "cecha-broni-odlamkowa",
+    "title": "Odłamkowa",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka dystansowa", "obrażenia"],
+    "facts": { "Rodzaj": "Zaleta broni" },
+    "summary": "Wszyscy w promieniu **(wartość) metrów** od trafionego celu otrzymują **PS + Obrażenia broni** i wszystkie jej Stany.",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Odłamkowa (wartość)", "to": "Wady broni Niektóre" }
+    ]
+  },
+  {
+    "id": "cecha-broni-ciezka",
+    "title": "Ciężka",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["wady", "walka", "szarża"],
+    "facts": { "Rodzaj": "Wada broni" },
+    "summary": "Zalety **Druzgocząca** i **Przebijająca** działają **tylko w Turze Szarży**.",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Ciężka Używanie", "to": "Niebezpieczna Zdarza" }
+    ]
+  },
+  {
+    "id": "cecha-broni-niebezpieczna",
+    "title": "Niebezpieczna",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["wady", "walka", "pech"],
+    "facts": { "Rodzaj": "Wada broni" },
+    "summary": "Każdy **nieudany** Test z **9** na kości dziesiątek lub jedności = **Rzut Pechowy**.",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Niebezpieczna Zdarza", "to": "Nieprecyzyjna Opanowanie" }
+    ]
+  },
+  {
+    "id": "cecha-broni-nieprecyzyjna",
+    "title": "Nieprecyzyjna",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["wady", "walka", "poziomy sukcesu"],
+    "facts": { "Rodzaj": "Wada broni" },
+    "summary": "**−1 PS** do ataku tą bronią. Nigdy nie jest Precyzyjna (Nieprecyzyjna nadrzędna).",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Nieprecyzyjna Opanowanie", "to": "Powolna Powolna broń" }
+    ]
+  },
+  {
+    "id": "cecha-broni-powolna",
+    "title": "Powolna",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["wady", "walka", "inicjatywa"],
+    "facts": { "Rodzaj": "Wada broni" },
+    "summary": "Atakujesz **zawsze ostatni** w Rundzie; obrońcy mają **+1 PS** do Testów obrony przed tym atakiem.",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Powolna Powolna broń", "to": "Przeładowanie (wartość)" }
+    ]
+  },
+  {
+    "id": "cecha-broni-przeladowanie",
+    "title": "Przeładowanie",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["wady", "walka dystansowa", "test wydłużony"],
+    "facts": { "Rodzaj": "Wada broni" },
+    "summary": "Przeładowanie = **Wydłużony Test Broni Zasięgowej** (odpowiednia Kategoria) do uzyskania **(wartość) PS**. Przerwane – od początku.",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Przeładowanie (wartość)", "to": "Tępa Pewne" }
+    ]
+  },
+  {
+    "id": "cecha-broni-tepa",
+    "title": "Tępa",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["wady", "walka", "pancerz", "obrażenia"],
+    "facts": { "Rodzaj": "Wada broni" },
+    "summary": "Przy obronie przed nią **PP są podwajane**; nie obowiązuje zasada **minimum 1 Rany** (Obrażenia mogą spaść do 0).",
+    "refs": [
+      { "src": "core", "page": 299, "from": "Tępa Pewne", "to": "PANCERZE Po pierwsze" }
+    ]
+  },
+  {
+    "id": "cecha-pancerza-gietki",
+    "title": "Giętki",
+    "category": "wyposazenie",
+    "kind": "cecha-pancerza",
+    "tags": ["zalety", "pancerz"],
+    "facts": { "Rodzaj": "Zaleta pancerza" },
+    "summary": "Można nosić **pod innym pancerzem** (bez tej Zalety) – działają **oba**.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Giętki Giętki pancerz", "to": "Nieprzebijalny Taki" }
+    ]
+  },
+  {
+    "id": "cecha-pancerza-nieprzebijalny",
+    "title": "Nieprzebijalny",
+    "category": "wyposazenie",
+    "kind": "cecha-pancerza",
+    "tags": ["zalety", "pancerz", "rany krytyczne"],
+    "facts": { "Rodzaj": "Zaleta pancerza" },
+    "summary": "Ignorujesz **Rany Krytyczne z nieparzystego** wyniku rzutu na trafienie (np. 11, 33).",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Nieprzebijalny Taki", "to": "Wady pancerza Niektóre" }
+    ]
+  },
+  {
+    "id": "cecha-pancerza-czesciowy",
+    "title": "Częściowy",
+    "category": "wyposazenie",
+    "kind": "cecha-pancerza",
+    "tags": ["wady", "pancerz"],
+    "facts": { "Rodzaj": "Wada pancerza" },
+    "summary": "Wróg z **parzystym** wynikiem rzutu na trafienie albo **Trafieniem Krytycznym** ignoruje PP tego pancerza.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Częściowy Pancerz nie", "to": "Wrażliwe punkty Pancerz ma" }
+    ]
+  },
+  {
+    "id": "cecha-pancerza-wrazliwe-punkty",
+    "title": "Wrażliwe punkty",
+    "category": "wyposazenie",
+    "kind": "cecha-pancerza",
+    "tags": ["wady", "pancerz", "rany krytyczne"],
+    "facts": { "Rodzaj": "Wada pancerza" },
+    "summary": "Wróg z bronią **Nadziewającą**, który uzyska **Trafienie Krytyczne**, ignoruje **wszystkie PP** tego pancerza.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Wrażliwe punkty Pancerz ma", "to": "PANCERZE Pancerz Cena" }
+    ]
+  },
+  {
+    "id": "cecha-przedmiotu-poreczny",
+    "title": "Poręczny",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["zalety", "obciążenie", "jakość wykonania"],
+    "facts": { "Rodzaj": "Zaleta przedmiotu" },
+    "summary": "**Obciążenie −1**.",
+    "refs": [
+      { "src": "core", "page": 292, "from": "Poręczny Zmyślne", "to": "Praktyczny Przedmiot" }
+    ]
+  },
+  {
+    "id": "cecha-przedmiotu-praktyczny",
+    "title": "Praktyczny",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["zalety", "poziomy sukcesu", "jakość wykonania"],
+    "facts": { "Rodzaj": "Zaleta przedmiotu" },
+    "summary": "**Nieudany** Test z użyciem przedmiotu dostaje **+1 PS**. Pancerz: kary za noszenie **o poziom niższe** (np. −30 → −20).",
+    "refs": [
+      { "src": "core", "page": 292, "from": "Praktyczny Przedmiot", "to": "Wyśmienity Przedmiot" }
+    ]
+  },
+  {
+    "id": "cecha-przedmiotu-wysmienity",
+    "title": "Wyśmienity",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["zalety", "status", "jakość wykonania"],
+    "facts": { "Rodzaj": "Zaleta przedmiotu" },
+    "summary": "Piękne wykonanie – **oznaka pozycji społecznej**. Można wybrać **wielokrotnie**; im więcej, tym bardziej imponuje.",
+    "refs": [
+      { "src": "core", "page": 292, "from": "Wyśmienity Przedmiot", "to": "Wytrzymały Taki" }
+    ]
+  },
+  {
+    "id": "cecha-przedmiotu-wytrzymaly",
+    "title": "Wytrzymały",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["zalety", "uszkodzenia", "jakość wykonania"],
+    "facts": { "Rodzaj": "Zaleta przedmiotu" },
+    "summary": "Przyjmuje tyle **dodatkowych Punktów Uszkodzeń**, ile poziomów Zalety, zanim pojawią się skutki; **rzut obronny 9+ na k10** przeciw natychmiastowemu złamaniu (np. łamacz mieczy). Wielokrotnie: każdy poziom ułatwia rzut o 1 (Wytrzymały 3 = 7+).",
+    "refs": [
+      { "src": "core", "page": 292, "from": "Wytrzymały Taki", "to": "ZASADA OPCJONALNA: CECHY" }
+    ]
+  },
+  {
+    "id": "cecha-przedmiotu-brzydki",
+    "title": "Brzydki",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["wady", "ogłada", "jakość wykonania"],
+    "facts": { "Rodzaj": "Wada przedmiotu" },
+    "summary": "Postrzegany negatywnie – powiązane Testy **Ogłady** mogą mieć karę do **−10**.",
+    "refs": [
+      { "src": "core", "page": 292, "from": "Brzydki Przedmiot" }
+    ]
+  },
+  {
+    "id": "cecha-przedmiotu-nieporeczny",
+    "title": "Nieporęczny",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["wady", "obciążenie", "zmęczenie", "jakość wykonania"],
+    "facts": { "Rodzaj": "Wada przedmiotu" },
+    "summary": "**Obciążenie +1** (nie dla drobiazgów). Nieporęczne ubrania i pancerze mają Obc. 1 nawet noszone. Zbroja: kary ze **Zmęczenia podwojone**.",
+    "refs": [
+      { "src": "core", "page": 293, "from": "Nieporęczny Przedmiot", "to": "Tandetny Przedmiot" }
+    ]
+  },
+  {
+    "id": "cecha-przedmiotu-tandetny",
+    "title": "Tandetny",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["wady", "dublet", "uszkodzenia", "jakość wykonania"],
+    "facts": { "Rodzaj": "Wada przedmiotu" },
+    "summary": "**Łamie się** przy nieudanym Teście z **dublem**. Pancerz pęka, gdy chronione Miejsce Trafienia otrzyma **Trafienie Krytyczne**.",
+    "refs": [
+      { "src": "core", "page": 293, "from": "Tandetny Przedmiot", "to": "Zawodny Przedmiot" }
+    ]
+  },
+  {
+    "id": "cecha-przedmiotu-zawodny",
+    "title": "Zawodny",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["wady", "poziomy sukcesu", "jakość wykonania"],
+    "facts": { "Rodzaj": "Wada przedmiotu" },
+    "summary": "**Nieudany** Test z użyciem przedmiotu: **−1 PS**. Kary za noszenie Zawodnego pancerza **podwojone**.",
+    "refs": [
+      { "src": "core", "page": 293, "from": "Zawodny Przedmiot", "to": "OBCIĄŻENIE Nawet" }
+    ]
+  },
+  {
+    "id": "bron-bron-reczna",
+    "title": "Broń Ręczna",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+BS+4**.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Broń Ręczna 1 ZK", "to": "Broń Improwizowana darmo" }
+    ],
+    "see": []
+  },
+  {
+    "id": "bron-bron-improwizowana",
+    "title": "Broń Improwizowana",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "darmo", "Obc.": "Różne", "Dostępność": "inwencja", "Długość": "Różna", "Obrażenia": "+BS+1", "Zalety i Wady": "Tępa" },
+    "summary": "Obrażenia **+BS+1**; Tępa.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.\n\nNarzędzia w walce to zwykle Broń Improwizowana; ciężkie lub ostre (łom, sierp) MG może uznać za Broń Ręczną. Zniszczona broń = Broń Improwizowana.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Broń Improwizowana darmo", "to": "Sztylet 16 s" }
+    ],
+    "see": ["cecha-broni-tepa"]
+  },
+  {
+    "id": "bron-sztylet",
+    "title": "Sztylet",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "16 s", "Obc.": "0", "Dostępność": "Powszechna", "Długość": "Bardzo krótka", "Obrażenia": "+BS+2", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+BS+2**.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Sztylet 16 s", "to": "Nóż 8 s" }
+    ],
+    "see": []
+  },
+  {
+    "id": "bron-noz",
+    "title": "Nóż",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "8 s", "Obc.": "0", "Dostępność": "Powszechna", "Długość": "Bardzo krótka", "Obrażenia": "+BS+1", "Zalety i Wady": "Tępy" },
+    "summary": "Obrażenia **+BS+1**; Tępy.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Nóż 8 s", "to": "Tarcza (puklerz) 18 s" }
+    ],
+    "see": ["cecha-broni-tepa"]
+  },
+  {
+    "id": "bron-tarcza-puklerz",
+    "title": "Tarcza (puklerz)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "tarcza"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "18 s 2 p", "Obc.": "0", "Dostępność": "Powszechna", "Długość": "Kontaktowa", "Obrażenia": "+BS+1", "Zalety i Wady": "Tarcza 1, Parująca, Tępa" },
+    "summary": "Obrażenia **+BS+1**; Tarcza 1, Parująca, Tępa.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Tarcza (puklerz) 18 s", "to": "Tarcza 2 ZK" }
+    ],
+    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa"]
+  },
+  {
+    "id": "bron-tarcza",
+    "title": "Tarcza",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "tarcza"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Bardzo krótka", "Obrażenia": "+BS+2", "Zalety i Wady": "Tarcza 2, Parująca, Tępa" },
+    "summary": "Obrażenia **+BS+2**; Tarcza 2, Parująca, Tępa.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Tarcza 2 ZK", "to": "Tarcza (duża) 3 ZK" }
+    ],
+    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa"]
+  },
+  {
+    "id": "bron-tarcza-duza",
+    "title": "Tarcza (duża)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "tarcza"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "3 ZK", "Obc.": "3", "Dostępność": "Powszechna", "Długość": "Bardzo krótka", "Obrażenia": "+BS+3", "Zalety i Wady": "Tarcza 3, Parująca, Tępa" },
+    "summary": "Obrażenia **+BS+3**; Tarcza 3, Parująca, Tępa.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Tarcza (duża) 3 ZK", "to": "KAWALERYJSKA" }
+    ],
+    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa"]
+  },
+  {
+    "id": "bron-mlot-kawaleryjski",
+    "title": "Młot kawaleryjski",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "walka konna"],
+    "facts": { "Kategoria": "Biała – Kawaleryjska (dwuręczna)", "Umiejętność": "Broń Biała (Kawaleryjska)", "Cena": "3 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+5", "Zalety i Wady": "Ogłuszający" },
+    "summary": "Obrażenia **+BS+5**, **dwuręczna**; Ogłuszający.\n\nDwuręczna broń kawaleryjska użyta bez wierzchowca liczy się jako zwykła broń dwuręczna; jednoręczna nie służy do walki pieszo.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Młot kawaleryjski 3 ZK", "to": "Kopia 1 ZK" }
+    ],
+    "see": ["cecha-broni-ogluszajaca"]
+  },
+  {
+    "id": "bron-kopia",
+    "title": "Kopia",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "walka konna"],
+    "facts": { "Kategoria": "Biała – Kawaleryjska", "Umiejętność": "Broń Biała (Kawaleryjska)", "Cena": "1 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Długość": "Bardzo długa", "Obrażenia": "+BS+6", "Zalety i Wady": "Druzgocząca, Nadziewająca" },
+    "summary": "Obrażenia **+BS+6**; Druzgocząca, Nadziewająca.\n\nDwuręczna broń kawaleryjska użyta bez wierzchowca liczy się jako zwykła broń dwuręczna; jednoręczna nie służy do walki pieszo.\n\nKopia liczy się jako **Broń Improwizowana** w Rundzie bez **Szarży**.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Kopia 1 ZK", "to": "SZERMIERCZA" }
+    ],
+    "see": ["cecha-broni-druzgoczaca", "cecha-broni-nadziewajaca"]
+  },
+  {
+    "id": "bron-floret",
+    "title": "Floret",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Szermiercza", "Umiejętność": "Broń Biała (Szermiercza)", "Cena": "5 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Średnia", "Obrażenia": "+BS+3", "Zalety i Wady": "Nadziewający, Szybki, Precyzyjny, Tępy" },
+    "summary": "Obrażenia **+BS+3**; Nadziewający, Szybki, Precyzyjny, Tępy.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Floret 5 ZK", "to": "Rapier 5 ZK" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-szybka", "cecha-broni-precyzyjna", "cecha-broni-tepa"]
+  },
+  {
+    "id": "bron-rapier",
+    "title": "Rapier",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Szermiercza", "Umiejętność": "Broń Biała (Szermiercza)", "Cena": "5 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Nadziewający, Szybki" },
+    "summary": "Obrażenia **+BS+4**; Nadziewający, Szybki.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Rapier 5 ZK", "to": "BIJATYKA" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-szybka"]
+  },
+  {
+    "id": "bron-piesci-i-kopniaki",
+    "title": "Pięści i kopniaki",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "bijatyka"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "darmo", "Obc.": "0", "Dostępność": "zawsze przy sobie", "Długość": "Kontaktowa", "Obrażenia": "+BS+0", "Zalety i Wady": "Tępe" },
+    "summary": "Obrażenia **+BS+0**; Tępe.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Pięści i kopniaki darmo", "to": "Kastet 2 s" }
+    ],
+    "see": ["cecha-broni-tepa"]
+  },
+  {
+    "id": "bron-kastet",
+    "title": "Kastet",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "bijatyka"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "2 s 6 p", "Obc.": "0", "Dostępność": "Powszechna", "Długość": "Kontaktowa", "Obrażenia": "+BS+2", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+BS+2**.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Kastet 2 s", "to": "KORBACZE" }
+    ],
+    "see": []
+  },
+  {
+    "id": "bron-cep-bojowy",
+    "title": "Cep bojowy",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Korbacze", "Umiejętność": "Broń Biała (Korbacze)", "Cena": "10 s", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Średnia", "Obrażenia": "+BS+3", "Zalety i Wady": "Dekoncentrujący, Nieprecyzyjny, Plączący" },
+    "summary": "Obrażenia **+BS+3**; Dekoncentrujący, Nieprecyzyjny, Plączący.\n\nBez Umiejętności Broń Biała (Korbacze) broń zyskuje Wadę **Niebezpieczna**, a Zalety nie działają.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Cep bojowy 10 s", "to": "Korbacz 2 ZK" }
+    ],
+    "see": ["cecha-broni-dekoncentrujaca", "cecha-broni-nieprecyzyjna", "cecha-broni-placzaca"]
+  },
+  {
+    "id": "bron-korbacz",
+    "title": "Korbacz",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Korbacze", "Umiejętność": "Broń Biała (Korbacze)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Średnia", "Obrażenia": "+BS+5", "Zalety i Wady": "Dekoncentrujący, Plączący" },
+    "summary": "Obrażenia **+BS+5**; Dekoncentrujący, Plączący.\n\nBez Umiejętności Broń Biała (Korbacze) broń zyskuje Wadę **Niebezpieczna**, a Zalety nie działają.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Korbacz 2 ZK", "to": "(2R)Kiścień 3 ZK" }
+    ],
+    "see": ["cecha-broni-dekoncentrujaca", "cecha-broni-placzaca"]
+  },
+  {
+    "id": "bron-kiscien",
+    "title": "Kiścień",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Korbacze (dwuręczna)", "Umiejętność": "Broń Biała (Korbacze)", "Cena": "3 ZK", "Obc.": "2", "Dostępność": "Rzadka", "Długość": "Długa", "Obrażenia": "+BS+6", "Zalety i Wady": "Ciężki, Dekoncentrujący, Druzgoczący, Plączący" },
+    "summary": "Obrażenia **+BS+6**, **dwuręczna**; Ciężki, Dekoncentrujący, Druzgoczący, Plączący.\n\nBez Umiejętności Broń Biała (Korbacze) broń zyskuje Wadę **Niebezpieczna**, a Zalety nie działają.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Kiścień 3 ZK", "to": "PARUJĄCA" }
+    ],
+    "see": ["cecha-broni-ciezka", "cecha-broni-dekoncentrujaca", "cecha-broni-druzgoczaca", "cecha-broni-placzaca"]
+  },
+  {
+    "id": "bron-lewak",
+    "title": "Lewak",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Parująca", "Umiejętność": "Broń Biała (Parująca)", "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Rzadka", "Długość": "Bardzo krótka", "Obrażenia": "+BS+2", "Zalety i Wady": "Parujący" },
+    "summary": "Obrażenia **+BS+2**; Parujący.\n\nZ Umiejętnością Broń Biała (Parująca) parujesz tą bronią bez kary −20 za broń w drugiej ręce.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Lewak 1 ZK", "to": "Łamacz mieczy 1 ZK" }
+    ],
+    "see": ["cecha-broni-parujaca"]
+  },
+  {
+    "id": "bron-lamacz-mieczy",
+    "title": "Łamacz mieczy",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Parująca", "Umiejętność": "Broń Biała (Parująca)", "Cena": "1 ZK 2 s 6 p", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Krótka", "Obrażenia": "+BS+3", "Zalety i Wady": "Łamacz mieczy, Parujący" },
+    "summary": "Obrażenia **+BS+3**; Łamacz mieczy, Parujący.\n\nZ Umiejętnością Broń Biała (Parująca) parujesz tą bronią bez kary −20 za broń w drugiej ręce.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Łamacz mieczy 1 ZK", "to": "DRZEWCOWA" }
+    ],
+    "see": ["cecha-broni-lamacz-mieczy", "cecha-broni-parujaca"]
+  },
+  {
+    "id": "bron-halabarda",
+    "title": "Halabarda",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "2 ZK", "Obc.": "3", "Dostępność": "Powszechna", "Długość": "Długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Nadziewająca, Parująca, Rąbiąca" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Nadziewająca, Parująca, Rąbiąca.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Halabarda 2 ZK", "to": "(2R)Włócznia 15 s" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-parujaca", "cecha-broni-rabiaca"]
+  },
+  {
+    "id": "bron-wlocznia",
+    "title": "Włócznia",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "15 s", "Obc.": "2", "Dostępność": "Powszechna", "Długość": "Bardzo długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Nadziewająca" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Nadziewająca.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Włócznia 15 s", "to": "(2R)Pika 18 s" }
+    ],
+    "see": ["cecha-broni-nadziewajaca"]
+  },
+  {
+    "id": "bron-pika",
+    "title": "Pika",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "18 s", "Obc.": "4", "Dostępność": "Rzadka", "Długość": "Ogromna", "Obrażenia": "+BS+4", "Zalety i Wady": "Nadziewająca" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Nadziewająca.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Pika 18 s", "to": "(2R)Kostur 3 s" }
+    ],
+    "see": ["cecha-broni-nadziewajaca"]
+  },
+  {
+    "id": "bron-kostur",
+    "title": "Kostur",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "3 s", "Obc.": "2", "Dostępność": "Powszechna", "Długość": "Długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Ogłuszający, Parujący" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Ogłuszający, Parujący.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Kostur 3 s", "to": "DWURĘCZNA" }
+    ],
+    "see": ["cecha-broni-ogluszajaca", "cecha-broni-parujaca"]
+  },
+  {
+    "id": "bron-poltorak",
+    "title": "Półtorak",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "8 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+5", "Zalety i Wady": "Parujący, Przebijający" },
+    "summary": "Obrażenia **+BS+5**, **dwuręczna**; Parujący, Przebijający.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Półtorak 8 ZK", "to": "(2R)Wielki topór 4 ZK" }
+    ],
+    "see": ["cecha-broni-parujaca", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-wielki-topor",
+    "title": "Wielki topór",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "4 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+6", "Zalety i Wady": "Ciężki, Druzgoczący, Rąbiący" },
+    "summary": "Obrażenia **+BS+6**, **dwuręczna**; Ciężki, Druzgoczący, Rąbiący.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Wielki topór 4 ZK", "to": "(2R)Nadziak 9 s" }
+    ],
+    "see": ["cecha-broni-ciezka", "cecha-broni-druzgoczaca", "cecha-broni-rabiaca"]
+  },
+  {
+    "id": "bron-nadziak",
+    "title": "Nadziak",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "9 s", "Obc.": "3", "Dostępność": "Powszechna", "Długość": "Średnia", "Obrażenia": "+BS+5", "Zalety i Wady": "Nadziewający, Powolny, Przebijający" },
+    "summary": "Obrażenia **+BS+5**, **dwuręczna**; Nadziewający, Powolny, Przebijający.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Nadziak 9 s", "to": "(2R)Młot bojowy 3 ZK" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-powolna", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-mlot-bojowy",
+    "title": "Młot bojowy",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "3 ZK", "Obc.": "3", "Dostępność": "Powszechna", "Długość": "Średnia", "Obrażenia": "+BS+6", "Zalety i Wady": "Ogłuszający, Powolny, Przebijający" },
+    "summary": "Obrażenia **+BS+6**, **dwuręczna**; Ogłuszający, Powolny, Przebijający.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Młot bojowy 3 ZK", "to": "(2R)Miecz dwuręczny 10 ZK" }
+    ],
+    "see": ["cecha-broni-ogluszajaca", "cecha-broni-powolna", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-miecz-dwureczny",
+    "title": "Miecz dwuręczny",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "10 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+5", "Zalety i Wady": "Przebijający, Rąbiący" },
+    "summary": "Obrażenia **+BS+5**, **dwuręczna**; Przebijający, Rąbiący.",
+    "refs": [
+      { "src": "core", "page": 294, "from": "Miecz dwuręczny 10 ZK", "to": "* Kopie liczą się" }
+    ],
+    "see": ["cecha-broni-przebijajaca", "cecha-broni-rabiaca"]
+  },
+  {
+    "id": "bron-garlacz",
+    "title": "Garłacz",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Zasięg": "20 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "2 / 10 / 20 / 40 / 60 m", "Obrażenia": "+8", "Zalety i Wady": "Niebezpieczny, Przeładowanie 2, Odłamkowy 3" },
+    "summary": "Obrażenia **+8**, **dwuręczna**; Niebezpieczny, Przeładowanie 2, Odłamkowy 3.\n\nKażda broń prochowa ma też Zalety **Prochowa** i **Przebijająca**. Umiejętność Broń Zasięgowa (Eksperymentalna) też pozwala strzelać bez kary. Garłacz strzela śrutem, reszta pociskami.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Garłacz* 2 ZK", "to": "(2R)Muszkiet hochlandzki* 100 ZK" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-odlamkowa", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-muszkiet-hochlandzki",
+    "title": "Muszkiet hochlandzki",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "places": ["hochland"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "100 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Zasięg": "100 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "10 / 50 / 100 / 200 / 300 m", "Obrażenia": "+9", "Zalety i Wady": "Celny, Precyzyjny, Przeładowanie 4" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Celny, Precyzyjny, Przeładowanie 4.\n\nKażda broń prochowa ma też Zalety **Prochowa** i **Przebijająca**. Umiejętność Broń Zasięgowa (Eksperymentalna) też pozwala strzelać bez kary. Garłacz strzela śrutem, reszta pociskami.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Muszkiet hochlandzki* 100 ZK", "to": "(2R)Rusznica* 4 ZK" }
+    ],
+    "see": ["cecha-broni-celna", "cecha-broni-precyzyjna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-rusznica",
+    "title": "Rusznica",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "4 ZK", "Obc.": "2", "Dostępność": "Ograniczona", "Zasięg": "50 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "5 / 25 / 50 / 100 / 150 m", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczny, Przeładowanie 3" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Niebezpieczny, Przeładowanie 3.\n\nKażda broń prochowa ma też Zalety **Prochowa** i **Przebijająca**. Umiejętność Broń Zasięgowa (Eksperymentalna) też pozwala strzelać bez kary. Garłacz strzela śrutem, reszta pociskami.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Rusznica* 4 ZK", "to": "Pistolet* 8 ZK" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-pistolet",
+    "title": "Pistolet",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "8 ZK", "Obc.": "0", "Dostępność": "Rzadka", "Zasięg": "20 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "2 / 10 / 20 / 40 / 60 m", "Obrażenia": "+8", "Zalety i Wady": "Pistolet, Przeładowanie 1" },
+    "summary": "Obrażenia **+8**; Pistolet, Przeładowanie 1.\n\nKażda broń prochowa ma też Zalety **Prochowa** i **Przebijająca**. Umiejętność Broń Zasięgowa (Eksperymentalna) też pozwala strzelać bez kary. Garłacz strzela śrutem, reszta pociskami.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Pistolet* 8 ZK", "to": "ŁUKI" }
+    ],
+    "see": ["cecha-broni-pistolet", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-luk-elfi",
+    "title": "Łuk elfi",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "groups": ["wysokie-elfy", "lesne-elfy"],
+    "facts": { "Kategoria": "Zasięgowa – Łuki (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Łuki)", "Cena": "10 ZK", "Obc.": "2", "Dostępność": "Egzotyczna", "Zasięg": "150 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "15 / 75 / 150 / 300 / 450 m", "Obrażenia": "+BS+4", "Zalety i Wady": "Przebijający, Precyzyjny" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Przebijający, Precyzyjny.\n\nBez tej Specjalizacji nie wykonasz Testu.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Łuk elfi 10 ZK", "to": "(2R)Łuk długi 5 ZK" }
+    ],
+    "see": ["cecha-broni-przebijajaca", "cecha-broni-precyzyjna"]
+  },
+  {
+    "id": "bron-luk-dlugi",
+    "title": "Łuk długi",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Łuki (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Łuki)", "Cena": "5 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Zasięg": "100 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "10 / 50 / 100 / 200 / 300 m", "Obrażenia": "+BS+4", "Zalety i Wady": "Przebijający" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Przebijający.\n\nBez tej Specjalizacji nie wykonasz Testu.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Łuk długi 5 ZK", "to": "(2R)Łuk 4 ZK" }
+    ],
+    "see": ["cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-luk",
+    "title": "Łuk",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Łuki (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Łuki)", "Cena": "4 ZK", "Obc.": "2", "Dostępność": "Powszechna", "Zasięg": "50 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "5 / 25 / 50 / 100 / 150 m", "Obrażenia": "+BS+3", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+BS+3**, **dwuręczna**.\n\nBez tej Specjalizacji nie wykonasz Testu.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Łuk 4 ZK", "to": "(2R)Krótki łuk 3 ZK" }
+    ],
+    "see": []
+  },
+  {
+    "id": "bron-krotki-luk",
+    "title": "Krótki łuk",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Łuki (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Łuki)", "Cena": "3 ZK", "Obc.": "1", "Dostępność": "Powszechna", "Zasięg": "20 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "2 / 10 / 20 / 40 / 60 m", "Obrażenia": "+BS+2", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+BS+2**, **dwuręczna**.\n\nBez tej Specjalizacji nie wykonasz Testu.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Krótki łuk 3 ZK", "to": "KUSZE" }
+    ],
+    "see": []
+  },
+  {
+    "id": "bron-kusza-pistoletowa",
+    "title": "Kusza pistoletowa",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Kusze", "Umiejętność": "Broń Zasięgowa (Kusze)", "Cena": "6 ZK", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "10 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "1 / 5 / 10 / 20 / 30 m", "Obrażenia": "+7", "Zalety i Wady": "Pistolet" },
+    "summary": "Obrażenia **+7**; Pistolet.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Kusza pistoletowa 6 ZK", "to": "(2R)Ciężka kusza 7 ZK" }
+    ],
+    "see": ["cecha-broni-pistolet"]
+  },
+  {
+    "id": "bron-ciezka-kusza",
+    "title": "Ciężka kusza",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Kusze (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Kusze)", "Cena": "7 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Zasięg": "100 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "10 / 50 / 100 / 200 / 300 m", "Obrażenia": "+9", "Zalety i Wady": "Przebijająca, Przeładowanie 2" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Przebijająca, Przeładowanie 2.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Ciężka kusza 7 ZK", "to": "(2R)Kusza 5 ZK" }
+    ],
+    "see": ["cecha-broni-przebijajaca", "cecha-broni-przeladowanie"]
+  },
+  {
+    "id": "bron-kusza",
+    "title": "Kusza",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Kusze (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Kusze)", "Cena": "5 ZK", "Obc.": "2", "Dostępność": "Powszechna", "Zasięg": "60 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "6 / 30 / 60 / 120 / 180 m", "Obrażenia": "+9", "Zalety i Wady": "Przeładowanie 1" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Przeładowanie 1.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Kusza 5 ZK", "to": "EKSPERYMENTALNA" }
+    ],
+    "see": ["cecha-broni-przeladowanie"]
+  },
+  {
+    "id": "bron-rusznica-samopowtarzalna",
+    "title": "Rusznica samopowtarzalna",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Eksperymentalna (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Eksperymentalna)", "Cena": "10 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Zasięg": "30 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "3 / 15 / 30 / 60 / 90 m", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczny, Przeładowanie 5, Wielostrzał 4" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Niebezpieczny, Przeładowanie 5, Wielostrzał 4.\n\nMa też Zalety **Prochowa** i **Przebijająca**. Z Umiejętnością Broń Zasięgowa (Prochowa) można strzelać, ale Zalety przepadają (Wady działają).",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Rusznica samopowtarzalna* 10 ZK", "to": "Pistolet samopowtarzalny* 15 ZK" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-wielostrzal", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-pistolet-samopowtarzalny",
+    "title": "Pistolet samopowtarzalny",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Eksperymentalna", "Umiejętność": "Broń Zasięgowa (Eksperymentalna)", "Cena": "15 ZK", "Obc.": "1", "Dostępność": "Rzadka", "Zasięg": "10 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "1 / 5 / 10 / 20 / 30 m", "Obrażenia": "+8", "Zalety i Wady": "Niebezpieczny, Pistolet, Przeładowanie 4, Wielostrzał 4" },
+    "summary": "Obrażenia **+8**; Niebezpieczny, Pistolet, Przeładowanie 4, Wielostrzał 4.\n\nMa też Zalety **Prochowa** i **Przebijająca**. Z Umiejętnością Broń Zasięgowa (Prochowa) można strzelać, ale Zalety przepadają (Wady działają).",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Pistolet samopowtarzalny* 15 ZK", "to": "OPLĄTUJĄCA" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-pistolet", "cecha-broni-przeladowanie", "cecha-broni-wielostrzal", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+  },
+  {
+    "id": "bron-arkan",
+    "title": "Arkan",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Oplątująca", "Umiejętność": "Broń Zasięgowa (Oplątująca)", "Cena": "6 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "BS×2", "Obrażenia": "–", "Zalety i Wady": "Unieruchamiający" },
+    "summary": "Obrażenia **–**; Unieruchamiający.\n\nBrak zakresów zasięgu – broń działa tylko na podany dystans.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Arkan 6 s", "to": "Bicz 5 s" }
+    ],
+    "see": ["cecha-broni-unieruchamiajaca"]
+  },
+  {
+    "id": "bron-bicz",
+    "title": "Bicz",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Oplątująca", "Umiejętność": "Broń Zasięgowa (Oplątująca)", "Cena": "5 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "6 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "1 / 3 / 6 / 12 / 18 m", "Obrażenia": "+BS+2", "Zalety i Wady": "Unieruchamiający" },
+    "summary": "Obrażenia **+BS+2**; Unieruchamiający.\n\nBrak zakresów zasięgu – broń działa tylko na podany dystans.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Bicz 5 s", "to": "MATERIAŁY WYBUCHOWE" }
+    ],
+    "see": ["cecha-broni-unieruchamiajaca"]
+  },
+  {
+    "id": "bron-bomba",
+    "title": "Bomba",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Materiały wybuchowe", "Umiejętność": "Broń Zasięgowa (Materiały Wybuchowe)", "Cena": "3 ZK", "Obc.": "0", "Dostępność": "Rzadka", "Zasięg": "BS", "Obrażenia": "+12", "Zalety i Wady": "Druzgocząca, Niebezpieczna, Odłamkowa 5" },
+    "summary": "Obrażenia **+12**; Druzgocząca, Niebezpieczna, Odłamkowa 5.\n\nUmiejętność Broń Zasięgowa (Eksperymentalna) też pozwala ich używać bez kary.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Bomba 3 ZK", "to": "Ładunek zapalający 1 ZK" }
+    ],
+    "see": ["cecha-broni-druzgoczaca", "cecha-broni-niebezpieczna", "cecha-broni-odlamkowa"]
+  },
+  {
+    "id": "bron-ladunek-zapalajacy",
+    "title": "Ładunek zapalający",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Materiały wybuchowe", "Umiejętność": "Broń Zasięgowa (Materiały Wybuchowe)", "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "BS", "Obrażenia": "Specjalne: cel dostaje 1+PS Stanów Podpalenie", "Zalety i Wady": "Niebezpieczny, Odłamkowy 4" },
+    "summary": "Obrażenia **Specjalne: cel dostaje 1+PS Stanów Podpalenie**; Niebezpieczny, Odłamkowy 4.\n\nUmiejętność Broń Zasięgowa (Eksperymentalna) też pozwala ich używać bez kary.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Ładunek zapalający 1 ZK", "to": "PROCE" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-odlamkowa"]
+  },
+  {
+    "id": "bron-proca",
+    "title": "Proca",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Proce", "Umiejętność": "Broń Zasięgowa (Proce)", "Cena": "1 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "60 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "6 / 30 / 60 / 120 / 180 m", "Obrażenia": "+6", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+6**.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Proca 1 s", "to": "(2R)Proca drzewcowa 4 s" }
+    ],
+    "see": []
+  },
+  {
+    "id": "bron-proca-drzewcowa",
+    "title": "Proca drzewcowa",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Proce (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Proce)", "Cena": "4 s", "Obc.": "2", "Dostępność": "Ograniczona", "Zasięg": "100 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "10 / 50 / 100 / 200 / 300 m", "Obrażenia": "+7", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+7**, **dwuręczna**.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Proca drzewcowa 4 s", "to": "MIOTANA" }
+    ],
+    "see": []
+  },
+  {
+    "id": "bron-bolas",
+    "title": "Bolas",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Miotana", "Umiejętność": "Broń Zasięgowa (Miotana)", "Cena": "10 s", "Obc.": "0", "Dostępność": "Rzadka", "Zasięg": "BS×3", "Obrażenia": "+BS", "Zalety i Wady": "Unieruchamiające" },
+    "summary": "Obrażenia **+BS**; Unieruchamiające.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Bolas 10 s", "to": "Strzałka 2 s" }
+    ],
+    "see": ["cecha-broni-unieruchamiajaca"]
+  },
+  {
+    "id": "bron-strzalka",
+    "title": "Strzałka",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Miotana", "Umiejętność": "Broń Zasięgowa (Miotana)", "Cena": "2 s", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "BS×2", "Obrażenia": "+BS+1", "Zalety i Wady": "Nadziewająca" },
+    "summary": "Obrażenia **+BS+1**; Nadziewająca.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Strzałka 2 s", "to": "Oszczep 10 s" }
+    ],
+    "see": ["cecha-broni-nadziewajaca"]
+  },
+  {
+    "id": "bron-oszczep",
+    "title": "Oszczep",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Miotana", "Umiejętność": "Broń Zasięgowa (Miotana)", "Cena": "10 s 6 p", "Obc.": "1", "Dostępność": "Ograniczona", "Zasięg": "BS×3", "Obrażenia": "+BS+3", "Zalety i Wady": "Nadziewający" },
+    "summary": "Obrażenia **+BS+3**; Nadziewający.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Oszczep 10 s", "to": "Kamień darmo" }
+    ],
+    "see": ["cecha-broni-nadziewajaca"]
+  },
+  {
+    "id": "bron-kamien",
+    "title": "Kamień",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Miotana", "Umiejętność": "Broń Zasięgowa (Miotana)", "Cena": "darmo", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "BS×3", "Obrażenia": "+BS+0", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+BS+0**.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Kamień darmo", "to": "Topór do rzucania 1 ZK" }
+    ],
+    "see": []
+  },
+  {
+    "id": "bron-topor-do-rzucania",
+    "title": "Topór do rzucania",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Miotana", "Umiejętność": "Broń Zasięgowa (Miotana)", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Powszechna", "Zasięg": "BS×2", "Obrażenia": "+BS+3", "Zalety i Wady": "Rąbiący" },
+    "summary": "Obrażenia **+BS+3**; Rąbiący.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Topór do rzucania 1 ZK", "to": "Nóż do rzucania 18 s" }
+    ],
+    "see": ["cecha-broni-rabiaca"]
+  },
+  {
+    "id": "bron-noz-do-rzucania",
+    "title": "Nóż do rzucania",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa"],
+    "facts": { "Kategoria": "Zasięgowa – Miotana", "Umiejętność": "Broń Zasięgowa (Miotana)", "Cena": "18 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "BS×2", "Obrażenia": "+BS+2", "Zalety i Wady": "–" },
+    "summary": "Obrażenia **+BS+2**.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "refs": [
+      { "src": "core", "page": 295, "from": "Nóż do rzucania 18 s", "to": "* Każda Broń Prochowa" }
+    ],
+    "see": []
+  },
+  {
+    "id": "amunicja-srut-i-proch",
+    "title": "Śrut i proch (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "3 s 3 p", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Odłamkowy +1" },
+    "summary": "Amunicja (prochowa i eksperymentalna); w nawiasie – liczba sztuk w cenie. Zasięg **jak broń**, Obrażenia **–**, Zalety: Odłamkowy +1.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Śrut i proch (12) 3 s", "to": "Pocisk i proch (12) 3 s" }
+    ],
+    "see": ["cecha-broni-odlamkowa"]
+  },
+  {
+    "id": "amunicja-pocisk-i-proch",
+    "title": "Pocisk i proch (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "3 s 3 p", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "+1", "Zalety i Wady": "Nadziewający, Przekłuwający" },
+    "summary": "Amunicja (prochowa i eksperymentalna); w nawiasie – liczba sztuk w cenie. Zasięg **jak broń**, Obrażenia **+1**, Zalety: Nadziewający, Przekłuwający.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Pocisk i proch (12) 3 s", "to": "Improwizowany śrut i proch (1) 3 p" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca"]
+  },
+  {
+    "id": "amunicja-improwizowany-srut-i-proch",
+    "title": "Improwizowany śrut i proch (1)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "3 p", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "połowa zasięgu broni", "Obrażenia": "–", "Zalety i Wady": "–" },
+    "summary": "Amunicja (prochowa i eksperymentalna); w nawiasie – liczba sztuk w cenie. Zasięg **połowa zasięgu broni**, Obrażenia **–**.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Improwizowany śrut i proch (1) 3 p", "to": "ŁUKI" }
+    ],
+    "see": []
+  },
+  {
+    "id": "amunicja-strzala",
+    "title": "Strzała (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "facts": { "Kategoria": "Amunicja – łuki", "Cena": "5 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Nadziewająca" },
+    "summary": "Amunicja (łuki); w nawiasie – liczba sztuk w cenie. Zasięg **jak broń**, Obrażenia **–**, Zalety: Nadziewająca.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Strzała (12) 5 s", "to": "Strzała elfia (1) 6 s" }
+    ],
+    "see": ["cecha-broni-nadziewajaca"]
+  },
+  {
+    "id": "amunicja-strzala-elfia",
+    "title": "Strzała elfia (1)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "groups": ["wysokie-elfy", "lesne-elfy"],
+    "facts": { "Kategoria": "Amunicja – łuki", "Cena": "6 s", "Obc.": "0", "Dostępność": "Egzotyczna", "Zasięg": "+50", "Obrażenia": "+1", "Zalety i Wady": "Celna, Nadziewająca, Przekłuwająca" },
+    "summary": "Amunicja (łuki); w nawiasie – liczba sztuk w cenie. Zasięg **+50**, Obrażenia **+1**, Zalety: Celna, Nadziewająca, Przekłuwająca.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Strzała elfia (1) 6 s", "to": "KUSZE" }
+    ],
+    "see": ["cecha-broni-celna", "cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca"]
+  },
+  {
+    "id": "amunicja-belt",
+    "title": "Bełt (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "facts": { "Kategoria": "Amunicja – kusze", "Cena": "5 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Nadziewająca" },
+    "summary": "Amunicja (kusze); w nawiasie – liczba sztuk w cenie. Zasięg **jak broń**, Obrażenia **–**, Zalety: Nadziewająca.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Bełt (12) 5 s", "to": "PROCE" }
+    ],
+    "see": ["cecha-broni-nadziewajaca"]
+  },
+  {
+    "id": "amunicja-pocisk-olowiany",
+    "title": "Pocisk ołowiany (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "facts": { "Kategoria": "Amunicja – proce", "Cena": "4 p", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "−10", "Obrażenia": "+1", "Zalety i Wady": "Ogłuszający" },
+    "summary": "Amunicja (proce); w nawiasie – liczba sztuk w cenie. Zasięg **−10**, Obrażenia **+1**, Zalety: Ogłuszający.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Pocisk ołowiany (12) 4 p", "to": "Pocisk kamienny (12) 2 p" }
+    ],
+    "see": ["cecha-broni-ogluszajaca"]
+  },
+  {
+    "id": "amunicja-pocisk-kamienny",
+    "title": "Pocisk kamienny (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "facts": { "Kategoria": "Amunicja – proce", "Cena": "2 p", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Ogłuszający" },
+    "summary": "Amunicja (proce); w nawiasie – liczba sztuk w cenie. Zasięg **jak broń**, Obrażenia **–**, Zalety: Ogłuszający.",
+    "refs": [
+      { "src": "core", "page": 296, "from": "Pocisk kamienny (12)" }
+    ],
+    "see": ["cecha-broni-ogluszajaca"]
+  },
+  {
+    "id": "pancerz-skorzana-kurta",
+    "title": "Skórzana kurta",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Miękka skóra", "Cena": "12 s", "Obc.": "1", "Dostępność": "Powszechna", "Kara": "–", "Lokacja": "ramiona, korpus", "PP": "1", "Zalety i Wady": "–" },
+    "summary": "**1 PP** – ramiona, korpus.\n\nMiękką skórę można nosić bez kary pod każdym innym pancerzem.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Skórzana kurta 12 s", "to": "Skórzany kaftan 10 s" }
+    ],
+    "see": []
+  },
+  {
+    "id": "pancerz-skorzany-kaftan",
+    "title": "Skórzany kaftan",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Miękka skóra", "Cena": "10 s", "Obc.": "1", "Dostępność": "Powszechna", "Kara": "–", "Lokacja": "korpus", "PP": "1", "Zalety i Wady": "–" },
+    "summary": "**1 PP** – korpus.\n\nMiękką skórę można nosić bez kary pod każdym innym pancerzem.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Skórzany kaftan 10 s", "to": "Skórzane nogawice 14 s" }
+    ],
+    "see": []
+  },
+  {
+    "id": "pancerz-skorzane-nogawice",
+    "title": "Skórzane nogawice",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Miękka skóra", "Cena": "14 s", "Obc.": "1", "Dostępność": "Powszechna", "Kara": "–", "Lokacja": "nogi", "PP": "1", "Zalety i Wady": "–" },
+    "summary": "**1 PP** – nogi.\n\nMiękką skórę można nosić bez kary pod każdym innym pancerzem.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Skórzane nogawice 14 s", "to": "Skórzany hełm 8 s" }
+    ],
+    "see": []
+  },
+  {
+    "id": "pancerz-skorzany-helm",
+    "title": "Skórzany hełm",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Miękka skóra", "Cena": "8 s", "Obc.": "0", "Dostępność": "Powszechna", "Kara": "–", "Lokacja": "głowa", "PP": "1", "Zalety i Wady": "Częściowy" },
+    "summary": "**1 PP** – głowa; Częściowy.\n\nMiękką skórę można nosić bez kary pod każdym innym pancerzem.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Skórzany hełm 8 s", "to": "Kolet 18 s" }
+    ],
+    "see": ["cecha-pancerza-czesciowy"]
+  },
+  {
+    "id": "pancerz-kolet",
+    "title": "Kolet",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Skóra hartowana", "Cena": "18 s", "Obc.": "2", "Dostępność": "Ograniczona", "Kara": "–", "Lokacja": "korpus", "PP": "2", "Zalety i Wady": "Wrażliwe punkty" },
+    "summary": "**2 PP** – korpus; Wrażliwe punkty.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Kolet 18 s", "to": "Nogawice kolcze 2 ZK" }
+    ],
+    "see": ["cecha-pancerza-wrazliwe-punkty"]
+  },
+  {
+    "id": "pancerz-nogawice-kolcze",
+    "title": "Nogawice kolcze",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Kolczugi", "Cena": "2 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Kara": "–", "Lokacja": "nogi", "PP": "2", "Zalety i Wady": "Giętkie" },
+    "summary": "**2 PP** – nogi; Giętkie.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Nogawice kolcze 2 ZK", "to": "Kolczuga 3 ZK" }
+    ],
+    "see": ["cecha-pancerza-gietki"]
+  },
+  {
+    "id": "pancerz-kolczuga",
+    "title": "Kolczuga",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Kolczugi", "Cena": "3 ZK", "Obc.": "3", "Dostępność": "Powszechna", "Kara": "–", "Lokacja": "ramiona, korpus", "PP": "2", "Zalety i Wady": "Giętka" },
+    "summary": "**2 PP** – ramiona, korpus; Giętka.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Kolczuga 3 ZK", "to": "Czepiec kolczy 1 ZK" }
+    ],
+    "see": ["cecha-pancerza-gietki"]
+  },
+  {
+    "id": "pancerz-czepiec-kolczy",
+    "title": "Czepiec kolczy",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Kolczugi", "Cena": "1 ZK", "Obc.": "2", "Dostępność": "Ograniczona", "Kara": "−10 do Percepcji", "Lokacja": "głowa", "PP": "2", "Zalety i Wady": "Częściowy, Giętki" },
+    "summary": "**2 PP** – głowa; kara −10 do Percepcji; Częściowy, Giętki.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Czepiec kolczy 1 ZK", "to": "Kaftan kolczy 2 ZK" }
+    ],
+    "see": ["cecha-pancerza-czesciowy", "cecha-pancerza-gietki"]
+  },
+  {
+    "id": "pancerz-kaftan-kolczy",
+    "title": "Kaftan kolczy",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Kolczugi", "Cena": "2 ZK", "Obc.": "2", "Dostępność": "Ograniczona", "Kara": "–", "Lokacja": "korpus", "PP": "2", "Zalety i Wady": "Giętki" },
+    "summary": "**2 PP** – korpus; Giętki.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Kaftan kolczy 2 ZK", "to": "Napierśnik 10 ZK" }
+    ],
+    "see": ["cecha-pancerza-gietki"]
+  },
+  {
+    "id": "pancerz-napiersnik",
+    "title": "Napierśnik",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Płytowe", "Cena": "10 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Kara": "–", "Lokacja": "korpus", "PP": "2", "Zalety i Wady": "Nieprzebijalny, Wrażliwe punkty" },
+    "summary": "**2 PP** – korpus; Nieprzebijalny, Wrażliwe punkty.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**. Naprawa samodzielna wymaga też Warsztatu.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Napierśnik 10 ZK", "to": "Hełm otwarty 2 ZK" }
+    ],
+    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty"]
+  },
+  {
+    "id": "pancerz-helm-otwarty",
+    "title": "Hełm otwarty",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Płytowe", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Powszechna", "Kara": "−10 do Percepcji", "Lokacja": "głowa", "PP": "2", "Zalety i Wady": "Częściowy" },
+    "summary": "**2 PP** – głowa; kara −10 do Percepcji; Częściowy.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**. Naprawa samodzielna wymaga też Warsztatu.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Hełm otwarty 2 ZK", "to": "Naramienniki 8 ZK" }
+    ],
+    "see": ["cecha-pancerza-czesciowy"]
+  },
+  {
+    "id": "pancerz-naramienniki",
+    "title": "Naramienniki",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Płytowe", "Cena": "8 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Kara": "–", "Lokacja": "ramiona", "PP": "2", "Zalety i Wady": "Nieprzebijalne, Wrażliwe punkty" },
+    "summary": "**2 PP** – ramiona; Nieprzebijalne, Wrażliwe punkty.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**. Naprawa samodzielna wymaga też Warsztatu.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Naramienniki 8 ZK", "to": "Nagolenniki płytowe 10 ZK" }
+    ],
+    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty"]
+  },
+  {
+    "id": "pancerz-nagolenniki-plytowe",
+    "title": "Nagolenniki płytowe",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Płytowe", "Cena": "10 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Kara": "−10 do Skradania", "Lokacja": "nogi", "PP": "2", "Zalety i Wady": "Nieprzebijalne, Wrażliwe punkty" },
+    "summary": "**2 PP** – nogi; kara −10 do Skradania; Nieprzebijalne, Wrażliwe punkty.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**. Naprawa samodzielna wymaga też Warsztatu.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Nagolenniki płytowe 10 ZK", "to": "Hełm 3 ZK" }
+    ],
+    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty"]
+  },
+  {
+    "id": "pancerz-helm",
+    "title": "Hełm",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "walka"],
+    "facts": { "Typ": "Płytowe", "Cena": "3 ZK", "Obc.": "2", "Dostępność": "Rzadka", "Kara": "−20 do Percepcji", "Lokacja": "głowa", "PP": "2", "Zalety i Wady": "Nieprzebijalny, Wrażliwe punkty" },
+    "summary": "**2 PP** – głowa; kara −20 do Percepcji; Nieprzebijalny, Wrażliwe punkty.\n\nKażdy noszony element kolczy lub płytowy: **−10 do Skradania**. Naprawa samodzielna wymaga też Warsztatu.\n\nNoszony pancerz: Obciążenie −1.",
+    "refs": [
+      { "src": "core", "page": 300, "from": "Hełm 3 ZK", "to": "* Miękka Skóra może" }
+    ],
+    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty"]
+  },
+  {
+    "id": "przedmiot-oponcza",
+    "title": "Opończa",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zimno", "pogoda", "ubranie"],
+    "facts": { "Cena": "18 s", "Obc.": "1", "Dostępność": "Powszechna" },
+    "summary": "Chroni przed złą pogodą i **zimnem** – bez opończy (lub podobnego okrycia) otrzymujesz kary z powodu zimna (s. 181). Zwykły **płaszcz** (10 s, Obc. 1) chroni tylko przed pogodą.",
+    "refs": [
+      { "src": "core", "page": 302, "from": "Opończa: Chroni", "to": "Płaszcz: Chroni" }
+    ],
+    "see": ["urazy-pogoda"]
+  },
+  {
+    "id": "przedmiot-przeslawne-piwo-bugmana",
+    "title": "Przesławne Piwo Bugmana",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "alkohol", "strach", "karczma"],
+    "groups": ["krasnoludy"],
+    "facts": { "Cena": "9 p (pół litra)", "Obc.": "0", "Dostępność": "Egzotyczna" },
+    "summary": "Krasnoludzkie piwo z browaru Josefa Bugmana. Kubek = **4 porcje** zwykłego piwa (Mocna Głowa, s. 123) i **odporność na Testy Strachu przez 1k10 godzin**.",
+    "refs": [
+      { "src": "core", "page": 302, "from": "Przesławne Piwo Bugmana: Kupcy", "to": "Beczułka piwa: Pojemność" }
+    ],
+    "see": ["umiejetnosc-mocna-glowa"]
+  },
+  {
+    "id": "przedmiot-kajdany",
+    "title": "Kajdany",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "sąd i kara", "narzędzia"],
+    "facts": { "Cena": "18 s", "Obc.": "0", "Dostępność": "Ograniczona" },
+    "summary": "Próba uwolnienia: więzień otrzymuje **1 obrażenie** i musi zdać **Bardzo Trudny (−30) Test Siły**.",
+    "refs": [
+      { "src": "core", "page": 303, "from": "Kajdany: Jeżeli", "to": "Sidła na zwierzęta: Używane" }
+    ]
+  },
+  {
+    "id": "przedmiot-soczewki-do-czytania",
+    "title": "Soczewki do czytania",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "śledztwo", "percepcja", "narzędzia"],
+    "facts": { "Cena": "3 ZK", "Obc.": "0", "Dostępność": "Rzadka" },
+    "summary": "**+20** do Testów Czytania/Pisania przy drobnym lub nieczytelnym tekście oraz do Testów **Percepcji** przy szukaniu szczegółów (sekretne drzwi, schowki).",
+    "refs": [
+      { "src": "core", "page": 303, "from": "Soczewki do czytania: Szklane", "to": "Wytrychy: Wybór" }
+    ]
+  },
+  {
+    "id": "przedmiot-wytrychy",
+    "title": "Wytrychy",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "przestępstwo", "otwieranie zamków", "narzędzia"],
+    "facts": { "Cena": "15 s", "Obc.": "0", "Dostępność": "Ograniczona" },
+    "summary": "Pozwalają używać Umiejętności **Otwieranie Zamków** **bez kar**.",
+    "refs": [
+      { "src": "core", "page": 303, "from": "Wytrychy: Wybór", "to": "Przedmiot Cena Obc. Dostępność Bosak" }
+    ],
+    "see": ["umiejetnosc-otwieranie-zamkow"]
+  },
+  {
+    "id": "przedmiot-zestaw-na-zatrucia",
+    "title": "Zestaw na zatrucia",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "trucizna", "leczenie", "rany i leczenie"],
+    "facts": { "Cena": "3 ZK", "Obc.": "0", "Dostępność": "Ograniczona" },
+    "summary": "Nożyk, zioła, słoik pijawek. Udany Test **Leczenia** z zestawem usuwa **wszystkie Stany Zatrucie**; kuracja trwa co najmniej **2 Rundy**.",
+    "refs": [
+      { "src": "core", "page": 304, "from": "Zestaw na zatrucia: Zawiera", "to": "KSIĘGI I DOKUMENTY" }
+    ],
+    "see": ["stany-zatrucie"]
+  },
+  {
+    "id": "przedmiot-zestaw-do-charakteryzacji",
+    "title": "Zestaw do charakteryzacji",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "przebranie", "występy"],
+    "facts": { "Cena": "6 s 6 p", "Obc.": "0", "Dostępność": "Ograniczona" },
+    "summary": "Rekwizyty na **4 przebrania** (peruki, makijaż, wosk, sztuczna krew, protezy) – dla Umiejętności **Występy (Aktorstwo)**.",
+    "refs": [
+      { "src": "core", "page": 304, "from": "Zestaw do charakteryzacji: Zawiera", "to": "Zestaw do pisania: Zawiera" }
+    ]
+  },
+  {
+    "id": "przedmiot-ksiega-magii",
+    "title": "Księga magii",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "czarowanie", "księgi", "kolegia magii"],
+    "groups": ["magowie"],
+    "facts": { "Cena": "20 ZK", "Obc.": "1", "Dostępność": "Egzotyczna" },
+    "summary": "Księgi zaklęć spisują czarodzieje; często zamykane na klucz, czasem chronione magicznymi alarmami lub pieczęciami. **Posiadanie bez licencji Kolegiów Magii = herezja.**",
+    "refs": [
+      { "src": "core", "page": 304, "from": "Księga, magia: Księgi", "to": "Księga, medycyna: Teksty" }
+    ]
+  },
+  {
+    "id": "przedmiot-narzedzia-pracy-i-warsztat",
+    "title": "Narzędzia Pracy i Warsztat",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "rzemiosło", "narzędzia", "naprawa"],
+    "facts": { "Narzędzia Pracy": "3 ZK, Obc. 1, Rzadka", "Warsztat": "80 ZK, nie da się nosić, Egzotyczna" },
+    "summary": "**Narzędzia Pracy** – potrzebne do Testu **Rzemiosła** przy wytwarzaniu lub naprawie. **Warsztat** – do większych projektów (wyrób nowego wyposażenia, naprawa > 1 punktu uszkodzeń, naprawa zbroi płytowej).\n\nZestawy: **Aptekarz** (moździerz, łyżki, słoiki, waga; warsztat: palniki, składniki), **Artysta** (pędzle, farby, dłuta; sztalugi, materiały), **Inżynier** (klepsydra, przymiar, lont, cyrkiel; wielokrążki, deski kreślarskie), **Lekarz** (igły, szwy, bandaże, skalpel; stół operacyjny), **Nawigator** (kwadrant, astrolabium, kompasy, sonda), **Rzemieślnik** – np. grawer, kowal, stolarz, **Zielarz** (moździerz, sekator, rękawice; suszarnie, filtry).",
+    "refs": [
+      { "src": "core", "page": 305, "from": "NARZĘDZIA PRACY I WARSZTATY" }
+    ],
+    "see": ["zajecie-wytworstwo"]
+  },
+  {
+    "id": "przedmiot-czarny-lotos",
+    "title": "Czarny lotos",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "trucizna"],
+    "facts": { "Cena": "20 ZK", "Obc.": "0", "Dostępność": "Egzotyczna" },
+    "summary": "Sok z rośliny z dżungli Krain Południowych – do zatruwania ostrzy. Ofiara, która odniesie **≥ 1 obrażenie**, dostaje **2 Stany Zatrucie**; chroni udany **Trudny (−10) Test Odporności**.",
+    "refs": [
+      { "src": "core", "page": 306, "from": "Czarny lotos: Ta", "to": "Dziwnokorzeń: Jeden" }
+    ],
+    "see": ["stany-zatrucie"]
+  },
+  {
+    "id": "przedmiot-dziwnokorzen",
+    "title": "Dziwnokorzeń",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "narkotyki"],
+    "facts": { "Cena": "4 s", "Obc.": "0", "Dostępność": "Rzadka", "Czas trwania": "podczas żucia + 1k10×10 minut" },
+    "summary": "Popularny narkotyk uliczny: euforia, halucynacje. **+10** do Testów **Odporności** i **Siły Woli**, **−10** do Testów **Zwinności**, **Inicjatywy** i **Inteligencji**.",
+    "refs": [
+      { "src": "core", "page": 306, "from": "Dziwnokorzeń: Jeden", "to": "Grzybki Szalonego Kapelusznika: Te" }
+    ]
+  },
+  {
+    "id": "przedmiot-grzybki-szalonego-kapelusznika",
+    "title": "Grzybki Szalonego Kapelusznika",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "narkotyki", "szał bojowy"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Cena": "5 ZK", "Obc.": "0", "Dostępność": "Egzotyczna", "Czas trwania": "podczas żucia + 2k10 minut" },
+    "summary": "Grzyby goblińskich fanatyków. **+10 Siły**, **+4 Żywotności**, Talent **Szał Bojowy**. Po ustąpieniu: **−1k10 Żywotności**. Nie-zielonoskórzy: Wymagający (+0) Test **Odporności** albo **Mniejsza Infekcja**.",
+    "refs": [
+      { "src": "core", "page": 306, "from": "Grzybki Szalonego Kapelusznika: Te", "to": "Korzeń mandragory: Ten" }
+    ],
+    "see": ["talent-szal-bojowy", "choroba-pomniejsza-infekcja"]
+  },
+  {
+    "id": "przedmiot-korzen-mandragory",
+    "title": "Korzeń mandragory",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "narkotyki", "opanowanie"],
+    "facts": { "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Rzadka", "Czas trwania": "podczas żucia + 1k10×10 minut" },
+    "summary": "Silnie uzależniający halucynogen spod szubienic. Co Rundę Test **Siły Woli** decyduje: Akcja **albo** Ruch; **Szybkość o połowę**; **+20** do Testów **Opanowania**.",
+    "refs": [
+      { "src": "core", "page": 306, "from": "Korzeń mandragory: Ten" }
+    ]
+  },
+  {
+    "id": "przedmiot-ksiezycowy-kwiat",
+    "title": "Księżycowy kwiat",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "narkotyki", "choroba", "leczenie"],
+    "places": ["las-laurelorn"],
+    "groups": ["lesne-elfy", "wysokie-elfy"],
+    "facts": { "Cena": "5 ZK", "Obc.": "0", "Dostępność": "Ograniczona", "Czas trwania": "1k10+5 godzin" },
+    "summary": "Suszony mech z lasu Laurelorn. **Elfy**: +30 do Testów opierania się **Czarnej Dżumie**, poza tym bez efektów. Inni (wdychanie oparów): **Bardzo Trudny (−30) Test Siły Woli** – porażka = **Utrata Przytomności**; sukces = **+20 do Opanowania** i Stan **Zmęczenie**. Drodzy lekarze używają go do znieczulenia.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Księżycowy kwiat: Ten", "to": "Pluja: Ten" }
+    ],
+    "see": ["choroba-czarna-dzuma"]
+  },
+  {
+    "id": "przedmiot-pluja",
+    "title": "Pluja",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "narkotyki"],
+    "facts": { "Cena": "1 ZK 5 s", "Obc.": "0", "Dostępność": "Rzadka", "Czas trwania": "1k10 minut" },
+    "summary": "Halucynogen z kameleopijawek z bagien. Wizja czegoś utraconego i pożądanego. **Bardzo Trudny (−30) Test Odporności** – porażka = zatracenie w fantazji (treść ustala MG).",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Pluja: Ten", "to": "Rozkosz Ranalda: Ten" }
+    ]
+  },
+  {
+    "id": "przedmiot-rozkosz-ranalda",
+    "title": "Rozkosz Ranalda",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "narkotyki"],
+    "facts": { "Cena": "18 s", "Obc.": "0", "Dostępność": "Ograniczona", "Czas trwania": "1 dzień" },
+    "summary": "Uzależniający stymulant (siarka, rtęć). Przez **3 godziny**: **Szybkość +1**, **+10** do WW, S, Wt, Zw. Potem do końca dnia: **Szybkość −2**, **−20** do WW, S, Wt, Zw.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Rozkosz Ranalda: Ten", "to": "Sercobój: Łącząc" }
+    ]
+  },
+  {
+    "id": "przedmiot-sercoboj",
+    "title": "Sercobój",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "trucizna"],
+    "facts": { "Cena": "40 ZK", "Obc.": "0", "Dostępność": "Egzotyczna" },
+    "summary": "Bezwonna, bezbarwna trucizna z jadów amfisbeny i dżabersmoka. Po spożyciu **4 Stany Zatrucie**; chroni udany **Trudny (−10) Test Odporności**.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Sercobój: Łącząc", "to": "ZIOŁA I MIKSTURY" }
+    ],
+    "see": ["stany-zatrucie"]
+  },
+  {
+    "id": "przedmiot-eliksir-zywotnosci",
+    "title": "Eliksir żywotności",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zioła", "zmęczenie", "aptekarstwo"],
+    "facts": { "Cena": "18 s", "Obc.": "0", "Dostępność": "Ograniczona" },
+    "summary": "Wypicie **natychmiast usuwa wszystkie Stany Zmęczenie**.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Eliksir żywotności: Wypicie", "to": "Fakstoryl: Nacieranie" }
+    ],
+    "see": ["stany-zmeczenie"]
+  },
+  {
+    "id": "przedmiot-fakstoryl",
+    "title": "Fakstoryl",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zioła", "rany i leczenie", "leczenie"],
+    "facts": { "Cena": "15 s", "Obc.": "0", "Dostępność": "Egzotyczna", "Dawkowanie": "1 dawka na Ranę Krytyczną" },
+    "summary": "Ziołowy koagulant: usuwa **wszystkie Stany Krwawienie bez Testu Leczenia**.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Fakstoryl: Nacieranie", "to": "Kataplazm leczniczy: Ten" }
+    ],
+    "see": ["stany-krwawienie"]
+  },
+  {
+    "id": "przedmiot-kataplazm-leczniczy",
+    "title": "Kataplazm leczniczy",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zioła", "rany i leczenie", "zakażony"],
+    "facts": { "Cena": "12 s", "Obc.": "0", "Dostępność": "Powszechna" },
+    "summary": "Cuchnący okład (łajno, uryna, sigmafoil, tarabet, waleriana). Rana Krytyczna nim obłożona **nie grozi Mniejszą Infekcją**.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Kataplazm leczniczy: Ten", "to": "Mikstura lecznicza: Jeśli" }
+    ],
+    "see": ["choroba-pomniejsza-infekcja"]
+  },
+  {
+    "id": "przedmiot-mikstura-lecznicza",
+    "title": "Mikstura lecznicza",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zioła", "rany i leczenie", "aptekarstwo"],
+    "facts": { "Cena": "10 s", "Obc.": "0", "Dostępność": "Ograniczona", "Dawkowanie": "1 dawka na spotkanie" },
+    "summary": "Jeśli masz **> 0 Żywotności**, natychmiast leczysz tyle punktów, ile wynosi **Bonus z Wytrzymałości**.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Mikstura lecznicza: Jeśli", "to": "Nocny cień: Spożycie" }
+    ],
+    "see": ["urazy-leczenie-ran"]
+  },
+  {
+    "id": "przedmiot-nocny-cien",
+    "title": "Nocny cień",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zioła", "trucizna"],
+    "facts": { "Cena": "3 ZK", "Obc.": "0", "Dostępność": "Rzadka", "Dawkowanie": "1 dawka na osobę" },
+    "summary": "Po **2–3 godzinach** głęboki sen na **1k10+4 godziny**, chyba że ofiara zda Test **Odporności**.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Nocny cień: Spożycie", "to": "Salwort: Zmiażdżoną" }
+    ]
+  },
+  {
+    "id": "przedmiot-salwort",
+    "title": "Salwort",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zioła", "stany"],
+    "facts": { "Cena": "12 s", "Obc.": "0", "Dostępność": "Powszechna", "Dawkowanie": "1 dawka na potyczkę" },
+    "summary": "Gałązka pod nos – pacjent traci **1 Stan Oszołomienie**.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Salwort: Zmiażdżoną", "to": "Tonik na trawienie: Zapewnia" }
+    ],
+    "see": ["stany-oszolomienie"]
+  },
+  {
+    "id": "przedmiot-tonik-na-trawienie",
+    "title": "Tonik na trawienie",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zioła", "choroba"],
+    "facts": { "Cena": "3 s", "Obc.": "0", "Dostępność": "Powszechna" },
+    "summary": "**+20** do Testów na wyleczenie dolegliwości żołądkowych (**Smrodliwe Wiatry**, **Czerwonka**).",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Tonik na trawienie: Zapewnia", "to": "Ziemny korzeń: To" }
+    ],
+    "see": ["choroba-smrodliwe-wiatry", "choroba-czerwonka"]
+  },
+  {
+    "id": "przedmiot-ziemny-korzen",
+    "title": "Ziemny korzeń",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "zioła", "choroba"],
+    "facts": { "Cena": "5 ZK", "Obc.": "0", "Dostępność": "Ograniczona", "Dawkowanie": "1 dawka dziennie" },
+    "summary": "Uśmierza ropniaki **Czarnej Zarazy** (obrzęki zostają); **+10** do wszystkich Testów związanych z chorobą.",
+    "refs": [
+      { "src": "core", "page": 307, "from": "Ziemny korzeń: To" }
+    ],
+    "see": ["choroba-czarna-dzuma"]
+  },
+  {
+    "id": "przedmiot-cud-inzynierii",
+    "title": "Cud inżynierii",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "protezy", "amputacja", "inżynieria"],
+    "facts": { "Cena": "20 ZK", "Obc.": "1 (założona 0)", "Dostępność": "Egzotyczna" },
+    "summary": "Proteza z Gildii Inżynierów: **całkowicie ignorujesz utratę** ucha, dłoni, ręki lub nogi. Rana Krytyczna w protezę = **psuje się**; naprawa co najmniej 10% ceny.",
+    "refs": [
+      { "src": "core", "page": 308, "from": "Cud inżynierii: Tylko", "to": "Drewniane zęby: Sztuczne" }
+    ],
+    "see": ["urazy-amputacje"]
+  },
+  {
+    "id": "przedmiot-drewniane-zeby",
+    "title": "Drewniane zęby",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "protezy", "amputacja"],
+    "facts": { "Cena": "10 s", "Obc.": "0", "Dostępność": "Rzadka" },
+    "summary": "Ignorujesz kary za **brak zębów**.",
+    "refs": [
+      { "src": "core", "page": 308, "from": "Drewniane zęby: Sztuczne", "to": "Hak: Bohater" }
+    ],
+    "see": ["urazy-amputacje"]
+  },
+  {
+    "id": "przedmiot-hak",
+    "title": "Hak",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "protezy", "amputacja"],
+    "facts": { "Cena": "3 s 4 p", "Obc.": "1 (założona 0)", "Dostępność": "Powszechna" },
+    "summary": "Zamiast utraconej dłoni. Kara **−20** do Testów wymagających obu dłoni maleje o **5 za każde 100 PD** (całość za **400 PD**). W walce w zwarciu = **sztylet**.",
+    "refs": [
+      { "src": "core", "page": 308, "from": "Hak: Bohater", "to": "Opaska na oko: Opaski" }
+    ],
+    "see": ["urazy-amputacje", "bron-sztylet"]
+  },
+  {
+    "id": "przedmiot-opaska-na-oko",
+    "title": "Opaska na oko",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "protezy", "amputacja"],
+    "facts": { "Cena": "6 p", "Obc.": "0", "Dostępność": "Powszechna" },
+    "summary": "Często zdobiona; zakrywa blizny po utraconym oku.",
+    "refs": [
+      { "src": "core", "page": 308, "from": "Opaska na oko: Opaski", "to": "Sztuczna noga: Sztuczna" }
+    ],
+    "see": ["urazy-amputacje"]
+  },
+  {
+    "id": "przedmiot-sztuczna-noga",
+    "title": "Sztuczna noga",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "protezy", "amputacja", "szybkość"],
+    "facts": { "Cena": "16 s (sama stopa – pół ceny)", "Obc.": "2 (założona 0)", "Dostępność": "Ograniczona" },
+    "summary": "Ignorujesz utratę **1 punktu Szybkości** z braku kończyny. **100 PD** – odzyskujesz ostatni punkt Szybkości; **200 PD** – znów możesz używać **Uniku**. Działa, dopóki nie stracisz protezy.",
+    "refs": [
+      { "src": "core", "page": 308, "from": "Sztuczna noga: Sztuczna", "to": "Sztuczne oko: Szczególnie" }
+    ],
+    "see": ["urazy-amputacje"]
+  },
+  {
+    "id": "przedmiot-sztuczne-oko",
+    "title": "Sztuczne oko",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "protezy", "amputacja"],
+    "facts": { "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Rzadka" },
+    "summary": "Drewniane lub z polerowanego szkła – alternatywa dla opaski u bogaczy (bez efektów mechanicznych).",
+    "refs": [
+      { "src": "core", "page": 308, "from": "Sztuczne oko: Szczególnie", "to": "Złoty nos: Chociaż" }
+    ],
+    "see": ["urazy-amputacje"]
+  },
+  {
+    "id": "przedmiot-zloty-nos",
+    "title": "Złoty nos",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "protezy", "amputacja", "ogłada"],
+    "facts": { "Cena": "18 s", "Obc.": "0", "Dostępność": "Ograniczona" },
+    "summary": "Zwykle z drewna lub porcelany. Ignorujesz utratę **Ogłady** z powodu braku nosa.",
+    "refs": [
+      { "src": "core", "page": 308, "from": "Złoty nos: Chociaż", "to": "WYPOSAŻENIE RÓŻNE" }
+    ],
+    "see": ["urazy-amputacje"]
+  },
+  {
+    "id": "przedmiot-bandaz",
+    "title": "Bandaż",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "bandaże", "rany i leczenie"],
+    "facts": { "Cena": "4 p", "Obc.": "0", "Dostępność": "Powszechna" },
+    "summary": "Udany Test **Leczenia** lub **Zręczności** usuwa **1 dodatkowy Stan Krwawienie**.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Bandaż: Udany", "to": "Instrument: Do tej" }
+    ],
+    "see": ["stany-krwawienie"]
+  },
+  {
+    "id": "przedmiot-instrument",
+    "title": "Instrument",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "muzyka", "występy"],
+    "facts": { "Cena": "2 ZK (mały ½, duży ×2)", "Obc.": "1 (mały 0, duży 2)", "Dostępność": "Rzadka" },
+    "summary": "Cena i Obc. dla średniego (mandolina, trąbka, bęben). **Mały** (flet, tamburyno): pół ceny, Obc. 0. **Duży** (harfa, lutnia, duży bęben): podwójna cena, Obc. 2.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Instrument: Do tej", "to": "Kotwiczka: W połączeniu" }
+    ]
+  },
+  {
+    "id": "przedmiot-kotwiczka",
+    "title": "Kotwiczka",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wspinaczka"],
+    "facts": { "Cena": "1 ZK 10 s", "Obc.": "1", "Dostępność": "Ograniczona" },
+    "summary": "Z **liną** umożliwia wspinaczkę po stromych powierzchniach.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Kotwiczka: W połączeniu", "to": "Lampa Davricha: Lampa" }
+    ]
+  },
+  {
+    "id": "przedmiot-lampa-davricha",
+    "title": "Lampa Davricha",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "ciemność", "podziemia"],
+    "facts": { "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Rzadka" },
+    "summary": "Bezpieczna lampa górnicza (blask świecy) Davricha Stephanssona. Przy **gazie kopalnianym** rozbłyska jasno, a po **1k10 Rundach** w gazie **eksploduje**.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Lampa Davricha: Lampa", "to": "Lampa oliwna: Zawiera" }
+    ]
+  },
+  {
+    "id": "przedmiot-lampa-oliwna",
+    "title": "Lampa oliwna",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "ciemność"],
+    "facts": { "Cena": "2 s", "Obc.": "0", "Dostępność": "Powszechna" },
+    "summary": "Paliwo na **4 godziny** średniego płomienia albo **8 godzin** płomienia jak świeca.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Lampa oliwna: Zawiera", "to": "Lampa sztormowa: Przesłony" }
+    ]
+  },
+  {
+    "id": "przedmiot-lampa-sztormowa",
+    "title": "Lampa sztormowa",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "ciemność", "pogoda"],
+    "facts": { "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Ograniczona" },
+    "summary": "Odporna na wiatr; przesłony skupiają światło w łuku 90° lub zaciemniają. Promień **20 m**, skupione – **30 m**.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Lampa sztormowa: Przesłony", "to": "Latarnia: Oświetla" }
+    ]
+  },
+  {
+    "id": "przedmiot-latarnia",
+    "title": "Latarnia",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "ciemność"],
+    "facts": { "Cena": "12 s", "Obc.": "1", "Dostępność": "Powszechna" },
+    "summary": "Oświetla obszar w promieniu **20 m**. (Świeca: **10 m**; tuzin świec – 1 s.)",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Latarnia: Oświetla", "to": "Namiot: Średniej" }
+    ]
+  },
+  {
+    "id": "przedmiot-namiot",
+    "title": "Namiot",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "obóz", "podróż"],
+    "facts": { "Cena": "12 s (mały ½, duży ×2)", "Obc.": "2 (mały 1, duży 4)", "Dostępność": "Ograniczona" },
+    "summary": "Średni: **4 osoby** w ciasnocie. Mały: 2 osoby, pół ceny, Obc. 1. Duży: 8 osób, podwójna cena, Obc. 4.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Namiot: Średniej", "to": "Świeca: Oświetla" }
+    ]
+  },
+  {
+    "id": "przedmiot-zwijane-poslanie",
+    "title": "Zwijane posłanie",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "obóz", "zimno", "odpoczynek"],
+    "facts": { "Cena": "6 s", "Obc.": "1", "Dostępność": "Powszechna" },
+    "summary": "**+20** do Testów Odporności przeciw **zimnu** (s. 181) podczas odpoczynku.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Zwijane posłanie: Testy", "to": "NAJMICI Jeśli" }
+    ],
+    "see": ["urazy-pogoda"]
+  },
+  {
+    "id": "cennik-pakunki",
+    "title": "Pakunki i pojemniki – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["obciążenie", "wyposażenie"],
+    "summary": "Do Obciążenia liczy się **tylko Obc. pojemnika**, nie zawartość (w granicach **Udźwigu**). Zdrowy rozsądek: halabarda nie zmieści się w plecaku.\n\n| Przedmiot | Cena | Obc. | Udźwig | Dostępność | Uwagi |\n|---|---|---|---|---|---|\n| Beczka | 8 s | 6 | 12 | Powszechna | 145 l płynu |\n| Beczułka | 3 s | 2 | 4 | Powszechna | 45 l |\n| Bukłak | 1 s 8 p | 1 | 1 | Powszechna | 4,5 l |\n| Butelka | 5 s | 0 | 0 | Powszechna | pół litra |\n| Duży worek | 1 s 6 p | 3 | 6 | Powszechna | 1 ręka (pełny – 2) |\n| Dzban | 3 s 2 p | 1 | 1 | Powszechna | 4,5 l |\n| Kufel cynowy | 4 s | 0 | 0 | Powszechna |  |\n| Plecak | 4 s 10 p | 2 | 4 | Powszechna | na plecach – noszony (Obc. −1) |\n| Sakiewka | 4 p | 0 | 1 | Powszechna |  |\n| Juki (sakwa) | 18 s | 4 | 8 | Powszechna | 1 ręka |\n| Torba na ramię | 1 s | 1 | 2 | Powszechna | przez ramię – noszona (Obc. −1) |\n| Tuba na zwoje | 16 s | 0 | 0 | Ograniczona |  |\n| Worek | 1 s | 2 | 4 | Powszechna |  |",
+    "refs": [
+      { "src": "core", "page": 301, "from": "PAKUNKI I POJEMNIKI", "to": "ZASADA OPCJONALNA: SZYBKI PANCERZ" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
+    ]
+  },
+  {
+    "id": "cennik-ubranie",
+    "title": "Ubranie i dodatki – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["ubranie", "status", "wyposażenie"],
+    "summary": "Pospólstwo: tuniki, spodnie, spódnice. Klasa średnia: bufiaste stroje, kapelusze, pończochy, suknie. Elity: peleryny, kożuchy, nakrycia głowy z egzotycznymi piórami.\n\n| Przedmiot | Cena | Obc. | Dostępność | Uwagi |\n|---|---|---|---|---|\n| Amulet | 2 p | 0 | Powszechna |  |\n| Berło | 8 ZK | 1 | Rzadka | symbol urzędników najwyższego szczebla |\n| Biżuteria | różna | 0 | Powszechna | pierścień = 10 monet danego metalu, naszyjnik = 20 |\n| Buty | 5 s | 0 | Powszechna |  |\n| Kapelusz | 4 s | 0 | Powszechna | symbol statusu w miastach |\n| Kaptur lub maska | 5 s | 0 | Powszechna |  |\n| Kostium | 1 ZK | 1 | Ograniczona |  |\n| Laska | 3 ZK | 1 | Powszechna | symbol zamożnych mieszczan |\n| Mundur | 1 ZK 2 s | 1 | Ograniczona |  |\n| Opończa | 18 s | 1 | Powszechna | chroni przed zimnem (s. 181) |\n| Perfumy | 10 s | 0 | Powszechna |  |\n| Płaszcz | 10 s | 1 | Powszechna | chroni przed pogodą |\n| Puder do twarzy | 10 s | 0 | Powszechna |  |\n| Rękawiczki | 4 s | 0 | Powszechna |  |\n| Strój dworski | 12 ZK | 1 | Ograniczona | służba – pół ceny |\n| Sygnet | 5 ZK | 0 | Rzadka | pieczęć szlachty i cechów |\n| Symbol religijny | 6 s 8 p | 0 | Powszechna |  |\n| Szata | 2 ZK | 1 | Powszechna |  |\n| Tatuaż | 4+ s | 0 | Ograniczona |  |\n| Ubranie | 6 s | 1 | Powszechna |  |\n| Wysokie buty | 5 s | 1 | Powszechna |  |\n| Zapinki (6) | 10 s | 0 | Ograniczona |  |",
+    "refs": [
+      { "src": "core", "page": 302, "from": "UBRANIE I DODATKI", "to": "JEDZENIE, PICIE I NOCLEG" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
+    ]
+  },
+  {
+    "id": "cennik-jedzenie-nocleg",
+    "title": "Jedzenie, picie i nocleg – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["karczma", "prowiant", "alkohol", "wyposażenie"],
+    "summary": "**Kiepska jakość**: pół ceny – **10% ryzyka Smrodliwych Wiatrów** (s. 187). **Wysoka jakość**: podwójna cena.\n\n| Pozycja | Cena | Obc. | Dostępność |\n|---|---|---|---|\n| Beczułka piwa (~10 l; napełnienie 2 s) | 3 s | 2 | Powszechna |\n| Butelka wina | 10 p | 0 | Powszechna |\n| Ciepły posiłek w gospodzie | 1 s | 0 | Powszechna |\n| Jedzenie na zimno na 1 dzień | 10 p | 1 | Powszechna |\n| Kielich wina lub mocnego trunku | 1 p | 0 | Powszechna |\n| Pół litra piwa | 3 p | 0 | Powszechna |\n| Pół litra Piwa Bugmana | 9 p | 0 | Egzotyczna |\n| Pół litra mocnego trunku | 2 s | 0 | Powszechna |\n| Prowiant na 1 dzień | 2 s | 0 | Powszechna |\n| Prywatny pokój na 1 noc (2 os.; duży 4 os. ×2) | 10 s | – | Powszechna |\n| Stajnia na 1 noc | 10 p | – | Powszechna |\n| Wspólna izba na 1 noc (uwaga na złodziei) | 10 p | – | Powszechna |",
+    "refs": [
+      { "src": "core", "page": 302, "from": "JEDZENIE, PICIE I NOCLEG" },
+      { "src": "core", "page": 303, "from": "Pokój w gospodzie", "to": "NARZĘDZIA I ZESTAWY" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
+    ]
+  },
+  {
+    "id": "cennik-narzedzia",
+    "title": "Narzędzia i zestawy – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["narzędzia", "wyposażenie"],
+    "summary": "Narzędzia w walce = zwykle **Broń Improwizowana** (ciężkie/ostre, np. łom, sierp – MG może uznać za Broń Ręczną). Wiele z nich wchodzi w skład **Narzędzi Pracy** i **Warsztatów** – nie kupuje się ich osobno.\n\n| Przedmiot | Cena | Obc. | Dostępność |\n|---|---|---|---|\n| Bosak | 5 s | 1 | Powszechna |\n| Dłuto | 4 s 2 p | 0 | Powszechna |\n| Drąg (3 m; łódź, Broń Improwizowana) | 8 s | 3 | Powszechna |\n| Grabie | 4 s 6 p | 2 | Powszechna |\n| Grawerowana pieczęć | 5 ZK | 0 | Ograniczona |\n| Grzebień | 10 p | 0 | Powszechna |\n| Gwoździe (12) | 2 p | 0 | Powszechna |\n| Haczyki na ryby (12) – łowienie (s. 129) | 1 s | 0 | Powszechna |\n| Kajdany | 18 s | 0 | Ograniczona |\n| Kilof | 18 s | 1 | Ograniczona |\n| Klucz | 1 s | 0 | Powszechna |\n| Kołek | 1 s | 0 | Powszechna |\n| Kule | 3 s | 2 | Powszechna |\n| Liczydło | 3 s 4 p | 0 | Ograniczona |\n| Lusterko ręczne | 1 ZK 1 s 6 p | 0 | Egzotyczna |\n| Łom | 2 s 6 p | 1 | Powszechna |\n| Miotła | 10 p | 2 | Powszechna |\n| Młotek | 3 s | 0 | Powszechna |\n| Młotek sędziego | 1 ZK | 0 | Ograniczona |\n| Mop | 1 s | 2 | Powszechna |\n| Motyka | 4 s | 2 | Powszechna |\n| Moździerz z tłuczkiem | 14 s | 0 | Powszechna |\n| Narzędzie do czyszczenia uszu | 2 s | 0 | Ograniczona |\n| Nóż | 8 s | 0 | Powszechna |\n| Pędzel do malowania | 4 s | 0 | Powszechna |\n| Piła | 6 s | 1 | Powszechna |\n| Pinceta | 1 s | 0 | Ograniczona |\n| Pióro do pisania | 3 s | 0 | Powszechna |\n| Sidła na zwierzęta – polowanie (s. 129) | 2 s 6 p | 1 | Powszechna |\n| Sierp | 1 ZK | 1 | Powszechna |\n| Soczewki do czytania | 3 ZK | 0 | Rzadka |\n| Stalowe szczypce | 16 s | 0 | Powszechna |\n| Szczotka do podłogi | 1 s 6 p | 0 | Powszechna |\n| Szpadel | 8 s | 2 | Powszechna |\n| Teleskop | 5 ZK | 0 | Rzadka |\n| Wiadro | 2 s 6 p | 1 | Powszechna |\n| Wytrychy | 15 s | 0 | Ograniczona |\n| Zestaw na zatrucia | 3 ZK | 0 | Ograniczona |\n| Zestaw do charakteryzacji | 6 s 6 p | 0 | Ograniczona |\n| Zestaw do pisania (pióro, kałamarz, suszka) | 2 ZK | 0 | Ograniczona |",
+    "refs": [
+      { "src": "core", "page": 303, "from": "NARZĘDZIA I ZESTAWY" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
+    ]
+  },
+  {
+    "id": "cennik-ksiegi",
+    "title": "Księgi i dokumenty – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["księgi", "wiedza", "wyposażenie"],
+    "summary": "Prasa drukarska to nowość – większość ksiąg pisana ręcznie; dokumenty urzędowe, broszury, romansidła i część tekstów akademickich drukowane. Ceny orientacyjne.\n\n| Przedmiot | Cena | Obc. | Dostępność | Uwagi |\n|---|---|---|---|---|\n| Arkusz pergaminu | 1 s | 0 | Powszechna |  |\n| Broszura | 1 s | 0 | Powszechna |  |\n| Dokument prawny | 3 s | 0 | Powszechna | testament, poświadczenie pożyczki, list intencyjny |\n| Księga, aptekarstwo | 8 ZK | 1 | Ograniczona | formuły toników, mikstur leczniczych, eliksirów |\n| Księga, inżynieria | 3 ZK | 1 | Ograniczona | zwykle drukowana, często krasnoludzka |\n| Księga, magia | 20 ZK | 1 | Egzotyczna | bez licencji Kolegiów = herezja |\n| Księga, medycyna | 15 ZK | 1 | Rzadka | ilustracje autopsji i zabiegów |\n| Księga, kryptografia | 8 ZK | 1 | Egzotyczna |  |\n| Księga, prawo | 15 ZK | 1 | Rzadka | prawo różni się między regionami |\n| Księga, religia | 1 ZK | 1 | Powszechna | tanie druki |\n| Księga, sztuka | 5 ZK | 1 | Ograniczona | sztuki, ballady, traktaty |\n| Licencja cechu/gildii | nie na sprzedaż | 0 | niedostępna | wręczana członkom |\n| Mapa | 3 ZK | 0 | Ograniczona |  |",
+    "refs": [
+      { "src": "core", "page": 304, "from": "KSIĘGI I DOKUMENTY" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
+    ]
+  },
+  {
+    "id": "cennik-zwierzeta-pojazdy",
+    "title": "Zwierzęta i pojazdy – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["zwierzęta", "pojazdy", "podróż", "wyposażenie"],
+    "summary": "Profile zwierząt – rozdział 12 (Bestiariusz). **Udźwig** = ile punktów Obciążenia przewozi (pasażer rozmiaru człowieka ≈ 10).\n\n| Przedmiot | Cena | Obc. | Udźwig | Dostępność | Uwagi |\n|---|---|---|---|---|---|\n| Barka rzeczna | 225 ZK | – | 300 | Rzadka | załoga 3 |\n| Furmanka | 20 ZK | – | 25 | Powszechna | 1 woźnica, 1 zwierzę |\n| Gołąb pocztowy | 3 s | 1 | 0 | Ograniczona |  |\n| Koń pociągowy | 4 ZK | – | 20 | Powszechna |  |\n| Koń wierzchowy | 15 ZK | – | 16 | Powszechna |  |\n| Łódka dłubanka | 2 ZK | 6 | 10 | Ograniczona | 1 osoba, 1 wiosło, da się nieść |\n| Kucyk | 10 ZK | – | 14 | Powszechna |  |\n| Kurczak | 5 p | 1 | 0 | Powszechna |  |\n| Lekki koń bojowy | 70 ZK | – | 18 | Powszechna |  |\n| Łódź wiosłowa | 6 ZK | – | 60 | Ograniczona | 1 wioślarz |\n| Małpa | 10 ZK | 2 | 1 | Rzadka |  |\n| Muł | 5 ZK | – | 14 | Powszechna |  |\n| Obroża i smycz dla psa | 1 s 7 p | 0 | – | Powszechna |  |\n| Pies myśliwski | 2 ZK | – | 0 | Rzadka |  |\n| Powóz | 150 ZK | – | 80 | Rzadka | 2 powożących, 4 konie |\n| Robaki (6) | 1 p | 0 | – | Powszechna |  |\n| Rumak | 230 ZK | – | 20 | Ograniczona | koń wyszkolony do walki |\n| Uprząż z siodłem | 6 ZK | 4 | – | Powszechna |  |\n| Wóz | 75 ZK | – | 30 | Powszechna | 1 woźnica, 2 konie |",
+    "refs": [
+      { "src": "core", "page": 306, "from": "ZWIERZĘTA I POJAZDY", "to": "NARKOTYKI I TRUCIZNY" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
+    ]
+  },
+  {
+    "id": "cennik-narkotyki-ziola",
+    "title": "Narkotyki, trucizny, zioła i mikstury – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["narkotyki", "trucizna", "zioła", "wyposażenie"],
+    "summary": "Narkotyki rekreacyjne w większości Imperium **nie są nielegalne**, ale kult Sigmara łączy je z podejrzanymi sektami; duże miasta liberalniejsze. Trucizny też legalne – posiadanie budzi pytania. Zioła lecznicze kupuje się lub zbiera (s. 129); przygotowanie: Narzędzia Pracy (zielarz); mikstury: **Rzemiosło (Aptekarstwo)**.\n\n| Przedmiot | Cena | Obc. | Dostępność |\n|---|---|---|---|\n| Czarny lotos | 20 ZK | 0 | Egzotyczna |\n| Dziwnokorzeń | 4 s | 0 | Rzadka |\n| Grzybki Szalonego Kapelusznika | 5 ZK | 0 | Egzotyczna |\n| Korzeń mandragory | 1 ZK | 0 | Rzadka |\n| Księżycowy kwiat | 5 ZK | 0 | Ograniczona |\n| Pluja | 1 ZK 5 s | 0 | Rzadka |\n| Rozkosz Ranalda | 18 s | 0 | Ograniczona |\n| Sercobój | 40 ZK | 0 | Egzotyczna |\n| Eliksir żywotności | 18 s | 0 | Ograniczona |\n| Fakstoryl | 15 s | 0 | Egzotyczna |\n| Kataplazm leczniczy | 12 s | 0 | Powszechna |\n| Mikstura lecznicza | 10 s | 0 | Ograniczona |\n| Nocny cień | 3 ZK | 0 | Rzadka |\n| Salwort | 12 s | 0 | Powszechna |\n| Tonik na trawienie | 3 s | 0 | Powszechna |\n| Ziemny korzeń | 5 ZK | 0 | Ograniczona |",
+    "refs": [
+      { "src": "core", "page": 306, "from": "NARKOTYKI I TRUCIZNY", "to": "Czarny lotos: Ta" },
+      { "src": "core", "page": 307, "from": "ZIOŁA I MIKSTURY", "to": "Eliksir żywotności: Wypicie" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
+    ]
+  },
+  {
+    "id": "cennik-protezy",
+    "title": "Protezy – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["protezy", "amputacja", "wyposażenie"],
+    "summary": "Utrata części ciała to w Imperium częste zdarzenie. **Założone protezy mają Obc. 0.**\n\n| Przedmiot | Cena | Obc. | Dostępność |\n|---|---|---|---|\n| Cud inżynierii | 20 ZK | 1 | Egzotyczna |\n| Drewniane zęby | 10 s | 0 | Rzadka |\n| Hak | 3 s 4 p | 1 | Powszechna |\n| Opaska na oko | 6 p | 0 | Powszechna |\n| Sztuczna noga | 16 s | 2 | Ograniczona |\n| Sztuczne oko | 1 ZK | 0 | Rzadka |\n| Złoty nos | 18 s | 0 | Ograniczona |",
+    "refs": [
+      { "src": "core", "page": 308, "from": "PROTEZY Utrata", "to": "Cud inżynierii: Tylko" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
+    ]
+  },
+  {
+    "id": "cennik-rozne",
+    "title": "Wyposażenie różne – cennik",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["wyposażenie", "obóz"],
+    "summary": "Brak czegoś na liście? MG wycenia na podstawie **podobnych przedmiotów** (cena i Dostępność).\n\n| Przedmiot | Cena | Obc. | Dostępność |\n|---|---|---|---|\n| Afisz | 1 s | 2 | Powszechna |\n| Bandaż | 4 p | 0 | Powszechna |\n| Fajka i tytoń | 3 s 4 p | 0 | Ograniczona |\n| Instrument | 2 ZK | 1 | Rzadka |\n| Koc | 8 p | 0 | Powszechna |\n| Kociołek do gotowania | 8 s | 1 | Powszechna |\n| Kości do gry | 10 p | 0 | Powszechna |\n| Kotwiczka | 1 ZK 10 s | 1 | Ograniczona |\n| Kreda | 10 p | 0 | Powszechna |\n| Kubek | 8 p | 0 | Powszechna |\n| Lampa oliwna | 2 s | 0 | Powszechna |\n| Lampa sztormowa | 1 ZK | 1 | Ograniczona |\n| Latarnia | 12 s | 1 | Powszechna |\n| Lalka | 2 s | 0 | Powszechna |\n| Lampa Davricha | 2 ZK | 1 | Rzadka |\n| Lina, 10 metrów | 8 s 4 p | 1 | Powszechna |\n| Miska | 1 s | 0 | Powszechna |\n| Namiot | 12 s | 2 | Ograniczona |\n| Pałka | 1 s | 0 | Powszechna |\n| Patelnia | 7 s 6 s (sic) | 1 | Powszechna |\n| Piłka | 5 p | 0 | Powszechna |\n| Płócienna plandeka | 8 s | 1 | Powszechna |\n| Pudełko na hubkę i krzesiwo | 4 s 2 p | 0 | Powszechna |\n| Szmaty | 1 p | 0 | Powszechna |\n| Sztućce | 3 s 6 p | 0 | Powszechna |\n| Świece (tuzin) | 1 s | 0 | Powszechna |\n| Talerz | 1 s | 0 | Powszechna |\n| Talia kart | 1 s | 0 | Powszechna |\n| Węgiel do rysowania | 10 p | 0 | Powszechna |\n| Zapałka | 1 p | 0 | Powszechna |\n| Zwijane posłanie | 6 s | 1 | Powszechna |",
+    "refs": [
+      { "src": "core", "page": 308, "from": "WYPOSAŻENIE RÓŻNE" },
+      { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" },
+      { "src": "core", "page": 309, "from": "Kotwiczka: W połączeniu", "to": "NAJMICI Jeśli" }
+    ]
+  }
+]

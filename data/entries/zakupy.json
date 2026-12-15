@@ -1,0 +1,197 @@
+[
+  {
+    "id": "zakupy-wstep",
+    "title": "Przewodnik konsumenta – zakupy przy tworzeniu postaci",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["ekonomia", "wyposażenie", "dostępność"],
+    "summary": "Wyposażenie z Klasy i Profesji to dopiero początek. **Przy tworzeniu postaci** można kupić bez ograniczeń dowolne przedmioty z list (za posiadane pieniądze). **Po rozpoczęciu gry** obowiązuje Dostępność – warto zrobić zakupy wcześniej.\n\nListy: broń s. 293, pancerze s. 299, pojemniki s. 301, ubrania i jedzenie s. 302, narzędzia s. 303, księgi s. 304, Narzędzia Pracy s. 305, zwierzęta i narkotyki s. 306, zioła s. 307, protezy i różne s. 308, najmici s. 309.",
+    "refs": [
+      { "src": "core", "page": 288, "from": "Wyposażenie, które otrzymujecie", "to": "PIENIĄDZE Zanim" }
+    ],
+    "see": ["postac-wyposazenie", "zakupy-dostepnosc"]
+  },
+  {
+    "id": "zakupy-pieniadze",
+    "title": "Pieniądze – korony, szylingi, pensy",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["handel", "ekonomia", "pieniądze"],
+    "places": ["nuln", "altdorf"],
+    "facts": { "1 ZK": "20 s = 240 p", "1 s": "12 p", "Nobil": "moneta 80 p (⅓ ZK)", "Waga monety": "ok. 30 g" },
+    "summary": "Trzy nominały: **brązowe pensy (p)**, **srebrne szylingi (s)**, **złote korony (ZK)**. **1 ZK = 20 s = 240 p**; 1 s = 12 p. Wartość monety zależy od **wagi** – obce monety da się wycenić wagą szalkową (budzi podejrzliwość).\n\nPorada: przeliczaj na pensy (6 s 8 p = 80 p = **nobil**). Opcja dziesiętna (1 ZK = 100 p) mocno podnosi wartość brązu – trzeba by przeliczyć ceny.\n\n**Slang:** korony – marki, karle, gelty; szylingi – szelągi, tynfy, błyszczyki; pensy – fenigi, brzęki, szrapnele.\n\n**Standard nulneński:** stolicą jest Altdorf, ale wagę i skład monet ustala **Nuln** (dawna stolica); wizerunek na monetach różni się między prowincjami.",
+    "refs": [
+      { "src": "core", "page": 288, "from": "PIENIĄDZE Zanim" },
+      { "src": "core", "page": 289, "from": "PIENIĄDZE W SLANGU", "to": "Monety i przestępcy" },
+      { "src": "core", "page": 289, "from": "STANDARD NULNEŃSKI" }
+    ]
+  },
+  {
+    "id": "zakupy-koszty-utrzymania",
+    "title": "Koszty utrzymania wg Statusu",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["pomiędzy przygodami", "ekonomia", "status", "pieniądze"],
+    "facts": { "Wydatek dzienny": "ok. ½ kwoty Statusu (Srebro 4 → 2 s; Brąz 2 → 1 p)" },
+    "summary": "Kto chce utrzymać **Status**, musi żyć i wyglądać stosownie (jedzenie, ubiór, wyposażenie) – ocenia MG.\n\n- **Brąz:** skromne jedzenie, wspólne izby; przesadne wydatki budzą niechęć otoczenia.\n- **Srebro:** domyślna moneta to szyling; dobre jedzenie, wygodne łóżka, porządne ubrania.\n- **Złoto:** delikatesy, aksamitna pościel, kosztowne okrycia.\n\n**Liczbowo:** dziennie ok. **połowa kwoty Statusu** (oszczędnie).",
+    "refs": [
+      { "src": "core", "page": 289, "from": "Koszty utrzymania", "to": "PIENIĄDZE W SLANGU" }
+    ],
+    "see": ["status-utrzymanie", "zakupy-pieniadze"]
+  },
+  {
+    "id": "zakupy-falszerstwo",
+    "title": "Fałszerstwo i okrawanie monet",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["przestępstwo", "handel", "ekonomia", "wycena", "pieniądze", "fałszerstwo"],
+    "summary": "**Wykrycie fałszywek:** udany Test **Wyceny** (waga, twardość). Reiklandczycy są czujni na obce monety.\n\n**Fałszowanie:** pieczęć mennicza – Test **Sztuki (Grawerstwo)**; bicie – Test **Rzemiosła (Kowalstwo)**, zwykle min. **2 osoby**. Więcej szlachetnego metalu = trudniejszy Test Wyceny; mniej niż **⅕ wagi** – fałszerstwo łatwe do wykrycia.\n\n**Okrawanie (golenie):** opiłowywanie krawędzi monet (sklepikarze, mytnicy); opiłki do jubilerów, fałszerzy, paserów. Wykrywa **Wycena** – im bardziej okrojona moneta, tym łatwiejszy Test.",
+    "refs": [
+      { "src": "core", "page": 289, "from": "Monety i przestępcy", "to": "STANDARD NULNEŃSKI" }
+    ],
+    "see": ["umiejetnosc-wycena"]
+  },
+  {
+    "id": "zakupy-pilnowanie-pieniedzy",
+    "title": "Pilnowanie pieniędzy przez Status (opcja)",
+    "category": "zakupy",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["handel", "ekonomia", "zasada opcjonalna", "status", "pieniądze", "targowanie"],
+    "summary": "Zamiast liczyć monety: przedmioty **tańsze niż poziom Statusu** (Srebro 2 → do 2 s) kupujesz w dowolnej ilości. Dodatkowo **1 droższy przedmiot dziennie** po udanym Teście **Targowania** (trudność wg MG: cena, rynek).",
+    "refs": [
+      { "src": "core", "page": 290, "from": "ZASADA OPCJONALNA: PILNOWANIE", "to": "Dostępność Wszystkie" }
+    ]
+  },
+  {
+    "id": "zakupy-dostepnosc",
+    "title": "Dostępność towarów",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasto", "ekonomia", "dostępność"],
+    "facts": { "Powszechna": "zawsze w sprzedaży", "Ograniczona": "wioska 30% / miasteczko 60% / miasto 90%", "Rzadka": "15% / 30% / 45%", "Egzotyczna": "brak w sprzedaży (MG, Zlecenie, Wytwórstwo)" },
+    "summary": "Wszystkie zasady kupna i sprzedaży są **opcjonalne** – MG może odgrywać zakupy albo po prostu orzec, co jest w sprzedaży.\n\n| Dostępność | Wioska | Miasteczko | Miasto |\n|---|---|---|---|\n| Powszechna | ✔ | ✔ | ✔ |\n| Ograniczona | 30% | 60% | 90% |\n| Rzadka | 15% | 30% | 45% |\n| Egzotyczna | – | – | – |\n\n**Egzotyczne:** tylko gdy MG pozwoli, przez Zajęcie **Zlecenie** (s. 200) albo **Wytwórstwo** (s. 199).\n\n**Porażka:** ponów w nowej osadzie; w miasteczku i mieście także **po tygodniu**.\n\n**Ilość:** wioska 1 szt., miasteczko **1k10**, miasto – wg MG; powszechne ×2, rzadkie ÷2 (w górę).\n\n**Premia +10/+20%** do szansy: sumienne szukanie, Profesja handlowa (Kupiec, Paser), cały dzień zakupów z Testami Plotkowania. MG może też zmienić Dostępność wg okoliczności (łodzie we wsi szkutnika).",
+    "refs": [
+      { "src": "core", "page": 290, "from": "NA ZAKUPY Gdy", "to": "ZASADA OPCJONALNA: PILNOWANIE" },
+      { "src": "core", "page": 290, "from": "Dostępność Wszystkie" },
+      { "src": "core", "page": 291, "from": "Odgrywanie wypraw na zakupy", "to": "Sprzedawanie Sprzedawanie" }
+    ],
+    "see": ["zajecie-zlecenie", "zajecie-wytworstwo", "zakupy-jakosc"]
+  },
+  {
+    "id": "zakupy-targowanie",
+    "title": "Targowanie się i Wycena",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["handel", "społeczne", "ekonomia", "targowanie", "wycena", "test przeciwstawny"],
+    "facts": { "Udany Test Targowania": "cena −10%", "Zdumiewający Sukces (6+ PS) lub Żyłka Handlowa": "cena −20%" },
+    "summary": "**Wycena:** jakość towaru (Jakość wykonania), wartość monet, fałszywki; cena przedmiotów rzadkich i egzotycznych z dokładnością **±10%**.\n\n**Targowanie:** zwykle Test Przeciwstawny kupca i sprzedawcy. Ceny są lekko zawyżone. Sukces = **−10%**, Zdumiewający Sukces (**6+**) albo Talent **Żyłka Handlowa** = **−20%**. **Zdecydowana porażka** – sprzedawca bierze twoje pieniądze za fałszywe i odmawia.\n\nRutynowych zakupów nie trzeba odgrywać; duże zakupy i sklepikarze-BN to dobra okazja do odgrywania.",
+    "refs": [
+      { "src": "core", "page": 291, "from": "Targowanie się i handel", "to": "Sprzedawanie Sprzedawanie" }
+    ],
+    "see": ["umiejetnosc-targowanie", "umiejetnosc-wycena", "talent-zylka-handlowa"]
+  },
+  {
+    "id": "zakupy-sprzedawanie",
+    "title": "Sprzedawanie i obniżanie cen",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["handel", "ekonomia", "dostępność", "targowanie"],
+    "facts": { "Cena bazowa": "½ ceny z listy", "Po Targowaniu": "zwykle ¼–½ wartości", "Kupiec/Paser": "do 80% (MG)", "Obniżka o połowę": "Dostępność nabywcy +1 stopień" },
+    "summary": "Jak kupowanie, tylko odwrotnie: najpierw **Dostępność nabywcy** (ta sama tabela), potem Wycena i Targowanie. Cena bazowa = **połowa ceny z listy**.\n\nProfesja handlowa (Kupiec, Paser) + Plotkowanie i chodzenie po mieście → nabywca płacący **do 80%** (decyzja MG).\n\n**Obniżanie cen:** każde obniżenie akceptowanej ceny **o połowę** podnosi Dostępność nabywcy **o 1 stopień** (np. muszkiet 100 ZK: baza 50 ZK, dwa obniżenia → 12 ZK 10 s, egzotyczna → ograniczona).",
+    "refs": [
+      { "src": "core", "page": 291, "from": "Sprzedawanie Sprzedawanie", "to": "Wymiana towarowa" }
+    ],
+    "see": ["zakupy-dostepnosc", "zakupy-targowanie"]
+  },
+  {
+    "id": "zakupy-wymiana",
+    "title": "Wymiana towarowa (barter)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "ekonomia", "dostępność"],
+    "summary": "Na wsi i między kupcami: towar za towar. „Jednostki” = pakiety o podobnej cenie z listy. Proporcja zależy od Dostępności:\n\n| Oddajesz ↓ / dostajesz → | Powszechne | Ograniczone | Rzadkie | Egzotyczne |\n|---|---|---|---|---|\n| Powszechne | 1:1 | 2:1 | 4:1 | 8:1 |\n| Ograniczone | 1:2 | 1:1 | 2:1 | 4:1 |\n| Rzadkie | 1:4 | 1:2 | 1:1 | 2:1 |\n| Egzotyczne | 1:8 | 1:4 | 1:2 | 1:1 |",
+    "refs": [
+      { "src": "core", "page": 291, "from": "Wymiana towarowa", "to": "JAKOŚĆ WYKONANIA" }
+    ]
+  },
+  {
+    "id": "zakupy-jakosc",
+    "title": "Jakość wykonania – Zalety i Wady przedmiotów",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["handel", "ekonomia", "jakość wykonania", "dostępność", "wycena"],
+    "facts": { "Każda Zaleta": "cena ×2, Dostępność −1 stopień", "Każda Wada": "cena ×½, Dostępność +1 stopień (nie egzotyczne)" },
+    "summary": "**Wysoka jakość:** więcej Zalet niż Wad. Każda **Zaleta**: cena **×2**, Dostępność trudniejsza o stopień (Wyśmienita + Wytrzymała szpada: ×4, powszechna → rzadka). **Najlepsza Jakość:** Zalet więcej niż Obciążenia i brak Wad (poza Wadami broni).\n\n**Wadliwy:** więcej Wad niż Zalet. Każda **Wada**: cena **×½**, Dostępność łatwiejsza o stopień (egzotyczne bez zmian). Przekupnie ukrywają wady – wykrywa Test **Wyceny** oraz Broni Białej (oręż) albo Rzemiosła (narzędzia).\n\nZalety: **Poręczny, Praktyczny, Wyśmienity, Wytrzymały**. Wady: **Brzydki, Nieporęczny, Tandetny, Zawodny**.",
+    "refs": [
+      { "src": "core", "page": 291, "from": "JAKOŚĆ WYKONANIA" },
+      { "src": "core", "page": 292, "from": "Zalety przedmiotów Element", "to": "Poręczny Zmyślne" },
+      { "src": "core", "page": 292, "from": "Wady przedmiotów Element", "to": "Brzydki Przedmiot" }
+    ],
+    "see": ["cecha-przedmiotu-poreczny", "cecha-przedmiotu-praktyczny", "cecha-przedmiotu-wysmienity", "cecha-przedmiotu-wytrzymaly", "cecha-przedmiotu-brzydki", "cecha-przedmiotu-nieporeczny", "cecha-przedmiotu-tandetny", "cecha-przedmiotu-zawodny", "zakupy-cechy-rzemiosl"]
+  },
+  {
+    "id": "zakupy-cechy-rzemiosl",
+    "title": "Cechy rzemiosł – jakość w miastach cechowych (opcja)",
+    "category": "zakupy",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["handel", "miasto", "zasada opcjonalna", "jakość wykonania", "dostępność"],
+    "summary": "W mieście z **cechem** danego rzemiosła partackie wyroby są rzadkie: każda **Wada** przedmiotu **utrudnia** Dostępność (zamiast ułatwiać), a **pierwsza Zaleta** nie zmienia Dostępności. Ceny – jak zwykle.",
+    "refs": [
+      { "src": "core", "page": 292, "from": "ZASADA OPCJONALNA: CECHY RZEMIOSŁ", "to": "Wady przedmiotów Element" }
+    ],
+    "see": ["zakupy-jakosc"]
+  },
+  {
+    "id": "zakupy-obciazenie",
+    "title": "Obciążenie – ile możesz nieść",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["podróż", "ruch", "obciążenie", "wyposażenie"],
+    "facts": { "Limit": "Bonus z Siły + Bonus z Wytrzymałości", "Monety": "200 = 1 Obc.", "Noszone na sobie": "Obc. −1", "Pasażer": "ok. 10 Obc." },
+    "summary": "**Limit bez kar = BS + BWt** (przeciętny człowiek ≈ 6).\n\n| Obc. | Przykład |\n|---|---|\n| 0 | noże, monety, biżuteria |\n| 1 | miecz, mandolina, torba na ramię |\n| 2 | wielki miecz, namiot, plecak |\n| 3 | halabarda, beczułka, duży worek |\n\n- **Drobiazgi:** zdrowy rozsądek; **200 monet = 1 Obc.**\n- **Duże przedmioty** (4+ Obc., beczka, juki): naraz tylko **jeden**, zwykle oburącz.\n- **Zwierzęta juczne i pojazdy:** własny Udźwig z opisu; pasażer ≈ **10 Obc.**\n- **Noszone na sobie** (pancerz, ubranie, biżuteria): **Obc. −1** (często 0).",
+    "refs": [
+      { "src": "core", "page": 293, "from": "OBCIĄŻENIE Nawet", "to": "Przeciążenie Bohaterowie" }
+    ],
+    "see": ["zakupy-przeciazenie", "cennik-pakunki"]
+  },
+  {
+    "id": "zakupy-przeciazenie",
+    "title": "Przeciążenie – kary",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["podróż", "ruch", "obciążenie", "zmęczenie", "szybkość"],
+    "facts": { "Do limitu": "bez kar", "Do 2× limitu": "Szybkość −1 (min. 3), Zwinność −10, Zmęczenie Podróżą +1", "Do 3× limitu": "Szybkość −2 (min. 2), Zwinność −20 (min. 10), Zmęczenie Podróżą +2", "Ponad 3×": "nie ruszasz się" },
+    "summary": "| Obciążenie | Kara |\n|---|---|\n| do limitu | brak |\n| do 2× limitu | Szybkość −1 (min. 3), Zwinność −10, Zmęczenie Podróżą +1 |\n| do 3× limitu | Szybkość −2 (min. 2), Zwinność −20 (min. 10), Zmęczenie Podróżą +2 |\n| ponad 3× | nie ruszasz się |\n\n- Kary **kumulują się** z karami Pancerza.\n- Przeciążony, który dostaje **Zmęczenie** z innego powodu, otrzymuje **+1 poziom** tego Stanu.\n- Kary działają **natychmiast**; znika je tylko **upuszczenie** ekwipunku.\n- **Zmęczenie Podróżą X:** na koniec dnia podróży automatycznie X Stanów **Zmęczenie**; usuwa je tylko długi odpoczynek.",
+    "refs": [
+      { "src": "core", "page": 293, "from": "Przeciążenie Bohaterowie", "to": "BROŃ W Imperium" }
+    ],
+    "see": ["zakupy-obciazenie", "stany-zmeczenie"]
+  },
+  {
+    "id": "zakupy-najmici",
+    "title": "Najmici – wynajem BN",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["miasto", "ekonomia", "prowadzenie gry", "najmici", "dowodzenie", "bn"],
+    "facts": { "Szybka robota": "monety = Status najmity", "Dniówka": "3× stawka", "Niebezpieczna praca": "2× stawka, chyba że udany Test Dowodzenia" },
+    "summary": "Za zgodą MG można wynająć BN **dowolnej Profesji**. Zapłata: tyle monet, ile wynosi **Status** (szybka robota), **potrójnie** za dzień. Praca niespodziewanie groźna – najmici chcą **podwójnej stawki**, chyba że zdasz Test **Dowodzenia**. Dowodzenie także przy złożonych zadaniach bez nadzoru i gdy mają powód uciec.\n\n**Szybki profil:** 5 Rozwinięć w każdej Cesze i Umiejętności Profesji na każdy poziom Profesji + 1 Talent na poziom.\n\n| Najmita | Szybka robota | Dniówka | Tydzień | Uwagi |\n|---|---|---|---|---|\n| Miejscowy zwiadowca | 5 p | 15 p | 10 s | pracuje sam bez Testów Dowodzenia |\n| Doświadczony najemnik | 3 s | 9 s | 3 ZK 12 s | chce udziału w łupach zamiast premii za ryzyko |\n| Prawnik | 3 s | 9 s | 3 ZK 12 s | prosty dokument 2–4 s |\n| Tragarz | 1 s | 3 s | 1 ZK 4 s | dźwiga 10 Obc. |\n| Skryba | 2 s | 6 s | 2 ZK 8 s | tłumaczy z 1–2 języków |\n| Doktor | 5 s | 15 s | 5 ZK | wizyta 4–6 s |",
+    "refs": [
+      { "src": "core", "page": 309, "from": "NAJMICI Jeśli", "to": "Pomocnicy Pomocnicy" }
+    ],
+    "see": ["zakupy-pomocnicy"]
+  },
+  {
+    "id": "zakupy-pomocnicy",
+    "title": "Pomocnicy – stali towarzysze drużyny",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry", "doświadczenie", "bn", "najmici"],
+    "summary": "Najmici, przyjaciele, pupile lub inni BN będący **stałymi członkami drużyny**. Mają **pełne karty postaci**, zwykle przypisani do jednej postaci gracza. Dostają **połowę PD** gracza (w dół); gracz wydaje je za nich. Po śmierci bohatera pomocnik może go **zastąpić**.",
+    "refs": [
+      { "src": "core", "page": 309, "from": "Pomocnicy Pomocnicy" }
+    ],
+    "see": ["zakupy-najmici"]
+  }
+]

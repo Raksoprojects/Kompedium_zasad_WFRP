@@ -1,0 +1,91 @@
+[
+  {
+    "id": "wprowadzenie-kosci",
+    "title": "Kości i notacja (k10, k100)",
+    "category": "testy",
+    "tags": ["prowadzenie gry"],
+    "summary": "- **k10:** ścianki 0–9, **0 = 10**. Kilka kości – **sumujesz** (2k10: 0 i 3 = 13); modyfikatory dodajesz/odejmujesz (1k10+4).\n- **k100:** kość dziesiątek + kość jedności, **0 czytane jako zero** (1 i 4 = 14); **00 = 100**.\n- Format podręcznika: pojęcia gry wielką literą; elementy grup kursywą (*Stan Krwawienie*); Testy pogrubione; „Zasada opcjonalna:” – można zmieniać.",
+    "refs": [
+      { "src": "core", "page": 6, "from": "Gdy wymagany jest rezultat losowy", "to": "KOŚCI ZOSTAŁY RZUCONE" },
+      { "src": "core", "page": 7, "from": "Format zasad gry", "to": "Co dalej?" }
+    ]
+  },
+  {
+    "id": "imperium-oficjalnie-i-naprawde",
+    "title": "Imperium – oficjalnie i naprawdę",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["polityka", "miasto", "karczma", "podróż wodna"],
+    "places": ["imperium", "jalowa-kraina", "marienburg"],
+    "summary": "Propaganda skrybów kontra rzeczywistość:\n- **Granice** – „pancerna zbroja” vs wrogowie wokół, intrygi arystokracji, samotne garnizony wybijane, zanim ktoś podniesie alarm.\n- **Wsie** – „sielanka” vs ludzie, dla których świat kończy się na granicy wsi; nienawiść do sąsiedniej osady; nocą wszyscy ryglują drzwi.\n- **Rzeki** – „chronione arterie” vs Marynarka i Straż Rzeczna widywane raz na miesiące; szabrownicy wraków, piraci, potwory.\n- **Porty** – „układy handlowe Imperatora” vs dominacja **gildii Marienburga**; uzbrojone okręty Jałowej Krainy eskortują barki w głąb Imperium.\n- **Miasta** – „klejnoty” vs brud, nędza, przestępczość, zepsute elity, rozruchy i agitatorzy.\n- **Gospody** – „pałace ludu” vs miejsca agitacji, podsłuchu łowców czarownic i oszustów; marynowane raciczki naprawdę dobre.",
+    "refs": [
+      { "src": "core", "page": 8, "pageEnd": 19, "from": "ego Wysokość Imperator Karl-Franz I obwarował", "to": "spróbować tych marynowanych raciczek." }
+    ]
+  },
+  {
+    "id": "imperium-religia-codzienna",
+    "title": "Religia na co dzień – Sigmar i Festag",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["religijne", "kulty"],
+    "places": ["reikland", "imperium"],
+    "groups": ["kult-sigmara"],
+    "summary": "Ludzie modlą się do bogów potrzebnych w danej chwili (Shallya na rany, Taal na łowy, Rhya na plony). W Reiklandzie ponad wszystkimi – **Sigmar**: świątynia w każdej wsi. W **Festag** (ostatni dzień 8-dniowego tygodnia) obowiązkowe „**zgromadzenie**” z kazaniem; wiele świątyń wymaga **cotygodniowych ćwiczeń z bronią** – kapłani kontrolują rdzeń milicji. Na wsi nieobecni są podejrzani.",
+    "refs": [
+      { "src": "core", "page": 20, "pageEnd": 21, "from": "Bogowie Jak Ci wiadomo", "to": "Czarownicy Nie sposób" }
+    ]
+  },
+  {
+    "id": "imperium-magia-prawo",
+    "title": "Magia a prawo – licencje, lincz, Niszczycielskie Potęgi",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["magiczne", "sąd i kara", "chaos", "kolegia magii"],
+    "places": ["imperium", "altdorf"],
+    "groups": ["magowie", "lowcy-czarownic", "kult-sigmara"],
+    "summary": "Kazania głoszą, że Sigmara zdradzili czarownicy – lud ich nienawidzi; niekontrolowany przejaw mocy może skończyć się stosem, choć prawo każe oddać takich do Kolegiów.\n- **Licencja** na magię: tylko absolwent Kolegiów w Altdorfie (**Magister**) albo **elf** (dyspensa za współtworzenie Kolegiów; rejestracja obowiązkowa).\n- Bez licencji: szkolenie w Kolegium albo sąd; najczęściej **lincz** – nielegalny, ale tolerowany.\n- O Niszczycielskich Potęgach **lepiej nie mówić** – nawet wzmianka przyciąga łowców czarownic; mutacja = znak potępienia.",
+    "refs": [
+      { "src": "core", "page": 21, "pageEnd": 22, "from": "Czarownicy Nie sposób", "to": "Władze" }
+    ]
+  },
+  {
+    "id": "imperium-stany-miasta-wies",
+    "title": "Stany, wolne miasta (Freiburgi) i życie na wsi",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["status", "społeczne", "miasto", "polityka"],
+    "places": ["imperium", "reikland"],
+    "summary": "- **Stany:** oficjalnie każdy rodzi się przypisany do pozycji – „tak chcieli bogowie”; w praktyce godności i przywileje da się kupić.\n- **Miasta:** rośnie bogata „klasa średnia”; **Freiburgi** – wolne miasta rządzące się same w zamian za usługi, wojsko lub złoto; w Reiklandzie coraz więcej.\n- **Wieś:** Magnus Pobożny dał **prawo do zapłaty za pracę** – wielu szlachciców go nie respektuje; obok dzierżawców są regiony faktycznej pańszczyzny. Wszędzie bezkresne, groźne lasy.",
+    "refs": [
+      { "src": "core", "page": 22, "from": "Władze", "to": "Podróże Przecinający" }
+    ],
+    "see": ["status-poziomy"]
+  },
+  {
+    "id": "imperium-podroze-patrole",
+    "title": "Podróże i patrole w Imperium",
+    "category": "podroze",
+    "kind": "lore",
+    "tags": ["podróż", "podróż wodna", "wojsko"],
+    "places": ["imperium", "reikland", "altdorf"],
+    "summary": "Drogi biegną przez gęste lasy pełne zasadzek – zamożni podróżują **rzekami i kanałami**. Na drogi najlepiej **powóz** (trasy patrolowane, porządne zajazdy).\n- **Strażnicy dróg** – konne patrole (zwykle kawaleria Armii Prowincji, czasem najęci przez zajazdy i gildie); poza głównymi szlakami prawie ich nie ma.\n- **Strażnicy rzeczni** w łodziach i małych okrętach, wspierani przez **Imperialną Marynarkę Wojenną** z bazą w altdorfskim **Reiksporcie** – patroluje aż po Marienburg.",
+    "refs": [
+      { "src": "core", "page": 22, "pageEnd": 23, "from": "Podróże Przecinający", "to": "Prawo Zakres" }
+    ],
+    "see": ["podroze-drogi-rzeki"]
+  },
+  {
+    "id": "imperium-prawo-sady",
+    "title": "Prawo i sądy w Imperium",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["sąd i kara", "przestępstwo", "status"],
+    "places": ["imperium", "reikland"],
+    "groups": ["kult-vereny"],
+    "summary": "Uprawnienia straży różnią się między prowincjami.\n- **Drobne wykroczenia:** nagana i **grzywna na miejscu** (zwykle trafia do kieszeni strażnika).\n- **Sądy doraźne** kapitanów straży w miastach: grzywny **1–2 szylingi**.\n- **Poważne przestępstwa:** sąd miejscowy – sędzia, szlachcic, śledczy lub kapłan **Vereny**; rzadko uczciwy.\n- **Szlachcica** sądzi tylko jego pan; odwołanie innego szlachcica – do **Dostojnego Namiestnika Reiklandu** (od 50 lat nie sądził – wszystko załatwiają ugody).",
+    "refs": [
+      { "src": "core", "page": 23, "from": "Prawo Zakres", "to": "Bądź ostrożny" }
+    ],
+    "see": ["reikland-dostojnicy"]
+  }
+]
