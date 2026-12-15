@@ -1,0 +1,85 @@
+[
+  {
+    "id": "pb-rycerze",
+    "title": "Rycerze Imperium – zakony, historia, droga do pasowania",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wojsko", "szlachta", "walka konna", "polityka"],
+    "places": ["imperium"],
+    "groups": ["wojownicy", "dworzanie", "organizacje"],
+    "summary": "Rycerze to ciężka kawaleria, obrońcy wiary i szlachty, gracze polityczni. Prawie wszyscy należą do **zakonów**: **świątynnych** (Sigmar, Ulryk, Myrmidia, Morr…) albo **świeckich** (prowincja, miasto, ogólnoimperialne jak Pantery). Są też rycerze **najemni** i błędni.\n\n**Historia:** drużyny wodzów plemiennych (Osterknacht – gwardia króla Adelharda), garnizony przygranicznych fortów (Srebrna Góra), straże świątynne (Biały Wilk, Płonące Serce, Kruk), **krucjaty** do Estalii i Arabii (Pantery, Złoty Lew, Płonące Słońce).\n\n**Struktura:** wielki mistrz → wewnętrzny krąg → pierwsi rycerze / preceptorzy → rycerze → giermkowie. Zwykle szlacheckie pochodzenie; utrzymanie z ziemi, patronatu albo kultu. Społecznie: ciężka kawaleria, straż ważnych osób i budynków, doradcy wojskowi, turnieje i parady.\n\n**Pasowanie:** najbardziej wyniosłe zakony – tylko szlachta z poręczeniem wewnętrznego kręgu; inne wymagają służby u rajtarów; świątynne przyjmują akolitów i duchownych (nowicjat). Giermek przechodzi próbę, pasuje go wielki mistrz lub patron (arcykapłan, Elektor, Imperator); dostaje sygnet, medalion lub pieczęć.\n\n**Nie jesteś rycerzem!** Zakon to też sierżanci, zbrojni, giermkowie, kowale, płatnerze, stajenni i służba. Bohater może należeć do zakonu jako np. Aptekarz, Kapłan, Kawalerzysta, Medyczka, Namiestnik, Ochroniarz, Posłaniec, Prawnik, Rzemieślnik, Służący, Szpieg, Uczony, Woźnica, Zwiadowca, Żołnierz – bez tytułu rycerza.",
+    "refs": [
+      { "src": "pb", "page": 24 },
+      { "src": "pb", "page": 25, "from": "Większość różnic", "to": "NIE JESTEŚ RYCERZEM! Rycerze są ważnymi osobami, zbyt zapracowanymi i wyniosłymi, by zajmować sięprostą" },
+      { "src": "pb", "page": 25, "from": "JAK ZOSTAĆ RYCERZEM" }
+    ],
+    "see": ["profesja-rycerz", "profesja-rycerz-najemny", "profesja-rycerz-pantery", "pb-rycerz-przygody", "zakon-gwardia-reiklandu"]
+  },
+  {
+    "id": "pb-rycerz-przygody",
+    "title": "Rycerz w drużynie – świta, wyposażenie, wierzchowce",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["wojsko", "walka konna", "jeździectwo", "opieka nad zwierzętami", "najmici"],
+    "groups": ["wojownicy"],
+    "summary": "Rycerze zakonni podróżują jako posłańcy, dyplomaci, zbierają wiedzę i wykonują zadania – mają wsparcie zakonu, ale muszą dbać o jego reputację i śluby. Drużyna może być **świtą rycerza** (byle płacił i nie psuł gry innym).\n\n**Wyposażenie** odzwierciedla status: zadbany oręż, tunika, rząd, stroje dworskie. Wyżsi rangą potrzebują **sług i pomocników** – z zakonu albo najętych (Najmici, s. 113); rycerz ich utrzymuje. Pierwszy Rycerz / Wewnętrzny Krąg dowodzi własną drużyną rycerzy przydzieloną przez zakon – to też ważni ludzie, nie do brudnej roboty.\n\n**Konie:** najpierw wierzchowiec, potem **destrier**. Stajnia i Opieka nad Zwierzętami; wyszkolony rumak to ponad 230 ZK.\n\n**Półgryfy:** wewnętrzny krąg niektórych zakonów musi osobiście schwytać półgryfa. Trudne w utrzymaniu: duża bezpieczna stajnia albo gruba lina i drzewo; dziennie **cała świnia**; polując bez nadzoru – **15% szans, że nie wróci**. Wielcy mistrzowie bywają na gryfach i pegazach.",
+    "refs": [
+      { "src": "pb", "page": 29, "from": "RYCERZE JAKO POSZUKIWACZE PRZYGÓD", "to": "KOŃ WIERZCHOWY" },
+      { "src": "pb", "page": 30, "from": "Półgryfy W niektórych" }
+    ],
+    "see": ["stwor-destrier", "stwor-kon-wierzchowy-pb", "stwor-polgryfy", "zakupy-najmici"]
+  },
+  {
+    "id": "stwor-destrier",
+    "title": "Destrier – ciężki rumak bojowy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "walka konna", "jeździectwo"],
+    "facts": { "Cechy": "Broń +8, Długi Krok, Płochliwy, Rozmiar (Duży), Wyszkolony (Bojowy, Kawaleria Uderzeniowa, Ujarzmiony, Wierzchowiec)", "Opcjonalne": "Czempion, Elita, Sprytny, Staje Dęba, Twardy, Twardziel" },
+    "summary": "Potężny rumak bojowy rycerzy – groźny nawet bez jeźdźca.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | – | 50 | 50 | 20 | 20 | – | 10 | 10 | 30 | 32 |\n\n**Cechy:** Broń +8, Długi Krok, Płochliwy, Rozmiar (Duży), Wyszkolony (Bojowy, Kawaleria Uderzeniowa, Ujarzmiony, Wierzchowiec)\n\n**Opcjonalne:** Czempion, Elita, Sprytny, Staje Dęba, Twardy, Twardziel",
+    "refs": [
+      { "src": "pb", "page": 29, "from": "DESTRIER", "to": "RYCERZE JAKO POSZUKIWACZE" }
+    ],
+    "see": ["stwor-konie", "cecha-stworzenia-wyszkolony", "pb-rycerz-przygody"]
+  },
+  {
+    "id": "stwor-kon-wierzchowy-pb",
+    "title": "Koń wierzchowy (Pod Bronią)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "jeździectwo"],
+    "facts": { "Cechy": "Broń +6, Długi Krok, Płochliwy, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec)" },
+    "summary": "Profil konia wierzchowego z Pod Bronią – inny niż ogólny profil „Konie” z Bestiariusza podstawki (S 30 / Wt 45 / Żyw 24 zamiast S 45 / Wt 35 / Żyw 22).\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 25 | – | 30 | 45 | 20 | 30 | – | 10 | 10 | 20 | 24 |\n\n**Cechy:** Broń +6, Długi Krok, Płochliwy, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec)",
+    "refs": [
+      { "src": "pb", "page": 29, "from": "KOŃ WIERZCHOWY" }
+    ],
+    "see": ["stwor-konie", "stwor-destrier"]
+  },
+  {
+    "id": "pb-zaczepka-w-las",
+    "title": "Zaczepka: W las (Lord Gottfried Bundebad)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["wojsko", "dzicz"],
+    "groups": ["zielonoskorzy"],
+    "summary": "Były Pierwszy Rycerz Lśniącej Stali, zniechęcony nepotyzmem, wynajmuje się pomniejszej szlachcie. Zbiera oddział na wyprawę w głąb **Lasu Cieni**, by zniszczyć goblińskie plemię Oczopęków i przywieźć głowę wodza Gritla.",
+    "refs": [
+      { "src": "pb", "page": 30, "from": "W LAS", "to": "Półgryfy W niektórych" }
+    ],
+    "see": ["zakon-lsniaca-stal"]
+  },
+  {
+    "id": "pb-zaczepka-klopotliwe-granice",
+    "title": "Zaczepki: Kłopotliwe granice (Kartografka)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["wiedza", "dzicz"],
+    "summary": "- **Paskudny Jack Kruk** potrzebuje kartografa, by podzielić mapę skarbu na części – a potem zechce pozbyć się każdego, kto widział całość.\n- W **Księstwach Granicznych** roszczenia do ziemi trzeba udowodnić mapą – uzbrojona ekspedycja kartograficzna może przy okazji oczyścić teren z zielonoskórych.",
+    "refs": [
+      { "src": "pb", "page": 23, "from": "KŁOPOTLIWE GRANICE" }
+    ],
+    "see": ["profesja-kartografka"]
+  }
+]

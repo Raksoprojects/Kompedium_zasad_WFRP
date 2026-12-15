@@ -1,0 +1,628 @@
+[
+  {
+    "id": "zakon-bialy-wilk",
+    "title": "Zakon: Biały Wilk",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["middenheim"],
+    "groups": ["organizacje", "kult-ulryka"],
+    "facts": { "Powiązanie": "Ulryk" },
+    "summary": "Duży zakon świątynny – broni świątyń i kapłanów Ulryka wszędzie. Walczą **bez hełmów**, **młotami kawaleryjskimi**.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Biały Wilk Ulryk", "to": "Boski Miecz Sigmar" }
+    ],
+    "see": ["pb-rycerze", "profesja-rycerz-bialego-wilka"]
+  },
+  {
+    "id": "zakon-boski-miecz",
+    "title": "Zakon: Boski Miecz",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-sigmara"],
+    "facts": { "Powiązanie": "Sigmar" },
+    "summary": "Niegdyś ważny (walczył z Kurtem III przeciw Manfredowi von Carsteinowi), dziś podupadły przez politykę kultu; przerzedzone szeregi robią brawurowe wypady za granice Imperium.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Boski Miecz Sigmar", "to": "Czarna Straż" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-czarna-straz-morra",
+    "title": "Zakon: Czarna Straż Morra",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-morra"],
+    "facts": { "Powiązanie": "Morr" },
+    "summary": "Strzegą cmentarzy, mauzoleów i miejsc świętych Morra. Obsydianowoczarne zbroje; poza bitwą **śluby milczenia**.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Czarna Straż", "to": "Czarna Róża Morr" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-czarna-roza",
+    "title": "Zakon: Czarna Róża",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["talabekland", "stirland"],
+    "groups": ["organizacje", "kult-morra"],
+    "facts": { "Powiązanie": "Morr – Talabekland" },
+    "summary": "Niewielki zakon z czasów Czarnej Zarazy; bywali ochroniarzami hrabiów Stirlandu i Talabeklandu. Czaszki i symbole Morra na pancerzach.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Czarna Róża Morr", "to": "Czarny Gryf Sigmar" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-czarny-gryf",
+    "title": "Zakon: Czarny Gryf",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["averland"],
+    "groups": ["organizacje", "kult-sigmara"],
+    "facts": { "Powiązanie": "Sigmar" },
+    "summary": "Averland – chroni pielgrzymów do świątyni w Górach Czarnych, gdzie podobno odpoczywał Sigmar przed Bitwą o Przełęcz Czarnego Ognia.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Czarny Gryf Sigmar", "to": "Czarny Niedźwiedź Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-czarny-niedzwiedz",
+    "title": "Zakon: Czarny Niedźwiedź",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["averland"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Averland" },
+    "summary": "Hałaśliwi i kłótliwi; chętnie stają w turniejach, by dowieść sprawności w walce i odporności na alkohol.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Czarny Niedźwiedź Świecki", "to": "Czerwone Tarcze Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-czerwone-tarcze",
+    "title": "Zakon: Czerwone Tarcze",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["talabheim"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Talabheim" },
+    "summary": "Osobista straż Księcia-Elektora Talabheim; słynni **długimi mieczami**.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Czerwone Tarcze Świecki", "to": "Furia Taala Taal" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-furia-taala",
+    "title": "Zakon: Furia Taala",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["talabekland"],
+    "groups": ["organizacje", "kult-taala"],
+    "facts": { "Powiązanie": "Taal – Talabekland" },
+    "summary": "Wszyscy dosiadają **półgryfów**; przysięgli oczyścić naturę z Chaosu. Halabardy, mnóstwo amuletów i fetyszy Taala.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Furia Taala Taal", "to": "Gwardia Reiklandu Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-gwardia-reiklandu",
+    "title": "Zakon: Gwardia Reiklandu",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["reikland", "altdorf"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Reikland" },
+    "summary": "Najpotężniejszy zakon Imperium, dowodzony przez wielkiego mistrza Hellborga – osobista gwardia i elitarna armia Imperatora.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Gwardia Reiklandu Świecki", "to": "Jadeitowy Gryf Sigmar" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-jadeitowy-gryf",
+    "title": "Zakon: Jadeitowy Gryf",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-sigmara"],
+    "facts": { "Powiązanie": "Sigmar" },
+    "summary": "Zakon świątynny zmywający hańbę Aekolda Helbrassa (rycerza, który został czempionem Tzeentcha). Nieprzejednana nienawiść do Chaosu; **miecze dwuręczne**.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Jadeitowy Gryf Sigmar", "to": "Karminowi Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-karminowi",
+    "title": "Zakon: Karminowi",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki" },
+    "summary": "Bogaty zakon aroganckich uprzywilejowanych. Czerwone pancerze, **dwa miecze**, gardzą tarczami jako „obroną prostaków”.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Karminowi Świecki", "to": "Kometa o Dwóch Ogonach Sigmar" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-kometa-o-dwoch-ogonach",
+    "title": "Zakon: Kometa o Dwóch Ogonach",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-sigmara"],
+    "facts": { "Powiązanie": "Sigmar" },
+    "summary": "Żarliwi święci wojownicy z domów zakonnych w Górach Krańca Świata. Lord Chaosu **Archaon** był niegdyś jego członkiem – tajemnica znana nielicznym.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Kometa o Dwóch Ogonach Sigmar", "to": "Krew Sigmara Sigmar" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-krew-sigmara",
+    "title": "Zakon: Krew Sigmara",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["talabekland", "averland", "stirland"],
+    "groups": ["organizacje", "kult-sigmara"],
+    "facts": { "Powiązanie": "Sigmar – Talabekland, Averland, Stirland" },
+    "summary": "Rekrutuje szlachtę trzech prowincji. Białe kopie z czarnymi płomieniami – pamiątka Bitwy o Przełęcz Czarnego Ognia. Klasztorna, ściśle kontrolowana struktura.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Krew Sigmara Sigmar", "to": "Krwawa Pięść Ulryk" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-krwawa-piesc",
+    "title": "Zakon: Krwawa Pięść",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["ostland"],
+    "groups": ["organizacje", "kult-ulryka"],
+    "facts": { "Powiązanie": "Ulryk" },
+    "summary": "Ulrykańscy rycerze poza kontrolą kultu, w sigmaryckim Ostlandzie. Brutalni; często sprzymierzają się z ogrzymi najemnikami.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Krwawa Pięść Ulryk", "to": "Kryształowa Kopia Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-krysztalowa-kopia",
+    "title": "Zakon: Kryształowa Kopia",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["talabekland"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Talabekland" },
+    "summary": "Po ogromnych stratach w bitwie z lordem czarnoksiężnikiem Vethrikiem wielki mistrz Copperfinger przyjmuje niemal każdego, kto umie jeździć i walczyć.",
+    "refs": [
+      { "src": "pb", "page": 26, "from": "Kryształowa Kopia Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-lsniaca-stal",
+    "title": "Zakon: Lśniąca Stal",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["middenland"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Middenland" },
+    "summary": "Duma z nienagannej prezencji i dyscypliny; rywale Białego Wilka, którego uważają za „nieobyczajny”.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Lśniąca Stal Świecki", "to": "Lśniący Miecz Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-lsniacy-miecz",
+    "title": "Zakon: Lśniący Miecz",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki" },
+    "summary": "Założony przez rycerza banitę, który odzyskał **Runiczny Kieł Sollandu**; twierdzą, że pochodzą od Zakonu Południowego Miecza.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Lśniący Miecz Świecki", "to": "Miecz i Waga Verena" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-miecz-i-waga",
+    "title": "Zakon: Miecz i Waga",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-vereny"],
+    "facts": { "Powiązanie": "Verena" },
+    "summary": "Obrońcy świątyń i dygnitarzy Vereny; walczą w imieniu sędziów albo przeciw tyranom nadużywającym prawa.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Miecz i Waga Verena", "to": "Młot Sigmara Sigmar" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-mlot-sigmara",
+    "title": "Zakon: Młot Sigmara",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-sigmara"],
+    "facts": { "Powiązanie": "Sigmar" },
+    "summary": "Fanatycy z **młotami kawaleryjskimi**; w czasie pokoju głoszą wiarę z końskich grzbietów.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Młot Sigmara Sigmar", "to": "Mściwe Słońce Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-msciwe-slonce",
+    "title": "Zakon: Mściwe Słońce",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["reikland"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki" },
+    "summary": "Mały zakon z czasów Wojen Wampirów; wszyscy dosiadają **półgryfów**. Dom zakonny niedaleko Bögenhafen.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Mściwe Słońce Świecki", "to": "Osterknacht Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-osterknacht",
+    "title": "Zakon: Osterknacht",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["ostermark"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Ostermark" },
+    "summary": "Gwardia honorowa kanclerza Ostermarku – zdolni politycy, wojna obronna, niesamowicie przesądni. Korzenie w gwardii toporników króla Adelharda (Ostagoci).",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Osterknacht Świecki", "to": "Płonące Serce Sigmar" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-plonace-serce",
+    "title": "Zakon: Płonące Serce",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-sigmara"],
+    "facts": { "Powiązanie": "Sigmar" },
+    "summary": "Fanatyczni rycerze świątyni Sigmara; chronią wiernych, kapłanów i Wielkiego Teogonistę. Z nieznanych powodów szukają krasnoludzkiego ostrza **Karaghul**; strzegą też pielgrzymów Myrmidii.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Płonące Serce Sigmar", "to": "Płonące Słońce Myrmidia" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-plonace-slonce",
+    "title": "Zakon: Płonące Słońce",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-myrmidii"],
+    "facts": { "Powiązanie": "Myrmidia" },
+    "summary": "Główny myrmidiański zakon w Imperium – taktyczny geniusz; rycerze wędrują w poszukiwaniu wyzwań. Powstał w czasie krucjat.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Płonące Słońce Myrmidia", "to": "Północna Gwiazda Świecki" }
+    ],
+    "see": ["pb-rycerze", "profesja-rycerz-plonacego-slonca"]
+  },
+  {
+    "id": "zakon-polnocna-gwiazda",
+    "title": "Zakon: Północna Gwiazda",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["nordland"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Nordland" },
+    "summary": "Obrońcy Nordlandu z siedzibą w Salzenmund; ciemny błękit i czerń; podejrzewani o dzieloną lojalność Nordland–Altdorf.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Północna Gwiazda Świecki", "to": "Północny Krzyż Ulryk" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-polnocny-krzyz",
+    "title": "Zakon: Północny Krzyż",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-ulryka"],
+    "facts": { "Powiązanie": "Ulryk" },
+    "summary": "Odrzucają wygody cywilizacji; surowe życie wysoko w Górach Środkowych, walka ze zwierzoludźmi i zielonoskórymi.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Północny Krzyż Ulryk", "to": "Rycerze Byka Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-rycerze-byka",
+    "title": "Zakon: Rycerze Byka",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["ostland"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Ostland" },
+    "summary": "„Uparte Byki” – **miecze dwuręczne**, wyszkoleni w walce w gęstych lasach. Wielki mistrz Leopold von Raukov.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Rycerze Byka Świecki", "to": "Rycerze Gryfa Sigmar" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-rycerze-gryfa",
+    "title": "Zakon: Rycerze Gryfa",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["nuln"],
+    "groups": ["organizacje", "kult-sigmara"],
+    "facts": { "Powiązanie": "Sigmar" },
+    "summary": "Założeni przez Magnusa Pobożnego w Nuln, chronią świątyń Sigmara; duża stajnia półgryfów.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Rycerze Gryfa Sigmar", "to": "Rycerze Jelenia Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-rycerze-jelenia",
+    "title": "Zakon: Rycerze Jelenia",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["talabheim"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Talabheim" },
+    "summary": "Nieufni wobec innych zakonów; duma z walki w zwartym szyku.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Rycerze Jelenia Świecki", "to": "Rycerze Kruka Morr" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-rycerze-kruka",
+    "title": "Zakon: Rycerze Kruka",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["sylvania"],
+    "groups": ["organizacje", "kult-morra", "nieumarli"],
+    "facts": { "Powiązanie": "Morr" },
+    "summary": "Oficjalnie Zakon Zasłużonego Odpoczynku – łowcy wampirów, eksperci od nieumarłych; wyprawy na Sylwanię z domu w Siegfriedhof.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Rycerze Kruka Morr", "to": "Morza Manann" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-rycerze-morza",
+    "title": "Zakon: Rycerze Morza",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["marienburg"],
+    "groups": ["organizacje", "kult-mannana"],
+    "facts": { "Powiązanie": "Manann – Marienburg" },
+    "summary": "Prestiżowy zakon świątynny opłacany przez kult z Marienburga; wynajmują się jako najemnicy, mają flotę i domy w Imperium.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Morza Manann", "to": "Pantery Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-rycerze-pantery",
+    "title": "Zakon: Rycerze Pantery",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki" },
+    "summary": "Szanowany, potężny zakon w całym Imperium – na polach bitew i w kręgach władzy. Zob. profesja Rycerz Pantery.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Pantery Świecki", "to": "Rycerze Strzały" }
+    ],
+    "see": ["pb-rycerze", "profesja-rycerz-pantery"]
+  },
+  {
+    "id": "zakon-rycerze-strzaly",
+    "title": "Zakon: Rycerze Strzały",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["reikwald"],
+    "groups": ["organizacje", "magowie"],
+    "facts": { "Powiązanie": "Bursztynowe Kolegium Magii" },
+    "summary": "Mały zakon z domami w Reikwaldzie; Kolegium Bursztynu dostarcza im półgryfy.",
+    "refs": [
+      { "src": "pb", "page": 27, "from": "Rycerze Strzały" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-rycerze-zachodzacego-slonca",
+    "title": "Zakon: Rycerze Zachodzącego Słońca",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["gory-szare"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki" },
+    "summary": "Domy u podnóża Gór Szarych; głęboka nieufność wobec bretońskich rycerzy i Asrai z Athel Loren.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Zachodzącego", "to": "Rycerze Zwoju Verena" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-rycerze-zwoju",
+    "title": "Zakon: Rycerze Zwoju",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-vereny"],
+    "facts": { "Powiązanie": "Verena" },
+    "summary": "Strzegą miejsc nauki i kapłanów, odzyskują zaginioną wiedzę; pancerze pokryte pergaminami z inskrypcjami.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Rycerze Zwoju Verena", "to": "Sprawiedliwa" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-sprawiedliwa-wlocznia",
+    "title": "Zakon: Sprawiedliwa Włócznia",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-myrmidii"],
+    "facts": { "Powiązanie": "Myrmidia" },
+    "summary": "Wiele pomniejszych zakonów myrmidiańskich nazwanych od cudów (np. Bezlitosny Tytan, Gwiaździsta Tarcza).",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Sprawiedliwa", "to": "Srebrna Góra Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-srebrna-gora",
+    "title": "Zakon: Srebrna Góra",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["hochland"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Hochland" },
+    "summary": "Obrona Hochlandu, sojusz z rodem Ludenhof. Każdy rycerz miał wizję srebrnego szczytu w Górach Środkowych – nigdy nieodnalezionego. Zaczynali jako konni oprychowie barona.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Srebrna Góra Świecki", "to": "Synowie" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-synowie-mananna",
+    "title": "Zakon: Synowie Mananna",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-mannana"],
+    "facts": { "Powiązanie": "Manann – Imperium" },
+    "summary": "Patrolują wybrzeża Imperium; pieszo – kordelasy i puklerze. Złe relacje z kultem w Marienburgu („sługusy Imperium”).",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Synowie", "to": "Święta Kosa Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-swieta-kosa",
+    "title": "Zakon: Święta Kosa",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["stirland", "sylvania"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Stirland" },
+    "summary": "Rycerze z kosami, gotowi na straszne czyny, by powstrzymać nieumarłych z Sylwanii – miejscowi im nie ufają.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Święta Kosa Świecki", "to": "Wieczne Światło Verena" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-wieczne-swiatlo",
+    "title": "Zakon: Wieczne Światło",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje", "kult-vereny"],
+    "facts": { "Powiązanie": "Verena" },
+    "summary": "Uczeni rycerze – sprawiedliwość retoryką i mieczem. Od założenia (krucjaty) ciąży nad nimi klątwa straszliwego pecha.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Wieczne Światło Verena", "to": "Zakrwawiona" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-zakrwawiona-ostroga",
+    "title": "Zakon: Zakrwawiona Ostroga",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "places": ["wissenland", "nuln"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Wissenland" },
+    "summary": "Uzdolnieni jeźdźcy o przerażającej szarży; przerzedzeni w 2511 KI w zwycięskiej Bitwie o Nuln z hordą Tamurkhana.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Zakrwawiona", "to": "Płomień Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-zimny-plomien",
+    "title": "Zakon: Zimny Płomień",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki – Imperator" },
+    "summary": "Tajni rycerze odpowiadający tylko przed Imperatorem – eliminują wskazane zagrożenia. Karl-Franz niechętnie z nich korzysta.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Płomień Świecki", "to": "Złamany Miecz Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-zlamany-miecz",
+    "title": "Zakon: Złamany Miecz",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki" },
+    "summary": "Rycerze najemni zebrani przez preceptora Barthosa do walki ze zwierzoludźmi; indywidualizm, brak hierarchii. Dom zakonny w Schoppendorf.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Złamany Miecz Świecki", "to": "Złoty Lew Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  },
+  {
+    "id": "zakon-zloty-lew",
+    "title": "Zakon: Złoty Lew",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["wojsko", "szlachta", "walka konna"],
+    "groups": ["organizacje"],
+    "facts": { "Powiązanie": "świecki" },
+    "summary": "Słynni z lojalności wobec Imperium i nieugięci w bitwie; oddają większość dóbr, ale wewnętrzny krąg ma półgryfy. Powstali w czasie krucjat.",
+    "refs": [
+      { "src": "pb", "page": 28, "from": "Złoty Lew Świecki" }
+    ],
+    "see": ["pb-rycerze"]
+  }
+]

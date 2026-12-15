@@ -1,0 +1,55 @@
+[
+  {
+    "id": "pb-wprowadzenie",
+    "title": "Pod Bronią – które zasady zastępują podstawkę",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry", "walka", "przewaga"],
+    "summary": "**Nowe lub poszerzone zasady** Pod Bronią **zastępują** odpowiednie zasady podstawki: **Przewaga** (Grupowa Przewaga), **pościgi**, **Rany Krytyczne**, **broń**, **niszczenie obiektów**, **walka konna**.\n\n**Zasady dodatkowe** – **Zajęcia** wojowników i **Talenty Klasowe** – są opcjonalne (MG dodaje je, jeśli chce).\n\nWszystko wprowadza się **za zgodą MG**. Talenty zmienione przez nowe zasady (np. Chodu!) i nowe (Dowódca Załogi) zebrano w Dodatku 3.",
+    "refs": [
+      { "src": "pb", "page": 5, "from": "KUJ ŻELAZO, PÓKI GORĄCE", "to": "POD BRONIĄ Klasa" }
+    ],
+    "see": ["walka-przewaga-grupowa", "ruch-poscig-skomplikowany"]
+  },
+  {
+    "id": "pb-armie-imperium",
+    "title": "Armie Imperium – powołanie, lojalność, życie żołnierza",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wojsko", "bitwa", "wyposażenie"],
+    "places": ["imperium", "reikland", "altdorf"],
+    "groups": ["wojownicy"],
+    "summary": "**Piechota** to większość sił Imperium – rekrutowana z najniższych warstw. Halabardnicy, strzelcy, szermierze, pikinierzy, włócznicy – szybko szkoleni; łucznicy i gwardia elektorska – elitarni.\n\n**Powołanie:** regimenty wystawiają prowincje, miasta (czasem warunek praw miejskich), szlachta (prestiż, często ruina), Elektorzy (gwardia osobista) i kulty (Sigmar, Ulryk). Stałe wojsko utrzymują tylko najbogatsi; wiele oddziałów nie płaci zimą albo zbiera się tylko na kryzys – w pokoju niska pensja i ćwiczenia kilka razy w roku (idealne dla poszukiwaczy przygód).\n\n**Lojalność:** przysięga bogom, Imperatorowi, prowincji, Elektorowi, regimentowi i towarzyszom. Historia i zaszczyty bitewne regimentu na sztandarach; rywalizacja między oddziałami (turnieje, middenball, bójki w karczmach – zwykle bez broni).\n\n**Wyposażenie:** oddział wyposaża rekruta albo pożycza na sprzęt (z odsetkami z żołdu). Sprzęt często **Tandetny**, mundury **Brzydkie**; drogi sprzęt bywa też **Nieporęczny** lub **Zawodny**. Okradanie swoich – nie; obcych i poległych – powszechne.\n\n**Barwy:** prowincje i miasta mają własne (Reikland – kremowe, Altdorf – niebieskie i czerwone, Bögenhafen – purpurowe); sponsorzy dodają szarfy i pióra. Oficerowie celowo noszą kontrastowe barwy.\n\n**Życie:** garnizony miejskie – służba, trening, 1 dzień wolny w tygodniu; prowincjonalne regimenty – trening raz w tygodniu, reszta to normalna praca. **Kampania:** długie marsze, obozy, choroby, cynizm i czarny humor.",
+    "refs": [
+      { "src": "pb", "page": 6, "from": "Mimo całej pompy" },
+      { "src": "pb", "page": 7, "from": "POWOŁANIE ARMII" },
+      { "src": "pb", "page": 8, "from": "UMUNDUROWANIE I WYPOSAŻENIE" }
+    ],
+    "see": ["cecha-przedmiotu-tandetny", "cecha-przedmiotu-brzydki", "pb-dezercje"]
+  },
+  {
+    "id": "pb-dezercje",
+    "title": "Dezercje",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wojsko", "przestępstwo"],
+    "groups": ["wojownicy"],
+    "summary": "Dezercje nie są rzadkością. Dezerterzy osiadają w cichych zakątkach, zostają bandytami, najemnikami albo poszukiwaczami przygód. Regimenty straszą pościgiem „na kraniec świata” i opowieściami o powieszonych zbiegach, ale w praktyce rzadko kogoś ścigają – wpadkę grozi raczej spotkanie dawnych kolegów w karczmie.",
+    "refs": [
+      { "src": "pb", "page": 9, "from": "DEZERCJE Chociaż", "to": "PROFESJA RZUT OPCJONALNY" }
+    ]
+  },
+  {
+    "id": "pb-nowe-profesje",
+    "title": "Nowe profesje Pod Bronią – rzut opcjonalny",
+    "category": "profesje",
+    "kind": "tabela",
+    "tags": ["profesje", "rozwój postaci", "wojsko"],
+    "summary": "Po wylosowaniu Profesji z tabeli podstawki (s. 30–31) możesz rzucić **drugi raz** k100, by sprawdzić wariant z Pod Bronią (albo zostać przy pierwszym wyniku). Nowe Profesje są też dostępne przy zmianie Profesji.\n\n| Profesja | Rzut opcjonalny |\n|---|---|\n| Inżynier | 01–75 Inżynier, 76–100 Artylerzysta |\n| Uczony | 01–85 Uczony, 86–100 Kartografka |\n| Domokrążca | 01–75 Domokrążca, 76–100 Ciura Obozowa |\n| Kawalerzysta | 01–75 Kawalerzysta, 76–100 Lekki Kawalerzysta |\n| Rycerz | 01–55 Rycerz, 56–65 Rycerz Najemny, 66–70 Rycerz Płonącego Słońca, 71–85 Rycerz Białego Wilka, 86–100 Rycerz Pantery |\n| Żołnierz | 01–40 Żołnierz, 41–50 Łuczniczka, 51–70 Halabardnik, 71–85 Strzelec, 86–90 Gwardzista Elektorski, 91–96 Pikinier, 97–100 Specjalista Oblężniczy |\n| Kapłan Bitewny | 01–85 Kapłan Bitewny, 86–100 Kapłanka Bitewna Myrmidii |\n\n**Dziesięć Umiejętności:** nowsze Profesje mają na 1. poziomie 10 Umiejętności zamiast 8 – do ukończenia poziomu wystarczy rozwinąć **8**, w tym Umiejętność Zarabiania (kursywa).",
+    "refs": [
+      { "src": "pb", "page": 9, "from": "NOWE PROFESJE W", "to": "DEZERCJE Chociaż" },
+      { "src": "pb", "page": 9, "from": "PROFESJA RZUT OPCJONALNY", "to": "NOWE PROFESJE PROFESJA" }
+    ],
+    "see": ["postac-klasa-profesja", "profesje-rozwoj"]
+  }
+]
