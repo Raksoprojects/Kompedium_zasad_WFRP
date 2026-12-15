@@ -228,6 +228,11 @@ _Brak._
 - [Modyfikacje podstawki] **Skomplikowane pościgi (Pod Bronią)** – Pod Bronią, s. 128–130 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Pościg** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 166–167 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### talent-przyrzadzanie-mikstur
+
+- [Modyfikacje podstawki] **Przyrządzanie Mikstur (wersja z Wiatrów Magii)** – Wiatry Magii, s. 161 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Przyrządzanie Mikstur** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
 ### przewaga
 
 - [Pomoce (nadpisują)] **Przewaga Grupowa – zasady kampanii (Kompendium MG)** – Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)

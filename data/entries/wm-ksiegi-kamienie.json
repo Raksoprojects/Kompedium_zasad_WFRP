@@ -1,0 +1,69 @@
+[
+  {
+    "id": "wm-ksiegi-zaklec",
+    "title": "Księgi zaklęć (grymuary)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "księgi zaklęć", "manifestacje"],
+    "groups": ["magowie"],
+    "summary": "Zaklęcia przekazuje mentor, kopiuje się je, kupuje albo znajduje. Grymuar jest bardzo osobisty – zdradza sposób myślenia maga; czarodzieje strzegą go i ścigają złodziei. **Noszenie księgi to herezja**, chyba że jesteś licencjonowanym magistrem albo uczniem w Kolegium lub przy magistrze.\n\n**Używanie:**\n- Zwykle 4 zaklęcia albo 1 rytuał.\n- Zaklęcie z księgi – **PZ ×2**; rytuał – **PZ ×4**.\n- Zapis w Lingua Praestantia, notatki w języku ojczystym autora.\n- Obie ręce wolne; składniki dozwolone; Manifestacje możliwe.\n- Tylko z ksiąg Tradycji, którą znasz. Mieszanie Tradycji zakazane przez Kolegia (Magia Prosta i Powszechna Magia Tajemna z jedną Tradycją – dozwolone).\n- **Zapis** (Czytanie/Pisanie): 1 godz. + PZ godzin; Wymagający (+0) Test Wiedzy (Magia) skraca o 1 godz./PS, porażka – od nowa.\n- **Kopiowanie przez nie-maga** z Czytaniem/Pisaniem: Wydłużony Problematyczny (−10) Test Wiedzy (Magia), 5 PS za każdy punkt PZ; 1 godz. + PZ godzin.\n\n**Manifestacja z księgi** (Pech przy Rzucaniu) – dodatkowo k100:\n\n| k100 | Efekt |\n|---|---|\n| 01–02 | Wypalenie w umyśle: 1k10+1 Obrażeń (bez PP), ale zaklęcie od razu zapamiętane |\n| 03–10 | Tylko ból: 1k10+4 Obrażeń (bez PP) |\n| 11–90 | brak |\n| 91–95 | W chmurze dymu: zaklęcie wypalone z księgi |\n| 96–100 | Spalona księga: zniszczona |",
+    "refs": [
+      { "src": "wm", "page": 164 },
+      { "src": "wm", "page": 165, "to": "Przykładowe księgi zaklęć" }
+    ],
+    "see": ["wm-ksiegi-pociski-dotyk", "wm-przykladowe-ksiegi", "wm-losowe-ksiegi", "przedmiot-ksiega-magii"]
+  },
+  {
+    "id": "wm-przykladowe-ksiegi",
+    "title": "Słynne księgi zaklęć",
+    "category": "magia",
+    "kind": "przedmiot",
+    "tags": ["księgi zaklęć", "magiczne", "kolegia magii"],
+    "groups": ["magowie"],
+    "summary": "- **Zapiski Sedelmanna** – cienka księga w czarnym sękatym drewnie; renegat Kolegium Jadeitu (stracony), uczeń ją sprzedał. 12 zaklęć Tradycji Życia wśród rozgorączkowanych opisów Królestwa Chaosu – każde użycie: **Pomniejsze Źródło Spaczenia**.\n- **Księgi WA** – 40 kartek na sznurku, eseje i zaklęcia uczniów z ok. 2300 KI sprzeczne z dogmatami; zakazane, ale nikogo nie ukarano (podobno pomagali starsi magowie). Tom 30 w bibliotece Najwyższego Patriarchy, reszta krąży we fragmentach.\n- **Ukryte Księgi Chamonu** („Księgi Nasycenia”) – dębowe okładki, złote liście; tekst czytelny tylko przy silnym Wietrze (atrament magister Ellinde Kupfer, każdy reaguje na inny Wiatr); sekret podobno zaginął (albo ma go Szary Zakon). Kolegia ścigają plotki o nich; bywają ukryte jako książki kucharskie.\n- **Księga Mocy Krampiego** – Alexy Krampi i Felix Ottermann; 13 najpotężniejszych zaklęć, część to pułapki. Rzucając z niej, Wymagający (+0) Test Wiedzy (Magia), porażka: **1k10 + PZ Obrażeń w głowę** (bez PP).",
+    "refs": [
+      { "src": "wm", "page": 165, "from": "Przykładowe księgi zaklęć" }
+    ],
+    "see": ["wm-ksiegi-zaklec"]
+  },
+  {
+    "id": "wm-losowe-ksiegi",
+    "title": "Losowe księgi zaklęć (tabela)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["księgi zaklęć", "skarby"],
+    "summary": "Rzuć k100 w każdej z 6 kolumn.\n\n| k100 | Rodzaj | Zaklęć | Maks. PZ | Tradycja |\n|---|---|---|---|---|\n| 01–20 | księga | 3 | 3 | Powszechna Magia Tajemna |\n| 21–30 | księga | 3 | 3 | Magia Prosta (lub rzuć ponownie) |\n| 31–40 | księga | 3 | 4 | Światła |\n| 41–50 | księga | 4 | 4 | Metalu |\n| 51–60 | księga | 4 | 5 | Życia |\n| 61–70 | księga | 4 | 6 | Niebios |\n| 71–80 | księga | 4 | 7 | Cieni |\n| 81–85 | luźne kartki w pudełku/torbie | 5 | 8 | Śmierci |\n| 86–90 | długi zwój (wzdłuż) | 5 | 9 | Ognia |\n| 91–95 | długi zwój (wszerz) | 5 | 10 | Zwierząt |\n| 96–100 | pudełko zwojów z paskiem | 6 | 12 | Magia Czarnoksięska lub Chaosu |\n\n| k100 | Cecha 1 | Cecha 2 |\n|---|---|---|\n| 01–20 | tylko Powszechna Magia Tajemna i/lub Prosta | owinięta w impregnowaną skórę |\n| 21–30 | jw. | zamknięta na zamek |\n| 31–40 | kiepsko napisana: PZ +1 | zamek i magiczny alarm |\n| 41–50 | okropnie napisana: PZ +1, zapamiętanie +50 PD | bogato zdobiona okładka |\n| 51–60 | elegancka: PZ −1 (po podwojeniu) | kradziona – właściciel szuka |\n| 61–70 | opisany proces nauki: zapamiętanie −50 PD | nietypowa oprawa (skóra niezwykłej istoty) |\n| 71–80 | notatki: sekrety, tropy skarbów, brednie | kartki z pergaminu, metalu, skóry |\n| 81–85 | zaszyfrowana – trzeba złamać szyfr | sławna |\n| 86–90 | fałszywka | wplecione sproszkowane spaczenie |\n| 91–95 | niekompletna: dokończenie zaklęcia – Wydłużony Wymagający (+0) Test Badań Naukowych, 20 PS, Test = 1 godz. | pułapka (zatrute igły); Bardzo Trudny (−30) Test Percepcji |\n| 96–100 | uszkodzona – czytelne tylko zaklęcia | rzuć dwa razy |",
+    "refs": [
+      { "src": "wm", "page": 166 }
+    ],
+    "see": ["wm-ksiegi-zaklec"]
+  },
+  {
+    "id": "wm-kamienie-mocy",
+    "title": "Kamienie Mocy",
+    "category": "magia",
+    "kind": "przedmiot",
+    "tags": ["magiczne", "czarowanie", "kolegia magii", "żywiołaki"],
+    "groups": ["magowie", "wysokie-elfy"],
+    "facts": { "Trwałość": "blask gaśnie po roku–dwóch", "Rzucanie": "+3 PS do Rzucania Zaklęć swojego Wiatru, kamień znika" },
+    "summary": "Skondensowana magia w klejnotach. Elfy używały ich do Wielkiego Wiru, Teclis stworzył **Kule Czarodziejstwa** (dziś w skarbcach). Theodor Habermas, 3. Patriarcha Kolegium Złota, odkrył „eteryczną resublimację” – słabsze, kruche **Złote Kamienie**; potem inne Kolegia nauczyły się kompresować swoje Wiatry. Wieże-laboratoria na Magicznych Punktach Zawieszenia i żyłach geomancyjnych skróciły produkcję z tygodni do dni. Ogniste Rubiny w różdżkach i pierścieniach; koksowniki z kamieniami zasilają Niebiańskie Huraganum i Luminark Hysh.\n\n| Kamień | Wiatr | Kolegium |\n|---|---|---|\n| Prawdziwy Szafir | Azyr | Niebios |\n| Kamień Końca | Shyish | Ametystu |\n| Widmowy Bursztyn | Ghur | Bursztynu |\n| Kamień Świtu | Hysh | Światła |\n| Ognisty Rubin | Aqshy | Płomienia |\n| Złoty Kamień | Chamon | Złota |\n| Mgielny Kryształ | Ulgu | Cienia |\n| Vitaellum | Ghyran | Jadeitu |\n\n**Właściwości:**\n- **Rzucanie zaklęć:** trzymany w dłoni daje **+3 PS** do Rzucania zaklęcia swojego Wiatru, potem znika; składniki – w drugiej dłoni.\n- **Spętanie duchów:** pomniejszy żywiołak spętany rytuałem (s. 30) – kamień zyskuje jego Talent Dostrojony do (Wiatr).\n- **Magiczne urządzenia:** kamień ze spętanym żywiołakiem przechowuje jedno zaklęcie swojej Tradycji; uwolnienie słowem mocy, bez Testu, jak z +0 PS; kamień zostaje.\n- **Uwolnienie:** rozbicie kamienia wypuszcza żywiołaka – słucha twórcy, jeśli ten jest blisko.",
+    "refs": [
+      { "src": "wm", "page": 167 }
+    ],
+    "see": ["rytual-stworzenie-kamienia-mocy", "rytual-spetanie-ducha-w-kamieniu-mocy", "wm-wysoka-alchemia"]
+  },
+  {
+    "id": "wm-kolekcja-mistletainea",
+    "title": "Zaginiona kolekcja czarodzieja Mistletaine’a",
+    "category": "magia",
+    "kind": "przedmiot",
+    "tags": ["magiczne", "skarby", "przeklęte przedmioty"],
+    "places": ["marienburg"],
+    "summary": "List kolekcjonera o katalogu Aygara Mistletaine’a – norsmeńskiego czarownika z osady Skeggi w Lustrii, rabusia grobowców. Większość kolekcji skradziono, a Mistletaine zniknął. Przedmioty (bez zasad – materiał na przygody):\n\n1. **Młot Glorriego** – mówiący młot, potężny przeciw goblinom i snotlingom, ale klnie w ich obecności jak doker.\n2. **Okulary** krasnoludzkiej roboty z runami – doskonały wzrok.\n3. **Kość Pragnienia** – żeberko, którego mięso odrasta co noc.\n4. **Ironiczny Medalion** (od oszusta Crolina) – odpędza wampiry, ponoć żąda kropli krwi.\n5. **Pokręcony Kostur Myselii** – kostur wiedźmy, która zwróciła się ku nekromancji; wbite w niego jej zęby; może przeklęty.\n6. **Chciwy Nóż** – mrocznoelfi; wysysa życie ofiary dla właściciela, a potem ją leczy, by trwała jako źródło.\n7. **Półgłodny** z Naggaroth – miecz karmiony krwią daje siłę i zdrowie, ale w końcu wysysa właściciela.",
+    "refs": [
+      { "src": "wm", "page": 168 },
+      { "src": "wm", "page": 169 }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  }
+]

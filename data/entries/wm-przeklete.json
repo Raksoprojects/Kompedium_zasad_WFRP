@@ -1,0 +1,161 @@
+[
+  {
+    "id": "wm-przeklete-przedmioty",
+    "title": "Przeklęte przedmioty i Wada Przeklęty",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["przeklęte przedmioty", "magiczne", "zepsucie"],
+    "summary": "Klątwy to wola Niszczycielskich Potęg utrwalona w przedmiocie (wiedźmy, Królowie-Kapłani Khemri, nekromanci). Prawie zawsze dają **dar i skazę** – nikogo nie da się zmusić do noszenia przedmiotu, więc klątwa musi kusić.\n\n**Wada Przeklęty:** przedmiot jest też **Magiczny** – przeklęta broń rani istoty odporne na zwykłe ataki (np. Eteryczne); wiedźmi wzrok widzi w nim Dhar. Każdy ma **Dar** (stała właściwość), **Skazę** (klątwę) i **Wyzwalacz** (kiedy klątwa działa).",
+    "refs": [
+      { "src": "wm", "page": 170, "to": "Topór Nieokiełznanej" },
+      { "src": "wm", "page": 170, "from": "PRZEKLĘTE PRZEDMIOTY" }
+    ],
+    "see": ["wm-kolekcja-mistletainea", "rytual-przeklete-rzemioslo", "rytual-zdjecie-klatwy"]
+  },
+  {
+    "id": "przeklety-topor-nieokielznanej-furii",
+    "title": "Topór Nieokiełznanej Furii",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne", "szał bojowy"],
+    "facts": { "Dar": "Talent Szał Bojowy", "Skaza": "Szał trwa, aż właściciel zostanie rozbrojony, oszołomiony albo straci przytomność", "Wyzwalacz": "nieudany Test SW po zadaniu Rany" },
+    "summary": "Udaje krasnoludzki („Nieokiełznana Furia Grimnira” w khazalidzie), ale to bretońska robota przeklęta przez Pannę Graala – krasnolud od razu to pozna. Po każdej Ranie zadanej toporem Wymagający (+0) Test SW, −10 za każdą wcześniejszą próbę w walce; porażka: przeklęty Szał Bojowy – po śmierci wrogów atakujesz najbliższą świadomą istotę.",
+    "refs": [
+      { "src": "wm", "page": 170, "from": "Topór Nieokiełznanej", "to": "Buty Nagłego" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-buty-naglego-zalu",
+    "title": "Buty Nagłego Żalu",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne", "skradanie"],
+    "facts": { "Dar": "ciche stąpanie, brak śladów (nie da się wytropić)", "Skaza": "głośne skrzypnięcie", "Wyzwalacz": "Test Skradania" },
+    "summary": "Przy każdym Teście Skradania buty skrzypią – **Zdumiewająca Porażka** niezależnie od wyniku. Działa, nawet gdy buty są w torbie, byle w wyposażeniu.",
+    "refs": [
+      { "src": "wm", "page": 170, "from": "Buty Nagłego", "to": "PRZEKLĘTE PRZEDMIOTY" },
+      { "src": "wm", "page": 171, "from": "Wyzwalacz: Testy Skradania", "to": "Łuk Krwawej" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-luk-krwawej-empatii",
+    "title": "Łuk Krwawej Empatii",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne"],
+    "facts": { "Dar": "+20 do Broni Zasięgowej (Łuk)", "Skaza": "1 poziom Krwawienia", "Wyzwalacz": "udany atak z 2 PS lub mniej" },
+    "summary": "Wydaje się elfi (elf pozna, że nie jest). Gdy trafiasz tylko dzięki klątwie, łuk rani łucznika.",
+    "refs": [
+      { "src": "wm", "page": 171, "from": "Łuk Krwawej", "to": "Brosza Niechcianego" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-brosza-niechcianego-powabu",
+    "title": "Brosza Niechcianego Powabu",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne"],
+    "facts": { "Dar": "brak", "Skaza": "odwrotność Cechy Ochrona", "Wyzwalacz": "chybiony cios przeciwnika" },
+    "summary": "Mała, łatwo ją podrzucić. Gdy cios chybi właściciela, rzuć k10: **7+ – cios trafia** z 1 PS (+1 PS za każde oczko ponad 7).",
+    "refs": [
+      { "src": "wm", "page": 171, "from": "Brosza Niechcianego" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-sztylet-skradzionego-szczescia",
+    "title": "Sztylet Skradzionego Szczęścia",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne"],
+    "facts": { "Dar": "+20 do Broni Białej (Podstawowej)", "Skaza": "−1 Punkt Szczęścia", "Wyzwalacz": "udany atak z 2 PS lub mniej" },
+    "summary": "Jasne ostrze, rękojeść z kości słoniowej. Tracisz Szczęście, gdy premia przesądziła o trafieniu.",
+    "refs": [
+      { "src": "wm", "page": 171, "from": "Sztylet Skradzionego", "to": "Niszczyciel Przyjaźni" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-niszczyciel-przyjazni",
+    "title": "Niszczyciel Przyjaźni",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne"],
+    "facts": { "Dar": "+30 do Broni Białej (Podstawowej)", "Skaza": "1 Rana i możliwe Ogłuszenie", "Wyzwalacz": "udany atak z 3 PS lub mniej" },
+    "summary": "Młot z nieznaną runą. Przy trafieniu z ≤3 PS tubalny brzdęk: każdy w promieniu 6 m (z właścicielem) dostaje 1 Ranę ignorującą BWt i PP. Za pierwszym razem Problematyczny (−10) Test Odporności albo Ogłuszenie (chroni hełm zakrywający uszy lub zatyczki – ale nie przed Raną). Drugi raz w tej samej walce: wszyscy ranni dostają też Krwawienie.",
+    "refs": [
+      { "src": "wm", "page": 171, "from": "Niszczyciel Przyjaźni", "to": "Korbacz Niepodzielnej" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-korbacz-niepodzielnej-uwagi",
+    "title": "Korbacz Niepodzielnej Uwagi",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne"],
+    "facts": { "Dar": "+10 do Broni Białej (Korbacze)", "Skaza": "przyciąga wrogów; utrata Talentu Mistrz Walki", "Wyzwalacz": "każdy atak tym korbaczem" },
+    "summary": "Dwóch lub więcej przeciwników zawsze woli atakować właściciela (z premią za przewagę liczebną). Używając go, tracisz wszystkie poziomy Mistrza Walki.",
+    "refs": [
+      { "src": "wm", "page": 171, "from": "Korbacz Niepodzielnej", "to": "Wyzwalacz: Testy Skradania" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-kastety-hanby",
+    "title": "Kastety Hańby",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne", "choroby"],
+    "facts": { "Dar": "Zaleta Nadziewający", "Skaza": "zarażenie losową chorobą", "Wyzwalacz": "zadanie Trafienia Krytycznego" },
+    "summary": "Kastety tileańskiego gladiatora-obelżywcy. Przy każdym Trafieniu Krytycznym właściciel bez Testu zaraża się (k10): 1–2 Ropiejąca Rana, 3–4 Świerzbospa, 5–7 Smrodliwe Wiatry, 8–9 Sierściawka, 10 Czerwonka. Objawy w 1–2 dni, zwykle publicznie; mijają 24 godz. po pierwszej kompromitacji.",
+    "refs": [
+      { "src": "wm", "page": 172, "from": "Kastety Hańby", "to": "Kolczuga Skradzionej" },
+      { "src": "wm", "page": 172, "to": "Jeśli właściciel pancerza" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-kolczuga-skradzionej-chwaly",
+    "title": "Kolczuga Skradzionej Chwały",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne", "pancerz", "psychologia"],
+    "facts": { "Dar": "3 PP na korpusie i ramionach", "Skaza": "przymus ucieczki", "Wyzwalacz": "niezdany Test Opanowania" },
+    "summary": "Za każdym razem, gdy kolczuga redukuje Obrażenia, Test Opanowania: pierwszy Bardzo Łatwy (+60), potem Łatwy (+40), Przeciętny (+20) itd. Porażka: przerywasz walkę i Uciekasz, dopóki nie zdasz Wymagającego (+0) Testu SW; w ucieczce kolczuga ma 0 PP.",
+    "refs": [
+      { "src": "wm", "page": 172, "from": "Kolczuga Skradzionej" },
+      { "src": "wm", "page": 172, "from": "Jeśli właściciel pancerza", "to": "Pistolet Niechcianej" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-pistolet-niechcianej-samotnosci",
+    "title": "Pistolet Niechcianej Samotności",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne", "proch"],
+    "facts": { "Dar": "+20 do Broni Zasięgowej (Prochowej)", "Skaza": "smród przez 24 godz.", "Wyzwalacz": "udany atak z 2 PS lub mniej" },
+    "summary": "Chmura cuchnącego prochu: −30 do Testów opartych na Ogładzie, BN unikają postaci; każdy o czułym węchu w promieniu 6 m – Trudny (−20) Test Odporności albo wymiotuje.",
+    "refs": [
+      { "src": "wm", "page": 172, "from": "Pistolet Niechcianej", "to": "Miecz Wstrzymania" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "przeklety-miecz-wstrzymania",
+    "title": "Miecz Wstrzymania",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["przeklęte przedmioty", "magiczne"],
+    "facts": { "Dar": "+20 do Broni Białej (Podstawowej), Zaleta Rąbiący", "Skaza": "miecz klinuje się w zbroi", "Wyzwalacz": "udany atak z 2 PS lub mniej" },
+    "summary": "Ząbkowany, zabytkowy; utknął niegdyś w krwiopijcy. Każde trafienie obniża PP jak Rąbiący. Przy ≤2 PS klinuje się w pancerzu: uwolnienie to Akcja i Trudny (−20) Test Siły. Bez zbroi klinuje się w ciele przy pierwszym Trafieniu Krytycznym.",
+    "refs": [
+      { "src": "wm", "page": 172, "from": "Miecz Wstrzymania", "to": "Kastety Hańby" }
+    ],
+    "see": ["wm-przeklete-przedmioty"]
+  }
+]

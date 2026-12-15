@@ -1,0 +1,97 @@
+[
+  {
+    "id": "wm-szaty-czarodziei",
+    "title": "Szaty czarodziei",
+    "category": "magia",
+    "kind": "przedmiot",
+    "tags": ["czarowanie", "magiczne", "kolegia magii", "splatanie magii"],
+    "groups": ["magowie"],
+    "facts": { "Praktyczne": "+1 PS do Splatania Magii; 1 zk, Obc. 1, Rzadka", "Zwykłe": "+2 PS; 8 zk, Obc. 2, Egzotyczna", "Wyszukane": "+3 PS; 30 zk, Obc. 4, Egzotyczna", "Obca Tradycja": "−1 PS do Rzucania Zaklęć i Splatania Magii" },
+    "summary": "Nie ma oficjalnych mundurów, ale każde Kolegium uczy, że tkaniny, kolory i akcesoria pomagają splatać Wiatry. Szaty dają premię do **każdego Testu Splatania Magii** (w faktach). Kolegium wydaje je wg stopnia: Czarodziej – praktyczne, Mistrz Magii – zwykłe, Arcymag – wyszukane. Kupno z drugiej ręki – wysoce nielegalne (ceny orientacyjne); można też Zajęciem Wytwórstwo.\n\n- **Praktyczne** – tanie, wygodne; mag często nierozpoznany.\n- **Zwykłe** – złożone, z płaszczem lub peleryną i charakterystycznym kapeluszem.\n- **Wyszukane** – ciężkie, warstwowe, z magicznymi nićmi; noszący od razu rozpoznany jako czarodziej.\n\nSzaty innej Tradycji niż praktykowana: −1 PS do Rzucania Zaklęć i Splatania Magii. Czarownicy Chaosu, nekromanci i demonolodzy mają własne wzory. **Czarownice i guślarze nie dostają premii** za szaty.",
+    "refs": [
+      { "src": "wm", "page": 151 }
+    ],
+    "see": ["wm-umagiczniony-kostur", "umiejetnosc-splatanie-magii"]
+  },
+  {
+    "id": "wm-umagiczniony-kostur",
+    "title": "Umagiczniony kostur",
+    "category": "magia",
+    "kind": "przedmiot",
+    "tags": ["czarowanie", "magiczne", "kolegia magii"],
+    "groups": ["magowie", "wysokie-elfy", "lesne-elfy"],
+    "facts": { "Efekt": "−1 PZ zaklęć swojej Tradycji i Powszechnej Magii Tajemnej (min. 0)", "Zastąpienie": "Zajęcie Zlecenie, 15 zk", "W walce": "jak zwykły kostur" },
+    "summary": "Zwykły kostur ucznia to symbol; umagiczniony magister dostaje od nauczyciela na koniec nauki. Przyciąga Wiatr swojej Tradycji (np. koksownik i klucze z brązu u piromanty). Dzierżąc go, obniżasz **PZ zaklęć odpowiedniej Tradycji i Powszechnej Magii Tajemnej o 1** (min. 0). Dla zaklęć dotykowych – przedłużenie ciała.\n\nKostury wielu Wiatrów umieją robić tylko elfowie (Saphery, Laurelorn). Nie-elf korzystający z kilku Wiatrów ma kostur jednego Wiatru albo przyciągający **Dhar** – ten jest **Pomniejszym Źródłem Spaczenia** (Test co dzień, gdy go nosisz).",
+    "refs": [
+      { "src": "wm", "page": 152 }
+    ],
+    "see": ["wm-szaty-czarodziei", "rytual-nasycenie-kostura", "bron-kostur", "wm-ksiegi-pociski-dotyk"]
+  },
+  {
+    "id": "wm-zwoje",
+    "title": "Zwoje zaklęć i rytuałów",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "magiczne", "rytuały", "zepsucie"],
+    "groups": ["magowie"],
+    "summary": "Zaklęcie zakodowane w pieczęciach – rzuca je każdy, kto przeczyta inkantację.\n\n**Użycie:** Akcja; Wymagający (+0) Test Języka (Magiczny), a dla zwoju dla laików – Trudny (−20) Test języka zapisu. Sukces: zaklęcie rzucone, zwój zniszczony; porażka – nic, można próbować w następnej Rundzie. Manifestacja możliwa, ale zaklęcie liczy się jako rzucone ze składnikami. Zwój Guślarstwa – Pomniejsze Źródło Spaczenia; Demonologii, Nekromancji, Czarownictwa, Magii Chaosu – Umiarkowane.\n\n**Losowy zwój:** k100 na Tradycję (i maks. PZ), MG wybiera zaklęcie o PZ nie większym (lub najniższym w Tradycji): 01–03 Magia Prosta (0), 04–25 Powszechna Magia Tajemna (1), 26–33 Zwierząt (2), 34–41 Śmierci (3), 42–49 Ognia (4), 50–57 Niebios (5), 58–65 Metalu (5), 66–73 Życia (6), 74–81 Światła (7), 82–89 Cieni (8), 90 Guślarstwa (9), 91–93 Czarownictwa (9), 94–96 Demonologii (10), 97–99 Nekromancji (11), 100 Magii Chaosu (12).\n\n**Pisanie zwoju** (albo Zajęcie Wytwórstwo): zaklęcie zapamiętane lub w księdze, przybory i pergamin, Czytanie/Pisanie, Wydłużony Wymagający (+0) Test Wiedzy (Magia) – 20 PS (Test = 1 min), potem rzucenie zaklęcia **bez Manifestacji** (Splatanie dozwolone). Porażka niszczy zwój.\n\n**Zwój rytuału** (np. Zwoje Spętania Potwora Kadona): jak wyżej, plus Warunki i Składniki, **40 PS**, a PZ rytuału **podwojony**; porażka niszczy zwój i grozi konsekwencjami rytuału.",
+    "refs": [
+      { "src": "wm", "page": 153 },
+      { "src": "wm", "page": 154, "from": "W pewnych okolicznościach", "to": "PODEJŚCIA DO KWESTII" }
+    ],
+    "see": ["wm-magia-rytualna", "umiejetnosc-jezyk"]
+  },
+  {
+    "id": "wm-mikstury-zasady",
+    "title": "Magiczne mikstury – używanie i opis",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["mikstury", "alchemia", "magiczne"],
+    "summary": "Mikstury łączą magię z właściwościami substancji; warzą je czarodzieje, ale też uczeni aptekarze i alchemicy (mniej skutecznie). Działają zawsze na jedną osobę.\n\n**Cztery podejścia (warzelnik):** **Magia** – podstawowa, efekt utrwalany Wiatrami; **Alchemia** – psuje się rzadziej, trudna, ograniczone działanie; **Zielarstwo** – szybko się psuje, ograniczone; **Aptekarstwo** – bezpieczne, lecz słabe.\n\n**Używanie:** wypij; MG tajnie rzuca w Tabeli Prawdopodobieństwa Zepsucia (wiek w porach roku × PS warzenia). Wynik ≤ pierwszej liczby – całkiem zepsuta (efekt uboczny zamiast działania); ≤ drugiej – działa, plus efekt uboczny. Graczowi opisuje się tylko objawy.\n\n**Format opisu:** nazwa (zapisz warzelnika, metodę, porę roku i rok, PS), Opóźnienie, Efekt uboczny (Nieznaczny/Średni/Znaczny/Poważny), Cena składników (dla czarodzieja – Alchemik/Aptekarstwo/Zielarz płacą **podwójnie**), Występowanie składników (Alchemik nie zbiera sam, chyba że ma też Zielarza), Trudność zebrania, Trudność przygotowania, Czas przygotowania, Opis.",
+    "refs": [
+      { "src": "wm", "page": 154, "to": "W pewnych okolicznościach" },
+      { "src": "wm", "page": 154, "from": "PODEJŚCIA DO KWESTII" },
+      { "src": "wm", "page": 155 }
+    ],
+    "see": ["wm-mikstury-zepsucie", "wm-mikstury-efekty-uboczne", "zajecie-wm-warzenie-mikstury", "talent-przyrzadzanie-mikstur"]
+  },
+  {
+    "id": "wm-mikstury-zepsucie",
+    "title": "Prawdopodobieństwo zepsucia się mikstury",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["mikstury"],
+    "summary": "Całkiem zepsuta / działa mimo zepsucia (k100). Kolumny: wiek w porach roku.\n\n| PS | 1 | 2 | 3–4 | 5–8 | 9–16 | 17+ |\n|---|---|---|---|---|---|---|\n| +0 | 11/22 | 22/44 | 33/66 | 45/88 | 50/95 | 65/95 |\n| +1 | 10/20 | 20/40 | 30/60 | 40/80 | 50/95 | 50/95 |\n| +2 | 9/18 | 18/36 | 27/54 | 36/72 | 45/90 | 50/95 |\n| +3 | 8/16 | 16/32 | 24/48 | 32/64 | 40/80 | 50/95 |\n| +4 | 7/14 | 13/28 | 21/42 | 28/56 | 35/70 | 42/84 |\n| +5 | 6/12 | 13/24 | 18/36 | 24/48 | 30/60 | 36/72 |\n| +6 | 5/10 | 10/20 | 15/30 | 20/40 | 25/50 | 30/60 |\n\nZielarz: rzut −10; Alchemik: rzut +10.",
+    "refs": [
+      { "src": "wm", "page": 156, "to": "Efekty zepsutych mikstur" },
+      { "src": "wm", "page": 156, "from": "Jeśli mikstura została uwarzona" }
+    ],
+    "see": ["wm-mikstury-zasady", "wm-mikstury-efekty-uboczne"]
+  },
+  {
+    "id": "wm-mikstury-efekty-uboczne",
+    "title": "Efekt uboczny zepsutej mikstury (tabela k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["mikstury"],
+    "summary": "| k100 | Nieznaczny | Średni | Znaczny | Poważny |\n|---|---|---|---|---|\n| 01–04 | – | – | – | Dymienica |\n| 05–06 | – | – | Dymienica | Opuchlizna |\n| 07–08 | – | – | Dymienica | Rozrzedzenie krwi |\n| 09–10 | – | Cuchnący oddech | Opuchlizna | Grzybica |\n| 11–12 | – | Haluksy | Opuchlizna | Kolka |\n| 13–14 | – | Przebarwienie | Rozrzedzenie krwi | Urojenia |\n| 15–16 | – | Nadmierna potliwość | Rozrzedzenie krwi | Roztargnienie |\n| 17–18 | Cuchnący oddech | Pęcherze | Grzybica | Odór |\n| 19–20 | Cuchnący oddech | Narośl | Grzybica | Trucizna |\n| 21–22 | Haluksy | Kolka | Kolka | Mocny trunek |\n| 23–24 | Haluksy | Wypadanie włosów | Kolka | Świerzb |\n| 25–26 | Przebarwienie | Urojenia | Urojenia | Utrata zmysłów |\n| 27–28 | Przebarwienie | Swędzenie | Urojenia | Wrzaski |\n| 29–30 | Nadmierna potliwość | Łzawienie | Roztargnienie | Owrzodzenie |\n| 31–32 | Nadmierna potliwość | Odór | Roztargnienie | Odrętwienie |\n| 33–34 | Pęcherze | Żarłoczność | Odór | Gwałtowne wiatry |\n| 35–36 | Pęcherze | Mroczki | Odór | Opóźnienie |\n| 37–38 | Narośl | Odrętwienie | Trucizna | Opóźnienie |\n| 39–40 | Narośl | Smutek | Trucizna | Zgnilizna kości |\n| 41–42 | Kolka | Gwałtowne wiatry | Mocny trunek | Spaczenie |\n| 43–44 | Kolka | Zmiana głosu | Mocny trunek | Spaczenie |\n| 45–46 | Wypadanie włosów | Kurzajki | Świerzb | Upojenie |\n| 47–48 | Wypadanie włosów | Ropne bąble | Świerzb | Oszołomienie |\n| 49–50 | Urojenia | Dymienica | Utrata zmysłów | Pozorna śmierć |\n| 51–52 | Urojenia | Opuchlizna | Utrata zmysłów | Pozorna śmierć |\n| 53–54 | Swędzenie | Rozrzedzenie krwi | Wrzaski | Kolka |\n| 55–56 | Swędzenie | Grzybica | Wrzaski | Kolka |\n| 57–58 | Łzawienie | Kolka | Owrzodzenie | Poparzenie kiszek (4) |\n| 59–60 | Łzawienie | Urojenia | Owrzodzenie | Poparzenie kiszek (4) |\n| 61–62 | Odór | Roztargnienie | Odrętwienie | Poparzenie kiszek (5) |\n| 63–64 | Odór | Odór | Odrętwienie | Poparzenie kiszek (5) |\n| 65–66 | Żarłoczność | Trucizna | Gwałtowne wiatry | Poparzenie kiszek (6) |\n| 67–68 | Żarłoczność | Mocny trunek | Gwałtowne wiatry | Poparzenie kiszek (7) |\n| 69–70 | Mroczki | Świerzb | Mdłości | Poparzenie kiszek (8) |\n| 71–72 | Mroczki | Utrata zmysłów | Mdłości | Poparzenie kiszek (9) |\n| 73–74 | Odrętwienie | Wrzaski | Poparzenie kiszek (4) | Roztargnienie |\n| 75–76 | Odrętwienie | Owrzodzenie | Poparzenie kiszek (4) | Roztargnienie |\n| 77–78 | Smutek | Odrętwienie | Poparzenie kiszek (5) | Roztargnienie |\n| 79–80 | Smutek | Gwałtowne wiatry | Poparzenie kiszek (6) | Trucizna |\n| 81–82 | Gwałtowne wiatry | Kurzajki | Poparzenie kiszek (7) | Trucizna |\n| 83–84 | Gwałtowne wiatry | Ropne bąble | Poparzenie kiszek (8) | Trucizna |\n| 85–86 | Zmiana głosu | Mdłości | Roztargnienie | rzuć: Nieznaczny |\n| 87–88 | Zmiana głosu | Mdłości | rzuć: Nieznaczny | rzuć: Średni |\n| 89–90 | Kurzajki | Poparzenie kiszek (2) | rzuć: Średni | rzuć: Znaczny |\n| 91–92 | Kurzajki | rzuć: Nieznaczny | rzuć: Poważny | rzuć 2× |\n| 93–94 | Ropne bąble | rzuć: Znaczny | rzuć 2× | rzuć 2× |\n| 95–96 | Ropne bąble | rzuć 2× | rzuć 2× | rzuć 3× |\n| 97–98 | rzuć: Średni | rzuć 2× | rzuć 3× | Śmiertelna! |\n| 99–100 | rzuć 2× | rzuć 3× | Śmiertelna! | Śmiertelna! |",
+    "refs": [
+      { "src": "wm", "page": 157 }
+    ],
+    "see": ["wm-mikstury-efekty-opis", "wm-mikstury-zepsucie"]
+  },
+  {
+    "id": "wm-mikstury-efekty-opis",
+    "title": "Efekty zepsutych mikstur – opisy",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["mikstury", "choroby", "stany"],
+    "summary": "- **Brak efektu** – nawet działająca zepsuta mikstura nic nie robi.\n- **Cuchnący oddech** – −1 PS do Ogłady; N: 1 godz., Ś: 1 dzień.\n- **Dymienica** – po 1k10 godz. objawy Dymienicy na 1k10 godz.; P: 1k10 dni.\n- **Grzybica** – po 1k10 dniach swędząca wysypka na 1k10 dni; Zn: −2 PS do Zw i Zr, P: −4 PS.\n- **Gwałtowne wiatry** – co Rundę Problematyczny (−10) Test Odporności, porażka: Dekoncentrujący (na wszystkich), Ruch albo Akcja; N: 1 min, Ś: 1 godz., Zn: 1 dzień, P: 1k10 dni.\n- **Haluksy** – po 1k10 godz. Sz −1; N: 1 godz., Ś: 1 dzień.\n- **Kolka** – od razu, −1 PS do SW; N: 1 godz., Ś: 1k10 godz., Zn: 1 dzień, P: 1k10 dni.\n- **Kurzajki** – −1 PS do Zr; N: 1 dzień, Ś: 1 tydzień.\n- **Łzawienie** – 1k10 godz.; N: −1 PS do Percepcji i Umiejętności Strzeleckich, Ś: −2 PS.\n- **Mdłości** – po 1k10 godz.; nieudany Test ruchu fizycznego daje Oszołomienie; Ś: 1 dzień, Zn: 1k10 dni.\n- **Mocny trunek** – Trudny (−20) Test Mocnej Głowy, porażka: tabela Śmierdzący ochlapus.\n- **Mroczki** – po 1k10 min −2 PS do Percepcji wzrokowej; N: 1k10 min, Ś: 1 godz.\n- **Nadmierna potliwość** – N: 1k10 godz., Ś: 1k10 dni.\n- **Narośl** – na szyi; N: boli, mija po tygodniu; Ś: −1 PS do wszystkich Testów na tydzień. Często brana za mutację.\n- **Odór** – Dekoncentrujący (na wszystkich); N: 1 godz., Ś: 1k10 godz., Zn: 1 dzień, P: 1k10 dni.\n- **Odrętwienie** – +1 PS do Wt, −1 PS do Zw i Zr; N: 1 godz., Ś: 2k10 godz., Zn: 1k10 dni, P: 1k10 tygodni.\n- **Opóźnienie** – efekt po 1k10 dniach; wylosuj inny Poważny.\n- **Opuchlizna** – mikstura działa, po 1k10 godz.: Ś/Zn −1 PS do WW, US, Zw, Zr na 1k10 godz.; P: −2 PS na 1k10 dni.\n- **Oszołomienie** – 1k10 godz.; przy zdecydowanym działaniu Wymagający (+0) Test Opanowania albo Zaskoczenie.\n- **Owrzodzenie** – Ś: 4 Obrażenia, Zn: 6, P: 8 i trwale −1 Żyw; ignorują PP.\n- **Pęcherze** – po 1k10 godz. −1 PS do Ogłady; N: 1k10 godz., Ś: 1k10 dni.\n- **Poparzenie kiszek (X)** – po 1k10 Rundach X Obrażeń ignorujących PP.\n- **Pozorna śmierć** – katatonia na 1k10 dni; Bardzo Trudny (−30) Test Percepcji wykrywa życie.\n- **Przebarwienie** – kolor skóry; N: 1k10 godz., Ś: 1k10 dni. Często brane za mutację.\n- **Ropne bąble** – losowe Miejsce Trafienia, 1k10 dni; trafienie tam: Trudny (−20) Test Odporności albo Ropiejąca Rana.\n- **Rozrzedzenie krwi** – 1k10 dni BWt o połowę (w górę) przy redukcji Obrażeń.\n- **Roztargnienie** – rzut w tabeli Zepsucia psychicznego; Ś: 1 dzień, Zn: tydzień, P: miesiąc.\n- **Smutek** – poza Opanowaniem i obroną każdy Test Umiejętności wymaga Przeciętnego (+20) Testu Opanowania; N: 1 godz., Ś: 1 dzień.\n- **Spaczenie** – Potężne Źródło Spaczenia.\n- **Swędzenie** – po 1k10 Rundach −1 PS do Zw przez godzinę; Ś: 1k10 godz.\n- **Śmiertelna!** – Niemożliwy (−50) Test Odporności, porażka: 2 poziomy Zatrucia za każdy −1 PS.\n- **Świerzb** – Ś: −1 PS do WW, US, Zw, Zr na 2k10 godz.; Zn: 1k10 dni; P: −2 PS na 2k10 dni.\n- **Trucizna** – Ś: Trudny (−20) Odporności albo Zatrucie; Zn: Bardzo Trudny (−30) albo 2 poziomy; P: Daremny (−40) albo 3 poziomy.\n- **Upojenie** – Wymagający (+0) Test Mocnej Głowy, porażka: Śmierdzący ochlapus; wraca co 1k10 dni (Przeciętny (+20), potem Łatwy (+40)) do 5 zdanych z rzędu.\n- **Urojenia** – po godzinie; Ś: przez godzinę co Rundę Łatwy (+40) Test Int; Zn: 1k10 godz., Przeciętny (+20); P: 24 godz., Wymagający (+0); porażka: Oszołomienie.\n- **Utrata zmysłów** – k10: 1–3 ślepota, 4–6 głuchota, 7–8 węch, 9 dotyk, 10 smak; Ś: 1 zmysł na 1k10 min, Zn: 2 na 1k10 godz., P: 3 na 1k10 dni.\n- **Wrzaski** – Ś: 1 Runda, Zn: 1k10 min, P: 1k10 godz., potem 1k10 dni szeptu.\n- **Wypadanie włosów** – N: odrastają, Ś: z łysymi plackami.\n- **Zgnilizna kości** – losowe Miejsce Trafienia: każde trafienie lub Obrażenia tam – dodatkowa Rana.\n- **Zmiana głosu** – N: 1k10 min, Ś: 1k10 godz.\n- **Żarłoczność** – N: przez 1k10 Rund co Rundę Przeciętny (+20) Test Opanowania albo zjadasz najbliższą organiczną rzecz; Ś: Wymagający (+0).",
+    "refs": [
+      { "src": "wm", "page": 156, "from": "Efekty zepsutych mikstur", "to": "Jeśli mikstura została uwarzona" },
+      { "src": "wm", "page": 158 },
+      { "src": "wm", "page": 159 }
+    ],
+    "see": ["wm-mikstury-efekty-uboczne"]
+  }
+]

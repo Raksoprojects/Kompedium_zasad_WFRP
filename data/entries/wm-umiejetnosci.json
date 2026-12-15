@@ -1,0 +1,118 @@
+[
+  {
+    "id": "wm-wrozbiarstwo",
+    "title": "Wróżbiarstwo",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["wróżbiarstwo", "magiczne"],
+    "groups": ["magowie", "kult-morra", "kult-sigmara"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana", "Źródło": "Wiatry Magii (nowa)", "Kto": "tylko ludzie i elfy; nie razem z Psychometrią" },
+    "summary": "Zaglądanie w przyszłość: wizje i sny (kapłani Morra, Siostry Sigmara), gwiazdy (astromanci), karty i kości (mistycy), Taumoprekognitor, demony (Kairos, Strażnik Tajemnic). **Jeden Test dziennie.** Wróżenie dla kogoś innego – Problematyczny (−10). Sukces: prawdopodobny rozwój sytuacji lub motywacje kluczowego BN; porażka – mylące, groźne informacje.\n\n**System symboli (opcja):**\n\n| PS | Wynik |\n|---|---|\n| +6 i więcej | wybierz 2 symbole |\n| +4 do +5 | rzuć 2× |\n| +2 do +3 | wybierz 1 symbol |\n| +0 do +1 | rzuć 1× |\n| −0 do −1 | nic |\n| −2 do −3 | rzuć 1×, odwrócony |\n| −4 do −5 | rzuć 2×, odwrócone |\n| −6 i mniej | rzuć 3×, odwrócone |\n\nPowtórzony symbol przepada. Symbol z udanego Testu: **+1 PS** (albo −1 PS, jeśli gracz woli) do pierwszego Testu powiązanej Umiejętności. Odwrócony: **−1 PS** do pierwszego takiego Testu. Raz na każdą Umiejętność.\n\n**Dostęp:** na 1. poziomie – Kapłan i Kapłan Bojowy (z Błogosławieństwem/Inwokacją Morra), Mistyczka, Mniszka (Sigmar lub Morr). Każdy z Magią Tajemną (Demonologii) może się nauczyć – wylosowanie Demona: Umiarkowane Źródło Zepsucia.\n\n**Prorocze zaklęcia** (Łaska losu, Pod nieszczęśliwą gwiazdą, Proroctwa Amul): dodatkowe PS z Rzucania jak Nadczarowanie – 1, 2 PS: rzut 1×; 3, 5 PS: wybór 1; 8, 13 PS: rzut 2×; 21+ PS: wybór 2. Manifestacja: MG może dać celowi odwrócony symbol.",
+    "refs": [
+      { "src": "wm", "page": 44 },
+      { "src": "wm", "page": 45 },
+      { "src": "wm", "page": 46, "to": "Taumoprekognitor to" }
+    ],
+    "see": ["wm-symbole-wrozbiarstwa", "wm-taumoprekognitor", "wm-wrozbiarstwo-uzywki", "wm-psychometria", "profesja-jasnowidzaca"]
+  },
+  {
+    "id": "wm-symbole-wrozbiarstwa",
+    "title": "Tabela Symboli (Wróżbiarstwo)",
+    "category": "umiejetnosci",
+    "kind": "tabela",
+    "tags": ["wróżbiarstwo"],
+    "summary": "| k10 | Symbol | Znaczenie | Testy / odwrócony |\n|---|---|---|---|\n| 1 | Morrslieb | pech, Chaos | Percepcja / opieranie się Zepsuciu |\n| 2 | Morr | śmierć, sny | Intuicja / Intuicja |\n| 3 | Ulryk | bitwa, wilki, zima | Odporność, Oswajanie, Sztuka Przetrwania / Broń Zasięgowa (Prochowa), opieranie się Uprzedzeniu lub Wrogości |\n| 4 | Wieża | pycha, ukryte zagrożenie | Przekupstwo, Skradanie / Percepcja |\n| 5 | Sigmar | zwycięstwo, jedność, nadzieja | Dowodzenie / Splatanie Magii |\n| 6 | As Młotów | opór wobec zła | Broń Biała (Dowolna), opieranie się Zepsuciu / Broń Zasięgowa (Dowolna), Charyzma |\n| 7 | Verena | sprawiedliwość, mądrość | Charyzma (przekonanie do prawdy), Wiedza (Dowolna) / Otwieranie Zamków, Splatanie Magii (Ulgu), Zwinne Palce |\n| 8 | Blitzbeil | siła, szał | Broń Biała (Podstawowa), wejście w Szał Bojowy / Plotkowanie, Targowanie |\n| 9 | Forteca | odporność, bezpieczeństwo | Broń Biała (Podstawowa) do odparcia ataku / Atletyka, Wspinaczka |\n| 10 | Demon | manipulacja, zagrożenie | Charyzma, Język (Magiczny), Splatanie Magii / Dowodzenie |",
+    "refs": [
+      { "src": "wm", "page": 45, "from": "TABELA SYMBOLI", "to": "(albo -1 PS" }
+    ],
+    "see": ["wm-wrozbiarstwo"]
+  },
+  {
+    "id": "wm-taumoprekognitor",
+    "title": "Taumoprekognitor",
+    "category": "magia",
+    "kind": "przedmiot",
+    "tags": ["wróżbiarstwo", "magiczne", "kolegia magii"],
+    "places": ["altdorf"],
+    "groups": ["magowie", "kult-morra"],
+    "facts": { "Koszt": "1 s za wróżbę", "Test": "Problematyczny (−10) Int; z Czytaniem/Pisaniem Przeciętny (+20) Int" },
+    "summary": "Wielka mosiężna machina z nachodzących dysków i pierścieni z symbolami kart i kości – obudowa od Kolegium Złota, zaklęcia od astromantów. Wrzuca się szylinga, maszyna pokazuje najważniejszy symbol. Kapłani Morra uważają ją za wulgarną próbę monopolu na wróżby. Każdy płacący zdaje Test Inteligencji zamiast Wróżbiarstwa (Trudność w faktach), wynik wg Tabeli Wróżbiarstwa i Tabeli Symboli.",
+    "refs": [
+      { "src": "wm", "page": 46, "from": "Taumoprekognitor to", "to": "Środki odurzające" }
+    ],
+    "see": ["wm-wrozbiarstwo", "wm-kolegium-niebios"]
+  },
+  {
+    "id": "wm-wrozbiarstwo-uzywki",
+    "title": "Środki odurzające a wróżbiarstwo (wino snów, dziwnokorzeń)",
+    "category": "umiejetnosci",
+    "kind": "zasada",
+    "tags": ["wróżbiarstwo", "używki", "zepsucie"],
+    "places": ["gory-szare"],
+    "summary": "Wizje u osób bez Wróżbiarstwa są rzadkie i niewiarygodne.\n\n**Wino snów** (zakazane w Imperium; z ukrytych winnic Gór Szarych, związane z Chaosem):\n- Wymagający (+0) Test Mocnej Głowy; sukces – brak efektu, porażka – zwykłe kary za alkohol i możliwa wizja.\n- Pod wpływem: Talenty Szósty Zmysł i Wykrywanie Magii, +2 PS do Testów opartych na Intuicji.\n- Wybór: dodatkowy Punkt Szczęścia (do wydania na tej sesji) albo rzut w Tabeli Wróżbiarstwa na Int.\n- Zawsze: Umiarkowane Źródło Zepsucia i Przeciętny (+20) Test Opanowania, inaczej „słyszysz wezwanie”. Można je usłyszeć BSW razy; kolejne – wydaj Punkt Przeznaczenia albo porzuć życie i ruszaj szukać winnic.\n\n**Dziwnokorzeń:** +10 Wt i SW, −10 Zw, I, Int na czas żucia + 1k10×10 min. Chcąc wizji – Trudny (−20) Test Int zamiast Wróżbiarstwa.\n\n**Inne używki** (np. Grzybki Purpurowego Kapelusznika): Test Int zamiast Wróżbiarstwa, co najmniej Trudny (−20), z efektami ubocznymi.",
+    "refs": [
+      { "src": "wm", "page": 46, "from": "Środki odurzające" },
+      { "src": "wm", "page": 47, "to": "PSYCHOMETRIA (INT)" },
+      { "src": "wm", "page": 47, "from": "Pijący musi najpierw" }
+    ],
+    "see": ["wm-wrozbiarstwo", "przedmiot-dziwnokorzen"]
+  },
+  {
+    "id": "wm-psychometria",
+    "title": "Psychometria",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["psychometria", "śledztwo", "magiczne"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "Zaawansowana", "Źródło": "Wiatry Magii (nowa)", "Kto": "tylko ludzie; nie razem z Wróżbiarstwem" },
+    "summary": "Wrodzony dar jasnowidzów: wizje niedawnego wydarzenia lub niewypowiedzianych myśli. Trzeba być na miejscu zdarzenia, dotykać użytego przedmiotu albo osoby. Informacją jest np. czas, liczba uczestników, ich doznania, wygląd, użyty przedmiot, zapach, czy osoba mówi prawdę.\n\n| PS | Wynik |\n|---|---|\n| +6 i więcej | min. 3 informacje, w tym istotna |\n| +4 do +5 | 2 informacje |\n| +2 do +3 | 1 informacja |\n| +0 do +1 | niejasne, metaforyczne wrażenie |\n| −0 do −1 | nic |\n| −2 do −3 | 1 niewyraźna, myląca informacja |\n| −4 do −5 | niepokojące, mylne wrażenia |\n| −6 i mniej | **Punkt Zepsucia** |\n\nPo każdym Teście Przeciętny (+20) Test Odporności, porażka – **Zmęczenie**.\n\n**Nabycie:** przy tworzeniu postaci kosztem jednego losowego Talentu; rozwój PD dopiero po wejściu w Profesję Czarodziej, Czarownica, Guślarz, Jasnowidząca, Kapłan, Kapłan Bitewny, Mistyczka lub Mniszka (bez ograniczeń dla wylosowanej Jasnowidzącej). MG powinien rozważyć wpływ na przygody oparte na tajemnicy.",
+    "refs": [
+      { "src": "wm", "page": 47, "from": "PSYCHOMETRIA (INT)", "to": "Pijący musi najpierw" },
+      { "src": "wm", "page": 48 }
+    ],
+    "see": ["profesja-jasnowidzaca", "wm-wrozbiarstwo"]
+  },
+  {
+    "id": "wm-alchemia",
+    "title": "Alchemia świecka (Rzemiosło (Alchemik))",
+    "category": "umiejetnosci",
+    "kind": "zasada",
+    "tags": ["alchemia", "rzemiosło"],
+    "facts": { "Wymaga": "Rzemiosło (Alchemik) + laboratorium albo Talent Przyrządzanie Mikstur", "Przenośne laboratorium": "12 zk", "Pech": "1k10 + ujemne PS w Tabeli Nawarzonej Katastrofy (s. 161)" },
+    "summary": "„Niska” alchemia: wyodrębnianie i łączenie pierwiastków, proste artefakty.\n\n**Które Rzemiosło?** Alchemik – właściwości materiałów; Aptekarstwo – leki, mikstury, stymulanty; Zielarz – rośliny, maści, kataplazmy; Truciciel – trucizny. Ten sam efekt bywa osiągalny różnymi Rzemiosłami.\n\n- **Pierwiastki** (metal z rudy, siarka, gaz nośny): Przeciętny (+20) Test; każdy dodatkowy PS +5% ilości (maks. +20%).\n- **Proste mieszanki** (mydło, barwniki, atrament, proch): surowce + czas, Wymagający (+0) Test; +5%/PS (maks. +20%).\n- **Żrące płyny:** rzucane jak ładunek zapalający; Podpalenie to oparzenia chemiczne.\n- **Magnetyzm:** magnes – 1 dzień, Przeciętny (+20); kompas – 2 dni, Wymagający (+0).\n- **Optyka:** lusterko lub lupa – 1 dzień, Przeciętny (+20); peryskop lub luneta – tydzień, Wymagający (+0).\n- **Znalezienie kupca:** Test Plotkowania (Trudność z tabeli produktów), raz dziennie, w dużym mieście (srebro wszędzie).",
+    "refs": [
+      { "src": "wm", "page": 49 },
+      { "src": "wm", "page": 50 }
+    ],
+    "see": ["wm-produkty-alchemiczne", "wm-wysoka-alchemia", "umiejetnosc-rzemioslo", "profesja-swiecka-alchemiczka"]
+  },
+  {
+    "id": "wm-produkty-alchemiczne",
+    "title": "Produkty alchemiczne",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["alchemia", "rzemiosło", "proch"],
+    "summary": "| Produkt | Jedn. | Surowce/jedn. | Czas | Wartość/jedn. | Plotkowanie |\n|---|---|---|---|---|---|\n| Funt srebra | 1 | 10 s | 1 tydz. | 1 zk | Łatwy (+40) |\n| Pęcherze z gazem nośnym | 12 | 14 s | 2 dni | 1 zk 6 s | Bardzo Trudny (−30) |\n| Beczułka prochu (12 rogów × 12 strzałów) | 1 | 4 s | 3 dni | 8 s | Wymagający (+0) |\n| Beczułka ulepszonego prochu | 1 | 4 s | 5 dni | 2 zk | Problematyczny (−10) |\n| Kostki mydła | 24 | 4 p | 1 tydz. | 8 p | Problematyczny (−10) |\n| Barwnik zielony/żółty | 120 | 3 p | 1 tydz. | 1 s | Problematyczny (−10) |\n| Barwnik czerwony/niebieski | 60 | 6 p | 1 tydz. | 2 s 6 p | Trudny (−20) |\n| Barwnik purpurowy | 12 | 2 zk | 1 mies. | 10 zk | Bardzo Trudny (−30) |\n| Płyn żrący | 12 | 6 p | 2 dni | 1 s 3 p | Problematyczny (−10) |\n| Magnes | 1 | 1 s | 1 dzień | 3 s | Trudny (−20) |\n| Kompas | 1 | 4 s | 3 dni | 1 zk | Trudny (−20) |\n| Pryzmat | 1 | 4 s | 2 dni | 1 zk | Bardzo Trudny (−30) |\n| Lusterko ręczne | 1 | 5 s | 3 dni | 1 zk 1 s 6 p | Trudny (−20) |\n| Soczewki do czytania | 1 | 6 s 6 p | 1 tydz. | 3 zk | Bardzo Trudny (−30) |\n| Peryskop (1 m) | 1 | 15 s | 1 tydz. | 3 zk | Bardzo Trudny (−30) |\n| Teleskop | 1 | 1 zk | 2 tyg. | 5 zk | Bardzo Trudny (−30) |\n\n- **Ulepszony proch:** Przeładowanie −1 (min. 1); przy Wybuchu Wymagający (+0) Test Broni Zasięgowej (Prochowej/Eksperymentalnej) anuluje efekt.\n- **Pęcherz z gazem:** unosi ok. 0,03 kg; wojsko – komunikaty, krasnoludy – maszyny latające.\n- **Kompas:** +2 PS do Nawigacji, gdy liczą się kierunki.\n- **Soczewki do czytania:** +20 do Języka przy drobnym tekście i do Percepcji przy szukaniu detali (sekretne drzwi).\n- **Teleskop:** +20 do Percepcji wobec odległych obiektów.\n- **Peryskop:** obserwacja z ok. 1 m nad głową.",
+    "refs": [
+      { "src": "wm", "page": 51 },
+      { "src": "wm", "page": 52, "from": "Kompas: Kompasy", "to": "WYSOKA ALCHEMIA" }
+    ],
+    "see": ["wm-alchemia", "wm-wysoka-alchemia"]
+  },
+  {
+    "id": "wm-wysoka-alchemia",
+    "title": "Wysoka Alchemia",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["alchemia", "rzemiosło", "magiczne", "proch"],
+    "places": ["miragliano"],
+    "groups": ["magowie"],
+    "facts": { "Wymaga": "Talent Percepcja Magiczna", "Pech": "1k10+3 + ujemne PS w Tabeli Nawarzonej Katastrofy (s. 161)", "Cena rynkowa": "ok. 100× koszt surowców", "Sprzedaż": "umiarkowany zakaz" },
+    "summary": "Świecka alchemia + Chamon. Alchemik osobiście wytwarza zwykłą substancję bazową z magicznie bogatych surowców, potem budzi jej moc **Wydłużonym Testem Rzemiosła (Alchemik)**. Sprzedaż kilku fiolek uchodzi płazem, produkcja hurtowa kończy się na stosie na Wzgórzu Batów.\n\n| Wyrób | Baza (surowce) | Test |\n|---|---|---|\n| **Al-kahest** | płyn żrący (10 s 6 p) | 20 PS, Trudny (−20) |\n| **Alchemiczny proszek Leonarda** | beczułka prochu (3 s) | 20 PS, Problematyczny (−10) |\n| **Kompas z meteorytowego srebra** | kompas (10 s) | 20 PS, Problematyczny (−10) |\n| **Pryzmat mocy** | pryzmat (8 s) | 20 PS, Trudny (−20) |\n\n- **Al-kahest** – uniwersalny rozpuszczalnik: fiolka przetapia przejście przez 2 m kamienia lub 25 cm stali. Rzucony jak ładunek zapalający: cele otrzymują **5+PS poziomów Podpalenia**.\n- **Proszek Leonarda** – wybucha w kontakcie z powietrzem; starcza na bombę lub 12 strzałów; **+2 Obrażenia** broni palnej i materiałów wybuchowych, ale też +2 do Obrażeń z Wybuchu.\n- **Kompas z meteorytowego srebra** – wskazuje najsilniejsze źródło magii w promieniu 8 km (malejąco: Magiczny Punkt Zawieszenia, spaczeń, Skrzyżowanie Żył Geomancyjnych, przedmioty magiczne, żyły geomancyjne, czarodzieje). +2 PS do Nawigacji przy szukaniu magicznych miejsc. Używać może każdy.\n- **Pryzmat mocy** (Leonardo; Habermas stworzył dzięki niemu Kamienie Mocy) – Wiatry muszą przez niego przejść: **wyizolowanie jednego Wiatru ze źródła Dhar** (bez ryzyka Zepsucia; 5 PS, Wydłużony Problematyczny (−10) Test Wiedzy (Magia)); spaczeń użyty dla PS to nadal Złowrogi Wpływ. **Zamiana jednego Wiatru w drugi** (20 PS, Wydłużony Bardzo Trudny (−30) Test Wiedzy (Magia)) – np. zamienia karę i premię lokalną.",
+    "refs": [
+      { "src": "wm", "page": 52, "to": "Kompas: Kompasy" },
+      { "src": "wm", "page": 52, "from": "WYSOKA ALCHEMIA" },
+      { "src": "wm", "page": 53 }
+    ],
+    "see": ["wm-alchemia", "wm-kolegium-metalu", "wm-kamienie-mocy"]
+  }
+]

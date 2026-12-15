@@ -1,0 +1,213 @@
+[
+  {
+    "id": "wm-warzenie-mikstur",
+    "title": "Warzenie mikstur",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["mikstury", "alchemia", "rzemiosło"],
+    "facts": { "Laboratorium": "100 zk (kiepskie 50 zk, −1 PS; wyśmienite 200 zk, +1 PS)", "Percepcja Magiczna": "+1 PS do Testów Warzenia", "Dawki": "1k10 (Fuks: ×2)" },
+    "summary": "**Wymagania:** Magia – laboratorium, składniki, Splatanie Magii; Alchemia – laboratorium, składniki, Rzemiosło (Alchemik); Zielarstwo – moździerz, kocioł, składniki, Rzemiosło (Zielarz); Aptekarstwo – laboratorium, składniki, Rzemiosło (Aptekarstwo). Do tego **przepis** (cena do negocjacji, gwarancją tylko reputacja sprzedawcy).\n\n**Składniki:** kupno w miejscowości o Rozmiarze i Zamożności 3–4 (Rzemiosło płaci ×2) albo tydzień zbierania w miejscu występowania i Test Wiedzy (Zioła) z Trudnością zebrania; porażka – kolejny tydzień. Uwarzyć trzeba w miesiąc (alchemik na minerałach – rok).\n\n**Warzenie:** Czas przygotowania, min. 3 godz. dziennie. Test wg tabeli, zmodyfikowany Trudnością przygotowania:\n\n| Umiejętność | Nieznaczny | Średni | Znaczny | Poważny |\n|---|---|---|---|---|\n| Rzemiosło (Alchemik) | +0 | +0 | −10 | −10 |\n| Rzemiosło (Aptekarstwo) | +20 | +0 | −10 | −20 |\n| Rzemiosło (Zielarz) | +0 | −10 | −20 | −30 |\n| Splatanie Magii | +40 | +20 | +0 | −10 |\n\n(kolumny = Efekt uboczny mikstury). Sukces: 1k10 dawek (Fuks ×2). Porażka – warzelnik o niej wie. **Pech:** 1k10 + ujemne PS w tabeli Uwarzona katastrofa:\n\n| Wynik | Efekt |\n|---|---|\n| 1–3 | zepsuta mikstura (rzut w tabeli efektów ubocznych) |\n| 4 | dym i smród siarki na wiele dni |\n| 5 | partia zniszczona, naprawa 5% wartości laboratorium |\n| 6 | partia zniszczona, Problematyczny (−10) Test Odporności albo Zatrucie |\n| 7 | oparzenie kwasem: 1k10 Obrażeń, bez medyka w godzinę – blizny |\n| 8 | niewielki wybuch: 10% wartości, 1k10+2 Obrażeń |\n| 9 | wybuch: 20% wartości, 1k10+4 Obrażeń |\n| 10 | pożar: 30% wartości |\n| 11+ | wielki wybuch: laboratorium zniszczone, 1k10+6 Obrażeń |\n\nZielarz bez laboratorium traci najwyżej kocioł i dostaje połowę Obrażeń. Tani sprzęt zastępczy: −1 PS.",
+    "refs": [
+      { "src": "wm", "page": 160 },
+      { "src": "wm", "page": 161, "to": "Katalog mikstur" }
+    ],
+    "see": ["wm-mikstury-zasady", "zajecie-wm-warzenie-mikstury", "wm-talent-przyrzadzanie-mikstur"]
+  },
+  {
+    "id": "mikstura-eliksir-bezsennosci",
+    "title": "Eliksir Bezsenności",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "zmęczenie"],
+    "facts": { "Opóźnienie": "1 godzina", "Efekt uboczny": "Znaczny", "Cena składników": "10 zk (×2 dla Rzemiosła)", "Występowanie": "łąki, klimat umiarkowany", "Trudność zebrania": "−10", "Trudność przygotowania": "−1 PS", "Czas przygotowania": "1 miesiąc" },
+    "summary": "+1 PS do Testów opartych na Int i SW, brak Zmęczenia. Mija po 3k10 godz., potem **3 poziomy Zmęczenia**.",
+    "refs": [
+      { "src": "wm", "page": 161, "from": "Eliksir Bezsenności", "to": "TALENT PRZYRZĄDZANIE" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-eliksir-urody",
+    "title": "Eliksir Urody",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne"],
+    "facts": { "Opóźnienie": "1 godzina", "Efekt uboczny": "Średni", "Cena składników": "10 zk (×2 dla Rzemiosła)", "Występowanie": "lasy, klimat umiarkowany", "Trudność zebrania": "−20", "Trudność przygotowania": "−1 PS", "Czas przygotowania": "2 tygodnie" },
+    "summary": "Znikają brodawki, blizny, znamiona; +1 PS do Testów opartych na Ogładzie wobec osób, które pociąga gatunek i płeć pijącego. Mija po 3k10 godz.",
+    "refs": [
+      { "src": "wm", "page": 162, "from": "Eliksir Urody", "to": "Mikstura Losu" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-mikstura-losu",
+    "title": "Mikstura Losu",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "wróżbiarstwo"],
+    "facts": { "Opóźnienie": "1 Runda", "Efekt uboczny": "Poważny", "Cena składników": "20 zk (×2 dla Rzemiosła)", "Występowanie": "górskie zbocza", "Trudność zebrania": "−10", "Trudność przygotowania": "−2 PS", "Czas przygotowania": "2 miesiące" },
+    "summary": "Łatwy (+40) Test Wróżbiarstwa (albo Int bez tej Umiejętności).",
+    "refs": [
+      { "src": "wm", "page": 162, "from": "Mikstura Losu", "to": "Mikstura Lotu" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-mikstura-lotu",
+    "title": "Mikstura Lotu",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "latanie"],
+    "facts": { "Opóźnienie": "1k10 Rund", "Efekt uboczny": "Poważny", "Cena składników": "20 zk (×2 dla Rzemiosła)", "Występowanie": "górskie zbocza", "Trudność zebrania": "−20", "Trudność przygotowania": "−1 PS", "Czas przygotowania": "2 miesiące" },
+    "summary": "Cecha Stworzenia **Latanie (20)**. Mija po 1k10 min.",
+    "refs": [
+      { "src": "wm", "page": 162, "from": "Mikstura Lotu", "to": "Mikstura Magicznej Mocy" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-mikstura-magicznej-mocy",
+    "title": "Mikstura Magicznej Mocy",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "czarowanie"],
+    "facts": { "Opóźnienie": "1 Runda", "Efekt uboczny": "Poważny", "Cena składników": "20 zk (×2 dla Rzemiosła)", "Występowanie": "lasy, klimat umiarkowany", "Trudność zebrania": "+0", "Trudność przygotowania": "−3 PS", "Czas przygotowania": "2 miesiące" },
+    "summary": "PZ zaklęć i rytuałów pijącego **o połowę** (w górę). Mija po 2k10 Rundach.",
+    "refs": [
+      { "src": "wm", "page": 162, "from": "Mikstura Magicznej Mocy", "to": "Mikstura Niewidzialności" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-mikstura-niewidzialnosci",
+    "title": "Mikstura Niewidzialności",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "stany"],
+    "facts": { "Opóźnienie": "1k10 Rund", "Efekt uboczny": "Poważny", "Cena składników": "20 zk (×2 dla Rzemiosła)", "Występowanie": "tereny o Dużym lub Ekstremalnym Nasyceniu", "Trudność zebrania": "−20", "Trudność przygotowania": "−2 PS", "Czas przygotowania": "2 miesiące" },
+    "summary": "Niewidzialny dla zwykłych zmysłów (słychać go); Percepcja Magiczna pozwala próbować z −2 PS. Zaatakowany dostaje Zaskoczenie; co Rundę Problematyczny (−10) Test Int – sukces: walczy normalnie z −3 PS do WW i US, porażka: znów Zaskoczenie. Mija po 1k10 min.",
+    "refs": [
+      { "src": "wm", "page": 162, "from": "Mikstura Niewidzialności", "to": "Mikstura Splatania" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-mikstura-splatania",
+    "title": "Mikstura Splatania",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "splatanie magii"],
+    "facts": { "Opóźnienie": "brak", "Efekt uboczny": "Znaczny", "Cena składników": "20 zk (×2 dla Rzemiosła)", "Występowanie": "tereny o Dużym lub Ekstremalnym Nasyceniu", "Trudność zebrania": "−10", "Trudność przygotowania": "−2 PS", "Czas przygotowania": "2 miesiące" },
+    "summary": "+2 PS do Testów Splatania Magii. Mija po 1k10 min.",
+    "refs": [
+      { "src": "wm", "page": 162, "from": "Mikstura Splatania", "to": "Mikstura Wzmocnienia" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-mikstura-wzmocnienia",
+    "title": "Mikstura Wzmocnienia",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne"],
+    "facts": { "Opóźnienie": "1k10 Rund", "Efekt uboczny": "Nieznaczny", "Cena składników": "7 zk (×2 dla Rzemiosła)", "Występowanie": "lasy, klimat umiarkowany", "Trudność zebrania": "+0", "Trudność przygotowania": "−1 PS", "Czas przygotowania": "1 miesiąc" },
+    "summary": "BS i BWt +2 oraz +2 PS do Testów opartych na S i Wt. Mija po 1k10 godz.",
+    "refs": [
+      { "src": "wm", "page": 162, "from": "Mikstura Wzmocnienia" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-plyn-na-porost-wlosow",
+    "title": "Płyn na Porost Włosów",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne"],
+    "facts": { "Opóźnienie": "15 minut", "Efekt uboczny": "Średni", "Cena składników": "10 zk (×2 dla Rzemiosła)", "Występowanie": "tereny przybrzeżne", "Trudność zebrania": "−10", "Trudność przygotowania": "+0 PS", "Czas przygotowania": "1 tydzień" },
+    "summary": "Do smarowania – dawka pokrywa ludzką głowę. Połknięty: włosy w ustach, −2 PS do Ogłady, aż wypadną lub zostaną zgolone.",
+    "refs": [
+      { "src": "wm", "page": 163, "from": "Płyn na Porost", "to": "Przyjaciel Opoja" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-przyjaciel-opoja",
+    "title": "Przyjaciel Opoja",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "alkohol"],
+    "facts": { "Opóźnienie": "1k10 minut", "Efekt uboczny": "Średni", "Cena składników": "5 zk (×2 dla Rzemiosła)", "Występowanie": "łąki, klimat umiarkowany", "Trudność zebrania": "+0", "Trudność przygotowania": "+0 PS", "Czas przygotowania": "1 tydzień" },
+    "summary": "Automatycznie zdane Testy Mocnej Głowy. Mija po 1k10 godz.",
+    "refs": [
+      { "src": "wm", "page": 163, "from": "Przyjaciel Opoja", "to": "Woń Knura" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-won-knura",
+    "title": "Woń Knura",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne"],
+    "facts": { "Opóźnienie": "2 godziny", "Efekt uboczny": "Nieznaczny", "Cena składników": "10 zk (×2 dla Rzemiosła)", "Występowanie": "bagna, klimat umiarkowany", "Trudność zebrania": "+10", "Trudność przygotowania": "+0 PS", "Czas przygotowania": "2 dni" },
+    "summary": "Śmierdzący olej na skórze: −2 PS do Ogłady i Zr, Cecha **Dekoncentrujący** (na wszystkich w zasięgu). Mija po 1k10 godz.",
+    "refs": [
+      { "src": "wm", "page": 163, "from": "Woń Knura", "to": "Nektar Prawdomówności" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-nektar-prawdomownosci",
+    "title": "Nektar Prawdomówności",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "śledztwo"],
+    "facts": { "Opóźnienie": "1 godzina", "Efekt uboczny": "Średni", "Cena składników": "10 zk (×2 dla Rzemiosła)", "Występowanie": "łąki, klimat umiarkowany", "Trudność zebrania": "−20", "Trudność przygotowania": "−1 PS", "Czas przygotowania": "2 tygodnie" },
+    "summary": "Kłamstwo wymaga Trudnego (−20) Testu Opanowania. Mija po 3k10 godz.",
+    "refs": [
+      { "src": "wm", "page": 163, "from": "Nektar Prawdomówności", "to": "Nektar Witalności" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-nektar-witalnosci",
+    "title": "Nektar Witalności",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "leczenie"],
+    "facts": { "Opóźnienie": "1 Runda", "Efekt uboczny": "Poważny", "Cena składników": "10 zk (×2 dla Rzemiosła)", "Występowanie": "bagna, klimat umiarkowany", "Trudność zebrania": "−20", "Trudność przygotowania": "−1 PS", "Czas przygotowania": "2 miesiące" },
+    "summary": "Cecha Stworzenia **Regeneracja**. Mija po 1k10 min.",
+    "refs": [
+      { "src": "wm", "page": 163, "from": "Nektar Witalności", "to": "Panacea Universalis" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "mikstura-panacea-universalis",
+    "title": "Panacea Universalis",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["mikstury", "magiczne", "leczenie", "choroby", "rany krytyczne"],
+    "facts": { "Opóźnienie": "1k10 Rund", "Efekt uboczny": "Średni", "Cena składników": "6 zk (×2 dla Rzemiosła)", "Występowanie": "lasy, klimat umiarkowany", "Trudność zebrania": "−10", "Trudność przygotowania": "−2 PS", "Czas przygotowania": "1 miesiąc" },
+    "summary": "Leczy **3×BWt Ran**, usuwa Krwawienie i Zmęczenie. Rany Krytyczne – Test Odporności: złamanie pomniejsze Wymagający (+0), poważne Problematyczny (−10); zerwanie mięśni pomniejsze Łatwy (+40), poważne Przeciętny (+20). Amputacji nie leczy. Każda choroba – osobny Przeciętny (+20) Test Odporności.",
+    "refs": [
+      { "src": "wm", "page": 163, "from": "Panacea Universalis" },
+      { "src": "wm", "page": 163, "to": "Płyn na Porost" }
+    ],
+    "see": ["wm-warzenie-mikstur", "wm-mikstury-zasady"]
+  },
+  {
+    "id": "wm-talent-przyrzadzanie-mikstur",
+    "title": "Przyrządzanie Mikstur (wersja z Wiatrów Magii)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-przyrzadzanie-mikstur",
+    "tags": ["mikstury", "alchemia", "rzemiosło"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Rzemiosło (Aptekarstwo) i Rzemiosło (Alchemik)" },
+    "summary": "Zaktualizowany Talent: jedno darmowe Zajęcie Wytwórstwo **albo Warzenie mikstury** z Rzemiosłem (Aptekarstwo) lub (Alchemik) **bez Warsztatu czy Laboratorium**. Pozostałe Zajęcia Wytwórstwa normalnie.",
+    "refs": [
+      { "src": "wm", "page": 161, "from": "TALENT PRZYRZĄDZANIE" }
+    ],
+    "see": ["wm-warzenie-mikstur", "talent-przyrzadzanie-mikstur"]
+  }
+]
