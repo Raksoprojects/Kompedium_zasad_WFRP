@@ -1,0 +1,124 @@
+[
+  {
+    "id": "pb-rany-krytyczne",
+    "title": "Rany Krytyczne – podejście alternatywne (Pod Bronią)",
+    "category": "urazy",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "topic": "rany-krytyczne",
+    "tags": ["rany i leczenie", "zdrowie", "rany krytyczne", "fuks", "miejsce trafienia"],
+    "summary": "Alternatywa dla s. 172–178 podstawki – jeśli MG i gracze ją wybiorą, **zastępuje** całość tamtych zasad. Upraszcza śledzenie ran i daje taktyczny wybór, gdzie celować i gdzie nosić cięższy pancerz.\n\n- **Rany:** 1 Obrażenie = 1 Rana, minus BWt i PP (10 Obrażeń, 1 PP, BWt 3 → 6 Ran).\n- **Trafienie Krytyczne** (Żywotność celu > 0): **dublet** w udanym Teście ataku (Broń Biała/Zasięgowa albo WW/US). **Nie odwracasz** rzutu – rzucasz k100 na Miejsce Trafienia, potem k100 w tabeli tej lokacji.\n- **Cel z Żywotnością 0:** każde trafienie zadające Rany = **automatyczna Rana Krytyczna**; do rzutu w tabeli **+10 za każdą Ranę** ponad potrzebne do zbicia Żywotności do 0 (albo za każdą zadaną, jeśli już miał 0).\n- **Dodatkowe Rany** z kolumny „Rany” zadajesz na końcu; **nie wywołują** kolejnych Krytyków. Jeden cios = najwyżej **jedna** Rana Krytyczna.\n- **Rany Powierzchowne** („P”): bez dodatkowych Ran i **nie liczą się** do limitu śmierci.\n\nTabele: Głowa, Ręce, Korpus, Nogi – osobne wpisy.",
+    "refs": [
+      { "src": "pb", "page": 80, "from": "Poniżej opisano opcjonalne", "to": "AKTUALIZACJA STANU" },
+      { "src": "pb", "page": 81, "from": "Nie odwracaj wyniku", "to": "Przykład: Hugo" },
+      { "src": "pb", "page": 82, "from": "Rany Powierzchowne" }
+    ],
+    "see": ["pb-krytyczne-glowa", "pb-krytyczne-rece", "pb-krytyczne-korpus", "pb-krytyczne-nogi", "pb-smierc", "pb-zachowawcze-ciosy", "urazy-krytyczne"]
+  },
+  {
+    "id": "pb-smierc",
+    "title": "Śmierć – podejście alternatywne (Pod Bronią)",
+    "category": "urazy",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "topic": "smierc",
+    "tags": ["rany i leczenie", "zdrowie", "śmierć", "rany krytyczne", "utrata przytomności"],
+    "summary": "Śmierć: wprost z wyniku Rany Krytycznej albo od nadmiaru ran.\n\nPostać z **Utratą Przytomności i Żywotnością 0**: jeśli liczba otrzymanych **Ran Krytycznych** (bez Powierzchownych) jest **większa niż BWt**, umiera **na koniec Rundy**, chyba że ktoś wyleczy co najmniej jedną Ranę Krytyczną.\n\nNieprzytomnego może też zabić każdy wróg z odpowiednią bronią, poświęcając **Akcję**.",
+    "refs": [
+      { "src": "pb", "page": 82, "from": "ŚMIERĆ Śmierć może", "to": "Rany Powierzchowne" }
+    ],
+    "see": ["pb-rany-krytyczne", "urazy-smierc"]
+  },
+  {
+    "id": "pb-nagla-smierc",
+    "title": "Nagła śmierć (Pod Bronią, opcja)",
+    "category": "urazy",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "topic": "nagla-smierc",
+    "tags": ["rany i leczenie", "śmierć", "zasada opcjonalna", "bn", "szybka walka"],
+    "summary": "Gdy Żywotność celu spadnie do **0**, MG może po prostu uznać go za **martwego lub nieprzytomnego**. Dla pomniejszych BN (bandyci, kultyści) – **nie** dla Bohaterów Graczy ani BN z Talentem **Szczęście**.",
+    "refs": [
+      { "src": "pb", "page": 82, "from": "ZASADA OPCJONALNA: NAGŁA ŚMIERĆ", "to": "ZACHOWAWCZE CIOSY" }
+    ],
+    "see": ["urazy-nagla-smierc"]
+  },
+  {
+    "id": "pb-zachowawcze-ciosy",
+    "title": "Zachowawcze ciosy – walka bez zabijania",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka", "rany krytyczne", "atak"],
+    "summary": "Deklarujesz **przed rzutem na trafienie** (płaz miecza, technika). Rany zadajesz normalnie, ale **Ranę Krytyczną tylko celowi z Żywotnością 0**.\n\nNiedozwolone przy broni dającej **Podpalenie**, pociskach i zaklęciach. Tracisz Zalety broni: **Druzgocząca, Nadziewająca, Przekłuwająca, Rąbiąca**.",
+    "refs": [
+      { "src": "pb", "page": 82, "from": "ZACHOWAWCZE CIOSY", "to": "ŚMIERĆ Śmierć może" }
+    ],
+    "see": ["pb-rany-krytyczne", "walka-atak"]
+  },
+  {
+    "id": "pb-stan-krwawienie",
+    "title": "Krwawienie – aktualizacja (Pod Bronią)",
+    "category": "stany",
+    "kind": "stan",
+    "status": "opcjonalne",
+    "topic": "stan-krwawienie",
+    "tags": ["rany i leczenie", "stany", "zdrowie", "utrata przytomności", "bandaże"],
+    "summary": "Część alternatywnego systemu obrażeń Pod Bronią.\n\n- **1 Rana na koniec każdej Rundy** (niezależnie od modyfikatorów). Testy przeciw Ropiejącej Ranie, Pomniejszej Infekcji i Zatruciu Krwi: **−10**.\n- Przy Żywotności 0 Rany ustają, ale **na koniec każdej Tury** Wymagający (+0) Test **Odporności** albo **Utrata Przytomności**.\n- **Nieprzytomny i krwawiący:** na koniec Rundy **10% szansy śmierci za każdy poziom** (3 poziomy = 01–30). **Dublet** w tym rzucie = −1 poziom. Nie odzyska przytomności, dopóki krwawi.\n- **Leczenie:** Przeciętny (+20) Test **Leczenia** usuwa 1 poziom + 1 za każdy PS; czary i modlitwy leczące – 1 poziom za każdą wyleczoną Ranę; bandaże (s. 309).\n- Po usunięciu wszystkich poziomów: **1 poziom Zmęczenia**.",
+    "refs": [
+      { "src": "pb", "page": 80, "from": "AKTUALIZACJA STANU KRWAWIENIE" }
+    ],
+    "see": ["stany-krwawienie", "pb-rany-krytyczne", "przedmiot-bandaz"]
+  },
+  {
+    "id": "pb-krytyczne-glowa",
+    "title": "Rany Krytyczne Głowy (Pod Bronią)",
+    "category": "urazy",
+    "kind": "tabela",
+    "status": "opcjonalne",
+    "tags": ["rany krytyczne", "miejsce trafienia", "rany i leczenie"],
+    "summary": "| k100 | Rana | Rany | Efekt |\n|---|---|---|---|\n| 01–03 | Zawadiacka rana | P | 1 Krwawienie; blizna: +1 PS w odpowiednich Testach społecznych (raz) |\n| 04–06 | Bolesne uderzenie | 1 | 1 Oszołomienie |\n| 07–09 | Spuchnięte oko | 1 | 1 Oślepienie |\n| 10–15 | Prosto w ucho | 1 | 1 Ogłuszenie |\n| 16–20 | Płytkie cięcie | 1 | 1 Krwawienie |\n| 21–25 | Podbite oko | 2 | 2 Oślepienia |\n| 26–30 | Rozcięte ucho | 2 | 2 Ogłuszenia, 1 Krwawienie |\n| 31–35 | Uderzenie w czoło | 2 | 2 Krwawienia, 1 Oślepienie (do wyleczenia Krwawienia) |\n| 36–40 | Złamana szczęka | 2 | 2 Oszołomienia, Złamanie (pomniejsze) |\n| 41–45 | Poważna rana oka | 3 | 1 Krwawienie, 1 Oślepienie (do Pomocy Medycznej) |\n| 46–50 | Poważna rana ucha | 3 | −20 do Testów słuchu; drugi raz – trwała głuchota |\n| 51–55 | Złamany nos | 3 | 2 Krwawienia; Wymagający (+0) Test Odp. albo 1 Oszołomienie |\n| 56–60 | Zmiażdżona żuchwa | 3 | 3 Oszołomienia; Wymagający (+0) Test Odp. albo Utrata Przytomności; Złamanie (poważne) |\n| 61–65 | Zgruchotane ucho | 4 | 3 Ogłuszenia, 2 Krwawienia; utrata ucha – Amputacja (przeciętna) |\n| 66–75 | Rozkwaszone usta | 4 | 2 Krwawienia; utrata 1k10 zębów – Amputacja (łatwa) |\n| 76–80 | Wstrząśnienie mózgu | 4 | 1 Ogłuszenie, 2 Krwawienia, 1k10 Oszołomień; Zmęczony przez 1k10 dni |\n| 81–85 | Wybite oko | 5 | 3 Oślepienia, 2 Krwawienia, 1 Oszołomienie; utrata oka – Amputacja (problematyczna) |\n| 86–94 | Oszpecający cios | 5 | 3 Krwawienia, 3 Oślepienia, 2 Oszołomienia; utrata oka i nosa – Amputacja (trudna) |\n| 95–99 | Zgruchotana szczęka | 5 | 4 Krwawienia, 3 Oszołomienia; Złamanie (poważne); utrata języka i 1k10 zębów – Amputacja (trudna) |\n| 100+ | Zmiażdżona czaszka | Śmierć | natychmiastowa śmierć |",
+    "refs": [
+      { "src": "pb", "page": 83, "from": "RANY KRYTYCZNE GŁOWY" }
+    ],
+    "see": ["pb-rany-krytyczne", "urazy-zlamania", "urazy-amputacje"]
+  },
+  {
+    "id": "pb-krytyczne-rece",
+    "title": "Rany Krytyczne Rąk (Pod Bronią)",
+    "category": "urazy",
+    "kind": "tabela",
+    "status": "opcjonalne",
+    "tags": ["rany krytyczne", "miejsce trafienia", "rany i leczenie"],
+    "summary": "| k100 | Rana | Rany | Efekt |\n|---|---|---|---|\n| 01–10 | Nadwyrężony nadgarstek | P | upuszcza trzymane przedmioty |\n| 11–20 | Zdrętwiałe ramię | P | upuszcza; ręka bezużyteczna przez 1k10 − BWt Rund (min. 1) |\n| 21–25 | Płytkie cięcie | 1 | 1 Krwawienie |\n| 26–40 | Skręcenie | 1 | Zerwanie mięśni (pomniejsze) |\n| 41–45 | Zerwane mięśnie | 1 | 1 Krwawienie, Zerwanie mięśni (pomniejsze) |\n| 46–50 | Krwawiąca dłoń | 1 | 1 Krwawienie; dopóki krwawi – Przeciętny (+20) Test Zr przy trzymaniu albo przedmiot wypada |\n| 51–55 | Wybicie stawu | 2 | upuszcza; ręka bezużyteczna 1k10 Rund |\n| 56–60 | Ziejąca rana | 2 | 2 Krwawienia; do Chirurgii każda Rana w to ramię = +1 Krwawienie |\n| 61–75 | Czyste złamanie | 2 | upuszcza; Złamanie (pomniejsze); Problematyczny (−10) Test Odp. albo 1 Oszołomienie |\n| 76–80 | Zerwane więzadło | 2 | upuszcza; Zerwanie mięśni (poważne) |\n| 81–85 | Głębokie cięcie | 3 | 2 Krwawienia, 1 Oszołomienie, Zerwanie mięśni (pomniejsze); Trudny (−20) Test Odp. albo Utrata Przytomności |\n| 86–90 | Zmiażdżony łokieć | 3 | upuszcza; Złamanie (poważne) |\n| 91–95 | Uszkodzona tętnica | 3 | 4 Krwawienia |\n| 96–109 | Wywichnięty bark | 4 | ręka bezużyteczna; 1 Oszołomienie do Pomocy Medycznej; nastawienie – Przeciętny (+20) Wydłużony Test Leczenia, 6 PS; −10 tą ręką przez 1k10 dni |\n| 110–115 | Odcięty palec | 4 | utrata palca – Amputacja (przeciętna); 1 Krwawienie |\n| 116–120 | Zmasakrowana dłoń | 4 | utrata palca – Amputacja (problematyczna); 2 Krwawienia, 1 Oszołomienie; bez Pomocy Medycznej kolejny palec co Rundę, potem dłoń |\n| 121–125 | Rozszarpany biceps | 5 | upuszcza; Zerwanie mięśni (poważne), 2 Krwawienia, 1 Oszołomienie |\n| 126–130 | Zgruchotana dłoń | 5 | utrata dłoni – Amputacja (trudna); 2 Krwawienia; Trudny (−20) Test Odp. albo Oszołomienie i Powalenie |\n| 131–135 | Przecięte ścięgna | 5 | ręka bezużyteczna – Amputacja (bardzo trudna); 3 Krwawienia, 1 Oszołomienie; Trudny (−20) Test Odp. albo Utrata Przytomności |\n| 136+ | Odcięte ramię | Śmierć | śmierć od szoku i utraty krwi |",
+    "refs": [
+      { "src": "pb", "page": 84, "from": "RANY KRYTYCZNE RĄK" }
+    ],
+    "see": ["pb-rany-krytyczne", "urazy-zerwanie", "urazy-amputacje"]
+  },
+  {
+    "id": "pb-krytyczne-korpus",
+    "title": "Rany Krytyczne Korpusu (Pod Bronią)",
+    "category": "urazy",
+    "kind": "tabela",
+    "status": "opcjonalne",
+    "tags": ["rany krytyczne", "miejsce trafienia", "rany i leczenie"],
+    "summary": "| k100 | Rana | Rany | Efekt |\n|---|---|---|---|\n| 01–10 | Bez tchu | P | 1 Oszołomienie; Przeciętny (+20) Test Odp. albo Powalenie; Szybkość ½ na 1k10 Rund |\n| 11–20 | Ledwie draśnięcie | 1 | 1 Krwawienie |\n| 21–25 | Cios w bebechy | 1 | 1 Oszołomienie; Łatwy (+40) Test Odp. albo wymioty i Powalenie |\n| 26–30 | Poniżej pasa! | 1 | Trudny (−20) Test Odp. albo 3 Oszołomienia |\n| 31–35 | Cios w krzyż | 1 | Zerwanie mięśni (pomniejsze) |\n| 36–40 | Stłuczone żebra | 2 | −10 do Zwinności na 1k10 dni |\n| 41–45 | Stłuczony obojczyk | 2 | losowa ręka: upuszcza, bezużyteczna 1k10 Rund |\n| 46–50 | Nierówne cięcie | 2 | 2 Krwawienia |\n| 51–55 | Połamane żebra | 2 | 1 Oszołomienie, Złamanie (pomniejsze) |\n| 56–60 | Ziejąca rana | 3 | 3 Krwawienia; do Chirurgii każda Rana w korpus = +1 Krwawienie |\n| 61–65 | Bolesne cięcie | 3 | 2 Krwawienia, 1 Oszołomienie; Trudny (−20) Test Odp. albo Utrata Przytomności; poniżej 4 PS – wyje z bólu |\n| 66–70 | Uszkodzenie tętnicy | 3 | 4 Krwawienia; do Chirurgii każda Rana w korpus = +2 Krwawienia |\n| 71–75 | Naderwane mięśnie pleców | 3 | Zerwanie mięśni (poważne) |\n| 76–80 | Złamane biodro | 4 | 1 Oszołomienie; Wymagający (+0) Test Odp. albo Powalenie; Złamanie (pomniejsze) |\n| 81–85 | Poważna rana klatki piersiowej | 4 | 4 Krwawienia; do Chirurgii każda Rana w korpus = +2 Krwawienia |\n| 86–90 | Rana brzucha | 4 | Ropiejąca Rana, 2 Krwawienia |\n| 91–95 | Strzaskana klatka piersiowa | 5 | 1 Oszołomienie (usuwa tylko Pomoc Medyczna), Złamanie (poważne) |\n| 96–110 | Złamany obojczyk | 5 | Utrata Przytomności do Pomocy Medycznej, Złamanie (poważne) |\n| 111–115 | Krwotok wewnętrzny | 5 | 1 Krwawienie (usuwa tylko Chirurgia), Zatrucie Krwi |\n| 116+ | Rozpłatanie | Śmierć | przecięty na pół; wszyscy w 2 m skąpani we krwi |",
+    "refs": [
+      { "src": "pb", "page": 85, "from": "RANY KRYTYCZNE KORPUSU" }
+    ],
+    "see": ["pb-rany-krytyczne", "choroba-ropiejaca-rana", "choroba-zatrucie-krwi"]
+  },
+  {
+    "id": "pb-krytyczne-nogi",
+    "title": "Rany Krytyczne Nóg (Pod Bronią)",
+    "category": "urazy",
+    "kind": "tabela",
+    "status": "opcjonalne",
+    "tags": ["rany krytyczne", "miejsce trafienia", "rany i leczenie"],
+    "summary": "| k100 | Rana | Rany | Efekt |\n|---|---|---|---|\n| 01–10 | Stłuczony palec | P | Przeciętny (+20) Test Odp. albo −10 do Zwinności do końca następnej Rundy |\n| 11–20 | Utrata równowagi | P | Wymagający (+0) Test Atletyki albo Powalenie |\n| 21–25 | Skręcona kostka | 1 | −10 do Zwinności na 1k10 Rund |\n| 26–40 | Płytkie cięcie | 1 | 1 Krwawienie |\n| 41–45 | Cios w udo | 1 | 1 Krwawienie; Przeciętny (+20) Test Odp. albo Powalenie |\n| 46–50 | Zwichnięta kostka | 1 | Zerwanie mięśni (pomniejsze) |\n| 51–55 | Nadwyrężone kolano | 2 | −20 do Zwinności na 1k10 Rund |\n| 56–60 | Paskudnie przecięty paluch | 2 | 1 Krwawienie; po walce Wymagający (+0) Test Odp. albo utrata palca – Amputacja (przeciętna) |\n| 61–65 | Paskudne cięcie | 2 | 2 Krwawienia; Wymagający (+0) Test Odp. albo Powalenie |\n| 66–70 | Skręcone kolano | 2 | Zerwanie mięśni (poważne) |\n| 71–75 | Porąbana noga | 3 | Powalenie, 2 Krwawienia, Złamanie (pomniejsze) |\n| 76–80 | Poszarpane udo | 3 | 3 Krwawienia; do Chirurgii każda Rana w tę nogę = +1 Krwawienie |\n| 81–85 | Zerwane ścięgno | 3 | Powalenie, 1 Oszołomienie; Trudny (−20) Test Odp. albo Utrata Przytomności; noga bezużyteczna; Zerwanie mięśni (poważne) |\n| 86–90 | Rozerwana łydka | 4 | Powalenie, 1 Oszołomienie; Zerwanie mięśni (poważne) i Złamanie (pomniejsze) |\n| 91–95 | Strzaskane kolano | 4 | Powalenie, 1 Krwawienie, 1 Oszołomienie, Złamanie (poważne) |\n| 96–105 | Zwichnięte kolano | 4 | Powalenie; Trudny (−20) Test Odp. albo Oszołomienie do Pomocy Medycznej; nastawienie – Przeciętny (+20) Wydłużony Test Leczenia, 6 PS; potem Szybkość ½ i −10 przez 1k10 dni |\n| 106–115 | Zmiażdżona stopa | 4 | Przeciętny (+20) Test Odp. albo Powalenie i utrata palca (+1 za każdy PS poniżej 0) – Amputacja (przeciętna); 2 Krwawienia; bez Chirurgii w 1k10 dni – amputacja stopy |\n| 116–120 | Odcięta stopa | 5 | Amputacja (trudna); Powalenie, 3 Krwawienia, 2 Oszołomienia |\n| 121–125 | Przecięte ścięgna | 5 | noga bezużyteczna – Amputacja (bardzo trudna); Powalenie, 2 Krwawienia, 2 Oszołomienia |\n| 126+ | Strzaskana miednica | Śmierć | śmierć |",
+    "refs": [
+      { "src": "pb", "page": 86, "from": "RANY KRYTYCZNE NÓG" }
+    ],
+    "see": ["pb-rany-krytyczne", "urazy-zerwanie", "urazy-zlamania", "urazy-amputacje"]
+  }
+]

@@ -1,0 +1,1041 @@
+[
+  {
+    "id": "cecha-broni-niewywazona",
+    "title": "Niewyważona",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["wady", "walka", "obrona"],
+    "facts": { "Rodzaj": "Wada broni", "Źródło": "Pod Bronią" },
+    "summary": "Środek ciężkości przesunięty do przodu – parując tą bronią, masz **−1 PS** do Testu.",
+    "refs": [
+      { "src": "pb", "page": 89, "from": "Niewyważona: Środek", "to": "Przewracająca: Przewracająca" }
+    ]
+  },
+  {
+    "id": "cecha-broni-przewracajaca",
+    "title": "Przewracająca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "powalenie", "przewaga", "walka konna"],
+    "facts": { "Rodzaj": "Zaleta broni", "Źródło": "Pod Bronią" },
+    "summary": "Po trafieniu wydaj **2 Przewagi**: Test Przeciwstawny **Siła / Atletyka**. Sukces – cel dostaje **Powalenie** (jeździec spada z 2 m, potem Powalenie). Porażka – tylko zwykłe skutki przegranego Testu.",
+    "refs": [
+      { "src": "pb", "page": 89, "from": "Przewracająca: Przewracająca", "to": "Rozrzucająca (wartość)" }
+    ]
+  },
+  {
+    "id": "cecha-broni-rozrzucajaca",
+    "title": "Rozrzucająca",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "walka dystansowa", "broń prochowa"],
+    "facts": { "Rodzaj": "Zaleta broni", "Źródło": "Pod Bronią" },
+    "summary": "Chmura pocisków. **Bezpośredni** zasięg: jeden cel, **+(wartość) Obrażeń**. **Bliski/Daleki**: cel + (wartość) najbliższych widocznych istot, nie dalej niż (wartość) m od siebie. **Bardzo daleki**: jak wyżej, ale Obrażenia **−(wartość)**.",
+    "refs": [
+      { "src": "pb", "page": 89, "from": "Rozrzucająca (wartość)", "to": "Sieczna (XP)" }
+    ]
+  },
+  {
+    "id": "cecha-broni-sieczna",
+    "title": "Sieczna",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka", "rany krytyczne", "stany", "przewaga"],
+    "facts": { "Rodzaj": "Zaleta broni", "Źródło": "Pod Bronią" },
+    "summary": "Zapis **Sieczna (XP)**. Rana Krytyczna od tej broni dodatkowo daje **1 Krwawienie**; możesz wydać **X Przewag**, by dodać kolejny poziom Krwawienia.",
+    "refs": [
+      { "src": "pb", "page": 89, "from": "Sieczna (XP)" }
+    ]
+  },
+  {
+    "id": "cecha-broni-tarcza-pb",
+    "title": "Tarcza (Pod Bronią)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "topic": "cecha-broni-tarcza",
+    "tags": ["zalety", "walka", "obrona", "tarcza"],
+    "facts": { "Rodzaj": "Zaleta broni", "Źródło": "Pod Bronią" },
+    "summary": "Poprawiona Zaleta **Tarcza (wartość)**: przy każdej próbie **parowania ataku wręcz** (Walka Wręcz lub Broń Biała) masz **+(wartość) PP** – także gdy parujesz bronią w wiodącej ręce, a tarczę trzymasz w drugiej. **Tarcza 2+**: Test Przeciwstawny przeciw pociskom w polu widzenia (drugą ręką −20, chyba że Broń Biała (Parująca)).\n\nZaskoczony nie korzysta z tarczy.",
+    "refs": [
+      { "src": "pb", "page": 90, "from": "ZALETA TARCZA", "to": "BRONIE PODSTAWOWE" }
+    ],
+    "see": ["cecha-broni-tarcza", "walka-dwie-bronie"]
+  },
+  {
+    "id": "bron-pb-bulat",
+    "title": "Bułat",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Krótka", "Obrażenia": "+BS+4", "Zalety i Wady": "Sieczny (1P)", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**; Sieczny (1P).\n\nZakrzywione ostrze (wschód Imperium, Kislev, Arabia) – straszliwe rany cięte, ale krótszy zasięg niż miecz.",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Bułat 1", "to": "Buzdygan 15" },
+      { "src": "pb", "page": 90, "from": "Bułat: Bułaty", "to": "Buzdygan: Typowy" }
+    ],
+    "see": ["cecha-broni-sieczna", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-buzdygan",
+    "title": "Buzdygan",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "15 s", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Niewyważony, Ogłuszający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**; Niewyważony, Ogłuszający.",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Buzdygan 15", "to": "Broń Improwizowana darmo" },
+      { "src": "pb", "page": 90, "from": "Buzdygan: Typowy", "to": "Broń Improwizowana: Twarde" }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-ogluszajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-bron-improwizowana",
+    "title": "Broń Improwizowana",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-bron-improwizowana",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "darmo", "Obc.": "Różne", "Dostępność": "inwencja", "Długość": "Różna", "Obrażenia": "+BS+1", "Zalety i Wady": "Niewyważona, Tępa", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+1**; Niewyważona, Tępa.\n\nNoga od krzesła, kamień, kij bilardowy, butelka. W Pod Bronią dochodzi Wada **Niewyważona**.",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Broń Improwizowana darmo", "to": "Miecz 1" },
+      { "src": "pb", "page": 90, "from": "Broń Improwizowana: Twarde", "to": "Miecz: Miecz" }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-tepa", "bron-bron-improwizowana", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-miecz",
+    "title": "Miecz",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "–", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**.\n\nWzorzec, do którego porównuje się inną broń (statystyki jak Broń Ręczna).",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Miecz 1", "to": "Mizerykordia 16" },
+      { "src": "pb", "page": 90, "from": "Miecz: Miecz", "to": "Mizerykordia: Krótkie" }
+    ],
+    "see": ["pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-mizerykordia",
+    "title": "Mizerykordia",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "16 s", "Obc.": "0", "Dostępność": "Ograniczona", "Długość": "Bardzo krótka", "Obrażenia": "+BS+1", "Zalety i Wady": "Nadziewająca*, Precyzyjna*, Przekłuwająca", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+1**; Nadziewająca*, Precyzyjna*, Przekłuwająca.\n\nNadziewająca i Precyzyjna działają **tylko na cel Zaskoczony albo Powalony**.",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Mizerykordia 16", "to": "Młot jednoręczny 1" },
+      { "src": "pb", "page": 90, "from": "Mizerykordia: Krótkie", "to": "Młot jednoręczny: Istnieje" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-precyzyjna", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-mlot-jednoreczny",
+    "title": "Młot jednoręczny",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Niewyważony, Ogłuszający albo Przekłuwający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**; Niewyważony, Ogłuszający albo Przekłuwający.\n\nObuch (Ogłuszający) albo szpic (Przekłuwający) – wybierz przed rzutem; domyślnie pierwsza opcja.",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Młot jednoręczny 1", "to": "Nadziak jednoręczny 15" },
+      { "src": "pb", "page": 90, "from": "Młot jednoręczny: Istnieje", "to": "Nadziak jednoręczny: Prosty" }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-ogluszajaca", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-nadziak-jednoreczny",
+    "title": "Nadziak jednoręczny",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "15 s", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Niewyważony, Przekłuwający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**; Niewyważony, Przekłuwający.",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Nadziak jednoręczny 15", "to": "Nóż 8" },
+      { "src": "pb", "page": 90, "from": "Nadziak jednoręczny: Prosty" }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-palka",
+    "title": "Pałka",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "4 s", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Niewyważona, Tępa", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**; Niewyważona, Tępa.\n\nW lesie: zrób sam – **7 PS** w Wydłużonym Wymagającym (+0) Teście **Sztuki Przetrwania**. (Cena w tabeli wydrukowana jako „4 ss”.)",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Pałka 4", "to": "Sztylet 16" },
+      { "src": "pb", "page": 91, "from": "Pałka: Maczugi", "to": "Sztylet: Te" }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-tepa", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-sztylet",
+    "title": "Sztylet",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-sztylet",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "16 s", "Obc.": "0", "Dostępność": "Powszechna", "Długość": "Bardzo krótka", "Obrażenia": "+BS+2", "Zalety i Wady": "–", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+2**.\n\nZłamany miecz można użyć jako sztyletu – bez pełnej rękojeści dostaje Wadę **Niebezpieczny**.",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Sztylet 16", "to": "Topór 10" },
+      { "src": "pb", "page": 91, "from": "Sztylet: Te", "to": "Topór: Ukochanego" }
+    ],
+    "see": ["bron-sztylet", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-topor",
+    "title": "Topór",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "10 s", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Niewyważony, Rąbiący", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**; Niewyważony, Rąbiący.\n\nUkochany przez krasnoludy; niszczy pancerze i tarcze.",
+    "refs": [
+      { "src": "pb", "page": 91, "from": "Topór 10" },
+      { "src": "pb", "page": 91, "from": "Topór: Ukochanego", "to": "TABELA BRONI PODSTAWOWYCH Broń" }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-rabiaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-pawez",
+    "title": "Pawęż",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "tarcza"],
+    "facts": { "Kategoria": "Biała – Tarcze", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "3 ZK 15 s", "Obc.": "4", "Dostępność": "Rzadka", "Długość": "–", "Obrażenia": "+BS+2", "Zalety i Wady": "Tarcza 5; używany jako duża tarcza: Tarcza 3, Ciężka, Parująca, Powolna, Tępa", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+2**; Tarcza 5; używany jako duża tarcza: Tarcza 3, Ciężka, Parująca, Powolna, Tępa.\n\nTarcza kuszników (ok. 120 cm). **Jako osłona:** postawienie = **2 Akcje**, wybierasz kierunek; do 1 m za nią masz **Tarczę 5** przeciw atakom zasięgowym z tego kierunku, a w zwarciu – tylko z tego kierunku i tylko w **pierwszej Rundzie**. **Jako duża tarcza:** Tarcza 3, Parująca, Tępa + Ciężka, Powolna (Obc. 4).",
+    "refs": [
+      { "src": "pb", "page": 92, "from": "Pawęż 3", "to": "Tarcza 2" },
+      { "src": "pb", "page": 92, "from": "Pawęż: Pawęż", "to": "Broń Cena Obc." }
+    ],
+    "see": ["cecha-broni-tarcza", "cecha-broni-ciezka", "cecha-broni-parujaca", "cecha-broni-powolna", "cecha-broni-tepa", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-mlot-kawaleryjski",
+    "title": "Młot kawaleryjski",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-mlot-kawaleryjski",
+    "tags": ["walka", "broń biała", "walka konna"],
+    "facts": { "Kategoria": "Biała – Kawaleryjska (dwuręczna)", "Umiejętność": "Broń Biała (Kawaleryjska)", "Cena": "3 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+5", "Zalety i Wady": "Ogłuszający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+5**, **dwuręczna**; Ogłuszający.\n\nUlubiony przez Rycerzy Białego Wilka. **Pieszo** używa się go z Umiejętnością Broń Biała (Dwuręczna).",
+    "refs": [
+      { "src": "pb", "page": 93, "from": "kawaleryjski 3 ZK", "to": "Kopia 1" },
+      { "src": "pb", "page": 93, "from": "Młot kawaleryjski: Młoty", "to": "Szabla: Szabla" }
+    ],
+    "see": ["cecha-broni-ogluszajaca", "bron-mlot-kawaleryjski", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-lanca",
+    "title": "Lanca",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "walka konna"],
+    "facts": { "Kategoria": "Biała – Kawaleryjska", "Umiejętność": "Broń Biała (Kawaleryjska)", "Cena": "1 ZK", "Obc.": "2", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+5", "Zalety i Wady": "Druzgocząca, Nadziewająca", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+5**; Druzgocząca, Nadziewająca.\n\nKrótsza i lżejsza kopia. W Rundzie bez **Szarży** liczy się jako **Broń Improwizowana**.",
+    "refs": [
+      { "src": "pb", "page": 93, "from": "Lanca 1", "to": "Szabla 2" },
+      { "src": "pb", "page": 93, "from": "Kopia i lanca: Kopie", "to": "Młot kawaleryjski: Młoty" }
+    ],
+    "see": ["cecha-broni-druzgoczaca", "cecha-broni-nadziewajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-szabla",
+    "title": "Szabla",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "walka konna"],
+    "facts": { "Kategoria": "Biała – Kawaleryjska", "Umiejętność": "Broń Biała (Kawaleryjska)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Sieczna (1P)", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**; Sieczna (1P).\n\nPieszo z Bronią Białą (Podstawową) – **Sieczna (2P)**; z Bronią Białą (Szermierczą) zachowuje **Sieczna (1P)**.",
+    "refs": [
+      { "src": "pb", "page": 93, "from": "Szabla 2", "to": "Floret 5" },
+      { "src": "pb", "page": 93, "from": "Szabla: Szabla", "to": "BRONIE SZERMIERCZE" }
+    ],
+    "see": ["cecha-broni-sieczna", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-szpada",
+    "title": "Szpada",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Szermiercza", "Umiejętność": "Broń Biała (Szermiercza)", "Cena": "4 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Krótka", "Obrażenia": "+BS+2", "Zalety i Wady": "Nadziewająca, Precyzyjna, Szybka", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+2**; Nadziewająca, Precyzyjna, Szybka.\n\nLżejszy floret do walk sportowych i pojedynków do pierwszej krwi; sportowa (tępa) – Wada **Tępa**.",
+    "refs": [
+      { "src": "pb", "page": 93, "from": "Szpada 4" },
+      { "src": "pb", "page": 93, "from": "Szpada: Lżejsza", "to": "Broń Cena Obc." }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-precyzyjna", "cecha-broni-szybka", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-bosak",
+    "title": "Bosak",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "bijatyka"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "6 s", "Obc.": "0", "Dostępność": "Powszechna", "Długość": "Krótka", "Obrażenia": "+BS+4", "Zalety i Wady": "Przewracający, Tępy", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**; Przewracający, Tępy.\n\nHak dokerów – w walce okrutna broń.",
+    "refs": [
+      { "src": "pb", "page": 94, "from": "Bosak 6", "to": "Garota 1" },
+      { "src": "pb", "page": 94, "from": "Bosak: Bosaki", "to": "Garota: Garota" }
+    ],
+    "see": ["cecha-broni-przewracajaca", "cecha-broni-tepa", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-garota",
+    "title": "Garota",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "bijatyka"],
+    "facts": { "Kategoria": "Biała – Bijatyka (dwuręczna)", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "1 s", "Obc.": "0", "Dostępność": "Rzadka", "Długość": "Kontaktowa", "Obrażenia": "+BS+2", "Zalety i Wady": "Niewyważona, Powolna, Tępa, Unieruchamiająca", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+2**, **dwuręczna**; Niewyważona, Powolna, Tępa, Unieruchamiająca.\n\nZrób sam (karczma, miasto): **5 PS** w Wydłużonym Wymagającym (+0) Teście **Rzemiosła** (Świecarstwo, Inżynier, Krawiec lub Garbarstwo).",
+    "refs": [
+      { "src": "pb", "page": 94, "from": "Garota 1", "to": "Kastet 2" },
+      { "src": "pb", "page": 94, "from": "Garota: Garota", "to": "Kastet: Kastety" }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-powolna", "cecha-broni-tepa", "cecha-broni-unieruchamiajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-kastet",
+    "title": "Kastet",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-kastet",
+    "tags": ["walka", "broń biała", "bijatyka"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "2 s 6 p", "Obc.": "0", "Dostępność": "Powszechna", "Długość": "Kontaktowa", "Obrażenia": "+BS+2", "Zalety i Wady": "–", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+2**.\n\nZrób sam (miasto): **10 PS** w Wydłużonym Wymagającym (+0) Teście **Rzemiosła** (Cieśla, Inżynier, Kowalstwo, Krawiec lub Garbarstwo).",
+    "refs": [
+      { "src": "pb", "page": 94, "from": "Kastet 2", "to": "Kolczasta rękawica 2" },
+      { "src": "pb", "page": 94, "from": "Kastet: Kastety", "to": "Kolczasta rękawica: Kolczastą" }
+    ],
+    "see": ["bron-kastet", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-kolczasta-rekawica",
+    "title": "Kolczasta rękawica",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "bijatyka"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Kontaktowa", "Obrażenia": "+BS+3", "Zalety i Wady": "Nadziewająca, Niewyważona", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+3**; Nadziewająca, Niewyważona.\n\nMożna kupić jako element zbroi płytowej (ramię): cena się dodaje, Obciążenie – tylko pancerza.",
+    "refs": [
+      { "src": "pb", "page": 94, "from": "Kolczasta rękawica 2", "to": "Pięści i kopniaki darmo" },
+      { "src": "pb", "page": 94, "from": "Kolczasta rękawica: Kolczastą", "to": "Tłuk: Dobrze" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-niewywazona", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-tluk",
+    "title": "Tłuk",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "bijatyka"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "1 s", "Obc.": "0", "Dostępność": "Rzadka", "Długość": "Kontaktowa", "Obrażenia": "+BS+1", "Zalety i Wady": "Niewyważony, Ogłuszający, Tępy", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+1**; Niewyważony, Ogłuszający, Tępy.\n\nWorek z piaskiem lub ołowiem. Zrób sam (miasto): **15 PS** w Wydłużonym Wymagającym (+0) Teście **Rzemiosła** (Cieśla, Inżynier, Kowalstwo, Krawiec lub Garbarstwo).",
+    "refs": [
+      { "src": "pb", "page": 94, "from": "Tłuk 1", "to": "Zamknięta rękawica 1" },
+      { "src": "pb", "page": 94, "from": "Tłuk: Dobrze", "to": "Zamykana rękawica: Zamykana" }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-ogluszajaca", "cecha-broni-tepa", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-zamknieta-rekawica",
+    "title": "Zamknięta rękawica",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "bijatyka"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Kontaktowa", "Obrażenia": "+BS+2", "Zalety i Wady": "Tępa", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+2**; Tępa.\n\nElement zbroi płytowej (cena się dodaje). Gdy miałbyś **upuścić** przedmiot z tej ręki (Rozbrojenie, Krytyk) – trzymasz go, ale masz **−20** do Testów z nim, póki trwa efekt (min. 1 Tura); drugi taki efekt w tym czasie – upuszczasz.",
+    "refs": [
+      { "src": "pb", "page": 94, "from": "Zamknięta rękawica 1" },
+      { "src": "pb", "page": 94, "from": "Zamykana rękawica: Zamykana", "to": "TABELA BRONI DO BIJATYKI" }
+    ],
+    "see": ["cecha-broni-tepa", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-lewak",
+    "title": "Lewak",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-lewak",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Parująca", "Umiejętność": "Broń Biała (Parująca)", "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Rzadka", "Długość": "Bardzo krótka", "Obrażenia": "+BS+2", "Zalety i Wady": "Parujący", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+2**; Parujący.\n\nSztylet szermierczy do lewej ręki. Bez Broni Białej (Parującej) to zwykły **sztylet** – traci Zaletę Parujący.",
+    "refs": [
+      { "src": "pb", "page": 95, "from": "Lewak 1", "to": "Łamacz mieczy 1" },
+      { "src": "pb", "page": 95, "from": "Lewak: Lewak", "to": "TABELA BRONI PARUJĄCYCH" }
+    ],
+    "see": ["cecha-broni-parujaca", "bron-lewak", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-obciazona-siec",
+    "title": "Obciążona sieć",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała", "tarcza"],
+    "facts": { "Kategoria": "Biała – Parująca (dwuręczna)", "Umiejętność": "Broń Biała (Parująca)", "Cena": "1 ZK 10 s", "Obc.": "1", "Dostępność": "Rzadka", "Długość": "Krótka", "Obrażenia": "+BS+0", "Zalety i Wady": "Parująca, Plącząca, Powolna, Tarcza 1, Tępa, Unieruchamiająca", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+0**, **dwuręczna**; Parująca, Plącząca, Powolna, Tarcza 1, Tępa, Unieruchamiająca.\n\nTrafiony dostaje **Pochwycenie o Sile 55**.",
+    "refs": [
+      { "src": "pb", "page": 95, "from": "Obciążona sieć 1", "to": "Płaszcz 10 s" },
+      { "src": "pb", "page": 96, "from": "Obciążona sieć: Ten", "to": "Płaszcz: Niektórzy" }
+    ],
+    "see": ["cecha-broni-parujaca", "cecha-broni-placzaca", "cecha-broni-powolna", "cecha-broni-tarcza", "cecha-broni-tepa", "cecha-broni-unieruchamiajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-plaszcz",
+    "title": "Płaszcz (broń)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Parująca", "Umiejętność": "Broń Biała (Parująca)", "Cena": "10 s", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Krótka", "Obrażenia": "+BS+0", "Zalety i Wady": "Unieruchamiający, Parujący, Tępy", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+0**; Unieruchamiający, Parujący, Tępy.\n\nOwinięty wokół ręki – rozprasza, odbija ciosy, można zarzucić na głowę wroga. Trafiony dostaje **Pochwycenie o Sile 25**.",
+    "refs": [
+      { "src": "pb", "page": 95, "from": "Płaszcz 10 s" },
+      { "src": "pb", "page": 96, "from": "Płaszcz: Niektórzy", "to": "Broń Cena Obc." }
+    ],
+    "see": ["cecha-broni-unieruchamiajaca", "cecha-broni-parujaca", "cecha-broni-tepa", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-halabarda",
+    "title": "Halabarda",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-halabarda",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "2 ZK", "Obc.": "3", "Dostępność": "Powszechna", "Długość": "Długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Parująca, Nadziewająca albo Rąbiąca", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Parująca, Nadziewająca albo Rąbiąca.\n\nZawsze Parująca; **Nadziewająca albo Rąbiąca** – wybierz przed rzutem (w podstawce wszystkie trzy naraz).",
+    "refs": [
+      { "src": "pb", "page": 96, "from": "Halabarda 2", "to": "Kostur 3" },
+      { "src": "pb", "page": 96, "from": "Halabarda: Typowa", "to": "Kostur: Kostury" }
+    ],
+    "see": ["cecha-broni-parujaca", "cecha-broni-nadziewajaca", "cecha-broni-rabiaca", "bron-halabarda", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-kostur",
+    "title": "Kostur",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-kostur",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "3 s", "Obc.": "2", "Dostępność": "Powszechna", "Długość": "Długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Ogłuszający, Parujący", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Ogłuszający, Parujący.\n\nW lesie: znajdź sam – **20 PS** w Wydłużonym Wymagającym (+0) Teście **Sztuki Przetrwania**.",
+    "refs": [
+      { "src": "pb", "page": 96, "from": "Kostur 3", "to": "Łapacz 2" },
+      { "src": "pb", "page": 96, "from": "Kostur: Kostury", "to": "Łapacz: Łapacz" }
+    ],
+    "see": ["cecha-broni-ogluszajaca", "cecha-broni-parujaca", "bron-kostur", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-lapacz",
+    "title": "Łapacz",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "2 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Długość": "Długa", "Obrażenia": "+BS+2", "Zalety i Wady": "Parujący, Unieruchamiający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+2**, **dwuręczna**; Parujący, Unieruchamiający.\n\nPółkoliste żeleźce z kolcami – chwyta za szyję (skaveni, hobgobliny). Wersja sprężynowa: **4 ZK**, **+20** do Siły Pochwycenia.",
+    "refs": [
+      { "src": "pb", "page": 96, "from": "Łapacz 2", "to": "glewia 2 ZK" },
+      { "src": "pb", "page": 96, "from": "Łapacz: Łapacz", "to": "TABELA BRONI DRZEWCOWYCH" }
+    ],
+    "see": ["cecha-broni-parujaca", "cecha-broni-unieruchamiajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-partyzana-albo-glewia",
+    "title": "Partyzana albo glewia",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "2 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Parująca, Nadziewająca albo Sieczna (2P)", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Parująca, Nadziewająca albo Sieczna (2P).\n\nSzerokie ostrze – część zasięgu włóczni za mocniejsze cięcia.",
+    "refs": [
+      { "src": "pb", "page": 96, "from": "glewia 2 ZK", "to": "Pika 18" },
+      { "src": "pb", "page": 97, "from": "Partyzana albo glewia", "to": "Pika: Te" }
+    ],
+    "see": ["cecha-broni-parujaca", "cecha-broni-nadziewajaca", "cecha-broni-sieczna", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-sierpak",
+    "title": "Sierpak",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "2 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Parujący, Przewracający albo Rąbiący", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Parujący, Przewracający albo Rąbiący.\n\nZ narzędzia rolniczego – hak do przewracania albo rąbania.",
+    "refs": [
+      { "src": "pb", "page": 96, "from": "Sierpak 2", "to": "Szydło 2" },
+      { "src": "pb", "page": 97, "from": "Sierpak: Wywodzący", "to": "Szydło: Szydło" }
+    ],
+    "see": ["cecha-broni-parujaca", "cecha-broni-przewracajaca", "cecha-broni-rabiaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-szydlo",
+    "title": "Szydło",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "2 ZK", "Obc.": "2", "Dostępność": "Ograniczona", "Długość": "Bardzo długa", "Obrażenia": "+BS+3", "Zalety i Wady": "Nadziewające, Przekłuwające", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+3**, **dwuręczna**; Nadziewające, Przekłuwające.\n\nDługi kolec na drzewcu – przebija pancerze.",
+    "refs": [
+      { "src": "pb", "page": 96, "from": "Szydło 2", "to": "Topór drzewcowy 2" },
+      { "src": "pb", "page": 97, "from": "Szydło: Szydło", "to": "Topór drzewcowy: Topory" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-topor-drzewcowy",
+    "title": "Topór drzewcowy",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "2 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Parujący, Nadziewający albo Ogłuszający albo Rąbiący", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+4**, **dwuręczna**; Parujący, Nadziewający albo Ogłuszający albo Rąbiący.\n\nKolec, ostrze topora i obuch młota – wybierz przed rzutem.",
+    "refs": [
+      { "src": "pb", "page": 96, "from": "Topór drzewcowy 2", "to": "Włócznia 15" },
+      { "src": "pb", "page": 97, "from": "Topór drzewcowy: Topory", "to": "Włócznia: Nie" }
+    ],
+    "see": ["cecha-broni-parujaca", "cecha-broni-nadziewajaca", "cecha-broni-ogluszajaca", "cecha-broni-rabiaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-flamberg",
+    "title": "Flamberg",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "30 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Długość": "Długa", "Obrażenia": "+BS+5", "Zalety i Wady": "Przebijający, Rąbiący, Sieczny (2P)", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+5**, **dwuręczna**; Przebijający, Rąbiący, Sieczny (2P).\n\nFalisty, ząbkowany miecz dwuręczny – głębsze rany.",
+    "refs": [
+      { "src": "pb", "page": 98, "from": "Flamberg 30", "to": "Miecz dwuręczny 10" },
+      { "src": "pb", "page": 97, "from": "Miecz dwuręczny i flamberg", "to": "Młot bojowy: Niełatwo" }
+    ],
+    "see": ["cecha-broni-przebijajaca", "cecha-broni-rabiaca", "cecha-broni-sieczna", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-poltorak",
+    "title": "Półtorak",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-poltorak",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "8 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość": "Długa", "Obrażenia": "+BS+5", "Zalety i Wady": "Parujący, Przebijający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+5**, **dwuręczna**; Parujący, Przebijający.\n\nZ Bronią Białą (Podstawową) można go używać **jednoręcznie** – dostaje wtedy Wady **Ciężki** i **Powolny**.",
+    "refs": [
+      { "src": "pb", "page": 98, "from": "Półtorak 8", "to": "Wielki topór 4" },
+      { "src": "pb", "page": 97, "from": "Półtorak: Półtorak", "to": "Wielki topór: Rzadko" }
+    ],
+    "see": ["cecha-broni-parujaca", "cecha-broni-przebijajaca", "bron-poltorak", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-wielki-topor",
+    "title": "Wielki topór",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-wielki-topor",
+    "tags": ["walka", "broń biała"],
+    "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "4 ZK", "Obc.": "3", "Dostępność": "Powszechna", "Długość": "Długa", "Obrażenia": "+BS+6", "Zalety i Wady": "Ciężki, Druzgoczący, Rąbiący", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+BS+6**, **dwuręczna**; Ciężki, Druzgoczący, Rąbiący.\n\nRzadki w Imperium, popularny wśród Norsmenów. Dostępność w Pod Bronią: **Powszechna** (podstawka: Ograniczona).",
+    "refs": [
+      { "src": "pb", "page": 98, "from": "Wielki topór 4" },
+      { "src": "pb", "page": 97, "from": "Wielki topór: Rzadko" }
+    ],
+    "see": ["cecha-broni-ciezka", "cecha-broni-druzgoczaca", "cecha-broni-rabiaca", "bron-wielki-topor", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-arkebuz",
+    "title": "Arkebuz",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "5 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Zasięg": "40 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "4 / 20 / 40 / 80 / 120 m", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczny, Nieprecyzyjny, Przeładowanie 5", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Niebezpieczny, Nieprecyzyjny, Przeładowanie 5.\n\nMała armata bez muszki i spustu – relikt dla szlachty; może strzelać dużymi pociskami.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Arkebuz 5", "to": "Garłacz 2" },
+      { "src": "pb", "page": 101, "from": "Arkebuz: Arkebuz", "to": "Garłacz: Garłacze" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-nieprecyzyjna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-garlacz",
+    "title": "Garłacz",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-garlacz",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Zasięg": "20 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "2 / 10 / 20 / 40 / 60 m", "Obrażenia": "+8", "Zalety i Wady": "Niebezpieczny, Odłamkowy 3, Przeładowanie 2", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+8**, **dwuręczna**; Niebezpieczny, Odłamkowy 3, Przeładowanie 2.\n\nSzeroka lufa – łatwy, niecelny. Amunicja: śrut, śrut improwizowany albo **szmelc** (Pod Bronią).\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Garłacz 2", "to": "Garłacz lontowy 1" },
+      { "src": "pb", "page": 101, "from": "Garłacz: Garłacze", "to": "Garłacz lontowy: Wcześniejszy" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-odlamkowa", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "bron-garlacz", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-garlacz-lontowy",
+    "title": "Garłacz lontowy",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Rzadka", "Zasięg": "20 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "2 / 10 / 20 / 40 / 60 m", "Obrażenia": "+7", "Zalety i Wady": "Niebezpieczny, Przeładowanie 3, Rozrzucający 3", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+7**, **dwuręczna**; Niebezpieczny, Przeładowanie 3, Rozrzucający 3.\n\nWady jak rusznica lontowa – przed strzałem **Akcja** na zapalenie lontu.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Garłacz lontowy 1", "to": "Gryfia łapa 20" },
+      { "src": "pb", "page": 101, "from": "Garłacz lontowy: Wcześniejszy", "to": "Gryfia łapa: Ta" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-rozrzucajaca", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-gryfia-lapa",
+    "title": "Gryfia łapa",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "20 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Zasięg": "10 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "1 / 5 / 10 / 20 / 30 m", "Obrażenia": "+7", "Zalety i Wady": "Nieprecyzyjna, Przeładowanie 6, Rozrzucająca 5", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+7**; Nieprecyzyjna, Przeładowanie 6, Rozrzucająca 5.\n\nJeden spust odpala **6 luf** – na zwarte grupy; przeładowanie to 6 pocisków i dużo prochu.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Gryfia łapa 20", "to": "Halabarda pistoletowa 10" },
+      { "src": "pb", "page": 101, "from": "Gryfia łapa: Ta" }
+    ],
+    "see": ["cecha-broni-nieprecyzyjna", "cecha-broni-przeladowanie", "cecha-broni-rozrzucajaca", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-halabarda-pistoletowa",
+    "title": "Halabarda pistoletowa",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "10 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Zasięg": "30 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "3 / 15 / 30 / 60 / 90 m", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczna, Nieprecyzyjna, Przeładowanie 4", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Niebezpieczna, Nieprecyzyjna, Przeładowanie 4.\n\nHalabarda z lufą w drzewcu. Naładowana, użyta jako halabarda: każdy **krytyczny pech** = wystrzał w istotę stojącą **za tobą**.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Halabarda pistoletowa 10", "to": "Muszkiet hochlandzki 100" },
+      { "src": "pb", "page": 102, "from": "Halabarda pistoletowa", "to": "Muszkiet hochlandzki: Ten" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-nieprecyzyjna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-muszkiet-hochlandzki",
+    "title": "Muszkiet hochlandzki",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "topic": "bron-muszkiet-hochlandzki",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "places": ["hochland"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "100 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Zasięg": "100 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "10 / 50 / 100 / 200 / 300 m", "Obrażenia": "+9", "Zalety i Wady": "Celny, Precyzyjny, Przeładowanie 4", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Celny, Precyzyjny, Przeładowanie 4.\n\nPrecyzyjna broń myśliwych z Hochlandu – używana na oficerów, uważana za niehonorową; schwytanych z nią żołnierzy **wiesza się od razu**.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Muszkiet hochlandzki 100", "to": "Pistolet 8" },
+      { "src": "pb", "page": 102, "from": "Muszkiet hochlandzki: Ten", "to": "Pistolet: Niewielka" }
+    ],
+    "see": ["cecha-broni-celna", "cecha-broni-precyzyjna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "bron-muszkiet-hochlandzki", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-rusznica-dwulufowa",
+    "title": "Rusznica dwulufowa",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "7 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Zasięg": "50 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "5 / 25 / 50 / 100 / 150 m", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczna, Przeładowanie 4, Wielostrzał 2", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Niebezpieczna, Przeładowanie 4, Wielostrzał 2.\n\nDwie lufy, dwa spusty; zwykle można przeładować obie naraz.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Rusznica dwulufowa 7", "to": "Rusznica lontowa 2" },
+      { "src": "pb", "page": 102, "from": "Rusznica dwulufowa", "to": "Rusznica lontowa: Wczesny" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-wielostrzal", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-rusznica-lontowa",
+    "title": "Rusznica lontowa",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "2 ZK", "Obc.": "2", "Dostępność": "Rzadka", "Zasięg": "50 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "5 / 25 / 50 / 100 / 150 m", "Obrażenia": "+8", "Zalety i Wady": "Niebezpieczna, Przeładowanie 4", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+8**, **dwuręczna**; Niebezpieczna, Przeładowanie 4.\n\nTani relikt. Przed strzałem **1 Akcja** na zapalenie lontu; lont pali się długo, chyba że zgasi go deszcz lub wiatr.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Rusznica lontowa 2", "to": "Topór pistoletowy 8" },
+      { "src": "pb", "page": 102, "from": "Rusznica lontowa: Wczesny", "to": "Topór pistoletowy: Nazwa" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-topor-pistoletowy",
+    "title": "Topór pistoletowy",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "8 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Zasięg": "30 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "3 / 15 / 30 / 60 / 90 m", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczny, Nieprecyzyjny, Przeładowanie 4", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+9**, **dwuręczna**; Niebezpieczny, Nieprecyzyjny, Przeładowanie 4.\n\nRusznica z toporem – jak Broń Ręczna albo rusznica. Naładowany, użyty jako topór: **krytyczny pech** = strzał we **własny korpus**.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Topór pistoletowy 8", "to": "Laska pistoletowa 15" },
+      { "src": "pb", "page": 102, "from": "Topór pistoletowy: Nazwa", "to": "AMUNICJA PROCHOWA" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-nieprecyzyjna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-laska-pistoletowa",
+    "title": "Laska pistoletowa",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Eksperymentalna", "Umiejętność": "Broń Zasięgowa (Eksperymentalna)", "Cena": "15 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Zasięg": "10 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "1 / 5 / 10 / 20 / 30 m", "Obrażenia": "+8", "Zalety i Wady": "Niebezpieczna, Nieprecyzyjna, Przeładowanie 6", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+8**; Niebezpieczna, Nieprecyzyjna, Przeładowanie 6.\n\nPistolet ukryty w lasce. Rozpoznanie przy przeszukaniu: Trudny (−20) Test **Percepcji**, Bardzo Trudny (−30) bez znajomości broni prochowej.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Laska pistoletowa 15", "to": "Moździerz ręczny 50" },
+      { "src": "pb", "page": 103, "from": "Laska pistoletowa: Niewielki", "to": "Moździerz ręczny: Oręż" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-nieprecyzyjna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-mozdzierz-reczny",
+    "title": "Moździerz ręczny",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Eksperymentalna (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Eksperymentalna)", "Cena": "50 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Zasięg": "30 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "3 / 15 / 30 / 60 / 90 m", "Obrażenia": "+7", "Zalety i Wady": "Niebezpieczny, Nieprecyzyjny, Przeładowanie 2", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+7**, **dwuręczna**; Niebezpieczny, Nieprecyzyjny, Przeładowanie 2.\n\nMiota bomby i duże przedmioty. **Każdy pech przy przeładowaniu = eksplozja broni.**\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Moździerz ręczny 50", "to": "Pieprzniczka 12" },
+      { "src": "pb", "page": 103, "from": "Moździerz ręczny: Oręż", "to": "Pieprzniczka: Uproszczona" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-nieprecyzyjna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "bron-pb-pieprzniczka",
+    "title": "Pieprzniczka",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["walka dystansowa", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Zasięgowa – Eksperymentalna", "Umiejętność": "Broń Zasięgowa (Eksperymentalna)", "Cena": "12 ZK", "Obc.": "1", "Dostępność": "Rzadka", "Zasięg": "10 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "1 / 5 / 10 / 20 / 30 m", "Obrażenia": "+8", "Zalety i Wady": "Niebezpieczna, Pistolet, Przeładowanie 4, Wielostrzał 4", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+8**; Niebezpieczna, Pistolet, Przeładowanie 4, Wielostrzał 4.\n\n4 załadowane lufy, jeden spust; po każdym strzale obracasz lufy ręcznie – **trzymana jedną ręką traci Wielostrzał**.\n\nKażda broń prochowa i eksperymentalna ma też Zalety **Prochowa** i **Przebijająca**.",
+    "refs": [
+      { "src": "pb", "page": 101, "from": "Pieprzniczka 12", "to": "Pistolet samopowtarzalny 15" },
+      { "src": "pb", "page": 103, "from": "Pieprzniczka: Uproszczona", "to": "Pistolet samopowtarzalny: Tego" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-pistolet", "cecha-broni-przeladowanie", "cecha-broni-wielostrzal", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-strzala-przebijajaca",
+    "title": "Strzała przebijająca (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "facts": { "Kategoria": "Amunicja – łuki", "Cena": "8 s", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Nadziewająca, Przekłuwająca", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **–**; Nadziewająca, Przekłuwająca.\n\nTwardy, ostry grot do przebijania pancerzy.",
+    "refs": [
+      { "src": "pb", "page": 98, "from": "Strzała przebijająca (12) 8", "to": "ząbkowana(12)" },
+      { "src": "pb", "page": 98, "from": "AMUNICJA Amunicja", "to": "Broń Cena Obc." }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-strzala-zabkowana",
+    "title": "Strzała ząbkowana (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "facts": { "Kategoria": "Amunicja – łuki", "Cena": "8 s", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Nadziewająca, Sieczna (1P)", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **–**; Nadziewająca, Sieczna (1P).\n\nPaskudne rany sieczne, dodatkowe obrażenia przy nieostrożnym wyjmowaniu.",
+    "refs": [
+      { "src": "pb", "page": 98, "from": "ząbkowana(12)", "to": "Zaostrzony patyk (1) darmo" },
+      { "src": "pb", "page": 98, "from": "AMUNICJA Amunicja", "to": "Broń Cena Obc." }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-sieczna", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-zaostrzony-patyk",
+    "title": "Zaostrzony patyk (1)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "facts": { "Kategoria": "Amunicja – łuki", "Cena": "darmo", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "połowa zasięgu broni", "Obrażenia": "−2", "Zalety i Wady": "Niebezpieczny, Nieprecyzyjny, Tępy", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **−2**; Niebezpieczny, Nieprecyzyjny, Tępy.\n\nImprowizowana strzała. W lesie: **10 PS** w Wydłużonym Wymagającym (+0) Teście **Sztuki Przetrwania**.",
+    "refs": [
+      { "src": "pb", "page": 98, "from": "Zaostrzony patyk (1) darmo", "to": "Bełt (12) 5" },
+      { "src": "pb", "page": 98, "from": "Zaostrzone patyki i kamyki" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-nieprecyzyjna", "cecha-broni-tepa", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-kamyk",
+    "title": "Kamyk (1)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa"],
+    "facts": { "Kategoria": "Amunicja – proce", "Cena": "darmo", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "−10", "Obrażenia": "−2", "Zalety i Wady": "Nieprecyzyjny, Tępy", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **−2**; Nieprecyzyjny, Tępy.\n\nZnajdź: **5 PS** w Wydłużonym Łatwym (+40) Teście **Sztuki Przetrwania** albo Wymagającym (+0) Teście **Percepcji**.",
+    "refs": [
+      { "src": "pb", "page": 98, "from": "Kamyk (1) darmo", "to": "Pocisk kamienny (12) 2" },
+      { "src": "pb", "page": 98, "from": "Zaostrzone patyki i kamyki" }
+    ],
+    "see": ["cecha-broni-nieprecyzyjna", "cecha-broni-tepa", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-bomba",
+    "title": "Bomba (1)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "3 ZK", "Obc.": "0", "Dostępność": "Rzadka", "Zasięg": "jak broń", "Obrażenia": "+5", "Zalety i Wady": "Druzgocząca, Niebezpieczna, Odłamkowa 5", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+5**; Druzgocząca, Niebezpieczna, Odłamkowa 5.\n\nAmunicja do **moździerza ręcznego**. Lont zapalasz przed załadowaniem i określasz w Rundach: 1 Runda = wybuch na koniec twojej Tury, 2 = na koniec następnej itd. – wybucha, czy strzeliłeś, czy nie (gracz sam pilnuje).",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Bomba(1)", "to": "Duży pocisk i proch (12) 1" },
+      { "src": "pb", "page": 103, "from": "Bomby i ładunki zapalające", "to": "Duże pociski i proch" }
+    ],
+    "see": ["cecha-broni-druzgoczaca", "cecha-broni-niebezpieczna", "cecha-broni-odlamkowa", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-duzy-pocisk-i-proch",
+    "title": "Duży pocisk i proch (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "jak broń", "Obrażenia": "+2", "Zalety i Wady": "Druzgoczący, Nadziewający, Przekłuwający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+2**; Druzgoczący, Nadziewający, Przekłuwający.\n\nMałe kule armatnie do arkebuza lub moździerza. Strzelec i wszyscy w promieniu **2 m**: Wymagający (+0) Test **Odporności** albo **Ogłuszenie**.",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Duży pocisk i proch (12) 1", "to": "Improwizowany śrut i proch (1) 3" },
+      { "src": "pb", "page": 103, "from": "Duże pociski i proch" }
+    ],
+    "see": ["cecha-broni-druzgoczaca", "cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-nasaczony-aqshy-proch",
+    "title": "Nasączony Aqshy proch (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Egzotyczna", "Zasięg": "+10", "Obrażenia": "+2", "Zalety i Wady": "Nadziewający, Przekłuwający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+2**; Nadziewający, Przekłuwający.\n\nProch nasycony wiatrem ognia (eksperymenty Kolegiów Magii).",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Nasączony Aqshy proch (12) 1", "to": "Patron (12) 5" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-patron",
+    "title": "Patron (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "5 s", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "jak broń", "Obrażenia": "+1", "Zalety i Wady": "Nadziewający, Przekłuwający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+1**; Nadziewający, Przekłuwający.",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Patron (12) 5", "to": "Pocisk hakowy (1) 2" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-pocisk-hakowy",
+    "title": "Pocisk hakowy (1)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Zasięg": "połowa zasięgu broni", "Obrażenia": "+2", "Zalety i Wady": "Przekłuwający, Przeładowanie +2", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+2**; Przekłuwający, Przeładowanie +2.",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Pocisk hakowy (1) 2", "to": "Pocisk i proch (12) 3" }
+    ],
+    "see": ["cecha-broni-przekluwajaca", "cecha-broni-przeladowanie", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-precyzyjny-pocisk-i-proch",
+    "title": "Precyzyjny pocisk i proch",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "3 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "+1", "Zalety i Wady": "Nadziewający, Precyzyjny, Przekłuwający", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **+1**; Nadziewający, Precyzyjny, Przekłuwający.",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Precyzyjny pocisk i proch 3", "to": "Śrut i proch (12) 3" }
+    ],
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-precyzyjna", "cecha-broni-przekluwajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-srut-i-proch",
+    "title": "Śrut i proch (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "topic": "amunicja-srut-i-proch",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "3 s 3 p", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Rozrzucający +3", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **–**; Rozrzucający +3.\n\nW Pod Bronią śrut ma **Rozrzucający +3** zamiast Odłamkowy +1.",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Śrut i proch (12) 3", "to": "Szmelc i proch (12) 2" }
+    ],
+    "see": ["cecha-broni-rozrzucajaca", "amunicja-srut-i-proch", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-szmelc-i-proch",
+    "title": "Szmelc i proch (12)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "2 s", "Obc.": "0", "Dostępność": "Powszechna", "Zasięg": "połowa zasięgu broni", "Obrażenia": "−1", "Zalety i Wady": "Rozrzucający +3, Zaraza", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **−1**; Rozrzucający +3, Zaraza.\n\nDo garłacza (śrut, śrut improwizowany albo szmelc).",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Szmelc i proch (12) 2", "to": "Ładunek zapalający 1" }
+    ],
+    "see": ["cecha-broni-rozrzucajaca", "pb-opcje-broni"]
+  },
+  {
+    "id": "amunicja-pb-ladunek-zapalajacy",
+    "title": "Ładunek zapalający",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["amunicja", "broń zasięgowa", "broń prochowa"],
+    "facts": { "Kategoria": "Amunicja – prochowa i eksperymentalna", "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "jak broń", "Obrażenia": "specjalne: cel dostaje 1+PS Stanów Podpalenie", "Zalety i Wady": "Niebezpieczny, Odłamkowy 4", "Źródło": "Pod Bronią" },
+    "summary": "Obrażenia **specjalne: cel dostaje 1+PS Stanów Podpalenie**; Niebezpieczny, Odłamkowy 4.\n\nAmunicja do moździerza ręcznego – lont jak przy bombie.",
+    "refs": [
+      { "src": "pb", "page": 102, "from": "Ładunek zapalający 1" },
+      { "src": "pb", "page": 103, "from": "Bomby i ładunki zapalające", "to": "Duże pociski i proch" }
+    ],
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-odlamkowa", "pb-opcje-broni"]
+  },
+  {
+    "id": "przedmiot-pb-teodolit",
+    "title": "Teodolit",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "nawigacja", "rzemiosło"],
+    "facts": { "Cena": "6 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Źródło": "Pod Bronią" },
+    "summary": "Instrument do pomiaru kątów (geodezja). Skutecznie używa go każdy z **Rzemiosłem (Kartograf)**. Nowoczesne tileańskie: pion i poziom, noniusz, luneta, trójnóg – rozstawienie min. **1 Runda**.",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Teodolit: Teodolit", "to": "Strusie pióro: Te" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-strusie-pioro",
+    "title": "Strusie pióro",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "ubranie", "status"],
+    "facts": { "Cena": "3 s", "Obc.": "0", "Dostępność": "Rzadka", "Źródło": "Pod Bronią" },
+    "summary": "Modne wśród dworzan i oficerów, w każdym kolorze – test odwagi (najjaśniejsze pióro – pierwszy cel). Handlarze wciskają pióra zwykłych ptaków.",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Strusie pióro: Te", "to": "Kompas: Ten" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-kompas",
+    "title": "Kompas",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "nawigacja"],
+    "facts": { "Cena": "10 s", "Obc.": "0", "Dostępność": "Ograniczona", "Źródło": "Pod Bronią" },
+    "summary": "Igła na trzpieniu – niezawodna przy nawigacji (podobno ciągnie ją esencja Chaosu albo wielki kawał spaczenia na Pustkowiach).",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Kompas: Ten", "to": "Bandolier: Jest" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-bandolier",
+    "title": "Bandolier",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "broń prochowa"],
+    "facts": { "Cena": "6 s", "Obc.": "1", "Dostępność": "Powszechna", "Źródło": "Pod Bronią" },
+    "summary": "Pas z tuzinem pojemniczków z odmierzonym prochem – ułatwia i przyspiesza przeładowanie broni palnej.",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Bandolier: Jest", "to": "Lont prochowy: To" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-lont-prochowy",
+    "title": "Lont prochowy",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "broń prochowa"],
+    "facts": { "Cena": "2 p / metr", "Obc.": "1", "Dostępność": "Powszechna", "Źródło": "Pod Bronią" },
+    "summary": "Sznurek tlący się **ok. 30 cm na godzinę** – iskra dla zamka lontowego.",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Lont prochowy: To", "to": "Lont: Jest" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-lont",
+    "title": "Lont",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "broń prochowa"],
+    "facts": { "Cena": "3 p / metr", "Obc.": "1", "Dostępność": "Ograniczona", "Źródło": "Pod Bronią" },
+    "summary": "Szybki lont do wysadzania prochu – **ok. 2,5 cm na sekundę**. Zwykły: **5%** szans zgaśnięcia na każde 10 m; kiepski – test co 5 m.",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Lont: Jest", "to": "Cięciwa: Zrobione" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-cieciwa",
+    "title": "Cięciwa",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "broń zasięgowa"],
+    "facts": { "Cena": "4 s", "Obc.": "0", "Dostępność": "Powszechna", "Źródło": "Pod Bronią" },
+    "summary": "Zapasowe cięciwy – pękają w najgorszych momentach; dobrej jakości rzadziej.",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Cięciwa: Zrobione", "to": "Osełka: Upewnianie" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-oselka",
+    "title": "Osełka",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "broń biała"],
+    "facts": { "Cena": "2 s 6 p", "Obc.": "0", "Dostępność": "Powszechna", "Źródło": "Pod Bronią" },
+    "summary": "Do ostrzenia broni (skutki zaniedbania – wg MG). Szlifierz robi to za parę pensów od ostrza.",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Osełka: Upewnianie", "to": "Focza skóra: Płaszcz" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-focza-skora",
+    "title": "Focza skóra",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "zimno", "pogoda", "ubranie"],
+    "facts": { "Cena": "30 s", "Obc.": "1", "Dostępność": "Ograniczona", "Źródło": "Pod Bronią" },
+    "summary": "Płaszcz na najgorszą pogodę (z rękawicami jednopalczastymi, które uniemożliwiają precyzyjne czynności). Dobra focza skóra daje **premię do Testów Odporności przeciw zimnu** (s. 181).",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Focza skóra: Płaszcz", "to": "Jedwabna bielizna: Niewielkie" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-jedwabna-bielizna",
+    "title": "Jedwabna bielizna",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "ubranie"],
+    "facts": { "Cena": "1 ZK", "Obc.": "0", "Dostępność": "Ograniczona", "Źródło": "Pod Bronią" },
+    "summary": "Luksus z Kataju – na paradę i kampanię; chroni przed odparzeniami.",
+    "refs": [
+      { "src": "pb", "page": 88, "from": "Jedwabna bielizna: Niewielkie", "to": "WYPOSAŻENIE Przedmiot" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-wielofunkcyjny-piecyk-kapitana-brauna",
+    "title": "Wielofunkcyjny piecyk kapitana Brauna",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "obóz", "prowiant"],
+    "facts": { "Cena": "10 s", "Obc.": "3", "Dostępność": "Ograniczona", "Źródło": "Pod Bronią" },
+    "summary": "Żelazne pudło z kilkoma komorami do gotowania (z kuźni Nuln). Mniej paliwa niż ognisko, dłużej trzyma ciepło, **słabo widać ogień**; można gotować w drodze.",
+    "refs": [
+      { "src": "pb", "page": 89, "from": "Wielofunkcyjny piecyk kapitana Brauna: Wydaje", "to": "Natychmiastowy podgrzewacz kapitana Brauna: Natychmiastowy" }
+    ]
+  },
+  {
+    "id": "przedmiot-pb-natychmiastowy-podgrzewacz-kapitana-brauna",
+    "title": "Natychmiastowy podgrzewacz kapitana Brauna",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "wojsko", "obóz", "prowiant"],
+    "facts": { "Cena": "6 s", "Obc.": "2", "Dostępność": "Ograniczona", "Źródło": "Pod Bronią" },
+    "summary": "Garnek z kopulastą pokrywą i paleniskiem – gulasz szybciej i w niższej temperaturze; mniej paliwa, trudniej go wypatrzyć niż ognisko.",
+    "refs": [
+      { "src": "pb", "page": 89, "from": "Natychmiastowy podgrzewacz kapitana Brauna: Natychmiastowy", "to": "OPCJE BRONI" }
+    ]
+  }
+]

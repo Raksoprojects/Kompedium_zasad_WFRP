@@ -1,0 +1,43 @@
+[
+  {
+    "id": "pb-opcje-broni",
+    "title": "Opcje broni Pod Bronią – Zalety do wyboru i nowe tabele",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["walka", "broń biała", "broń zasięgowa", "wyposażenie"],
+    "summary": "Opcjonalne tabele broni Pod Bronią poszerzają zbrojownię podstawki (dla grup, które chcą więcej szczegółów). Bronie, które w PB mają takie same statystyki jak w podstawce, nie mają tu osobnych wpisów; zmienione (np. Halabarda, Broń Improwizowana, Wielki topór, Śrut i proch) są wariantami w zakładce **Warianty zasad**.\n\n**Zalety do wyboru:** zapis „Niewyważony, Ogłuszający **albo** Przekłuwający” – najpierw Zalety stałe, potem opcjonalne (np. obuch albo szpic młota). Wybierasz **przed rzutem** na trafienie; bez wyboru działa **pierwsza** opcja.\n\n**Nowe Zalety i Wady:** Niewyważona, Przewracająca, Rozrzucająca, Sieczna; poprawiona **Tarcza**.\n\n**Tarcze** nadal używa się z Umiejętnością Broń Biała (Podstawowa).\n\n**Amunicja:** strzały ząbkowane (rany sieczne) i przebijające (pancerz); improwizowane strzały i kamyki „mijają się z celem”.",
+    "refs": [
+      { "src": "pb", "page": 89, "from": "OPCJE BRONI", "to": "NOWE ZALETY I WADY" },
+      { "src": "pb", "page": 92, "from": "TARCZE Chociaż", "to": "Pawęż: Pawęż" },
+      { "src": "pb", "page": 98, "from": "AMUNICJA Amunicja", "to": "Broń Cena Obc." }
+    ],
+    "see": ["cecha-broni-niewywazona", "cecha-broni-przewracajaca", "cecha-broni-rozrzucajaca", "cecha-broni-sieczna", "cecha-broni-tarcza-pb", "bron-zasady"]
+  },
+  {
+    "id": "pb-bron-prochowa",
+    "title": "Broń prochowa – historia, konstrukcje, ładowanie",
+    "category": "wyposazenie",
+    "kind": "lore",
+    "tags": ["broń prochowa", "inżynieria", "historia"],
+    "groups": ["krasnoludy"],
+    "summary": "Czarny proch wymyśliły **krasnoludy** (górnictwo); pierwsze działa w bitwie o Czarną Wodę **−370 KI**. Do ludzi technologia przechodziła powoli; od ok. **2000 KI** rozeszła się po świecie. Krasnoludzki proch wciąż najlepszy. Łowcy czarownic twierdzący, że proch zastąpi magów, bywają wyzywani na pojedynki – Kolegium Niebios zawsze wybiera termin z „przydatną” burzą.\n\n**Konstrukcje:** **arkebuz** (bez spustu, lont przykładany ręcznie) → zamki **lontowe** (pierwsze spusty, wrażliwe na pogodę, masowo produkowane w Imperium) → **skałkowe i kołowe** (iskra, pewniejsze). Inżynierowie łączą broń palną z białą, budują samopowtarzalną (zawodna), ukrytą (laski, protezy – idealna dla skrytobójców) i moździerze ręczne (groźne dla strzelca).\n\n**Proch i kule:** proch w sakiewkach lub rogach, miarka na strzał; ołowiane kule w naoliwionych woreczkach. Muszkiety mają wąskie lufy (celność), wojskowa broń – szersze (szybsze ładowanie). Kolegia eksperymentują z magicznym prochem; plotki o spaczonym prochu spod Gór Środkowych.\n\n**Ładowanie przez lufę:** proch → kula i przybitka → ubicie **stemplem** → proch zapalający na panewkę → zapłon (zapałka, krzesiwo, mechanizm).",
+    "refs": [
+      { "src": "pb", "page": 99 },
+      { "src": "pb", "page": 100, "from": "w nadziei na uzyskanie", "to": "uszą się wy" }
+    ],
+    "see": ["pb-opcje-broni", "cecha-broni-prochowa", "bron-pb-arkebuz"]
+  },
+  {
+    "id": "pb-brzemie-zolnierza",
+    "title": "Brzemię żołnierza – wyposażenie z kramu kwatermistrza",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["wyposażenie", "wojsko", "obóz"],
+    "summary": "Weterani noszą więcej niż broń i pancerz – drobiazgi, które ułatwiają marsze i noce na warcie. Na wojskowych szlakach handluje nimi np. niziołek **Aldy Summerfield** ze swoim wozem.\n\n| Przedmiot | Cena | Obc. | Dostępność |\n|---|---|---|---|\n| Bandolier | 6 s | 1 | Powszechna |\n| Cięciwa | 4 s | 0 | Powszechna |\n| Focza skóra | 30 s | 1 | Ograniczona |\n| Jedwabna bielizna | 1 ZK | 0 | Ograniczona |\n| Kompas | 10 s | 0 | Ograniczona |\n| Lont | 3 p / metr | 1 | Ograniczona |\n| Lont prochowy | 2 p / metr | 1 | Powszechna |\n| Natychmiastowy podgrzewacz kapitana Brauna | 6 s | 2 | Ograniczona |\n| Osełka | 2 s 6 p | 0 | Powszechna |\n| Strusie pióro | 3 s | 0 | Rzadka |\n| Teodolit | 6 ZK | 3 | Egzotyczna |\n| Wielofunkcyjny piecyk kapitana Brauna | 10 s | 3 | Ograniczona |",
+    "refs": [
+      { "src": "pb", "page": 87 },
+      { "src": "pb", "page": 88, "from": "WYPOSAŻENIE Przedmiot" }
+    ],
+    "see": ["przedmiot-pb-teodolit", "przedmiot-pb-focza-skora", "przedmiot-pb-lont"]
+  }
+]

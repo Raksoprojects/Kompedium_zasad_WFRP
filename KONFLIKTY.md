@@ -8,6 +8,91 @@ _Brak._
 
 ## Tematy z kilkoma wariantami
 
+### rany-krytyczne
+
+- [Modyfikacje podstawki] **Rany Krytyczne – podejście alternatywne (Pod Bronią)** – Pod Bronią, s. 80 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 81 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Rany Krytyczne i Tabela Ran Krytycznych** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 172–173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 174–178 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### smierc
+
+- [Modyfikacje podstawki] **Śmierć – podejście alternatywne (Pod Bronią)** – Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Śmierć** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### nagla-smierc
+
+- [Modyfikacje podstawki] **Nagła śmierć (Pod Bronią, opcja)** – Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Nagła śmierć (opcjonalne)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### stan-krwawienie
+
+- [Modyfikacje podstawki] **Krwawienie – aktualizacja (Pod Bronią)** – Pod Bronią, s. 80 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Krwawienie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 167–168 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### cecha-broni-tarcza
+
+- [Modyfikacje podstawki] **Tarcza (Pod Bronią)** – Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Tarcza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 298 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-bron-improwizowana
+
+- [Modyfikacje podstawki] **Broń Improwizowana** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Broń Improwizowana** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-sztylet
+
+- [Modyfikacje podstawki] **Sztylet** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Sztylet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-mlot-kawaleryjski
+
+- [Modyfikacje podstawki] **Młot kawaleryjski** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Młot kawaleryjski** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-kastet
+
+- [Modyfikacje podstawki] **Kastet** – Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Kastet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-lewak
+
+- [Modyfikacje podstawki] **Lewak** – Pod Bronią, s. 95 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 95 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Lewak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-halabarda
+
+- [Modyfikacje podstawki] **Halabarda** – Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Halabarda** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-kostur
+
+- [Modyfikacje podstawki] **Kostur** – Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Kostur** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-poltorak
+
+- [Modyfikacje podstawki] **Półtorak** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 97 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Półtorak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-wielki-topor
+
+- [Modyfikacje podstawki] **Wielki topór** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 97 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Wielki topór** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-garlacz
+
+- [Modyfikacje podstawki] **Garłacz** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Garłacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-muszkiet-hochlandzki
+
+- [Modyfikacje podstawki] **Muszkiet hochlandzki** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Muszkiet hochlandzki** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### amunicja-srut-i-proch
+
+- [Modyfikacje podstawki] **Śrut i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Śrut i proch (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
 ### poscig
 
 - [Modyfikacje podstawki] **Skomplikowane pościgi (Pod Bronią)** – Pod Bronią, s. 128–130 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
