@@ -1,0 +1,139 @@
+[
+  {
+    "id": "cdnn-kampania",
+    "title": "Ciężkie Dnie i Niespokojne Noce – kampania i prowadzenie",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["kampania", "porady-mg", "szlachta", "ambosstein", "dammenblatz"],
+    "places": ["reikland", "nuln", "kemperbad"],
+    "groups": ["dworzanie"],
+    "summary": "Zbiór pięciu przygód połączonych konfliktem dwóch rodów szlacheckich: **Ambossteinów** (von Liebwitz) i **Dammenblatzów**. Miejsca: nadrzeczna gospoda, sąd, opera, zamek, pałacyk. Dobrze rozegrana kampania daje drużynie potężnego patrona i dostęp do wyższych sfer.\n\n**Sposoby użycia:** (1) kampania w kolejności; (2) wplecenie w Wewnętrznego Wroga – po zdobyciu barki w Śmierci na rzece Reik zacznij od Gospody „Pod Trzema Piórami” albo od Ślubu Nastassi w drodze z Altdorfu do Bögenhafen; (3) pięć samodzielnych przygód (wystarczy zmienić imiona); (4) wielokrotne użycie miejsc i pojedynczych wątków; (5) plany budynków i BN-ów jako materiał do własnych scenariuszy.\n\n**Prowadzenie:** w każdej przygodzie wiele wątków toczy się równocześnie i zderza ze sobą; sekcja „Wydarzenia” pokazuje bieg rzeczy bez ingerencji – po zakłóceniach decyduje MG.\n\n**Współczynniki BN-ów:** pierwszoplanowi – pełne profile (mogą wracać); drugoplanowi – uproszczone (mają wszystkie Umiejętności zawodu – testuj samą Cechą). Talenty i Cechy zmieniające atrybuty są już wliczone (kursywa).\n\n**Pieniądze BN-ów:** gdy nie podano – rzut na Zarabianie wg ich Statusu; gdy podano – mają dokładnie tyle.\n\nPrzygody: Ciężka noc w gospodzie „Pod Trzema Piórami”, Dzień ciężkiego wymiaru sprawiedliwości, Niespokojna noc w operze, Ślub Nastassi, Władca Ubersreiku.",
+    "refs": [
+      { "src": "cdnn", "page": 5 },
+      { "src": "cdnn", "page": 6 }
+    ],
+    "see": ["cdnn-pod-trzema-piorami", "status-zarabianie"]
+  },
+  {
+    "id": "cdnn-gospoda-pod-trzema-piorami",
+    "title": "Gospoda „Pod Trzema Piórami”",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["gospody", "rzeki", "zaczepki-przygod", "ceny"],
+    "places": ["rzeka-reik", "grissenwald", "reikland"],
+    "groups": [],
+    "summary": "Typowy średni zajazd nad wodą (takie stoją co dzień drogi). W kampanii – ok. 30 km na północ od Grissenwaldu nad Reikiem; pół dnia konno do najbliższej wioski. Trzymetrowy kamienny mur od budynku do nabrzeża, za nim las i dróżka do traktu.\n- **Budynek główny:** piętrowy, cegła i bale, bielone ściany prawie metrowej grubości. Parter: izba karczemna, wspólna sala sypialna, kuchnia, pokoje obsługi, spiżarnia z piwnicą. Piętro: 20 pokoi (1–10 dwuosobowe, 11–20 jedynki), wąskie schody, szafa na pościel.\n- **Ceny noclegu (ze śniadaniem i obiadem):** jedynka **10 s**, dwójka **15 s**, sala wspólna **10 p**; dodatkowa osoba na podłodze – połowa ceny.\n- **Stajnie i kuźnia:** 4 boksy, wozownia na 1 dyliżans, spichlerz; murowana kuźnia do podkuwania, napraw metalu i barek (Stara Bess).\n- **Wygódka:** 8 miejsc, tabliczka „PUKAJ WPIERW – ścianek nima”.\n- **Przystań:** 2 małe barki burtą albo 4 większe dziobem; bez kotwicy lub palika prąd porywa łodzie.\n- Gospodarz **Hans Orf** (Srebro 2).\n\n**Kłopoty w gospodzie (zaczepki):** zajazd pełen łowców nagród polujących na złodzieja Kurtisa Krammonda (nagroda 250 koron), który w przebraniu napuszcza ich na siebie; myśliwi świętują zdobycie gryfiego jaja – nocą wykluwa się pisklę, a matka idzie jego tropem; wszyscy w gospodzie martwi z wyrazem przerażenia, o północy wstaną duchy.",
+    "refs": [
+      { "src": "cdnn", "page": 7, "from": "GOSPODA" },
+      { "src": "cdnn", "page": 8, "to": "PRZYGODA" },
+      { "src": "cdnn", "page": 22, "from": "KŁOPOTY W GOSPODZIE" }
+    ],
+    "see": ["cdnn-pod-trzema-piorami"]
+  },
+  {
+    "id": "cdnn-pod-trzema-piorami",
+    "title": "Ciężka noc w gospodzie „Pod Trzema Piórami” (przygoda)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "gospody", "intryga", "kryminał", "ambosstein", "dammenblatz"],
+    "places": ["rzeka-reik", "grissenwald", "kemperbad", "nuln"],
+    "groups": ["dworzanie", "kultysci-chaosu", "slaanesh", "gnomy"],
+    "summary": "Klasyk Graeme’a Davisa (White Dwarf 94, 1987) – farsa z wieloma wątkami w zamkniętej na noc gospodzie. Początek kampanii.\n\n**Wątki:**\n1. **Doniosła sprawa** – grafini **Maria Ulryka von Liebwitz-Ambosstein** (krewna hrabiny Emmanuelle z Nuln) jedzie do Kemperbadu na proces: baron **Eberhardt von Dammenblatz** z Wissenbergu oskarża ją o śmierć ojca, starego barona Ottona (znaleziony z twarzą w misie ponczu na balu u Emmanuelle w Tygodniu Czarnego Prochu – trucizna i gusła?). Grafini chce sądu bożego; agenci Dammenblatza mają zabić jej szampierza **Brunona Franke**.\n2. **Kompromitująca sytuacja** – baron **Friedrich von Pfeifraucher** (dziedzic hrabiego Brunona z Grissenwaldu) i mieszczka **Hanna Lastkahn** jako „państwo Schmidt”; sługa grafini **Hans Erpresser** go szantażuje.\n3. **Cień z przeszłości** – prawnik grafini **Gustaf Rechtshandler** należał na studiach do **Ordo Ultima** (przykrywka kultu Slaanesha); trzech kultystów-„uczonych” chce go szantażować.\n4. **Awantura** – narzeczony Hanny, kupiec **Thomas Prahmhandler**, przyjeżdża pijany z trzema zbirami zlać barona batem.\n5. **Z prochu powstałeś** – przemytnicy przebrani za kapłana i akolitów Morra wiozą w trumnie uśpionego podżegacza z Nuln **Josefa Aufwieglera**; łódź się spóźnia, Josef budzi się o północy.\n6. **O garść złotych koron** – łowczyni nagród **Ursula Kopfgeld** śledzi fałszywych morrytów.\n7. **Kieszonkowiec** – gnom **Glimbrin Dziwnostopek** okrada gości (postać powracająca).\n\n**Przebieg (skrót):** 21:00–22:10 – przyjazdy, siłowanie na rękę Brunona (z Ursulą), karty z niziołką **Ziarenkiem**; do piwa Brunona trafia **sercobój**, ale wypija je ktoś inny. 22:45 – Rechtshandler zabija kultystę-szantażystę i podrzuca ciało (np. do pokoju BG). 23:05 – „Schmidt” zabija Erpressera. 23:15 – prawnik zleca BG pozbycie się kultystów (20 ZK). 23:30 – bójka z Prahmhandlerem: **BG gubi sztylet**. Północ – hałasy u „morrytów”, w pokoju widać czterech zamiast trzech. **00:20 – Bruno zabity sztyletem BG**; grafini zamyka drużynę i mianuje jednego BG nowym szampierzem. 01:20 – potajemnie zastawia z BG pułapkę w pokoju Brunona. **02:00 – przez komin wchodzi służka „Eliza”** (bretońska skrytobójczyni Dominique Herveaux od Dammenblatza). 04:30 – przemytnicy martwi, w trumnie bezgłowy trup z pamfletem przeciw księżnej Nuln; Ursula zniknęła.\n\n**Nagrody PD:** 30 – schwytanie morderczyni; 10 – unieszkodliwienie kultystów; 5 – pokonanie Brunona na rękę; 5 – wygrana w karty z Ziarenkiem; 10 – przyłapanie kogoś na ukrywaniu zwłok; 10 – powstrzymanie Prahmhandlera.\n\n**Co dalej (kampania):** jednorazowo, za **0 PD**: szampierz może przejść na **Szampierza Sądowego (Zwadźca, poziom 4)**, reszta drużyny na **Ochroniarza (poziom 2)** w gwardii grafini (albo inne zajęcie w świcie). Szampierzowi obiecano **40 ZK** premii za wygrany proces; drużyna płynie z grafinią do Kemperbadu. **Samodzielnie:** mianowanie było przynętą; każdy BG dostaje **3 ZK** i kontakt.",
+    "refs": [
+      { "src": "cdnn", "page": 7, "to": "GOSPODA" },
+      { "src": "cdnn", "page": 8, "from": "PRZYGODA" },
+      { "src": "cdnn", "page": 9 },
+      { "src": "cdnn", "page": 10 },
+      { "src": "cdnn", "page": 12 },
+      { "src": "cdnn", "page": 13 },
+      { "src": "cdnn", "page": 14 },
+      { "src": "cdnn", "page": 15 },
+      { "src": "cdnn", "page": 16, "to": "BOHATEROWIE" }
+    ],
+    "see": ["cdnn-kampania", "cdnn-gospoda-pod-trzema-piorami", "cdnn-bn-maria-ulryka", "cdnn-bn-bruno-franke", "cdnn-bn-dominique-herveaux", "cdnn-bn-glimbrin", "cdnn-1-bn-drugoplanowi", "profesja-zwadzca", "profesja-ochroniarz"]
+  },
+  {
+    "id": "cdnn-bn-maria-ulryka",
+    "title": "Grafini Maria Ulryka von Liebwitz z linii Ambosstein",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szlachta", "ambosstein"],
+    "places": ["nuln"],
+    "groups": ["dworzanie"],
+    "summary": "Nieco ponad 30 lat; opanowana, pewna siebie, urodzona do władania. Wysoka blondynka z krótkimi włosami, ubiera się wg najnowszej mody reiklandzkiej albo lokalnego obyczaju; staranny reikspiel z nutą nulneńskiego akcentu. Główna patronka kampanii.\n\n**Szlachetna Lady (Złoto 7)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 43 | 31 | 28 | 28 | 47 | 34 | 47 | 54 | 50 | 66 | 11 |\n\n**Umiejętności:** Broń Biała (Parująca) 54, Broń Biała (Szermiercza) 53, Charyzma 72, Dowodzenie 88, Hazard 64, Intuicja 54, Jeździectwo (Konie) 47, Język (Bretoński) 59, Język (Klasyczny) 65, Mocna Głowa 39, Muzyka (Klawesyn) 58, Percepcja 52, Przekupstwo 76, Wiedza (Ambosstein) 75, Wiedza (Heraldyka) 66, Wiedza (Nuln) 64, Wiedza (Polityka) 69, Wiedza (Teologia) 64, Zastraszanie 39.\n**Cechy:** Broń (pięść) +4, Uprzedzenie (kłamcy).\n**Talenty:** Atrakcyjna 3, Błękitna Krew, Błyskotliwość, Charyzmatyczna, Czytanie/Pisanie, Etykieta (Szlachta) 4, Hulaka, Majętna 5, Mówca 5, Szczęście 3, Władcza Postura 2, Wróżba Losu („krew i zdrada twoim upadkiem”), Żelazna Wola.\n**Wyposażenie:** strój dworski najwyższej jakości, min. 4 ochroniarzy zawsze przy niej, księstwo Ambosstein, biżuteria za 750 ZK, słudzy.",
+    "refs": [
+      { "src": "cdnn", "page": 16, "from": "Grafini Maria Ulryka" },
+      { "src": "cdnn", "page": 17, "to": "wrodzone opanowanie" }
+    ],
+    "see": ["cdnn-pod-trzema-piorami", "cdnn-kampania"]
+  },
+  {
+    "id": "cdnn-bn-bruno-franke",
+    "title": "Bruno Franke – szampierz sądowy",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szermierze", "pojedynki", "ambosstein"],
+    "places": ["altdorf"],
+    "groups": ["wojownicy"],
+    "summary": "Szermierz i obrońca grafini w pojedynkach sądowych; góra mięśni z szelmowskim uśmiechem, głęboki głos, silny altdorfski akcent (z dzielnicy południowców), blisko 40 lat, zaraźliwy śmiech, kocha wyzwania.\n\n**Szampierz Sądowy (Złoto 3)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 68 | 47 | 69 | 42 | 53 | 63 | 31 | 25 | 50 | 29 | 19 |\n\n**Umiejętności:** Broń Biała (Dwuręczna) 91, Broń Biała (Podstawowa) 73, Broń Biała (Szermiercza) 83, Unik 83.\n**Cechy:** Broń (miecz) +10, Broń (rapier) +10, Broń (zweihander) +11, Pancerz (5, zbroja płytowa).\n**Wyposażenie:** imponujące bicepsy; broń i pancerz należą do grafini (w jego pokoju).",
+    "refs": [
+      { "src": "cdnn", "page": 17, "from": "Bruno Franke", "to": "w jego pokoju" }
+    ],
+    "see": ["cdnn-pod-trzema-piorami"]
+  },
+  {
+    "id": "cdnn-bn-dominique-herveaux",
+    "title": "Dominique Herveaux („służka Eliza”) – skrytobójczyni",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "skrytobójcy", "trucizny", "dammenblatz"],
+    "places": ["bretonnia"],
+    "groups": ["lotry"],
+    "summary": "Bretońska zabójczyni wynajęta przez barona von Dammenblatza, by zabić szampierza grafini; w świcie udaje kokieteryjną, biuściastą służkę Elizę. Zdemaskowana klnie po bretońsku (normalnie mówi doskonałym reikspielem) i ucieka.\n\n**Skrytobójczyni (Złoto 1)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 60 | 56 | 38 | 55 | 60 | 55 | 34 | 37 | 34 | 58 | 16 |\n\n**Umiejętności:** Atletyka 75, Broń Biała (Bijatyka) 70, Broń Biała (Podstawowa) 75, Charyzma 81, Intuicja 70, Odporność 70, Opanowanie 46, Opieka nad Zwierzętami 47, Oswajanie 44, Percepcja 80, Plotkowanie 74, Przekupstwo 68, Skradanie (Miasto) 65, Targowanie 78, Tresura (Węże) 52, Unik 76, Wspinaczka 48, Występy (Aktorstwo) 69, Występy (Prowokacja) 63, Zastraszanie 47, Zwinne Palce 75.\n**Cechy:** Broń (sztylet) +5.\n**Talenty:** Bitewny Refleks 2, Czytanie/Pisanie, Czytanie z Ruchu Warg, Etykieta (Służba), Nieustępliwa 3, Odwrócenie Szans 2, Strzelec Wyborowy, Szczęście, Szósty Zmysł, Urodzony Wojownik.\n**Wyposażenie:** zatruty sztylet (gdy pierwszy raz obniży Żyw – działa **sercobój**; trucizny na 3 razy), ubranie służki.",
+    "refs": [
+      { "src": "cdnn", "page": 18, "from": "DOMINIQUE HERVEAUX", "to": "ubranie służki" },
+      { "src": "cdnn", "page": 18, "from": "Służka Eliza" }
+    ],
+    "see": ["cdnn-pod-trzema-piorami"]
+  },
+  {
+    "id": "cdnn-bn-glimbrin",
+    "title": "Glimbrin Dziwnostopek – gnomi mistrz złodziejski",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "gnomy", "złodzieje", "postać powracająca"],
+    "places": ["glimdwarrow"],
+    "groups": ["gnomy", "lotry"],
+    "summary": "Gnom z klanu Trethewey; wędruje po Imperium, szukając przydatnych rzeczy do zwinięcia dla Glimdwarrow, a dla zabawy kradnie wszystko, czego nie przybito do ziemi. Występuje w czterech przygodach kampanii – warto, by BG poznali go w „Pod Trzema Piórami”. Ludzie biorą go za niziołka (niziołki nigdy).\n\n**Mistrz złodziejski (Brąz 5)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 33 | 23 | 35 | 24 | 60 | 61 | 69 | 40 | 65 | 27 | 10 |\n\n**Umiejętności:** Atletyka 76, Hazard 50, Intuicja 75, Język (Ghassally) 45, Język (Magiczny) 45, Odporność 39, Opanowanie 80, Otwieranie Zamków 84, Percepcja 75, Plotkowanie 40, Skradanie (Miasto) 74, Skradanie (Wieś) 64, Splatanie Magii (Ulgu) 70, Targowanie 30, Unik 71, Wiedza (Reikland) 50, Wspinaczka 50, Wycena 53, Zwinne Palce 86.\n**Cechy:** Broń (sztylet) +5, Nienawiść (zielonoskórzy), Uprzedzenie (łowcy czarownic).\n**Talenty:** Chodu! 4, Czytanie/Pisanie, Dostrojony do Ulgu, Mały, Naśladowca, Ruchliwe Dłonie 3, Szósty Zmysł, Widzenie w Ciemności 2, Zejście z Linii 2, Zręczny.\n**Wyposażenie:** 2 ZK 17 s 45 p, wytrychy, worek, szeroki uśmiech, skradzione dobra ukryte w kwaterze.\n\n(W tekście raz „Glimbrin”, raz „Glimdrin”.)",
+    "refs": [
+      { "src": "cdnn", "page": 21, "from": "Glimbrin i Ziarenko", "to": "ukryte w jego kwaterze" }
+    ],
+    "see": ["cdnn-pod-trzema-piorami", "cdnn-gnom-rasa", "talent-dostrojony-do-ulgu"]
+  },
+  {
+    "id": "cdnn-1-bn-drugoplanowi",
+    "title": "BN-i z „Pod Trzema Piórami” – postacie drugoplanowe",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "gospody", "przemytnicy", "kultyści"],
+    "places": ["nuln", "grissenwald"],
+    "groups": ["kultysci-chaosu", "slaanesh", "lotry", "niziolki"],
+    "summary": "Profile uproszczone (Sz 4).\n\n| BN (Status) | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Gustaf Rechtshandler, obrońca (Złoto 1) | 26 | 26 | 28 | 29 | 64 | 31 | 48 | 62 | 51 | 42 | 11 |\n| Ursula Kopfgeld, doświadczona łowczyni nagród (Srebro 5) | 47 | 48 | 59 | 50 | 36 | 46 | 31 | 32 | 46 | 27 | 19 |\n| Mercinellina „Ziarenko” Thorncobble XIII, naganiaczka (Brąz 1) | 25 | 37 | 14 | 34 | 37 | 28 | 45 | 35 | 39 | 46 | 9 |\n| Gunni, Bart, Hans-Fryderyk – przemytnicy (Brąz 3) | 34 | 31 | 43 | 45 | 44 | 38 | 36 | 28 | 45 | 28 | 16 |\n| Ochroniarze i zbrojni grafini (Srebro 3) | 51 | 35 | 43 | 62 | 44 | 46 | 28 | 26 | 44 | 28 | 20 |\n| Pokojówki i służący (Srebro 3) | 28 | 32 | 40 | 39 | 37 | 40 | 31 | 28 | 25 | 43 | 12 |\n| Josef Aufwiegler, podżegacz (Brąz 3) | 45 | 40 | 31 | 28 | 38 | 37 | 25 | 46 | 33 | 73 | 10 |\n| Friedrich von Pfeifraucher, magnat (Złoto 5) | 46 | 38 | 27 | 25 | 43 | 27 | 38 | 46 | 33 | 52 | 9 |\n| Hanna Lastkahn, mieszczka (Srebro 2) | 31 | 33 | 31 | 31 | 41 | 36 | 32 | 46 | 36 | 40 | 12 |\n| Thomas Prahmhandler, mistrz kupiectwa (Złoto 1) | 37 | 38 | 39 | 42 | 42 | 46 | 35 | 50 | 44 | 50 | 15 |\n| Mho, Larz, Kudłacz – zakapiory (Brąz 3) | 50 | 33 | 53 | 43 | 42 | 41 | 29 | 27 | 43 | 28 | 17 |\n| Allrella, Elfoizy, Helga – kultyści Slaanesha (Srebro 1) | 34 | 31 | 39 | 51 | 25 | 32 | 43 | 45 | 41 | 43 | 17 |\n| Woźnica (Srebro 2) | 33 | 54 | 31 | 45 | 36 | 50 | 38 | 29 | 55 | 29 | 16 |\n| Przewoźnik (Srebro 2) | 32 | 37 | 52 | 54 | 51 | 47 | 32 | 33 | 28 | 35 | 17 |\n| Hans Orf, mieszczanin – karczmarz (Srebro 2) | 34 | 35 | 36 | 38 | 52 | 43 | 37 | 42 | 54 | 52 | 14 |\n| Posługacze (Brąz 3) | 31 | 32 | 32 | 39 | 32 | 43 | 31 | 34 | 37 | 34 | 12 |\n| Stara Bess, rzemieślniczka – kowalka (Srebro 1) | 35 | 35 | 53 | 45 | 31 | 32 | 48 | 28 | 39 | 28 | 16 |\n\n- **Rechtshandler** – opryskliwy pedant po pięćdziesiątce, wtrąca się z cudzymi pomysłami; zdenerwowany mówi gwarą z ulic Nuln. Badania Naukowe 78, Język (Gildii) 73, Język (Klasyczny) 79, Percepcja 69, Przekupstwo 61, Sekretne Znaki (Gildii) 73, Targowanie 61, Wiedza (Nuln) 72, Wiedza (Prawo) 87, Wiedza (Teologia) 67, Występy (Przemowy) 62; Uprzedzenie (każdy, kto się z nim nie zgadza); Błyskotliwość, Charyzmatyczny, Gadanina, Mól Książkowy, Przekonujący 2, Szybkie Czytanie 2, Wróżba Losu („ubodzie cię twój koniec”).\n- **Ursula Kopfgeld** – z pogranicza z Kislevem, ostlandzki akcent; od dekady łowczyni nagród. Atletyka 61, Broń Biała (Podstawowa) 63, Odporność 65, Wspinaczka 64, Zastraszanie 69, Tropienie 46, Język (Hospodarnyj) 37; Broń (miecz) +9, Pancerz (2), Strzelanie (kusza) +9, Uprzedzenie (prostacy); Bardzo Silna, Celny Strzał 4, Cień, Nieustępliwa, Niezwykle Odporna, Szybkobiegacz 2; kusza z 10 bełtami, kajdany, 10 m liny.\n- **Ziarenko** – z altdorfskiego klanu Thorncobble, ucieka przed odpowiedzialnością, żyje z hazardu i plotek; wymowa klas wyższych. Charyzma 58, Hazard 55, Występy (Śpiew) 75, Przekupstwo 56; Atrakcyjna, Gadanina, Mała, Słuch Absolutny, Szczęście 2; lira, talia kart, 12 s 32 p.\n- **„Morryci”** – mówią teatralnie, normalnie wysokimi głosami z nulneńskim akcentem; Broń (kościana maczuga) +8.\n- **Zbrojni grafini** – liberia żółta i magenta; Broń (miecz) +8, Pancerz (3), Twardy, Ogłuszenie, Uprzedzenie (wrogowie Ambossteinów). **Hans Erpresser** – sługa-szantażysta.\n- **Thomas Prahmhandler** – handel łodziami i przemyt; Broń (sztylet) +5, Strzelanie (bicz) +5 (6), Uprzedzenie (cudzołożnicy); 27 s 17 p. Zakapiory: Broń (kastety/pałka) +9, Uprzedzenie (szlachta).\n- **Kultyści Ordo Ultima** – udają wędrownych uczonych modlących się do Vereny; tatuaż na lewej piersi: litera O opisana literą U.\n- Woźnice i przewoźnicy darzą się nawzajem Uprzedzeniem; Hans Orf – Uprzedzenie (złodzieje); Stara Bess – Broń (młot) +9, Uprzedzenie (krasnoludy).",
+    "refs": [
+      { "src": "cdnn", "page": 17, "from": "Gustaf Rechtshandler" },
+      { "src": "cdnn", "page": 18 },
+      { "src": "cdnn", "page": 19 },
+      { "src": "cdnn", "page": 20 },
+      { "src": "cdnn", "page": 21, "from": "ALLRELLA" },
+      { "src": "cdnn", "page": 22, "to": "Uprzedzenie (krasnoludy)" }
+    ],
+    "see": ["cdnn-pod-trzema-piorami"]
+  }
+]

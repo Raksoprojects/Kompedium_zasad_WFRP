@@ -1,0 +1,120 @@
+[
+  {
+    "id": "cdnn-pojedynek-sadowy",
+    "title": "Pojedynek sądowy (sąd boży)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["pojedynki", "prawo", "szlachta", "kult vereny"],
+    "places": ["imperium"],
+    "groups": ["dworzanie", "kult-vereny"],
+    "summary": "Wg prawa Imperium szlachta (rzadziej inni) może zażądać próby walki – zamiast sądu ludzi poddaje się osądowi bogów. Wielu arystokratów, wysoko postawionych kapłanów i kupców utrzymuje zawodowych **szampierzy**. Prawa są stare (część od plemion-założycieli) i mają lokalne odmiany o poważnych skutkach – warto mieć dobrego prawnika.\n- **Do pierwszej krwi** albo **do niezdolności do walki** – zależnie od wagi zarzutu. W mechanice: **pierwsza krew = Obrażenia odbierające co najmniej 3 Żyw** (mniejsze to siniaki i otarcia); **niezdolny do walki = 0 Żyw**.\n- Przed walką strony przysięgają przed Vereną, że ich sprawa jest słuszna i przyjmą wyrok bez odwołania. Szermierzy i broń sprawdza się na truciznę, czary i sztuczki; kapłanka Vereny obchodzi pole, modląc się o patronat.\n- Broń zwykle dowolna, ale tradycja wyklucza zasięgową; niektóre lokalne prawa narzucają oręż (w Wendorf w Ostlandzie spory rodzinne: pokrywka od garnka i rzepa przeciw kamieniowi w skarpecie).\n- Tekst przysięgi: „Przysięgam przed wszystkimi zebranymi i w obliczu Vereny, że moja sprawa jest słuszna i stoi za nią prawda… Niech zatryumfuje sprawiedliwość. Tak przysięgam!”\n- Przy zarzucie „trucizną **lub** czarownictwem” wygrana nie rozstrzyga kwalifikacji czynu: czarownictwo – stos, otrucie przez szlachcica – zwykle grzywna.",
+    "refs": [
+      { "src": "cdnn", "page": 29, "from": "POJEDYNEK SĄDOWY", "to": "schowany w skarpecie" },
+      { "src": "cdnn", "page": 29, "from": "Przysięgam przed wszystkimi", "to": "Tak przysięgam!" },
+      { "src": "cdnn", "page": 32, "from": "Czarownice karze się", "to": "opłacenia grzywny" }
+    ],
+    "see": ["cdnn-dzien-wymiaru-sprawiedliwosci", "kult-vereny-opis", "profesja-zwadzca"]
+  },
+  {
+    "id": "cdnn-kemperbad-sad",
+    "title": "Kemperbad i gmach sądu",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miasta", "sądy", "prawo"],
+    "places": ["kemperbad", "reikland"],
+    "groups": ["kult-vereny"],
+    "summary": "**Kemperbad** – wolne miasto u ujścia Stiru do Reiku, na wysokim klifie; ludzi i towary z przystani wciągają drewniane **windy** na linach i bloczkach. Rajcy odpowiadają bezpośrednio przed Imperatorem i władają okolicznymi miejscowościami (m.in. Brandenburgiem, skąd „Echte Brandenburger” – brandy, ponoć ulubiony trunek Imperatora). Szlaki: zaniedbany Trakt Nulneński na południe wzdłuż Reiku; główny trakt przez Reikwald do Auerswaldu i Vorberglandu (dużo myta); mniejszy na północ ku Grunbergowi i Altdorfowi.\n\n**Gmach sądu** (naprzeciw ratusza): piętrowy, z kolumnadą. Boczny przejazd z dwiema dębowo-żelaznymi furtami (nigdy oba otwarte naraz) prowadzi na plac z dwiema szubienicami za 6-metrowym murem z kolcami; małe drzwi wiodą do cel. Parter: hol z marmurem, woźny, trzech pisarzy, oddział żołnierzy, dwie sale rozpraw z przejściami do cel. Piętro: galeria, okna na plac egzekucji, biura **Kemperbadzkiej Bogobojnej Korporacji Adwokackiej**, biblioteka prawnicza, kaplica Vereny. Przy egzekucjach i pojedynkach szlachty na rynku rozstawia się ring z palików i sznurów oraz trybuny (13 miejsc dla rady).\n\n**Urzędnicy:** rajca Hennes Richter (po sześćdziesiątce, farbuje włosy), półślepa rajczyni Hanna Anwalt i jej „oczy” – zastępca rajcy Gerhard Urteil; arcykapłanka Vereny **Petra Steinmetz**.",
+    "refs": [
+      { "src": "cdnn", "page": 23, "to": "Szlakiem kampanii" },
+      { "src": "cdnn", "page": 25, "from": "GMACH SĄDU", "to": "Bogini Sprawiedliwości i Mądrości" },
+      { "src": "cdnn", "page": 35, "to": "psa przewodnika Anwalt" }
+    ],
+    "see": ["cdnn-dzien-wymiaru-sprawiedliwosci", "cdnn-pojedynek-sadowy"]
+  },
+  {
+    "id": "cdnn-dzien-wymiaru-sprawiedliwosci",
+    "title": "Dzień ciężkiego wymiaru sprawiedliwości (przygoda)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "sądy", "pojedynki", "ambosstein", "dammenblatz"],
+    "places": ["kemperbad"],
+    "groups": ["dworzanie", "lowcy-czarownic", "kultysci-chaosu", "khorne", "slaanesh", "demony"],
+    "summary": "Część 2 kampanii: pojedynek sądowy grafini Marii Ulryki z baronem **Eberhardtem von Dammenblatzem** przed sądem w Kemperbadzie (sprawę przeniesiono z Nuln, bo pozew obejmuje też księżnę Emmanuelle). Drużyna dociera z orszakiem rzeką; dzień i dwie noce na przygotowania (zbroja i broń dla szampierza, liberie). Samodzielnie: BG trafiają do sądu z własnych powodów (kaucja, zeznania, uwolnienie więźnia), a grafini najmuje jednego z nich na obrońcę.\n\n**Wątki:** (1) sabotaż agenta Dammenblatza; (2) rekietierzy chcą wysadzić celę herszta bandytów **Alfonza Kappana** (egzekucja przełożona po pojedynku); (3) dwoje kultystów **Ordo Ultima** mści się na Rechtshandlerze – dwa zamachy czarnym lotosem; (4) łowca czarownic **Matthias Hubkind** podjudzony plotkami Dammenblatza obserwuje grafinię – a na rynku czeka duch niewinnie spalonego przez niego **Samricha Weizena**; (5) **Ursula Kopfgeld** oszukana przy nagrodzie za głowę Aufwieglera przez zastępcę rajcy Urteila porywa jego córkę Hannę (uśpioną, nietkniętą); (6) niedobitki **Bractwa Posoki** (khornici w straży miejskiej, wytrzebieni miesiąc temu) planują krwawą zemstę; (7) Glimbrin kradnie w tłumie.\n\n**Przebieg:** 9:45 – kultyści śledzą prawnika, Ursula kłóci się z urzędnikiem. 10:00 – zawalenie rusztowania; agent podrzuca BG **dmuchawkę z 3 strzałkami** (miejsce na 4). 10:15 – kultyści kładą zatrutą igłę w poduszce prawnika. 10:30 – ulicznicy (WW 20, przewaga liczebna, Atletyka 40, 4 Dystanse przewagi; zapłata 80 p) tną nogi szampierza. 10:45 – w szampierza barona Heinricha Böttchera trafia strzałka – baron oskarża Ambossteinów, przeszukanie, aresztowanie BG z dmuchawką. 11:00 – igła trafia Rechtshandlera. 11:30 – przysięgi; agent wsuwa do namiotu Ambossteinów kosz z **żmiją imperialną**. 12:00 – start; po 2 Rundach **wybuch** prochu rekietierów (domy na skraju klifu spadają do Reiku) – szansa ucieczki aresztowanych BG. 12:15 – po 2 Rundach z płomieni wychodzi **duch** i atakuje Hubkinda (kapłan Morra może co Rundę rzucać Zniszczenie ożywieńca, Modlitwa 50). 12:30 – drugi zamach na prawnika (dmuchawka). 12:45 – Urteil dostrzega Ursulę z córką. 13:00 – walka do końca; po niej **8 strażników-khornitów** ścina głowy szermierzom, reszta podrzyna sobie gardła – z krwi wychodzą **krwiopuszcze** (liczba wg MG). Wygrywa szermierz, który stał, gdy wpadli strażnicy.\n\n**Nagrody PD:** 10–50 – zwycięstwo grafini; 10–50 – za każdy udaremniony plan agenta; 10–50 – krwiopuszcze; 10 – udaremnienie Ordo Ultima; 20 – schwytanie kultystów; 20 – walka z duchem; 5 – pomoc rannym; 10–30 – odzyskanie Hanny; 20 – schwytanie Ursuli.\n\n**Co dalej:** wygrana – orszak jedzie do Nuln. Przegrana – baron żąda stosu (Hubkind zbiera drwa), ale prawnik wskazuje, że zarzut „trucizną lub czarownictwem” nie przesądza kwalifikacji – kaucja i odroczenie; sprawa będzie przekładana. Samodzielnie – BG składają zeznania i kiedyś zostaną wezwani jako świadkowie.",
+    "refs": [
+      { "src": "cdnn", "page": 23, "from": "Szlakiem kampanii" },
+      { "src": "cdnn", "page": 25, "to": "w pojedynku sądowym" },
+      { "src": "cdnn", "page": 25, "from": "PRZYGODA" },
+      { "src": "cdnn", "page": 26 },
+      { "src": "cdnn", "page": 27 },
+      { "src": "cdnn", "page": 28 },
+      { "src": "cdnn", "page": 29, "from": "11:30" },
+      { "src": "cdnn", "page": 30 },
+      { "src": "cdnn", "page": 31 },
+      { "src": "cdnn", "page": 32, "to": "BOHATEROWIE" }
+    ],
+    "see": ["cdnn-pod-trzema-piorami", "cdnn-pojedynek-sadowy", "cdnn-kemperbad-sad", "cdnn-bn-eberhardt", "cdnn-bn-matthias-hubkind", "cdnn-2-bn-drugoplanowi", "cdnn-zmija-imperialna", "stwor-krwiopuszcze-khorna", "stwor-duchy"]
+  },
+  {
+    "id": "cdnn-bn-eberhardt",
+    "title": "Baron Eberhardt von Dammenblatz",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szlachta", "dammenblatz"],
+    "places": ["wissenland"],
+    "groups": ["dworzanie"],
+    "summary": "Prawie 40 lat, wiecznie poirytowany; lata w Armii Prowincji dały mu sprawność, ale szermierzem jest kiepskim – agresję wyładowuje w kłótniach (uwielbia je). Wytworna, monotonna wymowa wissenlandzkiej szlachty. Pan na Wissenbergu; matka – baronowa-wdowa Violetta; szampierz – Heinrich Böttcher.\n\n**Lord (Złoto 7)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 52 | 67 | 51 | 49 | 41 | 42 | 42 | 47 | 43 | 54 | 17 |\n\n**Umiejętności:** Broń Biała (Parująca) 72, Broń Biała (Szermiercza) 67, Charyzma 62, Dowodzenie 64, Hazard 71, Intuicja 46, Jeździectwo (Konie) 47, Język (Bretoński) 57, Mocna Głowa 65, Percepcja 56, Plotkowanie 69, Przekupstwo 82, Wiedza (Heraldyka) 62, Wiedza (Polityka) 62, Wiedza (Wissenland) 57, Zastraszanie 71.\n**Cechy:** Broń (rapier) +9, Broń (lewak) +7, Uprzedzenie (rywale).\n**Talenty:** Atrakcyjny 1, Błękitna Krew, Błyskotliwość, Charyzmatyczny, Czytanie/Pisanie, Etykieta (Szlachta) 2, Hulaka 3, Majętny 5, Mówca 2, Strzelec Wyborowy, Władcza Postura 1, Wróżba Losu („krew i zdrada będą ci zgubą”), Żelazna Wola.\n**Wyposażenie:** strój dworski najlepszej jakości, świta, biżuteria za 500 ZK.\n\nŚwita i szampierz – jak odpowiednicy u grafini. **Agent:** jeśli Dominique Herveaux przeżyła – wraca ścięta i rozjaśniona na blond, w kapturze, z talabeklandzkim akcentem (rozpoznanie co najmniej **Bardzo Trudne −30**); jeśli nie – **Wilhelm König** (jej profil −10 do wszystkich Cech i Umiejętności).",
+    "refs": [
+      { "src": "cdnn", "page": 32, "from": "Baron" },
+      { "src": "cdnn", "page": 33, "to": "jest on dużo mniej doświadczony" }
+    ],
+    "see": ["cdnn-dzien-wymiaru-sprawiedliwosci", "cdnn-bn-dominique-herveaux"]
+  },
+  {
+    "id": "cdnn-bn-matthias-hubkind",
+    "title": "Matthias Hubkind – łowca czarownic",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "łowcy czarownic", "sigmar"],
+    "places": ["altdorf", "kemperbad"],
+    "groups": ["lowcy-czarownic", "kult-sigmara"],
+    "summary": "Sierota wychowana przez pątniczy Zakon Trzech Braci; od 40 lat w Altdorfie, trzy dekady palenia wrogów Sigmara. Podejrzewa wszystkich, mówi rzadko – głównie wydając wyroki. Dobrze po pięćdziesiątce, sprawny, stalowa wola; plecy w bliznach od biczowania. Spalił w Kemperbadzie niewinnego Samricha Weizena.\n\n**Łowca czarownic (Srebro 3)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 55 | 51 | 43 | 46 | 38 | 27 | 27 | 35 | 58 | 37 | 29 |\n\n**Umiejętności:** Broń Biała (Bijatyka) 75, Broń Biała (Podstawowa) 65, Broń Zasięgowa (Prochowa) 66, Charyzma 47, Intuicja 63, Jeździectwo (Konie) 37, Język (Khazalid) 43, Język (Klasyczny) 50, Leczenie 55, Mocna Głowa 58, Odporność 66, Opanowanie 73, Percepcja 48, Plotkowanie 47, Unik 45, Wiedza (Sigmar) 51, Wiedza (Teologia) 45, Wiedza (Tortury) 50, Zastraszanie 63.\n**Cechy:** Broń (miecz) +8, Nienawiść (heretycy), Pancerz (1, skórznia), Strzelanie (pistolet) +8 (20), Uprzedzenie (bogacze), Uprzedzenie (pobłażliwi).\n**Talenty:** Berserkerska Szarża, Biczownik, Cień, Czytanie/Pisanie, Groźny, Nieubłagany 3, Nieugięty, Niezwykle Odporny, Oburęczność, Strzelec Wyborowy, Twardziel 3, Wstrzemięźliwość, Wściekły Atak, Zimna Krew.\n**Wyposażenie:** księga (Sigmar), relikwia (kość z palca świętej Helgi), wyśmienity kapelusz, 2 pistolety z 20 nabojami i prochem, posrebrzany miecz.",
+    "refs": [
+      { "src": "cdnn", "page": 34, "from": "Matthias Hubkind", "to": "posrebrzony miecz" }
+    ],
+    "see": ["cdnn-dzien-wymiaru-sprawiedliwosci", "profesja-lowca-czarownic"]
+  },
+  {
+    "id": "cdnn-zmija-imperialna",
+    "title": "Żmija imperialna",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["węże", "zwierzęta", "trucizny"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Zwykle do metra długości, ale jedna z najbardziej zabójczych żmij; łąki, pola, kamieniste zbocza. Bardzo łatwo ją sprowokować – rzuca się na każdego, kto podejdzie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | – | 25 | 35 | 35 | 35 | – | 5 | 45 | – | 10 |\n\n**Cechy:** Broń (kły) +4, Jad (Trudny), Pancerz (1, łuska), Rozmiar (Mała), Zimnokrwista, Zwierzęca.",
+    "refs": [
+      { "src": "cdnn", "page": 33, "from": "Wąż agenta", "to": "Zimnokrwista, Zwierzęca" }
+    ],
+    "see": ["stwor-weze"]
+  },
+  {
+    "id": "cdnn-2-bn-drugoplanowi",
+    "title": "BN-i z „Dnia ciężkiego wymiaru sprawiedliwości” – postacie drugoplanowe",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "sądy", "kultyści", "demony", "duchy"],
+    "places": ["kemperbad"],
+    "groups": ["khorne", "demony", "nieumarli", "kult-vereny", "lotry"],
+    "summary": "Profile uproszczone (Sz 4). Świta grafini, Ordo Ultima, Ursula i Glimbrin – jak w „Pod Trzema Piórami”.\n\n| BN (Status) | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Rekietierzy Kappana – zakapiorzy (Brąz 3) | 45 | 37 | 50 | 54 | 32 | 34 | 28 | 25 | 43 | 31 | 19 |\n| Niespokojny duch (Samrich Weizen) | 40 | – | 30 | 32 | 35 | 43 | 18 | 14 | 45 | – | 13 |\n| Urzędnicy – sędziowie (Złoto 2) | 35 | 38 | 30 | 26 | 47 | 24 | 34 | 55 | 45 | 48 | 11 |\n| Petra Steinmetz – arcykapłanka Vereny (Złoto 1) | 55 | 35 | 41 | 43 | 56 | 39 | 35 | 72 | 63 | 56 | 18 |\n| 8 strażników miejskich – kultyści Khorna (Srebro 1) | 55 | 45 | 35 | 35 | 30 | 30 | 30 | 25 | 55 | 25 | 17 |\n| Krwiopuszcze (wersja przygody) | 55 | 35 | 45 | 35 | 60 | 40 | 30 | 25 | 75 | 15 | 17 |\n\n- **Rekietierzy:** Broń (pałka) +9, Pancerz (1, skórznia), Twardy. Entuzjazm i ignorancja zamiast rozumu (za dużo prochu).\n- **Duch:** nie pamięta, kim był; kłęby zielono-popielatego dymu, rozciągnięta czaszka, kajdany z dzwonkami. Broń +7, Eteryczny, Furia, Ożywieniec, Nienawiść (Matthias Hubkind), Niestabilny, Strach (2), Widzenie w Mroku.\n- **Sędziowie:** Wiedza (Prawo) 75; Broń (młotek sędziowski) +4, Uprzedzenie (kłamcy); księga (Prawo), szaty, peruka.\n- **Petra Steinmetz:** pobłogosławiona przez Verenę w wieku 7 lat, przed trzydziestką, wróżą jej wielką karierę. Broń Biała (Podstawowa) 68, Modlitwa 78, Wiedza (Prawo) 84; Błogosławiona (Verena), Broń (miecz) +8, Cuda (Vereny).\n- **Strażnicy-khornici (Bractwo Posoki):** Broń (halabarda) +7, Elita, Furia, Pancerz (3, półpłyta), Szał Bojowy, Twardziel. Okrzyk: „Krew dla Boga Krwi! Czaszki na Tron Khorna!”; ósemka to święta liczba Khorna.\n- **Krwiopuszcze:** Broń +9, Czempion, Demoniczny 8+, Nie Czuje Bólu, Niestabilny, Pancerz (5, skóra), Pazury, Rogi +8, Spaczenie (Średnie), Strach (3), Szał Bojowy. Dla trudniejszej walki: Mutacja albo Elita, Szybki, Twardy, Twardziel.",
+    "refs": [
+      { "src": "cdnn", "page": 33, "from": "Miejscowi przedsiębiorcy" },
+      { "src": "cdnn", "page": 34, "from": "Duch", "to": "Widzenie w Mroku" },
+      { "src": "cdnn", "page": 35 }
+    ],
+    "see": ["cdnn-dzien-wymiaru-sprawiedliwosci", "stwor-krwiopuszcze-khorna", "stwor-duchy"]
+  }
+]

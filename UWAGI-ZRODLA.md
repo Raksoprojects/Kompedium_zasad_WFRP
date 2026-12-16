@@ -56,3 +56,12 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 134 / 136 | Cecha Srogi | Opis na s. 134 wyklucza Pochwycenie, Utratę Przytomności i Zaskoczenie; tabela skrótu na s. 136 – tylko Zaskoczenie i Pochwycenie. | Przyjęto pełną wersję z s. 134. |
 | 130 | Karta Vasyi Ghorshkova | Sztuka Przetrwania zapisana jako „31 31 47” (rozwinięcia niezgodne z sumą). | Wpis cytuje kartę. |
 | 132–133 | Karta Kistiane Brockdorf | Lista zaklęć na karcie (Orientacja, Poblask, Przyjaciel zwierząt, Wyssanie, Pole cierniowe) różni się od zawartości księgi zaklęć w wyposażeniu (Regeneracja, Rozkwitanie, Wybuch). | Podano obie listy. |
+
+## Ciężkie Dnie i Niespokojne Noce
+
+| Strona | Miejsce | Uwaga | Jak potraktowano |
+|---|---|---|---|
+| 10, 21 | Gnomi złodziej | Imię zapisane jako „Glimbrin” i „Glimdrin”. | Przyjęto „Glimbrin”. |
+| 10 / 14 | Wątki gospody | Wydarzenie 23:30 odsyła do „Wątku 3”, a przyjazd narzeczonego Hanny to Wątek 4. | Opisano jako Wątek 4. |
+| 33 | Rekietierzy Kappana | W Cechach pojawia się zbędne „103” między Pancerzem a Twardym. | Pominięto. |
+| 28 / 33 | Baron Eberhardt | Raz zapisany jako „Eberhanrdt”. | Przyjęto „Eberhardt”. |

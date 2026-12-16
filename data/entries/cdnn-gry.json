@@ -1,0 +1,243 @@
+[
+  {
+    "id": "cdnn-gry-karczemne",
+    "title": "Gry karczemne – zasady ogólne i wersja na szybko",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "hazard", "karczmy", "rozrywka"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Karczmy to główne miejsce spotkań i rozrywki w Imperium – gry, zabawy, nawet sporty. „Krytyk” w opisach gier = dublet przy udanym Teście (jak trafienie krytyczne), tu poza walką.\n\n**Zasada opcjonalna – gry na szybko:** zamiast pełnych zasad – **Przeciwstawny Wymagający (+0) Test** Umiejętności z sekcji „Rozgrywka” danej gry (gdy jej brak, jak w al-zahr – Hazardu). Wyższe PS wygrywają.\n\nGry: al-zahr, alvatafl, bestia wśród krawców, cerevis, domino, kamienie, kule, middenball, mühlen, pierścienie, pijackie tańce, rzutki, siłowanie się na rękę, szkarłatna cesarzowa, quiz pubowy.",
+    "refs": [
+      { "src": "cdnn", "page": 91, "to": "Wyższe PS wygrywają" }
+    ],
+    "see": ["cdnn-al-zahr", "cdnn-alvatafl", "cdnn-bestia-wsrod-krawcow", "cdnn-cerevis", "cdnn-karty-starego-swiata", "cdnn-domino", "cdnn-kamienie", "cdnn-kule", "cdnn-middenball", "cdnn-muhlen", "cdnn-pierscienie", "cdnn-pijackie-tance", "cdnn-rzutki", "cdnn-silowanie-na-reke", "cdnn-szkarlatna-cesarzowa", "cdnn-quiz-pubowy"]
+  },
+  {
+    "id": "cdnn-al-zahr",
+    "title": "Al-zahr (gra w kości)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "hazard", "kości"],
+    "places": ["imperium", "estalia", "bretonnia"],
+    "groups": [],
+    "summary": "Najpopularniejsza gra kościana Imperium, z Arabii (Estalia: azar, Bretonia: hasard); na blatach bywają wyrzeźbione liczby do obstawiania.\n\n**Rozgrywka:** każdy daje do puli równą stawkę. Pierwszy gracz wybiera cel 7–15. Kolejno zgodnie z zegarem każdy rzuca **2k10** (suma 2–20):\n- cel albo **20** – wygrywa rundę i całą pulę;\n- **16–19** – bierze jedną stawkę z puli;\n- inny wynik **7–15** – staje się celem dla następnego gracza;\n- **3–6** – dorzuca stawkę albo wycofuje się z rundy;\n- **2** – odpada z kolejki.\nGra trwa, aż pula się opróżni albo zostanie jeden gracz (zgarnia resztę); zwykle tyle rund, ilu graczy.\n\n**Specjalne:** Punkt Szczęścia – przerzut kości. Talent **Szuler Kościany** – +1 kostka za poziom, gracz wybiera 2 z rzuconych.",
+    "refs": [
+      { "src": "cdnn", "page": 91, "from": "AL-ZAHR", "to": "wynik na tę rundę" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-alvatafl",
+    "title": "Alvatafl (gra planszowa)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "gry planszowe", "strategia"],
+    "places": ["ostland", "nordland", "kislev"],
+    "groups": ["krasnoludy"],
+    "summary": "Gra z północy: plansza 15×15, 48 krasnoludów otacza 12 elfów i „elfiego księcia” w „zamku”. Krasnoludy ruszają się o 1 pole, elfy dowolnie w linii prostej; krasnoludy muszą zdobyć zamek lub zabić księcia, zanim ten ucieknie z planszy. Popularna w Ostlandzie i Nordlandzie (rzeźbione zestawy w karczmach); kislevska odmiana **zasada**: 15 husarzy broni Lodowej Wiedźmy przed 60 trollami.\n\n**Rozgrywka:** co rundę **Wymagający (+0) Test Int albo Wiedzy (Wojna)**, do PS dodaje się **BInt**. Elfy: PS = liczba zbitych krasnoludów. Krasnoludy: PS ÷ 4 = liczba zbitych elfów. **Krytyk** = natychmiastowe zwycięstwo, jeśli: krasnoludy – kość jedności ≤ liczba zbitych elfów; elfy – kość jedności × 4 ≤ liczba zbitych krasnoludów (np. rzut 33 → 12). Wygrywa też strona, która pierwsza zbije połowę pionów przeciwnika. Obie naraz – remis.",
+    "refs": [
+      { "src": "cdnn", "page": 91, "from": "ALVATAFL" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-bestia-wsrod-krawcow",
+    "title": "Bestia wśród krawców (kręgle z kulą na łańcuchu)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "sport", "kręgle"],
+    "places": ["ostland", "middenland", "nordland"],
+    "groups": [],
+    "summary": "Zwana „bestią”: metalowa kula na metrowym łańcuchu bujana tak, by zbić 16 kręgli ustawionych w kwadrat 4×4. Nazwa od Rozruchów Krawieckich (1805, Middenland) rozbitych przez lorda Heinricha z Thuggenheim, „Bestię z Mohl”.\n\n**Rozgrywka:** 3 zamachy na zbicie wszystkich kręgli. Pierwszy: **Bardzo Łatwy (+60) Test US**, PS + **BUS** = liczba zbitych kręgli; **Krytyk** – wszystkie naraz. Kolejne wg liczby pozostałych kręgli:\n\n| Kręgle | Trudność |\n|---|---|\n| 12–15 | Bardzo Łatwy (+60) |\n| 10–11 | Łatwy (+40) |\n| 8–9 | Przeciętny (+20) |\n| 6–7 albo 1 | Wymagający (+0) |\n| 3–5 | Problematyczny (−10) |\n| 2 | Trudny (−20) |",
+    "refs": [
+      { "src": "cdnn", "page": 92, "from": "BESTIA WŚRÓD KRAWCÓW", "to": "pozostałych kręgli" },
+      { "src": "cdnn", "page": 92, "from": "Kręgle Trudność" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-cerevis",
+    "title": "Cerevis (studencka gra pijacka w karty)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "karty", "alkohol", "studenci"],
+    "places": ["nuln"],
+    "groups": ["uczeni"],
+    "summary": "Nazwa od okrągłej czapki żaków Uniwersytetu w Nuln. Każdą zagrywaną kartę trzeba zabawnie skomentować (żarty o wykładowcach i politykach); elementy mają zmienione nazwy (karty – „działa”, asy – „oblaci”, dwójki – „komety”, trójki – „pieczary”…). Kto użyje normalnej nazwy – łyk piwa albo poddanie partii. Przegrany rysuje kredą sowę, zmazuje ją pół kufla. Wiele uczelni zakazało gry – bez skutku.\n\n**Rozgrywka:** co rundę każdy wykonuje **Łączony Przeciętny (+20) Test Hazardu i Inicjatywy**. Najniższe PS z Hazardu – przegrywa i rysuje sowę. Oblany Test I – użył poprawnej nazwy, pije. Co **3 łyki i co 2 sowy** – **Wymagający (+0) Test Mocnej Głowy** (efekty – tabela Śmierdzącego Ochlapusa).",
+    "refs": [
+      { "src": "cdnn", "page": 92, "from": "CEREVIS", "to": "na stronie 123 WFRP" }
+    ],
+    "see": ["cdnn-gry-karczemne", "cdnn-karty-starego-swiata"]
+  },
+  {
+    "id": "cdnn-karty-starego-swiata",
+    "title": "Karty Starego Świata (talie)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["gry karczemne", "karty", "hazard"],
+    "places": ["reikland", "wissenland", "nuln"],
+    "groups": [],
+    "summary": "Talie różnią się w zależności od regionu; zwykle 4 kolory i zestaw arkanów.\n- **Reiklandzki tarok** (najpopularniejszy w Imperium, 82 karty): kolory Kielichy, Liście, Młoty, Pazury – po 10 kart (as–10) i 5 figur (rycerz, baronowa, hrabia, księżna, książę); 22 arkana numerowane 0–22: 0 – Ranald, 22 – Sigmar, pozostałe – 20 znaków zodiaku.\n- **Trionki wissenlandzkie** (42 karty, prawie tylko Nuln i okolice): kolory gryfy, miecze, serca, sowy – karty 6–10 i 3 figury (rycerz, baronowa, hrabina); 8 atutów: 1 Söll, 2 Dyrath, 3 Sigmar, 4 Shallya, 5 Morr, 6 Taal, 7 Verena, 8 Ulryk; plus „Bliźnięta” – dwie karty bez wartości z Ranaldem jako mężczyzną i kobietą.",
+    "refs": [
+      { "src": "cdnn", "page": 92, "from": "KARTY STAREGO ŚWIATA", "to": "raz jako kobietę" }
+    ],
+    "see": ["cdnn-gry-karczemne", "cdnn-szkarlatna-cesarzowa"]
+  },
+  {
+    "id": "cdnn-domino",
+    "title": "Domino",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "gry planszowe"],
+    "places": ["tilea"],
+    "groups": [],
+    "summary": "Ponoć z Indu lub Kataju przez Tileę. 28 klocków (pola puste lub 1–6 oczek); każdy losuje 7 i dokłada do szeregu pasującymi polami; kto nie może, dobiera i traci kolejkę. Wygrywa pierwszy bez klocków; przy zablokowaniu – najmniej oczek.\n\n**Rozgrywka:** **Przeciwstawny Przeciętny (+20) Test Hazardu**; przy remisie niższa kość jedności wygrywa.",
+    "refs": [
+      { "src": "cdnn", "page": 92, "from": "DOMINO", "to": "Niższa liczba wygrywa" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-kamienie",
+    "title": "Kamienie (gra planszowa)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "gry planszowe", "strategia"],
+    "places": ["ulthuan", "kislev", "estalia"],
+    "groups": [],
+    "summary": "Jedna z najpopularniejszych gier planszowych Starego Świata: 2–4 graczy (lub pary), ośmiokątna plansza, każdy ma 4 „kamienie” (ruch o 1 pole albo bicie przeskokiem) i 6 „kamyków” (ruch o 1 pole albo przeskok nad każdym przylegającym pionem w linii). Pion na przeciwległym krańcu – „ocalony”. Punkt za każdy ocalony i zbity pion, +1 dla kończącego. Odmiany: daroirui’uthal na Ulthuanie (do 8 graczy), mełnicy w Kislevie (2 graczy), estalijskie pedres z kośćmi.\n\n**Rozgrywka:** **Wydłużony Przeciwstawny Przeciętny (+20) Test Int**; wygrywa pierwszy z **10+ PS**; brak w 10 Rundach – remis.",
+    "refs": [
+      { "src": "cdnn", "page": 93, "from": "KAMIENIE", "to": "partia kończy się remisem" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-kule",
+    "title": "Kule",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "sport"],
+    "places": ["averland", "stirland", "kraina-zgromadzenia"],
+    "groups": [],
+    "summary": "Ciężką kulę rzuca się lub turla do innej kuli albo patyka; wiele karczm ma na to trawnik. Najpopularniejsze w Averlandzie, Stirlandzie i Krainie Zgromadzeń.\n\n**Rozgrywka:** każdy ma 3 kule; rzut to **Wymagający (+0) Test Broni Zasięgowej (Miotanej)**, PS zapisuje się (maks. 6 – kula dotyka celu). Porażka – kula poza grą. Gracz z PS ≥ PS wcześniejszego rzutu przeciwnika może wybić jego kulę, wydając swoje PS 1:1 na obniżenie jego PS (0 = poza grą). Po 3 rzutach wygrywa najwyższa suma PS (możliwy remis). Wariant na punkty: 1 pkt za każdą kulę z PS wyższym niż najlepsza kula przeciwnika; 3 partyjki.",
+    "refs": [
+      { "src": "cdnn", "page": 93, "from": "KULE", "to": "ogłasza zwycięzcę" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-middenball",
+    "title": "Middenball (uproszczony)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "sport", "drużyny"],
+    "places": ["middenland", "middenheim"],
+    "groups": [],
+    "summary": "Najpopularniejszy sport drużynowy Imperium: ligi oberż, zawody prowincjonalne; od teutogeńskiego „muddibalu” z czasów Sigmara. Wciąż kontuzyjny, choć zasady zakazują broni i żywych stworzeń jako piłki. Okrągła piłka, dwie bramki, 11 zawodników na drużynę. W Middenheim „snotball” – od zakazanego w lidze grania związanym snotlingiem. Pełne zasady: Middenheim: Miasto Białego Wilka.\n\n**Rozgrywka (wersja szybka):** w każdej Rundzie każdy zawodnik – **Przeciętny (+20) Test Broni Białej (Bijatyka)** albo **Wymagający (+0) Test Atletyki**. Sumuje się PS drużyn – wyższa wygrywa Rundę i zyskuje **+1 Przewagi** (zwykłe zasady). Przewaga **+25 PS lub więcej** – gol. Mecz: 2 połowy po 3 Rundy (po 10 minut).",
+    "refs": [
+      { "src": "cdnn", "page": 93, "from": "MIDDENBALL" },
+      { "src": "cdnn", "page": 94, "to": "po 10 minut każda" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-muhlen",
+    "title": "Mühlen (młynek)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "gry planszowe", "strategia"],
+    "places": ["middenland", "reikland"],
+    "groups": [],
+    "summary": "Gra strategiczna dla dwóch: plansza z 24 przecięciami („ogham”), po 9 pionów; „młynek” – 3 w rzędzie – zdejmuje pion przeciwnika. Koniec, gdy ktoś ma tylko 2 piony. Wiele lokalnych odmian.\n\n**Rozgrywka:** **Wydłużony Przeciwstawny Łatwy (+40) Test Int**, do PS dodaje się **BInt**; pierwszy z **9+ PS** wygrywa; obaj w tej samej Rundzie – remis.",
+    "refs": [
+      { "src": "cdnn", "page": 94, "from": "MÜHLEN", "to": "dochodzi do remisu" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-pierscienie",
+    "title": "Pierścienie (rzut na patyk lub rogi)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "sport", "rzucanie"],
+    "places": ["ostland", "ostermark", "stirland", "nordland"],
+    "groups": [],
+    "summary": "Zarzucanie pierścieni na patyk albo rogi byczego łba; najpopularniejsze w Ostlandzie i Ostermarku. Nordlandzcy chłopi używają odrąbanego łba zwierzoczłeka (gdzie indziej – niesmaczne, może herezja).\n\n**Rozgrywka:** wybierz cel, **Test Broni Zasięgowej (Miotanej)** o podanej Trudności; Sukces – punkty; **Krytyk** – pierścień przeskakuje na „niższy” (cenniejszy) cel. Po 5 rzutach wygrywa najwyższa suma.\n\n| Punkty | Cel | Trudność |\n|---|---|---|\n| 10 | patyk w nosie | Bardzo Łatwy (+60) |\n| 20 | patyk w brwi | Łatwy (+40) |\n| 30 | rogi | Przeciętny (+20) |\n| 40 | patyk w uchu | Wymagający (+0) |\n| 50 | patyk w policzku | Problematyczny (−10) |\n| 75 | patyk w brodzie | Trudny (−20) |\n| 100 | patyk w podgardlu | Bardzo Trudny (−30) |\n\n**Specjalne:** Talent **Strzał w Dziesiątkę** – Testy o 1 stopień łatwiejsze (rogi: Łatwy +40).",
+    "refs": [
+      { "src": "cdnn", "page": 94, "from": "PIERŚCIENIE", "to": "kto ma najwięcej, ten wygrywa" },
+      { "src": "cdnn", "page": 94, "from": "Punkty Cel Trudność" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-pijackie-tance",
+    "title": "Pijackie tańce",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "sport", "alkohol", "drużyny"],
+    "places": ["kraina-zgromadzenia", "reikland", "stirland"],
+    "groups": ["niziolki"],
+    "summary": "Letni sport z Krainy Zgromadzeń: dwie drużyny po 12. Jedenastka trzyma się za ręce i tańczy wokół przeciwnika, który na „trzy” rzuca zamoczoną w piwie szmatą, celując najlepiej w twarz. „Skucha” – musi wypić pintę z garnca „gazunder”, zanim szmata przejdzie sztafetą przez 11 przeciwników („garniec, garniec, garniec!”).\n\n**Rozgrywka:** **Przeciwstawny Test Broni Zasięgowej (Miotanej) / Uniku** z losowym tancerzem. Sukces – noga, „chlapnięcie” 1 pkt; **3+ PS** – ciało, „plaśnięcie” 2 pkt; **6+ PS** – głowa, „plaskacz” 3 pkt. Porażka – pudło: pół litra piwa, **Wymagający (+0) Test Mocnej Głowy**; oblany – nie zdążył, drużyna −1 pkt. Każdy rzuca raz. Kto do końca nie musiał rzucać w tabeli Śmierdzącego Ochlapusa – „nieprzyzwoicie trzeźwy”, drużyna −1 pkt.",
+    "refs": [
+      { "src": "cdnn", "page": 94, "from": "PIJACKIE TAŃCE", "to": "jeszcze w stanie policzyć" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-rzutki",
+    "title": "Rzutki",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "sport", "rzucanie"],
+    "places": ["imperium", "bretonnia"],
+    "groups": ["wodniacy", "wojownicy"],
+    "summary": "Ulubiona gra nadrzecznych tawern i żołnierzy Armii Prowincji (tarcza z poprzecznego plastra pnia); uważana za sport narodowy, choć przyszła z Bretonii (flechettes).\n\n**Rozgrywka:** kolejność – rzut monetą. W kolejce 3 rzutki, każda to **Wymagający (+0) Test Broni Zasięgowej (Miotanej)**. Sukces: gracz wybiera wynik – kość jedności, kość dziesiątek albo jedna z nich × 10 (rzut 26 → 2, 6, 20 lub 60). Porażka: kość jedności (73 → 3). **Krytyk** – dowolny wynik 1–100. **Pech** – chybienie tarczy. Cel: dokładnie **501**; przekroczenie kończy kolejkę, ostatni rzut się nie liczy.\n\n**Specjalne:** **Strzał w Dziesiątkę** – zmień kość jedności o 1 w dowolną stronę (1–10).",
+    "refs": [
+      { "src": "cdnn", "page": 95, "from": "RZUTKI", "to": "maksimum 10" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  },
+  {
+    "id": "cdnn-silowanie-na-reke",
+    "title": "Siłowanie się na rękę",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "sport", "siła"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Najprostszy i chyba najpopularniejszy sport karczemny; każda karczma ma swojego mistrza, bywają zawody między gospodami.\n\n**Rozgrywka:** **Wydłużony Przeciwstawny Wymagający (+0) Test S**; do PS w każdej Rundzie dodaje się **BS**. Zwycięzca Rundy zyskuje **+1 Przewagi** (zwykłe zasady). Wygrywa pierwszy z **10+ PS**. Co **BWt Rund** uczestnik dostaje **+1 Stan Zmęczenie** (każdy usuwa 5 minut odpoczynku).",
+    "refs": [
+      { "src": "cdnn", "page": 95, "from": "SIŁOWANIE SIĘ NA RĘKĘ", "to": "odpoczynku za jeden" }
+    ],
+    "see": ["cdnn-gry-karczemne", "stany-zmeczenie"]
+  },
+  {
+    "id": "cdnn-szkarlatna-cesarzowa",
+    "title": "Szkarłatna cesarzowa (gra karciana)",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "karty", "hazard"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Najpopularniejsza gra karciana Starego Świata, nazwana na cześć Imperatorowej Molrelli III; hrabia Primus von Bildhofen powiedział w 1923 KI, że jest bardziej znana niż Sigmar (spłonął za herezję 4 miesiące później). 2–6 graczy, dwie kolejki wymiany/dobierania, unika się karty Szkarłatnej Cesarzowej.\n\n**Rozgrywka:** każdy daje stawkę, potem **Przeciętny (+20) Test Hazardu**; zwycięzca zgarnia pulę. Remis prowadzących – wszyscy dokładają stawkę albo poddają rozdanie; rzuty do skutku.\n\n**Specjalne:** Talent **Wieża Pamięci** – liczenie kart, Testy Hazardu **Łatwe (+40)**.",
+    "refs": [
+      { "src": "cdnn", "page": 95, "from": "SZKARŁATNA CESARZOWA", "to": "są Łatwe (+40)" }
+    ],
+    "see": ["cdnn-gry-karczemne", "cdnn-karty-starego-swiata"]
+  },
+  {
+    "id": "cdnn-quiz-pubowy",
+    "title": "Quiz pubowy",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gry karczemne", "wiedza", "drużyny"],
+    "places": ["imperium"],
+    "groups": ["kult-vereny", "uczeni"],
+    "summary": "Urządzany w dzielnicach akademickich i tam, gdzie silny jest kult Vereny: drużyny odpowiadają na pytania z wiedzy ogólnej.\n\n**Rozgrywka:** 7 Rund Testów Int – od Bardzo Łatwych, coraz trudniej, do Bardzo Trudnych. Testują wszyscy członkowie drużyny; jeśli choć jeden zda – 1 pkt. Wygrywa najwięcej punktów; dogrywka – kolejne Bardzo Trudne pytania. Rundy mogą mieć tematy (wybór MG) – wtedy można użyć np. Wiedzy (Historia) zamiast Int.",
+    "refs": [
+      { "src": "cdnn", "page": 95, "from": "QUIZ PUBOWY" }
+    ],
+    "see": ["cdnn-gry-karczemne"]
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "cdnn-gnom-rasa",
+    "title": "Gnom jako Bohater Gracza",
+    "category": "postac",
+    "kind": "rasa",
+    "tags": ["gnomy", "tworzenie postaci", "rasy"],
+    "places": ["glimdwarrow", "lustrzane-bagna"],
+    "groups": ["gnomy"],
+    "facts": { "Szybkość": "3", "Punkty Przeznaczenia": "2", "Punkty Bohatera": "0", "Dodatkowe punkty": "2", "Żywotność": "(2×BWt) + BSW", "Wiek": "10k10+20 (do ok. 500 lat)", "Wzrost": "3k10+100 cm (średnio 115 cm)" },
+    "summary": "Ciężkie Dnie i Niespokojne Noce dodają gnomy z Lustrzanych Bagien jako rasę postaci. Tworzenie postaci jak w podręczniku podstawowym, z poniższymi zmianami.\n\n| Cecha | Rzut |\n|---|---|\n| WW | 2k10+20 |\n| US | 2k10+10 |\n| S | 2k10+10 |\n| Wt | 2k10+15 |\n| I | 2k10+30 |\n| Zw | 2k10+30 |\n| Zr | 2k10+30 |\n| Int | 2k10+30 |\n| SW | 2k10+40 |\n| Ogd | 2k10+15 |\n\n**Umiejętności rasowe** (3 po 5 i 3 po 3 Rozwinięcia): Charyzma, Język (Ghassally), Język (Jałowej Krainy), Język (Magiczny), Mocna Głowa, Plotkowanie, Splatanie Magii, Sztuka Przetrwania, Targowanie, Unik, Występy (Dowolne). Płynnie mówią w reikspielu.\n\n**Talenty rasowe:** Czytanie/Pisanie albo Rybak, **Dostrojony do Ulgu** albo Niegodny Uwagi, Naśladowca albo Szczęście, Percepcja Magiczna albo Szósty Zmysł, Mały.\n\n**Magiczna natura:** gnom z Umiejętnością Język (Magiczny) może **Rozpraszać magię** nawet bez Talentu do rzucania zaklęć.\n\n**Gnomi czarodzieje:** tylko Tradycja Cieni, Magia Czarnoksięska i Chaosu; sami gnomowie zakazują Nekromancji, Demonologii i wszelkiej Magii Chaosu – zainteresowanie Mroczną Magią ściąga łowców czarownic.\n\n**Zepsucie:** mutacje jak u ludzi.\n\n**Wygląd:** oczy (2k10; z wiekiem szarzeją, ok. 200 lat – szare): 2 bladoniebieskie, 3 niebieskie, 4 błękitne, 5–7 turkusowe, 8–11 bladozielone, 12–14 orzechowe, 15–17 jasnobrązowe, 18 brązowe, 19 ciemnobrązowe, 20 fioletowe. Włosy (2k10; siwieją na srebrno): 2 czarne, 3 ciemnobrązowe, 4 kasztanowe, 5–7 brązowe, 8–11 jasnobrązowe, 12–14 rude, 15–17 czerwony blond, 18 złote, 19 jasny blond, 20 białe. Mężczyźni noszą brody i wąsy (każdy klan ma własne sploty).\n\n**Imiona:** imię osobiste + nazwisko klanowe po matce (nie zmienia się po ślubie); pierwsze dziecko po babce ze strony matki lub dziadku ze strony ojca, drugie po rodzicu, trzecie po drugich dziadkach. Kobiece: Elowena, Ia, Kerra, Ladoka, Metheven, Morwena, Steren, Tryfena. Męskie: Breward, Daveth, Gwinear, Mawnan, Meriasek, Nivet, Talan, Ythel. Obcym podają barwny przydomek (Błotostop, Błyskook, Samoserc, Łatopłaszcz). Klany z Glimdwarrow: Annearil, Domokraz, Frayne, Hawken, Landweth, Scantleburn, Thorne, Trethewey.",
+    "refs": [
+      { "src": "cdnn", "page": 87, "from": "GNOMI BOHATEROWIE", "to": "TABELA LOSOWANIA RASY" },
+      { "src": "cdnn", "page": 88 },
+      { "src": "cdnn", "page": 89, "to": "3k10 + 100 cm" },
+      { "src": "cdnn", "page": 90, "from": "ZEPSUCIE I GNOMY", "to": "WFRP, strona 183" }
+    ],
+    "see": ["cdnn-gnomy-lore", "cdnn-rasa-losowanie", "cdnn-gnom-profesje", "talent-dostrojony-do-ulgu", "cdnn-bogowie-gnomow", "postac-tworzenie"]
+  },
+  {
+    "id": "cdnn-rasa-losowanie",
+    "title": "Losowanie rasy z gnomami (Ciężkie Dnie i Niespokojne Noce)",
+    "category": "postac",
+    "kind": "tabela",
+    "topic": "postac-rasa-losowanie",
+    "tags": ["gnomy", "tworzenie postaci", "rasy"],
+    "places": [],
+    "groups": ["gnomy"],
+    "summary": "| k100 | Rasa |\n|---|---|\n| 01–89 | Człowiek |\n| 90–93 | Niziołek |\n| 94–97 | Krasnolud |\n| 98 | **Gnom** |\n| 99 | Wysoki elf |\n| 100 | Leśny elf |\n\n+20 PD za przyjęcie wylosowanej rasy. Ta sama tabela co w Archiwach Imperium II, tylko z gnomem zamiast ogra na wyniku 98.",
+    "refs": [
+      { "src": "cdnn", "page": 87, "from": "TABELA LOSOWANIA RASY", "to": "100 Leśny Elf" }
+    ],
+    "see": ["cdnn-gnom-rasa", "ai2-rasa-losowanie"]
+  },
+  {
+    "id": "cdnn-gnom-profesje",
+    "title": "Tabela losowych Profesji – gnomy",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["gnomy", "tworzenie postaci", "profesje"],
+    "places": [],
+    "groups": ["gnomy"],
+    "summary": "Te same zasady Klas i Profesji co w podręczniku podstawowym; brakującą Profesję można uzgodnić z MG.\n\n| Klasa | Profesja (k100) |\n|---|---|\n| Uczeni | Aptekarka 01, Czarodziej 02–08, Kapłan 09, Medyczka 10–11, Prawniczka 12, Uczony 13–14 |\n| Mieszczanie | Agitator 15, Kupiec 16–17, Mieszczka 18–23, Rzemieślniczka 24–25, Strażnik 26, Szczurołap 27, Śledczy 28, Żebrak 29 |\n| Dworzanie | Artystka 30, Doradca 31, Namiestnik 32–33, Poseł 34, Służąca 35–36, Szlachcic 37, Szpieg 38–42 |\n| Pospólstwo | Chłopka 43–46, Górnik 47–54, Łowczyni 55–56, Zarządca 57, Zielarka 58, Zwiadowca 59–62 |\n| Wędrowcy | Domokrążca 63–68, Kuglarka 69–73, Łowca Nagród 74, Posłaniec 75 |\n| Wodniacy | Flisak 76–79, Przemytniczka 80–82, Przewoźnik 83 |\n| Łotry | Banita 84, Paser 85, Rajfur 86–87, Rekietierka 88–89, Szarlatan 90–94, Złodziej 95–97 |\n| Wojownicy | Kapłan Bitewny 98, Ochroniarz 99, Żołnierz 100 |",
+    "refs": [
+      { "src": "cdnn", "page": 87, "from": "TABELA LOSOWYCH KLAS I PROFESJI" }
+    ],
+    "see": ["cdnn-gnom-rasa", "postac-klasa-profesja"]
+  },
+  {
+    "id": "talent-dostrojony-do-ulgu",
+    "title": "Dostrojony do Ulgu (talent)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["gnomy", "magia", "ulgu", "skradanie"],
+    "places": [],
+    "groups": ["gnomy"],
+    "facts": { "Maksimum": "1", "Testy": "każdy dotyczący ukradkowości i magii cienia" },
+    "summary": "Postać jest dostrojona do Szarego Wiatru – kto ma Percepcję Magiczną, widzi oplatającą ją szarą mgłę i cienie. Może używać **Splatania Magii (Ulgu) zamiast Skradania**. Każde udane użycie Tradycji Cieni w promieniu **8 m** od niej zyskuje **+1 PS** (premia nie rośnie przy kilku Dostrojonych w pobliżu). Talent rasowy gnomów.",
+    "refs": [
+      { "src": "cdnn", "page": 88, "from": "DOSTROJONY DO ULGU", "to": "w pobliżu rzucającego zaklęcie" }
+    ],
+    "see": ["cdnn-gnom-rasa", "wm-kolegium-cieni"]
+  },
+  {
+    "id": "cdnn-gnomy-lore",
+    "title": "Gnomy (Gnommi) w Imperium",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["gnomy", "rasy", "magia", "ulgu"],
+    "places": ["glimdwarrow", "lustrzane-bagna", "middenland", "reikland", "talabekland"],
+    "groups": ["gnomy", "lowcy-czarownic", "zielonoskorzy"],
+    "summary": "Dla ludzi gnomy to postacie z bretońskich romansów i altdorfskich powieści groszowych – magiczni oszuści i żartownisie (ziarno prawdy). Sami nazywają się **Gnommi**, mowa: **ghassally**. Niskie, żylaste, kulfoniaste nosy, wielkie okrągłe uszy, gęste włosy, zręczne długie palce, zaskakująco głębokie głosy. Żyją w zwartych klanach; lojalność i rodzina to największe cnoty; uparte nawet jak na krasnoludy. Związane z **Ulgu**. Wśród ludzi golą brody i noszą grube, pikowane ubrania, by uchodzić za chude niziołki (niziołków nie oszukają).\n- **Glimdwarrow** – największa osada, w Lustrzanych Bagnach (południowy Middenland): ziemianki i podziemne komnaty ukryte potężnymi iluzjami, strzeżone przez **Straż Dwarrow** (elitarni wojowniczy czarownicy). Sto lat temu horda **Groma Kałduna** zmasakrowała mieszkańców; przetrwało 8 klanów, którymi rządzi **Merawidda Frayne, Królowa Popiołów**; przywódcy klanów nienawidzą się i obwiniają nawzajem. Plotki o miastach pod Górami Szarymi (Reikland), Środkowymi (Middenland) i Wzgórzami Kölsa (Talabekland).\n- **Bagienniki** – tak nazywają je mieszkańcy okolic Lustrzanych Bagien i Bagien Midden: nieufni rybacy, domokrążcy, kuglarze, kupcy; plotki o zakazanej magii ściągają łowców czarownic (znajdują głównie błoto, trolle rzeczne, bagienne robaki i ośmiornice).\n- Gnomy obwiniają wysokie elfy, że ich doradztwo dla Magnusa Pobożnego zepchnęło gnomią magię do podziemia. Klan **Domokraz** od wieków wędruje po Imperium, handlując i zbierając informacje (podobno od nich pochodzi słowo „domokrążca”).\n- Legenda: 444 wielkie klany, każdy stworzony przez bogów do konkretnego zadania przekazanego Wielkiej Matce; dziś to bajki powtarzane przez kapłanów.",
+    "refs": [
+      { "src": "cdnn", "page": 86 },
+      { "src": "cdnn", "page": 87, "to": "GNOMI BOHATEROWIE" },
+      { "src": "cdnn", "page": 88, "from": "BAGIENNIKI", "to": "bagienne robaki i ośmiornice" },
+      { "src": "cdnn", "page": 89, "to": "Klany z Glimdwarrow" },
+      { "src": "cdnn", "page": 89, "from": "GNOMI DOMOKRĄŻCY" }
+    ],
+    "see": ["cdnn-gnom-rasa", "cdnn-bogowie-gnomow"]
+  },
+  {
+    "id": "cdnn-bogowie-gnomow",
+    "title": "Bogowie gnomów: Evawna, Mabyn i Ringil",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["gnomy", "religijne", "kulty", "kapłani"],
+    "places": ["glimdwarrow"],
+    "groups": ["gnomy"],
+    "summary": "Gnomy szanują wszystkich swoich bogów, choć każdy klan ma tradycyjnego opiekuna; przed działaniem z domeny boga odmawiają krótką modlitwę. Na obcych ziemiach odwiedzają świątynie i składają datki, by zapewnić sobie „bezpieczne przejście”. **Gnomi kapłani** korzystają z zasad rozdziału 7 podręcznika podstawowego (Błogosławieństwa i Cuda z tabeli, opisywane w duchu bóstwa).\n\n| Bóg | Domena | Wyznawcy | Ofiary | Błogosławieństwa | Cuda |\n|---|---|---|---|---|---|\n| **Evawna** | handel, podróże, złodziejstwo | domokrążcy, kupcy, złodzieje | złoto, skradzione dobra, artefakty z dalekich krain | Charyzmy, Finezji, Ochrony, Odwagi, Szczęścia, Wytrzymałości | Bogacz, biedak, żebrak, złodziej; Otwarcie; Schronienie Rhyi |\n| **Mabyn** | cienie, magia, zemsta | czarownicy, zabójcy, skrzywdzeni | zabicie wroga gnomów, magiczne artefakty, miecze | Bitwy, Mądrości, Nieustępliwości, Ochrony, Prawości, Wytrzymałości | Maska śmierci, Miecz sprawiedliwości, Nie widziałeś mnie, prawda? |\n| **Ringil** | oszustwo, szpiedzy, zabawa | kuglarze, szarlatani, szpiedzy | sekrety, srebro, wino | Charyzmy, Łowów, Oddechu, Sprytu, Sumienia, Wdzięku | Rączy jeleń; Spryt Ranalda; Ślepa dziewica |\n\n**Evawna** – opiekuńcza gnomka w średnim wieku z koszem dóbr na plecach i sroką na szczycie. Przykazania: 1 moneta z 10 dla Evawny; zarób coś codziennie (handlem lub kradzieżą); nie daj się przyłapać na kłamstwie; nie zostawaj w jednym miejscu dłużej niż miesiąc; kradnij to, co przysłuży się Gnommi, i oddaj klanowi.\n\n**Mabyn** – bez stałej postaci; symbole: popielaty płaszcz, srebrny miecz, spiczasty szary kapelusz (wyznawcy noszą taki strój). Bezgranicznie oddana gnomom, bez skrupułów; kult urósł po zagładzie Glimdwarrow; patronka Straży Dwarrow. Przykazania: chroń gnomie pieczary za wszelką cenę; każda krzywda musi być pomszczona; nie zdradzaj obcym położenia pieczary; ćwicz z mieczem min. godzinę dziennie; ukrywając się, nie daj się wypatrzeć.\n\n**Ringil** – karykaturalny stary błazen w czapce z dzwoneczkami; patron szpiegów, oszustwa i czujności. Przykazania: nie odmawiaj, gdy proszą o zabawienie; tajemnice tylko dla klanu, kultu i wspólników; gdy robi się zbyt poważnie – rozśmieszaj; najlepsza zemsta to dobry dowcip; co tydzień poznaj nowy przydatny sekret.",
+    "refs": [
+      { "src": "cdnn", "page": 89, "from": "BOGOWIE GNOMÓW", "to": "przez ziemię obcych" },
+      { "src": "cdnn", "page": 90 }
+    ],
+    "see": ["cdnn-gnomy-lore", "cdnn-gnom-rasa"]
+  }
+]
