@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ai2-ogrzy-najemnicy",
+    "title": "Ogrzy najemnicy w Starym Świecie",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["ogry", "najemnicy", "historia"],
+    "places": ["tilea", "imperium"],
+    "groups": ["ogry", "wojownicy"],
+    "summary": "Ogry przybyły ze wschodu (pierwsze najazdy na karaki ok. 2000 lat przed Imperium); walczyły dla Sigmara i przeciw niemu, dziś bywają po obu stronach każdej bitwy, zwłaszcza w Tilei. Koczowniczy z natury – wyjadają okolicę i ruszają dalej; wielu czuje żądzę wędrówki („Chciałem se połazić”). Żyją, by **walczyć i jeść**; najemnictwo daje jedno i drugie. W Imperium zwani **Ludojadami** (od Golgfaga). Szybko przejmują obce stroje i zwyczaje, ale martwią się tylko o następny posiłek i reputację wojownika – obelgi wobec umiejętności walki lub pojemności żołądka kończą się przemocą. Strach to dla nich chwilowy dyskomfort, więc Armia Prowincji używa ich jako zapory, wokół której gromadzą się inne oddziały; przestępcy – jako zastraszaczy.\n\n**Zapłata:** rozumieją złoto, gardzą srebrem i brązem (wolą 2 zk niż 60 s). Doświadczony ogr na długim kontrakcie: **1 zk dziennie** + racje (ok. ⅓ krowy i beczka piwa na noc – kolejna ok. 1 zk) i „racje żywnościowe” z pobojowiska. Dopłaty chcą za walkę z nieumarłymi i demonami (zepsute mięso albo nic do zjedzenia). Dobry niziołczy kucharz to najlepsza zachęta.\n\n**Broń i pancerz:** broń ogromna, zużywana do zniszczenia i wyrzucana (zbrojmistrz w armii to kara); ulubiona **maczuga**, często wzmacniana. Pancerza rzadko używają – poza zdobionym **nabrzusznikiem** (zęby Wielkiej Paszczy, herby, trofea).\n\n**Areny:** rytualne walki ogrów (pierwotnie do śmierci i zjedzenia) rozpowszechniły się wszędzie; w 542 KI Marn Wyżymacz odkrył, że nie musi zjadać pokonanego i można wpuszczać zwierzęta. Tileańczycy wciąż płacą za „prawdziwe” walki.",
+    "refs": [
+      { "src": "ai2", "page": 6, "to": "ZABRALI MNIE" },
+      { "src": "ai2", "page": 7 },
+      { "src": "ai2", "page": 8, "to": "ZATRUDNIENIE OGRA" },
+      { "src": "ai2", "page": 9, "to": "Och, być ogrem" },
+      { "src": "ai2", "page": 11, "to": "POTĘŻNE" },
+      { "src": "ai2", "page": 12, "to": "ŚWIĘTY DÓŁ" },
+      { "src": "ai2", "page": 12, "from": "Zakres prowadzonych", "to": "Dom daleko od domu" }
+    ],
+    "see": ["ai2-ogry-zatrudnienie", "ai2-ogry-os-czasu", "ai2-ogry-enklawy"]
+  },
+  {
+    "id": "ai2-ogry-zatrudnienie",
+    "title": "Zatrudnienie ogra (najmici)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["ogry", "najemnicy", "ceny"],
+    "groups": ["ogry"],
+    "summary": "| Najmita | Szybka robota | Dniówka | Na tydzień | Uwagi |\n|---|---|---|---|---|\n| Robotnik | 2 s | 6 s | 2 zk | lepiej przy towarach niejadalnych |\n| Najemnik | 6 s | 1 zk | 6 zk | lojalny, dopóki jest jedzenie |\n| Ochroniarz | 8 s | 1 zk 6 s | 8 zk | wykrywa trucizny w jedzeniu… i zjada danie w całości |\n\nCeny bez jedzenia: **+10 s dziennie** u renomowanego rzeźnika (dolna granica – ogr zje i za 1 zk dziennie, jeśli może); pomysłowi Bohaterowie mogą karmić ogra inaczej.",
+    "refs": [
+      { "src": "ai2", "page": 8, "from": "ZATRUDNIENIE OGRA", "to": "PRZYPADKOWY KRÓL" }
+    ],
+    "see": ["zakupy-najmici", "ai2-ogrzy-najemnicy"]
+  },
+  {
+    "id": "ai2-ogry-os-czasu",
+    "title": "Oś czasu ogrzych najemników",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["ogry", "historia"],
+    "places": ["tilea", "nuln", "altdorf", "bretonnia"],
+    "groups": ["ogry"],
+    "summary": "- **−1957 KI** – ogry napadające na karaki chcą piwa, jedzenia… i krasnoludów, nie złota.\n- **ok. −300 KI** – plemiona z przyszłego Averlandu płacą ogrom bydłem i łupami.\n- **1–30 KI** – Sigmar czyni z ogrów podstawę sił („wielki szczapowaty Sigmar organizuje okazałe uczty”).\n- **475 KI** – bitwa pod Pugno: najemnicy (wielu ogrów) ratują Tileę przed zielonoskórymi.\n- **542 KI** – Marn Wyżymacz zmienia walki na arenach.\n- **1123–1124 KI** – Mandred wynajmuje ogry przeciw skavenom; Nogrud Nigdy Syty: „Mam dość szczurów”.\n- **1525–1528 KI** – ogrzy łowcy oczyszczają Las Cieni z bestii Gorthora.\n- **1712 KI** – gladiator Igdrol Żelazny Kikut zabija (i zjada) dwie wywerny Gorbada pod Altdorfem.\n- **2006 KI** – Leonardo przebudowuje Koloseum w Remas z pomocą rad Brognala Bykotłuka.\n- **2302–2304 KI** – całe plemiona walczą w Wielkiej Wojnie; część zostaje (Dolina Chrząstek).\n- **2309 KI** – Jungfreudowie używają ogrów z Doliny Chrząstek przeciw Parravonowi.\n- **2342 KI** – ogry zjadają 19 rumaków księcia Amoux z Parravonu – szlachta Bretonii ich nie zatrudnia (kupcy tak).\n- **2475/2487 KI** – Tłuściusz Złoty Ząb, Wszech-Tyran: złoto równe czerwonemu mięsu.\n- **2499 KI** – Hrothyogg broni Nuln przed skavenami, żąda zapłaty w prochu.",
+    "refs": [
+      { "src": "ai2", "page": 10 }
+    ],
+    "see": ["ai2-ogrzy-najemnicy"]
+  },
+  {
+    "id": "ai2-ogry-enklawy",
+    "title": "Ogry w Imperium – Dolina Chrząstek, „Czerwone Zęby”, sławni najemnicy",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["ogry", "najemnicy", "karczmy"],
+    "places": ["gory-szare", "nuln", "ostermark", "tilea"],
+    "groups": ["ogry"],
+    "summary": "**Dolina Chrząstek** – największa ogrza enklawa poza wschodem, w południowych Górach Szarych, założona po Wielkiej Wojnie przez ocalałych (podobno z pochwałami od Magnusa); chroniona zaspami i chęcią zjadania intruzów. Otwarta dla ogrów, które zostawią plemienne spory. Kontakt: niziołek Edelard „Ed” Przenajpiwszy z gospody **„Mosiężny Dzik”** w Nuln.\n\n**Tawerna „Czerwone Zęby”** w Bechafen – Tileańczyk Ruggero Stalowe Oko (były najemnik i gladiator) zbudował ją dla ogrów: wielkie sale, loże, przeciętne piwo i krwiste szaszłyki. „Uważaj na palce i miej nadzieję, że masz mocny żołądek”.\n\n**Sławni:**\n- **Golgfag Ludojad** – zjadł pracodawcę w Tilei; w 2510 KI urwał rękę wodzowi Gnashrakowi i oddał go w łańcuchach Ungrimowi Żelaznej Pięści, po czym okradł skarbiec Karak Kadrin (nagroda za informacje). Do 2518 KI „Ludojad” = ogrzy najemnik.\n- **Kapitan Hrothyogg** – jedyny, który pokonał Golgfaga w jedzeniu; cichy, cierpliwy, mistrz „strategicznych renegocjacji”, ceniony taktyk (Miecze do Wynajęcia).\n- **Isrogdal Naglący** – gladiator jedzący przeciwników w trakcie walki, dziś łamignat półświatka (Ogr, Oprych, były Pięściarz – Srebro 1).\n- **Ugrik Zbłąkana** – trafiona kulą armatnią z napisem „Zwrócić do nadawcy”, zrobiła z niej maczugę i idzie do Nuln (Ogr, Banitka – Brąz 2).\n\n| | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Ugrik | 6 | 48 | 30 | 53 | 50 | 22 | 33 | 25 | 25 | 33 | 22 | 36 |\n| Isrogdal | 6 | 41 | 32 | 58 | 52 | 11 | 32 | 25 | 22 | 33 | 26 | 36 |\n\nUgrik: Broń (Maczuga) +9, Pancerz (3, Nabrzusznik), Strzelanie (Łuk) +8 (50). Isrogdal: Broń (Kastet, Maczuga) +9, Pancerz 5 (nabrzusznik i kolcza). Oba: Bardzo Silny, Duży, Nałóg (Jedzenie), Odporny na (Chaos, Spożyte Trucizny), Widzenie w Ciemności.",
+    "refs": [
+      { "src": "ai2", "page": 12, "from": "Dom daleko od domu" },
+      { "src": "ai2", "page": 13 },
+      { "src": "ai2", "page": 14 }
+    ],
+    "see": ["ai2-ogrzy-najemnicy", "ai2-ogry-zaczepki"]
+  },
+  {
+    "id": "ai2-ogry-zaczepki",
+    "title": "Zaczepki z ogrami (Archiwa Imperium II)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["ogry"],
+    "groups": ["ogry", "niziolki", "kult-shallyi"],
+    "summary": "- **Zabrali mi niziołka!** – ogr Napchany Bebech rozbija miasteczko, szukając kucharki Pandry Ashfield, porwanej przez ogra Mauncha Szerokiego do jaskini; niziołka ma dość ogrów, a walka ogrów zniszczy osadę.\n- **Przypadkowy król podziemia** – kupiec Hans Buttlemur wynajął ogra Morgn’n’tharna; aby go wykarmić, przejął gangi i półświatek. Chce się wyplątać; ogr nie ma nic przeciw nowej marionetce.\n- **Potężne przechwałki** – Thoggall i Yur’n’gut rywalizują o tytuł najwyższego i najszerszego; miasto stoi, karczmy zamknięte; jeden zerka na konia Margretty Tolwasser, Bette.\n- **Święty dół** – ogr Mentag Obejmujący urządza uczty „ku czci starej babki”; goście mają sny i kopią doły z ofiarami z mięsa – kult Shallyi chce wyjaśnień.",
+    "refs": [
+      { "src": "ai2", "page": 6, "from": "ZABRALI MNIE" },
+      { "src": "ai2", "page": 8, "from": "PRZYPADKOWY KRÓL" },
+      { "src": "ai2", "page": 11, "from": "POTĘŻNE" },
+      { "src": "ai2", "page": 12, "from": "ŚWIĘTY DÓŁ", "to": "Zakres prowadzonych" }
+    ],
+    "see": ["ai2-ogrzy-najemnicy"]
+  }
+]

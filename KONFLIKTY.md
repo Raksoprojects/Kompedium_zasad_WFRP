@@ -8,6 +8,11 @@ _Brak._
 
 ## Tematy z kilkoma wariantami
 
+### postac-rasa-losowanie
+
+- [Podręcznik główny] **Wybór rasy – Tabela losowania Rasy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 24–25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Losowanie rasy z ogrami (Archiwa Imperium II)** – Archiwa Imperium, Tom II, s. 18 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+
 ### cecha-stworzenia-niestabilny
 
 - [Modyfikacje podstawki] **Niestabilny (Grupowa Przewaga)** – Pod Bronią, s. 135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)

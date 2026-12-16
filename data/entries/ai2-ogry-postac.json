@@ -1,0 +1,171 @@
+[
+  {
+    "id": "ai2-ogr-rasa",
+    "title": "Ogr jako Bohater Gracza",
+    "category": "postac",
+    "kind": "rasa",
+    "tags": ["ogry", "tworzenie postaci", "rasy"],
+    "groups": ["ogry"],
+    "facts": { "Szybkość": "6", "Punkty Przeznaczenia": "0", "Punkty Bohatera": "3", "Dodatkowe punkty": "1", "Żywotność": "(BS + 2×BWt + BSW) × 2", "Wiek": "5k10+15 (żyją ok. 120 lat)", "Wzrost": "4k10+235 cm" },
+    "summary": "Prawie 3 m wzrostu, ok. 450 kg; dumni z brzuchów (w nich leży większość organów, chroniona splotem mięśni zamiast żeber). Głośne, chciwe, chełpliwe, skore do gniewu, prostolinijne – metafory je frustrują. Imperialne ogry mówią reikspielem i przejmują lokalne zwyczaje.\n\n| Cecha | Rzut |\n|---|---|\n| WW | 2k10+20 |\n| US | 2k10+10 |\n| S | 2k10+35 |\n| Wt | 2k10+35 |\n| I | 2k10 |\n| Zw | 2k10+15 |\n| Zr | 2k10+10 |\n| Int | 2k10+10 |\n| SW | 2k10+20 |\n| Ogd | 2k10+10 |\n\n**Umiejętności rasowe** (3 po 5 i 3 po 3 Rozwinięcia): Atletyka, Broń Biała (Bijatyka), Broń Biała (Podstawowa), Język (Grumbarth), Mocna Głowa, Nawigacja, Odporność, Sztuka Przetrwania, Tropienie, Wiedza (Ogry), Występy (Gawędziarstwo), Zastraszanie.\n\n**Talenty rasowe:** Cios Poniżej Pasa, **Duży**, **Nałóg (Jedzenie)**, Niezwykle Odporny albo Bardzo Silny, Odporny na (Chaos), Odporny na (Spożyte Trucizny), Widzenie w Ciemności.\n\n**Nie głupi, tylko prostolinijny:** bez zgody MG ogr nie może mieć Umiejętności i Talentów opartych na pisaniu lub skomplikowanym artyzmie ani zaawansowanej Wiedzy (wyjątki się zdarzają).\n\n**Mutacje:** Ciało 01–10, Umysł 11–100. Ogry nie boją się mutantów.\n\n**Szczegóły:** oczy (2k10): 2 szary, 3 zielony, 4 bursztynowy, 5–7 piwny, 8–11 brązowy, 12–14 ciemnobrązowy, 15–17 sjena, 18 czarny, 19 fioletowo-czarny, 20 niebiesko-czarny. Włosy (2k10): 2 brąz, 3 rudobrązowy, 4 gliniany, 5–7 sjena, 8–11 ciemnoczerwony, 12–14 ciemny brąz, 15–17 czarny, 18 ciemny grafit, 19 kruczoczarny, 20 niebieskoczarny. Imiona – reiklandzkie albo z dwóch członów k100 (np. Gorg + ulloo); przydomki i imiona klanowe (Złoty Ząb, Okogryz, Bykożerca).",
+    "refs": [
+      { "src": "ai2", "page": 15 },
+      { "src": "ai2", "page": 16, "to": "Historia ogrów" },
+      { "src": "ai2", "page": 18, "from": "OGRY I MUTACJE" },
+      { "src": "ai2", "page": 20, "to": "NOWE TALENTY" },
+      { "src": "ai2", "page": 21 },
+      { "src": "ai2", "page": 22 }
+    ],
+    "see": ["ai2-ogr-profesje", "talent-duzy", "talent-nalog", "ai2-ogr-rozmiar", "ai2-ogr-wielkie-imiona", "ai2-ogr-uwagi-mg"]
+  },
+  {
+    "id": "ai2-rasa-losowanie",
+    "title": "Losowanie rasy z ogrami (Archiwa Imperium II)",
+    "category": "postac",
+    "kind": "tabela",
+    "topic": "postac-rasa-losowanie",
+    "tags": ["ogry", "tworzenie postaci", "rasy"],
+    "summary": "| k100 | Rasa |\n|---|---|\n| 01–89 | Człowiek |\n| 90–93 | Niziołek |\n| 94–97 | Krasnolud |\n| 98 | **Ogr** |\n| 99 | Wysoki elf |\n| 100 | Leśny elf |\n\n+20 PD za przyjęcie pierwszej wylosowanej rasy.",
+    "refs": [
+      { "src": "ai2", "page": 18, "from": "Rasa", "to": "Klasy i profesje" }
+    ],
+    "see": ["postac-rasa-losowanie", "ai2-ogr-rasa"]
+  },
+  {
+    "id": "ai2-ogr-profesje",
+    "title": "Profesje ogrów (tabela losowa)",
+    "category": "profesje",
+    "kind": "tabela",
+    "tags": ["ogry", "profesje", "tworzenie postaci"],
+    "groups": ["ogry"],
+    "summary": "| k100 | Profesja | Klasa |\n|---|---|---|\n| 01 | Ogrzy Rzeźnik | Uczeni |\n| 02 | Rzemieślnik | Mieszczanie |\n| 03–04 | Żebrak | Mieszczanie |\n| 05–06 | Szczurołap | Mieszczanie |\n| 07–12 | Strażnik | Mieszczanie |\n| 13 | Służący | Dworzanie |\n| 14 | Zarządca | Pospólstwo |\n| 15–21 | Łowca | Pospólstwo |\n| 22–23 | Górnik | Pospólstwo |\n| 24–26 | Pasterz Nosorożników | Pospólstwo |\n| 27–29 | Łowca Nagród | Wędrowcy |\n| 30–32 | Kuglarz | Wędrowcy |\n| 33–39 | Domokrążca | Wędrowcy |\n| 40 | Żeglarz | Wodniacy |\n| 41–43 | Doker | Wodniacy |\n| 44–47 | Hiena Cmentarna | Łotrzy |\n| 48–56 | Banita | Łotrzy |\n| 57–61 | Rekieter | Łotrzy |\n| 62–68 | Ochroniarz | Wojownicy |\n| 69–79 | Gladiator | Wojownicy |\n| 80–84 | Oprych | Wojownicy |\n| 85–91 | Ludojad | Wojownicy |\n| 92–100 | Żołnierz | Wojownicy |\n\nKsiążka opisuje, jak ogr wykonuje każdą z nich (zarządca – trudno go przegonić spod drzwi, ale oszustwa podatkowe częste; żebrak – ulica pełna „darmowego jedzenia”; szczurołap zjada szczury; żeglarz szuka drugiej Wielkiej Paszczy – morskiego wiru; ochroniarz nie mieści się w lokalach) oraz awanse do wyższych Profesji (skrytobójca, bosman, szampierz sądowy, oficer, legenda areny, kapitan statku, łowca czarownic…).",
+    "refs": [
+      { "src": "ai2", "page": 18, "from": "Klasy i profesje", "to": "OGRY I MUTACJE" },
+      { "src": "ai2", "page": 19 },
+      { "src": "ai2", "page": 25, "from": "ROZWÓJ OGRZEGO" }
+    ],
+    "see": ["ai2-ogr-rasa", "profesja-ludojad", "profesja-pasterz-nosoroznikow", "profesja-ogrzy-rzeznik"]
+  },
+  {
+    "id": "talent-duzy",
+    "title": "Duży",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "rozmiar"],
+    "facts": { "Maksimum": "1", "Źródło": "Archiwa Imperium II" },
+    "summary": "Jesteś znacznie większy niż większość ludów Starego Świata – Rozmiar **Duży** (zasady Rozmiaru, PG s. 340). Talent rasowy ogrów.",
+    "refs": [
+      { "src": "ai2", "page": 20, "from": "Duży", "to": "Nałóg (Obiekt)" }
+    ],
+    "see": ["ai2-ogr-rozmiar", "cecha-stworzenia-rozmiar"]
+  },
+  {
+    "id": "talent-nalog",
+    "title": "Nałóg (Obiekt)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "psychologia", "ogry"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "SW przy opieraniu się obiektowi nałogu", "Źródło": "Archiwa Imperium II" },
+    "summary": "Cierpisz na Czynnik Psychologiczny **Nałóg**; każde wykupienie to nowy nałóg (Alkohol, Jedzenie, Narkotyki, Przyjemność…).",
+    "refs": [
+      { "src": "ai2", "page": 20, "from": "Nałóg (Obiekt)", "to": "NOWY CZYNNIK" }
+    ],
+    "see": ["psychologia-nalog"]
+  },
+  {
+    "id": "psychologia-nalog",
+    "title": "Nałóg (Czynnik Psychologiczny)",
+    "category": "psychologia",
+    "kind": "zasada",
+    "tags": ["psychologia", "ogry"],
+    "facts": { "Źródło": "Archiwa Imperium II" },
+    "summary": "Pobłażanie nałogowi jest niezdrowe (obżarstwo aż do choroby). W konfrontacji z Obiektem – **Test Psychologii**; porażka: natychmiast oddajesz się Nałogowi, porzucając wszystko, i dostajesz **1 poziom Zmęczenia**. Na koniec każdej Rundy możesz ponowić Test, by się wyrwać. Świadkowie: **−20 do Testów Ogłady** wobec nich. Za każdy pełny dzień bez Nałogu – kumulatywnie **−20** do Testów Psychologii, dopóki mu nie ulegniesz.",
+    "refs": [
+      { "src": "ai2", "page": 20, "from": "NOWY CZYNNIK" }
+    ],
+    "see": ["talent-nalog", "psychologia-testy"]
+  },
+  {
+    "id": "ai2-ogr-wielkie-imiona",
+    "title": "Wielkie Imiona ogrów",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["ogry", "reputacja"],
+    "groups": ["ogry"],
+    "summary": "Tytuł nadawany przez innego ogra za prawdziwy czyn – przypisanie sobie niezasłużonego to gorzej niż świętokradztwo. MG rozważa nadanie, gdy ogr wyda lub zdobędzie Punkt Przeznaczenia albo dokona potężnego wyczynu. Wśród ogrów daje **+20 do Zastraszania i Charyzmy**. Przykłady: **Pielgrzym Paszczy** (widział Wielką Paszczę), **Połykacz Demonów**, **Łamacz Olbrzymów**, **Ciskacz Duchów**, **Śmierci Wydarty**, **Długonogi** (przemierzył świat), **Bestiobójca** (sam zabił potężną bestię), **Niespokojny Brzuch** (wyczyn siły gołymi rękami).",
+    "refs": [
+      { "src": "ai2", "page": 23, "to": "Tchnij życie w ogra" }
+    ],
+    "see": ["ai2-ogr-rasa"]
+  },
+  {
+    "id": "ai2-ogr-tlo",
+    "title": "Tchnij życie w ogra – pytania o postać",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["ogry", "tworzenie postaci"],
+    "groups": ["ogry", "niziolki"],
+    "summary": "- **Skąd jesteś?** Większość z Królestw Ogrów; imperialne ogry rodzą się w Imperium, mają imperialne imiona i są obywatelami.\n- **Rodzina:** w Górach Lamentu życie to rywalizacja (rodziny rosną i maleją z powodzeniem klanu); w Imperium zniechęca się do zjadania słabszego rodzeństwa.\n- **Dlaczego odszedłeś?** Żądza wędrówki; ludzcy przybrani rodzice wysyłają je w świat, bo w wieku 10 lat są wyższe od człowieka i drogie w utrzymaniu.\n- **Przyjaciele:** często niziołki – wspólne uprzedzenia (i może wspólne pochodzenie; teoria Albrechta z Nuln, spalonego w 1301 KI).\n- **Pragnienia:** duże i namacalne (zamek nad Reikiem, sława w Altdorfie, spróbować każdego zwierzęcia).\n- **Religia:** kulty nie ufają ogrom, ale bywają ogry sigmaryci, ulrykanie, a nawet shallyańscy mnisi zjadający zadżumione trupy. Wielka Paszcza zawsze w brzuchu.\n- **Przygody:** żądza wędrówki, chciwość, głód – nie wymagaj rozbudowanej motywacji.",
+    "refs": [
+      { "src": "ai2", "page": 23, "from": "Tchnij życie w ogra" },
+      { "src": "ai2", "page": 24 },
+      { "src": "ai2", "page": 25, "to": "ROZWÓJ OGRZEGO" },
+      { "src": "ai2", "page": 17, "to": "Ogry o niziołkach" }
+    ],
+    "see": ["ai2-ogr-rasa", "postac-motywacja"]
+  },
+  {
+    "id": "ai2-ogr-przykladowi",
+    "title": "Przykładowi ogrzy Bohaterowie: Nazzaalta Przechwałka, Artur Młotostopy",
+    "category": "postac",
+    "kind": "bn",
+    "tags": ["ogry", "bn"],
+    "places": ["ubersreik", "altdorf", "karak-azgaraz"],
+    "groups": ["ogry"],
+    "summary": "**Nazzaalta Przechwałka** – Doker (500 PD), urodzona na statku, porzucona pod mostem w Ubersreiku, wychowana przez gangi dokerów; gawędziarka, czasem łamie komuś nogi na zlecenie.\n\n| | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Nazzaalta | 6 | 36 | 17 | 49 | 43 | 21 | 28 | 26 | 25 | 29 | 19 | 28 |\n| Artur | 6 | 29 | 19 | 68 | 61 | 3 | 21 | 36 | 25 | 36 | 26 | 42 |\n\n**Artur Młotostopy** – Rzemieślnik (1000 PD), kowal nabrzuszników z odciskiem swojej stopy; marzy o zdobyciu Karak Azgaraz i zjedzeniu „chodzących szynek”. Jego nabrzuszniki stały się modą wśród altdorfskiej szlachty (wieszają je i jedzą na nich) – a pieniądze przyciągają ogry do jego „armii”.",
+    "refs": [
+      { "src": "ai2", "page": 26 }
+    ],
+    "see": ["ai2-ogr-rasa"]
+  },
+  {
+    "id": "ai2-ogr-uwagi-mg",
+    "title": "Ogry w drużynie – uwagi dla MG",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["ogry", "porady mg"],
+    "summary": "Łatwo dodać ogra do kampanii (kocha wędrówki, potrzebuje pieniędzy, przywiązuje się, zwłaszcza do niziołków), ale ustal to z całą grupą – w podręczniku głównym ich nie ma celowo. **Czy są zbyt potężne? Tak** – za to nie czytają, nie liczą, źle radzą sobie z pieniędzmi i kosztują fortunę; pozwalają innym grać Uczonymi czy Mieszczanami. Rozmiar to okazja do scen (czołganie się w kanałach), nie wykluczenie. Ogry budzą strach i podejrzliwość – utrudnia to rozmowy i dyskrecję; jeśli to psuje zabawę, zbagatelizuj ten aspekt.",
+    "refs": [
+      { "src": "ai2", "page": 27 },
+      { "src": "ai2", "page": 28, "to": "ROZMIAR MA ZNACZENIE" }
+    ],
+    "see": ["ai2-ogr-rasa", "ai2-ogr-rozmiar"]
+  },
+  {
+    "id": "ai2-ogr-rozmiar",
+    "title": "Rozmiar ma znaczenie – ogr w walce",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["ogry", "rozmiar", "walka"],
+    "summary": "Skrót zasad Rozmiaru (PG s. 340) dla Dużego ogra:\n- **Obrażenia:** broń ogra wobec Średnich – Zaleta **Przebijająca** (Obrażenia wg kości jedności albo PS); wobec Małych dodatkowo **Druzgocząca** i Obrażenia **×2**.\n- **Śmiertelny cios:** po udanym trafieniu mniejszego wroga ogr może wejść na jego miejsce i zaatakować innego – do BWW razy, każdego celu raz; cel nie musi zginąć.\n- **Obrona przed ogrem:** Średni **−2 PS**, Mali **−4 PS** do Testów Walki Wręcz w obronie (nie dotyczy Uniku itp.).\n- **Strach:** wrogi ogr budzi Strach u Średnich, Grozę u Małych.\n- Ogr nie musi wykonywać Odwrotu od mniejszych; za 1 Przewagę może zaatakować mniejszego Bijatyką za +BS+0.\n- Średni i Mali mają **+10** do trafienia ogra wręcz i z dystansu.",
+    "refs": [
+      { "src": "ai2", "page": 28, "from": "ROZMIAR MA ZNACZENIE", "to": "WYPOSAŻENIE OGRA" }
+    ],
+    "see": ["cecha-stworzenia-rozmiar", "talent-duzy", "walka-rozmiar"]
+  },
+  {
+    "id": "ai2-ogr-wyposazenie",
+    "title": "Wyposażenie ogrów (broń, nabrzusznik, amunicja)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["ogry", "broń biała", "broń zasięgowa", "pancerz"],
+    "groups": ["ogry"],
+    "summary": "Zwykłe wyposażenie bywa w ogrzych rozmiarach (cięższe, bez innych efektów). Obciążenie broni ogrów podano już dla ogra. Dla Średnich prawie bezużyteczne.\n\n**Broń biała**\n\n| Broń | Cena | Obc. | Dost. | Dł. | Obr. | Zalety/Wady |\n|---|---|---|---|---|---|---|\n| Ogrza maczuga | 1 zk | 2 | Pow. | Średnia | +BS+4 | specjalna |\n| Żelazna pięść | 4 zk | 2 | Ogr. | Krótka | +BS+3 | Tarcza 1, Parująca |\n| (2R) Duża ogrza maczuga | 5 zk | 6 | Pow. | Długa | +BS+6 | Przebijająca, specjalna |\n\n**Broń zasięgowa**\n\n| Broń | Cena | Obc. | Dost. | Zasięg | Obr. | Zalety/Wady |\n|---|---|---|---|---|---|---|\n| Wielki oszczep | 6 s | 2 | Ogr. | BS×3 | +BS+4 | Nadziewający |\n| (2R) Miotacz ołowiu | 14 zk | 8 | Egz. | 50 | +10 | Niebezpieczny, Przeładowanie 5 |\n| Ogrzy pistolet | 9 zk | 3 | Egz. | 20 | +8 | Pistolet, Przeładowanie 1 |\n| Wyrzutnia harpunów | 8 zk | 5 | Egz. | 20 | +10 | Unieruchamiający, Przeładowanie 2 |\n| Pułapka łańcuchowa | 1 zk | 2 | Ogr. | BS×2 | +7 | Unieruchamiająca |\n\nBroń prochowa ma też Prochową i Przebijającą.\n\n**Pancerz:** Ogrzy nabrzusznik – 20 zk, Obc. 4, Rzadki, korpus 3 PP, Nieprzebijalny (płytowy: −10 do Skradania; pasuje tylko na ogra).\n\n**Amunicja:** pocisk do miotacza ołowiu (12) – 4 s, połowa zasięgu, Odłamkowy 3; kula do miotacza (1) – 1 zk (w tym 2 s prochu; kulę można odzyskać), +4, Druzgocząca, Nadziewająca, Przekłuwająca; harpun (6) – 5 s, Nadziewający.\n\n**Opisy:** maczugę można dostosować – metalowe płytki (Ogłuszająca), zardzewiałe kolce (Przekłuwająca), ostrza z odzysku (Rąbiąca). Żelaznej pięści nie da się wytrącić; ręka może trzymać broń. Miotacz ołowiu – ogrza armata ładowana czymkolwiek (kule bywają nazywane jak towarzysze). Ogrzy pistolet służy też jako Broń Ręczna (psuje się tylko przy Pechu). Wyrzutnia harpunów – Broń Zasięgowa (Kusza) lub (Oplątująca); bez liny zasięg 60, bez Unieruchamiającej. Pułapkę łańcuchową się rzuca.",
+    "refs": [
+      { "src": "ai2", "page": 28, "from": "WYPOSAŻENIE OGRA" },
+      { "src": "ai2", "page": 29 },
+      { "src": "ai2", "page": 30 }
+    ],
+    "see": ["ai2-ogr-rasa", "ai2-ogr-rozmiar"]
+  }
+]

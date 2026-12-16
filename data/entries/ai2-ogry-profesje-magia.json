@@ -1,0 +1,86 @@
+[
+  {
+    "id": "profesja-ludojad",
+    "title": "Ludojad",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "najemnicy"],
+    "groups": ["wojownicy", "ogry"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "ogr", "Ścieżka": "Świeże Mięso (Brąz 3) → Ludojad (Srebro 1) → Ludojad Miażdżyciel (Srebro 3) → Kapitan Ludojadów (Srebro 5)" },
+    "summary": "*Wędrowni ogrzy najemnicy – najczęściej spotykane w Imperium ogry; nazwa od Golgfaga Ludojada.*\n\n**1. Świeże Mięso** – Brąz 3\n- **Cechy:** Walka Wręcz, Siła, Wytrzymałość\n- **Umiejętności:** Atletyka, Broń Biała (Podstawowa), Hazard, Język (Bitewny), Mocna Głowa, Odporność, Opanowanie, Sztuka Przetrwania, Unik, Zastraszanie\n- **Talenty:** Cios Poniżej Pasa, Groźny, Mocne Plecy, Tragarz\n- **Wyposażenie:** sztylet, kawał mięsa, pragnienie wędrówki\n\n**2. Ludojad** – Srebro 1\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Biała (Bijatyka), Broń Biała (Dwuręczna), Broń Zasięgowa (Prochowa), Plotkowanie, Wiedza (Lokalna), Występy (Ryk)\n- **Talenty:** Etykieta (Szczapowaci), Obieżyświat, Silny Cios, Szybkie Przeładowanie\n- **Wyposażenie:** broń dwuręczna albo ogrzy pistolet, ubranie w lokalnym stylu, nabrzusznik\n\n**3. Ludojad Miażdżyciel** – Srebro 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Broń Biała (Dowolna), Dowodzenie, Intuicja, Jeździectwo (Nosorożniki)\n- **Talenty:** Bitewny Refleks, Celny Strzał, Straszny, Twardziel\n- **Wyposażenie:** oddział najemników, szacunek\n\n**4. Kapitan Ludojadów** – Srebro 5\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Zasięgowa (Dowolna), Język (Dowolny)\n- **Talenty:** Atak Wyprzedzający, Mistrz Walki, Wódz, Wściekły Atak\n- **Wyposażenie:** kontrakt najemniczy, wysłużony nabrzusznik\n\nTylko dla ogrów. Ogr zamiast Jeździectwa (Konie) wybiera Jeździectwo (Nosorożniki).",
+    "refs": [
+      { "src": "ai2", "page": 35 }
+    ],
+    "see": ["ai2-ogr-rasa", "ai2-ogrzy-najemnicy", "ai2-ogr-profesje"]
+  },
+  {
+    "id": "profesja-pasterz-nosoroznikow",
+    "title": "Pasterka Nosorożników",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "zwierzęta"],
+    "groups": ["pospolstwo", "ogry"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "ogr", "Ścieżka": "Łapaczka Nosorożników (Srebro 1) → Pasterka Nosorożników (Srebro 3) → Poskramiaczka Nosorożników (Srebro 5) → Mistrzyni Nosorożników (Złoto 1)" },
+    "summary": "*Ogry, które potrafią nie zjeść stada – hodują nosorożniki do pracy, wojny i na mięso; prestiżowa profesja Gór Lamentu.*\n\n**1. Łapaczka Nosorożników** – Srebro 1\n- **Cechy:** Umiejętności Strzeleckie, Siła, Wytrzymałość\n- **Umiejętności:** Atletyka, Broń Biała (Podstawowa), Broń Zasięgowa (Oplątująca), Mocna Głowa, Odporność, Percepcja, Przekupstwo, Skradanie (Wieś), Unik, Zastawianie Pułapek\n- **Talenty:** Chodu!, Doświadczony Wędrowiec (Góry), Strzelec Wyborowy, Włóczykij\n- **Wyposażenie:** plecak, Broń Ręczna, skórzana kurta, arkan\n\n**2. Pasterka Nosorożników** – Srebro 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Broń Zasięgowa (Miotana), Opieka nad Zwierzętami, Oswajanie, Tresura (Nosorożniki), Tropienie, Wiedza (Nosorożniki)\n- **Talenty:** Nieustraszony (Duże Zwierzęta), Tragarz, Urodzony w Siodle, Waleczne Serce\n- **Wyposażenie:** wyrzutnia harpunów albo wielki oszczep, futra z nosorożnika\n\n**3. Poskramiaczka Nosorożników** – Srebro 5\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Jeździectwo (Nosorożniki), Sztuka Przetrwania, Opanowanie, Zastraszanie\n- **Talenty:** Nieugięty, Obieżyświat, Rozproszenie Uwagi, Woltyżerka\n- **Wyposażenie:** nabrzusznik z czaszki nosorożnika, nosorożnik, juki\n\n**4. Mistrzyni Nosorożników** – Złoto 1\n- **Cechy:** Zwinność\n- **Umiejętności:** Dowodzenie, Intuicja\n- **Talenty:** Hulaka, Inspirujący, Morderczy Atak, Straszny\n- **Wyposażenie:** stado nosorożników albo innych dużych zwierząt, gospodarstwo albo prawo wypasu\n\nW Imperium rzadcy – stada zwykle zostają po drodze w brzuchach innych plemion; ci z nosorożnikiem są cenieni jako ciężka kawaleria.",
+    "refs": [
+      { "src": "ai2", "page": 36 }
+    ],
+    "see": ["ai2-nosoroznik", "ai2-ogr-profesje"]
+  },
+  {
+    "id": "profesja-ogrzy-rzeznik",
+    "title": "Ogrzy Rzeźnik",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "czarowanie"],
+    "groups": ["uczeni", "ogry", "magowie"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "ogr", "Ścieżka": "Pomywacz (Brąz 3) → Ogrzy Rzeźnik (Srebro 1) → Mędrzec Paszczy (Srebro 2) → Mistrz Rzezi (Srebro 4)" },
+    "summary": "*Kapłan-mistyk Wielkiej Paszczy: modlitwą jest wieszanie tusz i krojenie mięsa. Wybierany w dzieciństwie, często zdobywa Wielkie Imię Pielgrzyma Paszczy.*\n\n**1. Pomywacz** – Brąz 3\n- **Cechy:** Walka Wręcz, Wytrzymałość, Siła Woli\n- **Umiejętności:** Broń Biała (Podstawowa), Język (Magiczny), Modlitwa, Mocna Głowa, Odporność, Plotkowanie, Rzemiosło (Rzeźnik), Sztuka Przetrwania, Wspinaczka, Zastraszanie\n- **Talenty:** Magia Prosta, Mocne Plecy, Nieubłagany, Szósty Zmysł\n- **Wyposażenie:** fartuch rzeźnika, Broń Ręczna (tasak albo pobijak)\n\n**2. Ogrzy Rzeźnik** – Srebro 1\n- **Cechy:** Zręczność\n- **Umiejętności:** Broń Zasięgowa (Miotana), Rzemiosło (Gotowanie), Sekretne Znaki (Wielkiej Paszczy), Splatanie Magii (Azyr, Ghur lub Shyish), Sztuka (Rzeźnictwo), Wiedza (Wielka Paszcza)\n- **Talenty:** Magia Tajemna (Wielkiej Paszczy), Święte Wizje, Wyczulony Zmysł (Smak), Zmysł Magii\n- **Wyposażenie:** rzeźbione kości zwierząt (księga zaklęć), narzędzia pracy (Rzeźnika)\n\n**3. Mędrzec Paszczy** – Srebro 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Intuicja, Leczenie, Percepcja, Występy (Przemowy)\n- **Talenty:** Mag Bitewny, Percepcja Magiczna, Silny Cios, Straszny\n- **Wyposażenie:** uczeń Rzeźnika, zakrwawiona sakwa z 10 ezoterycznymi składnikami, kolekcja czaszek\n\n**4. Mistrz Rzezi** – Srebro 4\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Język (Dowolny), Wiedza (Magia)\n- **Talenty:** Inspirujący, Porywająca Gorliwość, Rozpoznanie Artefaktu, Wykrywanie Magii\n- **Wyposażenie:** jaskinia albo inne legowisko, oddani wyznawcy Wielkiej Paszczy, niemożliwy do zaspokojenia głód",
+    "refs": [
+      { "src": "ai2", "page": 37 }
+    ],
+    "see": ["ai2-magia-ogrow", "ai2-tradycja-wielkiej-paszczy", "ai2-ogr-profesje"]
+  },
+  {
+    "id": "ai2-magia-ogrow",
+    "title": "Magia ogrów i ogrzy zaklinacze",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["ogry", "czarowanie", "składniki"],
+    "groups": ["ogry", "magowie"],
+    "summary": "Magia ogrów łączy się z kultem. **Ogniobrzuchy** (Ognista Paszcza) splatają Aqshy brzuchem – graj zmodyfikowanym Czarodziejem z Magią Tajemną (Ognia). **Ogrzy Rzeźnicy** (Wielka Paszcza) – moc z tych samych Wiatrów, podobna do Tradycji Śmierci, Zwierząt i Niebios.\n\n**Ogrzy zaklinacze:** uczą się tylko Tradycji **Wielkiej Paszczy, Niebios, Śmierci i Zwierząt** (Ogniobrzuchy – Ognia); mogą rzucać Powszechną Magię Tajemną. **Język (Magiczny) liczą od Wytrzymałości**, nie Inteligencji.\n\n**Mięso:** każde zaklęcie wymaga mięsa (plaster, tłuszcz, szpik) – wliczone w koszty utrzymania. Bez mięsa: **1 Rana za każdy PZ** rzucanego zaklęcia. To mięso **nie jest składnikiem** zmniejszającym ryzyko Manifestacji – do tego trzeba egzotycznej części (żółć trolla, szpik nosorożnika): zdobyć samemu albo kupić za **1 s za PZ**.\n\n**Lud juczny:** ogrze wersje zwykłego wyposażenia mają **podwójne Obciążenie i cenę**; ogr je i pije co najmniej dwa razy więcej; leki i trucizny działają dopiero przy **podwójnej dawce**; nosi **(BS + BWt) × 2**. Sprzęt nie na jego rozmiar: **−20** do Testów (czasem nieużywalny – palec nie wejdzie w spust pistoletu).",
+    "refs": [
+      { "src": "ai2", "page": 31 },
+      { "src": "ai2", "page": 32, "to": "Bykożerca" }
+    ],
+    "see": ["ai2-tradycja-wielkiej-paszczy", "profesja-ogrzy-rzeznik", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "ai2-tradycja-wielkiej-paszczy",
+    "title": "Tradycja Wielkiej Paszczy (Gastromancja)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["ogry", "czarowanie", "tradycje magii"],
+    "groups": ["ogry"],
+    "summary": "Magia drapieżnego głodu, krwawej uczty i żywotności – tylko dla ogrów (Ogrzy Rzeźnik). Po każdym udanym zaklęciu tej Tradycji Rzeźnik zjada ofiarę: rzut k10 – **10 lub ≥ PZ** zaklęcia: odzyskuje tyle Żyw, ile wynosi niezmodyfikowany PZ.\n\n- **Bykożerca** – PZ 5; Zasięg BSW m; 1 cel; BSW Rund. Cel **+2 do BS** (Obrażenia i czynności siłowe). Po zaklęciu wielki głód – solidny posiłek albo Zmęczenie. Odmowa daru: Problematyczny (−10) Test Opanowania.\n- **Kościochrup** – PZ 5; Zasięg SW m; 1 cel; natychmiast. Magiczny pocisk **+4**, ignoruje PP (nie BWt); przy Ranie Krytycznej **+20** do rzutu w tabeli.\n- **Mózgożer** – PZ 5; Rzucający; BSW Rund. Zjadasz głowę – Cecha **Strach (2)**; krewni zmarłego −20 do Testów Opanowania.\n- **Paszcza** – PZ 11; Zasięg SW m; Obszar BSW m; BSW Rund. Otwiera się jama zębów: każdy w obszarze Wymagający (+0) Test Uniku – sukces: Obrażenia +8 (−1 za PS) w losowe miejsce; porażka: wpada – Obrażenia +10, **3 poziomy Pochwycenia** (Siła Paszczy 60), co turę kolejne +10. Kto zostanie w środku, gdy zaklęcie się skończy – Rana Krytyczna.\n- **Posmak śmierci** – PZ 2; Rzucający; natychmiast. Zjedzony kawałek zwłok zdradza, jak i kiedy istota zmarła (ogólnie, bez sprawcy).\n- **Uczta poległych** – PZ 9; Rzucający; cele wybrane w obszarze; BSW Rund. Cele zyskują **Wampiryczny** (wystarczy zranić wręcz); odmowa – Trudny (−20) Test Odporności. Nie-ogry, które zraniły wroga: na koniec Wymagający (+0) Test Opanowania albo Oszołomienie; zraniony wróg z Zarazą/Chorobą – Testy przeciw nim −30.\n- **Wnętrzności trolla** – PZ 7; Zasięg BWt m; 1 cel; BWt Rund. Cel zyskuje **Regenerację**; nie-ogr, który odzyska Żyw: Przeciętny (+20) Test Odporności, porażka – cętkowana zielona/niebieska skóra (nie mutacja, ale wygląda).",
+    "refs": [
+      { "src": "ai2", "page": 32, "from": "Bykożerca" },
+      { "src": "ai2", "page": 33 }
+    ],
+    "see": ["ai2-magia-ogrow", "profesja-ogrzy-rzeznik"]
+  },
+  {
+    "id": "ai2-nosoroznik",
+    "title": "Nosorożnik",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "zwierzęta", "wierzchowce"],
+    "groups": ["ogry"],
+    "facts": { "Cechy": "Broń (Zakrzywione Rogi) +10, Długi Krok, Pancerz (2), Rogi +10, Rozmiar (Duży), Wojowniczy, Zwierzęcy", "Opcjonalne": "Szał Bojowy, Terytorialny, Wyszkolony (Bojowy, Pociągowy, Ujarzmiony, Wierzchowiec), Zakażony" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | – | 55 | 50 | 23 | 30 | – | 10 | 10 | – | 32 |\n\n**Za Głupi Aby Umrzeć:** ignoruje pierwsze Trafienie Krytyczne w starciu.\n\nWielkie, uparte bestie wysokich gór z koroną rogów (przebiją rycerza); słaby wzrok, świetny węch i słuch. Ogry polują na nie, ujeżdżają osłabionych przywódców stada albo w rytuale młody ogr wnosi młode na szczyt i wraca, nie zjadając go (bywa towarzyszem na całe życie). Nosorożnik uniesie prawie każdego ogra. **Ogr zamiast Jeździectwa (Konie) bierze Jeździectwo (Nosorożniki)** – konie to dla ogrów jedzenie.",
+    "refs": [
+      { "src": "ai2", "page": 34 }
+    ],
+    "see": ["profesja-pasterz-nosoroznikow"]
+  }
+]
