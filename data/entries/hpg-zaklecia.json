@@ -1,0 +1,887 @@
+[
+  {
+    "id": "zaklecie-hpg-blogoslawiona-strzala",
+    "title": "Błogosławiona Strzała",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "magia prosta"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Magia Prosta (elfia)", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1 strzała", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Napełniasz magią niemagiczną strzałę. Strzała liczy się jako **magiczna** i zadaje **+1 Obrażeń**.",
+    "refs": [
+      { "src": "helf-pg", "page": 80 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-ukojenie",
+    "title": "Ukojenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "magia prosta"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Magia Prosta (elfia)", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Twój dotyk przynosi spokój ducha. Jeśli zdasz **Wymagający (+0) Test Ogłady**, cel pozbywa się efektów **Uprzedzenia, Wrogości, Strachu lub Szału Bojowego**.",
+    "refs": [
+      { "src": "helf-pg", "page": 80 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-zielony-palec",
+    "title": "Zielony Palec",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "magia prosta"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Magia Prosta (elfia)", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Natychmiastowy" },
+    "summary": "Żywe rośliny w naturalnym tempie osiągną maksymalny rozmiar i plenność, nawet w kiepskich warunkach. **Martwe rośliny w ciągu doby wracają do życia** w stanie sprzed obumarcia.",
+    "refs": [
+      { "src": "helf-pg", "page": 80 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-rozpoznanie-choroby",
+    "title": "Rozpoznanie Choroby",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "magia prosta"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Magia Prosta (elfia)", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Poznajesz nazwy i skutki wszelkich chorób trapiących osobę, roślinę lub zwierzę.",
+    "refs": [
+      { "src": "helf-pg", "page": 81 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-usuniecie-brudu",
+    "title": "Usunięcie Brudu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "magia prosta"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Magia Prosta (elfia)", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1 lub Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Natychmiastowy" },
+    "summary": "Brud odpada, a przedmiot, osoba lub zwierzę stają się nieskazitelnie czyste. Rzucone na powierzchnię oczyszcza obszar o średnicy BSW metrów.",
+    "refs": [
+      { "src": "helf-pg", "page": 81 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-objawienie-magii",
+    "title": "Objawienie Magii",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "magia prosta"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Magia Prosta (elfia)", "PZ": "0", "Zasięg": "Ty", "Cel": "Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Magiczne przedmioty i istoty w zasięgu jarzą się tak, że można je dostrzec, nawet ukryte. Czarodzieje nie liczą się jako istoty magiczne, chyba że są pod wpływem zaklęcia.",
+    "refs": [
+      { "src": "helf-pg", "page": 81 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-zaczarowanie-rosliny",
+    "title": "Zaczarowanie Rośliny",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "łączenie tradycji"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Elfie Zaklęcie Tajemne", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1 roślina", "Czas": "Natychmiastowy", "Wiatry": "Ghyran, Chamon" },
+    "summary": "Nadajesz niemagicznej roślinie trwałą magiczną właściwość. Roślina może mieć tylko jedno zaczarowanie, które można Rozproszyć. Do wyboru:\n- **Wytrzymała** – znosi słabe światło, suchą glebę i złe temperatury;\n- **Pożywna** – owoce, orzechy, korzenie lub liście ważą połowę zwykłego Obciążenia potrzebnego do wyżywienia;\n- **Naczynie** – można w niej związać Pomniejszego Demona, Pomniejszego Żywiołaka lub duszę jak w Kamieniu Mocy.",
+    "refs": [
+      { "src": "helf-pg", "page": 81 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-pomniejsze-wygnanie",
+    "title": "Pomniejsze Wygnanie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "łączenie tradycji"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Elfie Zaklęcie Tajemne", "PZ": "4", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "Natychmiastowy", "Wiatry": "Hysh, Shyish" },
+    "summary": "Wypędzasz **Ducha, Widmo, Pomniejszego Demona lub Demoniczną Bestię** (nie działa na Upiory ani Większe Demony). Jeśli wygrasz **Przeciwstawny Test Siły Woli/Opanowania**, cel wraca do krainy duchów lub Królestwa Chaosu. Nie zostaje zniszczony ani zraniony – nekromanta lub demonolog może go przyzwać ponownie.",
+    "refs": [
+      { "src": "helf-pg", "page": 81 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-magiczny-alarm",
+    "title": "Magiczny Alarm",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "łączenie tradycji"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Elfie Zaklęcie Tajemne", "PZ": "5", "Zasięg": "Bonus z Siły Woli w metrach", "Cel": "Obszarowy (Bonus z Inicjatywy w metrach)", "Czas": "Bonus z Siły Woli w godzinach", "Wiatry": "Azyr, Ulgu" },
+    "summary": "Gdy jakiekolwiek stworzenie lub duch o Rozmiarze **Drobny lub większym** wejdzie na strzeżony obszar, natychmiast o tym wiesz (z dowolnej odległości); śpiąc – budzisz się. Znasz dokładną liczbę stworzeń, ale nie ich rodzaj.",
+    "refs": [
+      { "src": "helf-pg", "page": 82 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-maskowanie-umyslu",
+    "title": "Maskowanie Umysłu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "łączenie tradycji"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Elfie Zaklęcie Tajemne", "PZ": "4", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus z Siły Woli w godzinach", "Wiatry": "Shyish, Ulgu" },
+    "summary": "Ukrywasz myśli i emocje. **Testy Intuicji przeciw tobie są Bardzo Trudne (–30)**, tak samo Testy Rzucania zaklęć czytających w myślach lub wróżebnych wymierzonych w ciebie. Można cię zmusić do mówienia, ale nie do mówienia prawdy.",
+    "refs": [
+      { "src": "helf-pg", "page": 82 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-oczyszczenie-ciala",
+    "title": "Oczyszczenie Ciała",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "łączenie tradycji"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Elfie Zaklęcie Tajemne", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiastowy", "Wiatry": "Ghyran, Hysh" },
+    "summary": "Przeciągasz toksyny z cudzego ciała do swojego i wydalasz je w Eter. **Wymagający (+0) Test Odporności** leczy cel z jednej choroby lub usuwa jedną truciznę. Jeśli wypadnie **Pech**, sam zarażasz się tą chorobą lub zatruwasz.",
+    "refs": [
+      { "src": "helf-pg", "page": 82 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-rozmowa-ze-zwierzeciem",
+    "title": "Rozmowa ze Zwierzęciem",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "łączenie tradycji"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Elfie Zaklęcie Tajemne", "PZ": "3", "Zasięg": "Bonus z Siły Woli w metrach", "Cel": "1", "Czas": "Inteligencja w minutach", "Wiatry": "Azyr, Ghur" },
+    "summary": "Rozmawiasz z wybranym zwierzęciem w języku niezrozumiałym dla innych (znający Anoqeyån mogą zdać **Przeciętny (+20) Test Języka (Magiczny)**, by zrozumieć). Zwierzę nie jest oczarowane, ale możesz użyć **Charyzmy** zamiast Oswajania. Złożoność rozmowy zależy od Inteligencji zwierzęcia.",
+    "refs": [
+      { "src": "helf-pg", "page": 82 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-zelazny-glos",
+    "title": "Żelazny Głos",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "łączenie tradycji"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Elfie Zaklęcie Tajemne", "PZ": "4", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Ogłada w minutach", "Wiatry": "Aqshy, Chamon" },
+    "summary": "Twoja mowa lub krzyk niesie się **trzy razy dalej**, nie tłumią jej przeszkody ani hałas, i daje **+10 do Testów Zastraszania i Dowodzenia**. Nieprzychylni słuchacze mogą zniweczyć premię **Problematycznym (–10) Testem Percepcji**. Nie działa na szept.",
+    "refs": [
+      { "src": "helf-pg", "page": 82 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-strefa-komfortu",
+    "title": "Strefa Komfortu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "łączenie tradycji"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Elfie Zaklęcie Tajemne", "PZ": "2", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus z Siły Woli w godzinach", "Wiatry": "Aqshy, Ghur" },
+    "summary": "Aura chroni przed owadami: stworzenia z **Rozmiarem Drobny lub Niewielki i Cechą Rój** nie mogą cię zaatakować. Jesteś odporny na skutki wystawienia na zimno i upał (podręcznik podstawowy s. 181), a ataki oparte na zimnie lub gorącu zadają ci **–1 Obrażeń**.",
+    "refs": [
+      { "src": "helf-pg", "page": 82 }
+    ],
+    "see": ["hpg-poznawanie-tradycji"]
+  },
+  {
+    "id": "zaklecie-hpg-blask-finreira",
+    "title": "Blask Finreira (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "11", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Wznosisz się na słupie białego światła. Zyskujesz Cechę Stworzenia **Latanie (Zwinność)** i **5 PP na wszystkich Miejscach Trafienia** (nie sumuje się z pancerzem – stosuj wyższą wartość).\n\n**Nadczarowanie:** może stworzyć **Tajemny Filar** (*Wiatry Magii* s. 198): rzucający w promieniu BSW metrów mają +1–5 PS (1k10/2, losowane co Rundę) do Testów Rzucania.\n- **+5 PS** – tworzysz **Szczelinę Spaczenia** w odległości do BSW m (w terenie lub w powietrzu); jest niestabilna i liczy się jako Złowrogie Wpływy (podręcznik s. 236). **Tracisz –3 Yenlui.**\n- **+8 PS** – tworzysz **Magiczny Portal** w litym terenie w promieniu BSW m; stabilniejszy, wzmacnia jedną wybraną Tradycję Kolorów i Wysoką Magię.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 86 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-klatwa-przyciagania-strzal",
+    "title": "Klątwa Przyciągania Strzał (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "5", "Zasięg": "Siła Woli w metrach", "Cel": "Obszarowy (Bonus z Umiejętności Strzeleckich w metrach)", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Strzelcy mogą **przerzucać chybione ataki dystansowe** w cele zaklęcia. Działa na magiczną amunicję i machiny wojenne, nie na magiczne pociski.\n\n**Nadczarowanie:**\n- **+4 PS** – tarcze celów tracą PP i Zaletę Parująca przy Przeciwstawianiu się atakom dystansowym (nadal mogą blokować).\n- **+6 PS** – po zdanym **Wymagającym (+0) Teście US** możesz wybierać Miejsca Trafienia pocisków w przeklęte cele.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 86 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-apoteoza",
+    "title": "Apoteoza (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "4", "Zasięg": "Połowa Siły Woli w metrach", "Cel": "1", "Czas": "1 Runda" },
+    "summary": "Cel odzyskuje **BSW Żywotności** i tymczasowo zyskuje Cechę Stworzenia **Strach 1**.\n\n**Nadczarowanie:**\n- **za każde +3 PS** – przywracana Żywotność rośnie o BSW;\n- **+6 PS** – cel leczy jedną Ranę Krytyczną, jeśli zdasz **Wymagający (+0) Test Ogłady**;\n- **+10 PS** – **wskrzeszasz cel** z pełną Żywotnością i aureolą mocy. Po BSW minutach cel umiera i nie można go już wskrzesić; umiera też, gdy Apoteozę Rozproszą. **Zyskujesz Yenlui (Mroczne).**\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 86 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-tajemne-rozkucie",
+    "title": "Tajemne Rozkucie (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "9", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Cel otrzymuje **1 Obrażenie w korpus za każde 2 noszone PP** (sumowane ze wszystkich Miejsc; np. 3 PP × 6 Miejsc = 18 PP → 9 Obrażeń); BWt się odejmuje, PP ignoruje się. Jeśli zdasz **Wymagający (+0) Test Splatania Magii**, losowy magiczny przedmiot celu zostaje **zniszczony**.\n\n**Nadczarowanie:**\n- **za każde +1 PS** – po zadaniu Obrażeń niszczysz 1 noszony PP (losowo);\n- **+3 PS** – po zdanym **Przeciętnym (+20) Teście Zręczności** poznajesz magiczne przedmioty celu i sam wybierasz niszczony;\n- **+8 PS** – 1 Obrażenie za każdy PP.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 86 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-impas",
+    "title": "Impas (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "5", "Zasięg": "Połowa Wytrzymałości w metrach", "Cel": "1 rzucający zaklęcia, zaklęcie lub przedmiot", "Czas": "Bonus z Siły Woli w minutach" },
+    "summary": "Rezonans antymagii **tymczasowo neutralizuje** jedno trwałe zaklęcie lub magiczny przedmiot (magiczna broń i pancerz działają jak zwykłe). Albo: jedno zaklęcie wskazanego rzucającego staje się bezużyteczne, jeśli znasz je z wcześniejszego rzucenia lub z jego grymuaru.\n\n**Nadczarowanie:**\n- **+6 PS** – znosisz premię do Splatania i Rzucania z kamienia węzłowego, kręgu ogamicznego, kamienia stada lub węzła linii mocy (*Wiatry Magii* s. 194–197; Tajemnych Filarów nie). **Zyskujesz Yenlui (Jasne).**\n- **+9 PS** – neutralizujesz zdolność Tajemnego Filaru do kontroli Magicznego Przepływu (*Wiatry Magii* s. 192). **Zyskujesz Yenlui (Jasne).**\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 87 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-wysysanie-magii",
+    "title": "Wysysanie Magii (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "6", "Zasięg": "Połowa Siły Woli w metrach", "Cel": "Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Natychmiastowy" },
+    "summary": "Trwałe zaklęcia na Obszarze zostają **natychmiast Rozproszone** bez Testu Wydłużonego, a magia zgromadzona przez Splatających przepada. Nie wpływa na magiczne przedmioty ani Cechę Ochrona.\n\n**Nadczarowanie:**\n- **+5 PS** – Obszar rośnie do SW metrów; **Problematyczny (–10) Test Inteligencji** wyłącza sojuszników (i ciebie);\n- **+7 PS** – Rozproszone zostają też trwałe **Błogosławieństwa i Cuda**. **Zyskujesz Yenlui (Jasne).**\n- **+10 PS** – magiczne przedmioty tracą moce, Cecha Ochrona zostaje zneutralizowana, a rzucający muszą zdać **Wymagający (+0) Test Splatania Magii** albo tracą zdolność czarowania na 24 godziny.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 87 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-ognista-konwokacja",
+    "title": "Ognista Konwokacja (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "10", "Zasięg": "Siła Woli w metrach", "Cel": "Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Wszyscy na Obszarze w chwili rzucenia dostają **magiczny pocisk +5** i Stan **Podpalenie**; w każdej kolejnej Rundzie – kolejne trafienie i Podpalenie, **nawet po opuszczeniu Obszaru**. Efekt kończy całkowite zanurzenie w wodzie lub piasku.\n\n**Nadczarowanie:**\n- **+5 PS** – w 2. Rundzie Obrażenia +6, potem rosną o +1 co Rundę. **Zyskujesz Yenlui (Mroczne).**\n- **+8 PS** – **Wymagający (+0) Test Walki Wręcz** wyłącza sojuszników.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 87 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-fortuna-kolem-sie-toczy",
+    "title": "Fortuna Kołem się Toczy (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "6", "Zasięg": "Ogłada w metrach", "Cel": "1", "Czas": "Bonus z Ogłady w Rundach" },
+    "summary": "Niewidzialne duchy szarpią rzucającego. **Każdy dublet** celu w Teście Splatania lub Rzucania wywołuje **Manifestację** (bez względu na Talenty, składniki itd.). Cel nie może rzucić Krytycznie, a jego Rozproszenie z dubletem automatycznie zawodzi. Postacie z Percepcją Magiczną widzą duchy jako złośliwe żywiołaki Qhaysh.\n\n**Nadczarowanie:**\n- **+4 PS** – inne działania celu z dubletem kończą się porażką, nawet udane;\n- **+6 PS** – skutki dubletów w Splataniu i Rzucaniu losuje się w **Tabeli Większych Manifestacji**. **Zyskujesz Yenlui (Mroczne).**\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 87 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-urok-teclisa",
+    "title": "Urok Teclisa (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "7", "Zasięg": "Siła Woli w metrach", "Cel": "Obszarowy (Bonus z Inteligencji w metrach)", "Czas": "Bonus z Inteligencji w Rundach" },
+    "summary": "Iluzoryczny labirynt mgieł. Co Rundę cele zdają **Bardzo Trudny (–30) Test Nawigacji** albo tylko błądzą losowo w tempie marszu (dla innych wyglądają na oszołomionych). Po **3 nieudanych Testach** możesz kierować ruchem celu **Przeciętnym (+20) Testem Dowodzenia** (każda zmiana kierunku – nowy Test).\n\n**Nadczarowanie:**\n- **+3 PS** – u celów z 3 porażkami efekt trwa BInt godzin. **Zyskujesz Yenlui (Mroczne).**\n- **+6 PS** – **Wymagający (+0) Test Zwinności** wyłącza sojuszników.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 88 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-wieksze-wygnanie",
+    "title": "Większe Wygnanie (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "14", "Zasięg": "Ty", "Cel": "Obszarowy (połowa Siły Woli w metrach)", "Czas": "1 Runda" },
+    "summary": "Co Rundę **Demoniczne stworzenia i Ożywieńcy** na Obszarze dostają **magiczny pocisk +8** (**+15** przy Rozmiarze Duży lub większym); z Cechą **Niestabilny** – podwójne Obrażenia. Zniszczonych Demonów nie można przyzwać przez **1001 dni**, Ożywieńców – **nigdy**. Masz też darmową próbę Rozproszenia każdego zaklęcia Czarownictwa, Demonologii, Nekromancji, Mrocznej Magii lub Magii Chaosu na Obszarze.\n\n**Nadczarowanie:**\n- **za każde +1 PS** – +10 do Testów Rozpraszania;\n- **+4 PS** – złe lub chaotyczne magiczne przedmioty przestają działać, jeśli zdasz **Przeciętny (+20) Test Ogłady**;\n- **+7 PS** – Obrażenia +15 (+30 przy Rozmiarze Duży+). **Zyskujesz Yenlui (Jasne).**\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 88 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-dlon-chwaly",
+    "title": "Dłoń Chwały (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "4", "Zasięg": "Ty", "Cel": "Obszarowy (Bonus z Ogłady w metrach)", "Czas": "1 Runda" },
+    "summary": "Sojusznicy tymczasowo zyskują **+3k10** do jednej Cechy: WW, US, S, Wt, I lub Zw (jeden rzut dla wszystkich) albo **Szybkość +2**. Żywotność się nie zmienia.\n\n**Nadczarowanie:**\n- **+3 PS** – sojusznicy w promieniu BOgd metrów pozbywają się **Paniki**;\n- **+6 PS** – zamiast tego wszystkie cztery Cechy +3k10 (jeden rzut) i Szybkość +2;\n- **+8 PS** – sojusznicy tracą wszystkie Stany Panika i Zmęczenie, leczą **1k10 Ran** i zyskują **Niewrażliwość na Psychologię**. **Zyskujesz Yenlui (Jasne).**\n\n(Tekst mówi „wszystkie cztery Cechy”, choć lista ma sześć – tak samo w oryginale.)\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 88 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-niewidzialne-oko",
+    "title": "Niewidzialne Oko (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "4", "Zasięg": "Bonus z Inteligencji w metrach", "Cel": "Specjalny", "Czas": "Bonus z Inteligencji w godzinach" },
+    "summary": "Tworzysz niewidzialną latającą gałkę oczną (Percepcja = twój Język (Magiczny), Wyczulony Zmysł (Wzrok), **Latanie 120**). Widzisz przez nią, a twoje ciało jest w transie. Nie przenika przez lite przedmioty; wykryta ginie od **3 Obrażeń**. Gdy ktoś wejdzie z tobą w interakcję, możesz wrócić do ciała – oko ginie, a ty dostajesz **Zaskoczenie**.\n\n**Nadczarowanie:**\n- **+4 PS** – oko zyskuje Wykrywanie Magii, Percepcję Magiczną i Widzenie w Mroku;\n- **+8 PS** – Zasięg rośnie do Inteligencji w milach.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 88 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-tarcza-saphery",
+    "title": "Tarcza Saphery (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "4", "Zasięg": "Ty", "Cel": "Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "1 Runda" },
+    "summary": "Sojusznicy na Obszarze zyskują Cechę **Ochrona (9+)**. Każde kolejne rzucone przez ciebie zaklęcie Wysokiej Magii wzmacnia Ochronę o 1.\n\n**Nadczarowanie:**\n- **za każde +3 PS** – Ochrona +1;\n- **+4 PS** – Zasięg zmienia się na połowę SW w metrach.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 89 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-zgaszenie-duszy",
+    "title": "Zgaszenie Duszy (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "7", "Zasięg": "Połowa Siły Woli w metrach", "Cel": "Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Natychmiastowy" },
+    "summary": "**Magiczny pocisk +6.** Zabici nie mogą wrócić jako Duchy, a ich dusz nie da się związać z liniami mocy, Kamieniami Mocy, Drzewcami ani podobnymi naczyniami.\n\n**Nadczarowanie:**\n- **+3 PS** – ciała zabitych rozsypują się w proch;\n- **+7 PS** – furia Khaine’a: Zasięg i Cel ×2, Obrażenia +11. **Zyskujesz Yenlui (Mroczne).**\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 89 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-nawalnica",
+    "title": "Nawałnica (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "8", "Zasięg": "Siła Woli w metrach", "Cel": "Obszarowy (2 × Bonus z Siły Woli w metrach)", "Czas": "1 Runda" },
+    "summary": "Wielobarwna burza porusza się jak **losowy wir**, ale pomija kroki #1–2 i od razu przesuwa się o 2k10 m zgodnie z krokiem #3 (*Wiatry Magii* s. 21). Co Rundę stworzenia na Obszarze dostają **magiczny pocisk +4** i zdają **Przeciętny (+20) Test Atletyki** albo do końca nawałnicy mają **–20 do WW i US**. Latający: Obrażenia +5, a Test Atletyki z karą –1 PS.\n\n**Nadczarowanie:**\n- **+4 PS** – ruch wymaga **Wymagającego (+0) Testu Opanowania**; latający, którzy go nie zdadzą, spadają 50 m na Rundę; wszystkie Testy US z karą –30;\n- **+5 PS** – co Rundę **magiczny pocisk +15** w budynki i machiny wojenne na Obszarze;\n- **+8 PS** – **Wymagający (+0) Test Inicjatywy** wyłącza sojuszników.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 89 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-krok-miedzy-swiatami",
+    "title": "Krok Między Światami (Wysoka Magia)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "7", "Zasięg": "Siła Woli w metrach", "Cel": "Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "1 Runda" },
+    "summary": "Sojusznicy zyskują Cechę **Eteryczny**, a ich **Szybkość się podwaja**.\n\n**Nadczarowanie:**\n- **+5 PS** – po zdanym **Trudnym (–20) Teście Siły Woli** czas rośnie do BInt minut;\n- **+8 PS** – cele w odpowiednim węźle geomantycznym przechodzą **Ścieżkami Pradawnych** do innego, wybranego przez ciebie węzła, bez ograniczenia dystansu.\n\n(Tylko dla postaci z Talentem Wysoka Magia.)",
+    "refs": [
+      { "src": "helf-pg", "page": 89 }
+    ],
+    "see": ["hpg-wysoka-magia-zasady"]
+  },
+  {
+    "id": "zaklecie-hpg-dotyk-artysty",
+    "title": "Dotyk Artysty (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1 przedmiot", "Czas": "Natychmiastowy" },
+    "summary": "Niemagiczny przedmiot, który wytwarzasz, zyskuje Zaletę **Wyśmienity**. Inne Zalety i Wady nadaje się zwykłym sposobem.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 102 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-cierpliwosc-vaula",
+    "title": "Cierpliwość Vaula (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1 przedmiot", "Czas": "Natychmiastowy" },
+    "summary": "Przy niemagicznym przedmiocie, który wytwarzasz, liczba PS wymagana we wszystkich Testach Wydłużonych spada do **jednej czwartej**, bez uszczerbku dla jakości.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 102 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-laska-vaula",
+    "title": "Łaska Vaula (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "7", "Zasięg": "Dotyk", "Cel": "1 przedmiot", "Czas": "Natychmiastowy" },
+    "summary": "Niemagiczna broń lub element pancerza, który wytwarzasz, zyskuje Zaletę **Poręczny**. Przy magicznym przedmiocie nadal wykonuje się Test Rzemiosła (Kowalstwo) na pozostałe Zalety i Wady.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 102 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-gniew-vaula",
+    "title": "Gniew Vaula (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "5", "Zasięg": "Bonus z Siły Woli w metrach", "Cel": "1 kuźnia lub ognisko (maksymalnie)", "Czas": "Natychmiastowy" },
+    "summary": "Kuźnia wybucha, nie czyniąc krzywdy tobie ani twoim narzędziom. Każdy inny w promieniu **BSW m** od ognia dostaje **magiczny pocisk +6** w losowe Miejsce, **ignorujący Pancerz**, i **2 Stany Podpalenie**; musi zdać **Test Uniku** albo jest **Powalony** i **Oszołomiony**. W promieniu **2 × BSW m** – trafienie +3 i 1 Podpalenie. Palny teren staje w ogniu.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 102 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-wrozba-z-plomieni",
+    "title": "Wróżba z Płomieni (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "4", "Zasięg": "Bonus z Inicjatywy w metrach (maksymalnie)", "Cel": "1 kuźnia lub ognisko (maksymalnie)", "Czas": "Bonus z Inteligencji w godzinach", "Ofiara": "1 przedmiot" },
+    "summary": "Wykrywasz i widzisz każde stworzenie w promieniu **Int metrów** od wskazanej kuźni lub ogniska, nawet ukryte, bez względu na linię wzroku i twoją odległość.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+2 PS** – wykrywasz niewidzialnych; **+3 PS** – możesz brać wykryte stworzenia na cel zaklęć bez linii wzroku, jeśli są w zasięgu.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 102 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-wrozba-kamieni",
+    "title": "Wróżba Kamieni (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "6", "Zasięg": "Bonus z Inteligencji w milach", "Cel": "Specjalny", "Czas": "Bonus z Inteligencji w godzinach", "Ofiara": "1 przedmiot" },
+    "summary": "Wyczuwasz rzadkie minerały do magicznych przedmiotów (w górach uczciwa szansa 50%; MG decyduje). Wskazujesz miejsce kopania; zwykle starczy na przedmioty o łącznym **Obciążeniu 1k10**. Rzadkie minerały obniżają Trudność Testu Wiedzy (Magia) przy tworzeniu magicznego przedmiotu z Bardzo Trudnego (–30) na **Problematyczny (–10)** (*Archiwa Imperium II*, s. 54).\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+3 PS** – wyczuwasz też **ithilmar** (występuje tylko na Kowadle Vaula w Caledorze).\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 103 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-ognie-doskonalosci",
+    "title": "Ognie Doskonałości (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "9", "Zasięg": "Dotyk", "Cel": "1 przedmiot", "Czas": "Natychmiastowy", "Ofiara": "Oślepienie" },
+    "summary": "Magiczny przedmiot, który właśnie tworzysz, może **zignorować wszystkie wylosowane Wady, Dziwactwa i Klątwy** (*Archiwa Imperium II*, s. 54).\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+5 PS** – na ten przedmiot można rzucić kolejne zaklęcie wytwórcze Vaula mimo ograniczenia do niemagicznych.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 103 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-madrosc-niebianskiej-stali",
+    "title": "Mądrość Niebiańskiej Stali (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "11", "Zasięg": "Dotyk", "Cel": "1 przedmiot", "Czas": "1 Zajęcie", "Ofiara": "Oślepienie" },
+    "summary": "Poznajesz boską technikę kucia niemagicznych przedmiotów z **ithilmaru** w ramach Zajęcia Wytwarzanie (potrzebna ruda i inne rzadkie minerały). Wyposażenie z ithilmaru ma **Obciążenie –2** (min. 0).\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+4 PS** – możesz natychmiast uczynić przedmiot z ithilmaru kruchym jak suche drewno; Yenlui przesuwa się ku Mrocznemu. **+6 PS** – możesz wykonać z ithilmaru **magiczny** przedmiot (*Archiwa Imperium II*, s. 54), ale nie ulepszysz go innym zaklęciem Vaula; postęp robisz tylko przy aktywnym zaklęciu.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 103 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-twierdza-hoteka",
+    "title": "Twierdza Hoteka (Vaul)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "rzemiosło", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Vaula", "PZ": "14", "Zasięg": "Bonus z Siły Woli w metrach", "Cel": "1 komnata kuźni lub budynek (maksymalnie)", "Czas": "Bonus z Siły Woli w godzinach", "Ofiara": "Oślepienie" },
+    "summary": "Komnata lub budynek z twoją kuźnią dostaje jedną ochronę:\n- **Bariera Płomieni** – zaklęcie Płomienna zasłona (podręcznik s. 248);\n- **Magiczny Pancerz** – w kuźni chroni cię Lśniąca szata (s. 250);\n- **Metalowa Osłona** – na metal dotykający ścian spada klątwa Tygla Chamonu (s. 249); możesz wskazać wyłączonych;\n- **Nadczarowane Drzwi** – zwykłe drzwi: BWt 5, Żyw 15; wzmocnione stają się bramą (BWt 10, Żyw 30), którą uszkodzi tylko machina oblężnicza.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **za każde +2 PS** – kolejna ochrona.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 103 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-kaplan-kowal-vaula"]
+  },
+  {
+    "id": "zaklecie-hpg-zaprzyjaznianie-z-rybami",
+    "title": "Zaprzyjaźnianie z Rybami (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "0", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "Siła Woli w minutach" },
+    "summary": "Zjednujesz niemagiczną, **niedrapieżną rybę** dowolnego Rozmiaru (każda, która zwykle nie zaatakowałaby Elfa). Wroga staje się neutralna i nie zaatakuje ciebie; neutralna – przyjazna i cię chroni. Przyjazną można dosiadać (odpowiednie Jeździectwo). Nie daje porozumiewania się.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 106 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-wyczucie-burzy",
+    "title": "Wyczucie Burzy (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "0", "Zasięg": "Inicjatywa w milach", "Cel": "Specjalny", "Czas": "Natychmiastowy" },
+    "summary": "Poznajesz wszystkie pobliskie burze: kierunek, prędkość, natężenie, czy rosną czy słabną, czas trwania i czy są magiczne.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 106 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-gniew-oceanu",
+    "title": "Gniew Oceanu (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "8", "Zasięg": "Ty", "Cel": "Obszarowy (Bonus z Siły Woli w milach)", "Czas": "3 × Bonus z Siły Woli w minutach" },
+    "summary": "Przywołujesz burzę: przez BSW minut **bardzo silny wiatr**, przez kolejne BSW minut **silny sztorm**, potem do końca **gwałtowny sztorm** (*Morze Szponów*, s. 107). Burza nie jest magiczna i nie można jej Rozproszyć.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 106 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-duchy-fal",
+    "title": "Duchy Fal (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "5", "Zasięg": "2 × Ogłada w metrach", "Cel": "Obszarowy (2 × Bonus z Ogłady w metrach)", "Czas": "Bonus z Ogłady w minutach" },
+    "summary": "Przyzywasz żywiołaka wiatru (cyklon pędzony przez duchy wody). Dopóki się koncentrujesz, przesuwasz go o **2k10 m na Rundę**, inaczej rusza się jak losowy wir (*Wiatry Magii*, s. 21). Trafione statki dostają **Trafienie Krytyczne w olinowanie** (*Morze Szponów*, s. 118). W promieniu 50 m Widoczność poprawia się o poziom, a Wiatr słabnie o poziom. **Za każde +3 PS** – kolejny żywiołak.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 106 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-zbroja-mathlanna",
+    "title": "Zbroja Mathlanna (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "10", "Zasięg": "Siła Woli w metrach", "Cel": "1 łódź lub statek", "Czas": "Siła Woli w minutach", "Ofiara": "+2 Stany Zmęczenie" },
+    "summary": "Kadłub **jednomasztowego** statku zyskuje Cechę **Pancerz 2** bez kary za wagę (*Morze Szponów*, s. 97). Olinowanie i załoga nie są chronione.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **za każde +2 PS** – statek większy o jeden maszt; **+4 PS** – Pancerz 3; **+6 PS** – chronione są też olinowanie i załoga przed pociskami.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 106 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-wezwanie-morz",
+    "title": "Wezwanie Mórz (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "14", "Zasięg": "Siła Woli w metrach", "Cel": "Specjalny", "Czas": "Bonus z Siły Woli w Rundach", "Ofiara": "+2 Stany Zmęczenie i –2 Rany" },
+    "summary": "Przyzywasz **Merwyrma** (*Morze Szponów*, s. 145); wynurza się przez 1 pełną Rundę (nie liczy się do czasu). Nie porozumiesz się z nim ani nim nie pokierujesz. Dla Zaprzyjaźniania z Rybami liczy się jako niedrapieżna ryba i neutralny. Po zaklęciu wraca w morze.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+5 PS** – Merwyrm jest przyjazny jak przy Zaprzyjaźnianiu z Rybami; **+8 PS** – po zaklęciu nie wraca w głębiny, a twoje Yenlui przesuwa się ku Mrocznemu.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 106 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-plaszcz-mathlanna",
+    "title": "Płaszcz Mathlanna (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "11", "Zasięg": "Siła Woli w metrach", "Cel": "1 łódź lub statek", "Czas": "Siła Woli w minutach", "Ofiara": "+2 Stany Zmęczenie i –1 Rana" },
+    "summary": "Otulasz **jednomasztowy** statek z załogą gęstą mgłą: Testy, by go dostrzec lub ostrzelać, mają **–3 PS**. Kilwater i zawirowania mgły można zauważyć **Wymagającym (+0) Testem Percepcji**. Nie działa na Czarne Arki i potwory morskie.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **za każde +2 PS** – statek większy o maszt; **+8 PS** – także Czarne Arki i potwory morskie; Yenlui przesuwa się ku Mrocznemu.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 107 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-wladczyni-glebin",
+    "title": "Władczyni Głębin (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "9", "Zasięg": "Ogłada w metrach", "Cel": "Specjalny", "Czas": "Bonus z Ogłady w Rundach", "Ofiara": "+1 Stan Zmęczenie i –1 Rana" },
+    "summary": "Przyzywasz **Oceanidę**, wodną dziewicę Mathlanna. Co Rundę postacie w promieniu **20 m** zdają **Problematyczny (–10) Test Opanowania** albo ulegają urokowi: tylko idą ku niej i są **Bezbronnymi celami** (podręcznik s. 162). Profil: Najada (*Śmierć na Rzece Reik – Towarzysz*, s. 88; zalecany), Syrena (*Morze Szponów*, s. 145) lub Syrena (*Cesarskie Zoo*, s. 86). Oceanida nie rusza się ani nie atakuje.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+5 PS** – jej wołanie nie działa na ciebie; **+3 PS** – może się poruszać (Szybkość 6), ale nie atakuje.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 107 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-wodne-pluca",
+    "title": "Wodne Płuca (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "7", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "Bonus z Siły Woli w godzinach", "Ofiara": "+1 Stan Zmęczenie" },
+    "summary": "Cel oddycha pod wodą jak powietrzem.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+4 PS** – wzrok, słuch i węch działają pod wodą jak w powietrzu; **+4 PS** – na powietrzu cel podlega zasadom Utonięcia i Uduszenia (podręcznik s. 181), a do oddychania wystarczy mu wiadro wody; Yenlui przesuwa się ku Mrocznemu.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 107 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-wijace-sie-mgly",
+    "title": "Wijące się Mgły (Mathlann)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "żeglarstwo", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – morska magia Mathlanna", "PZ": "6", "Zasięg": "Siła Woli w metrach", "Cel": "Obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Bonus z Siły Woli w minutach", "Ofiara": "+1 Stan Zmęczenie" },
+    "summary": "Słona mgła: ataki dystansowe w przyjazne cele na Obszarze mają **–20**, a ich Testy Skradania **+20**. Mgła stoi w miejscu i znika, gdy przestajesz się koncentrować.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+3 PS** – co Rundę przesuwasz mgłę o BSW m; **+3 PS** – sojusznicy w mgle mają Cechę **Strach 1**.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 107 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-tkacz-burzy"]
+  },
+  {
+    "id": "zaklecie-hpg-boski-rylec",
+    "title": "Boski Rylec (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "0", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus z Siły Woli w minutach" },
+    "summary": "Kreślisz palcem świecące znaki (każdy znany język, bez obrazów) na powierzchni lub w powietrzu. Świecą jak świeca przez **BSW godzin**.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 110 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-oswiecenie",
+    "title": "Oświecenie (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "0", "Zasięg": "Bonus z Siły Woli w metrach", "Cel": "1 zwierzę", "Czas": "Bonus z Inteligencji w minutach" },
+    "summary": "Zwierzę ma **+20 do Inteligencji i Siły Woli** i traci Cechy **Zwierzęcy** i **Płochliwy**. Rozumie i przekazuje złożone pojęcia, ale po zaklęciu może nie wszystko pamiętać.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 110 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-tajemny-wglad",
+    "title": "Tajemny Wgląd (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "8", "Zasięg": "Dotyk", "Cel": "1 przedmiot", "Czas": "Natychmiastowy" },
+    "summary": "Poznajesz magiczne właściwości przedmiotu: moce, klątwy, związane istoty (żywiołaki, Demony, duchy). **Wymagający (+0) Test Inteligencji** zdradza, jak powstał; dodatkowe PS – informacje o twórcy. Zgłębienie potężnego artefaktu do naprawy lub odtworzenia może wymagać Wydłużonego Testu Inteligencji przez wiele rzuceń.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 110 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-wieksza-wiez-duchowa",
+    "title": "Większa Więź Duchowa (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "4", "Zasięg": "Ty", "Cel": "Specjalny", "Czas": "Bonus z Siły Woli w minutach" },
+    "summary": "Zasięg Telepatii Zwierzęcej i Cech Towarzysza twojego chowańca (*Archiwa Imperium III*, s. 81–82) rośnie z 4 m do **SW mil**. Chowaniec nie wspomaga czarowania przez więź na odległość. Łączy się to z Cechami Posłaniec i Dzielenie Zmysłów do zwiadu i łączności.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 110 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-tygiel-swiatla",
+    "title": "Tygiel Światła (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1 miecz", "Czas": "Bonus z Inteligencji w minutach", "Ofiara": "Wydłużony Problematyczny (–10) Test Badań Naukowych do 10 PS" },
+    "summary": "Miecz liczy się jako **magiczny** i zyskuje Zaletę **Szybka**.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+3 PS** – Zaleta Parująca albo Precyzyjna; **+5 PS** – miecz ma własną wolę, a władający zyskuje po 1 poziomie Zmysłu Bitewnego, Ataku Wyprzedzającego i Riposty; **+7 PS** – rzucone przy kuciu czyni nadane Zalety trwałymi. Każdy miecz można tak zaczarować tylko raz.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 110 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-kontrola-mnemoniczna",
+    "title": "Kontrola Mnemoniczna (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "6", "Zasięg": "Bonus z Siły Woli w metrach", "Cel": "1", "Czas": "Natychmiastowy", "Ofiara": "Wydłużony Problematyczny (–10) Test Badań Naukowych do 10 PS" },
+    "summary": "Następny Test Wiedzy lub niemagicznego Języka celu **automatycznie się udaje** z PS równymi PS twojego Testu Rzucania (musi istnieć fabularne wyjaśnienie, skąd cel tę wiedzę ma).\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+2 PS** – automatyczny sukces może dotyczyć następnego Testu Rzucania Zaklęcia celu; **+3 PS** – możesz wymazać jedno konkretne wspomnienie (nie umiejętności ani zaklęcia).\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 110 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-przesylanie-mysli",
+    "title": "Przesyłanie Myśli (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "7", "Zasięg": "Siła Woli w milach", "Cel": "1", "Czas": "Natychmiastowy", "Ofiara": "Wydłużony Problematyczny (–10) Test Badań Naukowych do 10 PS" },
+    "summary": "Przesyłasz słowną wiadomość (do minuty) komuś, kogo spotkałeś lub z kim korespondowałeś; słyszy ją twoim głosem.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+3 PS** – także obraz myślowy; **+4 PS** – do nieznajomego, jeśli znasz jego pełne imię.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 111 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-swiete-oslony",
+    "title": "Święte Osłony (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "11", "Zasięg": "Dotyk", "Cel": "Obszarowy (Bonus z Inteligencji w metrach)", "Czas": "Bonus z Inteligencji w godzinach", "Ofiara": "Wydłużony Problematyczny (–10) Test Badań Naukowych do 20 PS" },
+    "summary": "Obszar dostaje osłonę (hasło może zwalniać wybranych). Jeden efekt dla każdego, kto wejdzie:\n- **Zapomnienie** – traci wspomnienia z ostatnich 24 godzin;\n- **Czystość** – otrzymuje (Mutacje × 6) Obrażeń, ignorując BWt i PP; Demony nie mogą wejść;\n- **Nadzór** – poświęcając Rundę na skupienie, widzisz wszystko na Obszarze;\n- **Prawdomówność** – nie można skłamać.\n\nNa obszar rzuca się raz; przed wygaśnięciem odnowisz je Testem Rzucania o PZ 0.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+6 PS** – czas do BInt tygodni.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 111 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-kunszt-dusz",
+    "title": "Kunszt Dusz (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "10", "Zasięg": "Bonus z Siły Woli w metrach", "Cel": "1 Duch", "Czas": "Natychmiastowy" },
+    "summary": "Wiążesz **Ducha** z kamieniem węzłowym lub linią mocy (oba w zasięgu). Ducha śmiertelnika zmarłego w ciągu godziny można związać, zanim odejdzie – by oszczędzić mu mąk w Królestwach Chaosu lub uchronić przed Bladą Królową. Niechętny Duch przeciwstawia się Opanowaniem: każdy jego PS podnosi PZ o 1.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 111 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  },
+  {
+    "id": "zaklecie-hpg-pierwotne-slowa",
+    "title": "Pierwotne Słowa (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "15", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus z Inteligencji w godzinach", "Ofiara": "Wydłużony Trudny (–20) Test Badań Naukowych do 20 PS" },
+    "summary": "Prajęzyk sprzed Pradawnych: porozumiewasz się na podstawowym poziomie z **każdym śmiertelnym stworzeniem lub zwierzęciem** (złożone pojęcia mogą wymagać Testów Inteligencji). Znający Anoqeyån rozumieją ogólny sens po **Przeciętnym (+20) Teście Języka (Magiczny)**.\n\n**Nadczarowanie** (tylko w Yenlui Jasnym): **+2 PS** – złożona rozmowa z gatunkami starszymi od Pradawnych (Smoki, Wielkie Orły, Fimirowie, większość zwierząt); **+4 PS** – podstawowa rozmowa z duchem, żywiołakiem lub Demonem.\n\n(Zaklęcie kapłańskie Wysokiej Magii. Mag może je poznać, jeśli znajdzie nauczyciela lub pisma.)",
+    "refs": [
+      { "src": "helf-pg", "page": 111 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha"]
+  }
+]

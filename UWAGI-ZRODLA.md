@@ -133,3 +133,8 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 59 | Tabela Profesji | W kolumnie Królestw Zewnętrznych wynik 91 mają i Gwardzista (89–91), i Rycerz (91–92) – tak samo w oryginale. | Zapisano jak w tekście, z dopiskiem. |
 | 60, 63 | Odesłania | Nieprzetłumaczony tytuł „Up In Arms” (polskie wydanie: Pod Bronią). | Zapisano „Pod Bronią”. |
 | 61 | Szlachcic | Odsyła do Krwi Aenariona na „stronie 61” – opis jest na s. 51. | Podano właściwą stronę we wpisie. |
+| 88 | Dłoń Chwały | Opcja +6 PS mówi o „wszystkich czterech Cechach”, choć lista ma sześć (tak samo w oryginale). | Zapisano jak w tekście, z dopiskiem. |
+| 92 / 95–97 | Mandala Panteonu | Numeracja mandali (Nethu 11., Drakira 22.) nie zgadza się z podziałem w tekście (Drakira wśród Cytharai, Nethu wśród „innych bogów”). | Krąg boga podano według tekstu, numerację mandali – osobno. |
+| 100–109 | Profesje kapłańskie | Kapłanów nie ma w Tabeli losowej Klasy i Profesji, więc książka nie podaje ich Klasy. | Przyjęto Klasę Maga (Uczeni), z którego się do nich wchodzi. |
+| 121 | Powszechne formy Dźwigni | Wynik 41 występuje w dwóch przedziałach (37–41 i 41–43) – tak samo w oryginale. | Zapisano jak w tekście, z dopiskiem. |
+| 126 | Tabela Komplikacji | Nagłówek „1k10”, a przedziały 01–00 wymagają 1k100. | Zapisano 1k100. |
