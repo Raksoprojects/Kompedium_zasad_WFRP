@@ -44,6 +44,13 @@ _Brak._
 - [Homebrew [dom]] **HR-017 Odporność na Magię (Cecha Stworzenia)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 20 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 340 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### przewaga
+
+- [Pomoce (nadpisują)] **Przewaga Grupowa – zasady kampanii (Kompendium MG)** – Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Modyfikacje podstawki] **Grupowa Przewaga (Pod Bronią)** – Pod Bronią, s. 133–135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Przewaga (podstawka)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 164 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Przewaga w walce na dużą skalę – Przewaga Grupowa (Ekran MG, opcja)** – Ekran Mistrza Gry – broszura, s. 7 (`Sources/4ed/Ekran Mistrza Gry Broszura.pdf`)
+
 ### testy-automatyczne
 
 - [Homebrew [dom]] **HR-004 Rzut 96–00 zawsze porażką** – Pomoc gracza A4, s. 1 (`Sources/4ed/Pomoce/Pomoc_gracza_A4.pdf`)
@@ -370,9 +377,3 @@ _Brak._
 
 - [Modyfikacje podstawki] **Przyrządzanie Mikstur (wersja z Wiatrów Magii)** – Wiatry Magii, s. 161 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Podręcznik główny] **Przyrządzanie Mikstur** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### przewaga
-
-- [Pomoce (nadpisują)] **Przewaga Grupowa – zasady kampanii (Kompendium MG)** – Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Modyfikacje podstawki] **Grupowa Przewaga (Pod Bronią)** – Pod Bronią, s. 133–135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Podręcznik główny] **Przewaga (podstawka)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 164 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
