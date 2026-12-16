@@ -44,6 +44,46 @@ _Brak._
 - [Homebrew [dom]] **HR-017 Odporność na Magię (Cecha Stworzenia)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 20 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 340 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### rasa-krasnoludy
+
+- [Podręcznik główny] **Krasnoludy (Dawi)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25–26 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Pochodzenie Krasnoludów – Umiejętności i Talenty rasowe wg twierdzy** – Krasnoludy – Podręcznik Gracza, s. 48 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 49 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 50 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### profesja-inzynier
+
+- [Podręcznik główny] **Inżynier** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 55 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Krasnoludzki Inżynier (alternatywne poziomy)** – Krasnoludy – Podręcznik Gracza, s. 56 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### profesja-prawniczka
+
+- [Podręcznik główny] **Prawniczka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 59 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Krasnoludzki Prawnik (alternatywne poziomy)** – Krasnoludy – Podręcznik Gracza, s. 57 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### profesja-rzemieslniczka
+
+- [Podręcznik główny] **Rzemieślniczka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 64 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Krasnoludzki Rzemieślnik – Kamieniarz (alternatywny poziom) i krasnoludzkie sztuki** – Krasnoludy – Podręcznik Gracza, s. 57 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### profesja-gornik
+
+- [Podręcznik główny] **Górnik** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 78 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Krasnoludzki Górnik (alternatywne poziomy)** – Krasnoludy – Podręcznik Gracza, s. 58 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### profesja-poslaniec
+
+- [Podręcznik główny] **Posłaniec** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 90 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Krasnoludzki Posłaniec – Runonosiciel (alternatywny poziom)** – Krasnoludy – Podręcznik Gracza, s. 58 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### profesja-zabojca
+
+- [Podręcznik główny] **Zabójca** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 115 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Krasnoludzki Zabójca (alternatywne poziomy, Obrzęd Zabójcy, zakaz zbroi)** – Krasnoludy – Podręcznik Gracza, s. 59 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 60 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### profesja-zolnierz
+
+- [Podręcznik główny] **Żołnierz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 116 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Krasnoludzki Żołnierz (alternatywne poziomy)** – Krasnoludy – Podręcznik Gracza, s. 61 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
 ### przewaga
 
 - [Pomoce (nadpisują)] **Przewaga Grupowa – zasady kampanii (Kompendium MG)** – Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)

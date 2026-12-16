@@ -1,0 +1,116 @@
+[
+  {
+    "id": "dpg-imiona",
+    "title": "Krasnoludzkie imiona, nazwiska, przydomki i nazwy klanów",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["krasnoludy", "imiona", "tworzenie postaci", "tabele losowe"],
+    "places": ["altdorf", "nuln", "karak-ungor"],
+    "groups": ["krasnoludy"],
+    "summary": "Imię = **imię własne + nazwisko + nazwa klanu**; im bardziej oficjalna sytuacja, tym pełniejsza forma, z pozycją cechową (np. *Mistrzyni Piwowarska Breda Roreksdottir z Klanu Dębowej Beczki*; zwierzchnicy w cechu mówią „Bredo Roreksdottir”, równi i niżsi „Mistrzyni Bredo”, obcy z innego cechu „Mistrzyni Piwowarska Bredo”, w trzeciej osobie – nazwisko; krewni – wedle pokrewieństwa: Kuni – kuzynka, Nez – siostrzenica).\n\n**Imiona własne** – krótkie, często po przodku lub bohaterze (po Wojnie Zemsty wielu chłopców to Gotrekowie); niektóre niosą cnoty: Gorm – mądrość, Grim – męstwo, Dwinbar – kunszt. Tabela k1000 (s. 39) podaje ok. 120 imion męskich (Alaric, Algrim, Belegar, Borin, Gotrek, Grimli, Kurgan, Morgrim, Skorri, Thorgrim, Zamnil…) i żeńskich (Akilinda, Astrid, Breda, Fenna, Helga, Inga, Solveig, Sigrun, Zylra…).\n\n**Nazwiska** – od imienia wychowującego: ojca z **-sson** / **-sdottir**; po wczesnej śmierci ojca – od matki; od ciotki lub wuja – **-snev** (bratanek/siostrzeniec) / **-sniz** (bratanica/siostrzenica). Podrzutki: **Khazadsson / Khazadsdottir**, a po przygarnięciu dodatkowy człon z **-sfind** („znaleziony przez”), np. Grim Khazadsson-Kazransfind; imperialne podrzutki mogą po pełnoletności przyjąć reikspielską nazwę klanu.\n\n**Przydomki** – za czyny, charakter lub wygląd; nadaje je Mistrz Cechu lub zgodna wola klanu (nie można nadać sobie samemu); nietrafny przydomek to zniewaga; mogą się zmieniać (Brokk Sparzony Kciuk → Gronkobójca → Bliznooki); nie wolno zawłaszczać przydomka wielkiego bohatera. Zalotnicy nadają pochlebne przydomki („Krucze Włosy”, „Szmaragdowe Oczy”) – przyjęcie to znak przychylności.\n\n**Nazwy klanów** – od przydomka założyciela, niezmienne przez tysiąclecia (Kamienne Młoty, Durazgrund, od Gruma Kamiennego Młota z Karak Ungor); wśród Krasnoludów zawsze w khazalidzie, w Imperium w reikspielu. Starsi mogą odebrać nazwę skłóconej frakcji (nową zatwierdza Starszy Mistrz Wiedzy). Imperialni wykonujący pracę przynoszącą wstyd biorą zmyśloną nazwę (Inżynier Renegat Kragg Grimsson – klan „Bezimienny”, Nanavn).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 38 },
+      { "src": "dwarf-pg", "page": 39 },
+      { "src": "dwarf-pg", "page": 40 }
+    ],
+    "see": ["postac-imiona", "dpg-pochodzenie-krasnoludow"]
+  },
+  {
+    "id": "dpg-miejsce-pochodzenia",
+    "title": "Miejsce pochodzenia krasnoludzkiego Bohatera (k100) i cechy fizyczne",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["krasnoludy", "tworzenie postaci", "tabele losowe"],
+    "places": ["bretonnia", "parravon", "ksiestwa-graniczne", "barak-varr", "altdorf", "nuln", "middenheim", "averland", "karak-kadrin", "karaz-a-karak", "zhufbar", "karak-azul", "karak-norn", "karak-azgaraz", "karak-ziflin", "karak-izor", "karak-hirn", "norska"],
+    "groups": ["krasnoludy"],
+    "summary": "MG może wybrać, uzgodnić z graczem albo wylosować:\n\n| k100 | Kraina | Okolica |\n|---|---|---|\n| 01–02 | Bretonnia | Parravon lub okoliczne osady |\n| 03–04 | Księstwa Graniczne | Barak Varr |\n| 05–10 | Imperium | Altdorf |\n| 11–13 | Imperium | Nuln |\n| 13–15 | Imperium | Middenheim |\n| 16–18 | Imperium | Averland |\n| 19–24 | Góry Krańca Świata | Karak Kadrin |\n| 26–31 | Góry Krańca Świata | Karaz-a-Karak |\n| 32–35 | Góry Krańca Świata | Zhufbar |\n| 36–38 | Góry Krańca Świata | Karak Azul |\n| 39–40 | Góry Krańca Świata | inne osady |\n| 41–44 | Góry Szare | Karak Norn |\n| 45–49 | Góry Szare | Grim Hold |\n| 50–55 | Góry Szare | Karak Azgaraz |\n| 56–59 | Góry Szare | Karak Ziflin |\n| 60–64 | Góry Szare | inne osady |\n| 65–69 | Skarbce | Karak Grom |\n| 70–74 | Skarbce | Karak Izor |\n| 75–79 | Skarbce | Karak Bhufdar |\n| 80–82 | Skarbce | Karak KaferKammaz |\n| 83–84 | Skarbce | Karak Eksfilaz |\n| 85–86 | Góry Czarne | Karak Hirn |\n| 87–88 | Góry Czarne | Karak Gantuk |\n| 89–90 | Góry Czarne | Karak Angazbar |\n| 91–92 | Góry Czarne | inne osady |\n| 93–95 | Norska | Kraka Dorden |\n| 96–97 | Norska | Kraka Drak |\n| 98–99 | Norska | Kraka Ornsmotek |\n| 100 | Norska | Kraka Ravnsvake |\n\n(Przedziały 11–13 i 13–15 nachodzą na siebie, a wyniku 25 brak – tak samo w oryginale. Kolumnę „Okolica” odtworzono z angielskiego wydania, bo w polskim składzie się rozjechała.)\n\n**Cechy fizyczne:** rozwinięcie tabeli z podręcznika podstawowego (s. 40) – Krasnoludy Norskie odejmują 5 od rzutów na kolor włosów i oczu, a Krasnoludy ze Skarbców, Gór Czarnych, Tilei i południa Gór Krańca Świata dodają 5; opcjonalna kolumna Cech Szczególnych (najwyżej jedna, może dać przydomek). Samej tabeli w książce nie wydrukowano (także w oryginale).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 41 },
+      { "src": "dwarf-pg", "page": 42 }
+    ],
+    "see": ["dpg-pochodzenie-krasnoludow", "rasa-krasnoludy"]
+  },
+  {
+    "id": "dpg-khazalid",
+    "title": "Khazalid – język i pismo Krasnoludów, słowniczek",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["krasnoludy", "język", "runy"],
+    "places": [],
+    "groups": ["krasnoludy", "kult-vereny"],
+    "summary": "**Khazalid** zmienił się zdumiewająco mało, a wpłynął na reikspiel, mowę norską, a nawet Mroczną Mowę i języki Orków. Krasnoludy nie mówią nim przy obcych i nigdy go nie uczą – **nauczenie khazalidu nie-Krasnoluda to zdrada, zbrodnia gardłowa**; to, co znają ludzie, pochodzi od uczonych Vereny. Słowa mają wiele znaczeń, zależnych od kontekstu i zakończenia. Brak rozróżnienia płci (poza runą małżonki króla i kilkoma słowami pokrewieństwa). Dialekt norski nieco inny, ale zrozumiały.\n\n**Pismo:** kanciaste runy (ryte w drewnie, metalu, kamieniu); księgi na zwojach kutego metalu – Księga Pamięci i Wielka Księga Uraz Karaz-a-Karak na tysiącach złotych arkuszy. **Klinkarhun** – alfabet podstawowy; starsze runy obrazkowe (teksty z Długiej Wędrówki i Wieku Bogów Przodków). Teksty prowadzi cech Runopisarzy; wielu klanowców jest praktycznie niepiśmiennych, ale odróżni runę alfabetyczną od magicznej.\n\n**Przykładowe słowa:** *Dawi* – Krasnoludy; *Umgi* – ludzie; *Elgi* – Elfy; *Grobi* – Gobliny; *Urk* – Ork, wróg; *Dammaz* – uraz; *Dammaz Kron* – Księga Uraz; *Kron* – księga; *Karak* – trwały (twierdza); *Karaz* – góra; *Kazad* – forteca; *Khaz* – podziemna sala; *Ankor* – królestwo; *Rik* – król; *Rinn* – dama, małżonka króla; *Rhun* – runa; *Rhunki* – Runotwórca; *Drengi* – Zabójca; *Gorog* – ale, popijawa; *Grizdal* – stuletnie ale; *Grog* – rozwodnione ale; *Az* – topór; *Grund* – młot; *Thrund* – hakownica; *Klad* – zbroja; *Throng* – armia, klan; *Gromthi* – przodek; *Gromdal* – starożytny artefakt; *Drakk* – smok; *Ungdrin* – Trakt Podziemny; *Unbaraki* – krzywoprzysięzca; *Skruff* – marna broda (zniewaga); *Wanaz* – komu nie rośnie broda. Pełny słowniczek – s. 44–47.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 43 },
+      { "src": "dwarf-pg", "page": 44 },
+      { "src": "dwarf-pg", "page": 45 },
+      { "src": "dwarf-pg", "page": 46 },
+      { "src": "dwarf-pg", "page": 47 }
+    ],
+    "see": ["dpg-imiona", "dpg-urazy-i-ksiegi"]
+  },
+  {
+    "id": "dpg-pochodzenie-krasnoludow",
+    "title": "Pochodzenie Krasnoludów – Umiejętności i Talenty rasowe wg twierdzy",
+    "category": "postac",
+    "kind": "rasa",
+    "status": "opcjonalne",
+    "topic": "rasa-krasnoludy",
+    "tags": ["krasnoludy", "tworzenie postaci", "rasy"],
+    "places": ["karaz-a-karak", "barak-varr", "karak-azul", "karak-osiem-szczytow", "karak-kadrin", "zhufbar", "karak-hirn", "karak-izor", "karak-norn", "norska", "imperium"],
+    "groups": ["krasnoludy"],
+    "summary": "Zamiast rasowych Umiejętności i Talentów Krasnoluda z podręcznika podstawowego można użyć pakietu właściwego dla twierdzy (z mniejszych twierdz – Krasnolud Imperialny). Obowiązuje podręcznik podstawowy; te pakiety to opcja z dodatku.\n\n- **Karaz-a-Karak** (samozwańczy przedstawiciele Wysokiego Króla, ślubują naprawiać urazy): Mocna Głowa, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Język (Khazalid), Dowodzenie, Wiedza (Krasnoludy), Wiedza (Geologia), Wiedza (Metalurgia), Broń Biała (Podstawowa), Rzemiosło (dowolne); Talenty: Uraz Przodków* lub Nieugięty, Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Tragarz.\n- **Barak Varr** (flota, handel z Księstwami): Mocna Głowa, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Targowanie, Język (Khazalid), Wiedza (Krasnoludy), Broń Biała (Podstawowa), Nawigacja, Żeglarstwo, Rzemiosło; Żyłka Handlowa lub Odporność Psychiczna, Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieugięty, Tragarz.\n- **Karak Azul** (Gorfang Zgniłobrzuch porwał rodzinę Kazadora – okup za uwolnienie z Czarnej Turni): Wspinaczka, Mocna Głowa, Opanowanie, Odporność, Wycena, Targowanie, Zastraszanie, Język (Khazalid), Wiedza (Krasnoludy), Wiedza (Metalurgia), Broń Biała (Podstawowa), Rzemiosło; Nienawiść (Orki i Gobliny) lub Nieugięty, Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Tragarz.\n- **Karak Ośmiu Szczytów** (oblężenie króla Belegara): Mocna Głowa, Opanowanie, Odporność, Wycena, Intuicja, Język (Khazalid), Wiedza (Krasnoludy), Wiedza (Geologia), Wiedza (Wojskowość), Broń Biała (Podstawowa), Zastawianie Pułapek, Rzemiosło; Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieugięty, Odporność Psychiczna lub Wytrwały, Tragarz.\n- **Karak Kadrin** (ośrodek kultu Grimnira, Przełęcz Szczytowa): Mocna Głowa, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Hazard, Zastraszanie, Język (Khazalid), Wiedza (Krasnoludy), Wiedza (Metalurgia), Broń Biała (Podstawowa), Rzemiosło; Żelazna Szczęka lub Czytanie/Pisanie, Odporność na Magię, Widzenie w Ciemności, Nieugięty lub Odporność Psychiczna, Tragarz.\n- **Zhufbar** (przemysł, Gildia Inżynierów): Mocna Głowa, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Język (Khazalid), Wiedza (Krasnoludy), Wiedza (Broń Eksperymentalna), Wiedza (Geologia), Wiedza (Metalurgia), Broń Biała (Podstawowa), Rzemiosło; Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Odporność Psychiczna lub Złota Rączka, Tragarz.\n- **Karak Hirn / Góry Czarne** (Rogata Twierdza – sygnały przez akustykę wąwozów): Mocna Głowa, Wspinaczka, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Targowanie, Język (Khazalid), Wiedza (Krasnoludy), Broń Biała (Podstawowa), Muzyka (Róg), Rzemiosło; Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Wyborny Wspinacz lub Odporność Psychiczna, Tragarz.\n- **Karak Izor / Skarbce** (budują własny Trakt Podziemny): Mocna Głowa, Wspinaczka, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Język (Khazalid), Wiedza (Krasnoludy), Wiedza (Geologia), Broń Biała (Podstawowa), Sztuka Przetrwania, Rzemiosło; Walka w Ciasnocie lub Nieugięty, Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Tragarz.\n- **Karak Norn / Góry Szare** (biedne twierdze, nieufność wobec Athel Loren): Mocna Głowa, Wspinaczka, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Język (Khazalid), Wiedza (Krasnoludy), Broń Biała (Podstawowa), Percepcja, Broń Zasięgowa (Kusze), Rzemiosło; Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Nieugięty lub Wstrzemięźliwy, Tragarz.\n- **Norskie** (żeglarze, legendarne popijawy): Wspinaczka, Mocna Głowa, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Język (Khazalid), Język (norski), Wiedza (Krasnoludy), Broń Biała (Podstawowa), Żeglarstwo, Rzemiosło; Hulaka lub Odporność Psychiczna, Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Tragarz.\n- **Imperialne** (i z mniejszych twierdz): Mocna Głowa, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Zastraszanie, Język (Khazalid), Wiedza (Krasnoludy), Wiedza (Geologia), Wiedza (Metalurgia), Broń Biała (Podstawowa), Rzemiosło; Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Nieugięty lub Odporność Psychiczna, Tragarz.\n\n(* – nowy Talent z tego dodatku.)",
+    "refs": [
+      { "src": "dwarf-pg", "page": 48 },
+      { "src": "dwarf-pg", "page": 49 },
+      { "src": "dwarf-pg", "page": 50, "to": "Nieugięty lub Odporność Psychiczna, Tragarz" }
+    ],
+    "see": ["rasa-krasnoludy", "dpg-miejsce-pochodzenia", "dpg-dlugobrodzi"]
+  },
+  {
+    "id": "dpg-dlugobrodzi",
+    "title": "Długobrodzi – starsi krasnoludzcy Bohaterowie",
+    "category": "postac",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["krasnoludy", "tworzenie postaci", "status", "stany"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Za zgodą MG gracz może grać **Długobrodym** (ok. 120 lat) zamiast zwykłego wieku. Koszt: **Przeznaczenie i Szczęście −1** (przy 0 Przeznaczenia – Punkty Bohatera i Determinacja −1).\n- W kontaktach z Krasnoludami Długobrody ze Stanu Brązowego lub Srebrnego liczy **Status jak Złoto 1**, a ze Stanu Złotego – Pozycję o 1 wyżej; dotyczy modyfikatorów Umiejętności społecznych, **nie Zarobkowania**.\n- Notorycznie uparty: **+10 do wszystkich Testów pozwalających uniknąć otrzymania Stanu i do Testów usunięcia Stanów**.\n\nKrasnolud, który zdobywa Punkt Przeznaczenia za ukończenie długiej przygody lub wątku, może z niego zrezygnować i zostać Długobrodym (o ile ma odpowiedni wiek) – najlepiej przy dłuższej przerwie czasowej między przygodami.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 50, "from": "DŁUGOBRODZI" }
+    ],
+    "see": ["dpg-ustroj-spoleczny", "dpg-pochodzenie-krasnoludow"]
+  },
+  {
+    "id": "dpg-tabela-profesji",
+    "title": "Tabela losowej Klasy i Profesji Krasnoluda (wg pochodzenia)",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["krasnoludy", "tworzenie postaci", "profesje", "tabele losowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Tabela k100 z osobnymi kolumnami dla: Karaz-a-Karak, Barak Varr, Karak Azul, Karak Ośmiu Szczytów, Karak Kadrin, Zhufbar, Karak Hirn, Karak Izor, Karak Norn, Norska i Krasnoludów Imperialnych (pełna tabela – s. 51–52). Przedziały dla **Karaz-a-Karak**:\n\n- **Uczeni:** Aptekarz 01, Inżynier¹ 02–05, Kapłan Kuźni² 06–07, Kapłan Ogniska² 08–09, Prawnik¹ 10–12, Medyk 13, Runopisarz² 14–16, Runotwórca² 17–18.\n- **Mieszczanie:** Agitator 19, Rzemieślnik¹ 20–24, Żebrak 25, Piwowar² 26–27, Śledczy 28, Kupiec 29–31, Szczurołap 32, Mieszczanin 33–37, Strażnik Miejski 38.\n- **Dworzanie:** Doradca 39–40, Artysta 41, Pojedynkowicz 42, Poseł 43–45, Służący 46, Szpieg 47, Than² 48–49, Włodarz 50–51.\n- **Chłopi:** Rządca 52, Łowca 53, Górnik¹ 54–57, Zwiadowca 58, Wieśniak 59.\n- **Wędrowcy:** Łowca Nagród 60, Woźnica 61, Sztukmistrz 62–63, Posłaniec¹ 64–65, Domokrążca 66–67, Zwiadowca Karaku² 68–69.\n- **Wodniacy:** Łodziarz 70–71, Sternik 72, Rzeczniczka 73, Marynarz 74, Przemytnik 75, Doker 76, Rozbitkarz 77.\n- **Łotry:** Paser 78, Banita 79, Haracznik 80, Złodziej 81.\n- **Wojownicy:** Kapłan Zagłady² 82–83, Strażnik 84–85, Młotodzierżca² 86–88, Żelazołamacz² 89–90, Gladiator 91, Zabijaka 92, Zabójca¹ 93–96, Żołnierz¹ 97–100.\n\nCharakterystyczne różnice: Zhufbar ma więcej Inżynierów (02–07) i Uczonych; Norska i Imperialne – więcej Wodniaków i Łotrów; Karak Kadrin – szerszy przedział Zabójców.\n\n¹ krasnoludzka odmiana Profesji (s. 54–61); ² nowa Profesja tylko dla Krasnoludów (s. 62–79). Z *Lustrią* można grać Tłumaczem zamiast Prawnika, Przecieraczem Szlaków zamiast Woźnicy, Ocalałym zamiast Domokrążcy; z *Morzem Szponów* – zastąpić Wodniaków Klasą Żeglarzy (Sternik i Rozbitkarz – ich odpowiednikami, Łodziarz – Oficerem, Rzeczniczka i Marynarz – Żeglarzem, Przemytnik i Doker – Działonowym).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 51 },
+      { "src": "dwarf-pg", "page": 52 },
+      { "src": "dwarf-pg", "page": 53 }
+    ],
+    "see": ["postac-klasa-profesja", "dpg-zmiany-w-profesjach"]
+  },
+  {
+    "id": "dpg-zmiany-w-profesjach",
+    "title": "Zmiany w Profesjach Krasnoludów – alternatywne poziomy, wyposażenie, łotrzykowie",
+    "category": "profesje",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["krasnoludy", "profesje", "wyposażenie"],
+    "places": [],
+    "groups": ["krasnoludy", "lotry", "pospolstwo"],
+    "summary": "**Alternatywne poziomy:** krasnoludzkie odmiany Profesji podstawowych (Inżynier, Prawnik, Rzemieślnik, Górnik, Posłaniec, Zabójca, Żołnierz) zastępują wybrane poziomy. Są opcjonalne – można zostać przy poziomach z podręcznika albo zapłacić zwykły koszt PD i nabyć obie wersje poziomu. O ile nie zaznaczono inaczej, poziom alternatywny ma tę samą Cechę co zastępowany. *Przykład:* Uczennica Inżyniera Kala może zostać Inżynierem albo Inżynierem Gildyjnym (oba – 2. poziom, Cecha Inicjatywa), później Mistrzem Inżynierem, Inżynierem Wyklętym, Pilotem albo pominiętym Inżynierem.\n\n**Nowe Profesje:** używają Talentów z podręcznika i nowych (oznaczonych *). Wyposażenie *kursywą* jest **Wymagane** – bez niego nie można Zarobkować, a MG może zepchnąć Bohatera na niższy poziom.\n\n**Krasnoludzkie wyposażenie** (zamienniki Wyposażenia z Profesji): Broń Ręczna → Krasnoludzki Topór lub Młot Bojowy; broń Jezdna, Szermiercza lub Parująca → Tarcza albo Pistolet z amunicją; Łuk → Krasnoludzka Kusza albo Hakownica z amunicją; Wierzchowiec lub Koń Bojowy → Pełna Zbroja Płytowa i Hełm. Specjalizacje Umiejętności bojowych można odpowiednio wymienić (np. Łowca – Broń Zasięgowa (Kusze lub Prochowa) zamiast Łuków).\n\n**Krasnoludzcy łotrzykowie:** w Karakach przestępcy długo nie pociągną, ale za granicą Krasnoludy bywają uznane za przestępców według ludzkiego prawa (odbieranie skradzionych skarbów, „myta” w górach, siłowe ściąganie długów). Zdobywając Talent **Przestępca**, Bohater decyduje, czy obejmuje on też krasnoludzkie osady – jeśli nie, nie zwiększa tam Dochodu, ale unika wrogiej uwagi.\n\n**Pospólstwo Karaków:** usługi (karczmarze, sklepowi, fryzjerzy bród) i kupcy sprzedający wyroby cechów; Chłopi – górnicy w głębinach i klany z powierzchni (pasterze, drwale, traperzy), mniej szanowane („nadmiar słońca szkodzi krasnoludzkiej psychice”). **Nie taki porządny Krasnolud** – wskazówki odgrywania to nie scenariusz; buntownicy łamiący konwencje to najlepsi Bohaterowie.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 54 },
+      { "src": "dwarf-pg", "page": 55 }
+    ],
+    "see": ["dpg-tabela-profesji", "profesje-poziomy", "talent-przestepca"]
+  }
+]

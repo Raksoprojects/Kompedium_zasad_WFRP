@@ -1,0 +1,122 @@
+[
+  {
+    "id": "profesja-dpg-krasnoludzki-inzynier",
+    "title": "Krasnoludzki Inżynier (alternatywne poziomy)",
+    "category": "profesje",
+    "kind": "profesja",
+    "status": "opcjonalne",
+    "topic": "profesja-inzynier",
+    "tags": ["profesje", "krasnoludy", "inżynieria"],
+    "places": ["zhufbar"],
+    "groups": ["uczeni", "krasnoludy"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "krasnolud", "Zastępuje": "2. i 3. poziom Inżyniera (2. i 3. poziom Artylerzysty z Pod Bronią)" },
+    "summary": "Gildia Krasnoludzkich Inżynierów kształci najtęższe umysły Starego Świata, ale zwykle odtwarza dzieła przodków; nowatorami są odszczepieńcy.\n\n**Inżynier Gildyjny** – Srebro 3 (zastępuje 2. poziom Inżyniera lub Artylerzysty) – składa machiny wojenne, towarzyszy im w bitwie, nadzoruje pompy, maszyny parowe i wiertła.\n- **Umiejętności:** Unik, Powożenie, Broń Biała (dowolna), Broń Zasięgowa (dowolna), Badania Naukowe, Rzemiosło (dowolne)\n- **Talenty:** Wytwórca (Inżynieria), Dowódca Załogi*, Okopanie*, Wyczucie Kierunku\n- **Wyposażenie:** Narzędzia Rzemieślnicze (Inżynier), Krasnoludzki Młot lub Wielki Młot, Krasnoludzka Hakownica lub Pistolet, Gromrilowy Pancerz, Luneta\n\n**Inżynier Wyklęty** – Srebro 3 (zastępuje 3. poziom Inżyniera lub Artylerzysty; Cecha: **Ogłada**) – wygnany obrzędem za rzucenie wyzwania konserwatyzmowi Gildii.\n- **Umiejętności:** Przekupstwo, Występy, Hazard, Rzemiosło (dowolne)\n- **Talenty:** Przekonujący, Smoczy Wydech*, Mistrz Rzemiosła (Inżynieria), Strzał w Dziesiątkę\n- **Wyposażenie:** Krasnoludzki Topór lub Wielki Topór, Krasnoludzka Kusza\n\n**Pilot Przestworzy** – Srebro 3 (zastępuje 3. poziom Inżyniera; Cecha: **Zwinność**) – utrzymuje i pilotuje żyrokoptery.\n- **Umiejętności:** Charyzma, Nawigacja, Sztuka Przetrwania, Żeglarstwo (Machiny Latające)\n- **Talenty:** Wyczulony Zmysł (Wzrok), Odszczepieniec*, Obieżyświat, Krótki Lont*\n- **Wyposażenie:** Licencja Pilota, Krasnoludzki Pistolet, Luneta\n\n(* – nowy Talent z Krasnoludów PG.)",
+    "refs": [
+      { "src": "dwarf-pg", "page": 56 }
+    ],
+    "see": ["profesja-inzynier", "dpg-zmiany-w-profesjach"]
+  },
+  {
+    "id": "profesja-dpg-krasnoludzki-prawnik",
+    "title": "Krasnoludzki Prawnik (alternatywne poziomy)",
+    "category": "profesje",
+    "kind": "profesja",
+    "status": "opcjonalne",
+    "topic": "profesja-prawniczka",
+    "tags": ["profesje", "krasnoludy", "prawo", "księgi uraz"],
+    "places": [],
+    "groups": ["uczeni", "krasnoludy"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "krasnolud", "Zastępuje": "2. i 3. poziom Prawnika" },
+    "summary": "Krasnoludzkie prawo obraca się wokół spisywania i rozliczania urazów.\n\n**Rozrachmistrz** – Srebro 4 (zastępuje 2. poziom) – przenosi zapisy urazów między klanami i twierdzami, negocjuje ugody; rejestry ryje się na kamiennych tablicach rozbijanych po rozstrzygnięciu.\n- **Umiejętności:** Atletyka, Wycena, Zastraszanie, Wiedza (Heraldyka lub Historia), Nawigacja, Skradanie (Podziemia)\n- **Talenty:** Żyłka Handlowa, Groźny, Tragarz, Niestrudzony*\n- **Wyposażenie:** Rejestr Rozrachmistrza, 1k10 Strzaskanych Tablic, Zestaw Runopisarski, Krasnoludzki Topór lub Młot, Napierśnik, Kolczy Fartuch, Hełm Płytowy (Otwarty)\n\n**Mistrz Urazów** (Strażnik Urazów) – Złoto 1 (zastępuje 3. poziom) – najwyższa powaga w sprawach urazów i zadośćuczynienia; dyktuje królom brzmienie urazów, czasem sam uzupełnia Księgę Uraz Karaku.\n- **Umiejętności:** Intuicja, Język (dowolny), Wiedza (dowolna), Sekretne Znaki (Gildia)\n- **Talenty:** Uraz Przodków*, Mól Książkowy, Długa Pamięć*, Pomocny\n- **Wyposażenie:** Archiwum Badawcze, Uczeń Brodacz, Klucz do Sali Pamięci",
+    "refs": [
+      { "src": "dwarf-pg", "page": 57, "to": "Klucz do Sali Pamięci" }
+    ],
+    "see": ["profesja-prawniczka", "dpg-urazy-i-ksiegi", "dpg-zmiany-w-profesjach"]
+  },
+  {
+    "id": "profesja-dpg-krasnoludzki-rzemieslnik",
+    "title": "Krasnoludzki Rzemieślnik – Kamieniarz (alternatywny poziom) i krasnoludzkie sztuki",
+    "category": "profesje",
+    "kind": "profesja",
+    "status": "opcjonalne",
+    "topic": "profesja-rzemieslniczka",
+    "tags": ["profesje", "krasnoludy", "rzemiosło", "sztuka"],
+    "places": [],
+    "groups": ["mieszczanie", "krasnoludy"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "krasnolud", "Zastępuje": "2. poziom Rzemieślnika" },
+    "summary": "Metalurdzy, jubilerzy, zbrojmistrze cieszą się wielkim szacunkiem, kamieniarze – bodaj największym (Piwowar to osobna Profesja).\n\n**Kamieniarz** – Srebro 1 (zastępuje 2. poziom; Cecha: **Inicjatywa**) – murarz, architekt i inżynier bojowy; nadzoruje wykopy, przewiduje zawały.\n- **Umiejętności:** Wspinaczka, Język (Mowa Gildii), Wiedza (Geologia), Nawigacja, Zastawianie Pułapek, Skradanie (Podziemia)\n- **Talenty:** Walka w Ciasnocie, Okopanie*, Szósty Zmysł, Niestrudzony*\n- **Wyposażenie:** Narzędzia Rzemieślnicze (Murarz), Krasnoludzki Młot\n\n**Krasnoludzkie sztuki:** sztuka to wysiłek fizyczny – najpopularniejsza rzeźba, cenione grawerowanie i splatanie bród; malarstwo to błaha próżność. Pieśni robocze i biesiadne, rozwlekłe sagi. Humor suchy i zgryźliwy, stoicyzm wobec katastrof, hałaśliwe przechwałki. Kuglarstwo rzadkie – imponuje siła (podnoszenie wołu, dźwiganie głazów, ryczenie); instrumenty nośne – perkusja i rogi (największe do łączności z posterunkami i zwoływania klanów).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 57, "from": "KRASNOLUDZKI RZEMIEŚLNIK" }
+    ],
+    "see": ["profesja-rzemieslniczka", "dpg-zmiany-w-profesjach"]
+  },
+  {
+    "id": "profesja-dpg-krasnoludzki-gornik",
+    "title": "Krasnoludzki Górnik (alternatywne poziomy)",
+    "category": "profesje",
+    "kind": "profesja",
+    "status": "opcjonalne",
+    "topic": "profesja-gornik",
+    "tags": ["profesje", "krasnoludy", "górnictwo"],
+    "places": [],
+    "groups": ["pospolstwo", "krasnoludy"],
+    "facts": { "Klasa": "Chłopi", "Rasy": "krasnolud", "Zastępuje": "2. i 3. poziom Górnika" },
+    "summary": "Najlepsi górnicy świata; kopalnie w najgłębszych partiach twierdz, więc Gobliny, Skaveny i Trolle to ryzyko zawodowe.\n\n**Górnik Karaku** – Srebro 1 (zastępuje 2. poziom) – na wojnie drąży tunele i wychodzi na tyły wroga.\n- **Umiejętności:** Wspinaczka, Występy (Śpiew), Wycena, Broń Zasięgowa (Materiały Wybuchowe), Sekretne Znaki (Górnik), Skradanie (Podziemia)\n- **Talenty:** Walka w Ciasnocie, Widzenie w Ciemności, Doświadczony Wędrowiec (Skalny), Podkopywacz*\n- **Wyposażenie:** Krasnoludzki Kilof, Hełm Górniczy, Lampa Davricha, Świeca, Oliwa do Lampy, Napierśnik, Kolczy Fartuch\n\n**Tropiciel Żył** (Strażnik Żył) – Srebro 2 (zastępuje 3. poziom) – legendarny węch do złóż, obsługuje maszyny górnicze.\n- **Umiejętności:** Powożenie, Wiedza (Geologia), Broń Biała (Broń Eksperymentalna), Nawigacja\n- **Talenty:** Rozpoznanie Artefaktu, Wyczucie Kierunku, Krótki Lont*, Szczur Tunelowy\n- **Wyposażenie:** Świder Parowy, Ładunek Wybuchowy, Uczeń Brodacz",
+    "refs": [
+      { "src": "dwarf-pg", "page": 58, "to": "Uczeń Brodacz" }
+    ],
+    "see": ["profesja-gornik", "dpg-zmiany-w-profesjach"]
+  },
+  {
+    "id": "profesja-dpg-krasnoludzki-poslaniec",
+    "title": "Krasnoludzki Posłaniec – Runonosiciel (alternatywny poziom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "status": "opcjonalne",
+    "topic": "profesja-poslaniec",
+    "tags": ["profesje", "krasnoludy", "podróż"],
+    "places": ["kislev"],
+    "groups": ["wedrowcy", "krasnoludy"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "krasnolud", "Zastępuje": "2. poziom Posłańca" },
+    "summary": "Dostarczanie wiadomości między twierdzami przez wrogie góry (Zwiadowcy Karaku – lądem, Piloci Przestworzy – żyrokopterem).\n\n**Runonosiciel** – Srebro 1 (zastępuje 2. poziom) – długodystansowy biegacz, specjalista od tuneli Traktu Podziemnego; marzy o pobiciu rekordu **Biegu Kislevskiego**.\n- **Umiejętności:** Opanowanie, Broń Biała (Podstawowa), Broń Zasięgowa (Kusze), Sekretne Znaki (Zwiadowca), Skradanie (dowolne), Pływanie\n- **Talenty:** Wyczucie Kierunku, Obieżyświat, Doświadczony Wędrowiec (Skalny), Niestrudzony*\n- **Wyposażenie:** Krasnoludzki Topór, Krasnoludzka Kusza i amunicja, Skórznia",
+    "refs": [
+      { "src": "dwarf-pg", "page": 58, "from": "KRASNOLUDZKI POSŁANIEC" }
+    ],
+    "see": ["profesja-poslaniec", "dpg-zmiany-w-profesjach"]
+  },
+  {
+    "id": "profesja-dpg-krasnoludzki-zabojca",
+    "title": "Krasnoludzki Zabójca (alternatywne poziomy, Obrzęd Zabójcy, zakaz zbroi)",
+    "category": "profesje",
+    "kind": "profesja",
+    "status": "opcjonalne",
+    "topic": "profesja-zabojca",
+    "tags": ["profesje", "krasnoludy", "zabójcy"],
+    "places": ["karak-kadrin"],
+    "groups": ["wojownicy", "krasnoludy", "kult-przodkow"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "krasnolud", "Zastępuje": "2., 3. i 4. poziom Zabójcy" },
+    "summary": "Zostanie Zabójcą to odkupienie, nie zawód – za złamaną przysięgę, tchórzostwo wobec odwiecznych wrogów lub zdradę klanu. **Obrzęd Zabójcy (Drengidumar)** w świątyni Grimnira: odebranie dobytku, ogolenie głowy z pasem włosów pośrodku, farbowanie (zwykle na jaskrawopomarańczowo) i usztywnienie tłuszczem, tatuaże hańby z Runą Grimnira; przysięgi się nie składa (przysięga zhańbionego nic nie znaczy). Zabójcy unikają innych Krasnoludów, ciągnie ich do poszukiwaczy przygód; starszeństwo mierzy się największym zabitym potworem.\n\n**Zabójcy nie noszą zbroi:** Bohater-Zabójca nigdy nie może nosić ani mieć przy sobie ochronnego oporządzenia (tarcz i zbroi) – złamałby Przysięgę Zabójcy i zhańbił się ponownie. Obowiązuje to także po zmianie Profesji (np. Inżynier Wyklęty u Malakaia Makaissona, piraci Long Dronga). Kto tego nie chce – niech wybierze inną Profesję.\n\n**Brat Grimnira** – Brąz 2 (zastępuje 2. poziom) – przyjęty przez Kapłanów Zagłady do Bractwa; runiczne tatuaże ochronne, święte misje.\n- **Umiejętności:** Sztuka (Tatuaż), Zastraszanie, Język (Mowa Bitewna), Broń Biała (Dwuręczna), Sztuka Przetrwania, Sekretne Znaki (Bractwo Grimnira)\n- **Talenty:** Burzyciel*, Wzgarda dla Magii*, Czujny, Bardzo Silny\n- **Wyposażenie:** Znaki Ochronne Grimnira (tatuaże ochronne), Krasnoludzki Topór lub Wielki Topór\n\n**Poszukiwacz Zguby** – Brąz 2 (zastępuje 3. poziom) – samotnik z toporami przykutymi łańcuchami, w szale groźny dla wszystkich.\n- **Umiejętności:** Atletyka, Wspinaczka, Broń Biała (Korbacze), Percepcja\n- **Talenty:** Oburęczność, Mistrz Walki, Chwalebny Kres*, Wir Śmierci*\n- **Wyposażenie:** Dwa wirujące ostrza śmierci\n\n**Żałobnik Wojny** – Brąz 2 (zastępuje 4. poziom; Cecha: **Ogłada**) – wskrzeszony tytuł czempionów broniących honoru króla; Żałobnik Króla Zabójców z Karak Kadrin mógłby wypełnić za niego przysięgę i przerwać klątwę rodu Żelaznej Pięści.\n- **Umiejętności:** Intuicja, Dowodzenie\n- **Talenty:** Uraz Przodków*, Berserkerska Szarża, Mistrz Walki, Wódz\n- **Wyposażenie:** Dwa runiczne topory na łańcuchach",
+    "refs": [
+      { "src": "dwarf-pg", "page": 59 },
+      { "src": "dwarf-pg", "page": 60 }
+    ],
+    "see": ["profesja-zabojca", "profesja-dpg-kaplan-zaglady", "dpg-karaz-ankor-dzisiaj"]
+  },
+  {
+    "id": "profesja-dpg-krasnoludzki-zolnierz",
+    "title": "Krasnoludzki Żołnierz (alternatywne poziomy)",
+    "category": "profesje",
+    "kind": "profesja",
+    "status": "opcjonalne",
+    "topic": "profesja-zolnierz",
+    "tags": ["profesje", "krasnoludy", "wojsko"],
+    "places": [],
+    "groups": ["wojownicy", "krasnoludy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "krasnolud", "Zastępuje": "2. poziom Żołnierza (Gromowładny także 2. poziom Strzelca z Pod Bronią)" },
+    "summary": "Zastępy to głównie cechowi robotnicy wyćwiczeni do walki; najlepsi idą na każdą kampanię i stają się zawodowcami. Trzy alternatywy dla 2. poziomu:\n\n**Toporowiec** – Srebro 3 (Cecha: **Siła**)\n- **Umiejętności:** Mocna Głowa, Hazard, Zastraszanie, Broń Biała (Dwuręczna), Sztuka Przetrwania, Broń Zasięgowa (Broń Miotana)\n- **Talenty:** Burzyciel*, Musztra, Tarczownik, Niestrudzony*\n- **Wyposażenie:** Krasnoludzki Topór lub Wielki Topór, Tarcza, Napierśnik, Kolczy Fartuch, Hełm Płytowy (Otwarty)\n\n**Kusznik** – Srebro 3 – tradycyjna broń myśliwska, trzon linii ogniowej, dobrze radzi sobie w zwarciu.\n- **Umiejętności:** Mocna Głowa, Hazard, Zastraszanie, Broń Biała (Dwuręczna), Sztuka Przetrwania, Broń Zasięgowa (Kusze)\n- **Talenty:** Musztra, Harpunnik*, Szybkie Przeładowanie, Niestrudzony*\n- **Wyposażenie:** Krasnoludzka Kusza i amunicja, Napierśnik, Kolczy Fartuch, Hełm Płytowy (Otwarty)\n\n**Gromowładny** – Srebro 3 – krasnoludzkie hakownice są celniejsze od imperialnych, a huk salwy płoszy wrogów.\n- **Umiejętności:** Wycena, Hazard, Zastraszanie, Sztuka Przetrwania, Broń Zasięgowa (Broń Eksperymentalna), Rzemiosło (Rusznikarz)\n- **Talenty:** Smoczy Wydech*, Musztra, Niestrudzony*, Niewzruszony\n- **Wyposażenie:** Krasnoludzka Hakownica i amunicja, Napierśnik, Kolczy Fartuch, Hełm Płytowy (Otwarty)",
+    "refs": [
+      { "src": "dwarf-pg", "page": 61 }
+    ],
+    "see": ["profesja-zolnierz", "dpg-zmiany-w-profesjach"]
+  }
+]

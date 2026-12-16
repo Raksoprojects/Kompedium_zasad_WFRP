@@ -98,3 +98,14 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 114 | Tabela pogody | Brak wiersza 12 (po 11 jest od razu 13). | Zapisano tabelę bez zmian, z dopiskiem. |
 | 116 / 118 | Wstęp do Wydarzeń w Dziczy, „Rozpadające się ruiny” | Tekst ucięty na prawym marginesie już w PDF. | Streszczono to, co czytelne. |
 | 125–127 | Choroby z jedzenia i wody | Nazwy „Cwałujące Trzewia” i „Galopująca Sraczka” na tę samą chorobę; „Krwawa Biegunka”. W polskiej podstawce to Smrodliwe Wiatry i Czerwonka. | Podano obie nazwy i odesłano do wpisów podstawki. |
+
+## Krasnoludy – Podręcznik Gracza
+
+| Strona | Miejsce | Uwaga | Jak potraktowano |
+|---|---|---|---|
+| 6 | Wstęp | Literówka „Karak-a-Karak” zamiast „Karaz-a-Karak”. | Poprawiono. |
+| 10 / 29 | Wojna Zemsty | Raz „ponad czterysta lat”, raz „trwająca pięćset lat”. | Zapisano „ponad 400 lat” za opisem historii. |
+| 15 / 17 | Waaagh! Grom | Tekst: 2410 KI, kalendarium: 2420 KI. Przeliczenia lat Dawi na KI w kalendarium też nie są spójne. | Zapisano z dopiskiem. |
+| 41 | Miejsce pochodzenia | Kolumna „Okolica” rozjechała się w składzie. Przedziały 11–13 i 13–15 nachodzą na siebie, brak wyniku 25 (tak samo w oryginale). | Kolumnę odtworzono z wydania angielskiego, przedziały zostawiono. |
+| 42 | Cechy fizyczne | Zapowiedzianej tabeli nie wydrukowano (także w oryginale). | Opisano tylko modyfikatory. |
+| 56, 61, 75 | Odesłania | Nieprzetłumaczony tytuł „Up In Arms” (polskie wydanie: Pod Bronią). | Zapisano „Pod Bronią”. |

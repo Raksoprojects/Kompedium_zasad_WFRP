@@ -38,7 +38,7 @@
 
   { "id": "gory-szare", "name": "Góry Szare", "type": "góry", "parent": "stary-swiat" },
   { "id": "karak-azgaraz", "name": "Karak Azgaraz", "type": "twierdza krasnoludów", "parent": "gory-szare" },
-  { "id": "karak-kadrin", "name": "Karak Kadrin", "type": "twierdza krasnoludów", "parent": "stary-swiat" },
+  { "id": "karak-kadrin", "name": "Karak Kadrin", "type": "twierdza krasnoludów", "parent": "gory-krainca-swiata" },
   { "id": "karak-ziflin", "name": "Karak Ziflin", "type": "twierdza krasnoludów", "parent": "gory-szare" },
   { "id": "przelecz-uderzajacego-topora", "name": "Przełęcz Uderzającego Topora", "type": "przełęcz", "parent": "gory-szare" },
   { "id": "przelecz-szarej-pani", "name": "Przełęcz Szarej Pani", "type": "przełęcz", "parent": "gory-szare" },
@@ -104,5 +104,19 @@
   { "id": "marienburg", "name": "Marienburg", "type": "miasto", "parent": "jalowa-kraina" },
   { "id": "hargendorf", "name": "Hargendorf", "type": "miasto", "parent": "nordland" },
   { "id": "mordheim", "name": "Mordheim", "type": "ruiny", "parent": "ostermark" },
-  { "id": "gory-krainca-swiata", "name": "Góry Krańca Świata", "type": "góry", "parent": "stary-swiat" }
+  { "id": "gory-krainca-swiata", "name": "Góry Krańca Świata", "type": "góry", "parent": "stary-swiat" },
+  { "id": "karaz-a-karak", "name": "Karaz-a-Karak", "type": "twierdza krasnoludów", "parent": "gory-krainca-swiata" },
+  { "id": "karak-azul", "name": "Karak Azul", "type": "twierdza krasnoludów", "parent": "gory-krainca-swiata" },
+  { "id": "karak-osiem-szczytow", "name": "Karak Ośmiu Szczytów", "type": "twierdza krasnoludów", "parent": "gory-krainca-swiata" },
+  { "id": "zhufbar", "name": "Zhufbar", "type": "twierdza krasnoludów", "parent": "gory-krainca-swiata" },
+  { "id": "barak-varr", "name": "Barak Varr", "type": "twierdza krasnoludów", "parent": "gory-krainca-swiata" },
+  { "id": "karak-vlag", "name": "Karak Vlag", "type": "ruiny", "parent": "gory-krainca-swiata" },
+  { "id": "karak-ungor", "name": "Karak Ungor", "type": "ruiny", "parent": "gory-krainca-swiata" },
+  { "id": "karak-azgal", "name": "Karak Azgal", "type": "ruiny", "parent": "gory-krainca-swiata" },
+  { "id": "gory-czarne", "name": "Góry Czarne", "type": "góry", "parent": "stary-swiat" },
+  { "id": "przelecz-czarnego-ognia", "name": "Przełęcz Czarnego Ognia", "type": "przełęcz", "parent": "gory-czarne" },
+  { "id": "karak-hirn", "name": "Karak Hirn", "type": "twierdza krasnoludów", "parent": "gory-czarne" },
+  { "id": "skarbce", "name": "Skarbce", "type": "góry", "parent": "stary-swiat" },
+  { "id": "karak-izor", "name": "Karak Izor", "type": "twierdza krasnoludów", "parent": "skarbce" },
+  { "id": "karak-norn", "name": "Karak Norn", "type": "twierdza krasnoludów", "parent": "gory-szare" }
 ]
