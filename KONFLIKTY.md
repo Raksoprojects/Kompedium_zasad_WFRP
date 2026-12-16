@@ -13,6 +13,113 @@ _Brak._
 - [Modyfikacje podstawki] **Niestabilny (Grupowa Przewaga)** – Pod Bronią, s. 135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Niestabilny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 339 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### cecha-stworzenia-odpornosc-na-magie
+
+- [Homebrew [dom]] **HR-017 Odporność na Magię (Cecha Stworzenia)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 20 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 340 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### testy-fuks-pech
+
+- [Homebrew [dom]] **HR-002 Fuks i Pech poza walką** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Fuks i Pech w każdym Teście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### testy-trudnosc
+
+- [Homebrew [dom]] **HR-005 Łączenie modyfikatorów (−60 do +60)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Trudność Testów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### walka-trudnosc
+
+- [Homebrew [dom]] **HR-008 Zasięg broni – modyfikatory** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 3 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Homebrew [dom]] **HR-009 Ciasnota** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Trudność w walce (tabela modyfikatorów)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 161–162 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### walka-przewaga-liczebna
+
+- [Homebrew [dom]] **HR-010 Przewaga liczebna i atak od tyłu** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 3 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Przewaga liczebna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 162 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### cecha-broni-szybka
+
+- [Homebrew [dom]] **HR-013 Zaleta Szybka** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Szybka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 298 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### cecha-broni-powolna
+
+- [Homebrew [dom]] **HR-013 Wada Powolna** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Powolna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 299 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-korbacz
+
+- [Homebrew [dom]] **HR-014 Korbacz – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Korbacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-kiscien
+
+- [Homebrew [dom]] **HR-014 Kiścień – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Kiścień** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-kusza-pistoletowa
+
+- [Homebrew [dom]] **HR-014 Kusza pistoletowa – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Kusza pistoletowa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-kusza
+
+- [Homebrew [dom]] **HR-014 Kusza – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Kusza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### cecha-broni-prochowa
+
+- [Homebrew [dom]] **HR-015 Zaleta Prochowa – Strach** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 9 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Prochowa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 298 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### bron-sztylet
+
+- [Homebrew [dom]] **HR-016 Zaleta Sztylet** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Modyfikacje podstawki] **Sztylet** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Sztylet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-odpornosc-na-magie
+
+- [Homebrew [dom]] **HR-017 Odporność na Magię (Talent) – rzut obronny** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 17 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### talent-majetny
+
+- [Homebrew [dom]] **HR-018 Majętny** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Majętny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### walka-inicjatywa-losowa
+
+- [Homebrew [dom]] **HR-019 Inicjatywa losowa** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 2 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Rzuć na Inicjatywę! (losowa kolejność)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 156 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### status-zarabianie
+
+- [Homebrew [dom]] **HR-021/024 Zarabianie w kampanii** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Zarabianie w trakcie gry** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 51–52 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### status-utrzymanie
+
+- [Homebrew [dom]] **HR-024 Pozycja / Dochód i status profesji w kampanii** – Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 12 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Utrzymywanie Statusu i koszty stylu życia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 51 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### zakupy-dostepnosc
+
+- [Homebrew [dom]] **HR-023/024 Ceny i handel w kampanii** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 26 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 27 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Dostępność towarów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 290 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 290 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 291 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### stan-oslepienie
+
+- [Homebrew [dom]] **HR-025 Oślepienie – premia nie rośnie** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Oślepienie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 168 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### zepsucie-zrodla
+
+- [Homebrew [dom]] **HR-025 Zepsucie z umiarkowanego źródła** – Kompendium MG, s. 15 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Źródła spaczenia i Test Zepsucia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 182–183 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
 ### magia-percepcja
 
 - [Modyfikacje podstawki] **Percepcja Magiczna (Wiatry Magii)** – Wiatry Magii, s. 19 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
@@ -167,11 +274,6 @@ _Brak._
 
 - [Modyfikacje podstawki] **Broń Improwizowana** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Broń Improwizowana** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### bron-sztylet
-
-- [Modyfikacje podstawki] **Sztylet** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Podręcznik główny] **Sztylet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### bron-mlot-kawaleryjski
 

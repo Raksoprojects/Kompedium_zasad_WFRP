@@ -16,6 +16,7 @@
     "title": "Rzuć na Inicjatywę! (losowa kolejność)",
     "category": "walka",
     "status": "opcjonalne",
+    "topic": "walka-inicjatywa-losowa",
     "tags": ["walka", "zasada opcjonalna", "inicjatywa"],
     "summary": "Warianty losowej Inicjatywy (wybierz jeden):\n- Test Inicjatywy – kolejność wg PS.\n- **1k10 + Inicjatywa**.\n- **1k10 + Bonus ze Zwinności + Bonus z Inicjatywy**.\n\nWyniki malejąco. Lista na całą scenę (szybciej) albo rzut przed każdą Rundą (więcej zmienności).",
     "refs": [
@@ -127,6 +128,7 @@
     "title": "Trudność w walce (tabela modyfikatorów)",
     "category": "walka",
     "kind": "tabela",
+    "topic": "walka-trudnosc",
     "tags": ["walka", "walka dystansowa", "trudność", "pogoda", "ciemność", "rozmiar"],
     "summary": "Taktyczna przewaga to raczej **Przewaga**, nie niższa Trudność.\n\n| Trudność | Przykłady |\n|---|---|\n| **+60** Bardzo Łatwy | strzał do Monstrualnego celu; do tłumu 13+ |\n| **+40** Łatwy | strzał w zasięgu bezpośrednim (<4 m, nie Związany); Wielki cel; atak przy przewadze 3:1; grupa 7–12 |\n| **+20** Przeciętny | Duży cel; bliski dystans (< ½ zasięgu); grupa 3–6; po Akcji **celowania**; atak od tyłu/flanki na Związanego; przewaga 2:1; cel **Powalony** (zwarcie) |\n| **+0** Wymagający | standardowy atak; cel wielkości człowieka |\n| **−10** Problematyczny | atakujący **Powalony**; błoto, ulewa, trudny teren; długi dystans (do 2× zasięgu); strzał po Ruchu; Mały cel; **miękka osłona** |\n| **−20** Trudny | **atak mierzony** w wybraną lokację; ciasnota z bronią dłuższą niż Średnia; mgła/dym/cień; sztorm, śnieżyca; **Unik** Powalonego lub na wierzchowcu; walka wręcz w ciemności; Niewielki cel; **słabsza ręka**; średnia osłona |\n| **−30** Bardzo Trudny | atak/unik w głębokim śniegu, wodzie; Drobny cel; bardzo daleki zasięg (do 3×); strzał w ciemności; **twarda osłona** |\n\n**Łączenie:** sumuj modyfikatory, ale **maks. −30 / +60**; premie i kary się znoszą (np. −30 śnieg + 20 Powalony = −10).",
     "refs": [
@@ -158,6 +160,7 @@
     "id": "walka-przewaga-liczebna",
     "title": "Przewaga liczebna",
     "category": "walka",
+    "topic": "walka-przewaga-liczebna",
     "tags": ["walka", "przewaga", "przewaga liczebna", "związanie walką"],
     "summary": "Strona z przewagą **2:1** – wszyscy jej członkowie **+20 do ataku**; **3:1 – +40**. Otoczony traci **1 Przewagi na koniec Rundy**. Liczy się, kto z kim jest Związany Walką; rozstrzyga MG.",
     "refs": [
