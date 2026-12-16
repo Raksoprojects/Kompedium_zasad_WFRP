@@ -65,3 +65,11 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 10 / 14 | Wątki gospody | Wydarzenie 23:30 odsyła do „Wątku 3”, a przyjazd narzeczonego Hanny to Wątek 4. | Opisano jako Wątek 4. |
 | 33 | Rekietierzy Kappana | W Cechach pojawia się zbędne „103” między Pancerzem a Twardym. | Pominięto. |
 | 28 / 33 | Baron Eberhardt | Raz zapisany jako „Eberhanrdt”. | Przyjęto „Eberhardt”. |
+| 54 / 55 | Zamek Saponatheimów | Zapisany jako „Graunberg” i „Grauenberg”. | Przyjęto „Grauenberg”. |
+| 58 / 65 | Ukochany Nastassi | Nazwisko „Bitterfeld” i „Ritterfeld”. | Przyjęto „Bitterfeld”. |
+| 64 | Graf Wilhelm | W nagłówku profilu angielskie „GOLD 7” zamiast „Złoto 7”. | Przyjęto Złoto 7. |
+| 69 / 72 / 85 | Kapitan Straży Miejskiej | „Pfeiffer” i „Pfeffer”. | Przyjęto „Pfeffer”. |
+| 72 / 85 | Kapitan garnizonu | „Ernst Blucher” i „Erwin Blucher”. | Przyjęto „Erwin”. |
+| 73 / 83 | Krasnoludzki browarnik | „Borgun” i „Borgan” Pianobrody. | Przyjęto „Borgun”. |
+| 75 | Ramka o Heinrichach | Wymienia „lorda Ericha von Brunera”, a lord Bruner ma na imię Heinrich. | Przyjęto „Heinrich von Bruner”. |
+| 80 / 84 | Profile BN-ów | Literówki w nagłówkach: „Siegrfried”, „Sebrny Liść”. | Poprawiono. |
