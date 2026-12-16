@@ -84,6 +84,21 @@ _Brak._
 - [Podręcznik główny] **Żołnierz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 116 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Krasnoludzki Żołnierz (alternatywne poziomy)** – Krasnoludy – Podręcznik Gracza, s. 61 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 
+### postac-ambicje
+
+- [Podręcznik główny] **Ambicje (osobiste i drużyny)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 40–41 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 41–42 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Urazy – alternatywa dla Ambicji (krasnoludzcy Bohaterowie)** – Krasnoludy – Podręcznik Gracza, s. 84 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 85 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 86 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### cecha-broni-salwa
+
+- [Modyfikacje podstawki] **Salwa** – Pod Bronią, s. 126 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Oficjalne] **Salwa (wersja z Krasnoludów PG)** – Krasnoludy – Podręcznik Gracza, s. 92 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### cecha-broni-rozrzucajaca
+
+- [Modyfikacje podstawki] **Rozrzucająca** – Pod Bronią, s. 89 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Oficjalne] **Rozrzut (Krasnoludy PG) = Rozrzucająca z Pod Bronią** – Krasnoludy – Podręcznik Gracza, s. 92 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
 ### przewaga
 
 - [Pomoce (nadpisują)] **Przewaga Grupowa – zasady kampanii (Kompendium MG)** – Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 4 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)

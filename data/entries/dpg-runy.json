@@ -1,0 +1,1041 @@
+[
+  {
+    "id": "dpg-lista-run",
+    "title": "Lista run (Krasnoludy PG)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Runy dostępne przez Talenty **Magia Runiczna** (zwykłe) i **Magia Run Mistrzowskich** (mistrzowskie). W nawiasie – PS wymagane do wykucia.\n\n**Runy Broni** (tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa): Rozłupywania (10 PS), Odpłaty (12 PS), Cięcia (10 PS), Trwogi (14 PS), Ognia (16 PS), Furii (15 PS), Urazy (10 PS), Potęgi (10 PS), Szybkości (10 PS), Uderzenia (14 PS), Mistrzowska Alarica Szalonego (30 PS), Mistrzowska Łamania (20 PS), Mistrzowska Lotu (20 PS), Mistrzowska Skalfa Czarnomłota (28 PS), Mistrzowska Zabójcy (20 PS), Mistrzowska Snorriego Szyszaka (22 PS), Mistrzowska Pośpiechu (20 PS)\n\n**Runy Zbroi** (tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)): Impetu (14 PS), Hartu (14 PS), Żelaza (12 PS), Oporu (12 PS), Osłony (12 PS), Kamienia (10 PS), Mistrzowska Nieugiętości (22 PS), Mistrzowska Gromrilu (20 PS), Mistrzowska Stali (20 PS)\n\n**Talizmany Runiczne** (biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)): Jasnego Wzroku (8 PS), Prawdy (8 PS), Dalekiego Wzroku (10 PS), Pieca (10 PS), Szczęścia (10 PS), Odnowy (10 PS), Łamania Zaklęć (10 PS), Pożerania Zaklęć (10 PS), Ochrony (15 PS), Mistrzowska Równowagi (20 PS), Mistrzowska Pracowitości (20 PS), Mistrzowska Królewskości (24 PS), Mistrzowska Przenikania (20 PS), Mistrzowska Złośliwości (24 PS)\n\n**Runy Ochronne** (przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m): Alarmu (8 PS), Bitwy (18 PS), Odwagi (14 PS), Odkrycia (8 PS), Wykrywania Wroga (8 PS), Zamknięcia (6 PS), Oczyszczenia (10 PS), Odpłaty (8 PS), Azylu (10 PS), Spowolnienia (12 PS), Zabijania Robactwa (10 PS), Mistrzowska Wypędzenia Chaosu (20 PS), Mistrzowska Grimnira (22 PS), Mistrzowska Grungniego (22 PS), Mistrzowska Stromniego Rudobrodego (20 PS), Mistrzowska Valai (22 PS)\n\n**Runy Inżynieryjne** (tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna): Celności (14 PS), Płomienia (16 PS), Kucia (10 PS), Przebicia (14 PS), Przeładowania (12 PS), Tropienia (10 PS), Niezłomnych (14 PS), Mężnych (10 PS), Mistrzowska Obrony (20 PS), Mistrzowska Ukrycia (20 PS), Mistrzowska Samospalenia (20 PS), Mistrzowska Nadziewania (22 PS)\n\n(Runy Spowolnienia, Zabijania Robactwa oraz mistrzowskie Wypędzenia Chaosu, Grimnira, Grungniego, Stromniego Rudobrodego i Valai stoją w książce pod nagłówkiem Run Inżynieryjnych, ale działają na „objętych sojuszników” jak Runy Ochronne – tu zaliczono je do Ochronnych.)",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127 },
+      { "src": "dwarf-pg", "page": 128 },
+      { "src": "dwarf-pg", "page": 129 },
+      { "src": "dwarf-pg", "page": 130 },
+      { "src": "dwarf-pg", "page": 131 },
+      { "src": "dwarf-pg", "page": 132 }
+    ],
+    "see": ["dpg-runy-zasady", "runa-dpg-rozlupywania", "runa-dpg-odplaty-bron", "runa-dpg-ciecia", "runa-dpg-trwogi", "runa-dpg-ognia", "runa-dpg-furii", "runa-dpg-urazy", "runa-dpg-potegi", "runa-dpg-szybkosci", "runa-dpg-uderzenia", "runa-dpg-mistrzowska-alarica-szalonego", "runa-dpg-mistrzowska-lamania", "runa-dpg-mistrzowska-lotu", "runa-dpg-mistrzowska-skalfa-czarnomlota", "runa-dpg-mistrzowska-zabojcy", "runa-dpg-mistrzowska-snorriego-szyszaka", "runa-dpg-mistrzowska-pospiechu", "runa-dpg-impetu", "runa-dpg-hartu", "runa-dpg-zelaza", "runa-dpg-oporu", "runa-dpg-oslony", "runa-dpg-kamienia", "runa-dpg-mistrzowska-nieugietosci", "runa-dpg-mistrzowska-gromrilu", "runa-dpg-mistrzowska-stali", "runa-dpg-jasnego-wzroku", "runa-dpg-prawdy", "runa-dpg-dalekiego-wzroku", "runa-dpg-pieca", "runa-dpg-szczescia", "runa-dpg-odnowy", "runa-dpg-lamania-zaklec", "runa-dpg-pozerania-zaklec", "runa-dpg-ochrony", "runa-dpg-mistrzowska-rownowagi", "runa-dpg-mistrzowska-pracowitosci", "runa-dpg-mistrzowska-krolewskosci", "runa-dpg-mistrzowska-przenikania", "runa-dpg-mistrzowska-zlosliwosci", "runa-dpg-alarmu", "runa-dpg-bitwy", "runa-dpg-odwagi", "runa-dpg-odkrycia", "runa-dpg-wykrywania-wroga", "runa-dpg-zamkniecia", "runa-dpg-oczyszczenia", "runa-dpg-odplaty-ochronna", "runa-dpg-azylu", "runa-dpg-spowolnienia", "runa-dpg-zabijania-robactwa", "runa-dpg-mistrzowska-wypedzenia-chaosu", "runa-dpg-mistrzowska-grimnira", "runa-dpg-mistrzowska-grungniego", "runa-dpg-mistrzowska-stromniego-rudobrodego", "runa-dpg-mistrzowska-valai", "runa-dpg-celnosci", "runa-dpg-plomienia", "runa-dpg-kucia", "runa-dpg-przebicia", "runa-dpg-przeladowania", "runa-dpg-tropienia", "runa-dpg-niezlomnych", "runa-dpg-meznych", "runa-dpg-mistrzowska-obrony", "runa-dpg-mistrzowska-ukrycia", "runa-dpg-mistrzowska-samospalenia", "runa-dpg-mistrzowska-nadziewania"]
+  },
+  {
+    "id": "runa-dpg-rozlupywania",
+    "title": "Runa Rozłupywania",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "10", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Broń zadaje **+1 Obrażeń** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Rozłupywania" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-odplaty-bron",
+    "title": "Runa Odpłaty (runy broni)",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "12", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Każda Rana Krytyczna zadana tą bronią może dodać **+20** do rzutu na tabeli Ran Krytycznych za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Odpłaty" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-ciecia",
+    "title": "Runa Cięcia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "10", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Przy udanych trafieniach ignorujesz **2 PZ** zbroi za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Cięcia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-trwogi",
+    "title": "Runa Trwogi",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "14", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Po dobyciu broni masz **Strach** na poziomie równym liczbie Run Trwogi; jeśli już masz Strach – +1 za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Trwogi" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-ognia",
+    "title": "Runa Ognia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "16", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Dobyta głownia płonie (światło 20 m), wrogowie, którym zada obrażenia, dostają 1 Stan **Podpalenie**. Z 2–3 Runami Ognia możesz atakować na odległość Umiejętnościami Strzeleckimi (zasięg = BSW, Wybuchowa 4) – bez Obrażeń, ale 1 Podpalenie za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Ognia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-furii",
+    "title": "Runa Furii",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "15", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "+1 poziom Talentu **Oburęczność** za każdą Runę (ponad maksimum); broń liczy się jak dwie osobne bronie, więc możesz atakować dwa cele bez drugiego oręża.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Furii" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-urazy",
+    "title": "Runa Urazy",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "10", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Wskaż wroga, wobec którego masz **Krwawy Uraz** – za każdą Runę **+10 do trafienia i +1 Obrażeń** przeciw niemu. Po śmierci wroga na koniec przygody możesz wskazać nowy cel.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Urazy" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-potegi",
+    "title": "Runa Potęgi",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "10", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Przeciw celom większego Rozmiaru niż twój **+3 Obrażeń** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Potęgi" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-szybkosci",
+    "title": "Runa Szybkości",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "10", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Niosąc broń w walce, **+10 Inicjatywy** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Szybkości" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-uderzenia",
+    "title": "Runa Uderzenia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "14", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "**+10 do Broni Białej** (Specjalizacji tej broni) za każdą Runę – tylko ciosy tą bronią.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Uderzenia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-alarica-szalonego",
+    "title": "Runa Mistrzowska Alarica Szalonego",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "30", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Ataki tą bronią ignorują **PZ celu, Cechy jego zbroi i wszelkie korzyści z niej**.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Mistrzowska Alarica Szalonego" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-lamania",
+    "title": "Runa Mistrzowska Łamania",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Gdy broń zada cios wrogowi, który Przeciwstawiał się Bronią Białą, albo gdy udanie Przeciwstawisz się nią atakowi – każda magiczna broń użyta przez przeciwnika w tym Teście **zostaje zniszczona** (koniec zdania ucięty w polskim składzie, uzupełniony z oryginału).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Mistrzowska Łamania" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-lotu",
+    "title": "Runa Mistrzowska Lotu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Broń może być **Rzucaną** bronią zasięgową (zasięg BS×3), zyskuje Cechę **Celna** i wraca do dłoni po zadaniu Obrażeń.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Lotu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-skalfa-czarnomlota",
+    "title": "Runa Mistrzowska Skalfa Czarnomłota",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "28", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Każdy udany atak tą bronią liczy się jako **Trafienie Krytyczne**.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Skalfa Czarnomłota" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-zabojcy",
+    "title": "Runa Mistrzowska Zabójcy",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Wybierz rodzaj wroga (Demony, Nieumarli, Smoki, Gobliny, Elfy…). Przeciw niemu możesz **Odwracać** Testy ataku i wszystkie rzuty celu na tabeli Ran Krytycznych.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Zabójcy" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-snorriego-szyszaka",
+    "title": "Runa Mistrzowska Snorriego Szyszaka",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "22", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Każdy nieudany Test Broni Białej tą bronią liczy się jako **sukces z 0 PS** (atak wciąż może przegrać Test Przeciwstawny).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Snorriego Szyszaka" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-pospiechu",
+    "title": "Runa Mistrzowska Pośpiechu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
+    "summary": "Broń zyskuje Cechę **Szybka**, a obrona przed nią Bronią Białą ma **−30** (zamiast −10).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Pośpiechu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-impetu",
+    "title": "Runa Impetu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "14", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "Przy udanym ataku Bronią Białą w Szarży zadajesz za każdą Runę dodatkowe Obrażenia równe PZ swojej najlepiej opancerzonej lokacji.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Impetu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-hartu",
+    "title": "Runa Hartu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "14", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "**+10 Wytrzymałości** za każdą Runę (pogłoski o świadomości takiej zbroi to spekulacja).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Hartu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-zelaza",
+    "title": "Runa Żelaza",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "12", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "**+2 Żywotności** za każdą Runę; po zdjęciu zbroi tracisz je (ciężko ranny może dostać Ranę Krytyczną).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Żelaza" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-oporu",
+    "title": "Runa Oporu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "12", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "**+10** za każdą Runę do Testów Przeciwstawiania się atakom Bronią Białą.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Oporu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-oslony",
+    "title": "Runa Osłony",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "12", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "Obrażenia ataków zasięgowych i zaklęć **−2** za każdą Runę; przy 0 lub mniej nie tracisz Żywotności.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Osłony" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-kamienia",
+    "title": "Runa Kamienia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "10", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "**+1 PZ** za każdą Runę. Zbroje tylko z Runami Kamienia są wyjęte spod Prawa Dumy.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Kamienia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-nieugietosci",
+    "title": "Runa Mistrzowska Nieugiętości",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi – runa mistrzowska", "Wymagane PS": "22", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "Gdy otrzymasz Ranę Krytyczną, możesz **Odwrócić** rzut na tabeli Ran Krytycznych.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Nieugiętości" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-gromrilu",
+    "title": "Runa Mistrzowska Gromrilu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "Zbroja traci Wadę **Słabe Punkty**, nie może zostać Uszkodzona (poza Skazą Runiczną) i nie traci PZ od Talentów czy Cech takich jak Przebijająca (efekty ignorujące zbroję działają).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Gromrilu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-stali",
+    "title": "Runa Mistrzowska Stali",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Zbroi – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
+    "summary": "Tracisz najwyżej **10 Żywotności** przy każdym pojedynczym zadaniu Obrażeń.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Stali" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-jasnego-wzroku",
+    "title": "Runa Jasnego Wzroku",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "8", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Przyłożony do oka znosi kary od mgły, dymu i niemagicznych zamgleń; 2 Runy – także magicznych; 3 Runy – widzenie w całkowitej ciemności.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Jasnego Wzroku" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-prawdy",
+    "title": "Runa Prawdy",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "8", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Jarzy się przy przedmiotach podrobionych, sfałszowanych lub fałszywie oznaczonych; 2 Runy – także magiczne złudzenia i duplikaty; 3 Runy – ujawniają sposób oszustwa.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Prawdy" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-dalekiego-wzroku",
+    "title": "Runa Dalekiego Wzroku",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Przyłożony do oka pozwala widzieć wyraźnie na milę; 2 Runy – dwie mile; 3 Runy – cztery mile.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Dalekiego Wzroku" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-pieca",
+    "title": "Runa Pieca",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Brak Stanu **Podpalenie**, odporność na żar, Obrażenia od ognia **−4** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Pieca" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-szczescia",
+    "title": "Runa Szczęścia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "**+1 punkt Szczęścia** za każdą Runę (ponad maksimum); po zdjęciu talizmanu tracisz je i nie odzyskasz do następnej sesji (koniec zdania ucięty w polskim składzie, uzupełniony z oryginału).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Szczęścia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-odnowy",
+    "title": "Runa Odnowy",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Po dobrze przespanej nocy odzyskujesz Żywotność równą **BWt** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Odnowy" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-lamania-zaklec",
+    "title": "Runa Łamania Zaklęć",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Używając **Odporności na Magię**, możesz uruchomić runę – Test Siły Woli liczy się jako **01**. Każda Runa raz na przygodę, decyzja przed rzutem.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Łamania Zaklęć" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-pozerania-zaklec",
+    "title": "Runa Pożerania Zaklęć",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Gdy rozproszysz zaklęcie Odpornością na Magię, rzucający nie może go ponowić przez BSW **Rund** (2 Runy – godzin, 3 Runy – tygodni).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Pożerania Zaklęć" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-ochrony",
+    "title": "Runa Ochrony",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "15", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Możesz nałożyć **−10** za każdą Runę na Testy ataku i rzucania zaklęć wymierzone w ciebie.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Ochrony" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-rownowagi",
+    "title": "Runa Mistrzowska Równowagi",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Gdy wróg w polu widzenia rzuca zaklęcie, możesz **Odwrócić** jego Test Rzucania albo swój Przeciwstawny Test Siły Woli (w zasięgu Odporności na Magię).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Równowagi" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-pracowitosci",
+    "title": "Runa Mistrzowska Pracowitości",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Możesz podjąć **jedno dodatkowe Zajęcie** między przygodami.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Pracowitości" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-krolewskosci",
+    "title": "Runa Mistrzowska Królewskości",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "24", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Możesz **Odwracać** wszystkie Testy Ogłady, Zastraszania i Dowodzenia wymierzone w Krasnoluda lub grupę głównie Krasnoludów. Podobno noszący korzysta z mądrości poprzedniego właściciela.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Królewskości" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-przenikania",
+    "title": "Runa Mistrzowska Przenikania",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Poruszając się nie szybciej niż krokiem, przenikasz przez lite nieruchome obiekty (drzewa, skały, klatki); nie przez zwierzęta ani Nieumarłych; nie możesz zakończyć Ruchu w obiekcie.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Mistrzowska Przenikania" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-zlosliwosci",
+    "title": "Runa Mistrzowska Złośliwości",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "24", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
+    "summary": "Ilekroć otrzymasz Obrażenia od ataku Bronią Białą, atakujący dostaje **2k10 Obrażeń** w losową lokację (minus BWt i PZ).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Mistrzowska Złośliwości" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-alarmu",
+    "title": "Runa Alarmu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "8", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Przeraźliwy dźwięk, gdy w zasięg wejdzie istota Rozmiaru Mały lub większa; 2 Runy – wykrzykuje nagrane zdanie; 3 Runy – telepatyczna wiadomość do twórcy lub jego najbliższego potomka na dowolną odległość.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Alarmu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-bitwy",
+    "title": "Runa Bitwy",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "18", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Objęci sojusznicy zaczynają walkę z **1 Przewagą** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Bitwy" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-odwagi",
+    "title": "Runa Odwagi",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "14", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Objęci sojusznicy: **+10 do Testów Psychologii** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Odwagi" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-odkrycia",
+    "title": "Runa Odkrycia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "8", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Za każdą Runę twórca wybiera metal lub klejnot (złoto, diament, gromril, ruda żelaza, obsydian, ithilmar, jasnokamień) – przedmiot jarzy się, gdy tworzywo jest w zasięgu.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Odkrycia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-wykrywania-wroga",
+    "title": "Runa Wykrywania Wroga",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "8", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Za każdą Runę opisz rodzaj istoty (ogólnie albo szczegółowo) – runa jarzy się szkarłatnie, gdy pasująca istota wejdzie w zasięg.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Wykrywania Wroga" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-zamkniecia",
+    "title": "Runa Zamknięcia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "6", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Zamki w zasięgu odporne na wytrych i wyłamanie (poza magią i kluczem); 2 Runy – także na magię; 3 Runy – nawet na klucz (otworzy tylko twórca lub najbliższy potomek). Skrzynię czy drzwi wciąż można rozbić.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Zamknięcia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-oczyszczenia",
+    "title": "Runa Oczyszczenia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "10", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Objęci sojusznicy: **+20** za każdą Runę do Testów opierania się truciznom w powietrzu i wodzie.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Oczyszczenia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-odplaty-ochronna",
+    "title": "Runa Odpłaty (runy ochronne)",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "8", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Kto pogwałci świętość zwłok w zasięgu (okradnie zmarłego, rzuci zaklęcie nekromanckie), dostaje 1 Stan **Podpalenie** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Odpłaty" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-azylu",
+    "title": "Runa Azylu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "10", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Objęci sojusznicy: **+10** za każdą Runę do Testów Siły Woli przy rozpraszaniu Odpornością na Magię.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Azylu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-spowolnienia",
+    "title": "Runa Spowolnienia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "12", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Wrogowie próbujący Zewrzeć się z objętym sojusznikiem skracają Bieg o **4 m** za każdą Runę (najwyżej do dystansu Chodu).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Spowolnienia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-zabijania-robactwa",
+    "title": "Runa Zabijania Robactwa",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "10", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Gryzonie, Skaveni i szczurze potworności tracą **2 Żywotności** za każdą Runę (bez BWt i PZ), gdy wejdą w zasięg lub zaczną w nim Turę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Zabijania Robactwa" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-wypedzenia-chaosu",
+    "title": "Runa Mistrzowska Wypędzenia Chaosu",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Objęci sojusznicy mogą **Odwracać** Testy opierania się Zepsuciu, unikania mutacji i rzuty na tabelach Zepsucia; w zwarciu z Demonem o Cesze Niestabilny liczą się, jakby mieli +2 Przewagi przy liczeniu jego Niestabilności.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Wypędzenia Chaosu" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-grimnira",
+    "title": "Runa Mistrzowska Grimnira",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "22", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Możesz **Odwracać** Testy wrogich ataków zasięgowych wymierzonych w objętych sojuszników.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Grimnira" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-grungniego",
+    "title": "Runa Mistrzowska Grungniego",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "22", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Możesz **Odwracać** wrogie Testy rzucania zaklęć wymierzonych w objętych sojuszników.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Grungniego" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-stromniego-rudobrodego",
+    "title": "Runa Mistrzowska Stromniego Rudobrodego",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Objęci sojusznicy zaczynają walkę z **1 Przewagą**; zasięg runy 12 m, a na sztandarze bojowym 24 m.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Stromniego Rudobrodego" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-valai",
+    "title": "Runa Mistrzowska Valai",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "22", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
+    "summary": "Objęci sojusznicy mogą **Odwracać** Testy Siły Woli przy Odporności na Magię, a jej zasięg przestaje być ograniczony (każde zaklęcie na cel w polu widzenia), także przeciw zaklęciom trwałym.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Valai" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-celnosci",
+    "title": "Runa Celności",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "14", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "**+10 do trafienia** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Celności" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-plomienia",
+    "title": "Runa Płomienia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "16", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Trafiony cel dostaje 1 Stan **Podpalenie** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Płomienia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-kucia",
+    "title": "Runa Kucia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "10", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Przy Krytycznej Porażce lub Niewypale obsługa może uruchomić runę, by znieść skutki; każda Runa raz na przygodę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Kucia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-przebicia",
+    "title": "Runa Przebicia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "14", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "**+2 Obrażeń** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Przebicia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-przeladowania",
+    "title": "Runa Przeładowania",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "12", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Przeładowanie **−2** za każdą Runę (przy 0 lub mniej broń traci Wadę Przeładowanie; broń z Salwą – najmniej Przeładowanie 1).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Przeładowania" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-tropienia",
+    "title": "Runa Tropienia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "10", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Przeciw latającym wrogom **+20 do trafienia** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Tropienia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-niezlomnych",
+    "title": "Runa Niezłomnych",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "14", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Obsługa zaczyna walkę z **1 Przewagą** za każdą Runę (traci ją po opuszczeniu obsługi lub Zwarciu).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Niezłomnych" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-meznych",
+    "title": "Runa Mężnych",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "10", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Obsługa zyskuje **+10 Siły Woli** za każdą Runę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 132, "from": "Runa Mężnych" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-obrony",
+    "title": "Runa Mistrzowska Obrony",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Obsługa zawsze liczy się jako za **twardą osłoną** (−30 do ataków zasięgowych na nią).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Obrony" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-ukrycia",
+    "title": "Runa Mistrzowska Ukrycia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Broń jest **niewidzialna** dla wrogów do pierwszego strzału (obsługa widoczna, przesuwanie słychać).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Ukrycia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-samospalenia",
+    "title": "Runa Mistrzowska Samospalenia",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Każdy obsługujący Krasnolud może w Wolnej Akcji wywołać samozniszczenie: istoty w promieniu 6 m dostają **15 Obrażeń** w losową lokację (minus BWt i PZ), ocaleli – Podpalenie; broń ulega zniszczeniu.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Samospalenia" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "runa-dpg-mistrzowska-nadziewania",
+    "title": "Runa Mistrzowska Nadziewania",
+    "category": "magia",
+    "kind": "runa",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Rodzaj": "Runy Inżynieryjne – runa mistrzowska", "Wymagane PS": "22", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
+    "summary": "Raz na przygodę, przed rzutem, wynik ataku zasięgowego liczy się jako **01**; trafienie to Trafienie Krytyczne w wybraną lokację.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Nadziewania" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  }
+]

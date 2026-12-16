@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dpg-pojazdy-zasady",
+    "title": "Zasady dla pojazdów (machiny parowe, latające, wodne Krasnoludów)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["krasnoludy", "pojazdy", "machiny latające", "okręty"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Profil pojazdu: **Załoga** (wyszkoleni do sprawnej obsługi), **Ładunek pojazdu** (ciężar i gabaryty), **Ładowność** (ile Ładunku uniesie bez trudu), Napęd, Ruch, Wytrzymałość, Żywotność, Długość. Testy kierującego – przy przyspieszonej jeździe, trudnym terenie, nietypowym manewrze, pościgu. Pojazdy otrzymują Obrażenia jak Bohaterowie (BWt obniża, Żywotność = wytrzymałość do zniszczenia); ataki zwykle mają premię za Rozmiar Ogromny lub Monstrualny, w zwarciu przeciwstawia się Powożenie, Wioślarstwo lub Żeglarstwo kierującego; pojazd nieruchomy lub z atakującym na pokładzie liczy się jak −10 PS bez rzutu. Trafienia Krytyczne i strzały mierzone – improwizowane wg podzespołów.\n\n**Naprawa doraźna:** z odpowiednimi Narzędziami Rzemieślniczymi **Trudny (−10) Test Rzemiosła (Inżynieria)** (lub właściwej specjalizacji) przywraca **1k10+PS Żywotności** albo znosi skutki Trafienia Krytycznego; kłopoty wracają na koniec przygody (trwała naprawa wymaga zaplecza).\n\n**Machiny latające:** Żeglarstwo (Machiny Latające); start i lądowanie zawsze **Przeciętny (+20) Test** (porażka: opóźnienie, uszkodzenie, obrażenia pasażerów lub zniszczenia na lądowisku); Trafienie Krytyczne – nagła utrata wysokości. **Machiny wodne:** Żeglarstwo z własną Specjalizacją, ale Rozwinięcia w dowolnej Specjalizacji Żeglarstwa czynią pozostałe podstawowymi; Trafienia Krytyczne – kary do Żeglarstwa, 9 Obrażeń od drzazg, przecieki.\n\nSzczegółowsze zasady pojazdów: *Enemy in Shadow Companion* (lądowe), *Enemy in Ruins* (powietrzne), *Morze Szponów* (wodne).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 105, "from": "ZASADY DLA POJAZDÓW" },
+      { "src": "dwarf-pg", "page": 108, "from": "Krasnoludzkimi Machinami Powietrznymi kieruje", "to": "zderzenie z terenem" },
+      { "src": "dwarf-pg", "page": 112, "from": "Krasnoludzkimi Machinami Wodnymi kieruje", "to": "powodować przeciek" }
+    ],
+    "see": ["dpg-machiny-parowe", "dpg-machiny-powietrzne", "dpg-machiny-wodne", "umiejetnosc-dpg-zeglarstwo-machiny-latajace"]
+  },
+  {
+    "id": "dpg-machiny-parowe",
+    "title": "Machiny parowe – świdry ziemne i wóz górniczy",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["krasnoludy", "pojazdy", "inżynieria", "górnictwo", "zaczepki-przygod"],
+    "places": ["karaz-a-karak", "zhufbar", "karak-azgal", "karak-norn", "karak-izor"],
+    "groups": ["krasnoludy", "skaveni"],
+    "summary": "Pierwszą maszynę parową zbudował w VIII w. KI zabawkarz **Dargo Grindolsson** (klan Roedtfjell, Karaz-a-Karak) – po gwiżdżącym czajniku: obracający się kocioł, karuzela gryfów, krasnoludzki kat ścinający goblińskiego króla. Po upadku Karak Azgal (smok Graug) zaproponował świdry, młoty, pompy, mechanicznego górnika, świder-transporter i machinę latającą; Wysoki Król poparł go wbrew Radzie. **Kradzież myśli:** gdy król kazał udostępnić jego plany wszystkim twierdzom, Dargo protestował tak, że stracił łaskę i szacunek; w końcu złożył ślub Zabójcy i odszedł do Krainy Trolli.\n\n| Pojazd | Koszt | Załoga | Ładunek | Ładowność | Dostępność | Napęd | Ruch | Wt | Żyw | Długość |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Kabina Świdra | 200 ZK | 4 | 60 | 120 | Egzotyczna | Para | 3 | 50 | 50 | 8 m |\n| Świder z Wiertłem | 40 ZK | – | 10 | – | Egzotyczna | Para | – | 80 | 10 | 2 m |\n| Wóz Górniczy | 150 ZK | 1 | 75 | 200 | Egzotyczna | Para | 6 | 55 | 60 | 10 m |\n\n**Świder Ziemny** – stalowe wiertło na lawecie, samobieżne, z pompą chłodzącą (załoga z tuzina do czterech); w litej skale Szybkość spada do 1; Trafienie Krytyczne zacina mechanizm, a niezacięty przeciąża kocioł. Wydłużone „Świdry Wojenne” wiozą do tuzina opancerzonych Krasnoludów na najazdy na Skaveny i zrzucają ładunki, by zawalić tunele.\n\n**Wóz Górniczy Kolbrukdulów** (Zhufbar) – po torach, woźnica obsługuje przekładnie; do 500 funtów rudy albo pół tuzina rannych (ambulans); Karak Norn i Karak Izor dostały je od Wysokiego Króla na załagodzenie urazy. Trafienie Krytyczne – wykolejenie. Każdy doczepiony wózek: Ładowność +100, Szybkość −1. Na Etapie po uczęszczanym odcinku Traktu Podziemnego Test Powożenia pozwala ominąć Spotkanie w Podziemiach.\n\n**Zaczątek: Rozszalały świder** – testowy świder z zaciętym sterowaniem wierci głębiej niż jakakolwiek kopalnia i staje w ogromnej, nieznanej jaskini (gromril? miasto Skavenów? miejsce spoczynku Grungniego i Valai?). Jak wrócić?",
+    "refs": [
+      { "src": "dwarf-pg", "page": 104, "from": "MACHINY PAROWE" },
+      { "src": "dwarf-pg", "page": 105, "to": "ZASADY DLA POJAZDÓW" },
+      { "src": "dwarf-pg", "page": 105, "from": "MACHINY PAROWE Dostępność" },
+      { "src": "dwarf-pg", "page": 106 },
+      { "src": "dwarf-pg", "page": 107, "to": "omijając" }
+    ],
+    "see": ["dpg-pojazdy-zasady", "dpg-krasnoludzka-inzynieria"]
+  },
+  {
+    "id": "dpg-machiny-powietrzne",
+    "title": "Machiny powietrzne – żyrokopter, żyrobombowiec, balon bojowy, sterowiec",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["krasnoludy", "pojazdy", "machiny latające", "zaczepki-przygod"],
+    "places": ["karak-kadrin", "middenheim", "talabheim", "sylvania"],
+    "groups": ["krasnoludy", "chaos"],
+    "summary": "Po zerwaniu Traktu Podziemnego Krasnoludy potrzebowały łączności; uwiązane balony obserwacyjne (wiadomości w tulejach po linie) zawodziły w podróży (wiatr zaniósł króla Karak Kadrin na skraj Mrocznych Krain), dopiero maszyna parowa dała sterowność.\n\n| Pojazd | Koszt | Załoga | Ładunek | Ładowność | Dostępność | Napęd | Ruch | Wt | Żyw | Długość |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Żyrokopter | 250 ZK | 1 | 40 | 10 | Egzotyczna | Para | 20 | 40 | 10 | 5 m |\n| Żyrobombowiec | 350 ZK | 1 | 60 | 20 | Egzotyczna | Para | 15 | 45 | 10 | 8 m |\n| Balon bojowy | 800 ZK | 2 | 100 | 60 | Egzotyczna | Para i wiatr | 4 | 45 | 15 | 15 m |\n| Sterowiec (mały) | 1000 ZK | 2 | 120 | 60 | Egzotyczna | Para i wiatr | 6 | 35 | 15 | 15 m |\n| Sterowiec (średni) | 2000 ZK | 3 | 180 | 120 | Egzotyczna | Para i wiatr | 6 | 40 | 20 | 30 m |\n| Sterowiec (duży) | 5000 ZK | 10 | 250 | 180 | Egzotyczna | Para i wiatr | 6 | 50 | 30 | 45 m |\n\n**Żyrokopter** – otwarta rama, pilot obsługuje też Działo Parowe; węgiel na 8 h lotu (4 h przy częstym strzelaniu); start pionowy, zawis; odmiany z Działem Siarkowym lub bez uzbrojenia (Ruch 25); stelaż na Bomby Lotnicze. Zryw: **Wymagający (+0) Test Żeglarstwa** – ruch do 5× Ruchu (porażka – przeciążenie maszyny, utrata wysokości); w walce start i lądowanie kosztują Ruch. Nigdy dobrowolnie nie sprzedany ani podarowany obcemu. Odmiany: „Szybki” (+25% prędkości, Wt 5, zwiad i poczta), „Juczny Muł” (hak na ładunek do 300, uzbrojony 250, −25% prędkości). **Żyrobombowiec** – dwuwirnikowy, Bomby Urazołamacze i Terkotka; bez stelaży – dostawy do oblężonych twierdz (Ładowność 60).\n**Balon bojowy** (od Wojny Zemsty, Karak Kadrin) – wiklinowa gondola, węgiel na tydzień, zwiad daleko poza góry; barwy nieba: **−20 do Testów Percepcji** wroga, by go dostrzec; Bomby Lotnicze, broń prochowa i kusze załogi.\n**Sterowiec** – gondola pod balonem ogrzewanym parą, śmigło, do 600 m pułapu; załoga 6 (dwóch pilotów, dwóch inżynierów, dwóch pomocników); furty dla lekkich dział (falkonet). Bywają darem dla ludzkich możnych (*Niebiański Wilk* barona Heinricha od Krasnoludów z Middenheim). Małe – na okrętach klasy Urazołamacz, z dwoma Działami Łamaczami; średnie – transport, Bomby Lotnicze; duże (*Duch Grungniego* Malakaia Makaissona) – całe oddziały i baterie Dział Organkowych.\n\n**Co moje, to moje:** inżynier traktuje swoje dzieło jak część ciała – pożyczy młotek, ale wybuchnie przy propozycji kupna jego garłacza.\n\n**Zaczątek: Spisek w Mrocznych Krainach** – z balonu Bohaterowie dostrzegają obóz, w którym Krasnoludy Chaosu pertraktują z imperialnymi urzędnikami z Sylvanii.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 107, "from": "MASZYNY POWIETRZNE" },
+      { "src": "dwarf-pg", "page": 108 },
+      { "src": "dwarf-pg", "page": 109 },
+      { "src": "dwarf-pg", "page": 110 }
+    ],
+    "see": ["dpg-pojazdy-zasady", "dpg-artyleria", "talent-dpg-odszczepieniec"]
+  },
+  {
+    "id": "dpg-machiny-wodne",
+    "title": "Machiny wodne Barak Varr – od długiego okrętu po Nautilusa, torpedy",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["krasnoludy", "pojazdy", "okręty", "zaczepki-przygod"],
+    "places": ["barak-varr", "ksiestwa-graniczne", "norska", "sartosa", "zhufbar"],
+    "groups": ["krasnoludy", "zielonoskorzy", "wodniacy"],
+    "summary": "**Barak Varr** (Wzgórza Varenka, ujście rzeki Czaszek do Czarnej Zatoki) łączy się z Karaz Ankor tylko rzeką; zagrożenia od morza (piraci z Sartosy, flota Skavenów w 2231 KI) zrodziły flotę. Okręty są w całości z metalu, napędzane parą (koła łopatkowe; tylko Nautilus ma śruby), całkowicie zamknięte szczelnymi włazami – od XVIII w. KI żaden pełnomorski okręt nie został wzięty abordażem; działa w obrotowych wieżach, stalowe tarany i hydrauliczne pomosty do abordażu.\n\n| Pojazd | Koszt | Załoga | Ładunek | Ładowność | Dostępność | Napęd | Ruch | Wt | Żyw | Długość |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Długi okręt | 250 ZK | 32 | 150 | 100 | Bardzo rzadka | Żagle, wiosła | 4 | 50 | 60 | 25 m |\n| Barka parowa | 500 ZK | 4 | 200 | 600 | Bardzo rzadka | Para | 3 | 55 | 90 | 30 m |\n| Kanonierka | 750 ZK | 8 | 200 | 80 | Bardzo rzadka | Para | 4 | 60 | 120 | 25 m |\n| Monitor | 1000 ZK | 20 | 350 | 150 | Egzotyczna | Para | 6 | 65 | 150 | 35 m |\n| Pancernik | 2000 ZK | 75 | 600 | 500 | Egzotyczna | Para | 6 | 70 | 200 | 50 m |\n| Drednot | 5000 ZK | 120 | 1000 | 1500 | Egzotyczna | Para | 6 | 80 | 300 | 70 m |\n| Nautilus (podwodny) | 2500 ZK | 20 | 450 | 150 | Egzotyczna | Para | 4 | 60 | 120 | 40 m |\n\n- **Długi okręt** (Norska) – Działo Łamacz, stalowe nadburcia, przekładnia „grubark”; Ruch 6 przy co najmniej 8 wioślarzach.\n- **Kanonierka** (XIX w. KI) – eskorta barek na rzece Czaszek, parami; taran (5 PZ), reszta 2 PZ; dwie wieże na Falkonet lub Działo Organkowe – dziobowa (180°, twarda osłona −30), rufowa (360°, średnia osłona −20); sieć warownych zajazdów co dzień drogi.\n- **Barka parowa** – płaska, koło rufowe, dźwig; konwoje do pięciu barek (tekst podaje 800 Ładunku, tabela 600).\n- **Monitor** – obrona wybrzeża (delta rzeki Krwi, po Treblecz i Somjek); „żółw” z wieżą 270° (dwa Łamacze, czasem Działo Ogniowe) i do 5 Łamaczy na burtę; 2 PZ; niska burta.\n- **Pancernik** – trzon floty, dwa koła i dwie maszyny (świetna zwrotność); załoga 75–100; dwie wieże po dwa Działa Nawałnice, nad nimi po Łamaczu, w kazamatach po 4 Łamacze na burtę; furty abordażowe; 2 PZ.\n- **Drednot** – „pokazanie barw”; trzy koła; cztery wieże po dwa Działa Gromowe, dwie mniejsze z Nawałnicami, 5 Łamaczy na burtę; 2 PZ. Okręty klasy **Urazołamacz** mają jedną wieżę z trzema Działami Gromowymi i pomost dla sterowca.\n- **Nautilus** – dwie wieże z Łamaczami, dwie wyrzutnie torped; zanurzenie w niecałą minutę, bezpiecznie do **30 m i godziny** (potem duszenie, chyba że wynurzy się na 3 h); pod wodą Ruch 2, bez dział, odporny na ostrzał. Głębiej – co ok. 10 minut Wymagający (+0) Test Wytrzymałości okrętu, porażka – 30 Ran. Służba na Nautilusie bywa alternatywą dla ślubu Zabójcy (oferta króla Barak Varr).\n\n**Torpeda:** 500 ZK, Ład 100, Egzotyczna, zasięg 1000, +14, Raniąca, Niebezpieczna, Przeładowanie 5; okręt wozi cztery. Porażka z dubletem → **Niewypały torped** (k100): 01–45 zegar się zacina, kolejna próba po 1k3 rundach; 46–85 niewypał głowicy; 86–00 torpeda blokuje się w wyrzutni – załoga ma 2k3 rundy, by ją wyrzucić lub zatrzymać zegar.\n\n**Kapitan Nihmok** – Inżynier Renegat Logazor Nihmok z Barak Varr, po kłótni z królem Zamnilem uprowadził Nautilusa *Młot Morza*; atakuje piratów z Sartosy, Mroczne Elfy i kupców z Marienburga, ratuje ludzkich rozbitków i nie schodzi na ląd; nagrody za niego wyznaczyło kilka nacji – ale nie król Zamnil.\n\n**Zaczątki:** *Rzeź nad rzeką Krwi* – cicha kanonierka wiezie Bohaterów do obozu rozbójników napadających konwoje; obóz jest wybity, ciała objedzone, łupy zniknęły; kanonierka czeka tydzień. *Działa Navak-Rhon* – zielonoskórzy zajęli kopalnie gromrilu Zhufbaru; oddział szturmowy ma zagwoździć ich artylerię przed nadejściem armii.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 111 },
+      { "src": "dwarf-pg", "page": 112 },
+      { "src": "dwarf-pg", "page": 113 },
+      { "src": "dwarf-pg", "page": 114 },
+      { "src": "dwarf-pg", "page": 115 },
+      { "src": "dwarf-pg", "page": 116 }
+    ],
+    "see": ["dpg-pojazdy-zasady", "dpg-artyleria"]
+  }
+]

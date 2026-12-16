@@ -1,0 +1,48 @@
+[
+  {
+    "id": "dpg-runy-zasady",
+    "title": "Tworzenie run – Prawa Run, Skazy Runiczne, Runy Zagłady",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy", "magowie"],
+    "summary": "Runę wybiera się spośród poznanych Talentami **Magia Runiczna** / **Magia Run Mistrzowskich** i wykuwa na istniejącym przedmiocie (trzeba go mieć). Potrzebne **Narzędzia Rzemieślnicze (Kowal)** i dostęp do **Warsztatu** (własnego, mistrza albo kolegi – Drobna Przysługa). Kucie to **Test Rozszerzony** – jeden Test na tydzień lub na Zajęcie: **Wymagający (+0)** Test Runotwórstwa dla runy zwykłej, **Trudny (−20)** dla mistrzowskiej, aż do liczby PS z opisu runy. Runiczna broń, zbroja itd. to przedmioty magiczne.\n\n**Prawa Run:**\n- **Prawo Trzech** – najwyżej **trzy runy** na przedmiocie (czwarta automatycznie zawodzi, chyba że twórca to geniusz raz na pokolenie). Powtórzenia tej samej runy (poza mistrzowską) się sumują na jednym przedmiocie, ale nie między przedmiotami – działa przedmiot z największą liczbą powtórzeń.\n- **Prawo Formy** – każda kategoria run ma swoje przedmioty; tylko tworzywa do trwałego rycia (metal, kamień, klejnoty); nie na przedmiotach magicznych (poza krasnoludzkimi runicznymi); rzadko na przedmiotach nie z krasnoludzkich rąk. Nagięcie prawa (runa broni na włóczni, talizmaniczna na płaszczu) – za zgodą MG z ujemnym modyfikatorem.\n- **Prawo Dumy** – jeśli w promieniu **100 m** są dwa przedmioty z tym samym zestawem run, działa tylko starszy (wyjątki: rzadkie komplety, np. dwanaście **Runicznych Kłów** Imperium; zbroje tylko z Runami Kamienia).\n- **Prawo Zazdrości** – najwyżej **jedna runa mistrzowska** na przedmiocie; z kilku wcieleń tej samej runy mistrzowskiej w 100 m działa najstarsze.\n\n**Wadliwe dzieła:** kończąc Wykuwanie, możesz dodać **Skazę Runiczną** – **+5 PS** do Testu (najwyżej jedna Skaza). Przy pierwszym użyciu runy w przygodzie k10: **1** – po minucie moc niszczy przedmiot i wszystkie jego runy; **2–3** – po minucie runa się wyczerpuje (do wykucia od nowa); **4–5** – działa do końca przygody, potem blaknie; **6–8** – 1 Obrażenie przedmiotowi, i kolejne 1 na początku każdej przygody; **9–10** – każde użycie kosztuje 1 punkt Szczęścia.\n\n**Runy Zagłady** (Runa Ogniska i Domu – Krasnoludy w 25 m liczą Testy Opanowania jako 01 do końca następnej Rundy; Runa Przysięgi i Stali – Krasnoludy w 25 m: +2 PZ do końca następnej Rundy; Runa Gniewu i Zguby – wrogowie w 25 m: 12 Obrażeń w losową lokację minus BWt i PZ): tylko na **Kowadle Zagłady**, bez Warsztatu; zna je każdy, kto zna runę mistrzowską; uruchamia się je Akcją – **Trudny (−20) Test Runotwórstwa**; można je Rozproszyć jak zaklęcie.\n\n**Runy dodatkowe:** lista to ułamek run znanych w dziejach; „runy przodków” można ponownie naładować w czasie burz magii. Nowe runy MG tworzy z graczem na wzór podanych.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 125 },
+      { "src": "dwarf-pg", "page": 126 },
+      { "src": "dwarf-pg", "page": 132, "from": "RUNY ZAGŁADY" }
+    ],
+    "see": ["dpg-lista-run", "zajecie-dpg-wykuwanie-runy", "talent-dpg-magia-runiczna", "talent-dpg-magia-run-mistrzowskich", "dpg-runotworstwo-wstep", "dpg-narzedzia-i-dziedzictwo"]
+  },
+  {
+    "id": "zajecie-dpg-wykuwanie-runy",
+    "title": "Wykuwanie Runy (nowe Zajęcie)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["krasnoludy", "runy", "zajęcia", "pomiędzy przygodami"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Przepajasz przedmiot mocą runy: jeden Test Rozszerzony Runotwórstwa na Zajęcie – **Wymagający (+0)** dla runy zwykłej, **Trudny (−20)** dla mistrzowskiej – aż do PS wymaganych przez runę. Wymaga przedmiotu, Narzędzi Rzemieślniczych (Kowal) i Warsztatu. Pełne zasady – Tworzenie run.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 123, "from": "Nowe Przedsięwzięcie" }
+    ],
+    "see": ["dpg-runy-zasady"]
+  },
+  {
+    "id": "dpg-runotworcy-w-kampanii",
+    "title": "Runotwórcy w kampanii i w Imperium – Kowadła Zagłady, Milczące Rodzeństwo, fałszerze z Kemperbadu",
+    "category": "mg",
+    "kind": "lore",
+    "tags": ["krasnoludy", "runy", "zaczepki-przygod"],
+    "places": ["kemperbad", "karak-hirn", "imperium"],
+    "groups": ["krasnoludy", "magowie", "lowcy-czarownic", "lotry"],
+    "summary": "**Kowadła Zagłady** stworzył podobno Pan Run Kurgaz z potomkami pod Górą Gromu z metalu gromnil; rozdzielone między twierdze, strzeżone przez cechy Runotwórców (dostęp dla obcych klanów bywa odwlekany latami; Krasnoludy z Imperium czują się ubogimi krewnymi). Kowadła poświęcone Grimnirowi – bitwa, Grungniemu – trud i ochrona, Valai – nauka i dom. Kowadło Karak Drazh przepadło nad Czerwoną Wodą (przysłowiowa głupota) – podobno ukrywają je Krasnoludy z Imperium. Kuźnia płonie cały rok poza dwoma dniami przed świętem **Zagazdeg** (wtedy rozpala się ją obrzędowo). Niektóre cechy mają **ścianę uraz** (Karak Hirn – podłogę uraz).\n\n**Pieczęć niezłamana:** najstarsze kuźnie runiczne czasem skaża Chaos (być może skumulowana esencja wypychana przez porządek run) – rozbiera się je i pieczętuje każdy kamień pod cechem; wiedzą o tym tylko Panowie Run.\n\n**Milczące Rodzeństwo:** zaginiony, siódmy uczeń Thungniego; powołują się na niego wydziedziczeni uczniowie, tworząc runy o niepewnej mocy.\n\n**W kampanii:** Runotwórcy zadają się z Krasnoludami lub osobami przedstawionymi przez szanowanego Krasnoluda; złoto nie wystarczy – trzeba wyświadczyć przysługę i dowieść godności (runy tymczasowe łatwiej). Panowie Run płacą obcym za składniki i dyskrecję; kandydat na Runotwórcę musi przekonać mistrza. Runiczna broń ściąga uwagę **Zakonu Hrungila**, tropiącego zbłąkane runy i Runotwórców renegatów.\n\n**W Imperium:** brak oficjalnego stanowiska; magistrowie i łowcy czarownic chcieliby zakazu jako nielicencjonowanej magii, ale władza wie, że to politycznie zgubne (Runiczne Kły elektorów). Podrabianie run to dla cesarza sprawa cywilna, dla Krasnoludów – śmiertelna. **Zaczątek:** w **Kemperbadzie** szajka sprzedaje podłe piwo z okowitą jako krasnoludzkie, narzędzia jako krasnoludzkie i krzykliwy oręż jako runiczny; Rada lekceważy skargi – Krasnolud, który się z nimi rozprawi, zyska wdzięczność, a zwłoka grozi wybuchem napięć.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 123 },
+      { "src": "dwarf-pg", "page": 124 },
+      { "src": "dwarf-pg", "page": 125, "from": "MILCZĄCE RODZEŃSTWO" }
+    ],
+    "see": ["dpg-runy-zasady", "dpg-runotworstwo-wstep"]
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "dpg-gromril",
+    "title": "Gromril – Krew Grungniego (zbroje i broń z gromrilu)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["krasnoludy", "gromril", "pancerz", "broń", "zaczepki-przygod"],
+    "places": ["karak-vlag", "zhufbar", "averland", "gory-krainca-swiata"],
+    "groups": ["krasnoludy", "magowie"],
+    "summary": "Najtwardszy znany metal i największy skarb Dawi („Krew Grungniego”) – nie ma ceny. Prawo zastrzega go dla królów, głów szlachetnych klanów, ich straży i elitarnych wojowników; zdobi też kamienie pieczętujące grobowce królów. Przypadkowy posiadacz dostaje złoto za zwrot (odmowa nierozsądna), złodziej – wieczny śmiertelny uraz i pościg Krasnoludów z różnych twierdz. Odkrył go Thori Gundrikson w **657 KI** w jaskiniach nad Czarną Wodą (Karak Varn, wytop w Zhufbarze); po upadku Karak Varn wydobycie jest coraz trudniejsze i to wciąż jedyne znane źródło.\n\n**Zbroja z gromrilu** (prawie tylko dla Krasnoludów; dla obcego wykuto ją raz czy dwa – dla prawdziwego Przyjaciela Krasnoludów): poza innymi Cechami zawsze **Doskonała 1 i Trwała 4**. Ataki w miejsca chronione gromrilem **nie zadają Ran Krytycznych przy rzucie na Trafienie Krytyczne** (Rana Krytyczna przy spadku do 0 Żywotności – normalnie).\n\n**Broń z gromrilu** (królowie, straże, dar za legendarny czyn; często z runami): zawsze **Trwała 4**; topory dodatkowo **Raniąca**, młoty **Impet**. Cena: **cena podstawowa podwojona siedem razy (×128)** – miecz (1 ZK) kosztowałby 128 ZK, i to minimum.\n\n**Poza Karaz Ankor:** Gildia Inżynierów Karaz Ankor gani zachodnie twierdze i „nizinne” gildie Imperium za otwartość i dzielenie się wiedzą z ludźmi; tamci uważają Karaz-a-Karak za krótkowzroczne (bez ludzi nie odparto by Najazdu Chaosu). Spory zwykle cichną, czasem kończą się urazami.\n\n**Zaczątek: Dar Króla** – na pogórzu między Grenzstadt a Błękitnym Rozłogiem Bohaterowie znajdują w orczej jaskini gromrilowy hełm na miarę człowieka, wykuty dla elektora Averlandu, który ocalił dziedzica króla Karak Angazhar. O hełm upominają się obecny elektor, Krasnoludy z Karak Angazhar („to była pożyczka”), agenci Kolegium Złota i Wysoki Król – a kupiec zapłaci fortunę.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 90 },
+      { "src": "dwarf-pg", "page": 91 }
+    ],
+    "see": ["dpg-krasnoludzkie-zbroje", "ai2-magiczny-pancerz-zasady", "profesja-dpg-zelazolamacz"]
+  },
+  {
+    "id": "cecha-broni-dpg-salwa",
+    "title": "Salwa (wersja z Krasnoludów PG)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "topic": "cecha-broni-salwa",
+    "tags": ["krasnoludy", "cechy oręża", "broń zasięgowa"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Broń z Salwą strzela tyle razy, ile wynosi Wartość, zanim trzeba przeładować. Pojedynczy strzał (Salwa −1) albo seria (Salwa −liczba strzałów); każdy pocisk po pierwszym ma narastające −10. **Wartość Przeładowania** to liczba PS potrzebna, by zwiększyć Salwę o 1 (nie ponad wartość z profilu). Krasnoludzka broń z Salwą, która ulegnie Awarii przy 00, daje obsłudze tyle trafień, ile wynosi pozostała Salwa (min. 1).\n\n**Obowiązuje Salwa z Pod Bronią** (wyżej w hierarchii źródeł) – tam przeładowuje się dopiero przy 0, a Wybuch w serii ma osobną tabelę; ta wersja różni się zasadą przeładowania i skutkami Awarii.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 92, "from": "SALWA (WARTOŚĆ)", "to": "Wartości Salwy (minimum 1)" }
+    ],
+    "see": ["cecha-broni-salwa"]
+  },
+  {
+    "id": "cecha-broni-dpg-rozrzut",
+    "title": "Rozrzut (Krasnoludy PG) = Rozrzucająca z Pod Bronią",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "topic": "cecha-broni-rozrzucajaca",
+    "tags": ["krasnoludy", "cechy oręża", "broń zasięgowa"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Chmura pocisków. **Przyłożenie:** jeden cel, +(Wartość) Obrażeń. **Krótki do dalekiego:** cel i (Wartość) najbliższych widocznych stworzeń, żadne dwa cele nie dalej niż (Wartość) m od siebie. **Ekstremalny:** jak wyżej, ale Obrażenia −(Wartość). Zasada jest taka sama jak Cecha **Rozrzucająca** z Pod Bronią (inna nazwa w przekładzie).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 92, "from": "ROZRZUT (WARTOŚĆ)", "to": "Obrażenia broni o (Wartość)" }
+    ],
+    "see": ["cecha-broni-rozrzucajaca"]
+  },
+  {
+    "id": "wada-dpg-obslugiwana",
+    "title": "Obsługiwana (Wartość) – Wada broni",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["krasnoludy", "cechy oręża", "artyleria"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Broń działa optymalnie, gdy obsługuje ją tylu Bohaterów, ile wynosi Wartość, każdy z odpowiednią Bronią Zasięgową. Strzela jeden na Rundę, pozostali w swoich Turach przesuwają lub przeładowują. **Awaria rani wszystkich obsługujących** w losowe miejsca. Przy niepełnej obsłudze **Przeładowanie ×2**; brak 2+ osób – Wada **Niedokładna**, brak 3+ – **Niebezpieczna** (jeśli broń już je ma: −10 do Broni Zasięgowej za każdą powieloną Wadę).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 92, "from": "OBSŁUGIWANA (WARTOŚĆ)" }
+    ],
+    "see": ["talent-dpg-dowodca-zalogi", "dpg-artyleria"]
+  },
+  {
+    "id": "dpg-bron-krasnoludzka",
+    "title": "Krasnoludzka broń biała i zasięgowa (tabele)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["krasnoludy", "broń", "broń prochowa", "ceny"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Zastępuje krasnoludzki oręż z *Archives of the Empire Vol. I*. Nowa grupa broni białej: **inżynieryjna** (wiertła, wirujące, pneumatyczne).\n\n**Broń biała:**\n| Broń | Cena | Ład | Dostępność | Zasięg | Obrażenia | Cechy i Wady |\n|---|---|---|---|---|---|---|\n| Krasnoludzki Topór | 1 ZK | 1 | Powszechna | Przeciętny | +SB+4 | Rąbiąca |\n| Krasnoludzki Młot Bojowy | 1 ZK | 1 | Powszechna | Przeciętny | +SB+4 | Tłukąca |\n| Wirujące ostrza śmierci (Korbacze) | 5 ZK | 2 | Bardzo rzadka | Długi | +SB+5 | Rozpraszająca, Rąbiąca, Impet, Męcząca, Oplatająca |\n| (2H) Krasnoludzki Wielki Topór | 4 ZK | 3 | Powszechna | Długi | +SB+6 | Rąbiąca, Impet, Męcząca |\n| (2H) Krasnoludzki Wielki Młot | 4 ZK | 3 | Powszechna | Przeciętny | +SB+7 | Raniąca, Tłukąca |\n| (2H) Krasnoludzki Kilof* | 1 ZK | 3 | Powszechna | Przeciętny | +SB+6 | Raniąca, Nadziewająca |\n| (2H) Świder Parowy (inżynieryjna) | 12 ZK | 3 | Bardzo rzadka | Przeciętny | +SB+6 | Impet, Nadziewająca |\n| Topór Zębaty (inżynieryjna) | 15 ZK | 1 | Egzotyczna | Przeciętny | +SB+4 | Rąbiąca, Przebijająca, Chwytająca Ostrze |\n| Rękawica Parowa (inżynieryjna) | 40 ZK | 1 | Egzotyczna | Osobisty | +SB+7 | Tłukąca, Tarcza (1) |\n\n\\* kilofy sprzedaje się z garścią świec, które można przymocować jako źródło światła.\n\n**Broń zasięgowa:**\n| Broń | Cena | Ład | Dostępność | Zasięg | Obrażenia | Cechy i Wady |\n|---|---|---|---|---|---|---|\n| (2H) Krasnoludzka Hakownica¹ | 6 ZK | 2 | Rzadka | 50 | +10 | Prochowa, Raniąca, Nadziewająca, Przebijająca, Przeładowanie 3 |\n| Krasnoludzki Pistolet¹ | 12 ZK | 0 | Bardzo rzadka | 20 | +10 | Prochowa, Raniąca, Nadziewająca, Przebijająca, Pistoletowa, Przeładowanie 1 |\n| (2H) Krasnoludzka Kusza | 5 ZK | 2 | Powszechna | 60 | +10 | Nadziewająca, Przeładowanie 1 |\n| (2H) Smoczy Miotacz | 20 ZK | 3 | Bardzo rzadka | 30 | +12² | Prochowa, Raniąca, Niebezpieczna, Przebijająca, Przeładowanie 4 |\n| Torpeda Trollobójcza (jedna)³ | 5 ZK | 1 | Egzotyczna | 40 | +14² | Prochowa, Niebezpieczna, Impet, Przeładowanie 6 |\n| Pistolet Smoczego Ognia | 25 ZK | 1 | Egzotyczna | 20 | +11² | Prochowa, Raniąca, Niebezpieczna, Przebijająca, Pistoletowa, Przeładowanie 4 |\n| (2H) Powtarzalna Krasnoludzka Hakownica | 10 ZK | 3 | Egzotyczna | 50 | +10 | Prochowa, Raniąca, Niebezpieczna, Nadziewająca, Przebijająca, Przeładowanie 4, Powtarzalna 3 |\n| (2H) Grabiarka Urazów | 15 ZK | 2 | Egzotyczna | 30 | +10 | Prochowa, Wybuchowa 1, Raniąca, Niebezpieczna, Nadziewająca, Przebijająca, Przeładowanie 3, Salwa 2 |\n| Ładunek Wybuchowy | 2 ZK | 0 | Rzadka | SB | +12² | Wybuchowa 2, Niebezpieczna, Impet, Przebijająca |\n| Bomba Żarowa | 3 ZK | 0 | Egzotyczna | SB×2 | +10 | Wybuchowa 5, Niebezpieczna, Impet, Przebijająca |\n| Krasnoludzki Topór do Rzucania | 1 ZK | 1 | Powszechna | SB×2 | +SB+4 | Rąbiąca |\n\n¹ Prochowa, ale tak niezawodna, że Awaria tylko przy 00. ² Trafione cele dostają też Stan **Podpalenie**. ³ Alternatywna amunicja Smoczego Miotacza.\n\n**Amunicja** (uwzględniona w profilach): 12 kul z prochem – 3 s 3 p, 12 bełtów – 5 s (Powszechne); 12 ładunków smoczego ognia – 1 ZK (Bardzo rzadkie) albo Przedsięwzięcie. Amunicja artyleryjska – Pod Bronią s. 124.\n\n**Zamienniki w Profesjach** – patrz Zmiany w Profesjach Krasnoludów.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 92, "from": "OSOBISTE OPORZĄDZENIE", "to": "Cechy Salwa i Rozrzut" },
+      { "src": "dwarf-pg", "page": 93 },
+      { "src": "dwarf-pg", "page": 94 }
+    ],
+    "see": ["dpg-zmiany-w-profesjach", "wada-dpg-obslugiwana", "cecha-broni-dpg-salwa", "dpg-gromril"]
+  },
+  {
+    "id": "dpg-krasnoludzkie-zbroje",
+    "title": "Krasnoludzkie zbroje i oświetlenie (tabele)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["krasnoludy", "pancerz", "gromril", "oświetlenie", "ceny"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Ceny gromrilu to cena materiałowa (minimalna) na wypadek kupców z nielegalnym gromrilem – żaden Krasnolud go nie sprzeda.\n\n| Zbroja | Cena | Ład | Dostępność | Kara | Miejsca | PZ | Cechy i Wady |\n|---|---|---|---|---|---|---|---|\n| Gromrilowy Napierśnik | 1280 ZK | 3 | nd. | – | Korpus | 3 | Trwała 4, Doskonała 1, Nieprzenikliwa, Słabe Punkty |\n| Gromrilowy Hełm Otwarty | 256 ZK | 1 | nd. | −10% Percepcji | Głowa | 3 | Trwała 4, Doskonała 1, Częściowa |\n| Gromrilowe Karwasze | 1024 ZK | 3 | nd. | – | Ręce | 3 | Trwała 4, Doskonała 1, Nieprzenikliwa, Słabe Punkty |\n| Gromrilowe Nogawice Płytowe | 1280 ZK | 3 | nd. | −10 Skradania | Nogi | 3 | Trwała 4, Doskonała 1, Nieprzenikliwa, Słabe Punkty |\n| Gromrilowy Hełm | 384 ZK | 2 | nd. | −20% Percepcji | Głowa | 3 | Trwała 4, Doskonała 1, Nieprzenikliwa, Słabe Punkty |\n| Kolczy Fartuch | 1 ZK | 2 | Rzadka | nd. | Nogi | 2 | Elastyczna, Częściowa |\n| Hełm Górniczy (Otwarty, płytowy)* | 2 ZK | 1 | Powszechna | −10% Percepcji | Głowa | 2 | Częściowa |\n\n\\* gniazda na świece z osłonką, nowsze – na kierunkową latarnię sztormową.\n\n**Oświetlenie:**\n| Źródło światła | Cena | Ład | Dostępność | Zasięg światła |\n|---|---|---|---|---|\n| Świece (tuzin) | 1 s | 0 | Powszechna | 10 m |\n| Świecznik (z tuzinem świec) | 4 s | 0 | Powszechna | 15 m |\n| Latarnia / Pochodnia | 12 s | 1 | Powszechna | 20 m |\n| Latarnia sztormowa (z okiennicami) | 1 ZK | 1 | Rzadka | 20 m; 30 m w wycinku 90° |\n| Koksownik | 2 ZK | 2 | Powszechna | 40 m |",
+    "refs": [
+      { "src": "dwarf-pg", "page": 95 }
+    ],
+    "see": ["dpg-gromril", "pancerz-zasady"]
+  },
+  {
+    "id": "dpg-narzedzia-i-dziedzictwo",
+    "title": "Narzędzia, materiały i dziedzictwo przodków (Sztandar Bojowy, Tarczowa Lektyka, Kamień Przysięgi, Kowadło Zagłady)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["krasnoludy", "przedmioty", "runy", "ceny"],
+    "places": ["karak-vlag"],
+    "groups": ["krasnoludy", "wysokie-elfy"],
+    "summary": "| Przedmiot | Cena | Ład | Dostępność |\n|---|---|---|---|\n| Sztandar Bojowy | 8 ZK | 3 | Rzadka |\n| Arkusze folii | 1 s 6 p | 0 | Powszechna |\n| Rejestr Rozrachmistrza | 10 ZK | 3 | Bardzo rzadka |\n| Kamienna Tablica | 2 s | 1 | Powszechna |\n| Narzędzia Rzemieślnicze | 3 ZK | 1 | Bardzo rzadka |\n| Warsztat | 80 ZK | nd. | Egzotyczna |\n| Tarczowa Lektyka | 15 ZK | 4 | nd. |\n| Kamień Przysięgi | 25 ZK | 3 | nd. |\n| Kowadło Zagłady | 1000 ZK | 20 | nd. |\n\n**Sztandar Bojowy** – chorągiew klanu ze znakami przodków i rzemiosła; z runami ochronnymi zwiększa ich zasięg do **12 m**. **Arkusze metalowej folii** – zapisy trwalsze niż papier. **Rejestr Rozrachmistrza** – urazy klientów na kamiennych tablicach (w wersji pergaminowej Ład 1). **Narzędzia Rzemieślnicze (Piwowar)**: garnki, kotły, kadź zacierna, beczki; **(Murarz)**: młot murarski, dłuta, kilof, kliny, szczypce.\n\n**Tarczowa Lektyka** – okrągła platforma niesiona przez dwóch nosicieli, na której stoi pan. Nosiciele dzielą między siebie Ładunek jeźdźca (zwykle 10), jego Wyposażenia i Lektyki (4). Nosiciele liczą się jako wierzchowiec Rozmiaru **Duży** wg zasad Walki Konnej, ale nie można Jeździectwem przyspieszać ani skakać (Jeździectwo – na utrzymanie równowagi). Można ją pokryć Runami Zbroi, Talizmanów i Ochronnymi – działają na całą trójkę.\n\n**Kamień Przysięgi** (od króla Ironhandsona z Karak Varn w Wojnie Zemsty) – rzeźbiony głaz z runami męstwa; kto go postawi, ślubuje utrzymać pozycję albo zginąć (kamień kładzie się potem na grobie; porzucenie – hańba i zwykle Przysięga Zabójcy). Postawienie kosztuje **Ruch w Turze**; stojąc na nim: **+20** do Testów opierania się wymuszonemu ruchowi (w tym przeciw Załamaniu), wrogowie nie mają premii za przewagę liczebną ani za atak z boku lub tyłu, **−20 do Uniku**. Można pokryć Runami Talizmanów i Ochronnymi.\n\n**Kowadło Zagłady** – większość Karaków ma przynajmniej jedno; nieliczni Runotwórcy zabierają je do bitwy. Praca przy nim: **+20 do Rozszerzonych Testów Runotwórstwa**; Krasnoludy w promieniu 2 m: **+20 do rozpraszania magii Odpornością na Magię**. Jedyna powierzchnia, na której można wykuć **Runę Zagłady**. Za nim – twarda osłona; praktycznie niezniszczalne (choć nadużycie Run Zagłady bywało katastrofalne); nie przyjmuje dodatkowych run.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 96 },
+      { "src": "dwarf-pg", "page": 97 }
+    ],
+    "see": ["profesja-dpg-mlotodzierzca", "profesja-dpg-krasnoludzki-prawnik", "dpg-runy-zasady"]
+  }
+]

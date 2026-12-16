@@ -109,3 +109,11 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 41 | Miejsce pochodzenia | Kolumna „Okolica” rozjechała się w składzie. Przedziały 11–13 i 13–15 nachodzą na siebie, brak wyniku 25 (tak samo w oryginale). | Kolumnę odtworzono z wydania angielskiego, przedziały zostawiono. |
 | 42 | Cechy fizyczne | Zapowiedzianej tabeli nie wydrukowano (także w oryginale). | Opisano tylko modyfikatory. |
 | 56, 61, 75 | Odesłania | Nieprzetłumaczony tytuł „Up In Arms” (polskie wydanie: Pod Bronią). | Zapisano „Pod Bronią”. |
+| 81 | Talent Harpunnik | Zdanie o bełtach Nadziewających urywa się („obniżają jego Ruch”). | Uzupełniono z oryginału: Ruch −1 za każdy bełt, najmniej 1. |
+| 80 / 108 | Specjalizacja Żeglarstwa | „Machiny Latające” (opis Umiejętności) i „Machiny Powietrzne” (opis pojazdów). | Przyjęto „Machiny Latające”. |
+| 107 | Wóz Górniczy | „Trudny (+0) Test Powożenia” – Trudny to −20, a +0 to Wymagający. | Zapisano „Test Powożenia” bez poziomu. |
+| 110 | Balon bojowy | „Testy Spostrzegawczości” – nie ma takiej Umiejętności. | Zapisano Percepcję. |
+| 113 | Barka parowa | Tekst podaje 800 Ładunku, tabela – Ładowność 600. | Zapisano obie wartości. |
+| 127 / 129 | Runa Mistrzowska Łamania, Runa Szczęścia | Opisy urwane w połowie zdania. | Uzupełniono z oryginału (broń przeciwnika zostaje zniszczona; punkty Szczęścia wracają w następnej sesji). |
+| 131 | Runy Inżynieryjne | Pod tym nagłówkiem stoją runy działające na „objętych sojuszników” (Spowolnienia, Zabijania Robactwa, mistrzowskie Wypędzenia Chaosu, Grimnira, Grungniego, Stromniego, Valai). | Zaliczono je do Run Ochronnych. |
+| 137–141 | Runy kapłanów | Listy run kultów wymieniają runy bez opisu w książce (np. Kruszenia, Zachowania, Ciepła, Ostrzeżenia, Wody, Uzdrowienia, Światła, Ciszy, Sygnału, Razu, Losu, Porozumiewania, Fortuny, Strachu). | Wymieniono je bez zasad. |

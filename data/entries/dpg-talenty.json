@@ -1,0 +1,347 @@
+[
+  {
+    "id": "dpg-nowe-umiejetnosci-talenty",
+    "title": "Nowe Umiejętności i Talenty Krasnoludów – zasada dostępu",
+    "category": "talenty",
+    "kind": "zasada",
+    "tags": ["krasnoludy", "talenty", "umiejętności"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Nowe Umiejętności i Talenty z Krasnoludów PG mogą kupować za PD **tylko krasnoludzcy Bohaterowie** (chyba że MG postanowi inaczej). W Profesjach oznaczono je gwiazdką (*). Nowe Umiejętności: Żeglarstwo (Machiny Latające), Wiedza (Runy), Runotwórstwo. Nowe Talenty: Uraz Przodków, Obuchowiec, Dowódca Załogi, Burzyciel, Smoczy Wydech, Okopanie, Ogień Kuźni, Chwalebny Kres, Harpunnik, Gwardia Królewska, Płynna Forteca, Długa Pamięć, Wzgarda dla Magii, Magia Run Mistrzowskich, Odszczepieniec, Magia Runiczna, Krótki Lont, Niestrudzony, Podkopywacz, Wir Śmierci.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 80 }
+    ],
+    "see": ["talenty-zasady", "umiejetnosci-zasady"]
+  },
+  {
+    "id": "umiejetnosc-dpg-zeglarstwo-machiny-latajace",
+    "title": "Żeglarstwo (Machiny Latające)",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["krasnoludy", "machiny latające", "pojazdy"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "zaawansowana, specjalizacja" },
+    "summary": "Pilotowanie żyrokopterów, sterowców, balonów bojowych i innych machin latających oraz bieżąca obsługa (węzły, paliwo pod ostrzałem). Testy potrzebne, gdy wyciska się z maszyny więcej niż zwykle – przy eksperymentalnych machinach częściej niż na morzu. **Start i lądowanie zawsze: Przeciętny (+20) Test**; porażka – opóźnienie odlotu albo uszkodzenie pojazdu, obrażenia załogi lub zniszczenia na lądowisku. Bez Rozwinięć w tej specjalizacji **nie da się prowadzić machiny latającej**; jeśli to jedyna specjalizacja Żeglarstwa, inne nie liczą się jako Umiejętność podstawowa.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 80, "from": "Żeglarstwo (Machiny Latające)", "to": "Umiejętności podstawowej" }
+    ],
+    "see": ["dpg-nowe-umiejetnosci-talenty", "talent-dpg-odszczepieniec"]
+  },
+  {
+    "id": "umiejetnosc-dpg-wiedza-runy",
+    "title": "Wiedza (Runy)",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["krasnoludy", "runy", "wiedza"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Cecha": "Inteligencja (Int)", "Rodzaj": "zaawansowana, specjalizacja" },
+    "summary": "Runoznawstwo: historia, procesy i działanie run magicznych, jakie materiały są potrzebne do wykucia runy i gdzie je znaleźć, sagi słynnych Runotwórców, rozpoznawanie run i ich mocy, ujawnianie zatartych lub niewidzialnych inskrypcji. **Nie da się jej nauczyć z ksiąg** – Gildia Runotwórców przekazuje ją wyłącznie ustnie; czeladnik musi ją opanować przed wykuciem pierwszej runy.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 80, "from": "Wiedza (Runy)", "to": "przekazuje wiedzę bezpośrednio, ustnie" }
+    ],
+    "see": ["umiejetnosc-dpg-runotworstwo"]
+  },
+  {
+    "id": "umiejetnosc-dpg-runotworstwo",
+    "title": "Runotwórstwo",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy", "magowie"],
+    "facts": { "Cecha": "Zręczność (Zr)", "Rodzaj": "zaawansowana" },
+    "summary": "Tworzenie run magicznych i okiełznanie magii, by przebudzić albo wygasić runy wykute przez innych. Trudna, precyzyjna, bez efektownych natychmiastowych skutków czarowania; opiera się też na przeczuciu i zestrojeniu z Wiatrami – runoznawstwa nauczy się każdy, ale dar wcielania Wiatrów w materię mają nieliczni. Zasady – rozdział o magii runicznej.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 80, "from": "Runotwórstwo (Zr), zaawansowana" }
+    ],
+    "see": ["umiejetnosc-dpg-wiedza-runy", "talent-dpg-magia-runiczna"]
+  },
+  {
+    "id": "talent-dpg-uraz-przodkow",
+    "title": "Uraz Przodków",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "księgi uraz", "doświadczenie"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Wybierz kulturę lub stronnictwo (Orki, Gobliny, Skaveny, Trolle, demony Khorne'a itd.) i wpisz je do swojej Księgi Uraz – nosisz wobec niej **Krwawy Uraz, którego nie da się zaspokoić**. Za każde znaczące zwycięstwo nad tą grupą (zniszczenie jej dzieł, odzyskanie skradzionego, zabicie wielu jej członków) **+50 PD**. Każdy kolejny poziom – Uraz wobec innego stronnictwa. Wobec mniejszej grupy MG może dawać więcej (np. 75 PD za konkretne plemię Goblinów, 100 PD za konkretny ludzki ród).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 80, "from": "Uraz Przodków Maks.", "to": "otrzymujesz 50 PD" },
+      { "src": "dwarf-pg", "page": 81, "to": "konkretny ludzki ród" }
+    ],
+    "see": ["dpg-urazy-i-ksiegi"]
+  },
+  {
+    "id": "talent-dpg-obuchowiec",
+    "title": "Obuchowiec",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "walka", "stany"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Testy Siły przy aktywowaniu Cechy Oręża Tłukąca", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Gdy wygrasz Test Sporny aktywujący Cechę **Tłukąca**, nakładasz **dodatkowy Stan Oszołomiony za każdy poziom** Obuchowca.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 81, "from": "Obuchowiec", "to": "każdy poziom Obuchowca" }
+    ]
+  },
+  {
+    "id": "talent-dpg-dowodca-zalogi",
+    "title": "Dowódca Załogi",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "artyleria", "dowodzenie"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Testy Broni Zasięgowej przy strzelaniu z broni z Wadą Obsługiwana", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Jako Akcję **Wymagający (+0) Test Dowodzenia** wobec obsługi broni z Wadą **Obsługiwana** w zasięgu głosu – przy sukcesie przy następnym strzale obsługa używa **twojej** Umiejętności Broń Zasięgowa.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 81, "from": "Dowódca Załogi", "to": "Umiejętności Broń Zasięgowa" }
+    ]
+  },
+  {
+    "id": "talent-dpg-burzyciel",
+    "title": "Burzyciel",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "walka", "pancerz"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Siły", "Testy": "Broń Biała przy niszczeniu przedmiotów nieożywionych bronią Rąbiącą", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Aktywując Cechę **Rąbiąca**, zadajesz **+1 Obrażeń trafionej zbroi lub tarczy za poziom**. Atakując wroga w osłonie bronią Rąbiącą: twarda osłona liczy się jak średnia, średnia jak miękka, miękka nie chroni.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 81, "from": "Burzyciel", "to": "nie daje żadnej ochrony" }
+    ]
+  },
+  {
+    "id": "talent-dpg-smoczy-wydech",
+    "title": "Smoczy Wydech",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "broń prochowa", "stany"],
+    "places": [],
+    "groups": ["krasnoludy", "zielonoskorzy"],
+    "facts": { "Maksimum": "Bonus z Umiejętności Strzeleckich", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Strzelając z broni **Prochowej**, wzięci na cel wrogowie, którym nie powiedzie się Test Opanowania, otrzymują **dodatkowy Stan Załamany za każdy poziom**.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 81, "from": "Smoczy Wydech", "to": "poziom Smoczego Wydechu" }
+    ]
+  },
+  {
+    "id": "talent-dpg-okopanie",
+    "title": "Okopanie",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "osłona", "walka"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Rzemiosło przy budowaniu osłon", "Dostęp": "tylko Krasnoludy" },
+    "summary": "W **miękkiej osłonie** ataki na ciebie są Bardzo Trudne (−20) zamiast Trudnych (−10); w **średniej** – Ekstremalnie Trudne (−30) zamiast Bardzo Trudnych (−20).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 81, "from": "Okopanie", "to": "Bardzo Trudnych (–" }
+    ]
+  },
+  {
+    "id": "talent-dpg-ogien-kuzni",
+    "title": "Ogień Kuźni",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "runy", "walka"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "1", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Gdy jesteś Związany Walką, każda broń biała twoja i sojuszników w promieniu **BSW metrów** zyskuje Cechę **Przebijająca**; broń już Przebijająca ignoruje dodatkowo 1 punkt niemetalowej zbroi.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 81, "from": "Ogień Kuźni", "to": "niemetalowej zbroi" }
+    ]
+  },
+  {
+    "id": "talent-dpg-chwalebny-kres",
+    "title": "Chwalebny Kres",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "zabójcy", "walka"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "1", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Gdy otrzymasz Stan **Nieprzytomny** – przerywasz kolejność i wykonujesz natychmiastowy atak Bronią Białą jako Darmową Akcję, zanim padniesz. Gdy otrzymasz Stan **Oszołomiony** – możesz wydać punkt Szczęścia na taki atak (kolejna Tura normalnie, więc bez Akcji, jeśli nadal Oszołomiony).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 81, "from": "Chwalebny Kres", "to": "wciąż jesteś Oszołomiony" }
+    ]
+  },
+  {
+    "id": "talent-dpg-harpunnik",
+    "title": "Harpunnik",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "kusze", "trafienia krytyczne"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Umiejętności Strzeleckich", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Przy Trafieniu Krytycznym bronią kuszową możesz zwiększyć wynik w tabeli Trafień Krytycznych o **+10 za poziom** (maks. 00). Ponadto bełty tkwiące w celu (Cecha **Nadziewająca**) obniżają jego **Ruch o 1 za każdy bełt** (najmniej do 1) – koniec zdania ucięty w polskim składzie, uzupełniony z oryginału.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 81, "from": "Harpunnik" }
+    ]
+  },
+  {
+    "id": "talent-dpg-gwardia-krolewska",
+    "title": "Gwardia Królewska",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "ochrona", "walka"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "3", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Każdy atak wroga na sojusznika w promieniu **2 m** od ciebie ma **−10 za poziom**. Nie dotyczy ataków na ciebie i nie działa, gdy masz jakikolwiek Stan.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 82, "from": "Gwardia Królewska", "to": "jakikolwiek Stan" }
+    ]
+  },
+  {
+    "id": "talent-dpg-plynna-forteca",
+    "title": "Płynna Forteca",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "alkohol"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "Mocna Głowa", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Po wypiciu alkoholu **+10 do Siły i Wytrzymałości** (od razu pomaga w Teście Mocnej Głowy, działa niezależnie od jego wyniku) na godzinę od ostatniego kielicha; dalsze picie przedłuża efekt, ale premia nie rośnie ponad +10. Uwaga na „gorączkę piwną”.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 82, "from": "Płynna Forteca", "to": "ponad +10" }
+    ]
+  },
+  {
+    "id": "talent-dpg-dluga-pamiec",
+    "title": "Długa Pamięć",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "pamięć", "inteligencja"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Testy Inteligencji na przypomnienie sobie", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Pamięć zmysłowa (Krasnoludy uważają elfią Wieżę Pamięci za wadliwą). Ważne wydarzenia z kampanii pamiętasz bezbłędnie: porę, datę, miejsce, twarze i dokładne obietnice. Wydarzenia sprzed kampanii – Test Inteligencji, od Łatwego (+40) dla kilku miesięcy do Bardzo Trudnego (−20) dla stulecia.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 82, "from": "Długa Pamięć", "to": "sprzed stulecia" }
+    ],
+    "see": ["talent-wieza-pamieci"]
+  },
+  {
+    "id": "talent-dpg-wzgarda-dla-magii",
+    "title": "Wzgarda dla Magii",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "magia", "odporność"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Testy Siły Woli przy używaniu Odporności na Magię", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Możesz **Odwrócić** każdy Test, który musisz wykonać w ramach działania czaru, oraz Testy rozpraszania magii z Odpornością na Magię.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 82, "from": "Wzgarda dla Magii", "to": "Odporności na Magię (" }
+    ],
+    "see": ["talent-odpornosc-na-magie"]
+  },
+  {
+    "id": "talent-dpg-magia-run-mistrzowskich",
+    "title": "Magia Run Mistrzowskich",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy", "magowie"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Runotwórstwo", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Każdy poziom – jedna **runa mistrzowska** (ze wskazanych w nazwie Talentu form, np. Runy Ochronne), którą możesz wyryć Przedsięwzięciem **Wykuwanie Runy**. Przy pierwszym zdobyciu poznajesz też wszystkie trzy **Runy Zagłady**.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 82, "from": "Magia Run Mistrzowskich Maks", "to": "Runy Zagłady (s. 132)" }
+    ],
+    "see": ["talent-dpg-magia-runiczna"]
+  },
+  {
+    "id": "talent-dpg-odszczepieniec",
+    "title": "Odszczepieniec",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "machiny latające", "strzelanie"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Testy": "Żeglarstwo (Machiny Latające) przy szybkim i ryzykownym lataniu", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Nie otrzymujesz kary **−20** do ataków Bronią Zasięgową w trakcie korzystania z Cechy Stworzenia **Latanie**.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 82, "from": "Odszczepieniec", "to": "Cechy Stworzenia Latanie" }
+    ]
+  },
+  {
+    "id": "talent-dpg-magia-runiczna",
+    "title": "Magia Runiczna",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "runy", "magia"],
+    "places": [],
+    "groups": ["krasnoludy", "magowie"],
+    "facts": { "Maksimum": "Bonus z Inteligencji + Bonus z Siły Woli", "Testy": "Runotwórstwo", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Każdy poziom – jedna zwykła runa (nie mistrzowska) do wyrycia Przedsięwzięciem **Wykuwanie Runy**. Jeśli Talent wskazuje formę (np. Runy Ochronne) – wybierasz z tej listy; jeśli konkretną runę (np. Runa Kamienia) – właśnie ją.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 82, "from": "Magia Runiczna Maks", "to": "którą potrafisz" }
+    ],
+    "see": ["talent-dpg-magia-run-mistrzowskich", "umiejetnosc-dpg-runotworstwo"]
+  },
+  {
+    "id": "talent-dpg-krotki-lont",
+    "title": "Krótki Lont",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "materiały wybuchowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Używając broni z Cechą **Wybuchowa**, zwiększ jej Wartość o **+1 za poziom**.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 83, "from": "Krótki Lont", "to": "poziom Krótkiego" }
+    ]
+  },
+  {
+    "id": "talent-dpg-niestrudzony",
+    "title": "Niestrudzony",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "zmęczenie", "stany"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Przy karach za Stan **Zmęczenie** ignorujesz 1 Stan + 1 za każdy poziom (np. 4 Zmęczenia i 2 poziomy – ignorujesz 3, kara tylko −10).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 83, "from": "Niestrudzony", "to": "do wszystkich Testów" }
+    ]
+  },
+  {
+    "id": "talent-dpg-podkopywacz",
+    "title": "Podkopywacz",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "walka", "zaskoczenie"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "Bonus ze Zwinności", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Brak kar za atakowanie z Powalenia lub spod celu; wrogowie nie mają premii do ataków na ciebie, gdy jesteś Powalony. **+20 do trafienia Zaskoczonych** wrogów, gdy wyłaniasz się spod nich (z tunelu, dołu, ukrytej pozycji).",
+    "refs": [
+      { "src": "dwarf-pg", "page": 83, "from": "Podkopywacz", "to": "pozycji pod nimi" }
+    ]
+  },
+  {
+    "id": "talent-dpg-wir-smierci",
+    "title": "Wir Śmierci",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "zabójcy", "walka"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maksimum": "1", "Dostęp": "tylko Krasnoludy" },
+    "summary": "Jako Akcję wydaj 1 punkt Szczęścia: atak Bronią Białą przeciw **wszystkim** stworzeniom Związanym z tobą Walką (przeciwstawia się jeden wybrany przez MG). Sukces – te same Obrażenia w to samo Miejsce Trafienia u wszystkich. Bez Trafień Krytycznych (Rany Krytyczne przy 0 Żywotności normalnie) i bez innych opcji ataku specjalnego; z Talentem **Dwie Bronie** i dwiema broniami możesz Odwrócić Test.",
+    "refs": [
+      { "src": "dwarf-pg", "page": 83, "from": "Wir Śmierci" }
+    ]
+  }
+]
