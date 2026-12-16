@@ -1,0 +1,116 @@
+[
+  {
+    "id": "wm-magiczne-stworzenia",
+    "title": "Magiczne stworzenia i inkarnacje żywiołów",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["magiczne", "żywiołaki", "konstrukty", "chowańce"],
+    "places": ["middenheim", "gory-szare"],
+    "groups": ["magowie"],
+    "summary": "Istoty z czystej magii – inne niż demony (Chaos) i duchy natury. Trzy kategorie:\n- **Inkarnacje żywiołów** – dzikie skupiska jednego Wiatru, ucieleśnienie jego niszczycielskich aspektów;\n- **Magiczne konstrukty** – ożywione, bezmyślne ciała z materii;\n- **Chowańce** – mali słudzy z cząstką życia czarodzieja.\n\n**Inkarnacje** przywołuje się długimi rytuałami w Magicznych Punktach Zawieszenia, miejscach rytualnych lub nasyconych albo w czasie Burzy Magii; czasem pojawiają się same (np. inkarnacja Zwierząt w tunelach pod Fauschlagiem). Udokumentowane są tylko trzy: **Ognia, Śmierci, Zwierząt**. Opowieści o istotach z wody (Życie?), „demonach wiatru” ungołów (Światło?), ifrytach z pustyń i kamiennych niedźwiedziach gospodarów – niepotwierdzone.",
+    "refs": [
+      { "src": "wm", "page": 173 }
+    ],
+    "see": ["wm-inkarnacja-ognia", "wm-inkarnacja-smierci", "wm-inkarnacja-zwierzat", "wm-magiczne-konstrukty", "wm-chowance"]
+  },
+  {
+    "id": "wm-inkarnacja-ognia",
+    "title": "Inkarnacja żywiołu Ognia (Zwęglony, Czarny Żniwiarz)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["żywiołaki", "magiczne", "ogień", "potwory"],
+    "places": ["gory-szare", "bretonnia"],
+    "groups": ["magowie"],
+    "facts": { "Cechy": "Broń (Ogromna glewia) +10, Długi Krok, Groza (3), Konstrukt, Niestabilny, Niewrażliwość (każdy rodzaj ognia), Ochrona (8+), Rozmiar (Wielki), Rzucanie Czarów (Ognia), Srogi (3)", "Umiejętności": "Broń Biała (Drzewcowa) 70", "Zaklęcia": "Pancerz Eteru, Płomienista nawałnica Ygethmora" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 55 | – | 55 | 55 | 55 | 55 | 31 | – | – | – | 80 |\n\nSmukła, czarna jak węgiel postać sypiąca popiołem; zwana też Jakub Iskierka. Tak trudna do kontroli, że nawet piromanci rzadko ją wzywają. Wieśniacy po bretońskiej stronie Gór Szarych stawiają kukły z nadpalonego drewna na pamiątkę Czarnych Żniwiarzy, którzy pokonali hordę nieumarłych.\n\n- **W Proch się Obrócisz:** przeciwnicy z bronią białą – Przeciętny (+20) Test Opanowania albo −20 do Broni Białej.\n- **Dar Ognia:** co Rundę k10 – na 10 łatwopalny obiekt w promieniu 20 m dostaje Podpalenie (noszący ma 1 Rundę, by go pozbyć się). Niosący czarny proch w 20 m – k10 na początku Tury, 10: proch się zapala (wybuch jak bomba albo samowolny strzał).\n- **Bezmyślny Czarodziej:** rzuca zaklęcia, używając Siły.",
+    "refs": [
+      { "src": "wm", "page": 174 }
+    ],
+    "see": ["wm-magiczne-stworzenia", "cecha-stworzenia-srogi", "rytual-przyzwanie-ognistego-lampionu"]
+  },
+  {
+    "id": "wm-inkarnacja-smierci",
+    "title": "Inkarnacja żywiołu Śmierci",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["żywiołaki", "magiczne", "potwory", "trucizny"],
+    "groups": ["magowie"],
+    "facts": { "Cechy": "Broń (Kły i rogi) +10, Długi Krok, Dusiciel, Groza (3), Konstrukt, Niestabilny, Niewrażliwość (Shyish), Ochrona (8+), Rozmiar (Wielki), Srogi (3), Ugryzienie +9" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 48 | – | 65 | 65 | 59 | 55 | 10 | – | – | – | 96 |\n\nBezgłośne, wężowe cielsko z łbami wychudłych smoków na obu końcach. Przywołują ją tylko spirytyści; związana ze światem **czasomierzem Shyish** – klepsydrą z prochem z kości króla. Kto spojrzy jej w oczy, widzi swój koniec.\n\n- **Pochłonięcie Życia:** zabijając, leczy k10 Ran za każde 10 Żyw ofiary (może przekroczyć maksimum).\n- **Ametystowa Mgła:** zamiast ataku – każdy w Zwarciu: Trudny (−20) Test Odporności, porażka: 1 poziom Zatrucia za każdy ujemny PS; atak Magiczny.\n- **Klepsydra Shyish:** zamiast ataku rozbija klepsydrę – Mgła w promieniu 30 m, potem sama otrzymuje 6k10 Obrażeń (minus BWt, Ochrona nie działa).\n- **Bezdźwięczny:** +2 PS do Skradania.",
+    "refs": [
+      { "src": "wm", "page": 175 }
+    ],
+    "see": ["wm-magiczne-stworzenia", "rytual-przyzwanie-inkarnacji-zywiolu-smierci", "cecha-stworzenia-srogi"]
+  },
+  {
+    "id": "wm-inkarnacja-zwierzat",
+    "title": "Inkarnacja żywiołu Zwierząt (krwawy skórnik)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["żywiołaki", "magiczne", "potwory", "zwierzęta"],
+    "places": ["middenheim"],
+    "groups": ["magowie"],
+    "facts": { "Cechy": "Broń (Pazury) +11, Długi Krok, Groza (3), Konstrukt, Niestabilny, Niewrażliwość (Ghur), Ochrona (8+), Pancerz (2, Skóra), Rozmiar (Wielki), Srogi (3), Rogi +10" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 56 | – | 75 | 62 | 45 | 49 | 15 | – | – | – | 104 |\n\nZwany też Rogatym Człowiekiem lub Łowcą Bez Twarzy; przywoływany przez szamanów przy totemie z czaszek i świeżych skór. Muskularny humanoid z nagą czaszką, kłami i porożem, orlimi pazurami z przodu i lwimi łapami z tyłu; wszystko na swoim terytorium traktuje jak zwierzynę.\n\n- **Zew Wielkiej Bestii:** za 1 Przewagę (Darmowy Atak) wycie – każdy żywy cel w promieniu I metrów (45 m): **3 poziomy Ogłuszenia** i Problematyczny (−10) Test Opanowania albo **3 poziomy Paniki**; kto raz zda, jest wolny do końca starcia.",
+    "refs": [
+      { "src": "wm", "page": 176, "from": "Inkarnacja żywiołu Zwierząt", "to": "CECHA STWORZENIA" }
+    ],
+    "see": ["wm-magiczne-stworzenia", "rytual-przyzwanie-krwawego-skornika", "cecha-stworzenia-srogi"]
+  },
+  {
+    "id": "cecha-stworzenia-srogi",
+    "title": "Srogi (Wartość)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["potwory", "walka", "przewaga"],
+    "facts": { "Źródło": "Wiatry Magii (nowa Cecha)" },
+    "summary": "Jeśli na początku swojej Tury stworzenie ma mniej Przewagi niż Wartość Cechy, jego Przewaga od razu rośnie do tej Wartości. Przy zasadach Grupowej Przewagi (Pod Bronią s. 133) trafia ona do Puli Przewagi Przeciwników.",
+    "refs": [
+      { "src": "wm", "page": 176, "from": "CECHA STWORZENIA" }
+    ],
+    "see": ["walka-przewaga", "wm-inkarnacja-ognia"]
+  },
+  {
+    "id": "wm-duchy-natury",
+    "title": "Duchy natury",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["duchy natury", "magiczne", "dzicz"],
+    "places": ["las-laurelorn"],
+    "groups": ["lesne-elfy"],
+    "summary": "Ludzie nazywają tak każdą tajemniczą leśną istotę, ale magistrowie i elfy odróżniają je od żywiołaków. Każde drzewo czy kamień kryje pomniejszego, uśpionego ducha; druidzi i magowie leśnych elfów umieją z nimi rozmawiać. To **żywe istoty, które można zabić**, choć wydają się niematerialne. Starsze niż elfy; driady, najady, duszki lubią miejsca stale nasycone magią, drzewce – stare, magiczne bory. Stare duchy przybierają postać jednorożców, wielkich jeleni, ropuch, węży lub dziwnych humanoidów.",
+    "refs": [
+      { "src": "wm", "page": 176, "to": "Inkarnacja żywiołu Zwierząt" }
+    ],
+    "see": ["wm-magiczne-stworzenia"]
+  },
+  {
+    "id": "wm-magiczne-konstrukty",
+    "title": "Magiczne konstrukty",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["konstrukty", "magiczne"],
+    "groups": ["magowie", "kult-morra"],
+    "summary": "Ciała zbudowane z surowych materiałów (często przez wynajętego rzemieślnika) i ożywione rytuałem **Stworzenie konstruktu** (s. 32). Zawsze silne i wytrzymałe – słomiany bije jak żelazny golem; materiał po umagicznieniu nie musi zachowywać się naturalnie. Bezmyślne i bez emocji: robią **dokładnie to, co im każą** – rozkazy trzeba starannie formułować.\n\n- **Ochroniarze** – zwykle humanoidalni, w płaszczu i kapeluszu, by nie straszyć.\n- **Strażnicy domu** – np. wypchany pliodon czy żelazny jednorożec; zamawiają je też kupcy i szlachta. Przykład: **Strażnik Grobów** Wilhelma Strossa (Kolegium Ametystu) na kopcu na Dziwnych Nizinach pod Essen – dolmen, który wstaje, gdy ktoś kopie głębiej niż 30 cm, i zabija tylko upartych; odwołać go może Stross lub kapłan Morra.\n- **Robotnicy** – tragarze, samowiosłujące łodzie, dźwigi, młyny; drażnią cechy, więc lepiej je ukrywać.\n- **Żołnierze** – mało skuteczni: rozkojarzony mag gubi kontrolę, golemy zwracały się przeciw swoim; niektórzy prowadzą w bój jedną bestię bagienną.",
+    "refs": [
+      { "src": "wm", "page": 177 },
+      { "src": "wm", "page": 178 }
+    ],
+    "see": ["rytual-stworzenie-konstruktu", "cecha-stworzenia-konstrukt", "wm-bestia-bagienna"]
+  },
+  {
+    "id": "wm-bestia-bagienna",
+    "title": "Bestia bagienna",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["konstrukty", "magiczne", "potwory", "bagna"],
+    "places": ["altdorf", "rzeka-reik"],
+    "groups": ["magowie"],
+    "facts": { "Cechy": "Bagnołaz, Broń +8, Głupi, Konstrukt, Nie do Zdarcia, Niestabilny, Regeneracja, Rozmiar (Duży), Widzenie w Mroku, Zaraza", "Opcjonalne": "Szał Bojowy, Terytorialny, Zakażony, Żarłoczny" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 35 | – | 50 | 55 | 10 | 15 | 10 | – | – | – | 40 |\n\nOżywiona masa mułu z dna bagna – jeden z najstarszych konstruktów, sprzed Kolegiów. Żyje **kilka dni**, chyba że dostanie więcej magii; regeneruje się. Najczęściej na mokradłach Albionu (tam ponoć samodzielne), kilka służy w Kolegium Jadeitu jako strażnicy i tragarze (uczniowie zwożą muł z dopływów Reiku).\n\n**Składniki:** dużo mokrej, gnijącej materii roślinnej i **kamień serca** – skała z wyrytymi symbolami przyciągającymi Wiatry (w Albionie odłamki kamieni Ogham). Druidzi robili też leśne odmiany z igieł i mchu. Legenda o **Zgniłym Koniu z Alei Rakarzy** w Altdorfie – trójgłowym, z końskich zwłok, z kamieniem serca przyciągającym Dhar.",
+    "refs": [
+      { "src": "wm", "page": 179 }
+    ],
+    "see": ["rytual-materializacja-zyjacego-bagna", "wm-magiczne-konstrukty", "wm-kolegium-zycia"]
+  }
+]

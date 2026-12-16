@@ -1,0 +1,114 @@
+[
+  {
+    "id": "wm-nasycenie-terenu",
+    "title": "Nasycenie Terenu",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["wiatry magii", "czarowanie", "splatanie magii", "pogoda"],
+    "summary": "Gdzie magia jest wchłaniana szybciej, niż się rozprasza, teren nasyca się nią; powyżej pewnej granicy staje się częścią Domeny Chaosu. Dominuje Wiatr pokrewny terenowi (Ghyran – lasy, Chamon – góry, Azyr – morze…).\n\n**Poziomy:** Niskie (bez efektów), Normalne (bez efektów), Duże (1–2 Efekty Nasycenia), Ekstremalne (3–4), Spaczone. Zwykle rośnie o 1 poziom rocznie; Burze Magii podnoszą je gwałtownie, zaplanowane żyły do Wielkiego Wiru – obniżają. Można śledzić poziom osobno dla każdego Wiatru (ogólny = najwyższy).\n\n**Czarowanie:** Niskie – **−1 PS** do Splatania i Rzucania wszystkim Tradycjom. Duże – **+1 PS** do Splatania i Rzucania dla Tradycji dominującego Wiatru. Ekstremalne – **+2 PS** dla dominujących, **+1 PS** dla pozostałych. Korzysta każdy rodzaj zaklinacza.\n\n| Wiatr | Pokrewny teren | Efekty Nasycenia | Potocznie |\n|---|---|---|---|\n| Ghyran | lasy, rzeki, pola, jeziora, dżungle | rozrost roślin, zamglone powietrze, przyjazne zwierzęta, samoświadome drzewa | Matczyne łono, Morze zieleni |\n| Azyr | oceany, rzeki, góry, jeziora, wieże | rzęsisty deszcz, dzikie hiacynty, stada ptaków, gwałtowne burze | Orla burza, Wyjąca bijatyka |\n| Shyish | pola bitew, pustynie, cmentarze, bagna, jaskinie | nienaturalny spokój, usychanie, stada kruków, widziadła | Krucze resztki, Śmiertelny całun |\n| Chamon | góry, kopalnie, doliny, osady, wulkany | wysokie ciśnienie, górskie orchidee, niespokojne zwierzęta, metaliczna okolica | Koc górnika, Ciężka bójka |\n| Hysh | łąki, pustynie, tundra, osady, wybrzeża | bezchmurne niebo, ptasie trele, dziki czosnek, oślepiające słońce | Spojrzenie panny, Błyszczące promienie |\n| Ulgu | doliny, mokradła, osady, lasy, jaskinie | gęsta mgła, narkotyczne grzyby, ciche zwierzęta, iluzje we mgle | Mgła oszusta, Odurzający gulasz, Mętny mrok |\n| Ghur | tundra, lasy, wzgórza, pola, łąki, dżungle | zdziczałe zwierzęta, jeżyny, wyjące wiatry, ogromne zwierzęta | Szaleńcze wycie, Poroże jelenia |\n| Aqshy | pustynie, dżungle, osady, wulkany | upały, palące pokrzywy, nerwowe zwierzęta, nagłe pożary | Furia Komety, Płomienista susza, Stos czarownicy |\n\n(W książce efekty kursywą pojawiają się pierwsze, pogrubione – tylko przy Ekstremalnym.)",
+    "refs": [
+      { "src": "wm", "page": 189 },
+      { "src": "wm", "page": 190 }
+    ],
+    "see": ["wm-spaczenie-terenu", "wm-burze-magii", "wm-zyly-geomancyjne", "wm-fenomeny-magiczne-tabela"]
+  },
+  {
+    "id": "wm-spaczenie-terenu",
+    "title": "Spaczenie Terenu",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["wiatry magii", "zepsucie", "chaos", "nekromancja"],
+    "groups": ["lowcy-czarownic", "nieumarli", "chaos"],
+    "summary": "Teren o **Ekstremalnym Nasyceniu** ma **10%** szans na spaczenie w każdą **Geheimnisnacht i Hexensnacht** (perygeum Morrslieba). MG wybiera naturę spaczenia; łowcy czarownic palą zmutowane zwierzęta.\n\n**Chaotyczne:** rzuć 2× k100; Magia Chaosu **+1 PS** do Splatania i Rzucania.\n\n| k100 | Efekt | k100 | Efekt |\n|---|---|---|---|\n| 1–5 | kolumny czaszek | 51–55 | kryształowe drzewa |\n| 6–10 | niebo koloru mosiądzu | 56–60 | wielokolorowa gleba |\n| 11–15 | deszcz krwi | 61–65 | fosforyzująca woda |\n| 16–20 | rozwścieczone zwierzęta | 66–70 | zielone błyskawice |\n| 21–25 | ostra trawa | 71–75 | losowa pogoda |\n| 26–30 | szepczące drzewa | 76–80 | gnijące rośliny |\n| 31–35 | odurzające kwiaty | 81–85 | chore drzewa |\n| 36–40 | kuszące głosy | 86–90 | brudna woda |\n| 41–45 | bezwłose zwierzęta | 91–95 | chmary nabrzmiałych much |\n| 46–50 | mięsiste macki | 96–100 | rozkwitające krosty |\n\n**Nekromantyczne:** rzuć 2× k100; Magia Czarnoksięska **+1 PS**; niepobłogosławieni zmarli wstają jako zombi i szkielety.\n\n| k100 | Efekt | k100 | Efekt |\n|---|---|---|---|\n| 1–5 | skamieniały las | 51–55 | stosy kości |\n| 6–10 | jałowe plony | 56–60 | bezsłoneczne niebo |\n| 11–15 | upiorne wilki | 61–65 | deszcz popiołu |\n| 16–20 | wampirze nietoperze | 66–70 | tłumy duchów |\n| 21–25 | zatruta woda | 71–75 | bandy ghuli |\n| 26–30 | chodzący zmarli | 76–80 | śmierdzące bagna |\n| 31–35 | poczerniała ziemia | 81–85 | przenikliwy chłód |\n| 36–40 | usychające rośliny | 86–90 | szkieletowe zwierzęta |\n| 41–45 | roje insektów | 91–95 | roje nietoperzy |\n| 46–50 | padlinożerne ptaki | 96–100 | straszna mgła |",
+    "refs": [
+      { "src": "wm", "page": 191, "to": "OKRĘGOWA DYSPUTA" }
+    ],
+    "see": ["wm-nasycenie-terenu", "wm-zaczepki-zyly"]
+  },
+  {
+    "id": "wm-burze-magii",
+    "title": "Burze Magii",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["wiatry magii", "czarowanie", "nadczarowanie"],
+    "places": ["bretonnia"],
+    "summary": "Koniunkcje ciał niebieskich wywołują lokalne Burze Magii; co kilka wieków – ogólnoświatową. Astromanci przewidują je Wielkim Astrolabium; następna większa – w Bretonii w **2518 KI**. Toczą się wtedy walki o Magiczne Punkty Zawieszenia.\n\n**Czarowanie:** Rzucanie Zaklęć **+2 PS** (sumuje się). Co Rundę rzut k10 w tabeli Magicznego Przepływu: 1 Zwierząt, 2 Śmierci, 3 Ognia, 4 Niebios, 5 Metalu, 6 Życia, 7 Światła, 8 Cieni, 9 Magia Tajemna Czarownic, 10 Magia Czarnoksięska i Chaosu. Udane zaklęcie wylosowanej Tradycji – automatycznie **Krytyczne rzucenie**. Kontrolujący Magiczny Punkt Zawieszenia: Trudny (−20) Test Splatania Magii, by wybrać Przepływ dla okolicy.\n\n**Nasycenie:** od razu +1 poziom. Przy każdym rzuconym zaklęciu MG rzuca **2k10** – tyle PS dodatkowego **Nadczarowania** wg własnego uznania (nie musi być korzystne), po efektach wybranych przez czarodzieja.",
+    "refs": [
+      { "src": "wm", "page": 192 }
+    ],
+    "see": ["wm-nasycenie-terenu", "wm-nadczarowanie", "wm-punkty-zawieszenia"]
+  },
+  {
+    "id": "wm-zyly-geomancyjne",
+    "title": "Żyły geomancyjne, magiczne obeliski i Wielki Wir",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["wiatry magii", "czarowanie", "obeliski"],
+    "places": ["athel-loren"],
+    "groups": ["wysokie-elfy", "lesne-elfy", "krasnoludy", "zwierzoludzie"],
+    "summary": "Drogi magii. Pierwsze – szczeliny Pradawnych; elfy (Wielki Wir), krasnoludy i slannowie rozbudowali sieć obelisków z kwarcowych skał magmowych. Ludzie przerabiali obeliski na granice, mury i fundamenty świątyń.\n\n- **Naturalne żyły** (rzeki, góry; przez Korzenie Świata / Sieć Geomantyczną): **+1 PS** do Rzucania w pobliżu; Nasycenie **+1 poziom/rok**.\n- **Zaplanowane żyły** (obeliski ku Wirowi): **+1 PS** do Rzucania; obniżają Nasycenie jak Wir i neutralizują naturalne żyły.\n- **Wielki Wir:** wysysa Nasycenie wzdłuż zaplanowanych żył – **−1 poziom/rok**. Prawdziwy cel znają tylko elfy (ukrywany nawet w Kolegiach).\n\n**Właściwości obelisków** (cały kamień lub jedna ściana):\n- **Przyciąganie** – przekazuje magię dalej (kamień gromadzący); każda ściana przyciąga jedną żyłę; kilka żył = Skrzyżowanie; zablokowany przepływ = Nasycone Skrzyżowanie.\n- **Rozszczepienie** – dzieli magię na kolory: Splatanie **+1 PS** dla 8 Tradycji Kolegiów, **−1 PS** dla innych (przy wydzielonych Wiatrach – tylko ich Tradycje).\n- **Wygłuszanie** – pochłania nadmiar: Rzucanie **−2 PS**, Rozpraszanie **+2 PS**; zapobiega Nasyceniu skrzyżowań; nasycony kamień przestaje działać i oddaje magię.\n- **Zamknięcie** – odbija magię; Nasycenie i Spaczenie nie przekraczają linii takich kamieni.\n- **Wzmocnienie** – Rzucanie **+2** (w tabeli: +2 PS); poza działającą żyłą Nasycenie +1 poziom/rok.\n\n**Kręgi Ogham** (Belthani, Ishernos): Życie i Guślarstwo **+1 PS** do Splatania i Rzucania w kręgu – albo jedna właściwość obelisku (Zamknięcie wokół źródeł zepsucia).\n\n**Spaczone żyły (Dhar)** – gdy obeliski uszkodzono: niosą 8 kolorów w niestabilnym strumieniu, tworzą sadzawki Dhar. Czarownictwo, Magia Czarnoksięska i Chaosu **+1 PS** do Rzucania; **Złowrogi Wpływ**. Zwierzoludzie robią z obelisków **głazy zborne** (często strzeżone przez minotaura). Spaczony obelisk: Przyciąganie – sadzawka Dhar w tydzień; Rozszczepienie – żyła Dhar w dzień; Wygłuszanie – naczynie Dhar (Złowrogi Wpływ); Zamknięcie – wycieki spaczenia; Wzmocnienie – sadzawka w 4 dni. Naprawa: oczyszczenie, odnowienie run, wymiana kamienia.\n\n**Korzenie Świata i Sploty:** sieć naturalnych żył z węzłem w Dębie Wieków (Athel Loren); duchy natury i elficcy magowie podróżują nią błyskawicznie. Sploty – krainy snu podtrzymywane przez duchy; zwierzoludzie bezczeszczą magiczne lasy, a martwe gałęzie Korzeni stają się ścieżkami dla zwierzoludzi i demonów.",
+    "refs": [
+      { "src": "wm", "page": 193 },
+      { "src": "wm", "page": 194 },
+      { "src": "wm", "page": 195, "from": "Kręgi Ogham" },
+      { "src": "wm", "page": 196, "to": "Rzucania Zaklęcia. Te żyły" },
+      { "src": "wm", "page": 197, "from": "Każda właściwość magicznego", "to": "WĘZŁY MOCY" }
+    ],
+    "see": ["wm-przyklad-zyl", "wm-punkty-zawieszenia", "rytual-nadanie-wlasciwosci-magicznemu-obeliskowi", "rytual-spaczenie-magicznego-obelisku", "rytual-wyrycie-kamienia-ogham"]
+  },
+  {
+    "id": "wm-przyklad-zyl",
+    "title": "Przykładowe żyły geomancyjne (schemat)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["wiatry magii", "obeliski"],
+    "summary": "Opis schematu z książki (nie w skali):\n1. **Naturalna żyła** – emanuje magię; bez zaplanowanych żył wywołałaby Nasycenie.\n2. **Zaplanowana żyła** – obeliski z Przyciąganiem ku Wirowi, z dwoma skrzyżowaniami (premie przy skrzyżowaniach; mogą tworzyć Węzły Mocy, chyba że stoją tam kamienie Wygłuszające).\n3. **Zaplanowana przecina naturalną** – na przecięciu Wygłuszanie: trudniejsze czarowanie, ochrona przed Nasyceniem.\n4. **Rozszczepiająca żyła ze Wzmocnieniem** – astromanta odprowadza Azyr do obserwatorium; mocniejsze zaklęcia Niebios, ale okolica powoli nasyca się Azyrem.\n5. **Spaczona żyła** – szaman zwierzoludzi zrobił z obelisku głaz zborny; magia w stagnacji tworzy sadzawkę Dhar.\n6. **Krąg Ogham** z Zamknięciem wokół spaczeniowego meteorytu – Spaczone Nasycenie tylko wewnątrz.\n\nSkutek: okolica w większości chroniona – zaplanowane żyły odprowadzają Nasycenie na bieżąco.",
+    "refs": [
+      { "src": "wm", "page": 195, "to": "Kręgi Ogham" },
+      { "src": "wm", "page": 196, "from": "Rzucania Zaklęcia. Te żyły" }
+    ],
+    "see": ["wm-zyly-geomancyjne"]
+  },
+  {
+    "id": "wm-punkty-zawieszenia",
+    "title": "Węzły Mocy i Magiczne Punkty Zawieszenia",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["wiatry magii", "czarowanie", "zepsucie", "demony"],
+    "places": ["altdorf", "las-laurelorn"],
+    "summary": "**Węzły Mocy** – przecięcia żył (kamienne kręgi, obeliski, punkty Sieci Geomantycznej); duże w Altdorfie, Laurelornie i na Albionie, setki małych w Imperium; zwykle stabilne.\n- **Skrzyżowanie Żył Geomancyjnych** (2–4 dopływy, 1 odpływ): Rzucanie **+1 do +3 PS** (zależnie od liczby żył, mniej przy Wygłuszaniu); tu tworzy się Kamienie Mocy. Zablokowany odpływ = Nasycenie – trzeba działać natychmiast.\n- **Sieć Geomantyczna** (slannowie; w Imperium niewidoczna nawet dla Percepcji Magicznej, węzły oznaczają samotne monolity Pradawnych): Splatanie **+2 PS**.\n\n**Magiczne Punkty Zawieszenia** – niestabilne ośrodki mocy (krąg, szczelina, gejzer), o które toczy się wojny:\n- **Nasycone skrzyżowanie:** Rzucanie **+2 do +8 PS** (w tabeli zbiorczej: +1 do +8); Krytyczne rzucenie dwa razy częściej – przy Fuksie i przy 0 na kości jedności w udanym Teście; Nasycenie +1 poziom/miesiąc; bez oczyszczenia w rok – sadzawka Dhar.\n- **Szczelina Eteru:** Rzucanie +1k10/2 PS (w górę), losowane co Rundę; **Złowrogi Wpływ**; przyzywane demony – dwa razy więcej; bez kontroli Nasycenie +1 poziom/miesiąc.\n- **Magiczny Portal:** jak Szczelina, ale jednego koloru i bez Złowrogiego Wpływu; spaczony, gdy zniszczy się podtrzymujące go artefakty.\n\n**Spaczenie:** w Hexensnacht i Geheimnisnacht demony wchodzą przez spaczone Punkty Zawieszenia i żywią się Dhar z sadzawek; wg Teclisa wpływ Morrslieba można oczyścić dopiero po zmianie fazy księżyca.",
+    "refs": [
+      { "src": "wm", "page": 197, "from": "WĘZŁY MOCY" },
+      { "src": "wm", "page": 197, "to": "Każda właściwość magicznego" },
+      { "src": "wm", "page": 198 }
+    ],
+    "see": ["wm-zyly-geomancyjne", "wm-burze-magii", "wm-kamienie-mocy", "wm-fenomeny-magiczne-tabela"]
+  },
+  {
+    "id": "wm-fenomeny-magiczne-tabela",
+    "title": "Fenomeny magiczne – tabela zbiorcza",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["wiatry magii", "czarowanie"],
+    "summary": "| Fenomen | Rzucanie | Splatanie | Nasycenie | Uwagi |\n|---|---|---|---|---|\n| Żyła naturalna | +1 PS | – | +1/rok | – |\n| Żyła zaplanowana | +1 PS | – | jak Wir | łączy się z Wirem |\n| Obelisk: Przyciąganie | – | – | – | tworzy skrzyżowanie |\n| Obelisk: Rozszczepienie | – | +1 PS Kolegia / −1 PS inne | – | – |\n| Obelisk: Wygłuszanie | −2 PS | – | – | +2 PS do Rozpraszania |\n| Obelisk: Zamknięcie | – | – | blokuje | zatrzymuje spaczenie |\n| Obelisk: Wzmocnienie | +2 PS | – | +1/rok | żyła zapobiega Nasyceniu |\n| Krąg Ogham | +1 PS Życie, Guślarstwo | +1 PS Życie, Guślarstwo | – | może mieć właściwość obelisku |\n| Wielki Wir | – | – | −1/rok | – |\n| Skrzyżowanie żył | +1 do +3 PS | – | – | – |\n| Sieć Geomantyczna | – | +2 PS | – | – |\n| Nasycone skrzyżowanie | +1 do +8 PS, Krytyk na 0 i dubletach | – | +1/miesiąc | może zmienić się w sadzawkę Dhar |\n| Szczelina Eteru | +1k10/2 PS co Rundę | – | +1/miesiąc | Złowrogi Wpływ |\n| Magiczny Portal | +1k10/2 PS co Rundę | – | +1/miesiąc | jeden kolor |\n| Burza Magii | +2 PS, Przepływ = Krytyk | Punkt Zawieszenia kontroluje Przepływ | +1 poziom | co Rundę losuj Przepływ |\n| Nasycenie Niskie | −1 PS | −1 PS | – | – |\n| Nasycenie Duże | +1 PS dominująca | +1 PS dominująca | – | – |\n| Nasycenie Ekstremalne | +2 PS dominująca, +1 PS inne | jw. | – | 10% spaczenia w noce Morrslieba |",
+    "refs": [
+      { "src": "wm", "page": 199 }
+    ],
+    "see": ["wm-nasycenie-terenu", "wm-zyly-geomancyjne", "wm-punkty-zawieszenia"]
+  },
+  {
+    "id": "wm-zaczepki-zyly",
+    "title": "Zaczepki: Okręgowa dysputa, Topografia terenu",
+    "category": "magia",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["obeliski", "śledztwo", "podróż"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara"],
+    "summary": "- **Okręgowa dysputa:** wokół kamiennego kręgu choroby i mgła. Kapłan Sigmara wini guślarzy; ci chcą odbudować piąty obelisk – stoi jako imperialny drogowskaz na placu wioski. Zaraza szerzy się, rośnie napięcie.\n- **Topografia terenu:** profesor Wackens z Gildii Imperialnych Kartografów (w istocie poszukiwacz żył) wynajmuje ochronę wyprawy; wierzy, że historyczne miejsca łączą proste żyły; prowadzą go różdżki przez dzicz.",
+    "refs": [
+      { "src": "wm", "page": 191, "from": "OKRĘGOWA DYSPUTA" }
+    ],
+    "see": ["wm-zyly-geomancyjne", "wm-spaczenie-terenu"]
+  }
+]

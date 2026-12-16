@@ -33,4 +33,6 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 |---|---|---|---|
 | 73 | Balthasar Gelt | W wyposażeniu „Lśniąca Szata”, a opis przedmiotu ma tytuł „Lśniący Płaszcz”. | Opisano pod nazwą z opisu. |
 | 96–97 | Patron Kolegium Niebios | Imię zapisane jako „Rafael” w tekście i „Raphael” w profilu. | Przyjęto „Rafael”. |
+| 194 / 199 | Obelisk z właściwością Wzmocnienie | Tekst daje „premię +2 do Testów Rzucania Zaklęcia” (bez PS), tabela zbiorcza na s. 199 – „+2 PS”. | Podano obie wersje; przyjęto +2 PS. |
+| 198 / 199 | Nasycone skrzyżowanie (Magiczny Punkt Zawieszenia) | Tekst: premia od +2 PS do +8 PS, tabela zbiorcza: od +1 do +8 PS. | Podano obie wersje. |
 | różne | Skład kolumnowy | Kolumny tekstu są w PDF przeplecione, więc część automatycznie wyciągniętych opisów zaklęć bywa pomieszana. | Wpisy sprawdzane na renderach stron; streszczenia zaklęć WM są generowane i wymagają przeglądu. |

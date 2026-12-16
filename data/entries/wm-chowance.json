@@ -1,0 +1,113 @@
+[
+  {
+    "id": "wm-chowance",
+    "title": "Chowańce",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["chowańce", "magiczne", "czarowanie"],
+    "groups": ["magowie", "lowcy-czarownic"],
+    "summary": "Inteligentne magiczne istoty stworzone rytuałem **Stworzenie chowańca** (s. 31), by służyć czarodziejowi. Trzy rodzaje: **Bojowy** (ochroniarz), **Mocy** (naczynie energii – pomaga czarować i rozumieć magię), **Zaklęć** (sam czaruje).\n\n| Tradycja | Typowa forma | Dostępne rodzaje |\n|---|---|---|\n| Kolegium Magii | różne (zob. formy) | Bojowy, Mocy, Zaklęć |\n| Czarownictwa | zwierzęcy towarzysz | Mocy |\n| Guślarstwa | zwierzęcy towarzysz | Mocy |\n| Nekromancji | mały nieumarły konstrukt | Bojowy lub Mocy |\n| Demonologii, Magia Chaosu | niewielki demon | Bojowy, Mocy, Zaklęć |\n\nMagistrowie zaklinają „eterycznego ducha” w przedmiot (np. mechaniczny ptak u alchemików) albo materializują istotę z wyobraźni; wiedźmy i guślarze (i część druidów, szamanów) zaklinają zwierzęta. Łowcy czarownic uważają wszystkie za demony.\n\n**Rozmiar:** zwykle nie większe od dużego kota; Bojowe – do rozmiarów niziołka.\n\n**Inne niż konstrukty:** inteligentne, samoświadome, czują emocje. Mówią głównym językiem twórcy (nawet bez ust), rozumieją Język Magiczny. Osobowość odbija Wiatr (tabela k10 osobowości dla każdego Wiatru, np. Aqshy: Dynamiczny, Sarkastyczny, Mściwy…; Shyish: Chorobliwy, Posępny, Sardoniczny…). Więź z twórcą zwykle silna, choć ukryta pod kłótniami; ostry konflikt oznacza brak wewnętrznej równowagi maga.\n\n**Ulepszanie chowańca-BN:** twórca może wydawać na niego swoje PD (zamiast na siebie). Bojowe wg schematu Chowańca Bojowego, Zaklęć i Mocy – Chowańca Zaklęć (Mocy bez zaklęć).",
+    "refs": [
+      { "src": "wm", "page": 180 },
+      { "src": "wm", "page": 181 },
+      { "src": "wm", "page": 182, "to": "Formy chowańców" }
+    ],
+    "see": ["rytual-stworzenie-chowanca", "wm-formy-chowancow", "wm-chowance-profile", "wm-chowance-bg", "zajecie-wm-ulepszenie-chowanca"]
+  },
+  {
+    "id": "wm-formy-chowancow",
+    "title": "Formy chowańców wg Wiatru",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["chowańce", "wiatry magii", "kolegia magii"],
+    "summary": "| Wiatr | Bojowy | Mocy | Zaklęć |\n|---|---|---|---|\n| Hysh | kolczasta sfera blasku (do 30 cm), strzela promieniami | samozapalająca się świeca lub lampka, lewituje | biała ćma jak księżyc |\n| Chamon | homunkulus 60–90 cm w płytówce z wielkim mieczem | kula lub cylinder ze srebrzystego metalu; płacze kwasem, gdy dotknie go obcy | włochaty homunkulus-kowal (30 cm) z kowadełkiem |\n| Ulgu | kot, nietoperz lub pająk z cienia, bezgłośny | wężowa mgła noszona jak szalik | humanoidalny cień widoczny tylko w świetle |\n| Shyish | wielki kruk o ametystowych oczach | świecący ametyst ze skrzydłami | szkielecik z ametystu |\n| Aqshy | jaszczurka-smok żarząca się jak drewno | kula ognia, ciepła, niczego nie podpala | szkarłatna salamandra, skrzeczy przy czarach |\n| Ghur | miniaturowy wilk, niedźwiedź, jeleń (uwaga: wilk drażni sigmarytów lub ulrykan) | ślimak w omszałej skorupie, szybki jak kot | hałaśliwa, uparta wrona |\n| Ghyran | dziki kot, wąż, jastrząb – bardzo opiekuńczy | chodzące drzewko z owocami (owoc spada przy użyciu mocy) | sowa z pędzelkami na uszach, czasem w okularach |\n| Azyr | ołowiana chmurka burzowa, atakuje jak tornado | niewidzialna obecność nadchodzącej burzy, błysk pioruna | płaski metalowy zwierz-wiatrowskaz o gwiaździstych oczach |",
+    "refs": [
+      { "src": "wm", "page": 182, "from": "Formy chowańców", "to": "Ulepszanie chowańców" },
+      { "src": "wm", "page": 183 }
+    ],
+    "see": ["wm-chowance"]
+  },
+  {
+    "id": "wm-chowance-profile",
+    "title": "Chowaniec Bojowy, Mocy i Zaklęć – profile BN",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["chowańce", "magiczne", "bn"],
+    "groups": ["magowie"],
+    "summary": "| Rodzaj | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Bojowy | 4 | 40 | 20 | 35 | 30 | 30 | 35 | 30 | 20 | 20 | 20 | 8 |\n| Mocy | 4 | 20 | 20 | 20 | 20 | 30 | 30 | 30 | 40 | 35 | 20 | 7 |\n| Zaklęć | 4 | 20 | 20 | 20 | 20 | 30 | 30 | 30 | 35 | 35 | 20 | 7 |\n\n**Bojowy:** Atletyka 45, Broń Biała (Dwuręczna) 50, (Podstawowa) 50, Odporność 40, Opanowanie 30, Percepcja 40, Unik 45, Wspinaczka 40, Zastraszanie 40. Talenty: Bardzo Silny, Dostrojony do (Wiatr), Mały, Nieustraszony (Rozmiar Duży lub mniejszy), Szybki Refleks, Tragarz, Urodzony Wojownik. Cechy: Broń (Miecz dwuręczny) +8, Broń (Sztylet) +5, Magiczny, Pancerz (2).\n\n**Mocy:** Atletyka 40, Broń Biała (Podstawowa) 30, Intuicja 40, Język (Klasyczny) 50, Percepcja 40, Skradanie (Miasto, Wieś) 40, Unik 40, Wiedza (Magia) 50. Talenty: Błyskotliwość, Czytanie/Pisanie, Dostrojony do (Wiatr), **Magiczny Pomocnik**, Mały, Percepcja Magiczna, Rozpoznanie Artefaktu. Cechy: Broń (Sztylet) +4, Magiczny.\n\n**Zaklęć:** Atletyka 40, Badania Naukowe 50, Broń Biała (Podstawowa) 30, Język (Klasyczny) 50, Język (Magiczny) 50, Percepcja 40, Splatanie Magii (Wiatr) 45, Unik 40, Wiedza (Magia) 50. Talenty: Błyskotliwość, Czytanie/Pisanie, Dostrojony do (Wiatr), Magia Prosta, Mały, Percepcja Magiczna. Cechy: Broń (Sztylet) +4, Magiczny. Zna do 4 zaklęć (wg poziomu Profesji pana, który musi je znać); nowe zaklęcie przy każdym awansie pana.",
+    "refs": [
+      { "src": "wm", "page": 182, "from": "CHOWANIEC BOJOWY" }
+    ],
+    "see": ["wm-chowance", "talent-dostrojony-do", "talent-magiczny-pomocnik"]
+  },
+  {
+    "id": "wm-chowance-bg",
+    "title": "Chowańce jako Bohaterowie Graczy",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["chowańce", "tworzenie postaci", "magiczne"],
+    "summary": "Wymaga czarodzieja w drużynie gotowego stworzyć chowańca; gdy twórca zginie lub odejdzie, chowaniec odchodzi lub gaśnie. Dobre zastępstwo po śmierci postaci. Gracz-chowaniec musi akceptować rolę sługi; gracz-czarodziej odpowiada za jego zabawę.\n\n**Wiatr:** chowaniec jest Dostrojony do Wiatru twórcy i tylko w nim może czarować (np. chowaniec Gormanna: Splatanie Magii (Aqshy), Magia Tajemna (Ognia)).\n\n| Cecha | Bojowy | Zaklęć |\n|---|---|---|\n| WW | 1k10+30 | 2k10+10 |\n| US | 2k20+10 | 2k10+10 |\n| S | 1k10+30 | 2k10+10 |\n| Wt | 2k10+20 | 2k10+10 |\n| I, Zw, Zr | 2k10+20 | 2k10+20 |\n| Int, SW | 2k10+10 | 1k10+30 |\n| Ogd | 2k10+10 | 2k10+10 |\n| Żyw | 2×BWt+BSW | 2×BWt+BSW |\n| PP / PB | 1 / 2 | 2 / 1 |\n| Sz | 4 | 4 |\n\nCzarodziej może poświęcić dodatkowe Punkty Przeznaczenia lub Bohatera – każdy daje chowańcowi 1 punkt do rozdania między PP i PB. **Mocy** – jak Zaklęć + Talent Magiczny Pomocnik, ale nigdy Splatanie Magii, Język (Magiczny), Magia Prosta ani Tajemna. **Bojowe** też nigdy nie czarują.\n\n**Umiejętności:** 3 po 5 Rozwinięć i 3 po 3. Bojowy: Atletyka, Broń Biała (Dwuręczna, Korbacze, Parująca, Podstawowa, Szermiercza), Odporność, Opanowanie, Percepcja, Unik, Wspinaczka, Zastraszanie; Talenty: Dostrojony do (Wiatr), Mały, Nieustraszony (Rozmiar Duży lub mniejszy), Niezwykle Odporny albo Urodzony Wojownik, Szybki Refleks albo Bardzo Silny, Tragarz. Zaklęć: Atletyka, Badania Naukowe, Broń Biała (Podstawowa), Intuicja, Język (Klasyczny), Język (Magiczny), Percepcja, Skradanie (Miasto, Wieś), Splatanie Magii (Wiatr), Unik, Wiedza (Magia); Talenty: Błyskotliwość albo Zimna Krew, Czytanie/Pisanie, Dostrojony do (Wiatr), Magia Prosta, Mały, Percepcja Magiczna.\n\n**Wyposażenie:** Bojowy – pełna płytówka (nagolenniki, naramienniki, hełm, napierśnik) i 2 bronie (Podstawowa, Dwuręczna, Korbacze, Szermiercza, Parująca); Zaklęć – księga i sztylet; Mocy – sztylet. Poza startowym każdy niemagiczny przedmiot ma **podwójne Obciążenie**. Jeden przedmiot można zamienić na magiczny tego samego typu.\n\n**Języki i Status:** rozpoznaje słyszane zaklęcie Łatwym (+40) Testem Wiedzy (Magia). Brak Statusu i Klasy (w razie potrzeby Brąz 1; wobec znających Wiedzę (Magia) – Srebro 1; Klasa: Bojowe – Wojownicy, reszta – Uczeni). Testy Ogłady z obcymi zwykle Trudne (−20); trudno je przekupić.\n\n**Zepsucie i Mutacje** – normalnie. Cecha **Magiczny**. **Obrażenia:** normalnie (MG dopasowuje Miejsca Trafienia); leczą się w zwykłym tempie, ale tylko magią (nie Leczeniem, medykamentami ani Cudami) – zob. Wsparcie magicznego sługi. **Jedzenie:** stworzone/duchowe/demoniczne nie jedzą; zwierzęce tak.\n\n**Stany:** Podpalenie normalnie (Dostrojone do Aqshy – bez Obrażeń; trafione zaklęciem Tradycji Ognia nie cierpią od Podpalenia). Ogłuszenie, Oszołomienie, Oślepienie, Panika, Pochwycenie, Powalenie, Utrata Przytomności, Zaskoczenie – normalnie. Krwawienie, Zatrucie, Zmęczenie, choroby i Ropiejące Rany – tylko ze źródeł magicznych.\n\n**Rozwój:** tylko Profesja swojego rodzaju; awans bez wymogu wyposażenia. Wydarzenia pomiędzy przygodami – wspólne z twórcą. Nie podejmują Zajęć (mogą dawać +10 pomocy), chyba że twórca udanie podjął Ulepszenie chowańca.",
+    "refs": [
+      { "src": "wm", "page": 184 },
+      { "src": "wm", "page": 185 },
+      { "src": "wm", "page": 186, "from": "Wyposażenie", "to": "Nowy Talent: Dostrojony" },
+      { "src": "wm", "page": 187 }
+    ],
+    "see": ["wm-chowance", "profesja-chowaniec-bojowy", "profesja-chowaniec-zaklec", "zaklecie-wsparcie-magicznego-slugi"]
+  },
+  {
+    "id": "talent-dostrojony-do",
+    "title": "Dostrojony do (Wiatr)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "wiatry magii", "czarowanie", "chowańce"],
+    "facts": { "Maksimum": "1", "Testy": "patrz opis", "Źródło": "Wiatry Magii (nowy Talent)" },
+    "summary": "Wiatr widocznie oplata twoje ciało (dla Percepcji Magicznej). Każde udane rzucenie zaklęcia z jego Tradycji w promieniu **8 m od ciebie** zyskuje **+1 PS** (nie kumuluje się z innymi Dostrojonymi). Dodatkowo Splatanie Magii (Wiatr) zastępuje:\n- **Aqshy** – SW przy wpadaniu w Szał (masz też Talent Szał Bojowy);\n- **Azyr** – Percepcję;\n- **Chamon** – Wycenę;\n- **Ghur** – Oswajanie i Wiedzę (Zwierzęta);\n- **Ghyran** – Wiedzę (Rośliny, Zwierzęta, Zioła) i Opiekę nad Zwierzętami;\n- **Hysh** – Badania Naukowe;\n- **Shyish** – Zastraszanie;\n- **Ulgu** – Skradanie.\n\nDostają go chowańce, spętane żywiołaki (i ich Kamienie Mocy) oraz magowie z tajemnym piętnem „Piętno (Wiatru)” (10 w tabelach piętn).",
+    "refs": [
+      { "src": "wm", "page": 186, "from": "Nowy Talent: Dostrojony" }
+    ],
+    "see": ["wm-chowance", "wm-kamienie-mocy", "wm-pietna-hysh"]
+  },
+  {
+    "id": "talent-magiczny-pomocnik",
+    "title": "Magiczny Pomocnik",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "chowańce", "czarowanie"],
+    "facts": { "Maksimum": "1", "Kto": "tylko Chowańce Mocy", "Źródło": "Wiatry Magii (nowy Talent)" },
+    "summary": "Chowaniec pomaga twórcy w Testach Splatania Magii, Wiedzy (Magia), Języka (Magiczny) oraz Badań Naukowych dotyczących magicznych wynalazków i odkryć – daje **+20** zamiast zwykłych +10 za pomoc.",
+    "refs": [
+      { "src": "wm", "page": 186, "to": "Wyposażenie" }
+    ],
+    "see": ["wm-chowance-profile"]
+  },
+  {
+    "id": "profesja-chowaniec-bojowy",
+    "title": "Chowaniec Bojowy (Profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "chowańce"],
+    "groups": ["wojownicy", "magowie"],
+    "facts": { "Klasa": "brak (jak Wojownicy)", "Rasy": "chowaniec", "Ścieżka": "Niedawno Stworzony → Chowaniec Bojowy → Opancerzona Kruszynka → Pancerny Chochlik", "Status": "brak" },
+    "summary": "*Zazwyczaj mają postać małego, opancerzonego wojownika, który służy swojemu twórcy jako śmiertelnie skuteczny ochroniarz.*\n\n**1. Niedawno Stworzony**\n- **Cechy:** Walka Wręcz, Siła, Inicjatywa\n- **Umiejętności:** Atletyka, Broń Biała (Dowolne dwie), Intuicja, Język (Bitewny), Odporność, Opanowanie, Percepcja, Unik, Wspinaczka\n- **Talenty:** Atak Wyprzedzający, Oburęczność, Rozproszenie Uwagi, Urodzony Wojownik\n\n**2. Chowaniec Bojowy**\n- **Cechy:** Zwinność\n- **Umiejętności:** Broń Biała (Dowolne dwie), Jeździectwo (Konie), Skradanie (Miasto albo Wieś), Wiedza (Sztuka Wojenna), Zastraszanie\n- **Talenty:** Bardzo Silny, Bitewny Refleks, Nieubłagany, Riposta\n\n**3. Opancerzona Kruszynka**\n- **Cechy:** Zręczność\n- **Umiejętności:** Broń Biała (Dowolna), Hazard, Skradanie (Miasto albo Wieś), Wiedza (Heraldyka)\n- **Talenty:** Dwie Bronie, Nieustępliwy, Szał Bojowy, Wściekły Atak\n\n**4. Pancerny Chochlik**\n- **Cechy:** Siła Woli\n- **Umiejętności:** Broń Biała (Dowolna), Dowodzenie\n- **Talenty:** Mistrz Walki, Morderczy Atak, Ogłuszenie, Silny Cios\n\nTylko dla Chowańców Bojowych; bez Statusu i wyposażenia. Nigdy nie uczą się Splatania Magii, Języka (Magiczny), Magii Prostej ani Tajemnej.",
+    "refs": [
+      { "src": "wm", "page": 188, "from": "CHOWANIEC BOJOWY", "to": "Świeżo Przyzwany" }
+    ],
+    "see": ["wm-chowance-bg", "profesja-chowaniec-zaklec"]
+  },
+  {
+    "id": "profesja-chowaniec-zaklec",
+    "title": "Chowaniec Zaklęć (Profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "chowańce", "czarowanie"],
+    "groups": ["uczeni", "magowie"],
+    "facts": { "Klasa": "brak (jak Uczeni)", "Rasy": "chowaniec", "Ścieżka": "Świeżo Przyzwany → Chowaniec Zaklęć → Tajemniczy Chochlik → Czarodziejek", "Status": "brak" },
+    "summary": "*Chowańce Zaklęć to często malutkie chochliki, niewielkie golemy albo magicznie poruszane kukiełki, które mają magiczną wiedzę i dar rzucania czarów.*\n\n**1. Świeżo Przyzwany**\n- **Cechy:** Zręczność, Inteligencja, Siła Woli\n- **Umiejętności:** Broń Biała (Podstawowa), Intuicja, Język (Magiczny), Opanowanie, Plotkowanie, Percepcja, Skradanie (Miasto albo Wieś), Splatanie Magii (Wiatr), Unik, Wiedza (Magia)\n- **Talenty:** Błyskotliwość, Wykrywanie Magii, Zimna Krew, Zmysł Magii\n\n**2. Chowaniec Zaklęć**\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Badania Naukowe, Broń Biała (Drzewcowa), Charyzma, Jeździectwo (Konie), Język (Dowolny), Wiedza (Dowolna)\n- **Talenty:** Magia Tajemna (Tradycja), Precyzyjne Inkantowanie, Szczęście, Szósty Zmysł\n\n**3. Tajemniczy Chochlik**\n- **Cechy:** Zwinność\n- **Umiejętności:** Język (Dowolny), Wiedza (Dowolna), Wycena, Zwinne Palce\n- **Talenty:** Mól Książkowy, Nos do Kłopotów, Rozpoznanie Artefaktu, Słuch Absolutny\n\n**4. Czarodziejek**\n- **Cechy:** Ogłada\n- **Umiejętności:** Język (Dowolny), Wiedza (Dowolna)\n- **Talenty:** Czarownica!, Mag Bitewny, Ruchliwe Dłonie, Straszny\n\nTylko dla Chowańców Zaklęć (Chowańce Mocy używają tego schematu bez czarów); bez Statusu i wyposażenia.",
+    "refs": [
+      { "src": "wm", "page": 188, "from": "CHOWANIEC ZAKLĘĆ", "to": "CHOWANIEC BOJOWY" },
+      { "src": "wm", "page": 188, "from": "Świeżo Przyzwany" }
+    ],
+    "see": ["wm-chowance-bg", "profesja-chowaniec-bojowy"]
+  }
+]
