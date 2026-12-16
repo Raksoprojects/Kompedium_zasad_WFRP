@@ -1,0 +1,278 @@
+[
+  {
+    "id": "zslp-podroze-przez-dzicz",
+    "title": "Podróże przez dzicz – Etapy, zapasy, planowanie i teren",
+    "category": "podroze",
+    "kind": "zasada",
+    "tags": ["podróż", "dzicz", "zajęcia w podróży", "zapasy"],
+    "places": ["reikland"],
+    "groups": [],
+    "summary": "Zasady dla wypraw poza drogami i rzekami (uzupełniają podróże z podstawki, s. 261). Kolejność: drużyna może podjąć **Zajęcie Planowanie** → MG ustala **liczbę Etapów**, **pogodę** i **rodzaj terenu** → na każdym Etapie Gracze rozstrzygają **Zajęcia Podróż**, MG testuje **Wydarzenie w Dziczy**, Gracze rozstrzygają **Zajęcia Obozowisko**. Całość można też odegrać albo rozstrzygnąć skrótowo.\n\n**Etap** ≈ dzień: 8 godzin marszu, reszta na posiłki, obóz i odpoczynek. Aby ukończyć Etap, ktoś musi podjąć **Zajęcie Nawigacja**. Odległości są mniejsze niż w podstawce, bo obejmują postoje, objazdy, zawracanie, polowanie itd.; szybciej – Zajęcie Pośpiech.\n\n| Szybkość | Metry na Rundę | Mile na godzinę | Mile na Etap (wzgórza, równiny) | Mile na Etap (las, puszcza) | Mile na Etap (mokradła, góry) |\n|---|---|---|---|---|---|\n| 1 | 2 | 1 | 6,5 | 4,5 | 3 |\n| 2 | 4 | 1,5 | 12 | 9 | 6 |\n| 3 | 6 | 2,5 | 18,5 | 13,5 | 9 |\n| 4 | 8 | 3 | 24 | 18 | 12 |\n| 5 | 10 | 4 | 30,5 | 22,5 | 15 |\n| 6 | 12 | 4,5 | 36 | 27 | 18 |\n| 7 | 14 | 5,5 | 42,5 | 31,5 | 21 |\n| 8 | 16 | 6 | 48 | 36 | 24 |\n| 9 | 18 | 7 | 54,5 | 40,5 | 27 |\n| 10 | 20 | 7,5 | 60 | 45 | 30 |\n\n(Kolejność kolumn odtworzona z wartości – w składzie nagłówki są pomieszane.)\n\n**Zapasy i planowanie:** jedna racja dziennie na osobę (suszona fasola, ziarno, orzechy, solone mięso); woda – jeden bukłak tam, gdzie jej dużo (woda z bagien Oberschlecht czy Furdienst jest torfiasta i niezdatna do picia); zwierzęta potrzebują paszy i **co najmniej 4× więcej wody** niż człowiek; buty, płaszcz, ciepłe ubrania, rękawice; **namioty: Zajęcia Obozowisko Przeciętne (+20) zamiast Wymagających (+0)**; krzesiwo; nieprzemakalne pojemniki (proch cierpi od gorąca i wilgoci).\n\n**Niedostatki:** brak *jedzenia* – Polowanie, Łowienie Ryb, Zbieractwo albo Pułapki, inaczej Głód; brak *gotowanego jedzenia* – Gotowanie albo Test na chorobę z surowego jedzenia; brak *schronienia* – Rozbicie Obozu, inaczej wystawienie na gorąco/zimno lub kara do nocnego leczenia; brak *wody* – Woda, inaczej Pragnienie; brak *odpoczynku* – Rekonwalescencja dla zmęczonych i rannych.\n\n**Tabela terenu** (modyfikatory Zajęć; mogą je znieść sprzęt lub magia, np. jaskinia w górach):\n\n| Teren | Nawigacja | Woda | Zbieractwo | Polowanie / Ryby | Rozbicie Obozu | Warta |\n|---|---|---|---|---|---|---|\n| Rzadki las | – | – | +1 PS | +1 PS / – | +2 PS | – |\n| Wzgórza | – | −1 PS | −1 PS | – / – | – | +1 PS |\n| Głęboki las | −2 PS | −1 PS | +1 PS | −1 PS / – | +1 PS | −1 PS |\n| Umiarkowane równiny | +1 PS | – | – | +1 PS / – | −1 PS | +1 PS |\n| Mokradła | – | +2 PS | −1 PS | – / +1 PS | −1 PS | +1 PS |\n| Góry | – | – | −2 PS | −1 PS / −2 PS | −1 PS | – |",
+    "refs": [
+      { "src": "zslp", "page": 112 },
+      { "src": "zslp", "page": 113 },
+      { "src": "zslp", "page": 115, "from": "PLANOWANIE" },
+      { "src": "zslp", "page": 124 }
+    ],
+    "see": ["podroze-drogi-rzeki", "zslp-pogoda", "zslp-wydarzenia-w-dziczy", "zslp-zajecia-w-podrozy", "urazy-glod", "urazy-pogoda"]
+  },
+  {
+    "id": "zslp-pogoda",
+    "title": "Pogoda w podróży – Tabela Pogody i modyfikatory",
+    "category": "podroze",
+    "kind": "tabela",
+    "tags": ["podróż", "pogoda", "tabele losowe", "dzicz"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Na każdą kolumnę rzuca się osobno, domyślnie raz dziennie. Wyniki dla lata; **wiosną i jesienią +2, zimą +4**; chłodny klimat lub duża wysokość – kolejne +2.\n\n| k10 | Temperatura | Opady | Widoczność | Wiatr |\n|---|---|---|---|---|\n| 1 | Skwar | Brak | Dobra | Cisza |\n| 2 | Upał | Brak | Dobra | Słaby |\n| 3–5 | Umiarkowana | Brak | Dobra | Umiarkowany |\n| 6–8 | Umiarkowana | Słabe | Mgiełka | Silny |\n| 9–10 | Chłód | Intensywne | Gęsta mgła | Bardzo silny |\n| 11 | Chłód | Bardzo intensywne | Mgiełka | Umiarkowany |\n| 13 | Mróz | Intensywne | Mgiełka | Słaby |\n| 14+ | Mróz | Brak | Dobra | Cisza |\n\n(W tabeli brakuje wiersza 12.)\n\n**Temperatura:** *Upał* – galon wody dziennie; Test na wystawienie na gorąco raz na Etap. *Skwar* – dwa galony; **Wymagający (+0) Test Odporności** raz na Etap (dwa razy, jeśli drużyna nieprzygotowana). *Chłód* – bez ciepłego ubrania Wymagający (+0) Test Odporności, bez porządnego obozu z ogniskiem także na noc. *Mróz* – co najmniej jeden Test (dwa przy złym ubraniu), na noc bez bardzo dobrego schronienia; rękawice konieczne, ale **−2 PS** do czynności wymagających Zręczności. Nieumarli i Konstrukty nie mają kar za temperaturę.\n\n**Opady** (mogą też dawać −10 do Testów na zimno): *Słabe* – −1 PS do Atletyki, Wspinaczki i Broni Zasięgowej (Prochowej); *Intensywne* – −2 PS; *Bardzo intensywne* – −3 PS i −1 PS do innych Testów. Stworzenia Ziemnowodne nie mają kar za deszcz.\n\n**Widoczność** (Nawigacja, Broń Zasięgowa, Percepcja wzrokowa): *Mgiełka* – −1 PS powyżej 20 m; *Mgła* – −2 PS powyżej 10 m (Fimirowie +1 PS do Opanowania); *Gęsta mgła* – −3 PS powyżej 5 m (Fimirowie +2 PS). **Wiatr** liczy się głównie przy podróży wodnej.",
+    "refs": [
+      { "src": "zslp", "page": 114 },
+      { "src": "zslp", "page": 115, "to": "Wiatr nie ma większego wpływu" }
+    ],
+    "see": ["urazy-pogoda", "zslp-podroze-przez-dzicz"]
+  },
+  {
+    "id": "zslp-wydarzenia-w-dziczy",
+    "title": "Tabele Wydarzeń w Dziczy (las, góry, puszcza, mokradła)",
+    "category": "podroze",
+    "kind": "tabela",
+    "tags": ["podróż", "dzicz", "tabele losowe", "wydarzenia"],
+    "places": ["reikland", "reikwald"],
+    "groups": ["zielonoskorzy", "zwierzoludzie"],
+    "summary": "Na każdym Etapie MG rzuca k10 w tabeli dla terenu i ocenia wagę wyniku (obóz bandytów może skończyć się walką, impasem albo sojuszem); wyniki psujące zabawę można pominąć. W Reikwaldzie stałym zagrożeniem są leśne gobliny Pajęczego Szponu i Cienistej Sieci.\n\n**1 – Rzadkie lasy, wzgórza i równiny:** 1 **Zablokowana droga** (jezioro, rzeka, wąwóz – bez przelotu lub przeprawy +2 Etapy); 2 **Kurhan** (Łatwy (+40) Test Wiedzy (Historia) lub (Okolica) – Tabela Starożytnych Grobowców); 3 **Monolit**; 4 **Ruiny**; 5 **Chore zwierzę** (Trudny (−20) Test Opieki nad Zwierzętami albo kary jak za Ropiejącą Ranę; drugi raz – zwierzę pada); 6 **Zużyty przedmiot** (Trudny (−20) Test Rzemiosła – inaczej metal zyskuje Wadę *Tandetny*, a skóra, płótno lub drewno się rozpada); 7 **Współpodróżni** (4–6 Domokrążców lub Wieśniaków; zachowanie z Tabeli Dziwactw Ofiary, profil Banity); 8 **Źródło** (woda jak udane Zajęcie Woda); 9 **Spotkanie ze zwierzętami** (6 wilków lub para niedźwiedzi – atakują maruderów); 10 **Spotkanie z wrogami** (4–6: gobliny, ungory, Banici).\n\n**2 – Góry:** 1–5 rzuć w tabeli 1; 6 **Choroba wysokościowa** (Wymagający (+0) Test Odporności; wylęganie natychmiast; trwa do końca narażenia lub udanego Testu; Osłabienie, Nudności; Ogry, Krasnoludy i górskie zwierzęta odporne); 7 **Piarg** (+2 Etapy albo Wymagający (+0) Test Atletyki, porażka – upadek z k10 m; czworonogi +2 PS); 8 **Zamieć** (przenikliwy mróz, bardzo obfite opady, gęsta mgła, bardzo silny wiatr; po Etapie nowy rzut pogody); 9 **Leże bestii** (Gryf, Mantikora, Pegaz, Wywerna; k10: 1–3 w leżu, *Terytorialny* w promieniu 50 m; 4–5 wygłodzona: S i Wt −20, inne Cechy −10, Żyw −3k10; 6–7 walczy na śmierć; 8–9 nieobecna, 3% na Rundę, że wróci; 10 nieobecna; łup – 2 rzuty w kolumnie łupów grobowców); 10 **Napotkani wrogowie** (Orkowie i Gobliny, Banici, para Kamiennych Trolli).\n\n**3 – Głęboki las:** 1–5 tabela 1; 6 **Gąszcz krwawej turzycy** (rozpoznanie: Łatwy (+40) Wiedza (Zioła) lub Wymagający (+0) Sztuka Przetrwania; inaczej 3k10 m z Trudnym (−20) Testem Uniku co Rundę, porażka – Trafienie o Obrażeniach 5); 7 **Zioła** (Łatwy (+40) Test Wiedzy (Zioła) – np. dziwokorzeń, kwiat księżyca); 8 **Zmory** (nikt nie śpi spokojnie – Stan Zmęczenie do udanej Rekonwalescencji); 9 **Pająki** (4–6 Olbrzymich Pająków, jeden Duży, walczą na śmierć); 10 **Napotkani wrogowie** (Leśne Gobliny, ungory i gory, Banici).\n\n**4 – Mokradła:** 1–5 tabela 1; 6 **Gorączka bagienna** (Wymagający (+0) Test Odporności; wylęganie k5 dni; trwa k10 dni; Osłabienie, Gorączka, Biegunka umiarkowana); 7 **Grzęzawisko** (+2 Etapy albo Wydłużony Wymagający (+0) Test Siły do 15 PS dla każdego, przy Pechu – Uduszenie i od nowa; pomagać mogą tylko ci, którzy już wyszli); 8 **Trujące wyziewy** (2k10 m; co Rundę Przeciętny (+20) Test Odporności, skutki jak upojenie wg zasad Mocnej Głowy; nieprzytomny umiera po BWt Rundach, chyba że go uratują lub wyda Punkt Bohatera; po wyjściu Test co 5 minut, bez kaca); 9 **Leże bestii**; 10 **Napotkani wrogowie** (6 Goblinów, para Rzecznych Trolli, trzech Fimirów).",
+    "refs": [
+      { "src": "zslp", "page": 116 },
+      { "src": "zslp", "page": 117 },
+      { "src": "zslp", "page": 118, "to": "grupa trzech Fimirów" }
+    ],
+    "see": ["zslp-miejsca-w-dziczy", "zslp-pogoda", "podroze-wydarzenia", "zslp-dziwactwa-ofiary", "urazy-utoniecie"]
+  },
+  {
+    "id": "zslp-miejsca-w-dziczy",
+    "title": "Miejsca w dziczy – ruiny, monolity i starożytne grobowce",
+    "category": "podroze",
+    "kind": "tabela",
+    "tags": ["podróż", "dzicz", "tabele losowe", "ruiny", "magia"],
+    "places": ["reikland", "ulthuan"],
+    "groups": ["zwierzoludzie", "zielonoskorzy", "nieumarli", "magowie"],
+    "summary": "Ruiny, monolity i kurhany pochodzą od zapomnianych cywilizacji, Krasnoludów i Elfów – często starszych niż wiedza uczonych.\n\n**Tabela ruin (2k10):** 2 **Leże wiedźmy** (Splatanie Magii i Język (Magiczny) 35+4k10, 4 zaklęcia Magii Prostej i 4 Czarownictwa; ostrożna, broni się); 3 **Zrujnowana faktoria** (Wydłużony Wymagający (+0) Test Percepcji do 15 PS – k10 ZK); 4–5 **Przygraniczna osada** (rolnicy, drwale, tabor Strzygan; chłodna rezerwa, bywają radykalni); 6–7 **Snotlingi** (2k10; nocą kradną jedzenie i błyskotki; nora – 5k10 s); 8–14 **Gruz**; 15–16 **Solidna budowla** (Zajęcia Obozowisko **+5 PS**); 17–18 **Obóz bandytów** (6–8 Banitów; łupy – 2 rzuty w kolumnie łupów grobowców); 19 **Trolle** (trzy; k10 jak przy leżu bestii; 1–3 zaatakują, chyba że dostaną do zjedzenia stworzenie co najmniej Średnie); 20 **Wieża czarodzieja** (Splatanie i Język (Magiczny) 35+4k10, 4 zaklęcia Magii Prostej i 4 Tradycji; bywa kultystą udającym magistra; potrzebuje czegoś z cywilizacji).\n\n**Monolity:** najstarsze to elfie kamienie węzłowe (od −4420 KI), kierujące magię do Wielkiego Wiru Ulthuanu; Belthani wznosili Oghamy. Tabela k10: 1–3 **Zwykły znacznik**; 4–5 **Kamień Stada Zwierzoludzi** (w 20 m Mroczna Magia i Tradycje Chaosu: +1 PS do Rzucania i Splatania; wieczorem 10%: Szaman Zwierzoludzi z k10 gorami i ungorami; Pomniejsze źródło Zepsucia); 6 **Krąg Ogham** (Tradycja Życia i Guślarstwo +1 PS w 20 m); 7–8 **Elfi Kamień Węzłowy** (k10 Tradycja: 1 Światło, 2 Metal, 3 Życie, 4 Niebiosa, 5 Cienie, 6 Śmierć, 7 Ogień, 8 Zwierzęta, 9 dwie, 10 trzy; +1 PS w 20 m); 9 **Nagrobek** (wejście do Starożytnego Grobowca); 10 **Totem Orków** (wieczorem 10%: k10 Orków i Goblinów, atakują).\n\n**Starożytne grobowce:** wejście, korytarz 3 m, komora 10 × 10 m; łupy i mieszkańcy w komorze. Rzuć k10 w każdej kolumnie:\n\n| k10 | Wejście | Mieszkańcy | Łup | Osobliwości |\n|---|---|---|---|---|\n| 1 | Otwarte | Brak | Brak | Brak |\n| 2 | Otwarte | k10 Goblinów | Brak | Brak |\n| 3 | Zasypane (Trudny (−20) Test Percepcji) | Bandyci | Złote ozdoby, 2 ZK | **Opuszczony przez Morra** – Ożywieńcy mają Regenerację i opierają się ostatecznej śmierci |\n| 4 | Dębowe drzwi (Otwieranie Zamków 4 PS, Wt 50, Żyw 20) | Grabieżcy Grobowców | Złote ozdoby, k10 ZK | **Sarkofag** – wszystko cenne w środku |\n| 5 | Dębowe drzwi (5 PS, Wt 50, Żyw 20) | Nekromanta | Stare monety, 2k10 ZK | **Zatopiona komora** – Wydłużony Trudny (−20) Test Pływania do 15 PS |\n| 6 | Żelazna brama (4 PS, Wt 60, Żyw 25) | Duch lub Zjawa | Stare monety, 2k10 ZK | **Gigantyczne Szczury** (6) |\n| 7 | Żelazna brama (5 PS, Wt 60, Żyw 25) | Duch lub Zjawa | Zardzewiałe miecze i zbroje (cenne dla historyków) | **Lodowate powietrze** – Test na Zimno |\n| 8 | Kamienna płyta (Wydłużony Trudny (−20) Test Siły do 10 PS; Pech – Zmęczenie) | k10 Szkieletów | Nieporęczny przedmiot (posąg, ozdoba) 3k10 ZK, Obc. 4 | **Pułapka z lawiną kamieni** – Wymagający (+0) Test Percepcji; pierwszy, kto go nie zda: 1k10 Obrażeń w Głowę minus PP i BWt |\n| 9 | Kamienna płyta (jak wyżej) | k10 Szkieletów i Banshee | Zbiór broni: 4 włócznie, 4 miecze, 4 tarcze, archaiczne, Wyśmienite | **Żółta Pleśń** – dostrzeżenie: Łatwy (+20) Wiedza (Rośliny) lub Wymagający (+0) Wiedza (Zioła); ominięcie: Przeciętny (+20) Skradanie; chmura 5 m na k10 Rund: Przeciętny (+20) Test Odporności albo Oślepienie (+1 za każdy −PS), 1 Rana na Rundę |\n| 10 | Ciężka płyta (Wydłużony Bardzo Trudny (−30) Test Siły do 15 PS) | k10 Szkieletów i Kurhanowe Widmo | Magiczne przedmioty lub broń (Archiwa Imperium II) albo k10 mikstur (Wiatry Magii) | **Labiryntowe korytarze** – Wydłużony Wymagający (+0) Test Nawigacji do 20 PS; Pech – powrót do wejścia |",
+    "refs": [
+      { "src": "zslp", "page": 118, "from": "MIEJSCA W DZICZY" },
+      { "src": "zslp", "page": 119 },
+      { "src": "zslp", "page": 120 },
+      { "src": "zslp", "page": 121 }
+    ],
+    "see": ["zslp-wydarzenia-w-dziczy", "wm-zyly-geomancyjne", "rytual-wyrycie-kamienia-ogham", "zslp-rabowanie-grobow"]
+  },
+  {
+    "id": "zslp-zajecia-w-podrozy",
+    "title": "Zajęcia w Podróży – zasady ogólne i Planowanie",
+    "category": "podroze",
+    "kind": "zasada",
+    "tags": ["podróż", "zajęcia w podróży", "dzicz"],
+    "places": [],
+    "groups": [],
+    "summary": "Zajęcia w Podróży to nie Zajęcia Przestoju – ich ograniczenia zwykle nie obowiązują i nie można ich wymieniać.\n- **Planowanie** – drużyna jako całość przed wyruszeniem: co zabrać, informacje o terenie, mieszkańcach i celu, gdzie zdobyć mapy i przewodników. Z mapami, dziennikami lub doświadczonymi podróżnikami każdy wykonuje **Wymagający (+0) Test Sztuki Przetrwania lub Badań Naukowych**; każdy PS to w trakcie podróży jeden **przerzut Wydarzenia w Podróży** (drugi wynik wiąże) **albo przerzut dowolnego Testu Zajęcia Podróż lub Obozowisko**.\n- **Zajęcia Podróż** (w drodze): Zbieractwo, Pośpiech, Polowanie/Łowienie Ryb, Mapowanie, Nawigacja, Zwiad, Tropienie, Woda.\n- **Zajęcia Obozowisko** (po Etapie): Gotowanie, Dziennik, Rozbicie Obozu, Mapowanie, Nawigacja, Rekonwalescencja, Pułapki, Warta.\n\nZwykle Postać podejmuje jedno Zajęcie Podróż i jedno Obozowisko na Etap; MG może odmówić, jeśli Postać jest zajęta czym innym (pilnuje więźnia). **Oba Zajęcia naraz: Trudny (−20) Test Odporności albo Stan Zmęczenie** (spokojny sen go usuwa). Jednocześnie można: **Mapowanie i Nawigacja** z −1 PS do obu; **dwa z: Woda, Polowanie, Zbieractwo, Zwiad** z −1 PS do każdego. **Zajęcie Podwójne** (cały dzień i wieczór na jedno, np. Nawigacja lub Mapowanie): **+1 PS**, ale nic innego.",
+    "refs": [
+      { "src": "zslp", "page": 122 }
+    ],
+    "see": ["zslp-podroze-przez-dzicz", "cud-sciezka-dziczy", "zajecie-zslp-nawigacja", "zajecie-zslp-gotowanie", "zajecie-zslp-rozbicie-obozu"]
+  },
+  {
+    "id": "zajecie-zslp-nawigacja",
+    "title": "Nawigacja (Zajęcie w Podróży)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "nawigacja"],
+    "places": [],
+    "groups": [],
+    "summary": "Na każdym Etapie co najmniej jedna Postać: **Wymagający (+0) Test Nawigacji**. Miejscowy przewodnik zastępuje to Zajęcie, ale drużyna jest na jego łasce.\n\n**Modyfikatory:** Zajęcie Podwójne +1 PS; teren i pogoda wg tabel; nawigator zna okolicę **+3 PS**; drużyna zabłądziła **−3 PS**; przyzwoita mapa, dziennik lub rady miejscowych +1 PS, dobre **+3 PS**, mylące −1 do −3 PS; udane Mapowanie w poprzednim Etapie +1 PS; Narzędzia Pracy (Nawigator) **+2 PS**; czyste niebo +1 PS.\n\n| PS | Wynik |\n|---|---|\n| +3 lub więcej | Skrót – liczba Etapów podróży −1 |\n| +0 do +2 | Drużyna przechodzi bieżący Etap |\n| −0 do −2 | Manowce – +1 Etap i Wydarzenie w Podróży w następnym Etapie |\n| −3 lub mniej | Zabłądzili – +1 Etap, Wydarzenie w następnym Etapie i **−3 PS** do kolejnych Nawigacji aż do udanej |",
+    "refs": [
+      { "src": "zslp", "page": 125, "from": "Zajęcie Nawigacja" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "zajecie-zslp-mapowanie"]
+  },
+  {
+    "id": "zajecie-zslp-pospiech",
+    "title": "Pośpiech (Zajęcie w Podróży)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podwaja odległość** pokonaną w Etapie. Aby drużyna się nie rozdzieliła, muszą je podjąć wszyscy – brak innych Zajęć Podróż. Każdy wykonuje **Wymagający (+0) Test Odporności** albo zaczyna Zajęcie Obozowisko ze Stanem **Zmęczenie**.",
+    "refs": [
+      { "src": "zslp", "page": 125, "from": "Zajęcie Pośpiech podwaja", "to": "ze Stanem Zmęczenie" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy"]
+  },
+  {
+    "id": "zajecie-zslp-zbieractwo",
+    "title": "Zbieractwo (Zajęcie w Podróży)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "jedzenie"],
+    "places": [],
+    "groups": [],
+    "summary": "Grzyby, miód, zioła, dzikie warzywa, owoce, owady, skorupiaki. **Wymagający (+0) Test Sztuki Przetrwania, Wiedzy (Zioła) lub podobny** – każdy PS to jedzenie dla jednej osoby na dzień. **Rzut Pechowy** – jedzenie skażone lub trujące: każdy, kto je zje, dostaje Stan **Zatrucie**. Zebrane jedzenie trzeba ugotować (Gotowanie), inaczej ryzyko choroby z surowego jedzenia.",
+    "refs": [
+      { "src": "zslp", "page": 125, "from": "Zajęcie Zbieractwo", "to": "Cwałującymi Trzewiami" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "zajecie-zslp-gotowanie"]
+  },
+  {
+    "id": "zajecie-zslp-polowanie",
+    "title": "Polowanie lub Łowienie Ryb (Zajęcie w Podróży)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "jedzenie", "polowanie"],
+    "places": [],
+    "groups": [],
+    "summary": "**Wymagający (+0) Test Sztuki Przetrwania** – każdy PS to jedzenie dla **dwóch osób** na dzień. Talenty **Oko Łowcy** lub **Rybak** dają zwykłą premię w rzadkim lesie, na wzgórzach, w głębokim lesie, na równinach i mokradłach. Zdobycz trzeba ugotować (Gotowanie).",
+    "refs": [
+      { "src": "zslp", "page": 125, "from": "Zajęcie Polowanie (lub Łowienie Ryb)" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "zajecie-zslp-gotowanie"]
+  },
+  {
+    "id": "zajecie-zslp-mapowanie",
+    "title": "Mapowanie (Zajęcie w Podróży)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "mapy"],
+    "places": [],
+    "groups": [],
+    "summary": "Na każdym Etapie **Przeciętny (+20) Test Rzemiosła (Kartografia)** albo **Wymagający (+0) Test Sztuki (Rysunek)**. Sukces: mapa dająca premię późniejszym użytkownikom i **+1 PS do Nawigacji** w następnym Etapie. Zwykle jako Zajęcie Podróż; jako Zajęcie Podwójne +1 PS. Prosta mapa sprzedaje się za **3 s za każdy objęty Etap**; każdy PS ponad minimum – mapa warta dwa razy tyle.",
+    "refs": [
+      { "src": "zslp", "page": 126, "from": "Zajęcie Mapowanie pozwala", "to": "żądać wyższych stawek" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "zajecie-zslp-nawigacja"]
+  },
+  {
+    "id": "zajecie-zslp-zwiad",
+    "title": "Zwiad (Zajęcie w Podróży)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "percepcja"],
+    "places": [],
+    "groups": [],
+    "summary": "**Wymagający (+0) Test Percepcji** – sukces: drużyna jest zawczasu ostrzeżona o niekorzystnych Wydarzeniach w Podróży; zagrożenia, które da się obejść, można uniknąć kosztem **dwóch dodatkowych Etapów**.",
+    "refs": [
+      { "src": "zslp", "page": 126, "from": "Zajęcie Zwiad", "to": "dwa kolejne etapy" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "zslp-wydarzenia-w-dziczy"]
+  },
+  {
+    "id": "zajecie-zslp-tropienie",
+    "title": "Tropienie (Zajęcie w Podróży)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "tropienie"],
+    "places": [],
+    "groups": [],
+    "summary": "Podążanie cudzym szlakiem zamiast wytyczania własnego. Cel nieświadomy pościgu (lub niezacierający śladów): **Przeciętny (+20) Test Tropienia**. Świadomy – Test Przeciwstawny ze **Skradaniem (Wieś)**. Po zgubieniu tropu można spróbować ponownie po powrocie do ostatniego pewnego miejsca.",
+    "refs": [
+      { "src": "zslp", "page": 126, "from": "Zajęcie Tropienie", "to": "ostatniego pewnego miejsca" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy"]
+  },
+  {
+    "id": "zajecie-zslp-woda",
+    "title": "Woda (Zajęcie w Podróży)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "woda"],
+    "places": [],
+    "groups": [],
+    "summary": "**Wymagający (+0) Test Sztuki Przetrwania** – sukces uzupełnia wodę całej wyprawy. Przy **Krytycznej Porażce** woda może być skażona – **Wymagający (+0) Test Percepcji**, by to dostrzec; wypicie wymaga Testu na Krwawą Biegunkę (w podstawce: Czerwonka).",
+    "refs": [
+      { "src": "zslp", "page": 126, "from": "Zajęcie Woda" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "choroba-czerwonka", "urazy-glod"]
+  },
+  {
+    "id": "zajecie-zslp-gotowanie",
+    "title": "Gotowanie (Zajęcie Obozowisko)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "jedzenie", "choroby"],
+    "places": [],
+    "groups": [],
+    "summary": "Bez gotowania świeżych składników trzeba testować chorobę z surowego jedzenia (Galopująca Sraczka / Cwałujące Trzewia – w podstawce: Smrodliwe Wiatry). **Przeciętny (+20) Test Rzemiosła (Kucharstwo)** albo **Wymagający (+0) Test Sztuki Przetrwania**; sukces – tyle komplementów, ile PS (poskąpienie ich to nietakt). Porażka – przypalone, niesmaczne; **za każdy PS porażki przepada jeden osobodzień prowiantu** (warto gotować z zapasem).\n\n**Krytyczna Porażka (k10):** 1–3 **Obrzydlistwo** – Przeciętny (+20) Test Odporności, by przełknąć; 4–5 **Zepsute** – trzeba przyrządzić więcej; 6–7 **Spalone** – wszystko zepsute, a wrogowie widzą dym; 8 **Zatrucie pokarmowe** – tyle Stanów Zatrucie, ile PS porażki; 9 **Krwawa Biegunka** – Łatwy (+40) Test Odporności; 10 **Galopująca Sraczka** – Przeciętny (+20) Test Odporności.",
+    "refs": [
+      { "src": "zslp", "page": 126, "from": "Zajęcie Gotowanie", "to": "z kiepskiej kuchni" },
+      { "src": "zslp", "page": 126, "from": "TABELA KRYTYCZNYCH PORAŻEK" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "choroba-smrodliwe-wiatry", "choroba-czerwonka"]
+  },
+  {
+    "id": "zajecie-zslp-dziennik",
+    "title": "Dziennik (Zajęcie Obozowisko)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży"],
+    "places": [],
+    "groups": [],
+    "summary": "Relacja z wyprawy dla siebie, sponsorów, naśladowców lub wydawcy – może stać się **Arcydziełem** Postaci. Wymaga Talentu **Czytanie/Pisanie**. Jakość (wg uznania MG): **Przeciętny (+20) Test Sztuki (Pisarstwo)** dla porywającej opowieści albo Test Języka (Dowolny) dla prozaicznej relacji.",
+    "refs": [
+      { "src": "zslp", "page": 127, "from": "Zajęcie Dziennik", "to": "bardziej prozaiczna relacja" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy"]
+  },
+  {
+    "id": "zajecie-zslp-rozbicie-obozu",
+    "title": "Rozbicie Obozu (Zajęcie Obozowisko)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "leczenie"],
+    "places": ["gory-szare"],
+    "groups": [],
+    "summary": "**Wymagający (+0) Test Sztuki Przetrwania** – sukces: teren gotowy do spokojnego snu i ochrona przed wystawieniem na gorąco lub zimno. W prowizorycznym obozie nocny **Test Odporności na leczenie Ran jest Wymagający (+0)** zamiast Przeciętnego (+20); przy **Krytycznym Sukcesie** wraca do Przeciętnego. Porażka – sen nie daje wypoczynku (niewygodnie, przecieka); Rzut Pechowy – poważna wada (zgubiony sprzęt, zalany parów, leże drapieżników – w Hagercrybs i Szarych Górach gryfy, hipogryfy, pegazy). Namioty czynią Zajęcia Obozowisko Przeciętnymi (+20).",
+    "refs": [
+      { "src": "zslp", "page": 127, "from": "Zajęcie Rozbicie Obozu", "to": "hipogryfy i pegazy" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "urazy-pogoda"]
+  },
+  {
+    "id": "zajecie-zslp-rekonwalescencja",
+    "title": "Rekonwalescencja (Zajęcie Obozowisko)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "leczenie", "zmęczenie"],
+    "places": [],
+    "groups": [],
+    "summary": "Dzień postoju w rozbitym obozie – usuwa **wszystkie Stany Zmęczenie** i podnosi morale. Przepada, jeśli w ciągu dnia ktoś otrzyma Zmęczenie lub drużyna się przemęczy. Część drużyny może w tym czasie podejmować inne Zajęcia Obozowisko.",
+    "refs": [
+      { "src": "zslp", "page": 127, "from": "Zajęcie Rekonwalescencja", "to": "odpoczywa i dochodzi do siebie" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy"]
+  },
+  {
+    "id": "zajecie-zslp-pulapki",
+    "title": "Pułapki (Zajęcie Obozowisko)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "jedzenie", "polowanie"],
+    "places": [],
+    "groups": [],
+    "summary": "Sidła na drobne ssaki, ptaki lub ryby – tylko w obozie. **Wymagający (+0) Test Zastawiania Pułapek** – każdy PS to jedzenie dla jednej osoby na dzień; **Krytyczny Sukces** – dwa razy tyle. Rzut Pechowy – przynęta lub krzyk zwierzęcia zwabia wielkiego drapieżnika. Zdobycz trzeba ugotować.",
+    "refs": [
+      { "src": "zslp", "page": 127, "from": "Zajęcie Pułapki", "to": "Galopującą Sraczką" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy", "zajecie-zslp-gotowanie"]
+  },
+  {
+    "id": "zajecie-zslp-warta",
+    "title": "Warta (Zajęcie Obozowisko)",
+    "category": "podroze",
+    "kind": "zajecie",
+    "tags": ["podróż", "zajęcia w podróży", "zmęczenie"],
+    "places": [],
+    "groups": [],
+    "summary": "Czuwanie przez całą noc lub jej część. Można je podjąć **dodatkowo** obok Zajęcia Podróż i Obozowisko – wtedy wartownik dostaje **dodatkowy Stan Zmęczenie**. Warta do 3 godzin pozwala pozbyć się zmęczenia; dłuższa – nie usuwa wcześniejszego. Wartownik ze Stanem Zmęczenie musi zdać **Przeciętny (+20) Test Siły Woli**, inaczej zaśnie na posterunku.",
+    "refs": [
+      { "src": "zslp", "page": 127, "from": "Zajęcie Warta" }
+    ],
+    "see": ["zslp-zajecia-w-podrozy"]
+  }
+]

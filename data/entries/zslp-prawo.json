@@ -1,0 +1,250 @@
+[
+  {
+    "id": "zslp-prawo-w-imperium",
+    "title": "Łamanie prawa – kto, gdzie i kto stanowi prawo",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["prawo", "status", "przestępcy"],
+    "places": ["altdorf", "middenheim", "sylvania", "talabheim", "kemperbad", "kraina-zgromadzenia"],
+    "groups": ["kult-sigmara", "kult-ulryka", "kult-vereny", "dworzanie"],
+    "summary": "**Kto popełnia przestępstwo?** Złoczyńców z warstwy Brązu karze się surowo i szybko, Srebro może liczyć na pobłażliwość, a Złoto (zwłaszcza szlachta) uchodzi bezkarnie, chyba że występek jest rażący. **Kto jest ofiarą?** Przestępstwo wobec wyżej postawionego to wina także wobec porządku społecznego. **Gdzie?** Miasta są dobrze zarządzane, ale są miejsca, gdzie straż się nie zapuszcza (Wyspa Węgorzy w Altdorfie, Ostwald w Middenheim); w Sylvanii władze nie dbają o poddanych. Najłatwiej uniknąć kary w slumsach.\n\n**Kto stanowi prawo?** Imperator (edykty dla całego Imperium), Rada Stanu (doradza), Hrabiowie Elektorzy (prawa prowincji; mogą odmówić edyktów – np. Boris Todbringer i Lordowie Prawa Middenheim), Stany Generalne (szlachta w Altdorfie), szlachta (lokalnie różne prawa, bywają tyrani), kulty (Wielki Teogonista w Radzie Stanu; ulrykanie sceptyczni; kult Vereny spisuje i ulepsza prawa – lektorka Agatha von Böhrn), sądy wyznaniowe (bluźnierstwo, herezja), trybunały wojskowe, prawnicy (wpływy kończą się u murów miast), gildie, komisje (w Middenheim stały element), rady miejskie (np. Kemperbad z przywilejem lokacyjnym), starszyzna wiejska (czeka na objazdowego sędziego albo wymierza sprawiedliwość sama).\n\n**Niepopularne edykty:** Proklamacja o Licencjach dla Niziołków (Leopold, 2373 KI – licencja na niziołczego kucharza, odwołana); podatek od kotwic Magritty (kapitanowie wyrzucali kotwice za burtę).\n\n**Talabheim, miasto praw:** zagmatwany system (ulrykańska północ, sigmarycki zachód, tradycje taalickie); Gildia Prawników wydaje wykładnie; młodzi prawnicy potrafią spytać przybysza o pozwolenie na kota. Przykłady: w czasie niepokojów broń nie dłuższa niż przedramię (Ustawa Zweiga); krasnoludy mają wolny wstęp Szlakiem Czarodzieja 5. dnia miesiąca (2115 KI, Krasnoludzka Gildia Żelaza z Karaz-a-Karak); ryby z Talabecu to własność Urzędu Skarbu – z ryby ponad 3 funty ¼ mięsa dla Ministra (2240 KI); na Polu Rozgrzeszenia jeden kufel na osobę i Podatek Świadka 1 s od trunku (Ustawa o Mocnych Trunkach, 2105).",
+    "refs": [
+      { "src": "zslp", "page": 90 },
+      { "src": "zslp", "page": 91 },
+      { "src": "zslp", "page": 92, "from": "TALABHEIM, MIASTO PRAW", "to": "ryzyko zamieszek podczas egzekucji" }
+    ],
+    "see": ["imperium-prawo-sady", "zslp-obecnosc-strazy", "zslp-proces-sadowy", "zslp-wymiar-kary"]
+  },
+  {
+    "id": "zslp-obecnosc-strazy",
+    "title": "Obecność straży i patrole (Tabela Obecności Straży)",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["straż", "prawo", "tabele losowe", "przestępcy"],
+    "places": ["altdorf"],
+    "groups": ["lotry"],
+    "summary": "Miasta i większe miasteczka mają stałą straż patrolującą dzień i noc; mniejsze tylko wartowników przy bramach; na wsi ludzie skrzykują się w gromady. Gdy Postacie popełniają przestępstwo w mieście, rzuć k10 z modyfikatorami:\n- **+1** duże miasto; **+1** zamożna dzielnica lub ruchliwy targ; **+1** widać posterunek lub strażnicę; **+1** Wydarzenie Obława na przestępców lub Zamieszki w ostatnim Przestoju;\n- **−1** małe miasteczko; **−1** uboga okolica; **−1** między 23:00 a 5:00; **−3** osławione slumsy lub miejsce, gdzie straż się nie zapuszcza.\n\n| k10 | Wynik |\n|---|---|\n| 1–2 | **Gdzie indziej** – po alarmie patrol dociera po 20 minutach lub później |\n| 3–5 | **Za rogiem** – kilka ulic dalej; po alarmie po 20 Rundach lub później |\n| 6–8 | **Patrol w okolicy** (100 m) – przestępstwo w miejscu publicznym: Przeciwstawny **Bardzo Trudny (−30)** Test Percepcji/Skradania; po alarmie 10 Rund |\n| 9 | **Patrol w pobliżu** (50 m) – Przeciwstawny **Problematyczny (−10)** Percepcja/Skradanie; po alarmie 5 Rund |\n| 10 | **Patrol na miejscu** – ta sama ulica; w zasięgu wzroku Przeciwstawny **Przeciętny (+20)** Percepcja/Skradanie; reaguje natychmiast |\n\nNajprościej przeczekać patrol, ale na targach i głównych ulicach szybko zjawi się następny. **Patrol:** 2–5 strażników z sierżantem (w czasie niepokojów 6–10); w rozruchach – ochotnicy (altdorfski Obywatelski Komitet Czujności to przykrywka Haków; profil: Haracznik).\n\n**Przestępstwa a straż:** strażnicy słabo znają prawo – zatrzymają za wywrotowe hasła, kradzież ze straganu, burdę, kradzież kieszonkową czy napaść, ale raczej nie zauważą fałszywych monet czy przekrętu bez skargi. W wątpliwych przypadkach sierżant wykonuje **Wymagający (+0) Test Wiedzy (Prawo)** – sukces: właściwa decyzja.",
+    "refs": [
+      { "src": "zslp", "page": 92, "from": "W miastach i miasteczkach Imperium najbardziej" },
+      { "src": "zslp", "page": 93, "to": "sierżant podejmie właściwą decyzję" }
+    ],
+    "see": ["zslp-profile-strazy", "zslp-schwytani-przez-straz", "cud-po-sprawie", "profesja-straznik"]
+  },
+  {
+    "id": "zslp-profile-strazy",
+    "title": "Strażnik i Sierżant Straży (profile)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "straż", "prawo"],
+    "places": [],
+    "groups": ["mieszczanie", "wojownicy"],
+    "summary": "| Profil | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Strażnik (Srebro 1) | 4 | 45 | 30 | 40 | 30 | 30 | 30 | 30 | 35 | 40 | 40 | 14 |\n| Sierżant Straży (Srebro 3) | 4 | 50 | 30 | 45 | 30 | 35 | 30 | 30 | 35 | 45 | 45 | 14 |\n\n**Strażnik** – Cechy: Pancerz 1 (4), Broń (Sztylet) +6, Broń (Miecz) +8. Umiejętności: Atletyka 40, Wspinaczka 50, Charyzma 48, Opanowanie 50, Mocna Głowa 40, Unik 40, Odporność 40, Wycena 38, Hazard 45, Plotkowanie 50, Targowanie 38, Zastraszanie 45, Intuicja 35, Wiedza (Okolica) 40, Broń Biała (Podstawowa) 60, Percepcja 40. Talenty: Zimna krew, Musztra, Widzenie w Ciemności, Błyskotliwość, Urodzony Wojownik. Wyposażenie: płaszcz, ubranie, miedziana odznaka, sztylet, kapelusz, olej do lampy, latarnia na drągu, skórzana kurta, 5 s, prowiant, miecz, mundur.\n\n**Sierżant Straży** – Cechy: Pancerz 3 (6), Broń (Sztylet) +6, Broń (Miecz) +8. Umiejętności: Atletyka 45, Wspinaczka 60, Charyzma 58, Opanowanie 60, Mocna Głowa 45, Unik 45, Odporność 45, Występy (Gawędziarstwo) 50, Wycena 38, Hazard 50, Plotkowanie 60, Targowanie 43, Zastraszanie 55, Intuicja 45, Dowodzenie 55, Wiedza (Okolica 45, Prawo 40), Broń Biała (Podstawowa) 70, Percepcja 50. Talenty: Zimna krew, Musztra, Widzenie w Ciemności, Nos do Kłopotów, Błyskotliwość, Urodzony Wojownik. Wyposażenie: jak Strażnik + napierśnik, hełm, 15 s, insygnia stopnia.\n\n(Wiersze statystyk przypisano po Broni Białej i Opanowaniu.)",
+    "refs": [
+      { "src": "zslp", "page": 93, "from": "STRAŻNIK (Srebro 1)" }
+    ],
+    "see": ["zslp-obecnosc-strazy", "profesja-straznik"]
+  },
+  {
+    "id": "zslp-schwytani-przez-straz",
+    "title": "Schwytani przez straż – kary uliczne, areszt, szlachetnie urodzeni",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["straż", "prawo", "status"],
+    "places": [],
+    "groups": ["dworzanie", "lotry"],
+    "summary": "Straż nie osądza, ale przy drobnych wykroczeniach biedaków często bierze sprawy w swoje ręce:\n- **Karne lanie** – za zakłócanie porządku, bójkę, drobną kradzież: bicie, **aż Postać odniesie Ranę Krytyczną**.\n- **Grzywna na miejscu** – odebranie wszystkich pieniędzy i kosztowności („dowody”, których nikt więcej nie zobaczy).\n- **Aresztowanie** – przy poważnych lub powtarzających się wykroczeniach: cela na posterunku, potem loch do procesu.\n\n**Uwolnienie więźnia** najlepiej przed procesem: posterunek to mały, solidny budynek z kilkoma strażnikami i celami na do 6 więźniów – dużo łatwiej niż loch. Uwolnieni i pomocnicy powinni zmienić miejsce zamieszkania; rozpoznany zbieg zostaje **ogłoszony banitą** i ścigany przez łowców nagród.\n\n**Szlachetnie urodzeni więźniowie:** Postać z Talentem **Błękitna Krew** zostanie potraktowana z dużo większymi względami. Rozpoznany arystokrata zwykle unika lania, grzywny i aresztu; przy rażących występkach jest zatrzymany tylko do kontaktu z wyższą władzą. Dalej: upomnienie i dług przysługi (rody przyjazne) albo zakładnictwo do okupu (rody wrogie), wystawne więzienie. Strażnicy nie znają heraldyki – szlachcic musi dać się rozpoznać (wystarczy akcent); niektórzy strażnicy celowo utrudniają procedurę.",
+    "refs": [
+      { "src": "zslp", "page": 94 }
+    ],
+    "see": ["zslp-proces-sadowy", "zajecie-zslp-ucieczka-z-lochu", "zslp-banici", "imperium-prawo-sady"]
+  },
+  {
+    "id": "zslp-proces-sadowy",
+    "title": "Dzień w sądzie – przebieg procesu",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["prawo", "sądy", "status"],
+    "places": ["sylvania", "talabekland", "reikland", "middenheim", "altdorf"],
+    "groups": ["kult-vereny", "kult-shallyi", "dworzanie"],
+    "summary": "Procesy zwykle zachowują pozory: sędzia ma zdanie przed rozprawą, spisuje relacje aresztujących i daje oskarżonemu okazję okazać stoicyzm. W Sylvanii sędzią bywa ulubiony poplecznik pana; reformatorzy z kultów Shallyi i Vereny bywają wysłuchani w Altdorfie i Middenheim. Im bardziej cywilizowana okolica i wyższa pozycja, tym większa szansa na uczciwy proces.\n\n**Doraźna sprawiedliwość** (despotyczni baronowie, objazdowi sędziowie na wsi): oskarżony może przebiegle kłamać, opowiedzieć łzawą historię albo zaimponować gotowością przyjęcia losu – za zgodą MG **Test Charyzmy, Występów (Aktorstwo) lub Dowodzenia**; sukces może złagodzić karę (rzadko zmienia werdykt).\n\n**Uczciwsze rozprawy** (miasta Talabeclandu, Reiklandu, Middenheim; zwykle tylko Status Srebra/Złota lub umiejący czytać i pisać): dodatkowo **Wymagający (+0) Test Wiedzy (Prawo)** – sędzia może zmienić stanowisko. Można użyć Umiejętności wynajętego prawnika: **typowy prawnik – 4 ZK, Wiedza (Prawo) 55**. Zdanie obu Testów może złagodzić wyrok; **uniewinnienie tylko przy Zdumiewającym Sukcesie w obu Testach**.",
+    "refs": [
+      { "src": "zslp", "page": 95 }
+    ],
+    "see": ["zslp-wymiar-kary", "imperium-prawo-sady", "cdnn-pojedynek-sadowy"]
+  },
+  {
+    "id": "zslp-wymiar-kary",
+    "title": "Wymiar kary – przestępstwa według Profesji i typowe kary",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["prawo", "sądy", "kary"],
+    "places": [],
+    "groups": ["lotry", "kult-sigmara", "kult-vereny"],
+    "summary": "**Przestępstwa według Profesji** (średnie / poważne / haniebne):\n- **Agitator** – podżeganie do zakłócania porządku / działalność wywrotowa / wzniecenie zamieszek.\n- **Szarlatan**, **Fałszerz** – zarobek z oszustwa lub wartość falsyfikatów liczy się jak kradzież (patrz Złodziej).\n- **Paser** – handel kradzionym do 5 ZK / ponad 5 ZK / substancją zakazaną (spaczeń).\n- **Hiena Cmentarna** – włamanie do Ogrodu Morra / rabowanie grobów / dostarczanie zwłok do Nekromancji.\n- **Haracznik** – stręczycielstwo, pranie pieniędzy / porwanie / porwanie szlachcica.\n- **Zabijaka** – napaść / napaść z ciężkim uszczerbkiem / morderstwo.\n- **Złodziej** – noszenie narzędzi włamywacza, drobna kradzież do 1 s / włamanie, rabunek do 1 ZK / kradzież powyżej 1 ZK.\n- **Przemytnik** – uchylanie się od podatków / przewóz towarów zakazanych (np. bretońska brandy do Reiklandu).\n- **Wiedźma** – fałszywe proroctwa / magia bez licencji / Demonologia, Nekromancja, Czarownictwo (kapłani zakazanych bogów i Magia Chaosu liczą się jak Czarownictwo; Guślarstwo bywa traktowane łagodniej).\n- **Łupieżca Wraków** – niezgłoszone przejęcie ładunku / niszczenie lub podrabianie znaków nawigacyjnych / przejęcie statku siłą.\n\n**Wyrok:** MG wybiera 2–3 kary (albo jedną przy łagodnym sędzi); niektórzy sędziowie mają ulubione kary.\n- **Średnie:** dyby do tygodnia; grzywna do 50 ZK i więzienie do spłaty; piętno komety o dwóch ogonach u nasady kciuka; chłosta do co najmniej 5 Ran; kapłan Sigmara tłucze młotem palce, dłonie lub stopy; przymus Profesji Mniszki/mnicha; miesiąc ciężkich robót; miesiąc w żelaznej masce przypominającej Goblina; obwożenie z tablicą; przymusowy pobór do straży lub wojska.\n- **Poważne:** obcięcie palca, ucha lub nosa; piętno młota na czole; chłosta do Rany Krytycznej; banicja i wygnanie; grzywna do 200 ZK; k10 lat ciężkich robót; połamanie kończyn młotem; konfiskata majątku.\n- **Haniebne:** oślepienie; dożywotnie ciężkie roboty; stos; powieszenie, wypatroszenie i poćwiartowanie; łamanie kołem; żelazna klatka na bramie miasta.\n\n(Próg drobnej kradzieży zapisano w źródle jako „1/–”, czyli 1 szyling.)",
+    "refs": [
+      { "src": "zslp", "page": 96 }
+    ],
+    "see": ["zslp-proces-sadowy", "zslp-skazane-postacie", "zslp-korzysci-organizacji"]
+  },
+  {
+    "id": "zslp-skazane-postacie",
+    "title": "Skazane Postacie – Wydarzenia i Zajęcia w lochu",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["pomiędzy przygodami", "zajęcia", "prawo", "więzienie"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Warto szukać rozwiązań, które nie wymagają porzucenia skazanej Postaci.\n\n**Wydarzenia w lochu** (zwykła Tabela Wydarzeń): normalnie działają Oskarżony sojusznik, Zdradzony!, Grom z jasnego nieba, Przezorny zawsze ubezpieczony, Złośliwa dolegliwość, Objęcia Morra, Zapowietrzony zwierzak. *Ej, ty! Rozlałeś mi piwo!* – wróg wśród współwięźniów lub strażników. *Obława na przestępców* i *Pod podejrzeniem* – **−1 PS** do Ucieczki z lochu w tym Przestoju; *Nów* – **+1 PS**; *Zamieszki* – **+2 PS**. *Stare długi* – przysługa do odebrania po wyjściu (bez utraty Zajęć). *Niespodziewany szacunek* – nowy patron może pomóc.\n\n**Zajęcia w lochu:** Zmiana Profesji – tylko na Agitatora, Szarlatana, Pasera, Fałszerza, Haracznika, Zabijakę, Złodzieja lub Przemytnika; Szkolenie i Niezwykła Nauka – tylko Umiejętności/Talenty tych Profesji, zamiast pieniędzy **Duża Przysługa** u nauczyciela; Rozpoznanie Celu – działa, ale dotyczy okazji, o których mówią współwięźniowie; Ucieczka z lochu (nowe Zajęcie).\n\n**Wstawiennictwo patronów:** patron może uwolnić Postać w zamian za **Znaczącą Przysługę**, o ile zbrodnia go nie obraża. Brunner pomoże tym, którzy wytropią gorszego przestępcę (ale nie zniesie powrotu do przestępstwa); Gunna von Sperren ułatwi ucieczkę (ścigany banita, praca dla niej); August Sternwachter zapłaci grzywnę za pomoc w intratnej znajomości.\n\n**Upływ czasu:** drużyna czekająca na towarzysza rozgrywa okres Przestoju za każdy miesiąc.",
+    "refs": [
+      { "src": "zslp", "page": 97 }
+    ],
+    "see": ["zajecie-zslp-ucieczka-z-lochu", "pomiedzy-wydarzenia", "pomiedzy-przyslugi", "zajecie-zmiana-profesji", "zajecie-szkolenie", "zajecie-obserwacja-celu", "zslp-brunner", "zslp-gunna-von-sperren", "zslp-august-sternwachter"]
+  },
+  {
+    "id": "zajecie-zslp-ucieczka-z-lochu",
+    "title": "Ucieczka z lochu (nowe Zajęcie)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "więzienie", "skradanie"],
+    "places": ["marienburg", "altdorf", "middenheim"],
+    "groups": ["lotry"],
+    "summary": "Tylko gdy MG uzna to za stosowne (wiele więzień jest nie do sforsowania). Ucieka jedna Postać; pozostałe mogą poświęcić swoje Zajęcia, by pomóc.\n- cela na posterunku – **Wymagający (+0)** Test Skradania lub Zwinnych Palców;\n- średnie przestępstwa – **Wydłużony Wymagający (+0)**, łącznie **5 PS**;\n- poważne – **Wydłużony Problematyczny (−10)**, **7 PS**;\n- haniebne – **Wydłużony Trudny (−20)**, **10 PS**.\n\nZdany w ciągu **pięciu Rund** – ucieczka udana. Porażka – próba nieudana; **Imponująca Porażka** lub gorzej – pomocnicy mogą zostać aresztowani. Uwolniony więzień zostaje **Banitą**, gdy tylko wyjdzie to na jaw; rozpoznani pomocnicy także.\n\n**Osławione więzienia** (porażka może oznaczać pojmanie wszystkich): **Wyspa Rijkera** (Marienburg) – Trudny (−20) Test Pływania, Wioślarstwa lub Żeglarstwa w obie strony; **Twierdza Mundsen** (Altdorf) – każdy uczestnik musi przebić się przez strażnika (profil Strażnika); **Kolonia Górnicza Middenheim** (Góry Środkowe) – Trudny (−20) Test Sztuki Przetrwania w obie strony.",
+    "refs": [
+      { "src": "zslp", "page": 98, "to": "ponownie, by się z niej wydostać" }
+    ],
+    "see": ["zslp-skazane-postacie", "zslp-banici", "zslp-profile-strazy"]
+  },
+  {
+    "id": "zslp-przekupstwo",
+    "title": "Przekupstwo – skłonność do przyjęcia łapówki",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["przekupstwo", "prawo", "tabele losowe", "status"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Straż przy aresztowaniu, oskarżyciel przy procesie, strażnicy przy odsiadce – każdego można spróbować przekupić. Bazowa łapówka wg **Statusu BN-a**: **Brąz – 2k10 pensów za poziom**, **Srebro – k10 szylingów za poziom**, **Złoto – 1 ZK za poziom**; mnożnik zależy od wagi przestępstwa i Uczciwości (k10):\n\n| k10 | Uczciwość | Błahe | Średnie | Poważne | Haniebne |\n|---|---|---|---|---|---|\n| 1–2 | Nieprzekupny | – | – | – | – |\n| 3–8 | Podatny | Status | Status ×3 | Status ×5 | nie bierze |\n| 9–10 | Sprzedajny | Status | Status ×2 | Status ×4 | Status ×10 |\n\n*Przykład:* Strażnik (Srebro 1), Podatny, drobna kradzież 2 ZK (Błahe) – k10 s. Sierżant (Srebro 3), Sprzedajny, zniszczenie latarni morskiej (Poważne) – 3k10 ×4 = 12k10 s.\n\n**Test Przekupstwa:** +1 PS lub więcej – znasz Uczciwość i Cenę; +0 – znasz Uczciwość; −0 – nie wiesz, czy przyjmie; −1 lub mniej – nie wiesz, a cel wie, że próbujesz go przekupić.\n\n(Przykład z drobną kradzieżą 2 ZK jako „Błahą” kłóci się z listą przestępstw Złodzieja, gdzie kradzież powyżej 1 ZK jest haniebna.)",
+    "refs": [
+      { "src": "zslp", "page": 98, "from": "Przekupstwo W toku" }
+    ],
+    "see": ["zslp-proces-sadowy", "zslp-wymiar-kary", "zslp-lowcy-nagrod"]
+  },
+  {
+    "id": "zslp-banici",
+    "title": "Banici – życie poza prawem",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["banici", "prawo", "dzicz"],
+    "places": ["ostland", "altdorf", "nuln"],
+    "groups": ["lotry", "kult-ranalda", "lowcy-czarownic", "mutanci"],
+    "summary": "Wielu banitów to zbiegowie przed sądem lub po wyroku; banicją kończy się też niepłacenie podatków i długów (groźba banicji pcha dłużników do wojsk stanowych). Szlachcic może ogłosić banitą mieszkańca lenna. Sierżanci straży nie ścigają poza murami, strażnicy dróg rozwieszają listy gończe; zbiega łapie się zwykle, gdy ofiarę stać na łowcę nagród. **Ułaskawienie:** uniewinnienie przed sądem, Imperator (wszędzie) lub Hrabia Elektor (w swojej prowincji).\n\n**Życie poza prawem:** zagrożenie zależy od zasięgu stróżów prawa i majątku ofiar (przed zubożałym baronetem z Ostlandu ucieknie się do Altdorfu pod nowym nazwiskiem, przed bogatym kupcem z Nuln – trudno). Postać-banita ustala z MG, gdzie i jak ją wyjęto spod prawa; przeszłość powinna dawać o sobie znać rzadko. **Zasada:** w miejscu (rzekomych) zbrodni banita co dzień wykonuje **Przeciwstawny Wymagający (+0) Test Skradania/Percepcji** – porażka: ktoś go rozpoznał (donos albo pomoc starych przyjaciół – decyduje MG). Przebranie i nowa tożsamość zmniejszają ryzyko.\n\n**Przyłączenie się do bandy:** szukaj przez plotki na odludziu; próba lojalności to zwykle poważne przestępstwo, czasem tatuaż lub piętno; sprawdzanie chorób i mutacji (mutantów się toleruje, ale trzeba o nich wiedzieć), czarowników unika się; trzeba wyjawić przeszłość i nagrody za głowę. Łupy w teorii dzielone, herszt bierze więcej.\n\n**Banici-mściciele:** wygnani dysydenci walczący ze skorumpowaną szlachtą (np. demaskujący kultystów – wtedy łowcy czarownic, a szlachta wynajmuje łowców nagród); wspierani przez wieśniaków, organizują bunty i napady na wozy z podatkami.\n\n**Banici a Ranald:** bandy czczą Zwodziciela (modlitwa przy inicjacji – czy rekrut jest nieuczciwy „we właściwy sposób”), mściciele – Opiekuna; Królowie Banitów miewają kapłana Ranalda jako doradcę.",
+    "refs": [
+      { "src": "zslp", "page": 99 },
+      { "src": "zslp", "page": 101, "from": "BANICI A RANALD" }
+    ],
+    "see": ["profesja-banita", "zslp-taktyka-zbojecka", "zslp-banda-i-lenno", "zslp-lowcy-nagrod"]
+  },
+  {
+    "id": "zslp-taktyka-zbojecka",
+    "title": "Taktyka zbójecka i Zajęcie Dochód banity",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["banici", "zasadzki", "pomiędzy przygodami", "tabele losowe"],
+    "places": [],
+    "groups": ["lotry", "zielonoskorzy", "lesne-elfy"],
+    "summary": "**Zasadzka:** pułapka blokująca drogę, często długie wyczekiwanie na właściwy cel. Podróżni mogą wypatrzyć bandytów – **Przeciwstawny Wymagający (+0) Test Percepcji/Skradania** (najwyższa Percepcja podróżnych kontra najniższe Skradanie bandytów). Pułapka: **Przeciwstawny Wymagający (+0) Test Zastawiania Pułapek** bandytów kontra Jeździectwo lub Powożenie podróżnych; ci, którzy wypatrzyli zasadzkę, mają **+2 PS**.\n\n**Rabunek:** groźba lub pościg; zasadzka przechodzi w rabunek, gdy ofiary nie oddają kosztowności. **Test Zastraszania przeciw Opanowaniu** – sukces: cel oddaje sakiewkę, każdy kolejny PS – dodatkowy przedmiot. **Postaci Graczy** nie są tak okradane – Zastraszanie bandytów wywołuje u nich **Strach**.\n\n**Zajęcie Dochód banity:** zgarnij pieniądze jak zwykle albo zgarnij i rzuć k10:\n\n| k10 | Komplikacja |\n|---|---|\n| 1 | **Ofiara wśród bandytów** – dla Herszta lub Króla Banitów: poplecznik ranny, pojmany lub zabity |\n| 2 | **Niebezpieczni sąsiedzi** (Orkowie, Elfy, strażnicy dróg) – rozpraw się albo przenieś obóz przed kolejnym Dochodem |\n| 3–4 | **Zbieg w lesie** – brak innych Zajęć w tym Przestoju |\n| 5–6 | **Szczęśliwe znalezisko** – 1 rzut na Tabelę Zawartości Sakiewki |\n| 7–8 | **Król Banitów zwraca uwagę** – żąda przysług lub opłaty |\n| 9 | **Łowca Nagród** – trzeba się z nim zmierzyć przed następnym Przestojem |\n| 10 | **Sakiewka albo życie!** – 2 rzuty na Tabelę Zawartości Sakiewki |",
+    "refs": [
+      { "src": "zslp", "page": 100 }
+    ],
+    "see": ["zslp-banici", "zslp-zawartosc-sakiewki", "zajecie-dochod", "psychologia-strach", "walka-zaskoczenie"]
+  },
+  {
+    "id": "zslp-banda-i-lenno",
+    "title": "Banda banitów i banickie lenno (Herszt i Król Banitów)",
+    "category": "profesje",
+    "kind": "zasada",
+    "tags": ["banici", "profesje", "tabele losowe", "bn"],
+    "places": [],
+    "groups": ["lotry", "zwierzoludzie", "zielonoskorzy", "kult-ranalda"],
+    "summary": "**Herszt Banitów (3. Poziom Banity)** wymaga **bandy** – co najmniej dwóch banitów oprócz herszta (Postacie lub BN-i z tabel). Banda oczekuje regularnych rabunków; bez przywództwa znajdzie nowego herszta. Herszt ustala zasady (dobry punkt wyjścia: nakazy Ranalda) i wyznacza zastępcę. **Obóz dobrej jakości i stałe zaopatrzenie w żywność: +2 PS do Testów Dowodzenia.**\n\n**Król Banitów (4. Poziom)** wymaga **lenna** – co najmniej dwóch band – i **Leża** trwalszego niż obóz (faktoria, ruiny, jaskinie). Hersztowie mogą odejść lub obalić króla; zagrożeniem są też Zwierzoludzie, potwory i Leśne Gobliny. Królowie rządzą charakterem i reputacją, noszą barwne przydomki, mogą prowadzić przez agentów w miastach przemyt i haracze.\n\n**Charakterystyka banitów (k10):**\n\n| k10 | Osobowość | Motyw | Przestępstwo |\n|---|---|---|---|\n| 1 | Skryty | Przetrwanie | Obraza sądu (rzuć ponownie na pierwotny czyn) |\n| 2 | Idealista | Bogactwo | Unikanie podatków |\n| 3 | Czarujący | Emocje | Unikanie długów |\n| 4 | Kombinator | Wolność | Kradzież (ponad 50 ZK lub seria) |\n| 5 | Zaradny | Koleżeństwo | Morderstwo |\n| 6 | Lojalny | Rozpusta | Podpalenie |\n| 7 | Paranoik | Rozgłos | Poważne bluźnierstwo |\n| 8 | Samolubny | Rehabilitacja | Herezja |\n| 9 | Prostacki | Aspirujący herszt | Wynaturzenie (zwłoki, porwania, kanibalizm) |\n| 10 | Agresywny | Mroczny sekret | Znamię Chaosu |\n\n**Charakterystyka herszta (k10):**\n\n| k10 | Reputacja | Cel | Banda |\n|---|---|---|---|\n| 1 | Ostrożny | Emerytura | Drobne łobuzy |\n| 2 | Zuchwały | Uniknąć pojmania | Skłóceni opryszkowie |\n| 3 | Nieuchwytny | Wielki skok | Chytrzy rozbójnicy |\n| 4 | Ustosunkowany | Zorganizowana przestępczość | Weseli kompani |\n| 5 | Popularny | Opór polityczny | Groźni najeźdźcy |\n| 6 | Rozrzutny | Budowa obozu | Dżentelmeni od gościńca |\n| 7 | Lekkomyślny | Legendarny status | Podejrzane typy |\n| 8 | Zdyscyplinowany | Rządzić lennem | Sprytni kanciarze |\n| 9 | Bezwzględny | Siać zamęt | Wędrowni grabieżcy |\n| 10 | Mroczny cel | Mroczny pakt | Zatwardziali rzezimieszkowie |\n\n**Profile:**\n\n| Profil | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Banita (Brąz 2) | 4 | 45 | 40 | 40 | 45 | 30 | 30 | 30 | 35 | 30 | 30 | 15 |\n| Herszt Banitów (Brąz 4) | 4 | 50 | 45 | 45 | 50 | 35 | 30 | 30 | 35 | 30 | 30 | 15 |\n\n**Banita** – Pancerz 3 (7), Strzelanie (Łuk) +7 (50), Broń (Sztylet) +6, Broń (Miecz) +8; Opieka nad Zwierzętami 38, Atletyka 40, Charyzma 33, Opanowanie 45, Mocna Głowa 55, Unik 35, Odporność 55, Hazard 45, Plotkowanie 33, Leczenie 40, Zastraszanie 50, Wiedza (Okolica) 40, Broń Biała (Podstawowa) 60, Sztuka Przetrwania 45, Percepcja 35, Broń Zasięgowa (Łuki) 48, Skradanie (Wieś) 35; Strzelec Wyborowy, Włóczykij, Błyskotliwość, Traper, Niezwykle Odporny, Urodzony Wojownik; śpiwór, łuk z 10 strzałami, sztylet, kaptur, skórzany kaftan, 20 p, tarcza, miecz, namiot, krzesiwo.\n**Herszt** – Pancerz 5 (10), reszta Cech jak Banita; Atletyka 45, Opanowanie 50, Mocna Głowa 65, Unik 40, Odporność 65, Hazard 50, Plotkowanie 38, Leczenie 45, Zastraszanie 60, Intuicja 40, Dowodzenie 35, Wiedza (Okolica) 45, Broń Biała (Podstawowa) 70, Sztuka Przetrwania 50, Percepcja 45, Broń Zasięgowa (Łuki) 57, Jeździectwo (Konie) 35, Skradanie (Wieś) 40; Talenty jak Banita; banda banitów, hełm, 40 p, koń wierzchowy, kaftan kolczy z rękawami.\n\n(Żywotność Herszta wydrukowano jako 15; ze wzoru wychodzi 17.)",
+    "refs": [
+      { "src": "zslp", "page": 101, "to": "nadzoruje obóz" },
+      { "src": "zslp", "page": 102 },
+      { "src": "zslp", "page": 103 }
+    ],
+    "see": ["profesja-banita", "zslp-banici", "zslp-taktyka-zbojecka"]
+  },
+  {
+    "id": "zslp-poszukiwani",
+    "title": "Listy gończe – zaczątki przygód z banitami",
+    "category": "mg",
+    "kind": "lore",
+    "tags": ["zaczepki-przygod", "banici", "łowcy nagród"],
+    "places": ["altdorf", "reikwald", "carroburg"],
+    "groups": ["lotry", "slaanesh", "zielonoskorzy"],
+    "summary": "- **Poszukiwana: Ruda Gertruda (300 ZK)** – oszustka mistrzyni przebrań, zbiegła z Twierdzy Mundsen, podobno w Reikwaldzie. Łowczyni Nagród **Heidi Weiss** wynajmuje pomocników – tropy prowadzą do obozów banitów (Johannes Goblinie Ucho, Błękitna Strzała, Yuri Pięć Noży, Trollowy Oddech Schusterscholl), ale nie do Gertrudy, bo **Heidi to Gertruda**, która nasyła łowców na swoich rywali. Zdemaskowana proponuje układ.\n- **Poszukiwany: Pel z Furdienstu (150 ZK; mowa też o 100 ZK)** – napada na dyliżanse Kanonierskiego Ekspresu na grobli przez bagna między Altdorfem a Carroburgiem. Łowca **Kurdt Heinzmann** nie znajduje informatorów, bo Pel i jego zastępcy czczą **Slaanesha** i zaklęciami (np. Idylla) mącą ludziom w głowach.\n- **Poszukiwany: Hans Kowal (40 ZK)** – kowal z Mackendorfu, niesłusznie oskarżony przez barona, który na łożu śmierci to wyznał; po latach rozbojów wieś chce go żywego, by sama rozstrzygnąć sprawę.\n- **Bezpodstawny nakaz** – łowca **Wilhelm Wulfwitz** szuka pomocy przy „Jurgenie Kraście” koło Fielbach w Reikwaldzie; banita nie istnieje – starszyzna Fielbach wymyśliła nagrodę, by łowcy rozprawili się z goblinami z plemienia Pajęczego Szponu.",
+    "refs": [
+      { "src": "zslp", "page": 104 },
+      { "src": "zslp", "page": 109, "from": "BEZPODSTAWNY NAKAZ", "to": "może z kolei zostać wyznaczona nagroda" }
+    ],
+    "see": ["zslp-lowcy-nagrod", "zslp-losowe-nakazy"]
+  },
+  {
+    "id": "zslp-bertrand-zboj",
+    "title": "Bertrand Zbój – bretońska ludowa legenda",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["legendy", "banici"],
+    "places": ["bretonnia", "gory-szare"],
+    "groups": ["lotry", "zielonoskorzy"],
+    "summary": "Opowieść karczemna: baron z serca Bretonnii wyrusza po czarodziejski kielich i nie wraca; Orkowie łupią ziemie, a baronowa i jej tchórzliwy syn nic nie robią. Chłop **Bertrand** kocha córkę barona, zamkniętą przez brata w wieży; zwołuje chłopskie pospolite ruszenie i przepędza Orków łukiem. Baronowa okazuje się wiedźmą – z murów wyłazi skrzydlaty potwór i porywa księżniczkę; Bertrand trafia go w oko strzałą z lotkami z wroniego pióra i grotem z kła smoka, a **Hugo Maluśki** (wcale nie niziołek – kawał chłopa) łapie dziewczynę. Zamek płonie i grzebie potwora, baronową i jej rycerzy. Szlachcianka poślubia Bertranda, ale ten nie chce walczyć o rycerstwo (musiałby oddać łuk); z przyjaciółmi zabiera kosztowności z kapliczki i idzie żyć w lesie. Wędrują po kraju, bijąc Orków i pomagając – w zamian za pomoc szlachcie żądają roku bez podatków dla chłopów. Król Bretonnii chce Bertranda spotkać (uścisnąć dłoń czy zakuć?) i wysyła rycerzy, ale banda jest za sprytna.",
+    "refs": [
+      { "src": "zslp", "page": 105 }
+    ],
+    "see": ["zslp-banici"]
+  },
+  {
+    "id": "zslp-lowcy-nagrod",
+    "title": "Łowcy nagród – nakazy, warunki nagrody, taktyka i gildie",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["łowcy nagród", "prawo", "banici", "bn"],
+    "places": ["nuln", "averland", "ksiestwa-graniczne", "tilea"],
+    "groups": ["lowcy-czarownic", "lotry", "wedrowcy"],
+    "summary": "W Imperium każdy może przyjąć kontrakt – bez licencji i gildii, choć znani zawodowcy dostają więcej nakazów.\n\n**Konflikty jurysdykcji:** nakazy sądów imperialnych mają pierwszeństwo przed prowincjonalnymi; Imperialny Sąd Wojskowy stoi wyżej niż prowincjonalne. Łowca czarownic może przejąć banitę na stos; łowca nagród, który pierwszy go aresztował, może wynegocjować pisemne zeznanie łowcy czarownic jako dowód do nagrody.\n\n**Nakazy i listy gończe:** wystawiają sędziowie i szlachta; bywają stałe nagrody za Gobliny, Mutantów, Zwierzoludzi. Zlecenie bez nakazu – łowca nie ma obrony przy zarzucie morderstwa. Do nakazu dołącza się szkic i znaki szczególne. Łowcy licytują nakazy (wygrywa zwykle najpewniejszy, nie najtańszy), także grupowo. Ogólne listy gończe może zrealizować każdy, ale pojmanie lub zabicie niewłaściwej osoby jest przestępstwem.\n\n**Warunki nagrody:** często „tylko żywy” (dłużnicy, obraza sądu) – zabicie grozi oskarżeniem o morderstwo. Za martwego – **nienaruszona głowa** (przy okaleczonej twarzy – znaki szczególne; przy zniszczonym ciele – wiarygodni świadkowie). Bywają nakazy na samo wskazanie obozu.\n\n**Zawodowcy (Profesja Łowcy Nagród):** Poziom 1 (Szperacz) – odzyskuje skradzione dobra dla bogatych klientów, pomaga łowcom; ujęcie złodzieja bez nakazu jest nielegalne. **Poziom 2 wymaga co najmniej jednego aktywnego nakazu** (albo, za zgodą MG, odebranej nagrody z ogólnego listu). Poziom 3 – nakazy dzięki reputacji, banici go rozpoznają. Poziom 4 (Generał) – wystawia nakazy w imieniu szlachty, bywa mistrzem gildii.\n\n**Taktyka:** *Tropienie* – łapówki dla miejscowych (zasady Przekupstwa; po łapówce **+2 PS** do kolejnych Testów Plotkowania), potem Testy Plotkowania i Tropienia. *Pojmanie* – **Test Zastraszania przeciw Opanowaniu**, zwykle **Bardzo Trudny (−30)**, w korzystnych warunkach do Wymagającego (+0); uciekających – Broń Zasięgowa (Unieruchamiająca); walczących – np. Ogłuszenie. *Zabicie* – trafienia w głowę unika się: celowanie w tułów i kończyny z **−20** albo Talent **Cios Mierzony**; głowę odcina się bez rzutu, a opis z Tabeli Ran Krytycznych określa jej stan.\n\n**Zespoły:** samotnie ściga się pojedynczych banitów, na bandy łączy się siły; wynajęci szperacze i najemnicy chcą zapłaty bez względu na wynik. Łowców nie obowiązuje kodeks honorowy.\n\n**Gildie:** w Tilei, w Nuln (głównie Tileańczycy) i w Averlandzie (wyprawy do Księstw Granicznych); mistrz gildii to Generał Łowców Nagród. W miastach z gildią **tylko członkowie** mogą odbierać nagrody z ogólnych listów; bezprawne aresztowanie – zarzut napaści lub porwania, bezprawne zabicie – morderstwa.\n\n**Typowy Łowca Nagród (Srebro 3):** Sz 4, WW 45, US 40, S 30, Wt 45, I 30, Zw 40, Zr 30, Int 35, SW 30, Ogd 30, Żyw 12. Pancerz 1 (5), Strzelanie (Kusza) +9 (60), Broń (Miecz) +7. Atletyka 45, Przekupstwo 40, Charyzma 40, Opanowanie 35, Odporność 55, Plotkowanie 45, Targowanie 43, Zastraszanie 35, Intuicja 40, Dowodzenie 33, Broń Biała (Podstawowa) 60, Sztuka Przetrwania 45, Percepcja 40, Broń Zasięgowa (Łuki 43, Kusze 45, Unieruchamiająca 45), Tropienie 35. Strzelec Wyborowy, Nieustępliwy, Błyskotliwość, Ogłuszenie, Niezwykle Odporny, Urodzony Wojownik. Plecak z krzesiwem i kocem, kusza z 10 bełtami, sztylet, skórzany kaftan i hełm, kajdany, sieć, 15 s, lina, miecz, papiery nakazu.",
+    "refs": [
+      { "src": "zslp", "page": 106 },
+      { "src": "zslp", "page": 107 },
+      { "src": "zslp", "page": 108 }
+    ],
+    "see": ["profesja-lowczyni-nagrod", "zslp-losowe-nakazy", "zslp-brunner", "zslp-przekupstwo", "zslp-banici"]
+  },
+  {
+    "id": "zslp-losowe-nakazy",
+    "title": "Tabela nakazów łowców nagród",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["łowcy nagród", "tabele losowe", "prawo"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Kręcąc się po sądzie: **Wymagający (+0) Test Plotkowania** – dostępnych nakazów tyle, ile **+PS**. Rzuć k10 w każdej kolumnie (albo wybierz pod fabułę lub dobierz nagrodę do zbrodni).\n\n| k10 | Wystawca nakazu | Zbrodnie banity | Warunki nagrody |\n|---|---|---|---|\n| 1 | **Wójt miejski** – nadzoruje straż, podlega szlachcicowi | **Oszust** – niegroźny, trudny do rozpoznania | Na przesłuchanie. Tylko żywy. **5 ZK** |\n| 2 | **Sędzia Vereny** – tylko łowcy o dobrej reputacji | **Morderca** – bardzo niebezpieczny | Ku przestrodze. Żywy lub martwy. **5 ZK** |\n| 3 | **Sędzia miejski** – zasiada w radzie | **Rabuś** – łatwy do rozpoznania, trudny do znalezienia, ma wspólników | Zbieg przed sądem (średnie). Tylko żywy. **5 ZK** |\n| 4 | **Miejscowy szlachcic** | **Kanciarz** – wiele przebrań | Zbieg przed sądem (poważne). Tylko żywy. **8 ZK** |\n| 5 | **Przyjezdny szlachcic** – zbrodnia za granicą | **Włamywacz** – umie uciekać z aresztu | Zbieg przed sądem (haniebne). Tylko żywy. **10 ZK** |\n| 6 | **Kapitan strażników dróg** – listy gończe | **Podpalacz** – zostawia ślady, niezrównoważony lub polityczny | Zbieg z lochu (średnie). Żywy lub martwy. **8 ZK** |\n| 7 | **Kapitan strażników rzecznych** | **Kłusownik** – może mścić się na szlachcicu | Zbieg z lochu (poważne). Żywy lub martwy. **10 ZK** |\n| 8 | **Kapitan Straży** – podlega wójtowi lub radzie | **Heretyk** – były akolita lub kapłan, ma wyznawców | Zbieg z lochu (haniebne). Żywy lub martwy. **15 ZK** |\n| 9 | **Generał Łowców Nagród** – podzlecenie | **Mutant** – mógł zbiec do kolonii mutantów | Niesławny Herszt Banitów. Żywy lub martwy. **40 ZK** |\n| 10 | **Arcykapłan** – sędzia sądu świątynnego | **Kultysta** – wiedźma lub czarownik, ma wspólników | Osławiony Król Banitów. Żywy lub martwy. **80 ZK** |",
+    "refs": [
+      { "src": "zslp", "page": 109, "from": "Losowe nakazy" }
+    ],
+    "see": ["zslp-lowcy-nagrod", "zslp-poszukiwani"]
+  },
+  {
+    "id": "zslp-brunner",
+    "title": "Brunner – łowca nagród (patron lub nemezis)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "łowcy nagród", "patroni", "nemezis"],
+    "places": ["altdorf", "reikland", "gory-szare", "bretonnia", "tilea", "ksiestwa-graniczne"],
+    "groups": ["lotry", "wedrowcy"],
+    "summary": "**Ambicje:** wypełnić bieżący nakaz; utrzymać reputację wzorowego profesjonalisty. **Motyw:** przeżyć dość długo, by zbić fortunę.\n\nNajsłynniejszy łowca nagród Starego Świata: posępny, małomówny, z suchym humorem (uśmiecha się po sznapsie); podobno nikt mu nie uciekł. W Tilei znany z broszur Ehrharda Stoeckera – jedynego przyjaciela. Silne poczucie sprawiedliwości, zero litości. W walce: najpierw wielostrzałowy pistolet kuszowy na nadgarstku, potem wręcz; atakuje znienacka z pistoletu; wycofuje się i zawsze wraca. Wysoki, muskularny, w stalowym hełmie odsłaniającym tylko usta, poczerniona zbroja na brygantynie; broń zdobyta na wrogach. W rzeczywistości **von Drakenburg** (upadły ród) – nie rości sobie praw do tytułu.\n\n**Jako patron:** werbuje drużyny do najgroźniejszych łowów, ale może użyć ich jako przynęty; za postawioną kolejkę doradzi w sprawie nakazów, które odrzucił (rozpoznanie: Test Wiedzy (Okolica)). Nie rozdziela nakazów za prowizję – kojarzy łowców z urzędnikami. Nienawidzi skorumpowanej szlachty (ściga ją za darmo); bywa w sojuszu z banitą przeciw gorszemu złoczyńcy, a potem oddaje sprawiedliwości obu.\n\n**Jako nemezis:** ściga drużyny o dostatecznie złej sławie (z najemnymi łowcami); zgubić go można tylko dowodem, że oskarżyciel był skorumpowany. Pojedyncze Postacie-Banitów – dopiero od 3.–4. Poziomu Profesji. Najlepsze nakazy dostaje od objazdowego **sędziego Vaulkberga** (najsurowsze kary, kat-Ogr wyrywający kończyny, oprawcy w więzieniu Reiksfang w Altdorfie) – ściga tych, którzy mu się wymknęli, gdy nagroda wynosi **co najmniej 20 ZK**.\n\n**Czarny Książę:** legendarny król bandytów z nagrodą 5000 ZK okazał się **Dralaithem**, wojownikiem Mrocznych Elfów z warownią w Szarych Górach (armia Zwierzoludzi i Druchii). Brunner go pokonał, ale nie zabił – przywiózł głowę innego Druchii. Pogłoski o powrocie Księcia ściągną Brunnera.\n\n**Generał Łowców Nagród** – Punkty Przeznaczenia 2\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 63 | 57 | 48 | 57 | 61 | 35 | 34 | 45 | 38 | 26 | 23 |\n\n**Cechy:** Pancerz 3 (8), Strzelanie (Pistolet kuszowy) +7 (10), Broń (Sztylet) +6, Broń (Drakesmalice) +9. Pancerz wg lokacji: Głowa 2, Ręce 3, Korpus 4, Nogi 2.\n**Umiejętności:** Opieka nad Zwierzętami 55, Atletyka 50, Przekupstwo 46, Charyzma 46, Wspinaczka 58, Powożenie 40, Odporność 72, Wycena 50, Plotkowanie 43, Targowanie 46, Zastraszanie 63, Intuicja 81, Język (Bretoński 50, Tileański 55), Wiedza (Reikland 55, Księstwa Graniczne 55, Tilea 50, Prawo 50), Broń Biała (Podstawowa) 83, Sztuka Przetrwania 65, Percepcja 81, Broń Zasięgowa (Prochowa 72, Kusze 72, Unieruchamiająca 72, Miotana 67), Jeździectwo (Konie) 45, Pływanie 58, Tropienie 76.\n**Talenty:** Celny Strzał 2, Cios Mierzony, Wtargnięcie z Włamaniem 2, Prosto Między Oczy, Wróżba Losu („Twój kres nadejdzie u kresu wszechrzeczy”), Dwie Bronie, Nieustraszony (Banici), Twardziel, Strzelec Wyborowy, Czytanie/Pisanie, Nieustępliwy, Błyskotliwość, Obieżyświat, Czujny, Ogłuszenie, Mocne Plecy, Strzał Przebijający 2, Urodzony Wojownik.\n**Wyposażenie:** skórzana kurta, napierśnik z gromrilu, naramienniki i nagolenniki płytowe, hełm otwarty, skaveński wielostrzałowy pistolet kuszowy na naramienniku, bandolier z nożami, ukryty nóż do rzucania, pistolet (Wyśmienity), toporek, sztylet „Kat” (ząbkowany, do ścinania głów), miecz **Drakesmalice**, buty ze stalowymi noskami, lekki koń bojowy „Bies”, koń pociągowy „Skarbonka”, 4 pary kajdan, lina, nakazy, 5k10 ZK.\n**Drakesmalice:** magiczny miecz rodu von Drakenburg; w dłoni Brunnera staje w płomieniach – **+1 do Obrażeń**, trafiony cel otrzymuje Stan **Podpalenie**.",
+    "refs": [
+      { "src": "zslp", "page": 110 },
+      { "src": "zslp", "page": 111 }
+    ],
+    "see": ["zslp-lowcy-nagrod", "zslp-skazane-postacie"]
+  }
+]

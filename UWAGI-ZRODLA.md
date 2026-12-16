@@ -89,3 +89,12 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 76 / 80 | Bitwa o La Maisontaal | Data ataku Kemmlera to raz 2492 KI, raz 2491 KI. | Zapisano obie daty tam, gdzie występują. |
 | 83 / 88 | Cud Taala | „Rozdzierająca Łapa” w profilu Pedragara, „Rozszarpująca Łapa” w opisie Cudu. | Przyjęto „Rozszarpująca Łapa” z dopiskiem. |
 | 86 | Kapłan-Tropiciel Taala | Talent Czysta Dusza występuje na poziomie 3 i ponownie na poziomie 4. | Zapisano zgodnie ze źródłem, z dopiskiem. |
+| 98 / 96 | Przykład przekupstwa | Kradzież 2 ZK nazwana „drobną kradzieżą: Błahe”, a lista przestępstw Złodzieja uznaje kradzież powyżej 1 ZK za haniebną. | Zapisano przykład zgodnie z tekstem, z dopiskiem. |
+| 100 | Rabunek | W tekście został znacznik tłumacza „{wstawić odnośnik do tabeli sakiewki}”. | Pominięto; odesłano do Tabeli Zawartości Sakiewki (s. 28). |
+| 103 | Herszt Banitów | Żywotność wydrukowana jako 15; ze wzoru (S 45, Wt 50, SW 30) wychodzi 17. | Zostawiono 15 z dopiskiem. |
+| 104 | Pel z Furdienstu | Nagłówek podaje nagrodę 150 ZK, tekst mówi, że wzrosła do 100 ZK. | Zapisano obie kwoty. |
+| 108 / 111 | Typowy Łowca Nagród, Brunner | Żywotność 12 i 23; ze wzoru wychodzi 14 i 22 (Brunner z Twardzielem). | Zostawiono wartości z książki. |
+| 113 | Etapy podróży | Nagłówki kolumn tabeli są pomieszane w składzie. | Kolejność odtworzona z wartości (Szybkość, m/Rundę, mile/h, mile na Etap). |
+| 114 | Tabela pogody | Brak wiersza 12 (po 11 jest od razu 13). | Zapisano tabelę bez zmian, z dopiskiem. |
+| 116 / 118 | Wstęp do Wydarzeń w Dziczy, „Rozpadające się ruiny” | Tekst ucięty na prawym marginesie już w PDF. | Streszczono to, co czytelne. |
+| 125–127 | Choroby z jedzenia i wody | Nazwy „Cwałujące Trzewia” i „Galopująca Sraczka” na tę samą chorobę; „Krwawa Biegunka”. W polskiej podstawce to Smrodliwe Wiatry i Czerwonka. | Podano obie nazwy i odesłano do wpisów podstawki. |
