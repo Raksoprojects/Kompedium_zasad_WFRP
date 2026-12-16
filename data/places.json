@@ -87,6 +87,10 @@
   { "id": "trzesawiska-uhland", "name": "Trzęsawiska Uhland", "type": "bagna", "parent": "reikland", "aliases": ["Krukogłazy"] },
 
   { "id": "altdorf", "name": "Altdorf", "type": "miasto", "parent": "reikland", "aliases": ["Reikdorf"] },
+  { "id": "altdorf-poludnie", "name": "Altdorf – Południowy Brzeg", "type": "część miasta", "parent": "altdorf", "aliases": ["Southbank"] },
+  { "id": "altdorf-east-end", "name": "Altdorf – East End", "type": "część miasta", "parent": "altdorf" },
+  { "id": "altdorf-polnoc", "name": "Altdorf – Miasto Północne", "type": "część miasta", "parent": "altdorf", "aliases": ["City North"] },
+  { "id": "altdorf-podziemia", "name": "Altdorf – Podmiasto", "type": "podziemia", "parent": "altdorf", "aliases": ["Undercity"] },
   { "id": "ubersreik", "name": "Ubersreik", "type": "miasto", "parent": "reikland" },
   { "id": "bogenhafen", "name": "Bögenhafen", "type": "miasto", "parent": "reikland", "aliases": ["Bogenhafen"] },
   { "id": "auerswald", "name": "Auerswald", "type": "miasto", "parent": "reikland" },
