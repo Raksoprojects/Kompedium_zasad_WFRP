@@ -368,6 +368,13 @@ _Brak._
 - [Modyfikacje podstawki] **Śrut i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Śrut i proch (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### profesja-zlodziej
+
+- [Podręcznik główny] **Złodziej** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 108 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Kieszonkowiec – wariant Profesji Złodzieja** – Zwinne Stopy, Lekkie Palce, s. 27 (`Sources/4ed/Przetłumaczone_dodatki/Zwinne_Stopy_Lekkie_Palce_PL.pdf`)
+- [Oficjalne] **Włamywacz – wariant Profesji Złodzieja** – Zwinne Stopy, Lekkie Palce, s. 30 (`Sources/4ed/Przetłumaczone_dodatki/Zwinne_Stopy_Lekkie_Palce_PL.pdf`)
+- [Oficjalne] **Defraudant – wariant Profesji Złodzieja i losowe interesy** – Zwinne Stopy, Lekkie Palce, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Zwinne_Stopy_Lekkie_Palce_PL.pdf`)
+
 ### poscig
 
 - [Modyfikacje podstawki] **Skomplikowane pościgi (Pod Bronią)** – Pod Bronią, s. 128–130 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)

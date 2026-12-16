@@ -1,0 +1,45 @@
+[
+  {
+    "id": "zslp-rajfur-szarlatan-paser-przestoj",
+    "title": "Rajfurzy, szarlatani i paserzy w Przestoju – komplikacje Dochodu",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["pomiędzy przygodami", "dochód", "oszustwo", "tabele losowe", "paserstwo"],
+    "places": [],
+    "groups": ["lotry", "kult-ranalda"],
+    "summary": "Przy Zajęciu Dochód Rajfur, Szarlatan lub Paser bierze zwykły zarobek albo rzuca k10 na komplikacje (zwykle nie zmniejszają zarobku, niektóre tak). Komplikacje MG i gracz kształtują razem – mają **skomplikować**, nie zrujnować postać jednym rzutem.\n- **Rajfur** – działalność niecna, ale nie zawsze nielegalna; wpadka to utrata klientów i kontaktów, uwaga purytańskich kapłanów. Podlega Wydarzeniom **Obława na przestępców** i **Nów** (klientela kurczy się lub rośnie). Często handlarz informacji – za dużo przecieków czyni go ryzykiem.\n- **Szarlatan** – fałszywi weterani, leki na Czarną Nogę, „święte amulety”; przy Wydarzeniu **Złośliwa dolegliwość** (jeśli sam nie ma Krwawej Biegunki) Zajęcia Dochód w tym Przestoju dają **podwójny** zarobek.\n\n**Paser (k10):** 1 – żądanie zwrotu: Problematyczny (−10) Test Targowania albo połowa zarobku przepada; 2 – spalona kryjówka: w następnym Przestoju najpierw Pod podejrzeniem; 3–4 – gorący towar, którego rozpaczliwie szukają okradzeni; 5–6 – plotka (Plotki z półświatka); 7–8 – kontrabanda: narkotyki i trucizny z podręcznika za **¼ ceny** (Spit 1 ZK 5/– za 12/6); 9 – ukryte znalezisko: 2 rzuty w Tabeli zawartości sakiewki; 10 – przeklęty przedmiot: narażenie na Umiarkowane źródło Zepsucia.\n\n**Szarlatan (k10):** 1 – Ranaldyści (Zwodziciel) zwracają uwagę: wspólnicy albo figle; 2 – tragiczny klient zaufał fałszywym obietnicom – przyjaciele wpadną w furię; 3–4 – fanatyczny klient wierzy w twoje cuda i chodzi za tobą; 5–6 – plotka; 7–8 – długa gra: teraz nic, a udany Dochód w następnym Przestoju daje **k10× więcej**; 9 – potencjalny wspólnik: 1 s zaliczki na początek każdego Przestoju, przy Dochodzie k10: 1–9 +20% zarobku, 10 – ucieka z całością; 10 – herszt zwraca uwagę.\n\n**Rajfur (k10):** 1 – dług Dużej Przysługi (zawiodła dyskrecja); 2 – szantaż: 2 ZK do następnego Przestoju; 3–4 – przyjaciel z nizin: paser szuka kupca na kontrabandę, możliwy udział w zysku; 5–6 – plotka; 7–8 – dług wdzięczności (Duża Przysługa) wobec urażonego klienta; 9 – Kontakt: Testy Zajęcia Kontakt w tym Przestoju +1 PS; 10 – przyjaciel na wysokim stanowisku (hrabina czy Lektor zwiedzający slumsy).",
+    "refs": [
+      { "src": "zslp", "page": 38 },
+      { "src": "zslp", "page": 39 }
+    ],
+    "see": ["zajecie-dochod", "zslp-plotki-polswiatka", "zslp-paserstwo"]
+  },
+  {
+    "id": "zslp-plotki-polswiatka",
+    "title": "Plotki z półświatka (pomysły na przekręty i okazje)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["zaczepki-przygod", "oszustwo", "plotki", "przestępcy"],
+    "places": ["middenheim", "auerswald", "gory-szare", "kislev"],
+    "groups": ["lotry"],
+    "summary": "- **Pusta rezydencja** – dwór barona von Brunera rusza w letni objazd; klejnoty jadą z nimi, ale w domu zostaje garstka strażników i sporo bogactw.\n- **Żyła złota w Górach Szarych** – obrabowanie kopalni nic nie da, ale inwestorzy zapłacą za rzekomy udział.\n- **Skrzypce Ferringa** (Pod Żniwną Gęsią w Middenheim) – dama zostawia skrzypce w zastaw, wspólnik „rozpoznaje” cenny instrument i oferuje 500 koron, dama sprzedaje je karczmarzowi za 100 – podróbka warta koronę.\n- **Zamieszki dziś w nocy** – podatek od kapeluszy, pełnia, dobra pogoda: po co wybijać okna, skoro ktoś już przerzucił przez nie kocie łby?\n- **Po Duffie Lowhavenie** – herszt leży w płytkim grobie w Furdienst; nikt nie ściąga haraczu w biednej dzielnicy – do Mitterbst.\n- **Krasnoludzka Mennica** (Erengrad) – skrzynka z zegarem „zamienia szylinga w koronę” dwa razy dziennie; sprzedawana za 100 koron; potem omijaj Gildię Krasnoludzkich Inżynierów do końca życia.\n- **Spalona zagroda Kleinów** na trakcie na Auerswald – zwierzoludzie chcą bydła i jeńców, nie złota… a wiejscy gospodarze mają odłożone korony.\n- **Rozbiórka parowego mostu** – podając się za człowieka z Komisji, rozpuść wśród kowali wieść o zleceniu i zbieraj łapówki.\n- **Więzień z Estalii** – list od rzekomego szlachcica uwięzionego w Bilbali do bogatego karierowicza z prośbą o pieniądze na wolność (potrzebny znajomy na poczcie).",
+    "refs": [
+      { "src": "zslp", "page": 40 }
+    ],
+    "see": ["zslp-rajfur-szarlatan-paser-przestoj"]
+  },
+  {
+    "id": "zslp-paserstwo",
+    "title": "Zbywanie kradzionych dóbr – paserstwo",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["paserstwo", "handel", "wycena", "plotkowanie", "przestępcy"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Paserzy łączą półświatek z legalnym rynkiem; zwykle mają legalny interes jako przykrywkę (szmaciarze, kościarze, przekupnie z pchlego targu, karczmarze, łowcy złodziei, strażnicy). **W Przestoju** paserstwo to sposób sprzedaży łupów – przy cennych przedmiotach MG może dać premie do Zajęć Dochód lub Bankowość.\n\n**Lekcje paserstwa:** nabywca podejrzewający kradzież – **Wymagający (+0) Test Plotkowania lub Wyceny**, modyfikowany:\n\n| Wartość przedmiotu | Mod. | Czas od kradzieży | Mod. |\n|---|---|---|---|\n| 0–10 ZK | 0 | 1 miesiąc lub mniej | +10 |\n| 11–20 ZK | +10 | 1–6 miesięcy | 0 |\n| 21–30 ZK | +20 | 6–12 miesięcy | −10 |\n| 31–40 ZK | +30 | 1–2 lata | −20 |\n| 41 ZK lub więcej | +40 | 2 lata lub więcej | −30 |\n\n**Zacieranie śladów:**\n- **Spiłuj oznaczenia** (monogramy, inskrypcje) – Test Rzemiosła (rodzaj i trudność wg MG); sukces: nabywca ma **−2 PS** do Testu Plotkowania lub Wyceny.\n- **Bezpieczniej na złom** – tylko kamienie i metale szlachetne: **Wymagający (+0) Test Rzemiosła**; sukces – surowce warte **50%** oryginału, porażka – **25%**; nie do rozpoznania.\n- **Wyprawa za miasto** – wywiezienie rozpoznawalnego łupu (np. dzieła sztuki) tam, gdzie wieść jeszcze nie dotarła: Test Plotkowania nabywcy **−3 PS**.",
+    "refs": [
+      { "src": "zslp", "page": 41 }
+    ],
+    "see": ["zslp-rajfur-szarlatan-paser-przestoj", "profesja-paser"]
+  }
+]

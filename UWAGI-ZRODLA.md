@@ -73,3 +73,11 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 73 / 83 | Krasnoludzki browarnik | „Borgun” i „Borgan” Pianobrody. | Przyjęto „Borgun”. |
 | 75 | Ramka o Heinrichach | Wymienia „lorda Ericha von Brunera”, a lord Bruner ma na imię Heinrich. | Przyjęto „Heinrich von Bruner”. |
 | 80 / 84 | Profile BN-ów | Literówki w nagłówkach: „Siegrfried”, „Sebrny Liść”. | Poprawiono. |
+
+## Zwinne Stopy, Lekkie Palce
+
+| Strona | Miejsce | Uwaga | Jak potraktowano |
+|---|---|---|---|
+| 47–49 | Profile kontaktów | Wiersze statystyk są oderwane od bloków BN-ów: po dwa na stronę, bez nazw. | Przypisano je po wartościach Umiejętności (np. Zr 45 przy Kaligrafii 55 = Fałszerz). |
+| 52 | Tabela jakości kontaktu | Jakość „Słaba” daje taką samą karę −2 PS jak „Fatalna”; różni się tylko wartością bazową (35 zamiast 25). Prawdopodobnie miało być −1 PS. | Zapisano −2 PS zgodnie z tekstem, z dopiskiem. |
+| 53 | Tabela rozwoju kontaktu | Dwa wyniki, „Przyczajenie” i „Gnuśność”, mają ten sam przedział 34–39. | Zapisano oba wyniki z tym samym przedziałem, z dopiskiem; o wyborze decyduje MG. |

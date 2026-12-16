@@ -1,0 +1,59 @@
+[
+  {
+    "id": "zslp-kieszonkowstwo",
+    "title": "Kieszonkowstwo w grze",
+    "category": "umiejetnosci",
+    "kind": "zasada",
+    "tags": ["zwinne palce", "złodzieje", "kradzież", "percepcja", "test przeciwstawny"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Kradzież z kieszeni: **Przeciwstawny Test Zwinnych Palców / Percepcji** (z ofiarą; jeśli ktoś w pobliżu czujnie wypatruje kieszonkowców – osobny Test także przeciw niemu, a on decyduje, co zrobi z wiedzą, zwykle podnosi alarm).\n\n| PS kieszonkowca | Wynik |\n|---|---|\n| +1 lub więcej | Zdobywa przedmiot, ofiara nie wie o kradzieży |\n| Sukces bez PS | Zdobywa przedmiot, ale ofiara w ciągu **k10 Rund** orientuje się i podnosi krzyk |\n| Porażka bez PS | Nie zdobywa przedmiotu, ofiara nie wie o próbie |\n| −1 lub mniej | Nie zdobywa przedmiotu, ofiara wie o próbie |\n\n**Zawartość sakiewki:** zwykle monety odpowiadające Statusowi (Kupiec Srebro 5 – 5 s; Wieśniak Brąz 3 – 3 p) – tyle nosi większość ludzi. Opcjonalnie Tabela Zawartości Sakiewki i Tabela Dziwactw Ofiary (gdy kieszonkowiec nie zna ofiary).\n\nKieszonkowcy często zaczynają karierę złodzieja i są wynajmowani przez Fałszerzy i Szarlatanów, ale reszta półświatka patrzy na nich z góry; dobry kieszonkowiec to po trosze aktor czytający scenariusze ulicy.",
+    "refs": [
+      { "src": "zslp", "page": 27, "to": "Ruchliwe dłonie" }
+    ],
+    "see": ["zslp-kieszonkowiec", "zslp-zawartosc-sakiewki", "zslp-dziwactwa-ofiary", "umiejetnosc-zwinne-palce"]
+  },
+  {
+    "id": "zslp-kieszonkowiec",
+    "title": "Kieszonkowiec – wariant Profesji Złodzieja",
+    "category": "profesje",
+    "kind": "zasada",
+    "topic": "profesja-zlodziej",
+    "tags": ["profesje", "złodzieje", "kieszonkowcy"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Złodziej skupiony na kieszonkowstwie korzysta z Profesji Złodzieja z podręcznika ze zmianami na 1. Poziomie (Złodziejaszek):\n- **Umiejętności do wyboru:** Atletyka, Wspinaczka, Opanowanie, Unik, Odporność, Intuicja, Percepcja, Kuglarstwo (Komedianctwo), Zwinne Palce, Skradanie (Miasto).\n- **Talenty:** Ogłuszenie zamienia się na **Ruchliwe Dłonie**.",
+    "refs": [
+      { "src": "zslp", "page": 27, "from": "Profesja Kieszonkowca", "to": "Ruchliwe dłonie" }
+    ],
+    "see": ["profesja-zlodziej", "zslp-kieszonkowstwo"]
+  },
+  {
+    "id": "zslp-zawartosc-sakiewki",
+    "title": "Tabela zawartości sakiewki i obciążających artefaktów",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["złodzieje", "kradzież", "tabele losowe", "pieniądze"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "**Zawartość sakiewki (2k10):**\n\n| 2k10 | Wynik |\n|---|---|\n| 2 | **Coś obciążającego** – cenny, ale niebezpieczny lub kompromitujący przedmiot; rzuć na Obciążające Artefakty |\n| 3–4 | Mole – sakiewka pusta |\n| 5–6 | Bez grosza – jedna moneta wg Statusu |\n| 7 | Kościane kości – para kości warta 10 p |\n| 8–9 | Chusteczka z tafty, 1/– (k10 5+: monogram) |\n| 10–12 | Dzień wypłaty – dwa razy więcej pieniędzy niż zwykle |\n| 13 | Srebrny pierścień z gryfem, 3/– |\n| 14 | Jedwabna chusteczka, 3/6 (k10 5+: monogram) |\n| 15 | Skórzane rękawiczki, 4/– |\n| 16 | Srebrny pierścień z rubinem, 5/– |\n| 17 | Srebrna odznaka z młotem Sigmara, 6/8 |\n| 18 | Rozrzutnik – monety w liczbie 2× Status + k10 monet |\n| 19 | Flakonik perfum ze srebrnym korkiem, 10/– |\n| 20 | Sznur pereł z Miragliano, 10/– |\n\n**Obciążający artefakt (2k10):**\n\n| 2k10 | Wynik |\n|---|---|\n| 2 | Bryłka spaczenia w szkatułce wyłożonej ołowiem – Umiarkowane źródło Zepsucia, wart 3 ZK |\n| 3–4 | Srebrna odznaka zakazanego kultu (Khaine, Stromfels, Chaos) – samo posiadanie może być przestępstwem; nabywca da 6/8 |\n| 5 | Wywrotowy traktat (kloszowszczycy z Altdorfu, Nowi Millenaryści z Middenheim) |\n| 6 | Tajemniczy zaszyfrowany dokument (siatka szpiegowska jak Kroczący we Mgle, zlecenie dla zabójcy) |\n| 7–9 | Śmiejący proszek (Rozkosz Ranalda), k10 dawek po 18/– |\n| 10–12 | Gorący towar – pierścień z szafirem 5/–, zdobyty nieuczciwie przez ofiarę |\n| 13–15 | Srebrna odznaka brutalnego gangu (Haki, Ryby z Altdorfu), 6/8 – ludzie nienawidzą lub boją się noszących |\n| 16–17 | Kościana relikwia – trofeum albo przedmiot nekromanckiego rytuału |\n| 18 | Tajemnicza fiolka – trunek albo magiczny eliksir (Wiatry Magii) |\n| 19 | Drogokamień – esencja dusz zmarłych elfów, pomaga w nawigacji; elfy mogą wynagrodzić zwrot |\n| 20 | Fiolka czarnego lotosu – 2 dawki na ostrze |",
+    "refs": [
+      { "src": "zslp", "page": 28 }
+    ],
+    "see": ["zslp-kieszonkowstwo"]
+  },
+  {
+    "id": "zslp-dziwactwa-ofiary",
+    "title": "Tabela dziwactw ofiary (kradzieże)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["złodzieje", "kradzież", "tabele losowe"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "| 2k10 | Dziwactwo |\n|---|---|\n| 2 | **Stara znajomość** – ofiara mgliście zna Postać; Trudny (−20) Test Percepcji, by dostrzec błysk rozpoznania |\n| 3 | **Niesamowita zdolność** – Psychometria, Jasnowidz, uczeń czarodzieja lub wiedźmy |\n| 4 | **Przyjaciele w półświatku** – banda chroniąca ofiarę nie ucieszy się |\n| 5 | **Utracona część ciała** – k10: 1–3 noga, 4–6 ręka, 7–8 oczy, 9 język, 10 uszy |\n| 6 | **Fałszywa sakiewka** z dwoma pensami (grubsze monety w skarpecie); k10 = 1: zatruta igła – Zatrucie dla biorącego bez Wymagającego (+0) Testu Percepcji |\n| 7 | **Niczego nie podejrzewa** – Testy Percepcji ofiary −1 PS |\n| 8 | **Odurzona** – rzut na Śmierdzącego Ochlapusa albo efekty dziwokorzenia |\n| 9 | **Weteran** – Cecha Elita |\n| 10 | **Twardy klient** – Cecha Siłacz |\n| 11 | **Ostrożna** – Punkt Szczęścia na przerzut Testu chroniącego przed kradzieżą |\n| 12 | **Bystrzak** – Cecha Sprytny |\n| 13 | **Kiepskie samopoczucie** – Swędząca Ospa; Przeciętny (+20) Test Percepcji, by zauważyć pęcherze |\n| 14 | **Przyszły patron** – może kiedyś dać pracę lub pomoc |\n| 15 | **Nerwowy** – Testy Percepcji +1 PS |\n| 16 | **Rzezimieszek** – sam kradnie; może okraść kieszonkowca |\n| 17 | **Przyjaciele na wysokich stołkach** – sługa szlachcica, wampira, szpieg, kultysta |\n| 18 | **Mściwa** – wszelkimi środkami szuka sprawcy i sądu (krasnoludy domyślnie) |\n| 19 | **Chora** – wczesna Czarna Zaraza i pchły; Wymagający (+0) Test Percepcji, by uniknąć testu na zarażenie |\n| 20 | **Mutant** – ukryta mutacja (k10: 1–2 zwierzęce nogi, 3–4 otyłość, 5–6 wychudzenie, 7–8 dodatkowe stawy w nogach, 9–10 kępki piór) |",
+    "refs": [
+      { "src": "zslp", "page": 29 }
+    ],
+    "see": ["zslp-kieszonkowstwo"]
+  }
+]

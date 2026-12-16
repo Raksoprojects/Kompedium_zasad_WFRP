@@ -1,0 +1,102 @@
+[
+  {
+    "id": "zslp-defraudant",
+    "title": "Defraudant – wariant Profesji Złodzieja i losowe interesy",
+    "category": "profesje",
+    "kind": "zasada",
+    "topic": "profesja-zlodziej",
+    "tags": ["profesje", "złodzieje", "defraudanci", "talenty"],
+    "places": [],
+    "groups": ["lotry", "mieszczanie"],
+    "summary": "Defraudanci pracują na legalnych posadach (często jako sumienni urzędnicy) i tkają sieć liczb, by ukryć kradzież; zdemaskowani – wykluczenie i zemsta, więc wielu przechodzi do pełnoetatowego złodziejstwa lub doradza hersztom.\n- **Ostrożny rodzaj przestępstwa:** w Testach Ogłady traktowani jak **Srebro 1**; nie mogą używać Talentu Przestępca, chyba że ujawnili swą naturę rozmówcy.\n- **Przestój:** Defraudant niezadający się z przestępcami jest pod każdym względem **Mieszczaninem**, nie Łotrem – nie dotyczą go Obława na przestępców ani Nów.\n- **Losowe interesy:** zamiast wymyślać interes do Talentu Defraudant, MG rzuca 3 razy k10; Defraudant może zamiast pieniędzy wynieść towar o wylosowanej wartości.\n\n| k10 | Towar | Zarobek z każdej defraudacji | Int pracodawcy |\n|---|---|---|---|\n| 1–2 | Zboże | 2k10+PS p | 31 / 33 |\n| 3–4 | Drewno | 2k10+PS p | 35 / 38 |\n| 5 | Wełna | 2k10+PS p | 40 |\n| 6 | Wełna | k10+PS s | 42 |\n| 7 | Broń | k10+PS s | 45 |\n| 8 | Metal | k10+PS s | 48 |\n| 9 | Wino | 1+PS ZK | 50 |\n| 10 | Zbytki | 1+PS ZK | 55 |\n\n**Zmiany Profesji Złodzieja:**\n- **1. Złodziejaszek:** Cecha Zwinność → **Inteligencja**; Umiejętności do wyboru: Przekupstwo, Charyzma, Opanowanie, Unik, Odporność, Plotkowanie, Targowanie, Intuicja, Percepcja, Skradanie (Miasto); Talenty: Ulicznik → Łapówkarz, Przestępca → **Defraudant**, Ogłuszenie → Czytanie/Pisanie; Wyposażenie może zastąpić przybory do pisania i liczydło.\n- **2. Złodziej:** Wtargnięcie z Włamaniem → Numizmatyka, Etykieta (Przestępcy) → Etykieta (Członkowie Gildii), Cień → Gadanina.\n- **3. Mistrz Złodziei:** Widzenie w Ciemności → Żyłka Handlowa, Zejście z Linii → Błyskotliwość, Traper → Geniusz Arytmetyczny.\n- **4. Koci Włamywacz:** Na Cztery Łapy → Intrygant, Wyborny Wspinacz → Gładkie Słówka, Silne Nogi → Szczęście.",
+    "refs": [
+      { "src": "zslp", "page": 42 }
+    ],
+    "see": ["profesja-zlodziej", "talent-defraudant"]
+  },
+  {
+    "id": "zajecie-zslp-czarny-rynek",
+    "title": "Czarny rynek (Zajęcie przestępcze)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "handel", "przestępcy", "targowanie"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Przedmioty, które gdzie indziej budziłyby podejrzenia (grimuary nekromantyczne, zakazana bretońska brandy, narzędzia fachu). **Kupno:** Wymagający (+0) Test Targowania – sukces: kontakty znajdują przedmiot, ale cena rośnie o **dwukrotność** zwykłej wartości. **Sprzedaż** (Paserzy i Rajfurzy, nielegalne przedmioty): Wymagający (+0) Test Targowania – **połowa** standardowej wartości, +10% za każde dodatkowe 2 PS. Zajęcie dostępne dla każdej Postaci.",
+    "refs": [
+      { "src": "zslp", "page": 43, "from": "Czarny rynek", "to": "każde dodatkowe 2 PS" }
+    ],
+    "see": ["zslp-paserstwo", "zajecie-zslp-jaskinia-hazardu"]
+  },
+  {
+    "id": "zajecie-zslp-jaskinia-hazardu",
+    "title": "Jaskinia hazardu (Zajęcie przestępcze)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "hazard"],
+    "places": [],
+    "groups": ["lotry", "kult-ranalda"],
+    "summary": "Stolik do „Znajdź Cesarzową”, walka teriera z olbrzymim szczurem, kości w zaułku. Nie można go podjąć po Zajęciu Bankowość. Określ rodzaj hazardu i **stawkę**, potem **Trudny (−20) Test Hazardu**: sukces – odzyskujesz stawkę **+ drugie tyle za każdy PS**; porażka – tracisz stawkę i jesteś winien domowi gry **dług równy stawce za każdy ujemny PS**.\n\nZaczepka **Pieniądze w banku:** po wpłacie BG spotykają rzekomego bankiera z „okazją inwestycyjną”; wracając, zastają wściekły tłum – pieniądze przepadły, a prawdziwego bankiera zaraz rozszarpie motłoch.",
+    "refs": [
+      { "src": "zslp", "page": 43, "from": "Jaskinia hazardu" }
+    ],
+    "see": ["cdnn-gry-karczemne", "zajecie-zslp-czarny-rynek"]
+  },
+  {
+    "id": "zajecie-zslp-podstawiona-tozsamosc",
+    "title": "Podstawione tożsamości (Zajęcie przestępcze)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "przebranie", "oszustwo", "status"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Wybierz tożsamość na pewien czas. Jeśli ma wyższy Status niż twój – wydaj kwotę równą całemu Zajęciu Dochód **za każdy poziom różnicy Statusu**. Następnie **Problematyczny (−10) Test Występów (Aktorstwo)**: sukces – w następnej przygodzie w tej tożsamości Testy Charyzmy i Występów **+2 PS**, a Postać bez Talentu **Sekretna Tożsamość** traktuje się, jakby go miała (o ile przygoda dzieje się w tym regionie). Podszywanie się pod sławę (Karl Franz, Detlef Sierck) – znacznie trudniej.",
+    "refs": [
+      { "src": "zslp", "page": 43, "from": "Podstawione tożsamości", "to": "trudność Testu Występów (Aktorstwo)" }
+    ],
+    "see": ["talent-sekretna-tozsamosc"]
+  },
+  {
+    "id": "zajecie-zslp-kampania-szeptana",
+    "title": "Kampania szeptana (Zajęcie przestępcze)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "plotki", "status", "charyzma"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Rozpuszczanie plotek, by podnieść lub obniżyć czyjś Status: **Trudny (−20) Test Charyzmy**. Sukces – Status celu **±1 poziom na tydzień**; każde dodatkowe +2 PS dodaje plotce szczegół. Każde −2 PS porażki – ludzie wierzą w coś przeciwnego (zamiast obniżenia – podniesienie). Imponująca Porażka lub gorsza – Postać zyskuje opinię plotkarza.",
+    "refs": [
+      { "src": "zslp", "page": 43, "from": "Kampania szeptana", "to": "opinię plotkarza" }
+    ],
+    "see": ["status-zarabianie"]
+  },
+  {
+    "id": "profesja-falszerz",
+    "title": "Fałszerz",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "fałszerstwo", "oszustwo", "sztuka"],
+    "places": [],
+    "groups": ["lotry"],
+    "facts": { "Klasa": "Łotry", "Rasy": "krasnolud, niziołek, wysoki elf, człowiek, leśny elf", "Ścieżka": "Oszust (Brąz 2) → Fałszerz (Srebro 1) → Podrabiacz (Srebro 4) → Mistrz Podrabiaczy (Złoto 2)" },
+    "summary": "*Masz artystyczny dar, który pozwala ci z przekonującą precyzją naśladować artystyczne dary innych.*\n\n**1. Oszust** – Brąz 2\n- **Cechy:** Wytrzymałość, Inicjatywa, Zręczność\n- **Umiejętności:** Sztuka (dowolna), Opanowanie, Mocna Głowa, Plotkowanie, Targowanie, Intuicja, Percepcja, Zwinne Palce, Skradanie (Miasto), Rzemiosło (Artysta lub Kowalstwo)\n- **Talenty:** Talent Artystyczny, Wytwórca (Rzemiosło), Przestępca, Numizmatyka\n- **Wyposażenie:** forma do monet (dowolna waluta), Narzędzia Pracy\n\n**2. Fałszerz** – Srebro 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Sztuka (dowolna), Przekupstwo, Charyzma, Wycena, Hazard, Sekretne Znaki (Złodziei)\n- **Talenty:** Łapówkarz, Zręczny, Czytanie/Pisanie, Złota Rączka\n- **Wyposażenie:** przybory kaligraficzne\n\n**3. Podrabiacz** – Srebro 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Wiedza (Sztuka), Wiedza (Heraldyka), Badania Naukowe, Rzemiosło (dowolne)\n- **Talenty:** Wyczulony Zmysł (dowolny), Żyłka Handlowa, Błyskotliwość, Geniusz Arytmetyczny\n- **Wyposażenie:** przybory artysty, warsztat, kontakt: Szarlatan\n\n**4. Mistrz Podrabiaczy** – Złoto 2\n- **Cechy:** Inteligencja\n- **Umiejętności:** Dowodzenie, Wiedza (Historia)\n- **Talenty:** Szycha, Arcydzieło, Mistrz Rzemiosła (dowolne), Intrygant\n- **Wyposażenie:** 2 podwładnych Szarlatanów, sfałszowana licencja gildii, ubranie dobrej jakości\n\nRzemieślnicy podróbek: od obcinania monet po podrabianie pism kupców i pieczęci elektorów, obrazów i rzeźb. Rzadko pracują sami – współpracują z rozprowadzającymi. Zasady fałszerstw – osobny wpis.\n\n(Cechy schematu odczytane z grafiki: poziom 1 – Wt, I, Zr; 2 – SW; 3 – Ogd; 4 – Int.)",
+    "refs": [
+      { "src": "zslp", "page": 44 }
+    ],
+    "see": ["zslp-falszerstwa", "profesja-szarlatan"]
+  },
+  {
+    "id": "zslp-falszerstwa",
+    "title": "Fałszerstwa: dokumenty i pieczęcie, dzieła sztuki, monety",
+    "category": "umiejetnosci",
+    "kind": "zasada",
+    "tags": ["fałszerstwo", "sztuka", "rzemiosło", "pieniądze", "test wydłużony"],
+    "places": ["averland", "nuln"],
+    "groups": ["lotry"],
+    "summary": "Fałszerz może wykonywać te prace w przygodzie i w ramach Zajęcia Dochód.\n\n**Fałszywe dokumenty i pieczęcie** – trzeba znać oryginał. **Problematyczny (−10) Test Sztuki** (Kaligrafia, Grawerstwo lub Rzeźbiarstwo), zwykle tydzień pracy. Sukces – fałszerstwo rozpozna tylko **Bardzo Trudny (−30) Test Percepcji**; porażka – **Wymagający (+0)**. (Przykład: złodzieje wywieźli w Averlandzie posąg Marlene von Alptraum na „nakaz” Mariusa Leitdorfa – hrabia nie pamiętał, czy go wydał.)\n\n**Podrabiane dzieła sztuki** – Zajęcie Konsultacja z ekspertem, by dotrzeć do oryginału; Wydłużony Test Sztuki na zbadanie (PS i czas wg MG); potem **Trudny (−20) Wydłużony Test Sztuki** na wykonanie. Notuj poziomy porażki – im więcej, tym łatwiej rozpoznać fałszerstwo. Niezadowolony może zacząć od nowa z **+1 PS** za ćwiczenia.\n\n**Fałszywe monety** – nowa forma: dzień pracy i **Trudny (−20) Test Rzemiosła (Artysta lub Kowalstwo)**. Bicie: ¼ uncji kruszcu na monetę, dzień pracy, **Wymagający (+0) Test Rzemiosła** – sukces: do **50 monet**; porażka: monety z widocznymi wadami (np. szylingi z Nuln z 2510 KI z głową Emmanuelle po obu stronach) – płacenie nimi to **Przeciwstawny Test Zwinnych Palców / Percepcji**. Kupcy odmawiają przyjęcia, rzadko robią larum, ale recydywistę szybko zgłoszą.",
+    "refs": [
+      { "src": "zslp", "page": 45 }
+    ],
+    "see": ["profesja-falszerz", "zajecie-porada"]
+  }
+]

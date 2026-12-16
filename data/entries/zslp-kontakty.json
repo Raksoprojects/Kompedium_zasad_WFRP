@@ -1,0 +1,93 @@
+[
+  {
+    "id": "zslp-kontakty",
+    "title": "Kontakty w półświatku – przypadkowe i stałe",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["kontakty", "przestępcy", "plotkowanie", "łotry"],
+    "places": [],
+    "groups": ["lotry", "kult-ranalda"],
+    "summary": "Zawodowi przestępcy potrzebują sieci kontaktów (paserzy, pośrednicy informacji, kryjówki) – niekoniecznie przestępców. Dwa sposoby:\n- **Kontakty przypadkowe** (w trakcie gry): opisz osobę lub rolę i wykonaj **Przeciętny (+20) Test Plotkowania** – sukces: imię miejscowej osoby najlepiej nadającej się do pomocy. Łatwiej, gdy postać jest znana lub w gęsto zaludnionym miejscu; trudniej, gdy obca, nielubiana lub na odludziu. Kompetencję, zaufanie i chęć współpracy ustala MG.\n- **Kontakty stałe** – Zajęcie Nawiązanie Kontaktu; opisane jakością usług i relacji, rozwijane tabelą rozwoju.\n\n**Kapłani Ranalda** to wyśmienite kontakty: rozległe znajomości, nie spiorą cię ani nie wydadzą władzom. Wyznawcy Nocnego Włóczęgi i Zwodziciela służą fachową wiedzą przestępczą, wyznawcy Opiekuna najlepiej wiedzą, co dzieje się w okolicy; w kapliczkach bywają skrytki na kontrabandę i ludzi.",
+    "refs": [
+      { "src": "zslp", "page": 46 }
+    ],
+    "see": ["zajecie-zslp-nawiazanie-kontaktu", "zslp-jakosc-kontaktu", "zslp-rozwoj-kontaktu", "zslp-przykladowe-kontakty"]
+  },
+  {
+    "id": "zajecie-zslp-nawiazanie-kontaktu",
+    "title": "Nawiązanie Kontaktu (nowe Zajęcie)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "kontakty", "plotkowanie"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "**Określ Kontakt:** powiedz MG, co Kontakt ma robić dla postaci (np. strażnik bramy przymykający oko na przemyt, zadłużony pisarz sądowy z dostępem do akt) – pomaga to ustalić jego Status. Następnie **Problematyczny (−10) Test Plotkowania** i wydatek odpowiadający **Statusowi Kontaktu**. Sukces – znajomość nawiązana; porażka – można spróbować w kolejnym Zajęciu.\n\n**Rozbuduj Kontakt (MG):** najlepiej wykorzystać istniejącego BN-a; nowy ma dodawać koloryt i uzupełniać umiejętności postaci, nie rozwiązywać za nią problemów. Kontakty się specjalizują (paser zna swój krąg klientów, ale i ich plotki). Potrzebne co najmniej: imię, opis, kogo ciekawego zna, wartości najważniejszych umiejętności (Jakość Kontaktu); rasa, wiek, umiejętności i majątek wg rozdziału Postać.\n\n**Dodatkowe Zajęcie** zainwestowane w istniejący Kontakt przesuwa **Jakość Relacji o jeden stopień w dół tabeli**, czyli na lepszą (np. z Niepewnej na Przeciętną).",
+    "refs": [
+      { "src": "zslp", "page": 50, "from": "NOWE ZAJĘCIE" },
+      { "src": "zslp", "page": 50, "to": "Przykładowe kontakty" },
+      { "src": "zslp", "page": 52, "from": "Zainwestowanie w Kontakt", "to": "z Niepewnej na Przeciętną" }
+    ],
+    "see": ["zslp-kontakty", "zslp-jakosc-kontaktu"]
+  },
+  {
+    "id": "zslp-jakosc-kontaktu",
+    "title": "Tabela jakości kontaktu (usługi i relacja)",
+    "category": "pomiedzy",
+    "kind": "tabela",
+    "tags": ["kontakty", "tabele losowe"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "MG rzuca k10 albo wybiera. Domyślnie kontakty nie są wrogie ani skrajnie niekompetentne, ale nie są też geniuszami gotowymi oddać za postać życie.\n\n| k10 | Jakość usług | Jakość relacji |\n|---|---|---|\n| 1 | **Fatalna** – fałszywe informacje, pękające wytrychy, brak nabywców, zalana kryjówka; sam może trafić do aresztu. Testy **−2 PS** (bez statystyk: wartość **25**) | **Chłodna** – pracuje niechętnie, przesłuchiwany wyda postać |\n| 2–3 | **Słaba** – sprawny, ale nijaki; informacje bez szczegółów, fałszerstwa przejdą tylko pobieżną kontrolę; straż może go już mieć na oku. Testy −2 PS (bez statystyk: **35**) | **Niepewna** – zwykle można polegać, czasem zawodzi |\n| 4–7 | **Przyzwoita** – fałszerstwa przejdą rzetelną kontrolę, paser płaci uczciwie, informacje trafne w zarysie | **Przeciętna** – można ufać, ale nie zaryzykuje własnej skóry |\n| 8–9 | **Znakomita** – podróbki przejdą dokładną kontrolę, paser płaci z nawiązką, informacje wyczerpujące. Testy **+1 PS** (bez statystyk: **55**) | **Dobra** – szczerze życzliwy, pomoże nawet bez prośby |\n| 10 | **Wspaniała** – informacje z istotnymi szczegółami, o które nikt nie pytał; sprzęt znakomity; kryjówki bezpieczne i luksusowe. Testy **+2 PS** (bez statystyk: **65**) | **Solidna** – ciepłe uczucia, zawsze pomaga, nigdy dobrowolnie nie zdradzi |\n\n(Książka daje „Słabej” tę samą karę −2 PS co „Fatalnej”, ale inną wartość bazową.)",
+    "refs": [
+      { "src": "zslp", "page": 52 }
+    ],
+    "see": ["zslp-kontakty", "zslp-rozwoj-kontaktu"]
+  },
+  {
+    "id": "zslp-rozwoj-kontaktu",
+    "title": "Tabela rozwoju kontaktu (utrzymywanie kontaktów)",
+    "category": "pomiedzy",
+    "kind": "tabela",
+    "tags": ["kontakty", "tabele losowe", "pomiędzy przygodami"],
+    "places": [],
+    "groups": ["lotry", "skaveni"],
+    "summary": "Kontakty też się zmieniają – MG sprawdza ich losy (k100) między przygodami; jeśli postacie się nimi nie interesują, relacje więdną. MG może pominąć negatywne wyniki.\n\n| k100 | Wynik |\n|---|---|\n| 01–33 | **Spokój** – bez zmian |\n| 34–39 | **Przyczajenie** – zmienił lokum, by umknąć rywalom lub władzom; odnalezienie wymaga wysiłku |\n| 34–39 | **Gnuśność** – Jakość Usług −1 poziom (w książce ten sam przedział co Przyczajenie) |\n| 40–44 | **Przejęcie przez gang** – zmuszony do pracy dla gangu (albo przechodzi do rozłamowców/rywali); może polecić gangowi postacie |\n| 45–48 | **Podejrzany klient** – rywalizujący gang, sekta rewolucyjna, nekromanta, kultysta, nawet skaven |\n| 49–54 | **Ciężkie czasy** – prosi o pożyczkę |\n| 55–59 | **Choroba** – Swędząca Ospa, zaraża przez k10 tygodni |\n| 60–64 | **Spaczający wpływ** – styka się z Umiarkowanym źródłem Zepsucia |\n| 65–69 | **Obserwacja** – straż lub gang śledzi gości; spotkanie: 33% szans, że zostanie zauważone |\n| 70–73 | **Nawrócenie** – nowe podejście: zasady Ranalda, sprawa rewolucyjna albo mroczniejsza potęga |\n| 74–78 | **Co z oczu…** – jeśli postać się nie odzywała od ostatniego rzutu, Jakość Relacji −1 stopień |\n| 79–83 | **Za kratami** – 2k10 miesięcy lochu |\n| 84–89 | **Pilny uczeń** – Jakość Usług +1 stopień |\n| 90–93 | **Na nowe śmieci** – przeprowadzka do innego miasta (Sekretne Znaki, wieść przez znajomych albo zniknięcie) |\n| 94–97 | **Na prostą** – porzuca przestępstwo; przy dobrej relacji da się namówić na usługę |\n| 98–00 | **Uwikłany w przemoc** – napaść rywali, losowa Rana Krytyczna (może zginąć) |",
+    "refs": [
+      { "src": "zslp", "page": 53 }
+    ],
+    "see": ["zslp-jakosc-kontaktu"]
+  },
+  {
+    "id": "zslp-przykladowe-kontakty",
+    "title": "Przykładowe kontakty w półświatku (profile i postacie)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "kontakty", "przestępcy", "zaczepki-przygod"],
+    "places": ["altdorf", "drakwald", "marienburg", "nuln", "middenheim"],
+    "groups": ["lotry", "krasnoludy", "wysokie-elfy"],
+    "summary": "**Typy kontaktów:** fałszerze (przepustki, zezwolenia przemytników, certyfikaty dzieł sztuki, nawet licencje magii; czas i cena rosną z jakością i nietypowością zlecenia), paserzy (wartość = sieć klientów; specjalizacja – pasera szlachty nie obchodzi wełna, sklepikarz nie kupi popiersia Vereny dłuta Leonarda; bywają zleceniodawcami), pośrednicy informacji (służba, pisarze, strażnicy; opłata stała, udział albo miesięczny abonament gangu), osiłki (wystarczy groźny wygląd; zawodowiec używa tyle siły, ile trzeba), kryjówki (dyskretni karczmarze, shallyanki, strychy; fałszywe ściany, znajomi przemytnicy; Wyspa Węgorzy w Altdorfie, Dzielnica Nędzy w Nuln, Ostwald w Middenheim), samozwańcy (szkolenie w nowej tożsamości: wiedza, akcent, maniery – np. kupiec winny z Wurtbadu odróżnia Rubin z Loningbruck od Wurtbadzkiego Weißweinu).\n\n| Kontakt (Status) | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Paser (Srebro 2) | 4 | 30 | 30 | 30 | 30 | 40 | 40 | 40 | 35 | 30 | 45 | 12 |\n| Fałszerz (Srebro 1) | 4 | 30 | 30 | 30 | 40 | 40 | 30 | 45 | 40 | 30 | 35 | 14 |\n| Haracznik (Brąz 5) | 4 | 40 | 30 | 40 | 40 | 30 | 30 | 35 | 35 | 30 | 40 | 12 |\n| Rajfur (Brąz 3) | 4 | 30 | 30 | 30 | 30 | 35 | 40 | 45 | 35 | 30 | 45 | 12 |\n| Szarlatan (Brąz 5) | 4 | 30 | 30 | 30 | 30 | 40 | 30 | 45 | 35 | 35 | 45 | 12 |\n| Właściciel kryjówki – mieszczanin (Srebro 2) | 4 | 30 | 30 | 30 | 30 | 35 | 40 | 35 | 45 | 30 | 45 | 12 |\n\n(Przypisanie wierszy statystyk do kontaktów ustalone z wartości Umiejętności – w składzie są oderwane od opisów.)\n\n- **Paser:** Charyzma 60, Plotkowanie 60, Targowanie 58, Wycena 50, Unik 50, Rzemiosło (Grawerstwo) 45, Sekretne Znaki (Złodziei) 40; sztylet +5, miecz +7; Chodu!, Towarzyski, Zręczny, Numizmatyka, Błyskotliwość, Charyzmatyczny; lupa, 10 s, kradzione dobra za 15 s, Narzędzia (Grawer).\n- **Fałszerz:** Sztuka (Kaligrafia 55, Malarstwo 40), Wycena 50, Plotkowanie 50, Mocna Głowa 50, Intuicja 50, Percepcja 50; sztylet +5; Talent Artystyczny, Chodu!, Zręczny, Błyskotliwość, Charyzmatyczny; forma do monet, Narzędzia (Kaligraf, Malarz).\n- **Haracznik:** Pancerz 2, sztylet +7, miecz +9; Przekupstwo 45, Charyzma 50, Zastraszanie 50, Odporność 50, Broń Biała (Podstawowa 48, Bijatyka 50), Język (Tileański) 40; Chodu!, Zręczny, Błyskotliwość, Silny Cios, Charyzmatyczny; kastet, skórzana kurta, kaftan kolczy, 25 p.\n- **Rajfur:** Charyzma 60, Plotkowanie 60, Targowanie 58, Przekupstwo 55, Występy (Gawędziarstwo) 55; Hulaka, Towarzyski; porcja dziwokorzenia, piersiówka okowity, 15 p.\n- **Szarlatan:** Charyzma 60, Plotkowanie 60, Targowanie 58, Przekupstwo 55, Zwinne Palce 55, Występy (Aktorstwo 50, Gawędziarstwo 55); Szczęście, Sekretna Tożsamość; sfałszowany dokument, barwne proszki, błyskotki i amulety.\n- **Właściciel kryjówki:** Charyzma 60, Plotkowanie 60, Targowanie 58, Wycena 55, Hazard 55, Muzyka (Akordeon) 40; Ulicznik, Czytanie/Pisanie; skromna kamienica, służący, 10 s.\n\n**Nazwani:** **Helmgard Trautmann** – karczmarka Chełpliwego Odyńca w Drakwaldzie (2 dni od Middenheim): donosi banitom o patrolach (zamknięte okiennice na 2. piętrze = strażnicy w gospodzie), fałszywe ściany w piwnicach. **Udo Morgenscheid** – srebrnik sprzedający przez pośredników tanią biżuterię jako prawdziwą, łowi plotki. **Alrik Gottrisson i Fenna Gottrisdottir** – krasnoludzkie rodzeństwo zbirów z dolnych dzielnic Altdorfu: tępe, agresywne, wszystko trzeba im wyłożyć, bo zamiast ostrzec – zabiją. **Ulliafor Sunbright** – elfia dramatopisarka (od 20 lat pisze epos o Sullandielu Fartraderze, założycielu handlu z Marienburgiem) dorabia szkoleniem przestępców w nowych tożsamościach.\n\n**Miejska legenda – Człowiek w Czerwonym Szaliku:** od Epoki Trzech Cesarzy pomaga uchodźcom (króliki, koc, chrust) i zabija zbójców strzałami; twarz zasłania czerwony szalik, więc bywa każdym – rewolucjonistą, elfem, mutantem, chłopem, szlachcicem, kobietą, krasnoludem; spory o tożsamość kończą się bójkami; łuk napinają tylko prawdziwi bohaterowie. Sierck obiecał sztukę, jeśli znajdzie aktora gotowego cały czas zasłaniać twarz.",
+    "refs": [
+      { "src": "zslp", "page": 47 },
+      { "src": "zslp", "page": 48 },
+      { "src": "zslp", "page": 49 },
+      { "src": "zslp", "page": 50, "from": "Przykładowe kontakty", "to": "cenne – plotki" },
+      { "src": "zslp", "page": 51 }
+    ],
+    "see": ["zslp-kontakty", "zslp-august-sternwachter"]
+  },
+  {
+    "id": "zslp-august-sternwachter",
+    "title": "August Sternwachter – mistrz paserów Ryb",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "kontakty", "paserstwo", "gangi"],
+    "places": ["altdorf", "ostland", "bogenhafen", "kemperbad", "marienburg", "middenheim", "ubersreik"],
+    "groups": ["lotry", "dworzanie"],
+    "summary": "Z ostlandzkiego rodu von Murmelhausen, którego ziemie Luitpold skonfiskował w 2491 KI (plotki o demonologii). Jako 17-latek uciekł do Altdorfu; maniery i wykształcenie szlachcica uczyniły go pośrednikiem półświatka z szanowanym towarzystwem – paser gangu **Ryb** (wełna z Hagercrybs przez Kupców Wełny Jaegera do Nuln), negocjator ich placówek nad Reikiem i Talabekiem; część kontaktów zatrzymał dla siebie. Po Wielkich Rozruchach Mgły (2506 KI) Ryby podupadły bez przywódcy; August podtrzymuje więzi i chroni swoje ukryte kontakty. Szuka paserów nad Reikiem, Talabekiem i Stirem.\n\n**Jako Kontakt:** polecany szukającym pasera w Altdorfie – usługi **Znakomite**, relacja **Przeciętna** (Chłodna wobec przyjaciół gangu **Haków**).\n**Sieci:** Altdorf – egzekutorzy Ryb Andreas Brohne i Breem, szyper Ormil Schwartzwasser i łódź-karczma Pływający Nadymacz; Willi Pick (Haki) nagrodzi wieść, że August to paser Ryb. Bögenhafen – wdzięczność (+1 relacja) za spotkanie z Franzem Baumannem. Kemperbad – tileańscy haracznicy wypędzili Ryby; znajomi Luigiego Belladonny mogą wozić mu kontrabandę w tajemnicy. Marienburg – zna Albrechta (s. 64) słabo; zdobycie jego zaufania byłoby cenne, ale Albrecht podchodzi ostrożnie do ludzi od Ryb. Middenheim – +relacja za odbudowę więzi z Niskimi Królami (Bleyden). Salzenmund – Królowa Przemytników tylko przy niezwykłym skarbie. Ubersreik – +1 relacja za wieść, że Krzywy Młot jest powiązany z kultem Ranalda.\n\n**Mistrz Paserów, były Szlachcic (Srebro 3)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 24 | 28 | 32 | 58 | 47 | 53 | 52 | 32 | 61 | 11 |\n\n**Umiejętności:** Przekupstwo 71, Charyzma 81, Mocna Głowa 47, Opanowanie 37, Unik 62, Wycena 72, Hazard 67, Plotkowanie 81, Targowanie 76, Zastraszanie 38, Język (Klasyczny 62, Tileański 57), Dowodzenie 71, Wiedza (Sztuka 62, Heraldyka 57), Broń Biała (Podstawowa 60, Szermiercza 60), Percepcja 68, Muzyka (Lutnia) 63, Sekretne Znaki (Złodziei) 57.\n**Cechy:** Broń (Rapier) +6.\n**Talenty:** Łapówkarz, Przestępca 7, Żyłka Handlowa, Etykieta (Przestępcy, Członkowie Gildii, Szlachta, Służba), Towarzyski, Szycha, Błękitna Krew, Czytanie/Pisanie, Błyskotliwość, Charyzmatyczny.\n**Wyposażenie:** lupa, 10 ZK, rapier, przybory do pisania; skromny dom w dzielnicy Fishemarkt z księgozbiorem i zaszyfrowanym rejestrem kontaktów.",
+    "refs": [
+      { "src": "zslp", "page": 54 },
+      { "src": "zslp", "page": 55 }
+    ],
+    "see": ["zslp-przykladowe-kontakty", "zslp-kontakty"]
+  }
+]

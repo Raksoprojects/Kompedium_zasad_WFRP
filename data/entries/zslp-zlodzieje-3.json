@@ -1,0 +1,61 @@
+[
+  {
+    "id": "zslp-rabowanie-grobow",
+    "title": "Hieny cmentarne – rabowanie grobów w praktyce",
+    "category": "umiejetnosci",
+    "kind": "zasada",
+    "tags": ["hieny cmentarne", "test wydłużony", "skradanie", "nieumarli", "tabele losowe"],
+    "places": ["talabheim"],
+    "groups": ["lotry", "kult-morra", "nieumarli"],
+    "summary": "Dwa rodzaje hien: rabujący kosztowności (nawet chłopi mają dwa pensy na powiekach – kradzież ich uchodzi za odrażającą i niepokoi ducha) i **porywacze zwłok** (dla medyków, Ametystowych i Złotych Czarodziejów). Kult Morra żąda bezwzględności; nawet znajomość z hieną budzi podejrzenia.\n\n**Rabunek:** **Wydłużony, Łączony Trudny (−20) Test Skradania i Atletyki – 5 PS**. Jeśli nie w ciągu **5 Rund** – konfrontacja ze strażnikami (skradanie, przemoc lub podstęp; przekupstwo Czarnej Gwardii raczej nie działa). Zwykle 2 strażników na cmentarzu miejskim, 1 w miasteczku; mniejsze objeżdżają Rycerze Morra. Po sukcesie – opcjonalne komplikacje (dramatyczne, używać oszczędnie; domyślnie zwykły grób = „Pensy”).\n\n**Komplikacje w krypcie (2k10):** 2 – kołek z jesionu w zwłokach (Bardzo Łatwy +60 Test Wiedzy (Nieumarli): chroni przed powstaniem wampira); 3 – trumna pełna kompromitujących papierów zamiast zwłok; 4–6 – masowy grób, test narażenia na Czarną Zarazę; 7–9 – kaftan 9 s i ubranie 5 s; 10–12 – **pensy** na oczach; 13–15 – płaszcz 1 ZK, ubranie 10 s, złote pierścienie 4 ZK; 16–18 – para **ghuli** przy uczcie, nic cennego; 19 – szaty 4 ZK, strój 2 ZK, klejnoty 10 ZK; 20 – jak wyżej, a Trudny (−20) Test Wiedzy (Heraldyka) rozpoznaje niedawno zaginioną ważną osobistość.\n\n**Komplikacje ze zwłokami (2k10):** 2 – przedwczesny pochówek, „zmarły” żyje; 3 – niespokojne zwłoki, powstaną jako **zombie** przy źródle spaczenia lub Manifestacji; 4–7 – przesycone **Shyish** (+1 PS do udanego zaklęcia Tradycji Śmierci w promieniu 8 m, raz); 8–14 – znajoma twarz, łatwo rozpoznawalne; 15–17 – wzdęte, gniją błyskawicznie; 18–19 – wypatroszone; 20 – niespokojny duch wróci jako **upiór** i będzie nękał hienę, dopóki ciało nie zostanie godnie pochowane.\n\n**Zaczepki:** ojciec Maxwell z Talabheimu (2506 KI) – lubiany kapłan Morra okradał zmarłych i hulał, a wielu pochowanych przez niego zniknęło z grobów; Kolekcjoner – Brandt Bagger z Wurtbadu i inne hieny ze Stirlandu dostały od bogacza stałą pensję „za gotowość” – po co mu dziesiątki hien naraz?; Uczta godna króla ghuli – smakosz Hans Trapp pochowany ze srebrną zastawą, doktor Kohl płaci za zwłoki, ale wampir Strigoi „Król Gourash” czeka, aż ciało dojrzeje.",
+    "refs": [
+      { "src": "zslp", "page": 34, "to": "CZARNA GWARDIA MORRA" },
+      { "src": "zslp", "page": 35 },
+      { "src": "zslp", "page": 37, "from": "UCZTA GODNA" }
+    ],
+    "see": ["profesja-hiena-cmentarna", "zslp-hieny-przestoj", "zslp-czarna-gwardia"]
+  },
+  {
+    "id": "zslp-czarna-gwardia",
+    "title": "Czarna Gwardia Morra (rycerz)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "rycerze", "kult morra", "cmentarze"],
+    "places": [],
+    "groups": ["kult-morra", "wojownicy"],
+    "summary": "Posępni rycerze w czarnych zbrojach strzegący Ogrodów Morra; szczerze oddani służbie, trudni do przekupienia.\n\n**Srebro 5**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 30 | 45 | 30 | 40 | 40 | 30 | 35 | 35 | 30 | 13 |\n\n**Cechy:** Pancerz 5 (8), Broń (Sztylet) +7, Broń (Miecz) +9.\n**Umiejętności:** Opieka nad Zwierzętami 48, Atletyka 50, Charyzma 33, Oswajanie 45, Opanowanie 45, Unik 45, Odporność 35, Plotkowanie 33, Leczenie 45, Zastraszanie 50, Język (Bitewny) 40, Dowodzenie 35, Wiedza (Heraldyka) 45, Broń Biała (Podstawowa) 55, Broń Biała (Kawaleryjska) 55, Jeździectwo (Konie) 50, Rzemiosło (Podkuwanie) 40.\n**Talenty:** Zimna Krew, Nieustraszony (Nieumarli), Błyskotliwość, Morderczy Atak, Bardzo Silny, Urodzony Wojownik.\n**Wyposażenie:** ubranie, sztylet, kaftan kolczy, zbroja płytowa i hełm, sakiewka z 25 s, tarcza, miecz.\n\n(Profil drukowany ma niskie S i Wt mimo Bardzo Silnego – podano jak w źródle.)",
+    "refs": [
+      { "src": "zslp", "page": 34, "from": "CZARNA GWARDIA MORRA" }
+    ],
+    "see": ["zslp-rabowanie-grobow", "kult-morra-opis"]
+  },
+  {
+    "id": "zslp-hieny-przestoj",
+    "title": "Hiena cmentarna w Przestoju – komplikacje Dochodu i niepokojący klienci",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["pomiędzy przygodami", "dochód", "hieny cmentarne", "tabele losowe", "nekromancja"],
+    "places": [],
+    "groups": ["lotry", "nieumarli"],
+    "summary": "Przy Zajęciu Dochód hiena może wziąć zwykły zarobek albo zarobek + rzut k10:\n\n| k10 | Wynik |\n|---|---|\n| 1 | **Nawiedzenie** – do następnego Przestoju Eteryczni nieumarli mają Nienawiść (twoja Postać) |\n| 2 | **Shyish** gęstnieje wokół ciebie – widoczny dla Percepcji Magicznej, znika przed następnym Przestojem |\n| 3–4 | **Niepokojący klient** – MG skrycie rzuca w tabeli klientów |\n| 5–6 | **Szczęśliwe znalezisko** – 1 rzut w Komplikacjach w krypcie (tylko łupy) |\n| 7–8 | **Dług wdzięczności** – ktoś wie; z czasem zażąda Dużej Przysługi |\n| 9 | **Koszmary** – do następnego Przestoju MG co dwa tygodnie może zażądać Wymagającego (+0) Testu Opanowania, porażka: Zmęczenie |\n| 10 | **Bogaty łup** – 2 rzuty w Komplikacjach w krypcie (tylko łupy) |\n\n**Niepokojący klienci (2k10):** 2 – wampir z rodu Nekrarchów przez nędznego sługę; 3–4 – ludożerca (na drodze do ghula albo karmiciel ghuli); 5–6 – nekromanta; 7–9 – intrygant (zrzucić morderstwo, wykorzystać wieść o śmierci); 10–12 – zepsuty medyk (tylko świeże, całe ciała); 13–15 – podejrzany uczony-anatom; 16–17 – zbieg (upozorowanie śmierci); 18–19 – szalony mag (Ametystowy, Złoty albo wiedźma po składniki); 20 – demonolog (części ciał do drobnych przysług).\n\n**Miejska legenda – Blada Meg z Cmentarza:** chuda jak szkielet hiena Meg Schwarz, w ubraniach ofiar, walczyła z ghulami, uwiodła (?) Czarnego Gwardzistę, wampir wyznaczył nagrodę za jej głowę; osaczona skoczyła z dachu kaplicy. Wraca jako duch lub potwór – strzeże świeżych grobów albo wskazuje grób, którego szukasz, poruszając się spazmatycznie z trzaskiem łamanych kości.",
+    "refs": [
+      { "src": "zslp", "page": 36 },
+      { "src": "zslp", "page": 37, "from": "TABELA NIEPOKOJĄCYCH KLIENTÓW" }
+    ],
+    "see": ["zslp-rabowanie-grobow", "zajecie-dochod"]
+  },
+  {
+    "id": "zslp-poszukiwacze-skarbow",
+    "title": "Poszukiwacze skarbów i grabieżcy grobowców",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["grobowce", "skarby", "nieumarli", "zaczepki-przygod"],
+    "places": ["gory-szare", "ksiestwa-graniczne", "athel-loren"],
+    "groups": ["nieumarli", "lesne-elfy"],
+    "summary": "Mają lepszą opinię niż hieny – od pewnego Statusu „ocala się przeszłość” – choć niektórzy łupią okazałe grobowce miejskich elit (pułapki, klątwy, stróże, ghule, mutanci, a potem jeszcze żyjący potomkowie).\n- **Kurhany w Górach Szarych** – w 2497 KI Mistrz Liszów Heinrich Kemmler otworzył je, by wskrzesić armię (powstrzymały go leśne elfy z Athel Loren); kurhanów jest więcej, niż sądzono; plotki o latających rydwanach i kotłach warzących burze.\n- **Księstwa Graniczne** – pradawne kurhany w zasięgu osady Akendorf, strzeżone przez hordę szkieletów; także świeże ruiny.\n- **Khemri** – wymarzony cel: krypty i piramidy, artefakty po zdumiewających cenach, ale ożywające posągi, śmiercionośne pułapki i klątwy.",
+    "refs": [
+      { "src": "zslp", "page": 37, "to": "UCZTA GODNA" }
+    ],
+    "see": ["zslp-rabowanie-grobow"]
+  }
+]

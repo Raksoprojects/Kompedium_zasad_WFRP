@@ -1,0 +1,46 @@
+[
+  {
+    "id": "zslp-wlamywacz",
+    "title": "Włamywacz – wariant Profesji Złodzieja",
+    "category": "profesje",
+    "kind": "zasada",
+    "topic": "profesja-zlodziej",
+    "tags": ["profesje", "złodzieje", "włamywacze"],
+    "places": ["marienburg", "miragliano"],
+    "groups": ["lotry"],
+    "summary": "Włamywacze pochodzą ze wszystkich stanów (od członków gangów po znudzonych szlachciców); często mają legalny fach lub fałszywą tożsamość, by obejrzeć posiadłość ofiary („uczynny rzemieślnik od dachu”). Elitą są Koci Włamywacze; inni „wędkują przez okno” teleskopowymi tyczkami. Zasada: wejść, wziąć, wyjść, zniknąć; tygodnie obserwacji; im bogatszy cel, tym lepsza ochrona – wielu woli kasetki małych zakładów. Złą sławę mają Bordeleaux, Miragliano i Marienburg.\n\n**Zmiany Profesji Złodzieja:** 1. Poziom (Złodziejaszek) – Umiejętności do wyboru: Atletyka, Wspinaczka, Opanowanie, Unik, Odporność, Intuicja, Wiedza (Okolica), Broń Biała (Bijatyka), Percepcja, Skradanie (Miasto). 3. Poziom (Mistrz Złodziei) – Talent Traper zamienia się na **Sekretną Tożsamość**.",
+    "refs": [
+      { "src": "zslp", "page": 30 }
+    ],
+    "see": ["profesja-zlodziej", "zslp-narzedzia-zlodzieja", "zslp-zlodzieje-przestoj"]
+  },
+  {
+    "id": "zslp-zlodzieje-przestoj",
+    "title": "Złodzieje w Przestoju – komplikacje Zajęcia Dochód i Wydarzenia łotrów",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["pomiędzy przygodami", "dochód", "złodzieje", "tabele losowe"],
+    "places": ["altdorf"],
+    "groups": ["lotry", "kult-ranalda", "kult-vereny"],
+    "summary": "Życie Łotra jest mniej stabilne – przy niektórych Wydarzeniach i Zajęciach Przestoju MG może sprawdzić komplikacje wynikające z przestępczego zarobku.\n- **Obława na przestępców** – najoczywistsza konsekwencja.\n- **Oskarżony sojusznik** – może dotyczyć Kontaktu z półświatka; skutki nie w tym samym Przestoju – drużyna ma szansę poświęcić **3 Zajęcia** w następnym, inaczej los Kontaktu przypieczętowany.\n- **Zdradzony!** – zdrajcą może być wspólnik z półświatka: donos, ostrzeżenie rywali, wyjawienie bliskim, że jesteś złodziejem.\n- **Ej, ty! Rozlałeś mi piwo!** – waśń z ofiarą lub konkurentem (brutalne starcie, gdy Łotr będzie sam) albo z sierżantem straży bez dowodów (tygodnie obserwacji i nękania; czyste ręce – straż odpuści albo podrzuci dowody; złamanie prawa – szybki donos).\n\n**Złodziej, Kieszonkowiec, Włamywacz – Zajęcie Dochód:** zwykły zarobek albo zarobek + rzut k10 na komplikacje:\n\n| k10 | Wynik |\n|---|---|\n| 1 | **Ranaldyści zwracają uwagę** – miejscowi czciciele Nocnego Włóczęgi: sprzymierzeńcy, jeśli trzymasz się kodeksu, inaczej figle i podstępy |\n| 2 | **Ściągasz uwagę** – śledczy opłacani przez kult Vereny; w następnym Przestoju najpierw dotyczy cię Wydarzenie Pod podejrzeniem |\n| 3–4 | **Zakaz wstępu** – opinia złodzieja; co najmniej jeden lokal cię wyprasza (na altdorfskiej Ulicy Stu Karczm – wiele naraz) |\n| 5–6 | **Szczęśliwe znalezisko** – dodatkowo 1 rzut w Tabeli zawartości sakiewki |\n| 7–8 | **Dług wdzięczności** – ktoś wie, czym się zajmujesz; z czasem zażąda Drobnej Przysługi |\n| 9 | **Herszt zwraca uwagę** – boss półświatka: pracuj dla mnie albo ponieś konsekwencje |\n| 10 | **Bogaty łup** – dodatkowo 2 rzuty w Tabeli zawartości sakiewki |",
+    "refs": [
+      { "src": "zslp", "page": 31 }
+    ],
+    "see": ["zajecie-dochod", "zslp-zawartosc-sakiewki", "zslp-kontakty"]
+  },
+  {
+    "id": "zslp-narzedzia-zlodzieja",
+    "title": "Narzędzia fachu złodzieja – zestaw i przedmioty egzotyczne",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["wyposażenie", "złodzieje", "narzędzia", "cennik"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "**Narzędzia Pracy (Złodziej)** – brak standardu; typowo: dłuto, młotek, wytrychy, pęseta, wosk (do odcisków kluczy); do tego lina, kotwiczka, łom z podręcznika.\n\nPrzedmioty egzotyczne kupuje się osobno – zwykle na zamówienie u dyskretnych rzemieślników (już kupowanie na targu budzi podejrzenia); ceny i dostępność to zgrubne wskazówki.\n\n| Przedmiot | Cena | Obc. | Dostępność |\n|---|---|---|---|\n| Woreczek nasion tarrabethu | –/6 | 0 | Ograniczona |\n| Woreczek sadzy | –/2 | 0 | Powszechna |\n| Jeże (12) | 2/– | 0 | Rzadka |\n| Raki (2) | 1 ZK | 1 | Egzotyczna |\n| Przecinak do szkła | 1 ZK | 0 | Egzotyczna |\n| Peryskop | 2 ZK | 1 | Egzotyczna |\n| Bomba dymna | 1 ZK | 0 | Egzotyczna |\n| Laska teleskopowa | 3 ZK | 1 | Egzotyczna |\n| Cienki łom (Stalowy Mummit) | 2 ZK | 0 | Egzotyczna |\n\n- **Nasiona tarrabethu** – psy tropiące w promieniu 5 m: Przeciętny (+20) Test SW, porażka: 1k10 Rund badają woreczek; Zdumiewająca Porażka (−6 PS) – gubią trop.\n- **Sadza** (najlepsza z odlewni armat w Nuln) – wzrokowe Testy Percepcji, by wypatrzyć postać lub szczegóły jej wyglądu w ciemności: **−1 PS**.\n- **Jeże** – Akcja: tuzin na obszarze 2 m średnicy; wchodzący: **Trudny (−20) Test Atletyki** (wiedząc o nich i idąc krokiem – Przeciętny +20), porażka: trafienie **1k10** w losową nogę i Stan Zaskoczenie.\n- **Raki** – drewniane ramy z podkowiakami: Wspinaczka po skale/drewnie **+2 PS**, po linie +1 PS; poza wspinaczką: Atletyka/Zwinność −1 PS, Skradanie −2 PS, inne ruchowe −2 PS.\n- **Przecinak do szkła** (diament lub róg stonehorna) – **Przeciętny (+20) Test Sztuki (Grawerstwo)**: +1 PS – cicho; +0 – słychać jak wybicie okna; −0 – otwór, ale trafienie **3 Obrażenia** w dominującą rękę; −1 lub mniej – okno pęka z hałasem i trafienie 3 w rękę.\n- **Stalowy Mummit** (cienki pręt na rygiel, nie zamek) – drzwi zamknięte na klucz (nie na kłódkę) lub zaryglowane: **Trudny (−20) Test Zwinnych Palców**: +1 PS – otwarte bez śladów; +0 – otwarte, ale mechanizm zniszczony; −0 – nie; −1 lub mniej – nie i głośny zgrzyt.\n- **Peryskop** (krasnoludzki wynalazek dla okrętów podwodnych) – wzrokowe Testy Percepcji zza rogu lub osłony.\n- **Bomba dymna** – rzuca się jak bombą zapalającą; chmura wypełnia duże pomieszczenie lub 10 m średnicy na otwartym terenie przez **2k10 Rund** (w zamkniętym – dwa razy dłużej); w środku widać na 1 m, a dymem nie da się oddychać – Testy duszenia wg zasad Uduszenia.\n- **Laska teleskopowa** – laska z zagiętą rączką rozsuwana do ok. 4 m; Testy Zręczności do manipulacji na odległość do 4 m z **−2 PS**.",
+    "refs": [
+      { "src": "zslp", "page": 32 },
+      { "src": "zslp", "page": 33 }
+    ],
+    "see": ["zslp-wlamywacz", "przedmiot-narzedzia-pracy-i-warsztat", "cennik-narzedzia"]
+  }
+]
