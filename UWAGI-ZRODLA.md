@@ -81,3 +81,11 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 47–49 | Profile kontaktów | Wiersze statystyk są oderwane od bloków BN-ów: po dwa na stronę, bez nazw. | Przypisano je po wartościach Umiejętności (np. Zr 45 przy Kaligrafii 55 = Fałszerz). |
 | 52 | Tabela jakości kontaktu | Jakość „Słaba” daje taką samą karę −2 PS jak „Fatalna”; różni się tylko wartością bazową (35 zamiast 25). Prawdopodobnie miało być −1 PS. | Zapisano −2 PS zgodnie z tekstem, z dopiskiem. |
 | 53 | Tabela rozwoju kontaktu | Dwa wyniki, „Przyczajenie” i „Gnuśność”, mają ten sam przedział 34–39. | Zapisano oba wyniki z tym samym przedziałem, z dopiskiem; o wyborze decyduje MG. |
+| 58 / 64 / 68 | Marienburska Liga | Nazwa zapisana jako „Gildia Przedsiębiorczych Dżentelmenów” (nagłówek), „Liga Przedsiębiorczych Dżentelmenów” i „Liga Dżentelmenów Przedsiębiorców”. | Przyjęto „Liga Przedsiębiorczych Dżentelmenów”. |
+| 58 / 64 | Przywódca Ligi | Imię zapisane jako „Adelbert” i „Adalbert” Henschmann. | Zostawiono obie formy tam, gdzie występują. |
+| 59 | Tabela Przedsiębiorstw Przestępczych | Koszt i zasoby poziomów 1–2 zapisane jako „10/–”, „2/–”, „4/–” (szylingi/pensy). | Odczytano jako szylingi, zgodnie z kosztem 10 s w tekście. |
+| 64 | Albrecht „Ryba” | Żywotność wydrukowana jako „196”. Ze wzoru wychodzi 19 (Albrecht nie ma Twardziela), więc to najpewniej 19 z doklejoną cyfrą. | Zostawiono „196 (sic)” z dopiskiem. |
+| 70 / 78 | Księgi Taala | Ta sama księga nazwana „Księga Letniej Ścieżki” i „Tom Ścieżki Lata”. | Zostawiono obie nazwy. |
+| 76 / 80 | Bitwa o La Maisontaal | Data ataku Kemmlera to raz 2492 KI, raz 2491 KI. | Zapisano obie daty tam, gdzie występują. |
+| 83 / 88 | Cud Taala | „Rozdzierająca Łapa” w profilu Pedragara, „Rozszarpująca Łapa” w opisie Cudu. | Przyjęto „Rozszarpująca Łapa” z dopiskiem. |
+| 86 | Kapłan-Tropiciel Taala | Talent Czysta Dusza występuje na poziomie 3 i ponownie na poziomie 4. | Zapisano zgodnie ze źródłem, z dopiskiem. |

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "zslp-przestepczosc-zorganizowana",
+    "title": "Przestępczość zorganizowana w Starym Świecie",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["gangi", "przestępcy", "przemyt", "straż"],
+    "places": ["altdorf", "marienburg", "middenheim"],
+    "groups": ["lotry", "kult-ranalda", "kult-sigmara", "kult-shallyi"],
+    "summary": "Romantyczny samotny rozbójnik (powieści Fishrooka, pieśń *Zuchwały Bandyta* o Rudim Wegenerze) to mit – złożone skoki wymagają specjalistów, więc gangi są w każdej większej osadzie. Silne gangi trzymają przestępczość w garści i eliminują rywali, by nie ściągać uwagi władz; złodziejskiego kodeksu strzegą bezwzględnie (Ryby topią donosicieli w Reiku), mimo to mało kto ufa komukolwiek.\n\n**Święty Młot Sigmara** – gospoda przy Ulicy Stu Karczm w Altdorfie (od strony Königplatz), siedlisko morderców i skrytobójców; wstęp tylko z małym żelaznym kluczem do alkowy – plotka głosi, że zdobywa się go ze zwłok poprzedniego właściciela. Naloty Straży Portowej niczego nie znajdują.\n\n**Brudne interesy:** haracze za ochronę (chronią tylko przed tymi, którym się płaci – skuteczne, gdy gang kontroluje dzielnicę), przemyt (czarny lotos, bretońska brandy – opłaca się hurtowo; magazyny, tragarze, skorumpowani celnicy), rozrywki (jaskinie hazardu, areny, doły do walk – pranie pieniędzy, miejsca spotkań), straż (łapówki, szantaż rodzin, braki ludzi; w zamian gang zachowuje umiar i wydaje rażących przestępców), gildie (w portach dokerzy i gildie przestępcze w dużej mierze się pokrywają; legalne interesy jako przykrywki i sposób na ukrycie gotówki).\n\n**Honor wśród złodziei:** kult Ranalda ceni wolność od tyranii i kradzież jako sztukę, a nie krwawy interes – szczery ranaldysta nie pracuje dla gangu przelewającego krew (np. Kurt von Shent z Ligi uciekł jako Hans von Kleptor i został najważniejszym kapłanem Ranalda w marienburskim Złotym Domu, by zjednoczyć kult przeciw Henschmannowi). Gangsterzy bywają pobożni (Haki i Willi Pick – festagowe zbiórki u Sigmara, datki dla Shallyi; Ryby gardzą tą obłudą); kult Chaosu to rzadkość – nawet zdeprawowani boją się gniewu tłumu i Zakonu Srebrnego Młota.\n\n**Wojna gangów:** po Rozruchach Mgły (2506 KI) Haki wspierają straż (ludzie w Obywatelskim Komitecie Czujności) i czyhają na przemyt Ryb, które są podzielone; w Middenheim słabnie Bleyden, Najniższy Król; w Marienburgu Grossbart szykuje wojnę przeciw Henschmannowi.",
+    "refs": [
+      { "src": "zslp", "page": 57 },
+      { "src": "zslp", "page": 66 },
+      { "src": "zslp", "page": 68, "from": "HONOR", "to": "tak długo, jak długo będzie mu się to opłacało" },
+      { "src": "zslp", "page": 69, "from": "Ryby trzymają się zasady", "to": "nadciągającej wojny gangów" }
+    ],
+    "see": ["zslp-prowadzenie-gangu", "zslp-korzysci-organizacji", "zslp-haki-i-ryby", "zslp-liga-przedsiebiorczych-dzentelmenow", "zslp-niscy-krolowie", "zslp-loze-czarnej-rozy"]
+  },
+  {
+    "id": "zslp-prowadzenie-gangu",
+    "title": "Prowadzenie gangu – Przedsiębiorstwa Przestępcze",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gangi", "pomiędzy przygodami", "zajęcia", "przestępcy"],
+    "places": ["altdorf", "middenheim", "marienburg"],
+    "groups": ["lotry"],
+    "summary": "Aspirujący boss musi się zmierzyć ze strażą i gangami już obecnymi (Altdorf – Haki i Ryby w dokach i slumsach Reikerbahn; Middenheim – Niscy Królowie; Marienburg – Liga Przedsiębiorczych Dżentelmenów). Niektóre gangi przyjmują wyrzutków (mutantów, czarownice, Ogry, kultystów), ale bossowie uważają na Łowców Czarownic i sąsiadów.\n\n**Zbierz gang:** podejmij Zajęcie **Zbuduj Gang** i zapłać **10 s** – jesteś Bossem Organizacji Przestępczej **Poziomu 1**. Kolejne poziomy – kolejne Zajęcia Zbuduj Gang. Boss ma nowe Zajęcia i rzuca dodatkowo na tabelę Wydarzeń Przestępczych. Między przygodami trzeba podjąć **co najmniej jedno Zarządzanie Przestępczością**, inaczej poziom gangu spada o 1. Zajęcia gangu można podejmować tylko w mieście, gdzie go założono; w innym mieście trzeba założyć nową organizację.\n\n| Poziom | Koszt wzrostu | Osiłki | Zasoby | Wpływy | Kłopoty z prawem |\n|---|---|---|---|---|---|\n| 1 | 10 s | 2 Haraczników | 2 s | pisarz, czeladnik cechowy | Strażnik |\n| 2 | 1 ZK | k10 Haraczników | 4 s | młodszy urzędnik, członek cechu | Sierżant Straży |\n| 3 | 10 ZK | 2k10 Haraczników | 1 ZK | urzędnik miejski, mistrz cechu | Kapitan Straży |\n| 4 | 100 ZK | 4k10 Haraczników | 4 ZK | wyższy urzędnik, przewodniczący cechu | Sędzia |\n\n(Tabela podaje koszty i zasoby jako „10/–” i „2/–” – tu zapisane jako szylingi, zgodnie z kosztem 10 s w tekście. Profil Haracznika: Przykładowe kontakty.)\n\nPoza mechaniką warto opisywać podwładnych, interesy, sojuszników i wrogów gangu oraz uzgodnić z MG jego miejsce w kampanii.",
+    "refs": [
+      { "src": "zslp", "page": 58, "from": "Niektóre organizacje przestępcze dają" },
+      { "src": "zslp", "page": 59, "to": "Sędzia" }
+    ],
+    "see": ["zajecie-zslp-zbuduj-gang", "zajecie-zslp-zarzadzanie-przestepczoscia", "zajecie-zslp-utrzymaj-wplywy", "zslp-wydarzenia-przestepcze", "zslp-skladki-gangu", "zslp-przykladowe-kontakty"]
+  },
+  {
+    "id": "zajecie-zslp-zbuduj-gang",
+    "title": "Zbuduj Gang (nowe Zajęcie)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "gangi"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Werbujesz ludzi i otwierasz nowe źródła dochodu. Zapłać koszt wzrostu z tabeli Przedsiębiorstw Przestępczych (Poziom 1: 10 s, 2: 1 ZK, 3: 10 ZK, 4: 100 ZK) i zdaj **Wymagający (+0) Test Dowodzenia** – organizacja rośnie o 1 poziom. Porażka: gang zostaje przy obecnej liczebności, a pieniądze przepadają. Pierwsze Zajęcie (10 s) zakłada gang Poziomu 1.",
+    "refs": [
+      { "src": "zslp", "page": 58, "from": "Zbuduj Gang Poświęcasz", "to": "pieniądze przepadną" }
+    ],
+    "see": ["zslp-prowadzenie-gangu"]
+  },
+  {
+    "id": "zajecie-zslp-zarzadzanie-przestepczoscia",
+    "title": "Zarządzanie Przestępczością (nowe Zajęcie)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "gangi", "dowodzenie"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Rozwiązujesz spory, liczysz pieniądze, trzymasz rękę na pulsie. **Wymagający (+0) Test Dowodzenia.** Porażka (albo niepodjęcie tego Zajęcia w danym Przestoju) – gang traci 1 poziom (ludzie odeszli do innych gangów albo zastępca próbował przejąć władzę). Sukces – gang trwa i wybierasz jedno działanie na następną przygodę:\n- **Wezwij Osiłków** – raz na przygodę, w mieście gangu, przybywają osiłki z tabeli (Poziom 1: 2 Haraczników … Poziom 4: 4k10).\n- **Zdobądź Zasoby** – zaczynasz następną przygodę z pieniędzmi z tabeli (2 s / 4 s / 1 ZK / 4 ZK).",
+    "refs": [
+      { "src": "zslp", "page": 59, "from": "Zarządzanie Przestępczością Bez względu", "to": "rozprawiając się z nim" }
+    ],
+    "see": ["zslp-prowadzenie-gangu", "zslp-wydarzenia-przestepcze"]
+  },
+  {
+    "id": "zajecie-zslp-utrzymaj-wplywy",
+    "title": "Utrzymaj Wpływy (nowe Zajęcie)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "gangi", "zastraszanie", "prawo"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Przypominasz opłacanym, szantażowanym i zastraszanym ludziom, komu zawdzięczają luksusy. **Wymagający (+0) Test Zastraszania**; sukces – raz podczas następnej przygody jedno działanie:\n- **Wywrzyj Wpływ** – kontrolowana osoba (wg kolumny Wpływy: pisarz … przewodniczący cechu) używa swej władzy i zasobów dla twoich celów, ale nie wbrew własnym interesom.\n- **Rozwiąż Kłopoty z Prawem** – jeden problem, z którym poradzi sobie twój człowiek (kolumna Kłopoty z prawem). Poziom 1: Strażnik wyciągnie cię z celi za bójkę, ale nie za handel spaczeniem; Poziom 3: Kapitan wypuści za zatrudnianie mutanta; Poziom 4: Sędzia uwolni mimo wiarygodnego oskarżenia o konszachty z czarownicą. Gdy sprawa jest powszechnie znana (np. usługi nielicencjonowanego maga), nikt cię nie uwolni – najwyżej zapewni przyzwoite jedzenie i suchą słomę.",
+    "refs": [
+      { "src": "zslp", "page": 59, "from": "Utrzymaj Wpływy Musisz", "to": "suchą słomę" }
+    ],
+    "see": ["zslp-prowadzenie-gangu", "imperium-prawo-sady"]
+  },
+  {
+    "id": "zslp-wydarzenia-przestepcze",
+    "title": "Tabela Wydarzeń Przestępczych",
+    "category": "pomiedzy",
+    "kind": "tabela",
+    "tags": ["pomiędzy przygodami", "tabele losowe", "gangi", "wydarzenia", "straż"],
+    "places": [],
+    "groups": ["lotry", "kult-ranalda"],
+    "summary": "W każdym Przestoju, po zwykłych Wydarzeniach, boss rzuca k100 na Wydarzenia Przestępcze. Jedno Wydarzenie na organizację na Przestój – jeśli kilku inwestowało w to samo Przedsiębiorstwo, rzuca najbardziej zaangażowany. MG może przenieść skutki do kolejnych przygód (zwłaszcza Wojny Gangów).\n\n| k100 | Wydarzenie |\n|---|---|\n| 01–04 | **Straż – Dobre łotry, źli strażnicy:** skorumpowany oficer wdziera się na teren; trzeba podjąć ≥1 Zajęcie Dochód (tylko 50% dochodu), inaczej brak Utrzymaj Wpływy i Zarządzania. Rywal na stałe; następna Wojna Gangów dotyczy jego; Testy przeciw niemu Trudne (−20) |\n| 05–08 | **Straż – Ktoś musi zapłacić:** nalot na kwaterę; na potrzeby Zarządzania poziom −1 przez 3 przygody lub do odkupienia; w Wojnie Gangów rywal +1 PS |\n| 09–12 | **Straż – Ofiary własnego sukcesu:** obława; nikt nie Zarządza do końca następnej przygody, przestępcze Profesje nie mogą brać Dochodu |\n| 13–16 | **Straż – Legalny interes?:** poborcy akcyzy; 1 Zajęcie na współpracę albo grzywna 10% kosztu ostatniego Zbuduj Gang |\n| 17–20 | **Straż – Zachowaj ciszę:** Zarządzanie w tym Przestoju +50% zasobów, ale w następnym Przestoju nie wolno Zarządzać |\n| 21–24 | **Wśród złodziei brak honoru:** skradziony najcenniejszy łatwy do uniesienia przedmiot postaci |\n| 25–28 | **Rozłam:** członek zakłada własny gang; rywal +10 do Testów Przeciwstawnych, może być celem następnej Wojny |\n| 29–32 | **Nerwowość rynku:** wysycha źródło dochodu; jeśli jedyne – Zdobądź Zasoby jak Poziom 1 przez ten Przestój |\n| 33–36 | **Czas na przykładne ukaranie:** „dać przykład” (+10 Zastraszanie, −10 Charyzma do końca następnej przygody) albo litość (poziom −1 do końca następnej przygody) |\n| 37–40 | **Efekt domina:** rzut na zwykłą Tabelę Wydarzeń dla innej, losowej postaci |\n| 41–44 | **Szczęśliwy przyjaciel:** kapłan Ranalda w gangu – Zdobądź Zasoby daje k10 s za poziom; przegnanie go – −1 Punkt Szczęścia na następnej sesji |\n| 45–48 | **Nasz człowiek w środku:** informator w Straży – zniweluj jedno Wydarzenie Straży albo +2 PS w Teście Wojny Gangów |\n| 49–52 | **Bierzesz, co znajdziesz:** cenny, nielegalny/heretycki przedmiot (MG); oddanie władzom – raz przerzuć wynik Wydarzenia Straży |\n| 53–56 | **Zła księgowość:** 1 Zajęcie (nie Dochód) na papierkową robotę; w pozostałych Zajęciach pomoc podwładnych w Testach |\n| 57–60 | **Trzymaj przyjaciół blisko…:** przybysz uczy – jedno Zajęcie zastrzeżone dla innej Klasy |\n| 61–64 | **Talent trwa wiecznie:** jedno Szkolenie bez kosztu albo Niezwykła Nauka za pół ceny, Przeciętna (+20) |\n| 65–70 | **Ktoś doniósł:** informator u rywali – +2 PS w następnej Wojnie Gangów; potem dołącza (za zgodą MG nowy Kontakt) |\n| 71–75 | **Dywersyfikacja:** Zdobądź Zasoby w tym Przestoju ×2 |\n| 76–80 | **Spadło z tyłu wozu:** cenny przedmiot dla organizacji, wart nie więcej niż koszt jej ostatniego wzrostu |\n| 81–84 | **Kłopoty dla Straży:** strażnicy przez ≥1 tydzień przymykają oko na drobne przestępstwa |\n| 85–88 | **Wojna Gangów – Już go z nami nie ma:** ustąpienie – brak Zarządzania w tym Przestoju; opór – przy następnym Wezwij Osiłków o 2 Haraczników mniej, ale +2 PS w kontaktach z miejscowymi przestępcami |\n| 89–92 | **Wojna Gangów – Podkręcanie napięcia:** Przeciwstawny Wymagający (+0) Test Zastraszania, +1 PS za poziom gangu; PS się sumują co Przestój do 10 PS. W trakcie brak Zbuduj Gang. Przegrana – Przedsiębiorstwo rozwiązane; wygrana – 5 Przestojów bez Wojen Gangów i Zdobądź Zasoby +50% |\n| 93–96 | **Wojna Gangów – Kusząca oferta:** wykup gangu za 2× ostatni koszt wzrostu; odmowa – wynik 97–00 |\n| 97–00 | **Wojna Gangów – Regicyd:** Przeciwstawny Wymagający (+0) Test Zastraszania z uzurpatorem; przegrana – poziom −1; w tym Przestoju brak Zbuduj Gang |",
+    "refs": [
+      { "src": "zslp", "page": 60 },
+      { "src": "zslp", "page": 61 }
+    ],
+    "see": ["zslp-prowadzenie-gangu", "pomiedzy-wydarzenia", "zajecie-dochod", "zajecie-szkolenie"]
+  },
+  {
+    "id": "zslp-skladki-gangu",
+    "title": "Obowiązki członków gangu – składki i terytorium",
+    "category": "pomiedzy",
+    "kind": "zasada",
+    "tags": ["gangi", "status", "pieniądze"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Lwia część zysków trafia do szefa. Opłaty mogą mieć formę wpisowego, składki miesięcznej/rocznej albo procentu od łupów; zależą od skali przedsięwzięcia, ryzyka dla innych i pozycji członka.\n\n**Zasada:** członek płaci co miesiąc **1 monetę odpowiadającą jego Statusowi za każdy Poziom gangu**. Przykład: Złodziej (Brąz 3) w Loży Czarnej Róży z Essen (Poziom 3) płaci 3 pensy miesięcznie. Ci na szczycie płacą względnie mniej. Model feudalny (danina przekazywana w górę) albo klubowy (każdy wpłaca egzekutorom).\n\n**Terytorium:** organizacja koordynuje przestępczość w okolicy, by nie eksploatować nadmiernie celów i by członkowie nie atakowali ludzi i mienia chronionego przez innych; rosnąc, dzieli teren między podległych bossów i hersztów.",
+    "refs": [
+      { "src": "zslp", "page": 63, "from": "Choć każda organizacja zapewnia" }
+    ],
+    "see": ["zslp-korzysci-organizacji", "zslp-loze-czarnej-rozy"]
+  },
+  {
+    "id": "zslp-korzysci-organizacji",
+    "title": "Korzyści z członkostwa w organizacji przestępczej",
+    "category": "pomiedzy",
+    "kind": "tabela",
+    "tags": ["gangi", "kontakty", "paserstwo", "prawo"],
+    "places": [],
+    "groups": ["lotry"],
+    "summary": "Poza tym, że nikt nie przykuje cię do kotwicy i nie wrzuci do Reiku:\n- **Paserstwo** – paser wycenia łupy (nefrytowa żaba może być podróbką, karafka darem ambasadora Lothernu) i ma specjalistów; szybko wywozi „gorący” towar z miasta.\n- **Ochrona przed prawem** – strażnicy na liście płac, prawnicy; ale członek niewart kosztów może zostać „uciszony”. Zakres pomocy zależy od wielkości organizacji i wagi przestępstwa (rozdział o prawie, s. 96); decyduje MG.\n- **Szkolenie i pomoc specjalistów** – przynęty, czujki, zaufany cyrulik zamiast pytań w świątyni Shallyi.\n- **Wieści i plotki** – plany kanałów, patrole, dorobione klucze, ludzie w środku.\n\n| Poziom | Ułatwia dostęp do Kontaktów | Wieści i plotki | Pomoże upłynnić | Prawnicy dla oskarżonych o |\n|---|---|---|---|---|\n| 1 | Rajfur, Haracznik | plany miejsc publicznych | towary do 10 ZK/mies. | błahe i średnie przestępstwa |\n| 2 | Rajfur, Szarlatan, Paser, Haracznik | rozkład patroli straży | do 20 ZK/mies. | błahe i średnie |\n| 3 | Rajfur, Szarlatan, Paser, Fałszerz, Haracznik | plany kanałów i ważnych budynków | do 40 ZK/mies. | błahe, średnie i poważne |\n| 4 | wszystkie Kontakty | dorobione klucze, swoi ludzie w środku | do 80 ZK/mies. | wszystkie przestępstwa |",
+    "refs": [
+      { "src": "zslp", "page": 67 }
+    ],
+    "see": ["zslp-przykladowe-kontakty", "zslp-kontakty", "zslp-skladki-gangu", "zslp-paserstwo"]
+  },
+  {
+    "id": "zslp-liga-przedsiebiorczych-dzentelmenow",
+    "title": "Liga Przedsiębiorczych Dżentelmenów (Marienburg)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["gangi", "przestępcy", "przemyt", "narkotyki"],
+    "places": ["marienburg"],
+    "groups": ["lotry", "kult-ranalda"],
+    "summary": "W Marienburgu kupcy bywają przestępcami, a przestępcy stali się kupcami. **Liga** („Gildia”, „Gildia, o Której Nigdy Nie Słyszeliśmy”) to koalicja gangów dzielnicowych; ich przywódcy tworzą **Wewnętrzny Krąg („Radę”)**, który rozstrzyga spory i pilnuje podziału zysków. 15 lat temu poprzedniego przywódcę, Hugona Delftgrubera, złamał na ciele i umyśle **Adelbert Henschmann**. Groźni są Wielki Piet De Groot i setka innych; **Grossbart** z Wewnętrznego Kręgu szykuje wojnę gangów, a ranaldyta Hans von Kleptor (dawniej Kurt von Shent) jednoczy kult przeciw Henschmannowi. **Poziom Organizacji 4.**",
+    "refs": [
+      { "src": "zslp", "page": 58, "from": "GILDIA PRZEDSIĘBIORCZYCH", "to": "Organizacja Poziomu 4" }
+    ],
+    "see": ["zslp-albrecht-ryba", "zslp-przestepczosc-zorganizowana"]
+  },
+  {
+    "id": "zslp-niscy-krolowie",
+    "title": "Niscy Królowie (Middenheim)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["gangi", "przestępcy"],
+    "places": ["middenheim"],
+    "groups": ["lotry"],
+    "summary": "Zbiorcze miano organizacji przestępczych Middenheim (pierwotnie sądzono, że bossowie będą rezydować w głębi Fauschlagu). Czterech niezależnych władców półświatka:\n- **„Człowiek”** – największy gang, południowo-zachodnia część miasta – **Poziom 4**;\n- **gang z Marienburga** – emigranci, niedawno zajęli siłą starówkę i dzielnice targowe na południowym wschodzie – **Poziom 3**;\n- **Herla Heiwardt** – zamożniejsze wschodnie dzielnice – **Poziom 2**;\n- **Bleyden, „Najniższy Król”** – osaczony starzec na południu, pod naciskiem Marienburczyków – **Poziom 1**.\n\nW szczelinach między nimi samotny przestępca zbije majątek, ale jeden fałszywy ruch – i posłuży za przykład. Gangi są brutalne, terytorialne; **kult Ranalda nie ma tu wpływów**, nie ma też jednego kanału negocjacji z Królami. „Ochrona” Króla sięga tylko granic jego terytorium.",
+    "refs": [
+      { "src": "zslp", "page": 62, "from": "NISCY KRÓLOWIE", "to": "Poziom Organizacji 4" }
+    ],
+    "see": ["zslp-przestepczosc-zorganizowana", "zslp-august-sternwachter"]
+  },
+  {
+    "id": "zslp-loze-czarnej-rozy",
+    "title": "Loże Czarnej Róży (granica Sylvanii)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["gangi", "przemyt", "nekromancja", "drogi"],
+    "places": ["stirland", "sylvania"],
+    "groups": ["lotry", "kult-morra", "wojownicy"],
+    "summary": "20 lat temu elektor Stirlandu zlecił kapitanowi **Ottonowi Friedlemu** (14. Stirlandzki Korpus Ekspedycyjny) zabezpieczenie dróg do Sylvanii; Friedle zwerbował twardzieli, nawet ułaskawionych więźniów. Korpus podzielono na konne **„Loże”** w przydrożnych karczmach wzdłuż granicy. **Ludzie Czarnej Róży** (od symboliki Morra) wciąż chronią podróżnych, ale zerwali oficjalne więzi: sprzedają ochronę, przemycają (zwłaszcza grymuary i artefakty nekromancji z głębi Sylvanii), kradną konie, porywają, wymuszają.\n\nPięć oddziałów z własną symboliką (czaszki, kruki, klepsydry, czarna róża – tatuowane na koniach, naszywki na kurtkach), formalnie równych. Friedle prowadzi **Lożę z Seigfriedhofu (Poziom 2)**; rzecznikiem całości stał się **Emerson Barghest** z **Loży z Essen (Poziom 3)**.",
+    "refs": [
+      { "src": "zslp", "page": 63, "from": "LOŻE CZARNEJ RÓŻY", "to": "Poziom Organizacji 3" }
+    ],
+    "see": ["zslp-skladki-gangu", "zslp-przestepczosc-zorganizowana"]
+  },
+  {
+    "id": "zslp-haki-i-ryby",
+    "title": "Haki i Ryby (Altdorf)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["gangi", "przemyt", "przestępcy"],
+    "places": ["altdorf"],
+    "groups": ["lotry", "kult-sigmara", "kult-shallyi"],
+    "summary": "W Altdorfie to gangi dokerów urosły w główne organizacje przestępcze; obie mają siedziby we **Wschodnim Krańcu** (między Talabekiem a Reikiem).\n- **Haki** – od 30 lat zwarta, bezwzględna grupa pod ręką **Williego Picka**; wymuszenia i przemyt za maską szacowności (praca w dokach, zbiórki u Sigmara, patrole ze strażą w czasie zamieszek, ostentacyjne datki dla Shallyi). **Poziom Organizacji 4.**\n- **Ryby** – bez jednego przywódcy, podzielone; sprzymierzyły się z ruchem anarchistycznym prowadzonym przez sługę mrocznych mocy, odbudowały się jako stronnik ruchów rewolucyjnych; komórki w miastach nad Reikiem i Talabekiem (podszywanie się pod ich tatuaże kończy się psychotyczną reakcją). Robią to, czego nie robią Haki; z pobożności Picka drwią. Topią donosicieli w Reiku. **Poziom 3 w Altdorfie, 2 tam, gdzie się dopiero zadomawiają.**",
+    "refs": [
+      { "src": "zslp", "page": 68, "from": "HAKI I RYBY" }
+    ],
+    "see": ["zslp-august-sternwachter", "zslp-albrecht-ryba", "zslp-przestepczosc-zorganizowana"]
+  },
+  {
+    "id": "zslp-albrecht-ryba",
+    "title": "Albrecht „Ryba” – szef gangu (Marienburg)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "gangi", "narkotyki", "przemyt"],
+    "places": ["marienburg", "altdorf", "jalowa-kraina", "kislev"],
+    "groups": ["lotry"],
+    "summary": "Żylasty mieszkaniec Jałowej Krainy z drwiącym uśmieszkiem; jako nastolatek wysłany przez Ligę do Altdorfu, gdzie przystał do Ryb; po dwóch dekadach wrócił (tatuaż zakrwawionego sztyletu na rybie na szyi – burzliwe rozstanie). Rządzi niewielkim gangiem Ryb w Marienburgu, zdobywa rzadkie i nielegalne towary, w tym **czarny lotos**; sam towaru nie tyka, nałogowcami gardzi, dłużników odcina, kupców karze krwawo. Sojusznik **Adalberta Henschmanna**, ale potajemnie związany z **Grossbartem**; celuje w kislevskiego aptekarza **Dmitriego Hrodovsky'ego** (razem z nim ¾ importu dziwokorzenia, Rozkoszy Ranalda i mandragory), przygotowując ruch estalijskiego haracznika **Miguelita Nuneza**.\n\n**Szef gangu (Srebro 3) – Poziom Organizacji 2**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 62 | 33 | 49 | 51 | 42 | 44 | 40 | 58 | 54 | 51 | 196 (sic) |\n\n**Cechy:** Pancerz 1 (6), Strzelanie (Pistolet kuszowy) +7 (10), Broń (Bosak) +8, Broń (Miecz) +8.\n**Umiejętności:** Atletyka 54, Przekupstwo 66, Wspinaczka 59, Charyzma 66, Mocna Głowa 66, Opanowanie 74, Unik 54, Odporność 61, Wycena 73, Hazard 68, Plotkowanie 71, Targowanie 71, Zastraszanie 69, Język (Jałowej Krainy) 68, Dowodzenie 66, Wiedza (Jałowa Kraina) 63, Broń Biała (Podstawowa 72, Bijatyka 77), Percepcja 52, Broń Zasięgowa (Łuki 36, Kusze 48), Wioślarstwo 59, Żeglarstwo 54, Sekretne Znaki (Przemytników) 73, Skradanie (Miasto) 59, Pływanie 59.\n**Talenty:** Przestępca, Żyłka Handlowa, Cios Poniżej Pasa, Wróżba Losu: „lalkarz sam zawiśnie na swych sznurkach”, Defraudant, Etykieta (Przestępcy, Członkowie Gildii), Żelazna Wola, Szybki Refleks, Groźny, Odporny na (Trucizny), Błyskotliwość, Szósty Zmysł, Doświadczony Wędrowiec (Moczary), Morderczy Atak, Ogłuszenie, Mocne Plecy, Silne Nogi, Tragarz, Geniusz Arytmetyczny, Wytrwały, Bardzo Silny, Urodzony Wojownik.\n**Wyposażenie:** bosak, pistolet kuszowy z 10 bełtami, skórzana kurta, 30 s, miecz, fiolka z 3 dawkami czarnego lotosu.\n\n(Żywotność „196” to błąd składu; ze wzoru S/10 + 2×Wt/10 + SW/10 wychodzi 19 – Albrecht nie ma Twardziela, więc to najpewniej 19 z doklejoną cyfrą.)",
+    "refs": [
+      { "src": "zslp", "page": 64 }
+    ],
+    "see": ["zslp-liga-przedsiebiorczych-dzentelmenow", "zslp-haki-i-ryby", "przedmiot-czarny-lotos", "przedmiot-rozkosz-ranalda", "przedmiot-korzen-mandragory"]
+  },
+  {
+    "id": "zslp-gunna-von-sperren",
+    "title": "Gunna von Sperren – Królowa Przemytników Nordlandu",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "gangi", "przemyt"],
+    "places": ["nordland", "hargendorf", "marienburg", "las-laurelorn", "kislev"],
+    "groups": ["lotry"],
+    "summary": "Z rezydencji w dzielnicy Norsaugen w **Hargendorfie** rządzi przemytnikami, gangami handlarzy i łupieżcami wraków – kontrabanda rzadko trafia na brzeg Nordlandu bez jej zgody i daniny. Dawniej patroszyła ryby na targu Seegabe; przed 18. urodzinami szantażem wymusiła ślub z Elmerem von Sperren (przewoźnik domu Akkermanów z Marienburga), który zginął od wielkiego skorpiona morskiego w sypialni. **Siedem siatek przemytniczych** prowadzą jej dorosłe dzieci (bretońska brandy, zioła i łupy z Lasu Laurelorn); **Edelyn** współpracuje z mrocznymi kontaktami Akkermanów (dostawca czarnego lotosu „Laskar” chce od Gunny artefaktów niosących zepsucie), okrutny **Esben** dostarcza żywych jeńców mrocznym postaciom w kanałach pod Erengradem. Na „dworze” bywają zastraszeni von Hargenfelsowie; mówi o sobie w liczbie mnogiej; towarzyszy jej oswojony hienodon z rozbitej bretońskiej galery z Lustrii. Więcej w dodatku *Salzenmund: Miasto Soli i Srebra*.\n\n**Królowa Przemytników (Srebro 3) – Poziom Organizacji 3**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 37 | 33 | 34 | 38 | 51 | 52 | 55 | 54 | 55 | 52 | 14 |\n\n**Cechy:** Strzelanie (Pistolet wielostrzałowy nabity prochem nasyconym Aqshy) +10 (10), Broń (Miecz) +7.\n**Umiejętności:** Opieka nad Zwierzętami 59, Atletyka 57, Przekupstwo 67, Charyzma 67, Mocna Głowa 43, Opanowanie 65, Powożenie 62, Wycena 69, Hazard 59, Plotkowanie 67, Targowanie 67, Zastraszanie 49, Intuicja 61, Dowodzenie 72, Język (Gildii 69, Hospodarnyj 59, Jałowej Krainy 59), Wiedza (Nordland 69, Szlaki Rzeczne 59), Broń Biała (Podstawowa) 47, Percepcja 66, Broń Zasięgowa (Prochowa) 38, Wioślarstwo 39, Żeglarstwo 67, Sekretne Znaki (Przemytników) 69, Skradanie (Wieś) 62, Pływanie 44.\n**Talenty:** Gadanina, Łapówkarz, Zimna krew, Przestępca, Żyłka Handlowa, Wróżba Losu: „strzeż się ambicji młodych książąt”, Defraudant, Etykieta (Przestępcy, Członkowie Gildii), Nieustraszony (Strażnicy Rzeczni), Szycha, Szczęście, Czytanie/Pisanie, Błyskotliwość, Doświadczony Wędrowiec (Wybrzeże), Charyzmatyczny, Geniusz Arytmetyczny.\n**Wyposażenie:** modny strój, oswojony hienodon, 20 s, pistolet wielostrzałowy nabity prochem nasyconym Aqshy (Pod Bronią, s. 101–102), miecz.",
+    "refs": [
+      { "src": "zslp", "page": 65 }
+    ],
+    "see": ["amunicja-pb-nasaczony-aqshy-proch", "cecha-broni-wielostrzal", "zslp-august-sternwachter"]
+  },
+  {
+    "id": "zslp-legendy-polswiatka",
+    "title": "Miejskie legendy półświatka: Dzieciak i Johann Nóż",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["legendy", "przestępcy", "zaczepki-przygod"],
+    "places": ["altdorf", "mordheim"],
+    "groups": ["lotry"],
+    "summary": "**Dzieciak** – legenda altdorfskiej dzielnicy Fishemarkt: nieuchwytny kieszonkowiec, z którego zna się tylko tył głowy (chłopiec? dziewczyna? – zdania podzielone). Straż wyśmiewa skargi; Haki i Ryby chętnie by go zwerbowały; dla bogaczy kradzież to powód do przechwałek, a rymarze i ślusarze zarabiają na zamykanych sakiewkach. Ofiary takie jak łowca czarownic (dowody), bibliotekarz (klucz) czy czarodziej (składnik zaklęcia) sugerują pracę na zlecenie. Tę samą historię opowiada się w każdym wielkim mieście – ilu jest Dzieciaków?\n\n**Johann Nóż** – legenda z Mordheim, opowiadana przez handlarza bronią: skrytobójca i najemnik (dla jednych zwykły rzezimieszek), kolekcjoner noży i sztyletów zamożnych ofiar, pojedynkowicz i mistrz rzucania ostrzem; tłusty, w niepranych skórach, ponoć używał Czarnego Lotosu i Karmazynowego Cienia (handlarz zwie to oszczerstwem). Hojny dla dziewek karczemnych; mówiono o siostrze i siostrzenicy – może zostawił dziedzica. Handlarz sprzedaje jakoby jego nóż z wysadzaną klejnotami rękojeścią.",
+    "refs": [
+      { "src": "zslp", "page": 62, "from": "Fishemarkt, ostrzegają przybyszów" },
+      { "src": "zslp", "page": 69, "from": "Miejskie legendy" }
+    ],
+    "see": ["zslp-przestepczosc-zorganizowana"]
+  }
+]
