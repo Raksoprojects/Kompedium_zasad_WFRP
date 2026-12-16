@@ -18,6 +18,11 @@ _Brak._
 - [Modyfikacje podstawki] **Umagiczniony kostur** – Wiatry Magii, s. 152 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Oficjalne] **Kostury (Archiwa Imperium II)** – Archiwa Imperium, Tom II, s. 65 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
 
+### pb-maszyny-oblezicze
+
+- [Modyfikacje podstawki] **Maszyny oblężnicze – tabela i obsługa** – Pod Bronią, s. 122 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 123 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 124 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 125 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Oficjalne] **Machiny wojenne i fortyfikacje** – Archiwa Imperium, Tom II, s. 88 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 89 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 89 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 89 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+
 ### postac-rasa-losowanie
 
 - [Podręcznik główny] **Wybór rasy – Tabela losowania Rasy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 24–25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)

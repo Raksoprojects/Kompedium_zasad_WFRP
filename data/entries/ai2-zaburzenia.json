@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ai2-zaburzenia-psychiczne",
+    "title": "Zaburzenia psychiczne – nabywanie Czynników Psychologicznych",
+    "category": "psychologia",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["psychologia", "szaleństwo", "zasady opcjonalne"],
+    "summary": "Omów z grupą przed użyciem (delikatny temat). Gdy Czynnik Psychologiczny czyni życie Bohatera bardziej dramatycznym, traktuj to jak działanie zgodne z Motywacją.\n\n- **Strach przed ciemnością:** zapisuj poziomy Paniki otrzymane z Grozy; gdy suma ≥ aktualnej **SW** – postać zyskuje **Fobię** związaną z najnowszym lub najczęstszym źródłem Grozy (łowca wampirów boi się luster, pijawek, sylvańskiego akcentu); licznik się zeruje.\n- **Wrogość i Nienawiść:** po wydaniu Punktu Przeznaczenia, by uniknąć śmierci – Wymagający (+0) Test Opanowania, porażka: **Wrogość** wobec tego, kto prawie zabił (wobec własnej rasy – węższa grupa, np. strażnicy; wobec obcej – cała rasa). Ponowna Wrogość wobec tego samego zmienia się w **Nienawiść**.\n- **Trauma:** wydarzenie uniemożliwiające realizację Ambicji – Przeciętny (+20) Test Opanowania, porażka: **Trauma** (np. zakaz konkretnej Akcji).\n- **Sytuacja się poprawia:** MG może nagradzać dobre odgrywanie usunięciem Czynnika; zamiast odzyskania Punktu Bohatera można pozbyć się niechcianego Czynnika.",
+    "refs": [
+      { "src": "ai2", "page": 92, "to": "NOWE ZAJĘCIE" }
+    ],
+    "see": ["psychologia-wlasne", "ai2-rekonwalescencja", "ai2-wielkie-hospicjum"]
+  },
+  {
+    "id": "ai2-rekonwalescencja",
+    "title": "Rekonwalescencja (Zajęcie ogólne)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["psychologia", "zajęcia", "szaleństwo"],
+    "facts": { "Źródło": "Archiwa Imperium II" },
+    "summary": "Odpoczynek i autorefleksja w Wielkim Hospicjum, klasztorze czy świątyni. **Bardzo Trudny (−30) Test Opanowania** (łatwiej przy lepszej opiece): sukces – pozbywasz się jednego wybranego Czynnika Psychologicznego. Porażka – podczas następnej przygody możesz **odwrócić kości** w jednym Teście Opanowania przeciw efektom Czynnika.",
+    "refs": [
+      { "src": "ai2", "page": 92, "from": "NOWE ZAJĘCIE" }
+    ],
+    "see": ["ai2-zaburzenia-psychiczne", "pomiedzy-przebieg"]
+  }
+]

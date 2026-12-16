@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ai2-potega",
+    "title": "Teatr działań wojennych – Potęga armii",
+    "category": "walka",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["bitwy", "wojsko", "zasady opcjonalne"],
+    "groups": ["wojownicy"],
+    "summary": "Opcjonalne zasady bitew na dużą skalę – nie symulacja, lecz sceny, w których Bohaterowie wpływają na wynik. Każda strona ma Atrybut **Potęga (0–100)** – liczebność i jakość; służy do zadawania strat i jest przeliczana po każdej Rundzie Bitwy.\n\n| Armia BG | Potęga sojuszników | Potęga wrogów | Przykład |\n|---|---|---|---|\n| Niewielka | 30 | 70 | miasteczko przeciw wampirzemu hrabiemu |\n| W niekorzystnej sytuacji | 40 | 60 | najemnicy kontra ŁOOOMOT zielonoskórych |\n| Dorównująca | 50 | 50 | Armie Prowincji w polu |\n| W korzystnej | 60 | 40 | zaopatrzony zamek kontra klanbracia |\n| Przytłaczająca | 70 | 30 | ludzie i krasnoludy atakują obóz zwierzoludzi |\n\n**Aspekty (start 30):** kiepsko wyposażona −10 (lekki pancerz lub brak, broń improwizowana, Broń +4 lub gorzej); dobrze wyposażona +10 (pancerz 3, broń prochowa, Broń +10); czarodzieje (też kapłani, wampiry) +10; weterani (Broń 45+) +10; elita (Broń 60+) +20; Małe jednostki −10 (niziołki, snotlingi); Duże +10 (ogry, trolle, konnica); Wielkie +20 (gryfy, wywerny); Monstrualne +30 (smoki, olbrzymy); każda machina wojenna +5 (w oblężeniu machina Oblężnicza atakującego +10; bez pełnej załogi – połowa). Ponad 100 – odejmuj po 10 obu stronom. Różnica ponad 100 – wynik przesądzony.\n\n**Koszty wojny (opcja):** dzienne utrzymanie = suma Pozycji Statusu żołnierzy (100 rycerzy Srebro 5 = 500 s dziennie). Połowa opłaty: −10 do Testów Potęgi; brak: −20, a armia rozchodzi się po 2 dniach (Wymagający (+0) Test Dowodzenia – +PS dni).",
+    "refs": [
+      { "src": "ai2", "page": 82 },
+      { "src": "ai2", "page": 83, "to": "Plotka głosi" },
+      { "src": "ai2", "page": 89, "from": "Machiny wojenne a Potęga", "to": "TYPOWE BARYKADY" }
+    ],
+    "see": ["ai2-zajecia-bitewne", "ai2-runda-bitwy", "ai2-machiny-wojenne"]
+  },
+  {
+    "id": "ai2-zajecia-bitewne",
+    "title": "Zajęcia bitewne (przed bitwą)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "status": "opcjonalne",
+    "tags": ["bitwy", "wojsko", "zajęcia"],
+    "summary": "Między przygodami, maks. 3 Zajęcia; mogą być rozegrane jako sceny. Nieudanego nie powtarza się bez zmiany podejścia.\n\n- **Zwiad** – Wymagający (+0) Test Łączony Jeździectwa i Percepcji: liczebność, położenie, oddziały i **Potęga wroga**, +10 do Planowania. Porażka – błędne informacje; Zdumiewająca – schwytanie lub ucieczka.\n- **Zaciąg** – najemnicy, chłopi, szlachta (Testy wg okoliczności): **Potęga +5** (Zdumiewający Sukces +10; Zdumiewająca Porażka −10 – bunt, dezercja).\n- **Infiltracja** (po Zwiadzie) – Test Łączony Skradania i Percepcji albo Występów (Aktorstwo) i Percepcji: **+20 do Planowania**; porażka – ucieczka lub niewola. Trudniejsze dla innej rasy.\n- **Sabotaż** (po Zwiadzie) – zwykle Skradanie lub Aktorstwo: **Potęga wroga −5** (Zdumiewający −10).\n- **Inspirująca przemowa** – Test Dowodzenia, Trudność wg różnicy Potęg (do dziesiątek): **+10 do Testu Potęgi w 1. Rundzie**.\n- **Planowanie** – Test Wiedzy (Sztuka Wojenna) (pomagają wszyscy z Rozwinięciem): **+10 do wszystkich Testów Potęgi** (Zdumiewający +20); wybór pola bitwy, strategii, planów awaryjnych (np. barykada i wysadzenie mostu jako osobne Zajęcia).\n- **Pozostałe przygotowania** – MG ustala Test, Trudność, nagrodę i karę.",
+    "refs": [
+      { "src": "ai2", "page": 84 },
+      { "src": "ai2", "page": 85, "to": "BITWA" }
+    ],
+    "see": ["ai2-potega", "pomiedzy-przebieg"]
+  },
+  {
+    "id": "ai2-runda-bitwy",
+    "title": "Runda Bitwy i Sceny filmowe",
+    "category": "walka",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["bitwy", "wojsko", "zasady opcjonalne"],
+    "summary": "**Runda Bitwy:** 1) **Rozpoznanie terenu** – MG opisuje dostępne Sceny; 2) **Sceny filmowe** – każdy BG w co najmniej jednej; 3) **Test Ryzykowny Potęgi** obu armii jednocześnie: Potęga przeciwnika **−(10 + PS), min. 5**; 4) **Przegrupowanie** – Wymagający (+0) Test Odporności: odzyskujesz PS + BWt Żyw (pomaga Leczenie, mikstury). Potyczka – 1 Runda, oblężenie – do 5. Wygrywa wyższa Potęga po ostatniej Rundzie. Sceny nie podniosą Potęgi ponad początkową.\n\n**Typowe Sceny:**\n- **Szarża** – do 2 Rund walki, obie strony zaczynają z 1 Przewagą: Potęga wroga −1 za trafionego, −2 więcej za obezwładnionego lub zabitego.\n- **Ostrzał** – do 2 Rund strzelania do nadbiegających (nigdy dwa razy w ten sam cel), te same straty.\n- **Wsparcie** – Test (Dowodzenie, Leczenie, Tresura…) na problem we własnej armii: Potęga **+PS**.\n- **Ochrona** – 3 Rundy obrony celu: Potęga wroga −5 albo własna +5; udany Test ułatwiający – o Rundę krócej.\n- **Utrzymanie pozycji** – co Rundę Przeciwstawny Test; PS wroga sumują się do 10 albo do 5 Rund – odwrót; każda utrzymana Runda: wróg −2 Potęgi, ale +10 kumulatywnie.\n- **Odliczanie** – 3 Rundy na powstrzymanie ciosu za −10 Potęgi BG; porażka otwiera Scenę Wsparcia.\n- **Wyłom** – 3 Rundy na zdobycie pozycji: Potęga +10.\n\n**Projektowanie Scen:** angażuj BG, nie tylko walką, wykorzystuj ich Umiejętności, jasny cel i nagroda (Potęga, premie, nowe Sceny).\n\n**Przykładowe:** **Czysty strzał** (dowódca 12 m dalej: trafienie −5, zabicie −5 więcej; dalsze ataki – Szarża wroga 3:1), **Zabić to** (potwór z połową Żyw w 3 Rundy: −10; wspinaczka na Monstrualnego – Przeciwstawny Bijatyka/Wspinaczka), **Atak z przestworzy** (Jeździectwo: atak z 15−PS m; −5, zabicie generała −15; Zdumiewająca Porażka – upadek z 5 m w środek wroga), **Intruzi** (krwiopuszcze w obozie: −20 do innych Scen), **Pojedynek** generałów (przegrany −20 Potęgi; zabicie przez innego BG tylko −10 i Szarża).",
+    "refs": [
+      { "src": "ai2", "page": 85, "from": "BITWA" },
+      { "src": "ai2", "page": 86 },
+      { "src": "ai2", "page": 87, "to": "ZASADA OPCJONALNA" },
+      { "src": "ai2", "page": 87, "from": "Poradnik Scen filmowych" },
+      { "src": "ai2", "page": 88, "to": "Machiny wojenne" },
+      { "src": "ai2", "page": 88, "from": "Pojedynek" }
+    ],
+    "see": ["ai2-potega", "ai2-wplyw-otoczenia", "ai2-okrucienstwo-wojny"]
+  },
+  {
+    "id": "ai2-machiny-wojenne",
+    "title": "Machiny wojenne i fortyfikacje",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "topic": "pb-maszyny-oblezicze",
+    "tags": ["bitwy", "artyleria", "oblężenia"],
+    "summary": "Wszystkie machiny: Zalety **Druzgocząca** i **Przebijająca**; Umiejętność Broń Zasięgowa (Machina Wojenna) – taran używa Siły. Niepełna załoga −20, mniej niż połowa – nie działa. Brak strzału w zasięgu bezpośrednim (<4 m); trebusz i moździerz nie strzelają bliżej niż połowa zasięgu.\n\n| Machina | Cena | Załoga | Dost. | Zasięg | Obr. | Zalety/Wady |\n|---|---|---|---|---|---|---|\n| Balista | 30 zk | 2 | Ogr. | 150 | +14 | Celna, Nadziewająca, Przekłuwająca, Przeładowanie 3 |\n| Działo | 120 zk | 4 | Egz. | 120 | +20 | Niebezpieczne, Oblężnicze, Odłamkowe 3, Prochowe, Przeładowanie 3 |\n| Mangonela | 60 zk | 6 | Rzad. | 60 | +10 | Oblężnicza, Odłamkowa 5, Przeładowanie 4 |\n| Onager | 80 zk | 6 | Rzad. | 100 | +12 | Oblężnicza, Odłamkowa 5, Przeładowanie 4 |\n| Krasnoludzkie działo ogniowe | 200 zk | 4 | Egz. | 60 | specjalne: 2+PS poziomów Podpalenia | Niebezpieczne, Nieprecyzyjne, Odłamkowe 5, Przeładowanie 3 |\n| Moździerz | 100 zk | 3 | Egz. | 200 | +20 | Niebezpieczny, Nieprecyzyjny, Oblężniczy, Odłamkowy 5, Prochowy, Przeładowanie 4 |\n| Taran | 10 zk | 6 | Ogr. | Średni | +BS+10 | Oblężniczy (tylko drzwi i bramy) |\n| Trebusz | 40 zk | 8 | Ogr. | 150 | +14 | Oblężniczy, Odłamkowy 5, Przeładowanie 5 |\n| Kartaczownica „Piekielnik” | 300 zk | 3 | Egz. | 100 | +14 | Niebezpieczna, Odłamkowa 5, Prochowa, Przeładowanie 5, Wielostrzał 3 |\n| Wyrzutnia „Piekielne fajerwerki” | 200 zk | 3 | Egz. | 185 | +12 | Niebezpieczna, Nieprecyzyjna, Odłamkowa 15, Przeładowanie 5 |\n\n**Nowe Zalety:** **Oblężnicza** – podwójne Obrażenia konstrukcjom; **Odporna** (konstrukcja) – nie uszkodzi jej broń zasięgowa bez Oblężniczej; **Nieprzepuszczalna** – nie uszkodzi jej żadna broń bez Oblężniczej.\n\n| Konstrukcja | BWt | Żyw | Zaleta |\n|---|---|---|---|\n| Drzwi | 2 | 8 | Odporne |\n| Wzmocnione drzwi | 5 | 15 | Odporne |\n| Brama | 10 | 30 | Nieprzepuszczalna |\n| Drewniany mur | 6 | 15 | Odporny |\n| Kamienny mur | 12 | 40 | Nieprzepuszczalny |\n\n**Różnica:** Pod Bronią podaje inne statystyki machin i konstrukcji (np. balista +12, „Piekielnik” 500 zk, Salwa 9) i osobne zasady konstrukcji – obowiązuje Pod Bronią.",
+    "refs": [
+      { "src": "ai2", "page": 88, "from": "Machiny wojenne", "to": "Pojedynek" },
+      { "src": "ai2", "page": 89, "to": "ZIELONY Z ZAZDROŚCI" },
+      { "src": "ai2", "page": 89, "from": "Konstrukcja BWt", "to": "Machiny wojenne a Potęga" },
+      { "src": "ai2", "page": 89, "from": "TYPOWE BARYKADY" }
+    ],
+    "see": ["ai2-potega", "pb-maszyny-oblezicze", "pb-konstrukcje"]
+  },
+  {
+    "id": "ai2-wplyw-otoczenia",
+    "title": "Wpływ otoczenia na bitwę (k10)",
+    "category": "walka",
+    "kind": "tabela",
+    "status": "opcjonalne",
+    "tags": ["bitwy", "pogoda", "pułapki"],
+    "summary": "| k10 | Wpływ |\n|---|---|\n| 1 | **Burza** – Średni i mniejsi walczący wręcz −10 i połowa Szybkości; strzelcy i latający −20; Skradanie +20; Tradycja Niebios +10 do Rzucania i Splatania |\n| 2 | **Pułapki** – przy ruchu Wymagający (+0) Test Percepcji, inaczej pułapka (Wymagający (+0) Unik albo 8 Obrażeń i Stan: Pochwycenie, Powalenie…); świadkowie Trudny (−20) Test Percepcji – ignorują ten rodzaj; plan inżyniera wroga neutralizuje wszystkie |\n| 3 | **Broń oblężnicza** – na koniec Rundy Bitwy Łatwy (+40) Unik albo Rana Krytyczna; pokonanie załogi kończy (i daje broń) |\n| 4 | **Źródło spaczenia** – co Rundę Bitwy Wymagający (+0) Test Odporności albo 1 Punkt Zepsucia; MG Łatwy (+40) Test (Wt ok. 35) – porażka: sojusznik mutuje i atakuje wszystkich |\n| 5 | **Toksyczna chmura** – jak mgła; co Rundę Wymagający (+0) Odporność albo Zatrucie; podpalona – 3 poziomy Podpalenia |\n| 6 | **Gęste podszycie** – połowa Szybkości; Pech daje Pochwycenie; Scena z bronią sieczną może je wyciąć |\n| 7 | **Rzeka** – przeprawa: −20 do walki; koniec tury w rzece – Wymagający (+0) Test Siły albo porywa nurt; most daje przewagę |\n| 8 | **Pożoga** – ruch: Wymagający (+0) Atletyka albo Podpalenie; zneutralizowanie źródła gasi ogień po Rundzie |\n| 9 | **Nieumarli** – nekromanta: każdy punkt Potęgi straconej przez BG daje +1 wrogowi; jego pokonanie odbiera ten zysk |\n| 10 | **Strach** – przerażająca ikona: armia BG −10 do Testów Potęgi, dopóki istnieje |",
+    "refs": [
+      { "src": "ai2", "page": 90 }
+    ],
+    "see": ["ai2-runda-bitwy"]
+  },
+  {
+    "id": "ai2-okrucienstwo-wojny",
+    "title": "Okrucieństwo wojny (opcja)",
+    "category": "psychologia",
+    "kind": "zasada",
+    "status": "opcjonalne",
+    "tags": ["bitwy", "psychologia", "szaleństwo"],
+    "summary": "Wojna zostawia ślady: Dodatek I opisuje nabywanie Strachu i Grozy wobec konkretnych istot (np. po szarży konnicy wielu pikinierów boi się rumaków). Po przegranej ważnej bitwie Bohater **może** zyskać **Wrogość (zwycięzcy)**, a jeśli już ją ma – za zgodą MG **Nienawiść**. Zawsze opcjonalne.",
+    "refs": [
+      { "src": "ai2", "page": 87, "from": "ZASADA OPCJONALNA", "to": "Poradnik Scen filmowych" }
+    ],
+    "see": ["ai2-zaburzenia-psychiczne", "psychologia-wrogosc", "psychologia-nienawisc"]
+  },
+  {
+    "id": "ai2-bitwy-zaczepki",
+    "title": "Zaczepki wojenne: kultyści w obozie, Zielony z zazdrości",
+    "category": "walka",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["bitwy", "chaos", "zwierzoludzie"],
+    "places": ["ksiestwa-graniczne"],
+    "groups": ["kultysci-chaosu", "zwierzoludzie"],
+    "summary": "- **Kultyści w obozie:** kapitan Ernst Flett podejrzewa, że ktoś bierze łapówki, by ukrywać kult w obozie wojskowym; potrzebna dyskrecja. Kultyści mają puste spojrzenia i okażą się wprawnymi wojownikami.\n- **Zielony z zazdrości:** wioska w Księstwach Granicznych najechana przez głodnych ungorów; starsza Agna Kline wynajmuje obronę. Dwa ungory o małych rogach walczą o władzę – skłócenie ich ułatwi zwycięstwo.",
+    "refs": [
+      { "src": "ai2", "page": 83, "from": "Plotka głosi" },
+      { "src": "ai2", "page": 89, "from": "ZIELONY Z ZAZDROŚCI", "to": "Konstrukcja BWt" }
+    ],
+    "see": ["ai2-potega"]
+  }
+]

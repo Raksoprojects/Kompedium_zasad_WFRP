@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ai2-wielkie-hospicjum",
+    "title": "Wielkie Hospicjum we Frederheim",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["shallya", "szaleństwo", "miejsca"],
+    "places": ["reikland", "altdorf"],
+    "groups": ["kult-shallyi"],
+    "summary": "Szpital-klasztor Zakonu Uzdrowienia Sióstr Shallyi dla chorych psychicznie (inne hospicja specjalizują się np. w Czarnej Dżumie – Seuchenshof w Nordlandzie). Frederheim – wioska ok. 75 drwali przy trakcie Altdorf–Middenheim, pół dnia na północ od stolicy, 2 km od zajazdu **„Siedem Szprych”**; nieoznaczona droga przez las prowadzi do szarych murów (6 m). Założone w **2243 KI** przez Imperatora Eberhardta Sprawiedliwego (Holzkrug); dziś żyje głównie z „darowizn” rodzin. Nigdy nikomu nie odmówiono. Siostry odrzucają intensywne eksperymenty – dobro pacjenta najważniejsze.\n\n**Zasady:** broń pod kluczem przez całą wizytę, zakaz przemocy, słuchać personelu. Naruszenie – wyproszenie; poważne – gniew Shallyi (Punkty Grzechu, nawet Tabela Gniewu Bogów). Przyjęcie wymaga przysięgi dwóch lekarzy (za ubogich podpisują siostry Margaret i Marie). Pacjent zostaje do wyleczenia (rzadko), śmierci albo decyzji rodziny.\n\n**Goście:** Srebro i Złoto – domy gościnne, posiłek z arcykapłanką, prośby o datki; Brąz – refektarz z obsługą, nocleg w „Siedmiu Szprychach” (w razie potrzeby dormitorium albo stajnia). Dżem agrestowy dla darczyńców – tym słodszy, im hojniejszy datek.\n\n**Teren:** dziki ogród Galorotha Brązowego (leśny elf) wokół bloku psychiatrycznego, elegancki ogród dla gości, sad, warzywnik; budynek personelu (biura, saloniki, pokoje odwiedzin z kratami, depozyt i **skarbiec**: kosztowności pacjentów, rezerwy i listy kredytowe, kompromitujące dokumenty), kuchnia, refektarz, biblioteka (teologia, medycyna, historie rodów, pamiętniki); blok psychiatryczny (dormitoria, dziedziniec, warsztat – wyszywanie i tkactwo, infirmeria z Powszechnymi ziołami, kaplica, cele – od więziennych po hotelowe, **izolatki** w piwnicy z uspokajającymi ziołami, mandragorą i księżycowym kwiatem).\n\n**Drzwi:** zwykłe BWt 5, Żyw 15, Wymagający (+0) Test Otwierania Zamków; skarbiec – żelazo BWt 12, Żyw 30, 5 PS w Trudnym (−20) Teście; skrzynie BWt 8, Żyw 20, Obc. 5, 3 PS w Problematycznym (−10).\n\n**Prywatne przytułki** – od szczerej pomocy przez okrutne eksperymenty po interes, który chętnie przechowa kłopotliwego krewnego lub rywala za opłatą.",
+    "refs": [
+      { "src": "ai2", "page": 68 },
+      { "src": "ai2", "page": 69 },
+      { "src": "ai2", "page": 70 },
+      { "src": "ai2", "page": 71 },
+      { "src": "ai2", "page": 72, "from": "G: Kuchnia", "to": "GOŚĆ W BIBLIOTECE" },
+      { "src": "ai2", "page": 72, "from": "Górne piętro" },
+      { "src": "ai2", "page": 73 },
+      { "src": "ai2", "page": 74, "to": "PERSONEL" }
+    ],
+    "see": ["ai2-hospicjum-personel", "ai2-hospicjum-pacjenci", "ai2-zaburzenia-psychiczne", "ai2-hospicjum-zaczepki"]
+  },
+  {
+    "id": "ai2-hospicjum-personel",
+    "title": "Personel Wielkiego Hospicjum",
+    "category": "lore",
+    "kind": "bn",
+    "tags": ["shallya", "bn"],
+    "groups": ["kult-shallyi"],
+    "summary": "| | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Margaret von Aschendorf | 4 | 28 | 32 | 31 | 35 | 37 | 32 | 43 | 48 | 42 | 47 | 13 |\n| Clementine Clausewitz | 4 | 22 | 24 | 27 | 32 | 34 | 32 | 38 | 37 | 35 | 39 | 11 |\n| Marie Duvallier | 4 | 31 | 34 | 32 | 36 | 32 | 34 | 46 | 49 | 48 | 43 | 13 |\n| Anna-Lise Leverktse | 4 | 28 | 34 | 31 | 42 | 31 | 29 | 46 | 48 | 36 | 43 | 12 |\n| Typowa siostra | 4 | 25 | 25 | 30 | 30 | 30 | 30 | 35 | 35 | 35 | 35 | 12 |\n| Hanna Bratsch | 4 | 48 | 34 | 47 | 49 | 41 | 43 | 33 | 37 | 48 | 33 | 16 |\n\n- **Arcykapłanka Margaret von Aschendorf** (Przeorysza Shallyi, Srebro 2) – szczupła, starsza, przeszywające niebieskie oczy, aura autorytetu; nie przegapi okazji do datku ani oszczędności. Leczenie 63, Plotkowanie 62; Błogosławieństwo i Inwokacja (Shallya), Święte Wizje.\n- **Siostra Clementine Clausewitz** (Mniszka, Brąz 4) – 50 lat, naiwna wiara w dobroć ludzi, ale niezłomnie oddana.\n- **Siostra Marie Duvallier** (Mniszka, była Medyczka, Brąz 4) – z Quenelles, prowadzi infirmerię, bada fizyczne metody leczenia chorób psychicznych; Chirurgia.\n- **Siostra Anna-Lise Leverktse** (Mniszka, była Aptekarka, Brąz 4) – z Nuln, rękawiczki kryją blizny; Przyrządzanie Mikstur.\n- **Typowa siostra** (Mniszka Shallyi, Brąz 4) – Leczenie 45, Modlitwa 45; Błogosławieństwo (Shallya). Kilkanaście sióstr.\n- **Główna pielęgniarka Hanna Bratsch** (Pokojowa, była Sierżant, Brąz 3 – niski Status przez pracę u mniszek) – dowodzi świeckimi pielęgniarzami, klnie jak żołnierz; Broń (Pałka) +8, Pancerz 1.\n- **Pielęgniarze** – różni ludzie (oddani Shallyi, krewni pacjentów, pokutnicy); profil Ludów Reiklandu z Umiejętnościami ok. 30.",
+    "refs": [
+      { "src": "ai2", "page": 74, "from": "PERSONEL", "to": "LEKCJA PRAWDZIWEJ" },
+      { "src": "ai2", "page": 75 },
+      { "src": "ai2", "page": 76, "to": "NAJLEPSZE INTENCJE" }
+    ],
+    "see": ["ai2-wielkie-hospicjum"]
+  },
+  {
+    "id": "ai2-hospicjum-pacjenci",
+    "title": "Pacjenci Wielkiego Hospicjum",
+    "category": "lore",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["szaleństwo", "bn", "chaos"],
+    "places": ["altdorf", "zamek-drachenfels"],
+    "groups": ["dworzanie", "kult-sigmara"],
+    "summary": "- **Erzbet Wegener**, tancerka-skrytobójczyni (z powieści *Drachenfels*; wg niej zabiła się w 2505 KI). Skulona, milcząca, w łachmanach. Obecnie: Sz 4, WW 10, US 10, S 43, Wt 46, reszta 10, Żyw 13; wyleczona: WW 65, US 67, I 63, Zw 66, Zr 64, Int 52, SW 50, Ogd 55, Żyw 17; najpierw wraca Kuglarstwo (Taniec) 72. Niewrażliwość na Psychologię. Może jej duch wędruje nocą, recytując imiona ofiar (ostatnie: jej własne); pacjentka Misha twierdzi, że jest Erzbet.\n- **Lord Morski Adalmann von Hopfberg**, Dostojny Admirał Reiklandu (Lord, Złoto 7) – po 80-tce, od 15 lat w Hospicjum, które bierze za swoje biuro; urzędu nie można obsadzić za jego życia. Testy o ostatnich 15 latach Bardzo Trudne (−30). *Sekret:* rywal kazał go odurzyć, a agent w Hospicjum podaje mu wciąż narkotyk.\n- **Isabella, Księżna Prorokini** (Prorokini, Brąz 4) – podaje się za siostrę Karla-Franza (której od lat nie widziano); luksusowa cela, zakapturzeni goście „od brata”. Rozgniewana zyskuje Strach (1), Szał Bojowy, Furię, Niewrażliwość na Psychologię. *Jeśli to prawda* – wiedza o niej czyni Bohaterów celem agentów Imperatora i elektorów; jej wizje mogą zapobiec wojnie domowej albo trafiać do wrogów.\n- **Richter Kless**, heretyk (Profesor, Złoto 1) – autor zakazanego **„Liber Chaotica”** dla kultu Sigmara; nie śpi, krzyczy przy wzmiankach o Chaosie. Wiedza (Chaos) 85, Mroczna Mowa 80; Cecha Spaczenie Umysłu (Chaotyczne sny). Zapiski pod pieczęcią Wielkiego Teogonisty w depozycie; kult odetchnie po jego śmierci. Słuchając jego krzyków (raz dziennie): Bardzo Trudny (−30) Test Int albo Wymagający (+0) Test Wiedzy (Chaos) – sukces: Rozwinięcia Wiedzy (Chaos) = PS (min. 1) i **1 Punkt Zepsucia**.\n- **Typowy pacjent** – profil Ludów Reiklandu + 1–2 przypadłości z Dodatku 1.",
+    "refs": [
+      { "src": "ai2", "page": 77, "to": "STRASZNA PRAWDA" },
+      { "src": "ai2", "page": 78, "to": "ZDRADZONY" },
+      { "src": "ai2", "page": 79 },
+      { "src": "ai2", "page": 80 },
+      { "src": "ai2", "page": 81, "from": "Typowy pacjent", "to": "BRATERSKA MIŁOŚĆ" }
+    ],
+    "see": ["ai2-liber-chaotica", "ai2-wielkie-hospicjum"]
+  },
+  {
+    "id": "ai2-liber-chaotica",
+    "title": "„Liber Chaotica” (zakazana księga)",
+    "category": "zepsucie",
+    "kind": "przedmiot",
+    "tags": ["chaos", "zepsucie", "księgi"],
+    "groups": ["kult-sigmara", "lowcy-czarownic", "kultysci-chaosu"],
+    "summary": "Pięcioksiąg Richtera Klessa o naturze Chaosu, zamówiony przez kult Sigmara (oficjalnie nie istnieje); kopia z komentarzami wyciekła – łowcy palą każdego, kto ją ma. **Studiowanie** = Zajęcie Zgłębianie wiedzy, ale tylko **Przeciętny (+20) Test Int**; Zdumiewająca Porażka – rzut w tabeli Zepsucia psychicznego. Nauka z niej to zawsze **Potężne Źródło Spaczenia**. Posiadacza ścigają łowcy czarownic, kultyści (mord albo ofiara) i pozbawieni skrupułów uczeni.",
+    "refs": [
+      { "src": "ai2", "page": 81, "to": "BG, którzy spędzą" }
+    ],
+    "see": ["ai2-hospicjum-pacjenci", "zajecie-zglebianie-wiedzy"]
+  },
+  {
+    "id": "ai2-hospicjum-zaczepki",
+    "title": "Zaczepki w Wielkim Hospicjum",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["szaleństwo", "śledztwo"],
+    "groups": ["kult-shallyi", "dworzanie"],
+    "summary": "- **Prywatne przytułki:** zaginiony szlachcic-dziedzic więziony pod fałszywym nazwiskiem przez boczną gałąź rodu; ataki mutantów po eksperymentalnej kuracji spaczeniem.\n- **Gość w bibliotece:** szantażysta lub agent rodu szuka w aktach dowodu, że ród z Talabeklandu ma krewnego w Hospicjum.\n- **Partner partnerowi nierówny:** kupiec chce dziennika byłego „partnera” – dowodu, że to on doprowadził go do szaleństwa.\n- **Lekcja prawdziwej miłości:** ojciec przekupił medyków, by zamknąć córkę/syna przyjaciela Bohaterów; trzeba ją wydostać i dowieść w sądzie, że jest zdrowa.\n- **Z dala od niebezpieczeństwa:** Bohaterowie budzą się jako pacjenci pod fałszywymi nazwiskami, w koszulach nocnych – podrzucił ich zleceniodawca.\n- **Najlepsze intencje:** Anna-Lise potajemnie testuje leki na pacjentach izolatek – jeden ze spaczeniem zmienia pacjenta w potwora.\n- **Kluczowy świadek:** świadek wielkiego procesu ukryty pod fałszywym nazwiskiem – trzeba go uwolnić i dowieść poczytalności.\n- **Straszna prawda:** wiedza o Chaosie w głowie oszalałego badacza – co jest prawdą w jego majaczeniach?\n- **Zdradzony admirał:** zob. Adalmann von Hopfberg.\n- **Braterska miłość:** młodszy brat zamknął dziedzica i nasyła zbirów na Bohaterów (albo pacjent naprawdę szalony).\n- **Części zamienne:** pielęgniarz sprzedaje ciała medykom i nekromantom (czasem przyspieszając zgon); wpływowi wspólnicy chcą zamknąć Bohaterów jako pacjentów.",
+    "refs": [
+      { "src": "ai2", "page": 69, "from": "Wierny służący" },
+      { "src": "ai2", "page": 72, "from": "GOŚĆ W BIBLIOTECE", "to": "Górne piętro" },
+      { "src": "ai2", "page": 74, "from": "LEKCJA PRAWDZIWEJ" },
+      { "src": "ai2", "page": 76, "from": "NAJLEPSZE INTENCJE" },
+      { "src": "ai2", "page": 77, "from": "STRASZNA PRAWDA" },
+      { "src": "ai2", "page": 78, "from": "ZDRADZONY" },
+      { "src": "ai2", "page": 81, "from": "BRATERSKA MIŁOŚĆ" }
+    ],
+    "see": ["ai2-wielkie-hospicjum"]
+  }
+]
