@@ -18,6 +18,16 @@ _Brak._
 - [Homebrew [dom]] **HR-017 Odporność na Magię (Cecha Stworzenia)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 20 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 340 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### testy-automatyczne
+
+- [Homebrew [dom]] **HR-004 Rzut 96–00 zawsze porażką** – Pomoc gracza A4, s. 1 (`Sources/4ed/Pomoce/Pomoc_gracza_A4.pdf`)
+- [Podręcznik główny] **Automatyczny sukces i porażka (01–05 / 96–00)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 150 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### pancerz-uszkodzenia
+
+- [Homebrew [dom]] **HR-012 Bez Odbicia Krytycznego** – Zalety i wady broni i pancerzy, s. 2 (`Sources/4ed/Pomoce/Zalety_i_Wady_broni_pancerzy.pdf`)
+- [Podręcznik główny] **Uszkodzenia pancerza, Odbicie Krytyczne i naprawa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 299 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
 ### testy-fuks-pech
 
 - [Homebrew [dom]] **HR-002 Fuks i Pech poza walką** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
@@ -30,13 +40,13 @@ _Brak._
 
 ### walka-trudnosc
 
-- [Homebrew [dom]] **HR-008 Zasięg broni – modyfikatory** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 3 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Homebrew [dom]] **HR-008 Zasięg broni – modyfikatory** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 3 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Zalety i wady broni i pancerzy, s. 2 (`Sources/4ed/Pomoce/Zalety_i_Wady_broni_pancerzy.pdf`)
 - [Homebrew [dom]] **HR-009 Ciasnota** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Trudność w walce (tabela modyfikatorów)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 161–162 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### walka-przewaga-liczebna
 
-- [Homebrew [dom]] **HR-010 Przewaga liczebna i atak od tyłu** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 3 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Homebrew [dom]] **HR-010 Przewaga liczebna i atak od tyłu** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 3 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Pomoc gracza A4, s. 1 (`Sources/4ed/Pomoce/Pomoc_gracza_A4.pdf`)
 - [Podręcznik główny] **Przewaga liczebna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 162 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### cecha-broni-szybka
@@ -87,7 +97,7 @@ _Brak._
 
 ### talent-majetny
 
-- [Homebrew [dom]] **HR-018 Majętny** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Homebrew [dom]] **HR-018 Majętny** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Talenty (pomoc), s. 4 (`Sources/4ed/Pomoce/Talenty.pdf`)
 - [Podręcznik główny] **Majętny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### walka-inicjatywa-losowa

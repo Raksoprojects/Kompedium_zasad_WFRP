@@ -1,0 +1,28 @@
+[
+  {
+    "id": "kmg-morale",
+    "title": "Morale przeciwników (propozycja MG)",
+    "category": "walka",
+    "kind": "zasada",
+    "status": "dom",
+    "tags": ["walka", "bn", "porady mg", "zasady domowe"],
+    "summary": "Podręcznik nie ma zasad morale. Propozycja KMG: gdy strona traci **połowę składu, dowódcę albo całą pulę Przewagi**, MG wykonuje **jeden Test Opanowania za całą grupę** (Trudność wg sytuacji). Porażka – wrogowie wycofują się albo poddają. Przy Ucieczce działają zwykłe zasady darmowego ataku.",
+    "refs": [
+      { "src": "kmg", "page": 5, "from": "MORALE PRZECIWNIKÓW", "to": "CZĘSTE POMYŁKI" }
+    ],
+    "see": ["walka-przewaga-grupowa", "psychologia-testy"]
+  },
+  {
+    "id": "kmg-przewaga-magia",
+    "title": "Przewaga a magia (interpretacja KMG)",
+    "category": "magia",
+    "kind": "zasada",
+    "status": "dom",
+    "tags": ["czarowanie", "przewaga", "zasady domowe"],
+    "summary": "Zaklęcie w cel, który w tej Rundzie oberwał już czarem tej samej Tradycji, daje **+1 Przewagi** do Puli. Przewagę wydaną na Dodatkowy wysiłek (+10 za 2 punkty) dokłada się do **Testu Rzucania**, nie Splatania.",
+    "refs": [
+      { "src": "kmg", "page": 17, "from": "Przewaga a magia", "to": "Rzucania, nie Splatania" }
+    ],
+    "see": ["walka-przewaga-grupowa", "wm-rzucanie"]
+  }
+]

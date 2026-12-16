@@ -1,0 +1,30 @@
+[
+  {
+    "id": "kmg-hr-004",
+    "title": "HR-004 Rzut 96–00 zawsze porażką",
+    "category": "testy",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "testy-automatyczne",
+    "tags": ["testy", "zasady domowe"],
+    "summary": "Wynik **96–00 to zawsze porażka**, co najmniej **−1 PS** (z pomocy gracza; brak go w pigułce KMG).",
+    "refs": [
+      { "src": "pom-gracza", "page": 1, "from": "TESTY", "to": "Trudność Mod" }
+    ],
+    "see": ["testy-automatyczne", "testy-fuks-pech"]
+  },
+  {
+    "id": "kmg-hr-012",
+    "title": "HR-012 Bez Odbicia Krytycznego",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "pancerz-uszkodzenia",
+    "tags": ["pancerz", "rany krytyczne", "zasady domowe"],
+    "summary": "Zasady opcjonalnej **Odbicia Krytycznego** (pancerz pochłaniający Trafienie Krytyczne kosztem uszkodzenia) **nie stosujemy**.",
+    "refs": [
+      { "src": "pom-zalety", "page": 2, "from": "USZKODZENIA PANCERZA", "to": "Naprawa" }
+    ],
+    "see": ["pancerz-uszkodzenia"]
+  }
+]

@@ -6,10 +6,11 @@
     "kind": "zasada",
     "status": "dom",
     "tags": ["talenty", "cechy", "zasady domowe"],
-    "summary": "Talenty dające **+5 do Cechy** (Bardzo Silny, Charyzmatyczny, Zimna Krew, Błyskotliwość, Szybki Refleks, Zręczny, Strzelec Wyborowy, Niezwykle Odporny, Urodzony Wojownik, Żelazna Wola…) dają **+5 albo +k10** – wybór przed rzutem.",
+    "summary": "Talenty dające **+5 do Cechy** (Bardzo Silny, Charyzmatyczny, Zimna Krew, Błyskotliwość, Szybki Refleks, Zręczny, Strzelec Wyborowy, Niezwykle Odporny, Urodzony Wojownik, Żelazna Wola…) dają **+5 albo +k10** – wybór przed rzutem.\n\nPomoc „Talenty” wymienia też **Czujny** (+5 albo +k10 do początkowej Inicjatywy).",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-001 Talenty", "to": "HR-002 Fuks" },
-      { "src": "kmg", "page": 19, "from": "HR-001: Talenty dające", "to": "PROFESJA" }
+      { "src": "kmg", "page": 19, "from": "HR-001: Talenty dające", "to": "PROFESJA" },
+      { "src": "pom-talenty", "page": 2 }
     ],
     "see": ["talent-bardzo-silny", "talent-charyzmatyczny", "talent-zimna-krew", "talent-blyskotliwosc", "talent-szybki-refleks", "talent-zreczny", "talent-strzelec-wyborowy", "talent-niezwykle-odporny", "talent-urodzony-wojownik", "talent-zelazna-wola"]
   },
@@ -65,10 +66,11 @@
     "status": "dom",
     "topic": "walka-trudnosc",
     "tags": ["walka", "broń zasięgowa", "zasady domowe"],
-    "summary": "Zasięg **bezpośredni +30**, **bliski +10**; **daleki −10**, **bardzo daleki −30**.",
+    "summary": "Zasięg **bezpośredni +30**, **bliski +10**; **daleki −10**, **bardzo daleki −30**. Premia za zasięg bezpośredni **nie działa, gdy strzelec jest Związany Walką** (pomoc „Zalety i Wady”).",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-008", "to": "HR-009" },
-      { "src": "kmg", "page": 3, "from": "TRUDNOŚĆ W WALCE", "to": "ROZMIAR CELU" }
+      { "src": "kmg", "page": 3, "from": "TRUDNOŚĆ W WALCE", "to": "ROZMIAR CELU" },
+      { "src": "pom-zalety", "page": 2, "from": "ZASIĘG BRONI ZASIĘGOWEJ", "to": "Strzał po poświęceniu" }
     ],
     "see": ["walka-trudnosc", "bron-zasieg"]
   },
@@ -94,10 +96,11 @@
     "status": "dom",
     "topic": "walka-przewaga-liczebna",
     "tags": ["walka", "przewaga liczebna", "zasady domowe"],
-    "summary": "**+10 za każdy stopień przewagi liczebnej** (2:1 +10, 3:1 +20…); atak **od tyłu +10**. Przewagę liczebną ustala się wg tego, kto z kim jest Związany Walką; na koniec Rundy liczebność decyduje, która strona przejmuje punkt Przewagi.",
+    "summary": "**+10 za każdy stopień przewagi liczebnej** (2:1 +10, 3:1 +20…); atak **od tyłu +10**. Przewagę liczebną ustala się wg tego, kto z kim jest Związany Walką; na koniec Rundy liczebność decyduje, która strona przejmuje punkt Przewagi. Atak z flanki: 0 (premia tylko od tyłu).",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-010", "to": "HR-011" },
-      { "src": "kmg", "page": 3, "from": "Przewaga liczebna ustalana", "to": "Dwa oręże" }
+      { "src": "kmg", "page": 3, "from": "Przewaga liczebna ustalana", "to": "Dwa oręże" },
+      { "src": "pom-gracza", "page": 1, "from": "MODYFIKATORY (WYBRANE)", "to": "Wróg Powalony" }
     ],
     "see": ["walka-przewaga-liczebna", "walka-przewaga-grupowa"]
   },
@@ -271,9 +274,10 @@
     "status": "dom",
     "topic": "talent-majetny",
     "tags": ["talenty", "pieniądze", "zasady domowe"],
-    "summary": "Za każde wykupienie: **+k5 monet swojego Poziomu** Statusu (przy zarabianiu).",
+    "summary": "Za każde wykupienie: **+k5 monet swojego Poziomu** Statusu (przy zarabianiu). Działa przy zarabianiu, także w Zajęciu Dochód.",
     "refs": [
-      { "src": "kmg", "page": 33, "from": "HR-018", "to": "HR-019" }
+      { "src": "kmg", "page": 33, "from": "HR-018", "to": "HR-019" },
+      { "src": "pom-talenty", "page": 4 }
     ],
     "see": ["talent-majetny", "kmg-hr-021-024-zarobki"]
   },
