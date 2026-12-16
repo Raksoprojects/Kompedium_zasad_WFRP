@@ -1,0 +1,418 @@
+[
+  {
+    "id": "zslp-cuda-nocnego-wloczegi",
+    "title": "Cuda Nocnego Włóczęgi (Kapłan-Złodziej)",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["cuda", "ranald", "kapłani"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "summary": "Cuda kapłanów Ranalda Nocnego Włóczęgi: Odległe Dźwięki, Długi Zasięg, Upłynnienie Łupu, Panuje Cisza, Twarz Biedaka, Wygadanie się z Opresji, Po Sprawie. Dodatkowo z podręcznika podstawowego: otwarcie, koci wzrok, spryt ranalda, usmiech losu, nie widziales mnie prawda.",
+    "refs": [
+      { "src": "zslp", "page": 18 }
+    ],
+    "see": ["profesja-kaplan-zlodziej", "cud-odlegle-dzwieki", "cud-dlugi-zasieg", "cud-uplynnienie-lupu", "cud-panuje-cisza", "cud-twarz-biedaka", "cud-wygadanie-sie-z-opresji", "cud-po-sprawie", "cud-otwarcie", "cud-koci-wzrok", "cud-spryt-ranalda", "cud-usmiech-losu", "cud-nie-widziales-mnie-prawda"]
+  },
+  {
+    "id": "cud-odlegle-dzwieki",
+    "title": "Odległe Dźwięki",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa wartości Ogłady", "Cel": "1", "Czas": "Liczba minut równa Bonusowi z Ogłady", "Kult": "Ranalda (Nocny Włóczęga)" },
+    "summary": "Wyraźnie słyszysz rozmowę lub dźwięk z dowolnego miejsca w zasięgu (zza ściany, z odległej komnaty) – musisz mieć na myśli konkretny cel i wiedzieć, gdzie jest. Możesz też szeptem przekazać celowi słowa. W odróżnieniu od Kociego wzroku działa w szczelnie zamkniętych pomieszczeniach.",
+    "refs": [
+      { "src": "zslp", "page": 18, "from": "Odległe Dźwięki" }
+    ],
+    "see": ["zslp-cuda-nocnego-wloczegi", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-dlugi-zasieg",
+    "title": "Długi Zasięg",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa Bonusowi z Ogłady", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda (Nocny Włóczęga)" },
+    "summary": "Twój zasięg wydłuża się o Zasięg Cudu – niewidzialne ramiona chwytają lub poruszają rzeczy, łapią drabinę czy występ, podnoszą przedmiot o Obc. 2 lub mniejszym; możesz wykonywać tak Testy Zwinnych Palców.",
+    "refs": [
+      { "src": "zslp", "page": 18, "from": "Długi Zasięg" }
+    ],
+    "see": ["zslp-cuda-nocnego-wloczegi", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-uplynnienie-lupu",
+    "title": "Upłynnienie Łupu",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba mil równa Bonusowi z Ogłady", "Cel": "Obszarowy", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Ranalda (Nocny Włóczęga)" },
+    "summary": "Dotykasz nieuczciwie zdobytego dobra – silne przeczucie, komu i gdzie sprzedasz je za przyzwoitą cenę; w mieście lub miasteczku – gdzie jest najbliższy paser. Jego postawa zależy od MG, ale bez Punktów Grzechu powinien być skłonny ubić interes.",
+    "refs": [
+      { "src": "zslp", "page": 18, "from": "Upłynnienie Łupu" }
+    ],
+    "see": ["zslp-cuda-nocnego-wloczegi", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-panuje-cisza",
+    "title": "Panuje Cisza",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa Bonusowi ze Zwinności", "Cel": "Obszarowy", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda (Nocny Włóczęga)" },
+    "summary": "Każdy w obszarze słyszy tylko zwykły szum otoczenia – bez odgłosu kroków, ujadania psów ani innych nagłych dźwięków.",
+    "refs": [
+      { "src": "zslp", "page": 18, "from": "Panuje Cisza" }
+    ],
+    "see": ["zslp-cuda-nocnego-wloczegi", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-twarz-biedaka",
+    "title": "Twarz Biedaka",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Dotyk", "Cel": "Rzucający", "Czas": "Liczba godzin równa PS (minimum 1)", "Kult": "Ranalda (Nocny Włóczęga)" },
+    "summary": "Ranald ukrywa wszystkie twoje kosztowności – przeszukujący znajdzie tylko okruchy chleba czy kamyk. Za każdą godzinę ukrycia **1% szans**, że bóg upodoba sobie przedmiot i go zatrzyma.",
+    "refs": [
+      { "src": "zslp", "page": 18, "from": "Twarz Biedaka" }
+    ],
+    "see": ["zslp-cuda-nocnego-wloczegi", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wygadanie-sie-z-opresji",
+    "title": "Wygadanie się z Opresji",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Ogłady", "Kult": "Ranalda (Nocny Włóczęga)" },
+    "summary": "Jednorazowa premia **+8 PS** do Testu Charyzmy, gdy tłumaczysz się, choć złapano cię na gorącym uczynku.",
+    "refs": [
+      { "src": "zslp", "page": 18, "from": "Wygadanie się z Opresji" }
+    ],
+    "see": ["zslp-cuda-nocnego-wloczegi", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-po-sprawie",
+    "title": "Po Sprawie",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Ranalda (Nocny Włóczęga)" },
+    "summary": "Po popełnieniu przestępstwa ludzie tracą tobą zainteresowanie: władze odwracają wzrok, świadkowie ledwie pamiętają; przy zasadach patroli straży **−3 do każdego wyniku** obecności straży. Kolejne przestępstwo kończy Cud. W tym czasie Testy oparte na Ogładzie mają **−3 PS**.",
+    "refs": [
+      { "src": "zslp", "page": 18, "from": "Po Sprawie" }
+    ],
+    "see": ["zslp-cuda-nocnego-wloczegi", "religia-cuda-zasady"]
+  },
+  {
+    "id": "zslp-cuda-hazardzisty",
+    "title": "Cuda Hazardzisty (Kapłan-Hazardzista)",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["cuda", "ranald", "kapłani"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "summary": "Cuda kapłanów Ranalda Hazardzisty: Hojna Fortuna, Kryzys Pewności Siebie, Wymuszona Ręka Losu, Doskonała Empatia, Mistrz Gier, Podbij Stawkę. Dodatkowo z podręcznika podstawowego: koci wzrok, spryt ranalda, bogacz biedak zebrak zlodziej, usmiech losu.",
+    "refs": [
+      { "src": "zslp", "page": 19 }
+    ],
+    "see": ["profesja-kaplan-hazardzista", "cud-hojna-fortuna", "cud-kryzys-pewnosci-siebie", "cud-wymuszona-reka-losu", "cud-doskonala-empatia", "cud-mistrz-gier", "cud-podbij-stawke", "cud-koci-wzrok", "cud-spryt-ranalda", "cud-bogacz-biedak-zebrak-zlodziej", "cud-usmiech-losu"]
+  },
+  {
+    "id": "cud-hojna-fortuna",
+    "title": "Hojna Fortuna",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa Bonusowi z Ogłady", "Cel": "Liczba sojuszników równa Bonusowi z Ogłady", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda (Hazardzista)" },
+    "summary": "Wskazani towarzysze przy najbliższym Teście mogą **zamienić miejscami cyfry** wyniku (82 → 28); niewykorzystany dar przepada po czasie trwania.",
+    "refs": [
+      { "src": "zslp", "page": 19, "from": "Hojna Fortuna" }
+    ],
+    "see": ["zslp-cuda-hazardzisty", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-kryzys-pewnosci-siebie",
+    "title": "Kryzys Pewności Siebie",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa Bonusowi z Ogłady", "Cel": "1", "Czas": "Natychmiast", "Kult": "Ranalda (Hazardzista)" },
+    "summary": "Cel zamierzający wykonać dobrowolny Test oparty na Ogładzie rezygnuje z niego; jeśli musi go wykonać – **−20**.",
+    "refs": [
+      { "src": "zslp", "page": 19, "from": "Kryzys Pewności Siebie" }
+    ],
+    "see": ["zslp-cuda-hazardzisty", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wymuszona-reka-losu",
+    "title": "Wymuszona Ręka Losu",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Natychmiast", "Kult": "Ranalda (Hazardzista)" },
+    "summary": "**+1 PS** do konkretnego Testu; możesz rzucać k10 – każde **6 lub mniej** daje kolejny +1 PS, ale wynik **7+** odbiera wszystkie dodatkowe PS i Test wykonujesz z **−1 PS**.",
+    "refs": [
+      { "src": "zslp", "page": 19, "from": "Wymuszona Ręka Losu" }
+    ],
+    "see": ["zslp-cuda-hazardzisty", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-doskonala-empatia",
+    "title": "Doskonała Empatia",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa Bonusowi z Ogłady", "Cel": "1", "Czas": "Liczba minut równa Bonusowi z Ogłady", "Kult": "Ranalda (Hazardzista)" },
+    "summary": "Doskonale rozumiesz rozmówcę – bez względu na język znasz sens jego słów, zamiary i to, co ma na myśli.",
+    "refs": [
+      { "src": "zslp", "page": 19, "from": "Doskonała Empatia" }
+    ],
+    "see": ["zslp-cuda-hazardzisty", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-mistrz-gier",
+    "title": "Mistrz Gier",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Ranalda (Hazardzista)" },
+    "summary": "Obserwując grę, zawody lub rozrywkę, znasz jej zasady i najlepsze strategie; w grach wymagających sprawności umysłowej (nie czystego przypadku czy sprawności fizycznej) Testy mają **+4 PS**. Po Cudzie pamiętasz tylko zasady.",
+    "refs": [
+      { "src": "zslp", "page": 19, "from": "Mistrz Gier" }
+    ],
+    "see": ["zslp-cuda-hazardzisty", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-podbij-stawke",
+    "title": "Podbij Stawkę",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Liczba metrów równa Bonusowi z Ogłady", "Cel": "1", "Czas": "Natychmiast", "Kult": "Ranalda (Hazardzista)" },
+    "summary": "Następny Test: sukces staje się automatycznie **Zdumiewającym Sukcesem**, porażka – **Imponującą Porażką**.",
+    "refs": [
+      { "src": "zslp", "page": 19, "from": "Podbij Stawkę" }
+    ],
+    "see": ["zslp-cuda-hazardzisty", "religia-cuda-zasady"]
+  },
+  {
+    "id": "zslp-cuda-zwodziciela",
+    "title": "Cuda Zwodziciela (Kapłan-Zwodziciel)",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["cuda", "ranald", "kapłani"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "summary": "Cuda kapłanów Ranalda Zwodziciela: Odpowiedni Naiwniak, Zamydlenie Oczu, Jedno Wszechmocne Kłamstwo, Psota Ranalda, Niezapamiętana Twarz. Dodatkowo z podręcznika podstawowego: koci wzrok, spryt ranalda, bogacz biedak zebrak zlodziej, usmiech losu, nie widziales mnie prawda.",
+    "refs": [
+      { "src": "zslp", "page": 24 }
+    ],
+    "see": ["profesja-kaplan-zwodziciel", "cud-odpowiedni-naiwniak", "cud-zamydlenie-oczu", "cud-jedno-wszechmocne-klamstwo", "cud-psota-ranalda", "cud-niezapamietana-twarz", "cud-koci-wzrok", "cud-spryt-ranalda", "cud-bogacz-biedak-zebrak-zlodziej", "cud-usmiech-losu", "cud-nie-widziales-mnie-prawda"]
+  },
+  {
+    "id": "cud-odpowiedni-naiwniak",
+    "title": "Odpowiedni Naiwniak",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda (Zwodziciel)" },
+    "summary": "Możesz przerzucić dowolny wynik w Tabeli Zawartości Sakiewki i Tabeli Dziwactw Ofiary (obowiązuje drugi wynik).",
+    "refs": [
+      { "src": "zslp", "page": 24, "from": "Odpowiedni Naiwniak" }
+    ],
+    "see": ["zslp-cuda-zwodziciela", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-zamydlenie-oczu",
+    "title": "Zamydlenie Oczu",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "24 metry", "Cel": "1", "Czas": "1 Runda", "Kult": "Ranalda (Zwodziciel)" },
+    "summary": "Jedno stworzenie wielkości człowieka, które nie zda **Trudnego (−20) Testu Opanowania**, w następnej Rundzie robi, co ustalisz – o ile nie zrani się tym bezpośrednio. Nie działa na Ożywieńców ani Demoniczne.",
+    "refs": [
+      { "src": "zslp", "page": 24, "from": "Zamydlenie Oczu" }
+    ],
+    "see": ["zslp-cuda-zwodziciela", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-jedno-wszechmocne-klamstwo",
+    "title": "Jedno Wszechmocne Kłamstwo",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Natychmiast", "Kult": "Ranalda (Zwodziciel)" },
+    "summary": "Odegraj najbardziej niedorzeczne kłamstwo i wykonaj Test Modlitwy; sukces: k10 + PS z Modlitwy jako **+PS do Testu Charyzmy**. MG może dodać PS za szczególnie zabawne (nie wiarygodne!) kłamstwo.",
+    "refs": [
+      { "src": "zslp", "page": 24, "from": "Jedno Wszechmocne Kłamstwo" }
+    ],
+    "see": ["zslp-cuda-zwodziciela", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-psota-ranalda",
+    "title": "Psota Ranalda",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "12 metrów", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda (Zwodziciel)" },
+    "summary": "Dwie twoje Cechy zrównują się z Cechami przeciwnika w Testach Przeciwstawnych z nim. Rzuć dwa razy k10 (powtórki przerzuć): 1–2 WW, 3–4 Int, 5–6 Ogd, 7–8 I, 9–0 dowolna Cecha.",
+    "refs": [
+      { "src": "zslp", "page": 24, "from": "Psota Ranalda" }
+    ],
+    "see": ["zslp-cuda-zwodziciela", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-niezapamietana-twarz",
+    "title": "Niezapamiętana Twarz",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Ranalda (Zwodziciel)" },
+    "summary": "Każde napotkane stworzenie musi zdać **Trudny (−20) Test Opanowania**, by zapamiętać więcej niż dwa szczegóły twojego wyglądu – a ty wybierasz, które (stąd charakterystyczne, łatwe do zdjęcia elementy stroju).",
+    "refs": [
+      { "src": "zslp", "page": 24, "from": "Niezapamiętana Twarz" }
+    ],
+    "see": ["zslp-cuda-zwodziciela", "religia-cuda-zasady"]
+  },
+  {
+    "id": "zslp-cuda-opiekuna",
+    "title": "Cuda Opiekuna (Kapłan-Wyzwoliciel)",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["cuda", "ranald", "kapłani"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "summary": "Cuda kapłanów Ranalda Opiekuna: Oddam z Nawiązką, Wojna Klas, Uwolnij Umysł, Chwila Jasności, Trzymajmy się Razem, Pod Moją Opieką. Dodatkowo z podręcznika podstawowego: otwarcie, koci wzrok, bogacz biedak zebrak zlodziej, usmiech losu, nie widziales mnie prawda.",
+    "refs": [
+      { "src": "zslp", "page": 25 }
+    ],
+    "see": ["profesja-kaplan-wyzwoliciel", "cud-oddam-z-nawiazka", "cud-wojna-klas", "cud-uwolnij-umysl", "cud-chwila-jasnosci", "cud-trzymajmy-sie-razem", "cud-pod-moja-opieka", "cud-otwarcie", "cud-koci-wzrok", "cud-bogacz-biedak-zebrak-zlodziej", "cud-usmiech-losu", "cud-nie-widziales-mnie-prawda"]
+  },
+  {
+    "id": "cud-oddam-z-nawiazka",
+    "title": "Oddam z Nawiązką",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "24 metry", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda (Opiekun)" },
+    "summary": "Na walkę, w której nie bierzesz udziału: słabszy uczestnik (niższe wartości w 2+ z S, Wt, WW) przy następnym zadaniu Obrażeń dolicza Rany, które silniejszy zadał mu w pojedynczym ataku.",
+    "refs": [
+      { "src": "zslp", "page": 25, "from": "Oddam z Nawiązką" }
+    ],
+    "see": ["zslp-cuda-opiekuna", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-wojna-klas",
+    "title": "Wojna Klas",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "24 metry", "Cel": "1 (Status Złota)", "Czas": "Liczba dni równa poziomowi Złota + PS", "Kult": "Ranalda (Opiekun)" },
+    "summary": "Cel o Statusie Złota dostaje klątwę jak **Klątwa pecha** na 1 dzień za każdy poziom Złota + 1 dzień za każdy PS z Modlitwy. Nie działa, jeśli cel na co dzień przestrzega przykazań Ranalda.",
+    "refs": [
+      { "src": "zslp", "page": 25, "from": "Wojna Klas" }
+    ],
+    "see": ["zslp-cuda-opiekuna", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-uwolnij-umysl",
+    "title": "Uwolnij Umysł",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "24 metry", "Cel": "1", "Czas": "Liczba godzin równa Bonusowi z Ogłady", "Kult": "Ranalda (Opiekun)" },
+    "summary": "Ty lub cel automatycznie opieracie się każdemu Testowi Charyzmy lub Dowodzenia wykonanemu przez postać o wyższym Statusie niż cel.",
+    "refs": [
+      { "src": "zslp", "page": 25, "from": "Uwolnij Umysł" }
+    ],
+    "see": ["zslp-cuda-opiekuna", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-chwila-jasnosci",
+    "title": "Chwila Jasności",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda (Opiekun)" },
+    "summary": "Widzisz absurd życia – zyskujesz Cechę **Niewrażliwość na Psychologię**.",
+    "refs": [
+      { "src": "zslp", "page": 25, "from": "Chwila Jasności" }
+    ],
+    "see": ["zslp-cuda-opiekuna", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-trzymajmy-sie-razem",
+    "title": "Trzymajmy się Razem",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Ogładzie)", "Czas": "Liczba Rund równa Bonusowi z Ogłady", "Kult": "Ranalda (Opiekun)" },
+    "summary": "Sprzymierzeńcy w obszarze: **+2 PS** do Testów Odporności i Opanowania, **+1 PS za każde 10 osób** w tłumie. Nie działa na postacie o Statusie Srebra lub Złota.",
+    "refs": [
+      { "src": "zslp", "page": 25, "from": "Trzymajmy się Razem" }
+    ],
+    "see": ["zslp-cuda-opiekuna", "religia-cuda-zasady"]
+  },
+  {
+    "id": "cud-pod-moja-opieka",
+    "title": "Pod Moją Opieką",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["modlitwa", "religijne", "cuda", "ranald"],
+    "places": [],
+    "groups": ["kult-ranalda"],
+    "facts": { "Zasięg": "Wzrok", "Cel": "1", "Czas": "Liczba miesięcy równa Bonusowi z Ogłady", "Kult": "Ranalda (Opiekun)" },
+    "summary": "Cel, który groził wybranej ofierze lub ją prześladował (tyran, haracznik, uprzedzony kapłan), od następnego snu ma koszmary; co rano **Wymagający (+0) Test Opanowania**, porażka: Stan Zmęczenie. Sny ustają, gdy zacznie traktować ofiary życzliwie lub zadośćuczyni.",
+    "refs": [
+      { "src": "zslp", "page": 25, "from": "Pod Moją Opieką" }
+    ],
+    "see": ["zslp-cuda-opiekuna", "religia-cuda-zasady"]
+  }
+]
