@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ai2-magiczne-artefakty",
+    "title": "Magiczne przedmioty – zdobywanie, koszt i czas (Archiwa Imperium II)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magiczne", "artefakty", "skarby"],
+    "groups": ["magowie", "krasnoludy"],
+    "summary": "Kolegia uczą wykuwania magicznych broni i zbroi oraz pisania zwojów; krasnoludy wiążą magię runami, guślarze – słabszymi, bezpiecznymi sposobami; mroczni magowie wiążą Dhar (a nawet demony). Magiczne przedmioty rzadko się niszczą – czekają w ruinach.\n\n| k100 | Rodzaj | Koszt wytworzenia | Czas |\n|---|---|---|---|\n| 01–43 | magiczna broń | koszt broni × 50 za właściwość | 2 miesiące |\n| 44–45 | magiczna strzała | koszt strzał × 30 | 6 strzał w 2 tygodnie |\n| 46–51 | magiczny pancerz | koszt × 50 za właściwość | 4 miesiące |\n| 52–55 | magiczna tarcza | koszt × 50 za właściwość | 4 miesiące |\n| 56–60 | zwój | PZ × 10 | tydzień |\n| 61–65 | różdżka | PZ × 50 | 3 tygodnie |\n| 66–70 | kostur | – | 4 tygodnie |\n| 71–89 | pierścień | PZ × 200 | 4 tygodnie |\n| 90–97 | talizman | – | 8 tygodni |\n| 98–100 | osobliwość | – | – |\n\nMG może zmieniać pochodzenie efektu (Ostrze Zimowego Chłodu kislevskich lodowych czarownic mógłby zrobić i piromanta). Przy losowym artefakcie MG rzuca tajnie w tabeli Dziwactw i Klątw.\n\n**Identyfikacja:** Rozpoznanie Artefaktu – dotyk i Test Intuicji. Inni – tydzień w laboratorium/bibliotece, **Wymagający (+0) Test Wiedzy (Magia)**: +6 – pełna identyfikacja i wszystkie Dziwactwa; +4/+5 – identyfikuje, wie o Dziwactwach (MG może zataić jedno); +2/+3 – identyfikuje + jedno ukryte Dziwactwo; +0/+1 – identyfikuje, zna widoczne; −0/−1 – nie identyfikuje, ale o tym wie; −2/−3 – myli z podobnym przedmiotem; −4/−5 – myli i podejrzewa nieistniejące Dziwactwo; −6 – myli i podejrzewa co najmniej dwa.\n\n**Zamówienie:** trzeba znaleźć maga-rzemieślnika (mag i płatnerz) albo kowala run – samo szukanie to przygoda. Renomowani twórcy robią tylko przedmioty **Wyśmienite i Wytrzymałe** (wyższa cena); kowal run weźmie prośbę o gorszą jakość za obrazę (i poturbuje). Czas wg tabeli; przez Zajęcia (Porada u znawcy, potem Zlecenie) – co najmniej **dwa razy dłużej** niż zwykłe zlecenie. Magowie strzegą reputacji (artefakt w złych rękach to pretekst dla łowców czarownic); kowale run robią tylko dla sprawdzonych przyjaciół, najpotężniejsze runy – dla swojej twierdzy. Kostury, talizmany, osobliwości – cena wysoka i często nie w koronach (bestia do zabicia, ród do usunięcia).",
+    "refs": [
+      { "src": "ai2", "page": 51 },
+      { "src": "ai2", "page": 52 },
+      { "src": "ai2", "page": 53, "to": "PRZEMAGICZNIENIE" },
+      { "src": "ai2", "page": 53, "from": "Na straży reputacji" }
+    ],
+    "see": ["ai2-tworzenie-artefaktu", "ai2-dziwactwa-klatwy", "ai2-magiczna-bron", "kmg-hr-026"]
+  },
+  {
+    "id": "ai2-tworzenie-artefaktu",
+    "title": "Tworzenie magicznego artefaktu – rezultat końcowy i Wytwórstwo",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magiczne", "artefakty", "rzemiosło"],
+    "groups": ["magowie"],
+    "summary": "**Rezultat końcowy** (także przy zamówieniu): twórca wykonuje Wymagający (+0) Test Wiedzy (Magia) i Wymagający (+0) Test Rzemiosła; zsumuj PS:\n\n| PS | Wynik |\n|---|---|\n| +6 i więcej | dzieło sztuki – Zaleta broni **Niełamliwa** |\n| +4 do +5 | bez komplikacji + wybrana Zaleta przedmiotu |\n| +2 do +3 | bez komplikacji |\n| +0 do +1 | bez wad, ale czas +50% |\n| −0 do −1 | Dziwactwo lub Klątwa (rzut w tabeli; przy „brak” albo runach – rzuć ponownie z +40) |\n| −2 do −3 | dwa Dziwactwa/Klątwy (oba rzuty +40) + wybrana Wada przedmiotu |\n| −4 do −5 | artefakt bezużyteczny – od nowa |\n| −6 i mniej | magiczna eksplozja jak wybuch bomby |\n\n**Sam to stworzę (Zajęcie Wytwórstwo):** zwykle **20 PS** w Teście Wydłużonym. Mag wykonuje **Bardzo Trudny (−30) Test Wiedzy (Magia)** i Test Rzemiosła (Trudność wg Dostępności – broń ręczna jest Powszechna, więc Przeciętny (+20)). Mag i rzemieślnik mogą współpracować (obaj podejmują Wytwórstwo); do sumy liczy się **niższy** z dwóch wyników. Egzotyczne składniki (żółć olbrzyma, skóra brzytwogora, smocza krew do hartowania) obniżają Trudność Wiedzy (Magia) – zob. Imperialny Zwierzyniec. **Nie da się trwale umagicznić gotowego przedmiotu** – magię wplata się podczas wytwarzania.",
+    "refs": [
+      { "src": "ai2", "page": 54 }
+    ],
+    "see": ["ai2-magiczne-artefakty", "ai2-dziwactwa-klatwy", "zajecie-wytworstwo"]
+  },
+  {
+    "id": "ai2-dziwactwa-klatwy",
+    "title": "Dziwactwa i Klątwy magicznych przedmiotów (k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty", "przeklęte przedmioty"],
+    "summary": "MG rzuca tajnie przy losowym artefakcie; nie dotyczy zwojów, a kostury z zawodowej uprzejmości zwykle nie są przeklęte.\n\n| k100 | Efekt |\n|---|---|\n| 01–20 | brak |\n| 21–35 | lśni niebiesko-zielono; wykuty z obrzędem kapłana – działa tylko, gdy użytkownik przestrzegał przykazań boga przez ≥32 dni z rzędu |\n| 36–40 | runy krasnoludzkie: bez złych skutków, Zalety Wytrzymały i Wyśmienity; krasnoludy chcą go z powrotem (posiadacz = złodziej); ciągły szum – Skradanie o stopień trudniejsze |\n| 41–45 | działa po wypowiedzeniu słowa (wybiera MG) |\n| 46–50 | luźne węzły: przy użyciu Bardzo Łatwy (+60) Test Splatania Magii, porażka – Mniejsza Manifestacja (bez Splatania – automatycznie) |\n| 51–63 | tymczasowy: magia znika po 1k100 dniach |\n| 64–69 | czerpie z posiadacza: je dwa razy więcej albo stałe Zmęczenie |\n| 70–75 | groteskowe rzeźbienia i fetysze – Wada **Brzydki**, uwaga łowców czarownic |\n| 76–78 | spaczeniowy pył – **Pomniejsze Źródło Spaczenia** |\n| 79–80 | działa tylko w świetle (k10: 1–6 Słońce, 7–9 Mannslieb, 10 Morrslieb), nie w budynkach i pod ziemią |\n| 81–84 | twórca-pustelnik: −1 PS przy innych, +1 PS w samotności |\n| 85–89 | wysysa życie: przy użyciu Wymagający (+0) Test Odporności albo Zmęczenie |\n| 90–93 | kiepski rzemieślnik – Wada **Zawodny** |\n| 94–97 | widoczny dla Percepcji Magicznej jak latarnia morska – nie da się ukryć |\n| 98–99 | wampiryczny: o świcie krew użytkownika (1 Rana), inaczej nie działa; reaktywacja – 3 Rany |\n| 100 | uwięziony chochlik: raz dziennie Trudny (−20) Test Otwierania Zamków (Zr 58) – przez 24 godz. może rzucić 3 złośliwe zaklęcia Tradycji Życia (SW 47) |\n| 101–111 | słabo związany: Przeciętny (+20) Test Splatania, porażka – Mniejsza Manifestacja |\n| 112–129 | wiruje: rzucający w promieniu 10 m podlegają Wirom Wiatrów |\n| 130–137 | liche wiązanie: Wymagający (+0) Test Splatania, porażka – Mniejsza Manifestacja |\n| 138–140 | kawałek spaczenia – **Umiarkowane Źródło Spaczenia** |\n\n(Wyniki ponad 100 – przy rzutach z +40.)",
+    "refs": [
+      { "src": "ai2", "page": 56 },
+      { "src": "ai2", "page": 57, "from": "TABELA MAGICZNYCH BRONI" }
+    ],
+    "see": ["ai2-magiczne-artefakty", "ai2-tworzenie-artefaktu"]
+  },
+  {
+    "id": "ai2-losowe-stworzenia",
+    "title": "Tabela losowych stworzeń (dla efektów magicznych)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty"],
+    "summary": "Dla efektów dotyczących konkretnego rodzaju istot (np. broń Zagłady):\n\n01–19 gobliny i snotlingi · 20–29 orkowie · 30–32 demony Tzeentcha · 33–35 demony Nurgla · 36–38 demony Khorna · 39–40 demony Slaanesha · 41–55 demony (wszystkie) · 56–58 zwierzoludzie · 59–62 szkielety i zombi · 63–65 eteryczni nieumarli · 66–69 skaveny i krewniacy · 70–73 wampiry · 74–75 jaszczuroludzie · 76–78 trolle · 79–81 ludzie · 82 niziołki · 83 ogry · 84 krasnoludy · 85 elfy · 86 olbrzymy · 87–88 chochliki, driady, drzewce, drzewnice · 89–90 zwierzęta (Cecha Zwierzęcy) · 91 pająki · 92 mutanty · 93 prawdziwie wierzący (Błogosławieństwo lub Inwokacja) · 94 czarodzieje (Magia Prosta, Tajemna, Czarownica! albo Rzucanie Czarów) · 95 olbrzymie pająki · 96 mantikory, chimery · 97 pegazy · 98 gryfy, hipogryfy, półgryfy · 99 smoki · 100 dżabersmoki.",
+    "refs": [
+      { "src": "ai2", "page": 55, "to": "Przekłuwacz Gardeł" }
+    ],
+    "see": ["ai2-magiczna-bron"]
+  },
+  {
+    "id": "ai2-przykladowe-artefakty",
+    "title": "Przykładowe artefakty: Przekłuwacz Gardeł, Kolczuga Wyciszenia, Maczuga Łamignata",
+    "category": "magia",
+    "kind": "przedmiot",
+    "tags": ["magiczne", "artefakty"],
+    "places": ["carroburg", "altdorf"],
+    "summary": "- **Przekłuwacz Gardeł** – magiczne rapiery z żądzą krwi: ignorują PP zbroi z Wadą Wrażliwe Punkty; poza tym zwykły rapier.\n- **Kolczuga Wyciszenia** – pełna zbroja kolcza (zamówiona przez zmarłego księcia Carroburga dla zabójcy, który go potem zabił): brak kary −10 do Skradania, ale w czepcu nie mówi się głośniej niż szeptem.\n- **Maczuga Łamignata** – z Altdorfu (Haki), zmienia właścicieli: Rany Krytyczne w nogi **+20** do rzutu.",
+    "refs": [
+      { "src": "ai2", "page": 55, "from": "Przekłuwacz Gardeł" }
+    ],
+    "see": ["ai2-magiczne-artefakty"]
+  },
+  {
+    "id": "ai2-magiczna-bron",
+    "title": "Magiczna broń – rodzaj i właściwości (k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty", "broń biała", "broń zasięgowa"],
+    "summary": "Ludzie wykuwają głównie miecze, krasnoludy – topory i młoty. **Rodzaj (k100):** 01–50 Broń Ręczna, 51–60 sztylet, 61–65 rapier, 66–68 halabarda, 69–72 włócznia, 73–75 półtorak, 76–78 wielki topór, 79–83 młot bojowy, 84–85 miecz dwuręczny, 86–90 topór do rzucania, 91–98 łuk, 99–100 kusza.\n\nKażda magiczna broń rani istoty odporne na zwykłe ataki (Eteryczne). Te same Zalety się nie sumują. „Użytkownik” – walczy bronią; „posiadacz” – tylko ją nosi.\n\n| k100 | Właściwość |\n|---|---|\n| 01–20 | **Dotknięta przez Wiatry** – tylko rani istoty odporne (amunicja też) |\n| 21–24 | **Spowita Cieniem** – cel nie ma ochrony z niemagicznego pancerza |\n| 25–28 | **Rozpalona Ogniem** – płonie; łatwopalny cel dostaje Podpalenie |\n| 29–31 | **Ponura** – użytkownik jak ze Strachem (1) |\n| 32–35 | **Żywe Srebro** – wręcz: Szybka; zasięgowa: +10 do Inicjatywy |\n| 36–39 | **Wyrzeźbiona z Furii** – dobyta w gniewie: Szał Bojowy |\n| 40–43 | **Pełna Wigoru** – ignoruje Zmęczenie; Niełamliwa |\n| 44–47 | **Splątana z Losem** – +1 Przewaga na początku każdej Rundy |\n| 48–51 | **Zdyscyplinowanej Wściekłości** – wręcz: Silny Cios, Morderczy Atak, Ogłuszenie; zasięgowa: Błyskawiczny Strzał, Strzał w Dziesiątkę, Snajper |\n| 52–54 | **Niezawodnej Magii** – Precyzyjna |\n| 55–57 | **Zwodnicza** – zraniony dostaje Zaskoczenie |\n| 58–60 | **Zuchwałości** – odporny na Strach, +2 PS przeciw Grozie |\n| 61–63 | **Rozdziawionych Wilczych Szczęk** (ulrykańska) – Przebijający |\n| 64–66 | **Zręczności i Sprytu** (myrmidiańska) – +20 WW lub US |\n| 67–69 | **Soli i Wody Morskiej** (Manann) – dodatkowa Akcja w 1. Rundzie walki; Szybka |\n| 70–72 | **Makabrycznych Ran** – Przebijająca |\n| 73–75 | **Zęba i Szponu** – Zwierzęce muszą zdać Problematyczny (−10) Test SW, by zaatakować |\n| 76–78 | **Najgłębszego Wypędzenia** – +3 Przewagi przy rozliczaniu Niestabilnego |\n| 79–81 | **Nadmiernej Masy** – Ogłuszający, Rąbiący |\n| 82–84 | **Tęsknej Śmierci** – każda rana to Ropiejąca Rana |\n| 85–87 | **Najostrzejszej Krawędzi** – Rąbiący, Nadziewający, Przekłuwający (też amunicja) |\n| 88–90 | **Zagłady** – podwójne Rany wobec rodzaju z Tabeli losowych stworzeń |\n| 91–92 | **Nieustannego Rąbania** – zadane Obrażenia: +2 Rany |\n| 93–94 | **Podrygującego Złota** – Szybka, Przekłuwająca, Precyzyjna |\n| 95–96 | **Bolesnej Krzywdy** – w tabeli Ran Krytycznych można odwrócić kości |\n| 97–98 | **Zmiennej Formy** – co Rundę jedna Zaleta: Szybka, Rąbiąca, Nadziewająca, Przekłuwająca lub Precyzyjna |\n| 99 | **Ostrze Zimowego Chłodu** – podwójne Rany +4 (zasięgowa: 1k10 sztuk takiej amunicji) |\n| 100 | **Legendarna** – rzuć jeszcze dwa razy (do 5 właściwości) |",
+    "refs": [
+      { "src": "ai2", "page": 57, "to": "TABELA MAGICZNYCH BRONI" },
+      { "src": "ai2", "page": 58 },
+      { "src": "ai2", "page": 59 }
+    ],
+    "see": ["ai2-historia-broni", "ai2-losowe-stworzenia", "ai2-tymczasowe-umagicznienie"]
+  },
+  {
+    "id": "ai2-historia-broni",
+    "title": "Historia magicznej broni (k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty", "reputacja"],
+    "summary": "Posiadacz nie zna historii broni bez Trudnego (−20) Testu Wiedzy (Historia) lub badań. Efekty psychologiczne dotyczą tylko tych, którzy rozpoznają broń, a nie znają (lub już podejrzewają) posiadacza.\n\n| k100 | Historia |\n|---|---|\n| 01–17 | bez znaczenia |\n| 18–29 | **Wysłużona** – Wada Brzydki, Tandetny albo Zawodny |\n| 30–37 | **Spod Mistrzowskiej Ręki** (Volans, Hagmar Wyrmschlager) – Zaleta Wyśmienity, Wytrzymały, Poręczny albo Praktyczny |\n| 38–44 | **Noszona przez Tyrana** – agitatorzy, verenianie czują **Uprzedzenie** |\n| 45–51 | **Świętokradzka** (Wiek Wojen) – sigmaryci albo ulrykanie czują **Wrogość** |\n| 52–56 | **Anatema** (nekromanta, wiedźma, czarnoksiężnik) – k10: 1 Pomniejsze Źródło Spaczenia; 2–5 Dziwactwo/Klątwa (+40); 6–10 Wrogość rozpoznających |\n| 57–73 | **Sprawdzona w Boju** – szanujący jej historię traktują posiadacza jak o Poziom Statusu wyżej (maks. Złoto) przy Zastraszaniu, Dowodzeniu i Charyzmie |\n| 74–80 | **Wspominana z Goryczą** – **Nienawiść** rasy, której czempiona zabiła (k10: 1 fimiry, 2 mroczne elfy, 3 smoki, 4 demony, 5–6 wyznawcy boga Chaosu, 7–8 wampiry i nekromanci, 9–10 krasnoludy) |\n| 81–89 | **Pamiątka rodowa** – bogata rodzina zapłaci za zwrot, odmowę zapamięta |\n| 90–96 | **Poszukiwana** – kompania najemników jest na tropie |\n| 97–100 | **Legendarna** – rzuć jeszcze dwa razy |",
+    "refs": [
+      { "src": "ai2", "page": 60 }
+    ],
+    "see": ["ai2-magiczna-bron"]
+  },
+  {
+    "id": "ai2-tymczasowe-umagicznienie",
+    "title": "Tymczasowe umagicznienie i magiczna amunicja",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magiczne", "artefakty", "amunicja"],
+    "places": ["middenheim"],
+    "summary": "**Tymczasowe umagicznienie:** np. broń pozostawiona w **Wiecznym Płomieniu** Wielkiej Świątyni Ulryka w Middenheim, boski cud, krew potwora – decyduje MG. Rzuć w tabeli właściwości, **podziel wynik przez 2**; magia trwa **1k100 dni** (MG rzuca tajnie). Przykład: 82 → 41 = Pełna Wigoru.\n\n**Magiczne strzały i bełty** (rzadsze niż broń): strzała, która trafi, ulega zniszczeniu; chybione odzyskuje się w 90% (skały, bagna – 50% lub mniej).\n\n| k100 | Amunicja |\n|---|---|\n| 01–54 | **Magiczna Strzała** – rani odpornych, +1 Obrażeń |\n| 55–74 | **Strzała Mocy** – zadając Obrażenia, dodaje 1k10 ignorujące PP i BWt |\n| 75–91 | **Strzała Prawdziwego Lotu** – +30 do strzelania |\n| 92–100 | **Strzała Gradu Zagłady** – dzieli się na 1k10 strzał (osobne trafienia; cele do 1,5 m od głównego, w polu widzenia) |",
+    "refs": [
+      { "src": "ai2", "page": 61, "to": "Z magicznymi przedmiotami" }
+    ],
+    "see": ["ai2-magiczna-bron"]
+  },
+  {
+    "id": "ai2-magiczny-pancerz-zasady",
+    "title": "Magiczny pancerz – części, rozmiar, gromril i ithilmar",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magiczne", "artefakty", "pancerz", "krasnoludy", "elfy"],
+    "groups": ["krasnoludy", "wysokie-elfy"],
+    "summary": "Zwykle płytowe, robione na miarę. **Część (k100):** 01–03 nogawice kolcze, 04–10 kolczuga, 11–15 czepiec kolczy, 16–20 kaftan kolczy, 21–25 kolczuga i nogawice, 26–35 pełna kolcza, 36–38 skórzana kurta, 39–41 skórzany kaftan, 42–45 skórzane nogawice, 46–48 skórzany hełm, 49–51 kolet, 52–54 pełna skórzana i kolet, 55–70 napierśnik, 71–75 hełm otwarty, 76–80 naramienniki, 81–85 nagolenniki, 86–90 hełm, 91–100 pełna płytowa.\n\n**Właściciel (k10):** 1 człowiek niezwykle niski, 2–3 człowiek niski, 4–5 człowiek przeciętny, 6–7 elf przeciętny, 8–9 krasnolud wysoki, 10 niziołek niezwykle wysoki. Za duży pancerz: każdy element **+1 Obc.**; kowal znający magię może go dopasować.\n\n**Każdy magiczny pancerz:** pierwsze uszkodzenie każdego dnia (Rąbiąca, Odbicie Krytyczne) można zignorować; chroni też przed atakami ignorującymi niemagiczne pancerze. Efekt elementu działa tylko na trafioną lokację.\n\n**Gromril** (krasnoludzka płyta z rud meteorytów): **3 PP** zamiast 2 i **niewrażliwość na Rany Krytyczne** (Trafienia Krytyczne stają się zwykłymi) – poza Ranami zadanymi przy Żywotności 0.\n**Ithilmar** (Kowadło Vaula, Ulthuan): każdy element **Obc. −2** (min. 0). Skórznia nie może być z gromrilu ani ithilmaru.",
+    "refs": [
+      { "src": "ai2", "page": 62 }
+    ],
+    "see": ["ai2-magiczny-pancerz"]
+  }
+]

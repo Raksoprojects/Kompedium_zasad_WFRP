@@ -1,0 +1,105 @@
+[
+  {
+    "id": "ai2-magiczny-pancerz",
+    "title": "Właściwości magicznego pancerza (k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty", "pancerz"],
+    "summary": "| k100 | Właściwość |\n|---|---|\n| 01–32 | **Magiczna Zbroja** – bez niezwykłych właściwości |\n| 33–38 | **Zbroja z Gromrilu** – z runami twierdzy i żądaniem zwrotu w khazalidzie |\n| 39–42 | **Zbroja z Ithilmaru** – rymowana inskrypcja w eltharinie o właścicielu |\n| 43–44 | **Podarowana Zbroja** – gromril/ithilmar jako dar dla przyjaciela krasnoludów lub elfów (bywali niziołkowie, a nawet ogr), dopasowana; runy mówią, kiedy ją zwrócić |\n| 45–51 | **Łagodząca** (Jadeit, Shallya) – przy Ranie Krytycznej atakujący rzuca dwa razy i bierze niższy wynik |\n| 52–58 | **Jednolita** – kolcza: Nieprzebijalna; płytowa: traci Wrażliwe Punkty (pełny komplet) |\n| 59–65 | **Ze Smoczej Łuski** – Obrażenia od ognia i gorąca −2 w chronioną lokację, ignoruje tam Podpalenie |\n| 66–76 | **Połyskującego Srebra** – w silnym świetle przeciwnicy w zwarciu co Rundę Przeciętny (+20) Test Zw albo Oślepienie (pełny komplet) |\n| 77–88 | **Oszusta** (Ranald) – trafienie w chronioną lokację: k10, 10 = zignorowane |\n| 89–96 | **Wytrzymałości** (Chamon) – **+5 Wt** (pełny komplet) |\n| 97–99 | **Szczęścia** – k10, 9–10 = trafienie zignorowane |\n| 100 | **Legendarna** – rzuć dwa razy (do 5 właściwości); nigdy gromril i ithilmar naraz |",
+    "refs": [
+      { "src": "ai2", "page": 63 }
+    ],
+    "see": ["ai2-magiczny-pancerz-zasady"]
+  },
+  {
+    "id": "ai2-magiczne-tarcze",
+    "title": "Magiczne tarcze (k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty", "tarcze"],
+    "summary": "Chronią też przed atakami ignorującymi niemagiczne pancerze. **Rodzaj:** 01–64 tarcza, 65–89 tarcza duża, 90–100 puklerz.\n\n| k100 | Właściwość |\n|---|---|\n| 01–45 | **Magiczna tarcza** – bez dodatkowych właściwości |\n| 46–56 | **Z Ithilmaru** – Obc. −1 (min. 0) |\n| 57–68 | **Z Gromrilu** – Tarcza +1 (duża: Tarcza 4) |\n| 69–75 | **Tarcza Ptolosa** (z grobowców południa) – Tarcza +2 przeciw broni zasięgowej |\n| 76–88 | **Ochrony Przed Zaklęciami** – cel magicznego pocisku: k100 ≤30 – bez skutku; mag z tą tarczą +3 PS do rozpraszania magicznych pocisków |\n| 89–100 | **Zaklęta** – parując (Parująca), **+3 PS** do Testu Broni Białej |",
+    "refs": [
+      { "src": "ai2", "page": 64, "to": "Zwoje" },
+      { "src": "ai2", "page": 64, "from": "k100 Rodzaj tarczy", "to": "TABELA ZWOJÓW" }
+    ],
+    "see": ["ai2-magiczne-artefakty"]
+  },
+  {
+    "id": "ai2-zwoje",
+    "title": "Zwoje (Archiwa Imperium II)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "wm-zwoje",
+    "tags": ["magiczne", "artefakty", "czarowanie"],
+    "summary": "Te same zasady co w Wiatrach Magii (Akcja, Wymagający (+0) Test Języka (Magiczny) albo Trudny (−20) Test języka zapisu dla laików; zwój niszczony po udanym rzuceniu; zaklęcie jak ze składnikami; mroczne Tradycje – Źródła Spaczenia).\n\n**Tabela zwojów (k100 → Tradycja, maks. PZ):** 01–03 Magia Prosta (0), 04–25 Powszechna (1), 26–33 Zwierząt (2), 34–41 Śmierci (3), 42–49 Ognia (4), 50–57 Niebios (5), 58–65 Metalu (5), 66–73 Życia (6), 74–81 Światła (7), 82–89 Cieni (8), **90 Guślarstwa (0)**, 91–93 Czarownictwa (9), 94–96 Demonologii (10), 97–99 Nekromancji (11), 100 Magii Chaosu (12).\n\n**Różnica:** Archiwa II podają dla Guślarstwa maks. PZ **0**, Wiatry Magii – **9**; obowiązuje wersja WM (wyższe źródło).",
+    "refs": [
+      { "src": "ai2", "page": 64, "from": "Zwoje", "to": "k100 Rodzaj tarczy" },
+      { "src": "ai2", "page": 64, "from": "TABELA ZWOJÓW" },
+      { "src": "ai2", "page": 65, "to": "Kostury" }
+    ],
+    "see": ["wm-zwoje"]
+  },
+  {
+    "id": "ai2-kostury",
+    "title": "Kostury (Archiwa Imperium II)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "wm-umagiczniony-kostur",
+    "tags": ["magiczne", "artefakty", "czarowanie"],
+    "summary": "Kostur przyciąga Wiatr maga (alchemik – metale i symbole; szaman – surowe drewno z zębami i kośćmi). Kostur stworzony do przyciągania Wiatru: zaklęcia odpowiedniej Tradycji **PZ −1** (min. 0); u wyszkolonych w Kolegium także Powszechna Magia Tajemna. Mroczne Tradycje – kostury ze spaczonych materiałów przyciągające Dhar. Kostury Guślarstwa i Czarownictwa czerpią równo ze wszystkich Wiatrów.\n\nLosowy kostur: Tradycja z tabeli zwojów (przerzuć Prostą i Powszechną). Dziwactwa/Klątwy tylko dla Guślarstwa, Czarownictwa, Nekromancji, Demonologii, Magii Chaosu – rzut **+40**; przerzuć wynik „runy krasnoludzkie”.",
+    "refs": [
+      { "src": "ai2", "page": 65, "from": "Kostury", "to": "Różdżki" }
+    ],
+    "see": ["wm-umagiczniony-kostur"]
+  },
+  {
+    "id": "ai2-rozdzki",
+    "title": "Różdżki (k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty", "czarowanie"],
+    "summary": "Krótkie pręty (do 30 cm) – nie ułatwiają rzucania, ale poprawiają skuteczność; trzeba je trzymać w dominującej ręce przy Rzucaniu lub Splataniu.\n\n| k100 | Różdżka |\n|---|---|\n| 01–32 | **Jadeitowa** – podwójny zasięg zaklęć |\n| 33–52 | **Z Gagatu** – podwójny czas trwania |\n| 53–74 | **Uziemiająca** – ignoruje jedną Mniejszą Manifestację; potem 24 godz. przerwy |\n| 75–95 | **Wiatrów** – ignoruje kary z Wiru Wiatrów przez 1k10 Rund; ładuje się 24 godz. |\n| 96–100 | **Zakazana** – po nieudanym Rzucaniu: do 3 Żyw za +1 PS każdy; raz na 24 godz. |",
+    "refs": [
+      { "src": "ai2", "page": 65, "from": "Różdżki" }
+    ],
+    "see": ["ai2-magiczne-artefakty"]
+  },
+  {
+    "id": "ai2-pierscienie-talizmany",
+    "title": "Magiczne pierścienie i talizmany (k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty"],
+    "summary": "Pierścienie są duże i wyraziste (łatwiej je odnaleźć po kradzieży); zaklęcia z nich – z +0 PS.\n\n| k100 | Pierścień |\n|---|---|\n| 01–37 | **Pierścień Zaklęcia** („Pierścień Volansa”) – jedno zaklęcie jak ze zwoju, bez Testu Języka, nie niszczy się; raz na 24 godz. |\n| 38–64 | **Uderzenia** – raz na 24 godz. na turę: Silny Cios, Morderczy Atak albo Ogłuszenie |\n| 65–81 | **Rubinowy Pierścień Zniszczenia** – Pożoga zagłady U’Zhula, 3 razy na 24 godz. |\n| 82–100 | **Ochrony** – połowa Ran od istot jednego rodzaju (Tabela losowych stworzeń) |\n\nTalizmany i amulety – zwykle ochronne (broszka, sprzączka, medalion):\n\n| k100 | Talizman |\n|---|---|\n| 01–30 | **Obsydianowy Magnetyt** – cel wrogiego zaklęcia: k100 ≤30 – bez skutku; mag +3 do rozpraszania |\n| 31–45 | **Kamień Brzasku** – przy pancerzu: pęka zamiast uszkodzenia elementu |\n| 46–58 | **Amulet z Opalu** – ignoruje 1k10 Ran z pierwszego zranienia; raz na 24 godz. |\n| 59–65 | **Ziarno Odrodzenia** – Cecha Regeneracja |\n| 66–73 | **Trzykrotnie Błogosławionej Miedzi** – Obrażenia −1, +30 do Odporności przeciw Zatruciu; zielenieje przy truciznach |\n| 74–82 | **Prawego Srebra** – odporność na Strach, +2 PS przeciw Grozie |\n| 83–100 | **Talizman Wędrowca** – raz dziennie ignoruje pierwszy poziom Zmęczenia |",
+    "refs": [
+      { "src": "ai2", "page": 66 }
+    ],
+    "see": ["ai2-losowe-stworzenia", "ai2-magiczne-artefakty"]
+  },
+  {
+    "id": "ai2-osobliwosci",
+    "title": "Osobliwości (k100)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["magiczne", "artefakty"],
+    "places": ["marienburg", "norska", "kislev"],
+    "summary": "| k100 | Osobliwość |\n|---|---|\n| 01–15 | **Samoczyszczący się Nocnik** (prezent elfów Marienburga) – +10 do Odporności przeciw chorobom |\n| 16–22 | **Iluzoryczna Broń** – wygląda prawdziwie, nie zadaje Obrażeń |\n| 23–27 | **Samostrojąca się Lutnia** – +10 do Muzyki (Lutnia) |\n| 28–33 | **Piasek do Ciskania** (z Indu, 4 użycia) – jak strzałka, bez Obrażeń; w głowę: 1 poziom Oślepienia |\n| 34–42 | **Zwój Piątej Tradycji** – pokazany jako dowolny dokument: Bardzo Trudny (−30) Test Percepcji, inaczej wydaje się tym, czym miał być |\n| 43–48 | **Krzesiwo Daża** – zapala każdy łatwopalny materiał |\n| 49–50 | **Krzyczący Kamień** – granitowa czaszka wrzeszczy, widząc istotę Małą lub większą (Percepcja 75 przeciw skradaniu) |\n| 51–64 | **Bezśladowe Buty** – Tropienie noszącego −20 |\n| 65–69 | **Wszechwidzące Zwierciadło** – para luster pokazujących odbicie drugiego (do 800 km); 70% że drugie ma ktoś inny |\n| 70–75 | **Puchar Wojownika** (Norska) – raz dziennie: woda – ignoruje pierwszy poziom Krwawienia; mocny alkohol – pierwszą Ranę Krytyczną; świeża krew wroga – **100 PD i 1 Punkt Zepsucia** |\n| 76–89 | **Elfi Płaszcz** – Percepcja wzrokowa i strzelanie do noszącego −20 (na wsi) |\n| 90–100 | **Korona Dowodzenia** – +20 do Dowodzenia |",
+    "refs": [
+      { "src": "ai2", "page": 67 }
+    ],
+    "see": ["ai2-magiczne-artefakty"]
+  },
+  {
+    "id": "ai2-zaczepka-przemagicznienie",
+    "title": "Zaczepka: Przemagicznienie",
+    "category": "magia",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["artefakty", "śledztwo"],
+    "summary": "Manfred Blute aresztowany za sprzedaż fałszywych artefaktów; wspólnika w długim płaszczu nikt nie pamięta. Rodzinę nękają klienci. Żona **Lotte** prosi Bohaterów o znalezienie wspólnika – artefakty są prawdziwe, tylko trzeba ich właściwie użyć. Czas ucieka.",
+    "refs": [
+      { "src": "ai2", "page": 53, "from": "PRZEMAGICZNIENIE", "to": "Na straży reputacji" }
+    ],
+    "see": ["ai2-magiczne-artefakty"]
+  }
+]

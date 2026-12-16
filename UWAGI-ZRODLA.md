@@ -35,4 +35,12 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 96–97 | Patron Kolegium Niebios | Imię zapisane jako „Rafael” w tekście i „Raphael” w profilu. | Przyjęto „Rafael”. |
 | 194 / 199 | Obelisk z właściwością Wzmocnienie | Tekst daje „premię +2 do Testów Rzucania Zaklęcia” (bez PS), tabela zbiorcza na s. 199 – „+2 PS”. | Podano obie wersje; przyjęto +2 PS. |
 | 198 / 199 | Nasycone skrzyżowanie (Magiczny Punkt Zawieszenia) | Tekst: premia od +2 PS do +8 PS, tabela zbiorcza: od +1 do +8 PS. | Podano obie wersje. |
-| różne | Skład kolumnowy | Kolumny tekstu są w PDF przeplecione, więc część automatycznie wyciągniętych opisów zaklęć bywa pomieszana. | Wpisy sprawdzane na renderach stron; streszczenia zaklęć WM są generowane i wymagają przeglądu. |
+| różne | Skład kolumnowy (WM) | Kolumny tekstu są w PDF przeplecione, więc część automatycznie wyciągniętych opisów zaklęć bywa pomieszana. | Wpisy sprawdzane na renderach stron; streszczenia zaklęć WM są generowane i wymagają przeglądu. |
+
+## Archiwa Imperium, Tom II
+
+| Strona | Miejsce | Uwaga | Jak potraktowano |
+|---|---|---|---|
+| 66 | Obsydianowy Magnetyt | „premię +3 PZ” do Testu rozproszenia – PZ to Poziom Zaklęcia; chodzi zapewne o +3 PS (jak przy Tarczy Ochrony Przed Zaklęciami). | Wpis podaje „+3”. |
+| 64 | Tabela zwojów | Guślarstwo ma maks. PZ 0, a w Wiatrach Magii 9. | Wariant z topic; obowiązuje WM. |
+| 50 | Niebiańskie dwory | Numeracja dworów: 7–8 Dwór miłości i 8–10 Dwór monety – wynik 8 przypisany dwa razy. | Wpis nie podaje numerów; każdy dwór ma osobny rzut na znak. |

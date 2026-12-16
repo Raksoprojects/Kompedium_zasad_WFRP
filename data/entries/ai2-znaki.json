@@ -1,0 +1,316 @@
+[
+  {
+    "id": "ai2-znaki-gwiezdne",
+    "title": "Znaki gwiezdne i tworzenie postaci (opcja)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "summary": "Opcja po kroku 3 tworzenia postaci (ustalenie Cech): **rzuć k100** w tabeli znaków – przyjęcie wyniku daje **+25 PD** (wybór – bez premii). Zastosuj premię i karę do początkowych Atrybutów; opis podsuwa cechy charakteru. Rok astrologiczny zaczyna się w połowie zimy od Wymunda Pustelnika i kończy Gwiazdą Uroku, gdy magia jest ponoć najsilniejsza.\n\n| k100 | Znak | Efekt |\n|---|---|---|\n| 01–05 | Bębniarz | 1 poziom Talentu Hulaka, −3 SW |\n| 06–10 | Dudy | +2 Ogd, +2 Zr, −3 WW |\n| 11–15 | Dwa Byki | 1 poziom Talentu Wytwórca (Rzemiosło wybierz po ustaleniu Profesji), −3 Int |\n| 16–20 | Głupiec Mummit | 1 poziom Talentu Szczęście, −3 SW |\n| 21–25 | Gwiazda Uroku | k10: 1–3 Szósty Zmysł; 4–6 Percepcja Magiczna (−3 S); 7–9 Magia Prosta (−3 S); 10 Czarownica! (−5 S) |\n| 26–30 | Gwiazdozbiór Wieczorny | +2 Int, +2 I, −3 SW |\n| 31–35 | Kocioł Rhyi | 1 poziom Talentu Żelazna Wola, −3 Zw |\n| 36–40 | Lancet | +2 Int, +2 Ogd, −3 WW |\n| 41–45 | Mędrzec Mammit | +2 I, +2 Int, −3 Ogd |\n| 46–50 | Pas Grungniego | +2 WW, +2 SW, −3 Ogd |\n| 51–55 | Rozbity Wóz | 1 poziom Talentu Odporny na (Choroby), −3 SW |\n| 56–60 | Smok Dragomas | +2 SW, +2 Ogd, −3 Zr |\n| 61–65 | Sznur Limnera | +2 US, +2 Zw, −3 WW |\n| 66–70 | Tancerka | 1 poziom Talentu Porywająca Gorliwość (temat można odkryć w grze), −3 I |\n| 71–75 | Tłusty Kozioł | 1 poziom Talentu Posłuch u Zwierząt, −3 Wt |\n| 76–80 | Vobist Ulotny | 1 poziom Talentu Szósty Zmysł, −3 I |\n| 81–85 | Wielki Krzyż | +2 S, +2 SW, −3 I |\n| 86–90 | Wół Gnuthus | +2 Wt, +2 SW, −3 Int |\n| 91–95 | Wymund Pustelnik | +2 Ogd, +2 I, −3 Int |\n| 96–100 | Złoty Kogut | 1 poziom Talentu Żyłka Handlowa, −3 Ogd |",
+    "refs": [
+      { "src": "ai2", "page": 39 }
+    ],
+    "see": ["ai2-astrologia", "ai2-znaki-opcjonalne", "postac-atrybuty"]
+  },
+  {
+    "id": "znak-bebniarz",
+    "title": "Bębniarz (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "zbytku i hedonizmu", "Nazwa klasyczna": "Lupios", "Najlepiej widoczny": "późne lato/wczesna jesień", "Daty": "3 Nachgeheim – 24 Nachgeheim", "Patron": "Lupos (bóg drapieżników z Hochlandu)", "Wygląd": "bęben", "Premia": "1 poziom Talentu Hulaka", "Kara": "−3 SW", "k100": "01–05" },
+    "summary": "Wylewni i szczodrzy, nic z umiarem – jałmużna, opieka nad chorymi, żadnej odmowy zaproszenia; radość łatwo przechodzi w rujnujący hedonizm.",
+    "refs": [
+      { "src": "ai2", "page": 40, "from": "Bębniarz", "to": "Dudy" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-dudy",
+    "title": "Dudy (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "oszustwa", "Nazwa klasyczna": "Sangist", "Najlepiej widoczny": "jesień", "Daty": "25 Nachgeheim – 16 Erntezeit", "Patron": "Ranald, Katya (bogini rozbrajającego piękna z Reiklandu)", "Wygląd": "podskakujący dudziarz", "Premia": "+2 Ogd, +2 Zr", "Kara": "−3 WW", "k100": "06–10" },
+    "summary": "Najlepsi dyplomaci i złodzieje: przebiegli, taktowni, chętnie grają na dwa fronty. W Marienburgu znak pomyślny – rodziny planują poczęcie pod niego.",
+    "refs": [
+      { "src": "ai2", "page": 40, "from": "Dudy" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-dwa-byki",
+    "title": "Dwa Byki (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "płodności i rzemiosła", "Nazwa klasyczna": "Hashoor", "Najlepiej widoczny": "środek lata", "Daty": "30 Sommerzeit – 13 Vorgeheim", "Patron": "Ahalt (bóg łowów, płodności i poświęcenia z Wissenlandu)", "Wygląd": "dwa byki", "Premia": "1 poziom Talentu Wytwórca (Rzemiosło wybierz po ustaleniu Profesji)", "Kara": "−3 Int", "k100": "11–15" },
+    "summary": "Pilni, kreatywni innowatorzy, chcą pomagać innym; projekty bywają wymyślne i niepraktyczne, a idealizm łatwo wykorzystać.",
+    "refs": [
+      { "src": "ai2", "page": 41, "from": "Dwa byki", "to": "Głupiec mummit" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-glupiec-mummit",
+    "title": "Głupiec Mummit (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "instynktu", "Nazwa klasyczna": "Głupiec", "Najlepiej widoczny": "lato", "Daty": "12 Sommerzeit – 29 Sommerzeit", "Patron": "Ranald", "Wygląd": "uśmiechnięta twarz", "Premia": "1 poziom Talentu Szczęście", "Kara": "−3 SW", "k100": "16–20" },
+    "summary": "Znak nowych początków: rozsądni, intuicyjni, nieprawdopodobnie szczęśliwi; impulsywni, z żądzą wędrówki i unikania odpowiedzialności.",
+    "refs": [
+      { "src": "ai2", "page": 41, "from": "Głupiec mummit", "to": "Gwiazda uroku" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-gwiazda-uroku",
+    "title": "Gwiazda Uroku (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "magii", "Nazwa klasyczna": "Solkios", "Najlepiej widoczny": "zima", "Daty": "32 Ulriczeit – 11 Vorhexen", "Patron": "Söll", "Wygląd": "pojedyncza jasna gwiazda", "Premia": "k10: 1–3 Szósty Zmysł; 4–6 Percepcja Magiczna (−3 S); 7–9 Magia Prosta (−3 S); 10 Czarownica! (−5 S)", "Kara": "wg rzutu", "k100": "21–25" },
+    "summary": "Znak złowieszczy wg astrologów: niezwykle odważni, zmienni aż do kłamliwości, zawsze wychodzą z tarapatów; ich urok wydaje się błogosławieństwem Wiatrów Magii.",
+    "refs": [
+      { "src": "ai2", "page": 41, "from": "Gwiazda uroku" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-gwiazdozbior-wieczorny",
+    "title": "Gwiazdozbiór Wieczorny (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "iluzji i tajemnicy", "Nazwa klasyczna": "Tartotes", "Najlepiej widoczny": "wiosna", "Daty": "8 Pflugzeit – 31 Pflugzeit", "Patron": "Morr", "Wygląd": "czerwono-niebieskie migoczące gwiazdy widoczne tylko o zmierzchu", "Premia": "+2 Int, +2 I", "Kara": "−3 SW", "k100": "26–30" },
+    "summary": "Sceptycy ufający tylko namacalnej rzeczywistości – aż do paranoi; świetni badacze, często mimo nieufności ciągnie ich do magii.",
+    "refs": [
+      { "src": "ai2", "page": 42, "from": "Gwiazdozbiór wieczorny", "to": "Kocioł rhyi" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-kociol-rhyi",
+    "title": "Kocioł Rhyi (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "łaski, śmierci i tworzenia", "Nazwa klasyczna": "Rionyes", "Najlepiej widoczny": "wczesna zima", "Daty": "18 Kaldezeit – 33 Kaldezeit", "Patron": "Rhya", "Wygląd": "kocioł", "Premia": "1 poziom Talentu Żelazna Wola", "Kara": "−3 Zw", "k100": "31–35" },
+    "summary": "Czczony przez astromantów, Kolegia Jadeitu i Ametystu. Prawi, miłosierni wobec niewinnych, nieugięci w dążeniu do sprawiedliwości – co bywa bezduszne. Najbardziej błogosławiony znak na ślub.",
+    "refs": [
+      { "src": "ai2", "page": 42, "from": "Kocioł rhyi", "to": "Lancet" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-lancet",
+    "title": "Lancet (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "biegłości i nauki", "Nazwa klasyczna": "Alyoi", "Najlepiej widoczny": "zima", "Daty": "17 Ulriczeit – 31 Ulriczeit", "Patron": "Shallya", "Wygląd": "nóż", "Premia": "+2 Int, +2 Ogd", "Kara": "−3 WW", "k100": "36–40" },
+    "summary": "Znak filozofa: łakną wiedzy i chcą się nią dzielić jak najszerzej – mogą wydawać się przemądrzali.",
+    "refs": [
+      { "src": "ai2", "page": 42, "from": "Lancet" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-medrzec-mammit",
+    "title": "Mędrzec Mammit (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "mądrości", "Nazwa klasyczna": "Mammius", "Najlepiej widoczny": "wczesne lato", "Daty": "23 Sigmarzeit – 11 Sommerzeit", "Patron": "Verena", "Wygląd": "sowa", "Premia": "+2 I, +2 Int", "Kara": "−3 Ogd", "k100": "41–45" },
+    "summary": "Wszystko to okazja do nauki: mądrzy, sprawiedliwi, mili, ale cudze nieszczęście bywa dla nich tematem badań – dystans może stać się obojętnością.",
+    "refs": [
+      { "src": "ai2", "page": 43, "from": "Mędrzec mammit", "to": "Pas grungniego" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-pas-grungniego",
+    "title": "Pas Grungniego (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "sprawności wojennej", "Nazwa klasyczna": "Gileon", "Najlepiej widoczny": "późna wiosna/wczesne lato", "Daty": "32 Pflugzeit – 22 Sigmarzeit", "Patron": "Grungni (krasnoludy, kuźnia w Stirlandzie), Margileo (bóg honoru z Averlandu)", "Wygląd": "krasnolud z pasem", "Premia": "+2 WW, +2 SW", "Kara": "−3 Ogd", "k100": "46–50" },
+    "summary": "Święty dla żołnierzy i krasnoludów: honorowi, zdyscyplinowani, z żołnierskim rygorem – trudno im się zrelaksować. Żołnierze noszą żelazne wisiorki w jego kształcie.",
+    "refs": [
+      { "src": "ai2", "page": 43, "from": "Pas grungniego" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-rozbity-woz",
+    "title": "Rozbity Wóz (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "dumy", "Nazwa klasyczna": "Kharnos", "Najlepiej widoczny": "jesień", "Daty": "7 Brauzeit – 27 Brauzeit", "Patron": "Nurgle (rzadko przyznawane)", "Wygląd": "wóz z pękniętym kołem", "Premia": "1 poziom Talentu Odporny na (Choroby)", "Kara": "−3 SW", "k100": "51–55" },
+    "summary": "Dumni, przejęci wyglądem, wydadzą ostatni grosz na luksus; opanowana duma staje się pewnością siebie. Kojarzony z chorobą; murarze wmurowują jego wzór w domy skąpych klientów jako klątwę.",
+    "refs": [
+      { "src": "ai2", "page": 44, "from": "Rozbity wóz", "to": "Smok dragomas" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-smok-dragomas",
+    "title": "Smok Dragomas (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "odwagi", "Nazwa klasyczna": "Drakonos", "Najlepiej widoczny": "wiosna", "Daty": "17 Jahrdrung – 7 Pflugzeit", "Patron": "Khaine", "Wygląd": "smok stojący na tylnych łapach", "Premia": "+2 SW, +2 Ogd", "Kara": "−3 Zr", "k100": "56–60" },
+    "summary": "Odważni, asertywni, naturalni przywódcy – charyzma łatwo przechodzi w arogancję i tyranię.",
+    "refs": [
+      { "src": "ai2", "page": 44, "from": "Smok dragomas", "to": "Sznur limnera" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-sznur-limnera",
+    "title": "Sznur Limnera (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "dokładności", "Nazwa klasyczna": "Verros", "Najlepiej widoczny": "późna zima/wczesna wiosna", "Daty": "9 Nachexen – 28 Nachexen", "Patron": "Vallich (bóg kowalstwa i szkutnictwa z Nordlandu)", "Wygląd": "łucznik z napiętym łukiem", "Premia": "+2 US, +2 Zw", "Kara": "−3 WW", "k100": "61–65" },
+    "summary": "Urodzeni artyści – z każdej pracy czynią sztukę (lekarz-chirurg, żołnierz-taktyk); grozi im nadmierny krytycyzm wobec siebie. Pola obsiane pod tym znakiem dają obfite plony.",
+    "refs": [
+      { "src": "ai2", "page": 44, "from": "Sznur limnera" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-tancerka",
+    "title": "Tancerka (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "miłości i pożądania", "Nazwa klasyczna": "Adamnos", "Najlepiej widoczny": "późne lato", "Daty": "14 Vorgeheim – 2 Nachgeheim", "Patron": "Millavog (bóg tańca z Wissenlandu)", "Wygląd": "wirująca tancerka", "Premia": "1 poziom Talentu Porywająca Gorliwość (temat można odkryć w grze)", "Kara": "−3 I", "k100": "66–70" },
+    "summary": "Znak pasji i obsesji: dążą do celu (kochanka czy zagadki) z całym oddaniem; odrzuceni reagują agresją.",
+    "refs": [
+      { "src": "ai2", "page": 45, "from": "Tancerka", "to": "Tłusty kozioł" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-tlusty-koziol",
+    "title": "Tłusty Kozioł (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "odrzuconych namiętności", "Nazwa klasyczna": "Talios", "Najlepiej widoczny": "późna jesień", "Daty": "28 Brauzeit – 17 Kaldezeit", "Patron": "Taal", "Wygląd": "kozioł", "Premia": "1 poziom Talentu Posłuch u Zwierząt", "Kara": "−3 Wt", "k100": "71–75" },
+    "summary": "Nie pozwalają nikomu się zbliżyć, by nie zostać zranionymi; gdy coś pójdzie źle, pogrążają się w bólu, a ich rzadka radość jest zaraźliwa. Uzdolnionych magicznie fascynuje Ghur. Zbiory pod nim psują się zimą.",
+    "refs": [
+      { "src": "ai2", "page": 45, "from": "Tłusty kozioł", "to": "Vobist ulotny" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-vobist-ulotny",
+    "title": "Vobist Ulotny (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "ciemności i niepewności", "Nazwa klasyczna": "Vobist", "Najlepiej widoczny": "jesień", "Daty": "17 Erntezeit – 6 Brauzeit", "Patron": "Ranald", "Wygląd": "bezgwiezdny obszar nieba", "Premia": "1 poziom Talentu Szósty Zmysł", "Kara": "−3 I", "k100": "76–80" },
+    "summary": "Nieobliczalni: raz przesadnie ostrożni, raz śmiali ponad wszystkich – w istocie świetnie wyczuwają, które bitwy stoczyć. Pełnia Morrslieba pod Vobistem to szczególnie zły omen.",
+    "refs": [
+      { "src": "ai2", "page": 45, "from": "Vobist ulotny" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-wielki-krzyz",
+    "title": "Wielki Krzyż (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "czystości", "Nazwa klasyczna": "Azurios", "Najlepiej widoczny": "środek zimy", "Daty": "28 Vorhexen – 8 Nachexen", "Patron": "Ulryk", "Wygląd": "znak „X”", "Premia": "+2 S, +2 SW", "Kara": "−3 I", "k100": "81–85" },
+    "summary": "Bez wątpliwości – ich ścieżka jest oczywista; racjonalność grozi biernością. Muszą znaleźć coś, o co warto walczyć.",
+    "refs": [
+      { "src": "ai2", "page": 46, "from": "Wielki krzyż", "to": "Wół gnuthus" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-wol-gnuthus",
+    "title": "Wół Gnuthus (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "wiernej służby", "Nazwa klasyczna": "Nuthlos", "Najlepiej widoczny": "wczesna wiosna", "Daty": "29 Nachexen – 16 Jahrdrung", "Patron": "Guvaur (bóg byków z Ostlandu)", "Wygląd": "wół", "Premia": "+2 Wt, +2 SW", "Kara": "−3 Int", "k100": "86–90" },
+    "summary": "Oddani sojusznicy dotrzymujący każdej obietnicy i długu za wszelką cenę; szczerość przechodzi w naiwność, a wierność bywa oddana sprawom mrocznym i straconym.",
+    "refs": [
+      { "src": "ai2", "page": 46, "from": "Wół gnuthus", "to": "Wymund pustelnik" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-wymund-pustelnik",
+    "title": "Wymund Pustelnik (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "wytrzymałości", "Nazwa klasyczna": "Wymenos", "Najlepiej widoczny": "środek zimy", "Daty": "12 Vorhexen – 27 Vorhexen", "Patron": "Manann", "Wygląd": "surowa twarz", "Premia": "+2 Ogd, +2 I", "Kara": "−3 Int", "k100": "91–95" },
+    "summary": "Cierpliwi i metodyczni, tolerancyjni aż do przesady; gdy jednak uznają kogoś za niegodnego, stają się nieprzejednanymi wrogami. Otwiera cykl roku.",
+    "refs": [
+      { "src": "ai2", "page": 46, "from": "Wymund pustelnik" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "znak-zloty-kogut",
+    "title": "Złoty Kogut (znak gwiezdny)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "facts": { "Znak": "kupców i bogactwa", "Nazwa klasyczna": "Kakeros", "Najlepiej widoczny": "zima", "Daty": "1 Ulriczeit – 16 Ulriczeit", "Patron": "Kakarol (bóg koni z Ostlandu)", "Wygląd": "dwie monety", "Premia": "1 poziom Talentu Żyłka Handlowa", "Kara": "−3 Ogd", "k100": "96–100" },
+    "summary": "Wzniosłe cele i myślenie o przyszłości: koneksje, przysługi, własność i mnóstwo pieniędzy; dbają o tych, którzy dbali o nich. Wielu polityków podaje się za Koguty. Pora inwestycji – chyba że Kogut jest w niekorzystnej koniunkcji z Tłustym Kozłem lub Gwiazdą Uroku.",
+    "refs": [
+      { "src": "ai2", "page": 47, "from": "Złoty kogut", "to": "ASTROLOGIA W IMPERIUM" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "ai2-astrologia",
+    "title": "Astrologia w Imperium",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["astrologia", "znaki gwiezdne", "kolegia magii", "przesądy"],
+    "places": ["altdorf", "marienburg"],
+    "groups": ["magowie", "dworzanie", "mieszczanie", "pospolstwo"],
+    "summary": "Konstelacje obrosły legendami w system **20 znaków**; rolnicy sieją wg nich, żeglarze nawigują, wróżbici przepowiadają. Nawet sceptycy znają swój znak.\n\n**Powiedzenia:** „przyłapany na graniu na Dudach” – na kłamstwie; „nie poszło jak po Sznurze Limnera” – fuszerka; „jasne jak Wielki Krzyż”; „wierny jak Gnuthus” – aż do głupoty; „pod Bębniarzem” – zakrapiana zabawa.\n\n**Kolegium Niebios** – astromanci widzą przyszłość przez Azyr; Dekret nie zabrania wróżenia, ale wróżba musi być dokładna (często bezużyteczna zagadka albo data śmierci). Co rok wydaje **„Leitner Ephemeris”** z trajektoriami ciał niebieskich (wydanie papierowe i luksusowe). **Firmamentarium** – najwyższa wieża Kolegium z kopułą z umagicznionego szkła z ruchomymi konstelacjami; szlachta buduje repliki jako werandy.\n\n**Astrologowie** (bez Azyru: matematyka, księgi, instrumenty; czasem guślarze) – wyznaczają daty ślubów i interesów, sporządzają **kosmogramy urodzeniowe**; zbyt trafni – podejrzani o czary, nieudolni – o oszustwo.\n\n**Klasy:** chłopi – przesądy siewu i zbiorów, kosmogram w tydzień po narodzinach (często jedyny ich papier); dokerzy zatrudniają straż, gdy świecą Dudy. Szlachta równie przesądna, ale bogatsza – całe grupy astrologów, śluby pod Kotłem Rhyi, inwestycje pod Złotym Kogutem. Mieszczanie – naśladują szlachtę albo gardzą przesądami. Popularna powieść w odcinkach **„Magister Regnat”** o astromantce spod Gwiazdy Uroku – potępiona przez kult i Kolegium, więc rozchwytywana.",
+    "refs": [
+      { "src": "ai2", "page": 38 },
+      { "src": "ai2", "page": 47, "from": "ASTROLOGIA W IMPERIUM" },
+      { "src": "ai2", "page": 48 },
+      { "src": "ai2", "page": 49 }
+    ],
+    "see": ["ai2-znaki-gwiezdne", "wm-kolegium-niebios", "wm-wrozbiarstwo"]
+  },
+  {
+    "id": "ai2-znaki-opcjonalne",
+    "title": "Ascendent i niebiańskie dwory (opcja)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["znaki gwiezdne", "astrologia", "tworzenie postaci"],
+    "summary": "Bez wpływu na mechanikę – inspiracja do charakteru.\n\n**Ascendent:** rzuć ponownie w tabeli znaków – maska, którą postać pokazuje światu, pierwsze wrażenie i odruchy pod presją.\n\n**Pięć niebiańskich dworów** (rzuć znak dla każdego): **zmysłów** (wyrażanie emocji), **prób** (reakcja na przeciwności, życiowe zmagania), **myśli** (myślenie, komunikacja), **miłości** (relacje rodzinne i romantyczne), **monety** (stosunek do pieniędzy). Interpretuj swobodnie – „to wszystko może być jedną wielką bzdurą”.",
+    "refs": [
+      { "src": "ai2", "page": 50, "to": "STRZEŻ SIĘ" }
+    ],
+    "see": ["ai2-znaki-gwiezdne"]
+  },
+  {
+    "id": "ai2-zaczepka-kosmogram",
+    "title": "Zaczepka: Strzeż się kosmogramu",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["astrologia"],
+    "summary": "Naiwna wędrowna astrolożka **Ada Mahler** (spod Tłustego Kozła, miłośniczka zwierząt) prosi drużynę, by podsłuchała bogatą, pijaną grupę w tawernie „Kot Czarodzieja” – informacje pomogą jej „odczytać” ich kosmogramy po posiłku; ktoś z Posłuchem u Zwierząt bardzo się przyda. Planuje też czytać kosmogramy Bohaterów na pokaz, by przekonać grupę.",
+    "refs": [
+      { "src": "ai2", "page": 50, "from": "STRZEŻ SIĘ" }
+    ],
+    "see": ["ai2-astrologia"]
+  }
+]
