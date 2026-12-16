@@ -1,0 +1,146 @@
+[
+  {
+    "id": "zw-zdarzenie-mniejsze-zla",
+    "title": "Ostatnie zdarzenie – mniejsze zła (Imperialny Zwierzyniec)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["ekspedycja", "skaveni", "nieumarli", "zaczepki-przygod"],
+    "places": ["tobaro", "tilea"],
+    "groups": ["skaveni", "nieumarli", "kult-morra", "kult-myrmidii"],
+    "summary": "Opowieść kończąca trzecią ekspedycję – gotowa zaczepka przygody.\n- Po walce z ostrokolcym smokiem w Trafuro drużynę fetuje Vedenza (przyjęcia w Scoglierze – dzielnicy wyższych klas wbudowanej w klif; Dacia Ferazzo, głowa Rodu Nawigatorskiego). Lord Pier Riina, minister spraw wewnętrznych Rady Łez, „zaprasza” ich pod eskortą i proponuje zlecenie: zbadać Molto – górniczą osadę na granicy Trafuro, gdzie znikają patrole Straży Tuneli. Nagroda: sakiewka, dostęp do ksiąg o bestiach, statek do Marienburga.\n- Molto: szare kamienne chałupy jak grobowce, tawerna „Zaginiony Wróbel”, milczący mieszkańcy. Górnik Sandro prosi o ratunek dla syna Orazia – „segnato” (naznaczonego) przez Żelazny Krąg (przedstawicieli Gildii Górników); naznaczeni znikają w kopalniach.\n- Prawda: górnicy odkryli starożytny grobowiec tileańskich rycerzy-upiorów i ich wrzeszczących oblubienic; nieumarli żądali krwi Molto w zamian za ochronę. Drużyna ratuje Orazia, wraca ze Strażą Tuneli i kapłanami Morra i Myrmidii, niszczy nieumarłych; Żelazny Krąg zostaje aresztowany.\n- Zwrot: nieumarli chronili Molto (i Vedenzę) przed skavenami. Kilka nocy później klan Skryre wdziera się do Trafuro – broń palna, miotacze spacz-ognia, szczurogr-„prototyp” z ręką-szybkostrzałem, wódz z halabardą-spaczeniowym ostrzem (powala Melagariego błyskawicą). Kistiane Brockdorf zawala strop jaskini na siebie i główną masę skavenów – ginie.\n\nProfile: nieumarły rycerz (upiór), oddziały i uzbrojenie klanu Skryre, inżynier spaczenia, „prototyp”.",
+    "refs": [
+      { "src": "zwierz", "page": 92 },
+      { "src": "zwierz", "page": 93, "to": "Scogliery oraz morza" },
+      { "src": "zwierz", "page": 94, "to": "okrzyki bojowe" },
+      { "src": "zwierz", "page": 95, "to": "jaką kiedykolwiek znałem" }
+    ],
+    "see": ["zw-upior", "zw-skryre-oddzialy", "zw-inzynier-spaczenia", "zw-prototyp-skryre", "zw-ostrokolcy-smok"]
+  },
+  {
+    "id": "zw-upior",
+    "title": "Nieumarły rycerz (upiór)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["nieumarli", "rycerze", "ożywieńcy"],
+    "places": ["tilea"],
+    "groups": ["nieumarli"],
+    "summary": "Pozostałość poległego bohatera o mocnej woli, ożywiona potężną magią i własnym uporem. Zawsze w pełnej zbroi, w której go pochowano; prawie bez ciała, jak szkielet, ale z lśniącymi oczami i przerażająco sprawny. Zachowuje umiejętności walki z życia i po śmierci; nosi ostrza nasycone Dhar.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 50 | 35 | 45 | 45 | 38 | 30 | 20 | 35 | 50 | 30 | 17 |\n\nMistrz Walki 2, Morderczy Atak.\n\n**Cechy:** Broń (Ostrze upiora) +9, Magiczny, Nie Czuje Bólu, Niewrażliwość na Psychologię, Ożywieniec, Pancerz (4), Strach (2), Widzenie w Mroku.\n- **Ostrze Upiora:** świeci zimnym światłem; Zaleta Nadziewająca. Przy Trafieniu Krytycznym – **2 rzuty na Tabelę Ran Krytycznych, wyższy wynik**. Zabrane upiorowi – Magiczna Broń Ręczna **+BS+5**.\n\nOpcjonalne: Czempion, Furia, Lodowaty Uścisk, Niestabilny, Skryty, Terytorialny, Twardziel.",
+    "refs": [
+      { "src": "zwierz", "page": 93, "from": "NIEUMARŁY RYCERZ (UPIÓR)" }
+    ],
+    "see": ["stwor-widma-z-kurhanu", "stwor-szkielety"]
+  },
+  {
+    "id": "zw-skryre-oddzialy",
+    "title": "Oddziały skaveńskiego klanu Skryre",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["skaveni", "broń prochowa", "spaczenie"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Klanbracia na służbie klanu Skryre mają **US 40** i noszą Broń Ręczną oraz albo kule zatrutego wichru, albo pistolet spaczeniowy.\n- **Szybkostrzał** i **miotacz spacz-ognia** wymagają zespołu.\n- **Muszkiet spaczeniowy** wymaga partnera stabilizującego broń (zmodyfikowana podpórka lub stabilizująca tarcza); bez niego traci Zalety Celny i Precyzyjny. Z tarczą oba skaveny mają Zaletę Tarcza 2, ale nie mogą biec ani uciekać bez jej porzucenia (za co zostaną zabici).",
+    "refs": [
+      { "src": "zwierz", "page": 94, "from": "ODDZIAŁY SKAVEŃSKIEGO KLANU SKRYRE", "to": "za co zostaną zabici" }
+    ],
+    "see": ["stwor-klanbracia", "zw-bron-szybkostrzal", "zw-bron-spaczeniowe-ostrze", "zw-bron-miotacz-spacz-ognia", "zw-bron-muszkiet-spaczeniowy", "zw-bron-pistolet-spaczeniowy", "zw-inzynier-spaczenia"]
+  },
+  {
+    "id": "zw-bron-szybkostrzal",
+    "title": "Szybkostrzał (skaveni)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["skaveni", "broń prochowa", "spaczenie"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Wielolufowa maszyna do zabijania skopiowana z „Von Meinkopta Wirującej Kawalkady Śmierci”. Obsługa: **2 skaveny** (podający amunicję i trzymający broń).\n\n**Obrażenia +9, Zasięg 20.** Zalety: Prochowa, Przebijająca, Wielostrzał 1k10. Wady: Niebezpieczna, Przeładowanie 4. Ataki są magiczne; zraniony – **Wymagający (+0) Test Odporności** (Pomniejsze Źródło Spaczenia).",
+    "refs": [
+      { "src": "zwierz", "page": 94, "from": "Szybkostrzał:", "to": "amunicja tej broni" }
+    ],
+    "see": ["zw-skryre-oddzialy", "zepsucie-zrodla"]
+  },
+  {
+    "id": "zw-bron-spaczeniowe-ostrze",
+    "title": "Spaczeniowe ostrze (skaveni)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["skaveni", "broń biała", "spaczenie", "magiczne"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Broń przywódców klanu Skryre – jednoręczna (Broń Ręczna) lub dwuręczna (halabarda). Wyzwala elektryczne uderzenia magicznych błyskawic: **zmniejsza PP celu o 1** i **całkowicie ignoruje PP metalowych zbroi**. **+1 do Obrażeń.**",
+    "refs": [
+      { "src": "zwierz", "page": 94, "from": "Spaczeniowe ostrze:", "to": "bonus +1 do Obrażeń" }
+    ],
+    "see": ["zw-skryre-oddzialy", "zw-inzynier-spaczenia"]
+  },
+  {
+    "id": "zw-bron-miotacz-spacz-ognia",
+    "title": "Miotacz spacz-ognia (skaveni)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["skaveni", "broń prochowa", "spaczenie", "ogień"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Miotacz mutagennych płomieni; wymaga zespołu.\n\n**Obrażenia +12, Zasięg 30.** Zaleta: Odłamkowa 2. Wada: Niebezpieczna. Trafiony – **Wymagający (+0) Test Odporności** albo Stan Podpalenie. Ataki są magiczne; zraniony – **Wymagający (+0) Test Odporności** (Umiarkowane Źródło Spaczenia).",
+    "refs": [
+      { "src": "zwierz", "page": 94, "from": "Miotacz spacz-ognia:", "to": "mutagenne płomienie" }
+    ],
+    "see": ["zw-skryre-oddzialy", "stany-podpalenie", "zepsucie-zrodla"]
+  },
+  {
+    "id": "zw-bron-muszkiet-spaczeniowy",
+    "title": "Muszkiet spaczeniowy (skaveni)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["skaveni", "broń prochowa", "spaczenie"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Skaveńska podróbka muszkietu hochlandzkiego: jego profil + Wada **Niebezpieczny**. Zraniony – **Wymagający (+0) Test Odporności** (Pomniejsze Źródło Spaczenia). Bez partnera stabilizującego traci Zalety Celny i Precyzyjny.",
+    "refs": [
+      { "src": "zwierz", "page": 94, "from": "Muszkiet spaczeniowy:", "to": "amunicja tej broni" }
+    ],
+    "see": ["zw-skryre-oddzialy", "zepsucie-zrodla"]
+  },
+  {
+    "id": "zw-bron-pistolet-spaczeniowy",
+    "title": "Pistolet spaczeniowy (skaveni)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["skaveni", "broń prochowa", "spaczenie"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "„Ulepszona” wersja ludzkiego pistoletu.\n\n**Obrażenia +8, Zasięg 30.** Zalety: Pistolet, Prochowa, Przebijający, Przekłuwający. Wady: Niebezpieczna, Przeładowanie 1. Broń magiczna; zraniony – **Wymagający (+0) Test Odporności** (Pomniejsze Źródło Spaczenia). Inżynier spaczenia ma wersję bez Wady Niebezpieczny.",
+    "refs": [
+      { "src": "zwierz", "page": 94, "from": "Pistolet spaczeniowy:" }
+    ],
+    "see": ["zw-skryre-oddzialy", "zw-inzynier-spaczenia", "zepsucie-zrodla"]
+  },
+  {
+    "id": "zw-inzynier-spaczenia",
+    "title": "Inżynier spaczenia klanu Skryre",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "inżynierowie", "spaczenie"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Przywódcy klanu Skryre łączący czarnoksięstwo ze skaveńską technologią – zabójcze, użyteczne i bardzo nieprzewidywalne urządzenia.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 45 | 30 | 30 | 45 | 35 | 45 | 40 | 30 | 20 | 12 |\n\nAtletyka 45, Broń Biała (Podstawowa) 35, Broń Zasięgowa (Prochowa) 50, Rzemiosło (Inżynier) 60, Skradanie (Podziemia) 45, Unik 40.\n\n**Cechy:** Broń (Spaczeniowe ostrze) +8, Pancerz (3), Strzelanie (Pistolet spaczeniowy) +8 (30), Widzenie w Ciemności, Zaraza.\n- **Zrobiłem-Stworzyłem Samemu:** jego pistolet spaczeniowy nie ma Wady Niebezpieczny.\n\nOpcjonalne: Choroba (Szczurza Gorączka), Mutacja.",
+    "refs": [
+      { "src": "zwierz", "page": 95, "from": "INŻYNIER SPACZENIA KLANU SKRYRE", "to": "wysoce nieprzewidywalne, urządzenia" }
+    ],
+    "see": ["zw-skryre-oddzialy", "zw-bron-spaczeniowe-ostrze", "zw-bron-pistolet-spaczeniowy"]
+  },
+  {
+    "id": "zw-prototyp-skryre",
+    "title": "„Prototyp” klanu Skryre (szczurogr)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "broń prochowa"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Szczurogr „zmodyfikowany przez Skryre” – jeszcze nie gotowy do „produkcji” na pełną skalę.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 45 | 65 | 55 | 45 | 35 | – | 30 | 45 | 10 | 50 |\n\n**Cechy:** Broń (Pięść-Tłok) +12, Głupi, Nie Czuje Bólu, Pancerz (2), Rozmiar (Duży), Srogi (1), Strzelanie (Szybkostrzał) +9 (20), Twardziel, Widzenie w Mroku.\n- **Mordować-Zgnieść:** pneumatyczna pięść-tłok ma Zalety Druzgocząca i Ogłuszająca.\n- **Strzelać-Zabić:** ręka-szybkostrzał przerobiona do precyzyjnego użycia – bez Wady Niebezpieczny.",
+    "refs": [
+      { "src": "zwierz", "page": 95, "from": "„PROTOTYP” KLANU SKRYRE" }
+    ],
+    "see": ["stwor-szczurogry", "zw-bron-szybkostrzal", "zw-srogi"]
+  }
+]

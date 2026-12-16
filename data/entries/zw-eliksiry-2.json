@@ -1,0 +1,227 @@
+[
+  {
+    "id": "zw-drzewokryj",
+    "title": "Drzewokryj (maść maskująca)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["maści", "alchemia", "skradanie", "kamuflaż"],
+    "places": [],
+    "groups": ["lesne-elfy"],
+    "summary": "**Podanie:** maść. **Składnik:** ciało kameleopija (2 Obc.). **Cena:** 3 ZK, Rzadka.\n\nUżywany czasem przez leśne elfy. Rozsmarowany powoli przyjmuje wygląd otoczenia (las, kamień, gnojowisko – każde środowisko), ale potwornie śmierdzi (w miastach Imperium mniej się wyróżnia). Całe ciało: **+40 do Testów Skradania przeciw wzrokowi**; tylko twarz i dłonie: **+10**, zużywa ¼ dawki.",
+    "refs": [
+      { "src": "zwierz", "page": 107, "from": "Drzewokryj", "to": "jedną czwartą dawki" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-kameleopij"]
+  },
+  {
+    "id": "zw-falokrew",
+    "title": "Falokrew (eliksir regeneracji)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "leczenie", "trucizny", "regeneracja"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** krew wężożmija (1 Obc., z wątroby dorosłego osobnika). **Cena:** 18 ZK, Rzadka.\n\nPijący od razu dostaje **3 poziomy Stanu Zatrucie** (początkowo nie można ich odeprzeć), odzyskuje **Żyw = BWt** i zyskuje Cechę **Regeneracja**. Gdy wszystkie Zatrucia znikną, traci Regenerację – „tylko Ranald wie”, co będzie szybsze.",
+    "refs": [
+      { "src": "zwierz", "page": 107, "from": "Falokrew", "to": "traci się również Cechę Regeneracja" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-wezozmij", "stany-zatrucie"]
+  },
+  {
+    "id": "zw-carroburski-ogien",
+    "title": "Carroburski ogień (eliksir zionięcia)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "ogień"],
+    "places": ["carroburg"],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** galareta ameby (2 Obc.). **Cena:** 1 ZK 10 s, Rzadka.\n\nOwoc łatwowiernej alchemiczki, która uwierzyła, że połykacze ognia z Carroburga piją smoczą krew (naprawdę plują mocnym alkoholem i dalej tak robią). Pijący zyskuje Cechę **Zionięcie (Ogniem) +10**; może jej użyć **raz bez Przewagi**, co kończy działanie. Zaraz potem **Trudny (−20) Test Odporności**, porażka: Stan Podpalenie.",
+    "refs": [
+      { "src": "zwierz", "page": 107, "from": "Carroburski ogień", "to": "na sprawdzonych metodach" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-ameba", "cecha-stworzenia-zioniecie", "stany-podpalenie"]
+  },
+  {
+    "id": "zw-czysty-umysl",
+    "title": "Czysty umysł",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "siła woli"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** krew rogatego (1 Obc.). **Cena:** 3 ZK, Rzadka.\n\nZimny, racjonalny osąd wolny od emocji. Pijący zyskuje Cechę **Zimnokrwisty** i może **odwrócić kostki każdego nieudanego Testu opartego na SW**. Wada: Stan Zaskoczenie **nie znika za pierwszym razem**, gdy powinien (koniec Rundy lub atak).",
+    "refs": [
+      { "src": "zwierz", "page": 107, "from": "Czysty umysł", "to": "zaatakowana)" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-rogaty", "stany-zaskoczenie"]
+  },
+  {
+    "id": "zw-furia-peryta",
+    "title": "Furia peryta",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "maści", "alchemia", "szał bojowy"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir, maść, na surowo. **Składnik:** żółć peryta (1 Obc.). **Cena:** 9 ZK, Rzadka.\n\nPijący natychmiast wpada w **Szał Bojowy** na **1k10 Rund** – nie da się go zakończyć wcześniej.",
+    "refs": [
+      { "src": "zwierz", "page": 108, "from": "Furia peryta", "to": "zakończyć wcześniej" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-peryt", "talent-szal-bojowy"]
+  },
+  {
+    "id": "zw-kwas-trolla",
+    "title": "Kwas trolla",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "kwas", "trolle"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir, na surowo. **Składnik:** żółć trolla (1 Obc.). **Cena:** 3 ZK, Rzadka.\n\nŻrąca żółć w specjalnych flakonach – dla alchemików, czarodziejów, grawerujących kowali i inżynierów. Traci moc bardzo powoli. Flakon przeżera wyposażenie o wadze **8 Obc.** Jako prymitywna broń: **Obrażenia +9**, Zaleta Przekłuwająca, Wada Niebezpieczna. Wersja „surowa” – trzeba trolla z problemami żołądkowymi albo wyciąć woreczek żółciowy lub żołądek jako pojemnik (ryzyko: troll regeneruje się z niespalonego kawałka).",
+    "refs": [
+      { "src": "zwierz", "page": 108, "from": "Kwas trolla", "to": "niespalonego ciała" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-troll-rzeczny", "stwor-trolle"]
+  },
+  {
+    "id": "zw-nalewka-weza-wrozbitow",
+    "title": "Nalewka z węża wróżbitów",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "wróżbiarstwo", "wizje"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir, maść, na surowo. **Składnik:** jad amfisbeny (1 Obc.). **Cena:** 4 ZK 10 s, Rzadka.\n\nWizje przeszłych i przyszłych wydarzeń (treść wg MG, pijący jej nie kontroluje). **Wymagający (+0) Test Mocnej Głowy** – zdany: w ciągu najbliższej godziny może wydać **Punkt Szczęścia**, by odwrócić kostki dowolnego nieudanego Testu.",
+    "refs": [
+      { "src": "zwierz", "page": 109, "from": "Nalewka z węża wróżbitów", "to": "dowolnego nieudanego Testu" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-amfisbena"]
+  },
+  {
+    "id": "zw-ochrona-jelenia",
+    "title": "Ochrona jelenia",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "trucizny", "odtrutki"],
+    "places": ["las-laurelorn", "athel-loren"],
+    "groups": ["lesne-elfy"],
+    "summary": "**Podanie:** eliksir. **Składnik:** nerka lub wątroba wielkiego jelenia (1 Obc.). **Cena:** 3 ZK, Rzadka.\n\nMylnie nazywana uniwersalną odtrutką – **nie leczy** już przyjętych trucizn. Wypita **przed** ekspozycją: przez **godzinę** niewrażliwość na Stany Zatrucie i inne efekty trucizn. Wielki jeleń jest święty dla Eonirów z Laurelorn i elfów Athel Loren – wytwórcy bywają przez nie skazywani na śmierć.",
+    "refs": [
+      { "src": "zwierz", "page": 109, "from": "Ochrona jelenia", "to": "dowiedzą się o procederze" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-wielki-jelen", "stany-zatrucie"]
+  },
+  {
+    "id": "zw-ostatni-oddech",
+    "title": "Ostatni oddech",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "nekromancja", "przesłuchanie"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "**Podanie:** eliksir. **Składnik:** kości upiora (1 Obc.). **Cena:** 15 ZK, Egzotyczna.\n\nWlany do gardła zwłok **nie starszych niż dzień** – ciało na chwilę słabo się porusza i szepcze. Można zadać **3 pytania**; nie musi odpowiadać, ale nie skłamie (jak zaklęcie Ostatnie słowa). Po 3 pytaniach wraca do spoczynku po kilku minutach. **Czwarte pytanie** – ciało wstaje jako coś z Martwego Lasu, wrogie wobec wszystkich.",
+    "refs": [
+      { "src": "zwierz", "page": 109, "from": "Ostatni oddech", "to": "każdego, kogo zobaczy" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-upior", "zw-cos-z-martwego-lasu"]
+  },
+  {
+    "id": "zw-plynny-ogien",
+    "title": "Płynny ogień",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "ogień", "materiały wybuchowe"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** krew wielkiego taurusa (1 Obc.). **Cena:** 6 ZK, Rzadka.\n\nZapieczętowane fiolki; wylane – natychmiastowy ogień płonący na każdej powierzchni (bagno, lód), aż wypali się bez paliwa. Jako broń – jak **ładunek zapalający**; Stanów Podpalenie z takiego ataku **nie da się ugasić przez 3 Rundy**, nawet pod wodą.",
+    "refs": [
+      { "src": "zwierz", "page": 109, "from": "Płynny ogień", "to": "całkowicie zanurzony w wodzie" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-wielki-taurus", "stany-podpalenie"]
+  },
+  {
+    "id": "zw-proszek-zylny",
+    "title": "Proszek żylny",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "maści", "alchemia", "leczenie", "krwawienie", "wampiry"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "**Podanie:** eliksir, maść. **Składnik:** szpon kruka nocy (1 Obc.). **Cena:** 1 ZK, Rzadka.\n\nZamiennik fakstorylu tam, gdzie go brak.\n- **Maść:** na ranę – usuwa **wszystkie poziomy Krwawienia** bez Testu Leczenia.\n- **Eliksir:** przez godzinę usuwa **1 poziom Krwawienia na końcu każdej Tury** (gladiatorzy piją przed walką). Krew pijącego nie leczy istot z Cechą **Wampiryczny**, które go ugryzą.\n- Druga dawka (w dowolnej formie) w trakcie działania pierwszej: **Wymagający (+0) Test Odporności** albo **−1k10 Żyw** i Stan Zmęczenie (gęstnienie krwi).",
+    "refs": [
+      { "src": "zwierz", "page": 109, "from": "Proszek żylny" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-nocne-kruki", "stany-krwawienie"]
+  },
+  {
+    "id": "zw-slepokrew",
+    "title": "Ślepokrew",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "rany krytyczne"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir, na surowo. **Składnik:** żółć z żołądka zębacza (1 Obc.). **Cena:** 1 ZK, Rzadka.\n\nNa **godzinę** Cecha **Nie Czuje Bólu** – ignoruje efekty większości Ran Krytycznych **poza amputacjami**. Nie chroni przed otrzymaniem Rany Krytycznej ani śmiercią od niej. Po godzinie pełen efekt wszystkich ran spada naraz.",
+    "refs": [
+      { "src": "zwierz", "page": 110, "from": "Ślepokrew", "to": "ignorować większość ich efektów" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "cecha-stworzenia-nie-czuje-bolu"]
+  },
+  {
+    "id": "zw-tarcza-kuzni",
+    "title": "Tarcza kuźni",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["maści", "alchemia", "ogień", "ochrona"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "**Podanie:** maść. **Składnik:** śluz strasznej paszczy (1 Obc.). **Cena:** 18 ZK, Rzadka.\n\nGalareta używana przez krasnoludy przy gorących materiałach lub smokach. Słoik na siebie i ekwipunek: **4 PP przeciw wszelkim Obrażeniom od ognia** (także magicznego) i **niewrażliwość na Podpalenie**, ale **−20 do Zw i I** (śliskość). Działa **godzinę**; zmywa ją alkohol.",
+    "refs": [
+      { "src": "zwierz", "page": 110, "from": "Tarcza kuźni", "to": "usunąć alkoholem" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-straszna-paszcza"]
+  },
+  {
+    "id": "zw-zguba-wiedzmy",
+    "title": "Zguba wiedźmy",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "odporność na magię"],
+    "places": [],
+    "groups": ["magowie"],
+    "summary": "**Podanie:** eliksir. **Składnik:** ząb strasznej paszczy (2 Obc.). **Cena:** 36 ZK, Rzadka.\n\nStraszne paszcze pożerają też Wiatry Magii otaczające ofiarę. Sproszkowane zęby dają **Odporność na Magię 3** (−3 PS każdego czaru na pijącego) na **godzinę**. Każda kolejna dawka naraz: **+1 Odporności i +1 godzina**; ponoć przy dużej ilości efekt staje się stały (odradzane). Po każdej dawce poza pierwszą – **Wymagający (+0) Test Odporności**, porażka: sączy trujący śluz – **1 poziom Zatrucia co Rundę** przez 10 Rund (każdy, kto go dotknie bez rękawic, też dostaje Zatrucie); jeśli przeżyje, te Zatrucia znikają.",
+    "refs": [
+      { "src": "zwierz", "page": 110, "from": "Zguba wiedźmy", "to": "Ten efekt trwa godzinę" },
+      { "src": "zwierz", "page": 111, "to": "Stany Zatrucie są usuwane" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-straszna-paszcza", "cecha-stworzenia-odpornosc-na-magie"]
+  },
+  {
+    "id": "zw-zlosliwiec",
+    "title": "Złośliwiec",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alchemia", "kwas"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** krew chimery (1 Obc.) z egzotycznymi dodatkami i mocnym krasnoludzkim piwem. **Cena:** 27 ZK, Rzadka.\n\n**Problematyczny (−10) Test Odporności.** Zdany: Cecha **Kwasowa Krew** przez **3 + PS Rund**; istota Zwierzęca, która go ugryzie i dozna Obrażeń, nie ugryzie go więcej w tym starciu (może atakować inaczej). Oblany: **2 poziomy Zatrucia**.",
+    "refs": [
+      { "src": "zwierz", "page": 111, "from": "Złośliwiec", "to": "atakować pijącego w inny sposób" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-chimera"]
+  },
+  {
+    "id": "zw-eliksiry-cennik",
+    "title": "Cennik: trucizny, odtrutki i eliksiry (Imperialny Zwierzyniec)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["alchemia", "trucizny", "odtrutki", "eliksiry", "cennik"],
+    "places": [],
+    "groups": [],
+    "summary": "| Przedmiot | Cena | Dostępność | Formy |\n|---|---|---|---|\n| **Trucizny** | | | |\n| Całus wywerny | 12 ZK | Egzotyczna | Eliksir, maść |\n| Długi sen | 3 ZK | Rzadka | Eliksir |\n| Męczyciel | 1 ZK 10 s | Rzadka | Eliksir |\n| Pęcherznik | 3 ZK | Rzadka | Eliksir, maść |\n| **Odtrutki** | | | |\n| Dwugłowa nalewka | 4 ZK 10 s | Egzotyczna | Eliksir, maść |\n| Lek Lureka | 1 ZK | Ograniczona | Eliksir |\n| Rozpuszczalnik bezoarowy | 10 s | Ograniczona | Eliksir |\n| **Eliksiry** | | | |\n| Brzytwogień | 1 ZK 10 s | Rzadka | Eliksir, maść |\n| Carroburski ogień | 1 ZK 10 s | Rzadka | Eliksir |\n| Czysty umysł | 3 ZK | Rzadka | Eliksir |\n| Drzewokryj | 3 ZK | Rzadka | Maść |\n| Falokrew | 18 ZK | Rzadka | Eliksir |\n| Furia peryta | 9 ZK | Rzadka | Eliksir, maść |\n| Kwas trolla | 3 ZK | Rzadka | Eliksir |\n| Nalewka z węża wróżbitów | 4 ZK 10 s | Rzadka | Eliksir, maść |\n| Ochrona jelenia | 3 ZK | Rzadka | Eliksir |\n| Ostatni oddech | 15 ZK | Egzotyczna | Eliksir |\n| Płynny ogień | 6 ZK | Rzadka | Eliksir |\n| Proszek żylny | 1 ZK | Rzadka | Eliksir, maść |\n| Ślepokrew | 1 ZK | Rzadka | Eliksir |\n| Tarcza kuźni | 18 ZK | Rzadka | Maść |\n| Zguba wiedźmy | 36 ZK | Rzadka | Eliksir |\n| Złośliwiec | 27 ZK | Rzadka | Eliksir |\n\nUwaga: kolumna „Formy” w tabeli nie zawsze zgadza się z opisami (np. całus wywerny w opisie – tylko maść; pęcherznik, dwugłowa nalewka i furia peryta w opisie – także na surowo; kwas trolla – także na surowo).",
+    "refs": [
+      { "src": "zwierz", "page": 111, "from": "Przedmiot Cena Dostępność Formy" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady"]
+  }
+]

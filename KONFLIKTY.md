@@ -8,6 +8,11 @@ _Brak._
 
 ## Tematy z kilkoma wariantami
 
+### ai2-tworzenie-artefaktu
+
+- [Oficjalne] **Tworzenie magicznego artefaktu – rezultat końcowy i Wytwórstwo** – Archiwa Imperium, Tom II, s. 54 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Oficjalne] **Magiczna robota – uproszczone tworzenie magicznych przedmiotów (Imperialny Zwierzyniec)** – Imperialny Zwierzyniec, s. 115 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 115 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+
 ### wm-zwoje
 
 - [Modyfikacje podstawki] **Zwoje zaklęć i rytuałów** – Wiatry Magii, s. 153 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 154 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)

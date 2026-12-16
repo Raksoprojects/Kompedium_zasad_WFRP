@@ -1,0 +1,91 @@
+[
+  {
+    "id": "zw-karnozaur",
+    "title": "Karnozaur („jaszczurka grzmotu”)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["gady", "lustria", "potwory"],
+    "places": ["remas", "tilea"],
+    "groups": [],
+    "summary": "Dwunożny gadzi drapieżnik z Lustrii i Krain Południowych, wysoki na co najmniej siedem długich kroków, zbudowany do szybkości; szczęki przegryzają ogra. Rosella Vanvitelli z Casa di Ruggisce sprowadziła go do Remas (ekspedycja sfinansowana przez dwóch triumwirów Rady Pięćdziesięciu; wielu ludzi zginęło w dżungli – od chorób, Al Saurim i bestii). Pokazy karmienia (karnozaur polujący na byka w sztucznej dżungli) zawsze wyprzedane. Plotki: niektóre bestie Krain Południowych dotarły do Złych Ziem, a nawet Księstw Granicznych.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 65 | – | 75 | 55 | 20 | 20 | – | 25 | 55 | – | 88 |\n\n**Cechy:** Atak Ogonem +11, Broń (Zęby) +13, Długi Krok, Pancerz (4), Rozmiar (Wielki), Srogi (2), Ugryzienie +13, Widzenie w Ciemności, Wojowniczy, Zimnokrwisty, Zwierzęcy.\n- **Krwawy Szał:** gdy zada Ranę, od razu wpada w Szał Bojowy, dopóki nie zabije wszystkich wrogów w zasięgu zmysłów.\n\nOpcjonalne: Czempion, Mieszkaniec Lasu, Nie Czuje Bólu, Rozmiar (Monstrualny), Tropiciel, Twardziel, Wyszkolony (Bojowy, Stróżujący, Wierzchowiec).",
+    "refs": [
+      { "src": "zwierz", "page": 79, "from": "W migoczącym świetle" },
+      { "src": "zwierz", "page": 80, "from": "W czasie naszego pobytu w Remas" },
+      { "src": "zwierz", "page": 81 }
+    ],
+    "see": ["zw-stegadon", "zw-rogaty", "zw-srogi"]
+  },
+  {
+    "id": "zw-rogaty",
+    "title": "Rogaty",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["gady", "lustria", "wierzchowce"],
+    "places": ["remas"],
+    "groups": [],
+    "summary": "Mniejszy jaszczur z Krain Południowych – nikczemne kły, ostre rogi, szybki; zwykle łowca stadny. Ghorshkov stoczył z nim pokazową walkę w Wielkim Koloseum („Północne umiejętności przeciw furii z Krain Południowych!”).\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 42 | – | 42 | 45 | 25 | 30 | – | 15 | 35 | – | 30 |\n\n**Cechy:** Broń (Ugryzienie) +8, Długi Krok, Pancerz (2), Rogi +9, Rozmiar (Duży), Terytorialny, Zimnokrwisty, Zwierzęcy.\n\nOpcjonalne: Bagnołaz, Głupi, Mieszkaniec Lasu, Skryty, Wojowniczy, Wyszkolony (Bojowy, Stróżujący, Ujarzmiony, Wierzchowiec).",
+    "refs": [
+      { "src": "zwierz", "page": 80, "to": "Szkoda, że nie mogłem jej zabić" }
+    ],
+    "see": ["zw-karnozaur"]
+  },
+  {
+    "id": "zw-dziki-kot",
+    "title": "Dziki kot",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "koty", "las", "arena"],
+    "places": ["tilea", "remas"],
+    "groups": ["kult-ranalda"],
+    "summary": "Wielkie koty Tilei (podobne do imperialnych): grube wielobarwne futro, pasy, ogon z czarnymi pierścieniami, którym zamiatają ślady; złoto-zielone oczy. Niskie (mniej niż krok), ale długie ponad dwa kroki. Prawie bezszelestne, wyją dopiero nad martwą ofiarą. Ich głos ma odstraszać duchy i nieumarłych; wyznawcy Ranalda lubią koty (fenomenalne szczęście). Unikają osad; groźne bywają chore lub spaczone osobniki. Casa di Ruggisce szuka „Boia Silenzioso” na arenę; rzadkie „Pokazy Zabójców” – kot z Gór Irrana lub arabski leopardus przeciw np. tileańskiemu murowi.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 41 | – | 43 | 32 | 45 | 55 | – | 10 | 44 | – | 14 |\n\nSkradanie (Wieś) 75 (+5 PS z Cechy Mieszkaniec Lasu).\n\n**Cechy:** Broń (Pazury) +7, Długi Krok, Mieszkaniec Lasu, Płochliwy, Tropiciel, Ugryzienie +6, Widzenie w Ciemności, Zwierzęcy.\n- **Zakłócenie:** w obecności stworzenia z tą Cechą istoty z Cechą Niestabilny na koniec Rundy porównują Przewagę tak, jakby miały **o 2 mniej** (bez faktycznej utraty).\n\nOpcjonalne: Magiczny, Mutacja, Ochrona (9+), Wyszkolony (Ujarzmiony), Zakażony, Zaraza.",
+    "refs": [
+      { "src": "zwierz", "page": 82, "to": "Zakażony, Zaraza" }
+    ],
+    "see": ["zw-lew-bojowy"]
+  },
+  {
+    "id": "zw-lew-bojowy",
+    "title": "Lew bojowy z Chrace",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["koty", "elfy", "wierzchowce"],
+    "places": ["ulthuan", "marienburg"],
+    "groups": ["wysokie-elfy", "lesne-elfy"],
+    "summary": "Legendarne lwy z Chrace (Ulthuan). Elf z wyprawy widział w Marienburgu lwa towarzyszącego czarodziejce Asurów: sięgał mu do ramienia, dwa razy dłuższy, grzywa jak srebrny ogień falująca bez wiatru, pazury jak szare sztylety rwące stal, ryk „rozbijający słabe serca”. Nigdy nie odstępował swojej pani.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 55 | – | 52 | 48 | 38 | 42 | – | 35 | 50 | 30 | 36 |\n\nBroń Biała (Pazury) 65, Skradanie (Wieś) 62 (+4 PS z Cechy Skryty).\n\n**Cechy:** Broń (Pazury) +10, Długi Krok, Furia, Pancerz (2), Rozmiar (Duży), Skryty, Srogi (2), Tropiciel, Ugryzienie +9, Widzenie w Ciemności.\n- **Dar Rahagry:** naturalne bronie mają Zalety Szybka i Przekłuwająca.\n\nOpcjonalne: Czempion, Magiczny, Nie Czuje Bólu, Twardziel.",
+    "refs": [
+      { "src": "zwierz", "page": 82, "from": "LEW BOJOWY Z CHRACE" },
+      { "src": "zwierz", "page": 83 }
+    ],
+    "see": ["zw-dziki-kot", "zw-srogi"]
+  },
+  {
+    "id": "zw-lewiatan",
+    "title": "Lewiatan (olbrzymi krab morski)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["morze", "potwory", "skorupiaki"],
+    "places": ["tilea", "sartosa"],
+    "groups": ["kult-mannana", "wodniacy"],
+    "summary": "Morskie potwory jak skrzyżowanie kraba pustelnika z homarem, ponad 9 m wszerz; skorupa twardsza niż hartowana stal (strzały i ręczna broń palna niewiele robią), szczypce przecinają opancerzonego rycerza z koniem. Żyją w głębinach, rzadko się wynurzają. Mają być heroldami gniewu Mannana; żeglarze składają im ofiary, w zdesperowanych portach powstają kulty konkretnych bestii; bywa „szlachetne” losowanie kilku ludzi na pożarcie. Rada Casa di Ruggisce: zostawić jadalny ładunek i uciekać. Kadon Poskramiacz pisał, że lewiatanów nie da się kontrolować, ale podobno znał klucz do ich przyzywania. W portach krążą też opowieści o Behemocie, rekinach wielkości galeonu, krakenie i Czarnej Paszczy.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 65 | – | 60 | 68 | 30 | 14 | 10 | 10 | 44 | 1 | 176 |\n\n**Cechy:** Broń (Kleszcze) +12, Długi Krok, Furia, Pancerz (6), Rozmiar (Monstrualny), Srogi (2), Ugryzienie +11, Widzenie w Mroku.\n- **Okrutne Kleszcze:** ataki kleszczami mają Zaletę Przekłuwające.\n- **Skorupiak:** oddycha pod wodą, w wodzie Sz 8.\n\nOpcjonalne: Nie Czuje Bólu, Odporność na Magię.",
+    "refs": [
+      { "src": "zwierz", "page": 84 },
+      { "src": "zwierz", "page": 85, "to": "Odporność na Magię" }
+    ],
+    "see": ["zw-il-potente-granchio", "zw-srogi"]
+  },
+  {
+    "id": "zw-il-potente-granchio",
+    "title": "Il Potente Granchio („Potężny Krab”)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["morze", "potwory", "skorupiaki", "unikat"],
+    "places": ["remas", "sartosa", "tilea"],
+    "groups": [],
+    "summary": "Konkretny lewiatan grasujący na wodach Remas – rozerwał statek na północ od Sartosy i wyłuskiwał żeglarzy z wody. Po atakach władze „konsultują się” z Casa di Ruggisce (w praktyce fikcyjna umowa z Radą Pięćdziesięciu – eksperci uspokajają ludzi i zbierają relacje). Czarodziejka z wyprawy podejrzewa, że kupcy mogliby przyzywać go na rywali.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 70 | – | 70 | 73 | 30 | 14 | 15 | 20 | 54 | 1 | 208 |\n\nBroń Biała (Kleszcze) 80.\n\n**Cechy:** Broń (Kleszcze) +13, Długi Krok, Nie Czuje Bólu, Niewrażliwość na Psychologię, Pancerz (8), Rozmiar (Monstrualny), Srogi (2), Ugryzienie +12, Widzenie w Mroku, Żarłoczny.\n- **Najokrutniejsze Kleszcze:** Zalety Rąbiące i Przekłuwające.\n- **Skorupiak:** oddycha pod wodą, w wodzie Sz 8.",
+    "refs": [
+      { "src": "zwierz", "page": 84, "from": "W pewien wczesny wieczór" },
+      { "src": "zwierz", "page": 85, "from": "IL POTENTE GRANCHIO" }
+    ],
+    "see": ["zw-lewiatan"]
+  }
+]

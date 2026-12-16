@@ -1,0 +1,47 @@
+[
+  {
+    "id": "zw-zdarzenie-wheburg",
+    "title": "Drugie zdarzenie – co wydarzyło się we Wheburgu (Imperialny Zwierzyniec)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["ekspedycja", "wilkoskórzy", "kulty", "zaczepki-przygod"],
+    "places": ["wheburg", "dwor-steirlicha", "reikland", "vorbergland", "altdorf"],
+    "groups": ["dworzanie", "kultysci-chaosu"],
+    "summary": "Opowieść kończąca drugą ekspedycję – gotowa zaczepka przygody.\n- Po walce z chimerą pod Drachenbergiem Imperialna Straż Rzeczna (kapitan Krause) zabiera ranną drużynę do Wheburga; za głowy chimery jest tam nagroda. Erich leży w szpitalu przy kaplicy Shallyi, nogę Pieśni Nocy ratuje doktor Spalten. Dwa miesiące rekonwalescencji i hulanek.\n- Urzędnicy, uczeni i szlachcice po cichu wypytują, czy ludzie mogą zmienić się w zwierzęta. W całym Vorberglandzie (od Bögenhafen po Eilhart) dochodzi do nienaturalnych ataków: ofiary z oderwanymi kończynami nawet za murami zajazdów bez śladów włamania, inni znikają bez śladu.\n- Lord Lief Steirlich-Olmn (z nordlandzkiej rodziny, blady, chorowity, uczony przyrodnik; zaniedbany, ufortyfikowany dwór w północnym Wheburgu pod Reikwaldem) zaprasza Schreibera. Domyśla się walki ze szczuroludźmi. W piwnicy z alchemicznymi słojami pokazuje na marmurowym stole pustą, rozprutą skórę wydłużonego wilka z dłońmi zamiast łap – z wewnętrznej strony ślady ugryzień. Schreiber udaje, że to kostium.\n- Schreiber zna z tawerny „Przeklęta Skóra” (Altdorf) opowieść o kulcie **Zwodniczego Księżyca**, który rytuałami zamienia się w wilkoskórych. Kistiane nie widziała w piwnicach żadnych śladów Wiatrów, jakby były magicznie ukryte. Władze Wheburga zlekceważyły podejrzenia Schreibera.\n\nProfile: wilkoskóry, kultysta Zwodniczego Księżyca.",
+    "refs": [
+      { "src": "zwierz", "page": 68 },
+      { "src": "zwierz", "page": 69 },
+      { "src": "zwierz", "page": 70, "to": "aż wyruszyliśmy do Altdorfu" }
+    ],
+    "see": ["zw-wilkoskory", "zw-kultysta-zwodniczego-ksiezyca", "zw-chimera"]
+  },
+  {
+    "id": "zw-wilkoskory",
+    "title": "Wilkoskóry",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wilkoskórzy", "chaos", "przekleństwa", "zmiennokształtni"],
+    "places": ["reikland"],
+    "groups": ["chaos", "kultysci-chaosu"],
+    "summary": "Spaczony przez Chaos zmiennokształtny zrodzony z klątwy (nie mylić z legendarnymi dziećmi Ulryka, które naturalnie zmieniają się w wilki). Chodzi jako człowiek, aż Morrslieb wyzwoli bestię – ta wydrapuje się z ludzkiej formy i jako dwunożny wilk sieje rzeź w strzępach dawnego ciała. Gdy się nasyci, uwięziony człowiek musi wygryźć sobie drogę na zewnątrz. Większość uczonych uważa wilkoskórych za przeklęte pionki Niszczycielskich Potęg; kult Zwodniczego Księżyca przemienia się w nich celowo.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 60 | – | 54 | 58 | 55 | 48 | 30 | 35 | 50 | 30 | 25 |\n\n**Cechy:** Broń (Pazury) +10, Długi Krok, Magiczny, Nie Do Zdarcia, Pancerz (1), Regeneracja, Srogi (2), Strach (2), Szał Bojowy, Tropiciel, Twardziel, Ugryzienie +9, Widzenie w Ciemności.\n- **Nieskończony Szał:** zawsze w Szale Bojowym.\n\nOpcjonalne: Mutacja, Zaraza, Żarłoczny.",
+    "refs": [
+      { "src": "zwierz", "page": 70 }
+    ],
+    "see": ["zw-kultysta-zwodniczego-ksiezyca", "zw-zdarzenie-wheburg", "zw-srogi"]
+  },
+  {
+    "id": "zw-kultysta-zwodniczego-ksiezyca",
+    "title": "Kultysta Zwodniczego Księżyca",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["wilkoskórzy", "kulty", "bn", "łowcy"],
+    "places": ["reikland"],
+    "groups": ["kultysci-chaosu"],
+    "summary": "Członek kultu dążącego do „ponurej transcendencji” przez rytuały przemiany w wilkoskórego.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 30 | 40 | 40 | 45 | 30 | 30 | 40 | 35 | 40 | 30 | 20 |\n\nBadania Naukowe 45, Broń Biała (Podstawowa) 40, Broń Zasięgowa (Łuk) 50, Intuicja 40, Mocna Głowa 55, Odporność 55, Opanowanie 50, Oswajanie 50, Percepcja 40, Plotkowanie 40, Sekretne Znaki (Łowców) 45, Skradanie (Wieś) 40, Sztuka Przetrwania 45, Wiedza (Zwierzęta) 45, Wiedza (Wilkoskórzy) 45, Wspinaczka 45, Zastawianie Pułapek 50; Celny Strzał 2, Twardziel.\n\n**Cechy:** Broń (Sztylet) +6, Pancerz (1), Spaczenie Umysłu (Wewnętrzna bestia), Strzelanie (Łuk długi) +10 (100).\n\n**Wyposażenie:** dzikie usposobienie, łuk długi z paskudnie wyglądającymi strzałami, tatuaż Morrslieba.",
+    "refs": [
+      { "src": "zwierz", "page": 70, "from": "KULTYSTA ZWODNICZEGO KSIĘŻYCA" }
+    ],
+    "see": ["zw-wilkoskory", "stwor-kultysci"]
+  }
+]

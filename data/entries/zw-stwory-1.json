@@ -1,0 +1,77 @@
+[
+  {
+    "id": "zw-wielki-jelen",
+    "title": "Wielki jeleń i Cień Rzeki",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "dzicz", "taal"],
+    "places": ["talabekland", "hochland", "middenland"],
+    "groups": ["kult-taala", "lesne-elfy"],
+    "summary": "Święte zwierzę Taala z Wielkiego Lasu: ponad 3 m długości, 440 kg, poroże przebijające zbroję (zrzuca je zimą – walczy wtedy kopytami). Wrogowie zwierzoludzi i węży; podobno leczą się, pijąc z rzeki, i lubią piszczałki trzcinowe. Wg elfów prawdziwe wielkie jelenie to magiczne dzieci Kurnousa – ślady wypełniają się kwiatami; odporne na trucizny (eliksir z serca i wątroby daje odporność).\n\n| | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Wielki jeleń | 7 | 45 | – | 45 | 40 | 30 | 30 | – | 20 | 40 | – | 32 |\n| Cień Rzeki | 9 | 55 | – | 55 | 50 | 40 | 40 | – | 40 | 55 | 60 | 40 |\n\n**Wielki jeleń:** Broń Biała (Poroże) 55; Broń (Poroże) +8, Długi Krok, Rogi (Poroże) +8, Rozmiar (Duży), Widzenie w Ciemności, Zwierzęcy. **Ostrza Taala:** poroże Nadziewające i Przekłuwające. Opcjonalne: Błogosławiony (Taal), Niewrażliwość (Trucizna), Regeneracja, Wrogość (Węże).\n\n**Cień Rzeki** (jeleń Kurnousa): Broń Biała (Poroże) 75; Posłuch u Zwierząt; Błogosławiony i Cuda (Kurnous [Taal]), Broń (Poroże) +10, Długi Krok, Magiczny, Niewrażliwość na Psychologię, Ochrona 7+, Rogi +10, Rozmiar (Duży), Skryty, **Srogi (2)**, Widzenie w Mroku. **Ostrza Kurnousa:** Nadziewające, Przekłuwające, Szybkie.",
+    "refs": [
+      { "src": "zwierz", "page": 10 },
+      { "src": "zwierz", "page": 11, "to": "NOWA CECHA" }
+    ],
+    "see": ["zw-srogi"]
+  },
+  {
+    "id": "zw-srogi",
+    "title": "Srogi (wersja Imperialnego Zwierzyńca)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "topic": "cecha-stworzenia-srogi",
+    "tags": ["potwory", "walka", "przewaga"],
+    "summary": "Jak w Wiatrach Magii: na początku Tury Przewaga rośnie do Wartości Cechy. Zwierzyniec dodaje: **nie dotyczy stworzenia z Pochwyceniem, Utratą Przytomności lub Zaskoczeniem**.\n\n**Ponure wieści (s. 134):** Srogi daje praktycznie stałą premię **+10 za poziom** do większości Akcji. Zalecenie: wydawać tę Przewagę na zdolności specjalne (Wymiot trolla, Zionięcie smoka), które samotny potwór pod ciągłym atakiem drużyny rzadko by użył. Ostrożnie, zwłaszcza gdy poziom Srogi przewyższa liczbę walczących Bohaterów – wtedy rozważ obniżenie lub usunięcie Cechy. Uwaga: w tabeli skrótu Cech (s. 136) wyjątek wymienia tylko Zaskoczenie i Pochwycenie (bez Utraty Przytomności).\n\nTabela skrótu Cech Stworzeń (s. 135–137) streszcza Cechy z podręcznika podstawowego – patrz wpisy cech podstawowych.",
+    "refs": [
+      { "src": "zwierz", "page": 11, "from": "NOWA CECHA" },
+      { "src": "zwierz", "page": 134, "from": "Ponure wieści" },
+      { "src": "zwierz", "page": 136, "from": "Srogi (Wartość)" }
+    ],
+    "see": ["cecha-stworzenia-srogi"]
+  },
+  {
+    "id": "zw-olbrzymie-pajaki",
+    "title": "Drakwaldzki człekołap i arachnarok (olbrzymie pająki)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["pająki", "potwory", "dzicz", "trucizny"],
+    "places": ["drakwald", "middenland", "nordland"],
+    "groups": ["zielonoskorzy"],
+    "summary": "Olbrzymie pająki leśne (ciało ok. 1,8 m, z odnóżami 3 m): kolory zależne od regionu, opalizujące znaki; lepka sieć (jedzą wełnę i owce), jad przebijających stal żuwaczek, 6–10 oczu – trudno je zaskoczyć; poruszają się cicho po koronach drzew; boją się ognia. **Człekołap** (karmazyn na brązowym pancerzu) porywa całe domostwa i wraca do tych samych wiosek. **Arachnarok** – większy niż dom, rzadki jak smoki, czczony przez leśne gobliny; jego sieci są trujące.\n\n| | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Człekołap | 5 | 40 | 30 | 25 | 35 | 20 | 35 | 30 | 20 | 35 | – | 22 |\n| Arachnarok | 5 | 50 | 35 | 55 | 45 | 20 | 40 | 30 | 35 | 45 | 10 | 136 |\n\n**Człekołap:** Skradanie (Wieś) 60; Broń (Kły) +6, Jad (Przeciętny), Mieszkaniec Lasu, Pancerz 1, Rozmiar (Duży), Sieć (40), Ugryzienie +6, Widzenie w Ciemności, Wspinacz, Zwierzęcy. **Mściwy:** Nienawiść (poprzedni wrogowie). Opcjonalne: Rozmiar (Wielki), Wyszkolony. Groźni wrogowie – miota w nich siecią z drzew.\n\n**Arachnarok:** Broń (Kły) +9, Jad, Mieszkaniec Lasu, Pancerz 3, Rozmiar (Monstrualny), Sieć (50), Ugryzienie +9, Widzenie w Mroku, Wspinacz. **Zatruta Sieć:** Pochwycony dostaje też Zatrucie. Opcjonalne: Kwasowa Krew, Niewrażliwość na Psychologię, Skryty.",
+    "refs": [
+      { "src": "zwierz", "page": 12 },
+      { "src": "zwierz", "page": 13 }
+    ],
+    "see": ["stwor-olbrzymie-pajaki", "zw-lesne-gobliny"]
+  },
+  {
+    "id": "zw-lesne-gobliny",
+    "title": "Leśne gobliny i szaman Pajęczego Boga",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zielonoskórzy", "pająki", "dzicz"],
+    "places": ["drakwald", "reikwald", "ksiestwa-graniczne"],
+    "groups": ["zielonoskorzy"],
+    "summary": "Gobliny, które porzuciły orków i zamieszkały w lasach (inne zostały nocnymi i rzecznymi goblinami). Jeżdżą na olbrzymich pająkach (groźniejszych od jeźdźców), maczają strzały w ich jadzie, czczą Pajęczego Boga (arachnaroki). Pióra wbite w skórę, barwy wojenne; tchórzliwe, mistrzowie zasadzek.\n\n| | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Leśny goblin | 4 | 25 | 35 | 30 | 30 | 20 | 35 | 30 | 30 | 20 | 20 | 11 |\n| Szaman | 4 | 35 | 45 | 30 | 40 | 30 | 35 | 30 | 40 | 30 | 30 | 14 |\n\n**Leśny goblin:** Woltyżerka; Broń (Prymitywna włócznia) +7, Jad (Przeciętny), Lęk (Elfy), Mieszkaniec Lasu, Pancerz 1, Strzelanie (Krótki łuk) +5 (20), Widzenie w Ciemności, Wrogość (Zielonoskórzy). **Pożyczona Odwaga:** z dala od plemienia zawsze na pająkach (3–10 jeźdźców); w siodle bez Lęku (Elfy).\n\n**Szaman:** Modlitwa 60; Błogosławiony i Cuda (Pajęczy Bóg), Broń (Kij Pajęczego Boga) +8, Jad, Mieszkaniec Lasu, Nie Czuje Bólu, Niewrażliwość (Trucizna), Strach (1), Widzenie w Ciemności, Wrogość (Zielonoskórzy). **Nie Do Końca Obecny:** poza walką co Rundę Łatwy (+40) Test SW albo traci Ruch i Akcję. Błogosławieństwa: Bitwy, Dzikości, Łowów, Odwagi, Szczęścia, Wdzięku.\n\n**Cuda Pajęczego Boga:**\n- **Całus Czarnego Dołu** – Zasięg Ogd m, Obszar BOgd m, natychmiast: 1k10+PS Obrażeń ignorujących PP i Zatrucie.\n- **Plaga przemykania** – Obszar BOgd m wokół szamana, BOgd Rund: 1 Rana (bez BWt i PP) +1 za każde +2 PS; −10 do wszystkich Testów w obszarze.\n- **Fajno ich splątaj** – jak Oplątanie Taala, ale srebrzyste sieci.",
+    "refs": [
+      { "src": "zwierz", "page": 14 },
+      { "src": "zwierz", "page": 15 }
+    ],
+    "see": ["stwor-gobliny", "zw-olbrzymie-pajaki"]
+  },
+  {
+    "id": "zw-wielki-wilk",
+    "title": "Wielki wilk i Raukos",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "dzicz", "ulryk"],
+    "places": ["ostland", "hochland", "talabekland", "middenland"],
+    "groups": ["kult-ulryka", "zielonoskorzy"],
+    "summary": "Zwierzę Ulryka (białe futro u wybranych), dużo większe od zwykłego wilka – w kłębie wyższe od niziołka, kły jak sztylety. Wycie z Lasu Cieni i Wielkiego Lasu; zimą watahy schodzą z Gór Krańca Świata (cała wioska w Talabeklandzie zjedzona w jedną zimę). Wg elfów przebiegłe, mają własny język i fałszywe leża; zielonoskórzy jeżdżą na nich. Watahy 4–7, zimą więcej. **Raukos** – dwugłowy wilk z kislevskich walk, nigdy nie śpi, zbiegł po zabiciu właściciela.\n\n| | Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Wielki wilk | 4 | 35 | – | 45 | 40 | 35 | 25 | – | 15 | 15 | – | 13 |\n| Raukos | 4 | 55 | – | 45 | 40 | 35 | 30 | – | 25 | 35 | 20 | 30 |\n\n**Wielki wilk:** Broń (Kły) +7, Długi Krok, Pancerz (1), Terytorialny, Tropiciel, Widzenie w Ciemności, Zwierzęcy. **Siła Watahy:** przy przewadze liczebnej dodatkowe +10 (2:1 – razem +30). Opcjonalne: Rozmiar (Duży); usuń Zwierzęcy i Terytorialny, +15 Ogd; Wyszkolony.\n\n**Raukos:** Broń Biała (Kły) 75; Atak Wyprzedzający 2; Broń (Kły) +8, Długi Krok, Pancerz (1), Rozmiar (Duży), Tropiciel, Widzenie w Ciemności. **Sam Jest Watahą:** dodatkowy Darmowy Atak co Rundę i liczy się jak 2 przeciwników.",
+    "refs": [
+      { "src": "zwierz", "page": 16 },
+      { "src": "zwierz", "page": 17 }
+    ],
+    "see": ["stwor-wilki"]
+  }
+]

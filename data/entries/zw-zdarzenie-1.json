@@ -1,0 +1,90 @@
+[
+  {
+    "id": "zw-zdarzenie-gryf-i-szczuroludzie",
+    "title": "Pierwsze zdarzenie – gryf i szczuroludzie (Imperialny Zwierzyniec)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["ekspedycja", "skaveni", "gryfy", "zaczepki-przygod"],
+    "places": ["talabekland", "karak-kadrin", "sylvania"],
+    "groups": ["skaveni", "krasnoludy"],
+    "summary": "Opowieść kończąca pierwszą ekspedycję Schreibera – gotowa zaczepka przygody.\n- Wyprawa w górę Talabeku: starcie z bandytami na skraju Wyjących Wzgórz (Drakwald) – Pieśń Nocy widzi zbyt wiele śladów zwierzoludzi. Fortenhaf – traper prowadzi do nisko położonego gniazda gryfa na pogórzu Gór Krańca Świata (Las Gryfa).\n- Nocą gryfica znika; zielone błyski, krew, zardzewiały metal. Ślady prowadzą do jaskini skavenów (klan Moulder): gryfica skuta w warsztacie, pilnowana przez poganiacza jadącego na szczurogrze łamignacie. Po walce z jaskini wypełza unikatowy eksperyment – uwolniona gryfica rzuca się na niego, drużyna ucieka.\n- Pogoń szczurowilków; ratuje ich patrol z Karak Kadrin. Ungrim Żelazna Pięść przesłuchuje ich, rusza z zabójcami i zawala jaskinię (krasnoludy mówią o niszczeniu „wypaczonych dróg z Karak Ungor”).\n- W Altdorfie druidzi wyśmiewają Kistiane; mistrz Ludwig Ruhrold (Kolegium Jadeitu) szepcze „Moulder” i radzi zapomnieć. Jego rodzina, przyjaciele i narzeczona zginęli dekady temu w serii wypadków.\n- Powrót Północnym Stirem obok Waldenhofu i Bagna Hel do Essen: Ghorshkov opowiada o drwalu, który wrócił z Martwego Lasu odmieniony, wymordował wioskę w Geheimnisnacht i zabił żonę; syn zabił go kamieniem i wyrósł na gladiatora (to sam Ghorshkov).",
+    "refs": [
+      { "src": "zwierz", "page": 37 },
+      { "src": "zwierz", "page": 38 },
+      { "src": "zwierz", "page": 39 },
+      { "src": "zwierz", "page": 40 }
+    ],
+    "see": ["zw-cos-z-martwego-lasu", "zw-poganiacz-moulder", "zw-szczurogr-lamignat", "zw-szczurowilk", "zw-eksperyment-moulder", "zw-gryf"]
+  },
+  {
+    "id": "zw-cos-z-martwego-lasu",
+    "title": "Coś z Martwego Lasu",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["mutanci", "spaczenie", "las"],
+    "places": ["sylvania"],
+    "groups": ["mutanci", "chaos"],
+    "summary": "Ludzie, którzy zniknęli w głębi Martwego Lasu (z własnej woli lub nie), wracają czasem jako wypaczona przez spaczenie karykatura dawnych siebie. Zwykle szukają tych, których kiedyś znali.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 30 | 45 | 50 | 30 | 50 | 20 | 10 | 40 | 10 | 23 |\n\nSkradanie (Wieś) 60 (+5 PS z Cechy Skryty).\n\n**Cechy:** Broń (Zardzewiała broń lub Pazury) +8, Furia, Mutacja (3 rzuty w tabeli), Skryty, Spaczenie (Umiarkowane), Spaczenie Umysłu (Kompletny świr, + 2 dodatkowe), Srogi (1), Strach (2), Twardziel, Widzenie w Ciemności.\n- **Szokujące Poznanie:** kto pierwszy raz rozpozna, kim „coś” było – **Trudny (−10) Test SW**, porażka: Stan Oszołomienie.\n\nOpcjonalne: Atak Językiem, Kwasowa Krew, Macki, Nie Czuje Bólu, Rogi, Rozmiar (Duży), Tropiciel, Ugryzienie, Żarłoczny.",
+    "refs": [
+      { "src": "zwierz", "page": 37, "from": "COŚ Z MARTWEGO LASU" }
+    ],
+    "see": ["stwor-mutanci", "zw-srogi"]
+  },
+  {
+    "id": "zw-poganiacz-moulder",
+    "title": "Poganiacz klanu Moulder",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "treserzy"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Bezlitosny treser bestii klanu Moulder, mistrz bicza.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | 45 | 40 | 40 | 50 | 50 | 30 | 40 | 40 | 30 | 16 |\n\nBroń Zasięgowa (Oplątująca) 65.\n\n**Cechy:** Broń (Karbowane ostrze) +8, Pancerz (1), Strzelanie (Bicz) +6 (6), Widzenie w Ciemności, Zaraza.\n- **Mistrz Chłosty:** stworzenia Moulderów słuchają go prawie absolutnie. Szczurogry i szczurogry łamignaty pod jego komendą **nie podlegają Cesze Głupi**; szczurowilki i olbrzymie szczury **nie podlegają Cesze Płochliwy**. Może atakować Bronią Zasięgową (Oplątującą) cele związane walką wręcz bez ryzyka trafienia sojuszników – chyba że ma Pecha w rzucie na atak.\n\nOpcjonalne: Choroba (Szczurza Gorączka), Mutacja, Skryty.",
+    "refs": [
+      { "src": "zwierz", "page": 41, "from": "POGANIACZ KLANU MOULDER", "to": "Skryty" }
+    ],
+    "see": ["stwor-szczurogry", "stwor-olbrzymie-szczury", "stwor-szturmoszczury"]
+  },
+  {
+    "id": "zw-szczurogr-lamignat",
+    "title": "Szczurogr łamignat",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "wierzchowce", "potwory"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Rzadka bestia klanu Moulder – wierzchowiec potężnych skavenów, którzy jeżdżą na niej w palankinach przypominających trony.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 10 | 75 | 55 | 35 | 40 | 20 | 10 | 20 | 10 | 76 |\n\n**Cechy:** Broń (Metalowe pazury) +11, Długi Krok, Głupi, Nie Czuje Bólu, Pancerz (2), Rozmiar (Wielki), Widzenie w Ciemności, Zaraza.\n- **JESTEM NIEPOWSTRZYMANY!:** jeździec łamignata ma Cechę Niewrażliwość na Psychologię. Gdy łamignat zginie, jeździec od razu dostaje **5 poziomów Stanu Panika**, a wszystkie inne skaveny w promieniu 10 m – **1 poziom Paniki**.\n\nOpcjonalne: Choroba (Szczurza Gorączka), Furia, Mutacja, Spaczenie (Pomniejsze), Srogi, Widzenie w Mroku, Zakażony.",
+    "refs": [
+      { "src": "zwierz", "page": 41, "from": "SZCZUROGR ŁAMIGNAT", "to": "trony palankinach" }
+    ],
+    "see": ["stwor-szczurogry", "zw-poganiacz-moulder"]
+  },
+  {
+    "id": "zw-szczurowilk",
+    "title": "Szczurowilk",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "zwierzęta"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Bestia klanu Moulder – wilk z głową wielkiego szczura, wysyłany w pogoń watahami.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | – | 35 | 32 | 35 | 35 | – | 15 | 15 | – | 10 |\n\n**Cechy:** Broń (Okrutne kły) +6, Długi Krok, Płochliwy, Tropiciel, Widzenie w Ciemności, Zaraza, Zwierzęcy.\n- **Paszcza Pełna Ostrzy:** Okrutne kły mają Zaletę Przekłuwające.\n\nOpcjonalne: Choroba (Czarna Dżuma, Szczurza Gorączka albo wybór MG), Pancerz (1), Rozmiar (Duży), Szał Bojowy, Terytorialny, Wyszkolony (Bojowy, Stróżujący, Ujarzmiony), Zakażony, Żarłoczny.",
+    "refs": [
+      { "src": "zwierz", "page": 41, "from": "SZCZUROWILK", "to": "Zakażony, Żarłoczny" }
+    ],
+    "see": ["stwor-olbrzymie-szczury", "stwor-wilki", "zw-poganiacz-moulder"]
+  },
+  {
+    "id": "zw-eksperyment-moulder",
+    "title": "Unikatowy eksperyment klanu Moulder",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "spaczenie"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Zszyta z wielu ciał i maszynerii ohyda ciałokształtujących klanu Moulder – każda jest jedyna w swoim rodzaju.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 45 | – | 60 | 55 | 30 | 30 | 15 | 20 | 45 | – | 80 |\n\n**Cechy:** Broń (Pazury jak kosy) +13, Choroba (Szczurza Gorączka), Groza (2), Nie Czuje Bólu, Niewrażliwość na Psychologię, Pancerz (3), Regeneracja, Rozmiar (Wielki), Spaczenie (Umiarkowane), Srogi (2), Staje Dęba, Ugryzienie (Wiele paszcz) +10, Widzenie w Mroku, Zaraza.\n- **Na Sigmara, Co TO Jest?:** Testy Opanowania przeciw Grozie lub Strachowi od tego stwora są **Problematyczne (−10)**.\n\nOpcjonalne: Choroba (Różne), Długi Krok, Dusiciel, Furia, Kwasowa Krew, Magiczny, Mutacja, Nie Do Zdarcia, Ochrona (7–9+), Odporność na Magię (1–3), Rozmiar (Monstrualny), Ugryzienie, Zakażony, Zimnokrwisty, Zionięcie (Trucizna) +9, Żarłoczny.",
+    "refs": [
+      { "src": "zwierz", "page": 41, "from": "UNIKATOWY EKSPERYMENT" }
+    ],
+    "see": ["stwor-szczurogry", "zw-srogi"]
+  }
+]

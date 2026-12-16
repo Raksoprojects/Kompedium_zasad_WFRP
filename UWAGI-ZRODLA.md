@@ -44,3 +44,15 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 66 | Obsydianowy Magnetyt | „premię +3 PZ” do Testu rozproszenia – PZ to Poziom Zaklęcia; chodzi zapewne o +3 PS (jak przy Tarczy Ochrony Przed Zaklęciami). | Wpis podaje „+3”. |
 | 64 | Tabela zwojów | Guślarstwo ma maks. PZ 0, a w Wiatrach Magii 9. | Wariant z topic; obowiązuje WM. |
 | 50 | Niebiańskie dwory | Numeracja dworów: 7–8 Dwór miłości i 8–10 Dwór monety – wynik 8 przypisany dwa razy. | Wpis nie podaje numerów; każdy dwór ma osobny rzut na znak. |
+
+## Imperialny Zwierzyniec
+
+| Strona | Miejsce | Uwaga | Jak potraktowano |
+|---|---|---|---|
+| 45 | Ameba | W Cechach „Pochłonięcie Regeneracja” bez przecinka (Balast ma osobno Pochłonięcie i Regenerację). | Zapisano jako dwie Cechy. |
+| 54 | Rozdzieracz Ciał | W ramce raz „Rozrywacz Ciał”. | Przyjęto „Rozdzieracz Ciał”. |
+| 104–111 | Eliksiry – sposób podania | Kolumna „Formy” w cenniku nie zgadza się z opisami (całus wywerny: opis – maść, tabela – eliksir, maść; pęcherznik, dwugłowa nalewka, furia peryta, kwas trolla – opisy dodają „na surowo”). | Wpisy podają formy z opisu; cennik ma uwagę. |
+| 109 / 59 | Proszek żylny | Składnik „szpon kruka nocy”, stworzenie nazywa się „nocny kruk”. | Bez zmian. |
+| 134 / 136 | Cecha Srogi | Opis na s. 134 wyklucza Pochwycenie, Utratę Przytomności i Zaskoczenie; tabela skrótu na s. 136 – tylko Zaskoczenie i Pochwycenie. | Przyjęto pełną wersję z s. 134. |
+| 130 | Karta Vasyi Ghorshkova | Sztuka Przetrwania zapisana jako „31 31 47” (rozwinięcia niezgodne z sumą). | Wpis cytuje kartę. |
+| 132–133 | Karta Kistiane Brockdorf | Lista zaklęć na karcie (Orientacja, Poblask, Przyjaciel zwierząt, Wyssanie, Pole cierniowe) różni się od zawartości księgi zaklęć w wyposażeniu (Regeneracja, Rozkwitanie, Wybuch). | Podano obie listy. |

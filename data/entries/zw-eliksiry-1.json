@@ -1,0 +1,146 @@
+[
+  {
+    "id": "zw-sprzedaz-czesci",
+    "title": "Znalezienie kupca na części potworów i zlecone łowy",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["łowiectwo", "handel", "plotkowanie", "składniki"],
+    "places": [],
+    "groups": [],
+    "summary": "**Znalezienie kupca** (gdy Bohaterowie nie wiedzą, gdzie szukać) – Test Plotkowania: Miasto **Łatwy (+40)**, Miasteczko **Wymagający (+0)**, Wieś **Bardzo Trudny (−30)** (we Wsi lub Miasteczku kupca może w ogóle nie być). Klienci: aptekarze, alchemicy, czarodzieje, bogacze szukający cudownych leków. Sprzedaż części **dla trucizny** – klienci bez skrupułów; nieudany Test Plotkowania zwraca uwagę stróżów prawa. Sprzedaż można rozegrać jako Zajęcie albo scenę z targowaniem.\n\n**Przykład:** kuroliszek (Egzotyczny, Duży, cena 6 ZK/Obc.) – 4 Obc. = 24 ZK. Bez konserwacji, 6 dni do miasta – Przegniłe; jako Egzotyczne warte ⅛ = 3 ZK (kupiec i tak będzie zbijał cenę).\n\n**Zlecone łowy:** gdy kupiec potrzebuje konkretnej, świeżej części – zleca polowanie; ceny z tabeli dają pojęcie o zapłacie. Czarodzieje mogą dać pudełka utrzymujące świeżość; inni zechcą towarzyszyć drużynie lub zażądać żywego okazu.",
+    "refs": [
+      { "src": "zwierz", "page": 102 }
+    ],
+    "see": ["zw-krwawe-bogactwa", "zw-krwawe-bogactwa-tabela"]
+  },
+  {
+    "id": "zw-eliksiry-masci-zasady",
+    "title": "Eliksiry, maści, trucizny i odtrutki z części potworów",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["alchemia", "trucizny", "eliksiry", "maści", "składniki", "rzemiosło"],
+    "places": [],
+    "groups": ["magowie"],
+    "summary": "Sposoby podania wywarów z części bestii (Imperialny Zwierzyniec):\n- **Eliksir** – mieszanina głównie z krwi, organów i trzewi (mikstura = ziołowa; Altdorfczycy pilnują rozróżnienia). Wytwarzanie: **Rzemiosło (Alchemik)** albo **Rzemiosło (Aptekarstwo) z karą −20**. Trwałość w szczelnej fiolce: ze świeżych składników **1 rok**, z zakonserwowanych **6 miesięcy**, z nadpsutych **1 miesiąc**; przegniłe – zwykle bezużyteczne.\n- **Maść** – krem/pasta z tkanką zwierzęcą (kataplazm = moczony materiał roślinny). **Rzemiosło (Alchemik)** albo **Rzemiosło (Zielarstwo) z karą −20**. Trwałość: ze świeżych/zakonserwowanych do **miesiąca** (potem traci moc lub bywa toksyczna), z nadpsutych **tydzień**, z przegniłych – bezużyteczna. Na broń w spokoju – bez Testu. **W walce** na broń z ostrzem/grotem: Akcja + **Wymagający (+0) Test Broni Białej**; porażka o **−5 PS lub więcej** – zaciął się i działa na niego jak trafienie bronią. Porcja = 1 ostrze lub 3 bełty/strzały.\n- **Na surowo** – zjeść/wypić surowe; tylko **świeże** składniki (nawet gotowane psują się po dniu–dwóch). Bez umiejętności poza wiedzą, co zjeść; Rzemiosło (Gotowanie) lub (Truciciel) ukrywa smak.\n- **Trucizny** – stosowanie, dawkowanie, ukrywanie smaku: **Rzemiosło (Truciciel)**; Rzemiosło (Alchemik lub Aptekarstwo) – tylko do wytwarzania. Odtrutki są równie trudne – trzeba wiedzieć, której użyć.\n- **Aptekarz czy wiedźma?** Aptekarz robiący alchemiczne mikstury i maści ryzykuje oskarżenie o czarownictwo – lepiej zostać licencjonowanym alchemikiem (Wiatry Magii) i szukać ochrony Kolegiów lub Gildii Czarodziei i Alchemików z Middenheim.",
+    "refs": [
+      { "src": "zwierz", "page": 103 },
+      { "src": "zwierz", "page": 104, "from": "Trucizny", "to": "jedynie do wytwarzania trucizn" },
+      { "src": "zwierz", "page": 104, "from": "Aptekarze Starego Świata", "to": "APTEKARZ CZY WIEDŹMA?" }
+    ],
+    "see": ["wm-alchemia", "wm-licencja-magii", "zw-krwawe-bogactwa"]
+  },
+  {
+    "id": "zw-dlugi-sen",
+    "title": "Długi sen (trucizna)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["trucizny", "eliksiry", "alchemia", "skrytobójstwo"],
+    "places": ["drakwald"],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** torebka jadowa drakwaldzkiego człekołapa (1 Obc.).\n\nPrawie niewykrywalna – próby wykrycia z karą **−40**. Pełna dawka: **Trudny (−20) Test Odporności**; zdany – brak efektu. Porażka: jedynie wcześniejsze zmęczenie; do zaśnięcia ratunek możliwy potężną odtrutką lub magią. Po zaśnięciu – kolejny **Trudny (−20) Test Odporności**; porażka: **nigdy się nie budzi** (wygląda na niewydolność serca).\n\n**Cena:** 3 ZK, Rzadka.",
+    "refs": [
+      { "src": "zwierz", "page": 104, "from": "Długi sen", "to": "niż się powszechnie uważa" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady"]
+  },
+  {
+    "id": "zw-meczyciel",
+    "title": "Męczyciel (trucizna)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["trucizny", "eliksiry", "alchemia", "zmęczenie"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** wątroba nosorożnika (1 Obc.).\n\nTrudna do wykrycia. Przez **6 godzin** ofiara męczy się ekstremalnie szybko: każde działanie wymagające choć odrobiny wysiłku daje Stan Zmęczenie, a to, co normalnie daje Zmęczenie, daje **2 poziomy**. Co godzinę **Wymagający (+0) Test Odporności** – zdany: koniec nowych Zmęczeń z męczyciela (posiadane zostają do odpoczynku).\n\n**Cena:** 1 ZK 10 s, Rzadka.",
+    "refs": [
+      { "src": "zwierz", "page": 104, "from": "Męczyciel", "to": "Każde działanie wymagające choć odrobiny" },
+      { "src": "zwierz", "page": 105, "from": "wysiłku powoduje", "to": "aż do odpoczynku" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "stany-zmeczenie"]
+  },
+  {
+    "id": "zw-calus-wywerny",
+    "title": "Całus wywerny (trucizna)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["trucizny", "maści", "alchemia"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** maść. **Składnik:** żądło wywerny (2 Obc.).\n\nKontaktowa trucizna z worka jadowego pod żądłem. Kto otrzyma Rany od ostrza, strzały lub bełtu pokrytego całusem – **Wymagający (+0) Test Odporności**, porażka: od razu **+5 Ran** ignorujących BWt i PP. Szybko wietrzeje: broń trzeba użyć w ciągu **2+1k10 Rund**.\n\n**Cena:** 12 ZK, Egzotyczna.",
+    "refs": [
+      { "src": "zwierz", "page": 104, "from": "Całus wywerny", "to": "nie czyniąc nikomu krzywdy" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-wywerna"]
+  },
+  {
+    "id": "zw-pecherznik",
+    "title": "Pęcherznik (trucizna)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["trucizny", "maści", "eliksiry", "alchemia"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir, maść, na surowo. **Składnik:** torebka jadowa arachnaroka (1 Obc.).\n\nJad trzeba **rozcieńczać**, by bezpiecznie przechowywać. Muśnięcie – pęcherze i schodzące z kości ciało. Broń trzeba użyć w ciągu **godziny**; ostrza zostają trwale w zielone plamki (znak osoby niegodnej zaufania). Broń z pęcherznikiem, która zada ≥1 Ranę – **+1k10 Ran**. Spożycie w dowolnej formie: **Trudny (−20) Test Odporności** albo natychmiastowe Trafienie Krytyczne w korpus.\n\n**Cena:** 3 ZK, Rzadka.",
+    "refs": [
+      { "src": "zwierz", "page": 105, "from": "Pęcherznik", "to": "Krytyczne w korpus" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-olbrzymie-pajaki"]
+  },
+  {
+    "id": "zw-dwuglowa-nalewka",
+    "title": "Dwugłowa nalewka (odtrutka)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["odtrutki", "eliksiry", "maści", "alchemia"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir, maść, na surowo. **Składnik:** krew amfisbeny (1 Obc.).\n\nWbrew powszechnej opinii kluczem nie jest jad z obu głów, lecz krew (głowy tak często gryzą się nawzajem, że krew stała się odtrutką). **+40 do odpierania efektów każdej trucizny.**\n\n**Cena:** 4 ZK 10 s, Egzotyczna.",
+    "refs": [
+      { "src": "zwierz", "page": 105, "from": "Dwugłowa nalewka", "to": "efektów każdej trucizny" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-amfisbena"]
+  },
+  {
+    "id": "zw-lek-lureka",
+    "title": "Lek Lureka (na trzeźwienie)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "alkohol", "alchemia"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** krew nosorożnika lub wilka (1 Obc.).\n\nNazwany od pijącego dyplomaty z Wieku Trzech Imperatorów. Wymusza wydalenie alkoholu „na różne niekomfortowe sposoby”. W ciągu minuty usuwa wszelkie kary do Cech z nieudanego Testu Mocnej Głowy lub Śmierdzącego Ochlapusa. Potem pijący jest **Zmęczony przez (10 − BWt) godzin** – usuwają to tylko czas i odpoczynek.\n\n**Cena:** 1 ZK, Ograniczona.",
+    "refs": [
+      { "src": "zwierz", "page": 105, "from": "Lek Lureka", "to": "mogą wyeliminować tę karę" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady"]
+  },
+  {
+    "id": "zw-rozpuszczalnik-bezoarowy",
+    "title": "Rozpuszczalnik bezoarowy (odtrutka)",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["odtrutki", "eliksiry", "alchemia"],
+    "places": [],
+    "groups": [],
+    "summary": "**Podanie:** eliksir. **Składnik:** żołądek kozy (1 Obc.).\n\nAlkohol i inne płyny trzymane noc w żołądku kozy, potem destylowane (bezoary same nie działają bez potężnej magii). Sam nic nie robi – **kropla konkretnej trucizny** zmienia go w antidotum **dokładnie na nią** (nie na podobną, nawet z tych samych składników). Łatwe przy jadowitym zwierzęciu, trudne przy celowym otruciu. Po dodaniu trucizny nie leczy już innych; dodanie kolejnych czyni go lekko trującym.\n\n**Cena:** 10 s, Ograniczona.",
+    "refs": [
+      { "src": "zwierz", "page": 105, "from": "Rozpuszczalnik bezoarowy", "to": "trzymane są przez całą noc" },
+      { "src": "zwierz", "page": 106, "from": "w żołądku kozy", "to": "lekko trującą" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady"]
+  },
+  {
+    "id": "zw-brzytwogien",
+    "title": "Brzytwogień",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["eliksiry", "maści", "ogień", "materiały wybuchowe", "alchemia"],
+    "places": [],
+    "groups": ["kult-morra"],
+    "summary": "**Podanie:** eliksir, maść. **Składnik:** żółć brzytwogora (1 Obc.).\n\nWypaczona „nafta” ze skażonych płynów brzytwogora. Ładunki zapalające z brzytwognia palą ciało i ducha – **Magiczny atak**. Maść na broni po podpaleniu: każdy cios zadaje **1 poziom Stanu Podpalenie**, płonie **1k10 Rund**, w tym czasie broń jest **Magiczna**. Wiele religii (zwł. kult Morra) uważa jej użycie za herezję; w niektórych prowincjach za fiolkę grozi stos.\n\n**Cena:** 1 ZK 10 s, Rzadka.",
+    "refs": [
+      { "src": "zwierz", "page": 106, "from": "Brzytwogień", "to": "do rozpalenia ognia" }
+    ],
+    "see": ["zw-eliksiry-masci-zasady", "zw-brzytwogor", "stany-podpalenie"]
+  }
+]

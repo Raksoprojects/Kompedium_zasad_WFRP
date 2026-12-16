@@ -1,0 +1,161 @@
+[
+  {
+    "id": "zw-bron-z-czesci-zasady",
+    "title": "Broń, pancerze i amunicja z części potworów",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["rzemiosło", "wytwarzanie", "składniki", "broń"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "Zwykłe (niemagiczne) przedmioty z części bestii wytwarza się wg zasad z podręcznika podstawowego (Wytwórstwo). Są tak rzadkie, że prawie nigdy nie ma ich w sprzedaży – trzeba zlecić je kompetentnemu rzemieślnikowi, a egzotyczne składniki zwykle muszą zdobyć sami Bohaterowie (dobry punkt startowy przygody). Krasnoludy od dawna dołączają części zwierząt do broni i pancerzy.\n\n**Ceny:**\n\n| Przedmiot | Cena | Typ | Dostępność |\n|---|---|---|---|\n| Hart smoczej krwi | 20 ZK / 1 Obc. | Specjalny | Egzotyczna |\n| Okrutny sztylet | 8 ZK | Sztylet | Egzotyczna |\n| Ostrze o rękojeści z poroża | 6 ZK | Broń Ręczna | Rzadka |\n| Orli majcher | 8 ZK | Sztylet | Rzadka |\n| Lotki z piór gryfa (12) | 1 ZK | Strzały/Bełty | Rzadka |\n| Ostrokolce groty (12) | 3 ZK | Strzały/Bełty | Rzadka |\n| Sok z tregary (6) | 4 ZK | Strzały/Bełty | Rzadka |",
+    "refs": [
+      { "src": "zwierz", "page": 112, "from": "Broń i pancerze", "to": "zdobyte przez samych Bohaterów" },
+      { "src": "zwierz", "page": 114, "from": "Przedmiot Cena Typ Dostępność" }
+    ],
+    "see": ["zajecie-wytworstwo", "zw-hart-smoczej-krwi", "zw-okrutny-sztylet", "zw-ostrze-z-porozem", "zw-orli-majcher", "zw-pancerz-z-lewiatana", "zw-lotki-z-pior-gryfa", "zw-ostrokolce-groty", "zw-sok-z-tregary"]
+  },
+  {
+    "id": "zw-hart-smoczej-krwi",
+    "title": "Hart smoczej krwi",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["rzemiosło", "broń biała", "smoki", "kowalstwo"],
+    "places": [],
+    "groups": ["krasnoludy", "wysokie-elfy"],
+    "summary": "**Typ:** każda metalowa broń biała. **Składnik:** krew smoka (1 Obc. na 1 Obc. broni). **Cena:** 20 ZK za 1 Obc., Egzotyczna.\n\nPłyn do hartowania przy kuciu. Broń zyskuje Zaletę **Wytrzymały** bez dodatkowych PS przy wytwarzaniu i **nigdy się nie tępi**. Podobno niektóre materiały najlepszych krasnoludzkich i elfich kowali można hartować tylko tak.",
+    "refs": [
+      { "src": "zwierz", "page": 112, "from": "Hart smoczej krwi", "to": "ludzkim rzemieślnikom" }
+    ],
+    "see": ["zw-bron-z-czesci-zasady", "cecha-przedmiotu-wytrzymaly", "zw-smoki"]
+  },
+  {
+    "id": "zw-okrutny-sztylet",
+    "title": "Okrutny sztylet",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń biała", "sztylety", "trucizny", "nielegalne"],
+    "places": ["imperium"],
+    "groups": ["lotry"],
+    "summary": "**Typ:** sztylet. **Składnik:** szpon kuroliszka (1 Obc.). **Cena:** 8 ZK, Egzotyczna.\n\nUlubiona broń zabójców i nieuczciwych gladiatorów; krucha. Ofiara, która dostanie ≥1 Ranę – Stan **Zatrucie**, odpierany **Problematycznym (−10) Testem Odporności**. Przy każdym użyciu MG skrycie rzuca k10: **1** – trucizna wyschła, przy następnym użyciu sztylet pęka. **Nielegalny we wszystkich prowincjach Imperium.**",
+    "refs": [
+      { "src": "zwierz", "page": 112, "from": "Okrutny sztylet" }
+    ],
+    "see": ["zw-bron-z-czesci-zasady", "zw-kuroliszek", "bron-sztylet", "stany-zatrucie"]
+  },
+  {
+    "id": "zw-orli-majcher",
+    "title": "Orli majcher",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń biała", "sztylety", "krasnoludy"],
+    "places": ["gory-szare", "athel-loren"],
+    "groups": ["krasnoludy", "lesne-elfy"],
+    "summary": "**Typ:** sztylet. **Składnik:** szpon wielkiego orła (1 Obc.). **Cena:** 8 ZK, Rzadka.\n\nKrasnoludy z Gór Szarych robią go ze szponu zabitego, szczególnie dużego wielkiego orła – znakomite „ostrze”, ale głównie po to, by drażnić leśne elfy z Athel Loren. (Brak dodatkowych zasad poza profilem sztyletu.)",
+    "refs": [
+      { "src": "zwierz", "page": 113, "from": "Orli majcher", "to": "leśne elfy z Athel Loren" }
+    ],
+    "see": ["zw-bron-z-czesci-zasady", "zw-wielki-orzel", "bron-sztylet"]
+  },
+  {
+    "id": "zw-ostrze-z-porozem",
+    "title": "Ostrze o rękojeści z poroża",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń biała", "miecze", "kult-taala"],
+    "places": ["talabekland", "athel-loren"],
+    "groups": ["lesne-elfy", "kult-taala"],
+    "summary": "**Typ:** Broń Ręczna. **Składnik:** poroże wielkiego jelenia (1 Obc.). **Cena:** 6 ZK, Rzadka.\n\nSpotykane u łowców z Talabheim, częściej u leśnych elfów. **Nigdy nie złamie się w walce** (poza walką może rdzewieć, szczerbić się, a nawet pęknąć). Jeśli poroże zdobyto **przemocą**, przy każdej Ranie Krytycznej zadanej tym ostrzem **i ofiara, i dzierżący** dostają 1 poziom Stanu Krwawienie.",
+    "refs": [
+      { "src": "zwierz", "page": 113, "from": "Ostrze o rękojeści z poroża", "to": "zachowuje się odpowiednio do tego" }
+    ],
+    "see": ["zw-bron-z-czesci-zasady", "zw-wielki-jelen", "stany-krwawienie"]
+  },
+  {
+    "id": "zw-pancerz-z-lewiatana",
+    "title": "Pancerz z lewiatana",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerze", "pancerz płytowy", "morze"],
+    "places": [],
+    "groups": [],
+    "summary": "**Typ:** pancerz płytowy. **Składnik:** łuska lub pancerz lewiatana (1 Obc. na 1 Obc. pancerza). Cena nie podana.\n\nMateriał bywa zdobywany przez Marynarkę Imperialną lub z łusek zrzucanych przez lewiatany. Pożądany (po usunięciu smrodu ryb). Gruby, ale lekki: **−1 Obc.** względem standardowego metalowego pancerza płytowego.",
+    "refs": [
+      { "src": "zwierz", "page": 113, "from": "Pancerz z lewiatana" }
+    ],
+    "see": ["zw-bron-z-czesci-zasady", "zw-lewiatan", "zw-il-potente-granchio"]
+  },
+  {
+    "id": "zw-lotki-z-pior-gryfa",
+    "title": "Lotki z piór gryfa",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["amunicja", "strzały", "bełty"],
+    "places": ["ostermark"],
+    "groups": [],
+    "summary": "**Typ:** strzały lub bełty. **Składnik:** pióra gryfa (12 pocisków z 1 Obc.). **Cena:** 1 ZK za 12, Rzadka.\n\nCenione wyroby mistrzów łuczarstwa z Ostermarku, używane przez najlepszych łowców. **Działają jak elfie strzały.**",
+    "refs": [
+      { "src": "zwierz", "page": 114, "from": "Lotki z piór gryfa", "to": "działają tak jak elfie strzały" }
+    ],
+    "see": ["zw-bron-z-czesci-zasady", "amunicja-strzala-elfia", "zw-gryf"]
+  },
+  {
+    "id": "zw-ostrokolce-groty",
+    "title": "Ostrokolce groty",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["amunicja", "strzały", "bełty", "krwawienie"],
+    "places": [],
+    "groups": [],
+    "summary": "**Typ:** strzały lub bełty. **Składnik:** łuski ostrokolcego smoka (12 pocisków z 1 Obc.). **Cena:** 3 ZK za 12, Rzadka.\n\nUszkodzona krawędź odłupuje się, zostawiając ostrą jak brzytwa. Każdy atak, który zada ≥1 Ranę, daje też **1 poziom Stanu Krwawienie**.",
+    "refs": [
+      { "src": "zwierz", "page": 114, "from": "Ostrokolce groty", "to": "Stanu Krwawienie" }
+    ],
+    "see": ["zw-bron-z-czesci-zasady", "zw-ostrokolcy-smok", "stany-krwawienie"]
+  },
+  {
+    "id": "zw-sok-z-tregary",
+    "title": "Sok z tregary (powłoka pocisków)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["amunicja", "strzały", "bełty", "krasnoludy"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "summary": "**Typ:** strzały lub bełty. **Składnik:** sok z tregary (6 pocisków z 1 Obc.). **Cena:** 4 ZK za 6, Rzadka.\n\nPosoka naprawiająca skorupę tregary, trzymana w szczelnych glinianych słojach (twardnieje na powietrzu). Słój pokrywa **6 pocisków**, które trzeba zużyć w ciągu **1 dnia** (potem sok je łamie). Pociski zyskują Zaletę **Przekłuwające**.",
+    "refs": [
+      { "src": "zwierz", "page": 114, "from": "Sok z tregary", "to": "Zaletę Przekłuwające" }
+    ],
+    "see": ["zw-bron-z-czesci-zasady", "zw-tregara"]
+  },
+  {
+    "id": "zw-magiczna-robota",
+    "title": "Magiczna robota – uproszczone tworzenie magicznych przedmiotów (Imperialny Zwierzyniec)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "ai2-tworzenie-artefaktu",
+    "tags": ["artefakty", "wytwarzanie", "rzemiosło", "magia tajemna"],
+    "places": [],
+    "groups": ["magowie"],
+    "summary": "Skrócone zasady (pełne – w Archiwach Imperium II). Wymagane: **Wiedza (Magia)** i Talent **Magia Tajemna**.\n- Zajęcie **Wytwórstwo**: zwykle **20 PS** w Teście Wydłużonym; właściwe składniki obniżają próg (podany przy każdym przedmiocie, 14–19 PS).\n- Gdy potrzebne też Rzemiosło (np. Kowalstwo do ostrza): **Bardzo Trudny (−30) Test Wiedzy (Magia)** + Test Rzemiosła o Trudności wg rzadkości przedmiotu (np. Broń Ręczna – Powszechna – **Przeciętny (+20)**). Do sumy PS dodaje się **niższy** z wyników.\n- Czarodziej i rzemieślnik mogą współpracować – obaj wykonują Zajęcie Wytwórstwo.\n- Egzotyczne składniki (np. żółć olbrzyma, skóra brzytwogora) mogą obniżyć Trudność Testu Wiedzy (Magia).\n- Nie da się trwale umagicznić istniejącego przedmiotu – magię nasyca się w trakcie wytwarzania.\n- Posiadanie magicznego przedmiotu zwraca niechcianą uwagę.",
+    "refs": [
+      { "src": "zwierz", "page": 115, "from": "MAGICZNA ROBOTA", "to": "podanych przy każdym przedmiocie" },
+      { "src": "zwierz", "page": 115, "from": "Magiczne przedmioty", "to": "w trakcie procesu" }
+    ],
+    "see": ["ai2-tworzenie-artefaktu", "zajecie-wytworstwo", "zw-przedmioty-magiczne"]
+  },
+  {
+    "id": "zw-przedmioty-magiczne",
+    "title": "Magiczne przedmioty z części potworów (Imperialny Zwierzyniec)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "magiczne", "składniki"],
+    "places": ["middenheim"],
+    "groups": ["magowie", "nieumarli", "kult-morra"],
+    "summary": "Przykładowe artefakty (próg PS dla Zajęcia Wytwórstwo):\n- **Cisza** – Broń Ręczna (miecz) lub sztylet; **15 PS**; włosy syreny (1 Obc.) w pustej rękojeści. Kucie uchodzi za pechowe. Zaleta **Przebijające**. Dzierżący **nie może wydać żadnego dźwięku głosem** (kroki słychać), tak samo **każdy zraniony tą bronią**. Jeśli włosy zabrano siłą (nie podarowano) – dzierżący nie może używać Talentu Szczęście, gdy trzyma lub nosi Ciszę.\n- **Łamacz Kości** – młot bojowy; **18 PS**; kości stegadona (3 Obc.). Każdy cios brzmi rykiem bestii. Gdy zabije przeciwnika – każda żywa istota w promieniu **10 m** (poza dzierżącym): **Wymagający (+0) Test Odporności** albo Stan **Ogłuszenie** i **1k10 Ran** (ignorują PP, nie BWt).\n- **Rękawice Dusiciela** – rękawice; **19 PS**; więzadła olbrzyma (1 Obc.). Przy Przeciwstawnych Testach S i podobnych noszący liczy się jak **o 1 Rozmiar większy**.\n- **Szal Wilka** – płaszcz; **15 PS**; futro chimery (2 Obc.). Uszyty z chimery nękającej Middenheim; pod futrem opalizujące łuski. Noszący wzbudza **Strach (2)** w wilkach, lwach, kozach i chimerach (inne egzemplarze – zwierzęta, z których składała się użyta chimera).\n- **Upiorny Wieszcz** – tarcza; **14 PS**; kości upiora (2 Obc.). Noszący widzi ożywieńców tak, jak wyglądali za życia – **neguje ich Cechę Strach** (chyba że mieli ją za życia). Bez komunikacji i kontroli; w ferworze walki trudno rozpoznać wrogów.\n- **Spragniony Kamień** – rubin (pierścień/amulet); **19 PS**; rubin z ciała wielkiego ostrokolcego smoka (np. Fantasmy). Wchłania rozlaną krew i daje **Ochronę (9+) na 1k10 Tur**. Gdy noszący dostanie Krwawienie – **Wymagający (+0) Test Odporności**, porażka: kamień przysysa się jak pijawka i Krwawienia nie da się usunąć, dopóki nie oderwie się go **Przeciętnym (+20) Testem S**.\n- **Ostatni Toast** – kielich; **18 PS**; czaszka czegoś z Martwego Lasu (Shyish). Łyk dowolnego płynu: przez **minutę** (kolejne łyki przedłużają) pijący widzi i słyszy duchy, które nie przeszły przez Bramę Morra, i rozmawia z nimi – biorą go za ducha. Duchy zaczynają wierzyć, że czaszka przywraca życie, i coraz liczniej (i agresywniej) nawiedzają właściciela. Kult Morra niszczyłby każdy egzemplarz.",
+    "refs": [
+      { "src": "zwierz", "page": 115, "from": "Cisza" },
+      { "src": "zwierz", "page": 116 },
+      { "src": "zwierz", "page": 117 }
+    ],
+    "see": ["zw-magiczna-robota", "zw-syrena", "zw-stegadon", "zw-chimera", "zw-upior", "zw-fantasma", "zw-cos-z-martwego-lasu", "talent-szczescie", "stany-ogluszenie", "cecha-stworzenia-ochrona"]
+  }
+]

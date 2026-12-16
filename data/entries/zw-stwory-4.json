@@ -1,0 +1,121 @@
+[
+  {
+    "id": "zw-ameba",
+    "title": "Ameba („diabeł śluzu”)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "bagna", "rzeki", "kwas"],
+    "places": ["reikland"],
+    "groups": [],
+    "summary": "Bezkształtne jednokomórkowe stwory z brzegów rzek, zwłaszcza bagien Reiku; przesiąkają przez najmniejsze szczeliny, chodzą po ścianach i sufitach. Od jabłka po większe niż koń. Jedzą każdą materię organiczną; boją się ognia, zimno je odrętwia. Najbardziej przezroczyste są najgroźniejsze (długo nie jadły). Wydzieliny szybko tracą moc po usunięciu z żywej ameby; krasnoludzcy jubilerzy hodują małe ameby do czyszczenia starych przedmiotów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 30 | – | 35 | 50 | 3 | 22 | 5 | – | – | – | 16 |\n\n**Cechy:** Bagnołaz, Broń (Smagnięcie nibynóżką) +6, 2× Macki +6, Nie Czuje Bólu, Pochłonięcie, Regeneracja, Ziemnowodny.\n- **Pochłonięcie:** po udanym ataku (nawet bez Ran) może pochłonąć cel tego samego lub mniejszego Rozmiaru. Ofiara dostaje tyle poziomów Pochwycenia, ile BS ameby. Na początku każdej Rundy – Obrażenia = BS ameby, **ignorują BWt i PP**. Ameba nie atakuje już pochłoniętej ofiary, może atakować innych; tylko jeden cel naraz. Każdy atak trafiający amebę zadaje te same Obrażenia ofierze. Gdy ofiara umrze lub przestanie się szarpać, ameba wycofuje się trawić przez kilka dni.\n- **Galareta z Piekieł:** Rany z innych źródeł niż ogień, ekstremalne zimno lub magia – **połowa, w dół**. Zabić ją mogą tylko ogień, zimno lub magia; inaczej w końcu się zregeneruje.\n- **W Większości Bezmyślna:** brak Int, SW i Ogd – nie zdaje ani nie oblewa Testów na nich. Efektywnie Niewrażliwość na Psychologię, ale wobec otwartego ognia działa jak Lęk (Ogień): nie podejdzie do ognia, a podejście z ogniem daje Stan Panika. Gdzie trzeba – BS zamiast BSW.\n\nOpcjonalne: Rozmiar (Mały, Duży–Wielki).",
+    "refs": [
+      { "src": "zwierz", "page": 44, "from": "Obozowanie nad brzegami" },
+      { "src": "zwierz", "page": 45, "from": "AMEBA", "to": "Opcjonalne: Rozmiar" }
+    ],
+    "see": ["zw-balast"]
+  },
+  {
+    "id": "zw-balast",
+    "title": "Balast, sprytna galareta",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["potwory", "bn", "przestępcy", "plotki"],
+    "places": ["altdorf"],
+    "groups": ["lotry"],
+    "summary": "Plotka z Altdorfu: bezlitosny gang reketierów ma „dyliżans problemów” – niewygodne ciała i osoby jadą „porozmawiać z Balastem”, bardzo dużą amebą. Ocaleni twierdzą, że jest inteligentny i potrafi się komunikować. Rada: nie wsiadać do nieznanych dyliżansów z solidnie zasłoniętymi oknami.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 40 | – | 35 | 50 | 23 | 22 | 10 | 30 | 40 | 20 | 34 |\n\nHazard 35, Intuicja 33, Opanowanie 50, Plotkowanie 35, Sekretne Znaki (Złodziei) 45, Skradanie (Miasto) 37 (+2 PS z Cechy Skryty), Wycena 40, Zastraszanie 45; Czytanie/Pisanie, Etykieta (Przestępcy), Numizmatyka 2, Towarzyski.\n\n**Cechy:** Bagnołaz, Broń (Smagnięcie nibynóżką) +7, Lęk (Ogień), 2× Macki +7, Nie Czuje Bólu, Pochłonięcie, Regeneracja, Rozmiar (Duży), Skryty, Ziemnowodny.\n- **Galareta z Piekieł** – jak ameba.\n- **Pochłonięcie** – jak ameba, ale Balast wydala cel, którego nie chce zjeść.",
+    "refs": [
+      { "src": "zwierz", "page": 44, "to": "zasłoniętymi oknami" },
+      { "src": "zwierz", "page": 45, "from": "BALAST, SPRYTNA GALARETA" }
+    ],
+    "see": ["zw-ameba"]
+  },
+  {
+    "id": "zw-amfisbena",
+    "title": "Amfisbena („Wąż Wróżbitów”)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["węże", "trucizny", "bagna", "wróżbiarstwo"],
+    "places": ["middenland"],
+    "groups": [],
+    "summary": "Rzadki wielki wąż z głową na każdym końcu ciała, obie z jedną z najbardziej zabójczych trucizn alchemii. Lśniące oczy wabią w ciemności (część opowieści o błędnych ognikach); łuski karmazynowo-błękitne. Zimno na nią nie działa – widywana i w górach, i na bagnach; skóra noszona na ciele ma chronić przed zimnem.\n- Rozcieńczany destylat jadu („Trunek Węża Wróżbitów”) ma dawać wizje przeszłości i przyszłości – sporne; magister Owkris (Kolegium Bursztynu) korzysta z niego i trafia.\n- Mięso z amfisbeny zabitej własnoręcznie w pełni Mannslieba ma chronić przed „niewidzianym światem” i może ożywieńcami.\n- Jad amfisbeny + jad dżabersmoka = **sercobój („Śmierć Szlachcica”)**. Przetrzebiona przez polowania; żywa daje stały zapas jadu.\n- Wieśniacy z bagien Furdienst wierzą, że poluje na bagienne ośmiornice – źle patrzą na łowców amfisben.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 50 | – | 45 | 40 | 35 | 40 | – | 30 | 45 | 10 | 32 |\n\n**Cechy:** Broń (Kły) +8, Długi Krok, Jad (Trudny), Pancerz (2), Rozmiar (Duży), Skryty, Ugryzienie +8, Widzenie w Mroku, Zimnokrwisty.\n- **Czterokroć Wiedzące Spojrzenie:** nie da się jej zaskoczyć; przewaga liczebna wymaga **min. 4 przeciwników**. Raz na Rundę może odwrócić wynik dowolnego swojego Testu walki.\n\nOpcjonalne: Bagnołaz, Magiczny, Mieszkaniec Lasu, Nienawiść (Bagienne ośmiornice), Rozmiar (Wielki), Ziemnowodny.",
+    "refs": [
+      { "src": "zwierz", "page": 46 },
+      { "src": "zwierz", "page": 47 }
+    ],
+    "see": ["stwor-weze", "stwor-bagienne-osmiornice", "stwor-dzabersmoki"]
+  },
+  {
+    "id": "zw-troll-rzeczny",
+    "title": "Troll rzeczny",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["trolle", "rzeki", "bagna", "regeneracja"],
+    "places": ["reikland", "bagna-grootscher"],
+    "groups": [],
+    "summary": "Bagienne trolle porywające ludzi z barek nocą. Skóra od zielonej po niebiesko-żółtą; cuchną zgniłą roślinnością i rybami. Lubią mięso „dojrzewające w wodzie” – przygniatają zwłoki kamieniami pod wodą. Trolle jedzą wszystko, mają żrący kwas żołądkowy i wymiotują na zawołanie; regenerują prawie wszystko poza ogniem. Krew trolla – do eliksirów leczniczych (bywa „agresywna” w transporcie); kwas trolla – ceniony przez czarodziejów, kowali i inżynierów, trudny w transporcie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 30 | 15 | 55 | 45 | 10 | 15 | 15 | 10 | 20 | 5 | 30 |\n\n**Cechy:** Bagnołaz, Broń (Prymitywna maczuga) +9, Dekoncentrujący (Zapach), Głupi, Nie Do Zdarcia, Pancerz (2), Regeneracja, Rozmiar (Duży), Twardy, Ugryzienie +8, Widzenie w Ciemności, Wymiot +9, Zaraza, Ziemnowodny.\n- **Pełny Ryb i Jeszcze Gorszych Rzeczy:** pierwszy atak Wymiotem w walce bez wydawania Przewagi.\n- **Zgniły Smród:** żywe cele w promieniu (BWt trolla) m – **−10 do wszystkich Testów**; kilka Smrodów się nie kumuluje.\n\nOpcjonalne: Duży, Mutacja, Nie Czuje Bólu, Odporność na Magię, Rozmiar (Wielki), Siłacz, Skryty, Szał Bojowy, Terytorialny, Wojowniczy, Zakażony, Zwierzęcy, Żarłoczny.",
+    "refs": [
+      { "src": "zwierz", "page": 48 },
+      { "src": "zwierz", "page": 49, "from": "TROLL RZECZNY", "to": "Zwierzęcy, Żarłoczny" }
+    ],
+    "see": ["stwor-trolle", "zw-trollowa-wiedzma-rzeczna"]
+  },
+  {
+    "id": "zw-trollowa-wiedzma-rzeczna",
+    "title": "Trollowa wiedźma rzeczna",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["trolle", "rzeki", "bagna", "czarownictwo"],
+    "places": ["reikland"],
+    "groups": [],
+    "summary": "Rzadkie, sprytne i okrutne matriarchinie trolli rzecznych, dużo większe od samców. Wyłaniają się z najgorszych bagien, prowadząc krewniaków na łupieżcze wyprawy w czasie głodu lub Łooomotu zielonoskórych; rzucają klątwy nieskładnymi trollowymi inwektywami.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 35 | 65 | 65 | 20 | 15 | 15 | 45 | 50 | 10 | 92 |\n\nJęzyk (Magiczny) 75, Splatanie Magii (Shyish) 80.\n\n**Cechy:** Bagnołaz, Broń (Kij z martwego drewna) +10, Nie Czuje Bólu, Nie Do Zdarcia, Niewrażliwość na Psychologię, Pancerz (3), Regeneracja, Rozmiar (Wielki), Rzucanie Czarów (Czarownictwa), Ugryzienie +9, Srogi (2), Widzenie w Mroku, Wymiot +14, Zaraza, Ziemnowodny.\n- **Obezwładniający Smród:** kto czuje go pierwszy raz – Test SW, porażka: Stan Oszołomienie. Poza tym jak Zgniły Smród trolla rzecznego.\n- **Rzęsisty Wymiot:** pierwszy atak Wymiotem bez Przewagi; żółć zadaje dodatkowe Obrażenia (wliczone w profil).\n\nOpcjonalne: Rzucanie Czarów (Śmierci), Twardziel, Żarłoczny.",
+    "refs": [
+      { "src": "zwierz", "page": 48, "from": "Co prawda trolle są niebezpieczne", "to": "godowych trolli" },
+      { "src": "zwierz", "page": 49, "from": "TROLLOWA WIEDŹMA RZECZNA" }
+    ],
+    "see": ["stwor-trolle", "zw-troll-rzeczny", "zw-srogi"]
+  },
+  {
+    "id": "zw-kameleopij",
+    "title": "Kameleopij",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "rzeki", "narkotyki", "iluzje"],
+    "places": ["reikland", "altdorf"],
+    "groups": [],
+    "summary": "Olbrzymie, ślepe pijawki (od dłoni do ok. metra) z brzegów rzek; wyczuwają ciepło i ruch. Wabią ofiarę halucynacjami tego, czego pożąda; ugryzienie bezbolesne. Polują we trzy lub więcej (do tuzina) – to wystarcza do „przyjemnej” śmierci. Niektóre trolle rzeczne zakładają leża przy ich żerowiskach.\n- Z gruczołów robi się drogi narkotyk **pluja** (ulice Altdorfu); efekt zależy od tego, czym karmiono kameleopija – są „koneserzy”.\n- Zwierzyniec dwa razy w roku urządza wystawę „Dziwne Sny” (oddychanie powietrzem z ich zbiorników).\n- Wodniacy twierdzą, że tworzą też iluzje widziane przez wszystkich; uczeni (prof. Hans Pfaff, Uniwersytet Altdorfski) badają, czy splatają Ulgu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 28 | – | 25 | 30 | 30 | 30 | – | 5 | 25 | – | 8 |\n\nSkradanie (Wieś) 60.\n\n**Cechy:** Bagnołaz, Broń (Ugryzienie ostrymi zębami) +5, Niewrażliwość na Psychologię, Rozmiar (Mały), Ziemnowodny, Zwierzęcy.\n- **Bezbolesne Ugryzienie:** po trafieniu przyczepia się i wysysa **1 Żyw na Rundę** (ignoruje BWt i PP), aż wyssie 1k10 Żyw – wtedy odpada. Oderwanie: Przeciwstawny Test S, ale zawsze +1 Rana i Stan Krwawienie. Sól – od razu odpada i ucieka.\n- **Halucynogenna Chmura:** ssaki w promieniu (BWt) m – **Trudny (−20) Test Wt**. Zdany: odporność na chmurę tego kameleopija na 1 dzień. Oblany: wizja przez 3 Rundy + 1 Runda za każdy PS porażki (−3 PS = 6 Rund); w tym czasie traktowany jak Utrata Przytomności.\n\nOpcjonalne: Zaraza; Int +20 i Rzucanie Czarów (tylko Iluzja, rzuca automatycznie z +5 PS).",
+    "refs": [
+      { "src": "zwierz", "page": 50 },
+      { "src": "zwierz", "page": 51 }
+    ],
+    "see": ["zw-troll-rzeczny"]
+  },
+  {
+    "id": "zw-czerw-bagienny",
+    "title": "Czerw bagienny",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["węże", "bagna", "dawna-wiara"],
+    "places": ["reikland", "altdorf"],
+    "groups": ["kult-rhyi", "kult-taala", "lesne-elfy"],
+    "summary": "Największe węże Starego Świata – najmniejsze dorosłe mają ok. dziesięciu dużych kroków; legendy mówią o setkach metrów. Żyją tylko na bagnach (unikają suchego terenu). Łuski brązowo-zielone, cętkowane. W Zwierzyńcu mieszka Pani Łuska, ulubienica dzieci Altdorfu.\n- Wijące się węże zdobią najstarsze menhiry Dawnej Wiary; wyznawcy Rhyi i Taala wciąż mają odprawiać rytuały płodności z wężami (kapłani zaprzeczają). Zielarka z Uhland mówi o schizmie i frakcji przekonanej, że „aby zapewnić dobrobyt, potrzebny jest ból”; szeptana nazwa „Blady Czerw”. Rzeźba z mackami wokół paszczy znikła ze sklepu w Schilderheim.\n- Elfy: węże są święte dla Atharti, Pani Żądzy; jej sekta nosi znak dwóch krwistoczerwonych czerwiów – Asrai jej nie tolerują.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 50 | – | 60 | 55 | 10 | 30 | – | 30 | 45 | – | 80 |\n\nSkradanie (Wieś) 50 (+3 PS z Cechy Skryty).\n\n**Cechy:** Bagnołaz, Broń (Miażdżące sploty) +10, Dusiciel, Pancerz (2), Rozmiar (Wielki), Skryty, Widzenie w Mroku, Zimnokrwisty, Zwierzęcy.\n- **Nieskończone Sploty:** może walczyć w Zapasach z **do 5 celami** naraz, jeśli są mniejszego Rozmiaru.\n\nOpcjonalne: Groza (1), 4× Macki +10, Nie Czuje Bólu, Rozmiar (Monstrualny).",
+    "refs": [
+      { "src": "zwierz", "page": 52 },
+      { "src": "zwierz", "page": 53 }
+    ],
+    "see": ["stwor-weze"]
+  },
+  {
+    "id": "zw-rozdzieracz-cial",
+    "title": "Rozdzieracz Ciał z Carroburga (hydra)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["hydry", "bagna", "potwory", "unikat"],
+    "places": ["middenland", "carroburg"],
+    "groups": ["krasnoludy", "magowie"],
+    "summary": "Hydra od stuleci pustosząca okolice między Furdienst a Lustrzanymi Moczarami (Middenland), wielokrotnie „zabita”. Szarżowała na ogry, rycerzy na półgryfach, raz próbowała zjeść czołg parowy. Ma szeroką paszczę z kłami ukrytą w fałdach ciała i migoczące łuski, które „wyprowadzają umysł z równowagi”.\n- Hydry: zwykle 7+ głów, łuski odbijają strzały, prawie bezgłośne (bulgoczący syk przy szarży), bardzo podatne na mutacje; poza Imperium – w górskich jaskiniach.\n- Karmazynowa Plaga Zhufbaru (zionie ogniem) od ponad 1000 lat poluje koło Czarnej Wody w Górach Krańca Świata i też wraca po „śmierci”.\n- Uwaga czarodziejki z wyprawy („w moim Kolegium powszechnie się akceptuje”): niektóre hydry wracają z martwych (może regenerują się z resztek krwi, dobrze znoszą Shyish). Truchło Rozdzieracza leży w Kolegium Jadeitu od stulecia, a bestia wróciła ok. 20, potem 5, potem 7 lat później.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 65 | – | 60 | 65 | 15 | 30 | – | 20 | 35 | – | 84 |\n\nBroń Biała (Zęby) 75; Berserkerska Szarża 3.\n\n**Cechy:** Bagnołaz, Broń (Zęby) +10, Dekoncentrujący (Łuski zmieniające kolory), Dusiciel, Pancerz (3), Regeneracja, Rozmiar (Wielki), Srogi (3), Terytorialny, Ugryzienie (Ukryta paszcza) +12, Widzenie w Ciemności, Zwierzęcy.\n- **Siedem Przenikliwych Spojrzeń:** nie da się go Zaskoczyć ani mieć nad nim przewagi liczebnej.",
+    "refs": [
+      { "src": "zwierz", "page": 54 }
+    ],
+    "see": ["stwor-hydry", "zw-srogi"]
+  }
+]
