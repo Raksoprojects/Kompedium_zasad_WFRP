@@ -1,0 +1,289 @@
+[
+  {
+    "id": "hpg-zbrojownia",
+    "title": "Zbrojownia Wysokich Elfów – elfie targowiska, Dostępność Unikatowa, Smoki (waluta)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["elfy", "ceny", "dostępność", "rzemiosło"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "summary": "**Elfie targowiska:** podane ceny i Dostępność obowiązują tylko na targowiskach w miastach i placówkach Wysokich Elfów. W Imperium te same towary byłyby egzotycznymi osobliwościami. Przedmioty z elfich targowisk (poza podstawowymi towarami zużywalnymi) **zawsze mają co najmniej Wytrzymały 1 i Wyśmienity 1**. Broń w tabelach to minimum tego, co zrobi elfi rzemieślnik. Wiele sztuk ma wyższe poziomy Wytrzymały, Wyśmienity lub Poręczny i jest znacznie droższych.\n\n**Waluta:** Asurowie płacą dużymi monetami z czystego złota zwanymi **Smokami**. **1 Smok ≈ tuzin ZK.** Elfi kupcy wolą między sobą wymianę towarów. Ludzcy kupcy płacą dopłaty przy drobnych transakcjach w ludzkiej monecie. Dla wygody ceny podaje się w ZK/s/p.\n\n**Dostępność Unikatowa:** przedmiotów takich jak hełmy z ithilmaru czy wielkie miecze Hoetha nie sprzedaje się, bo robi się je dla konkretnych osób. Zasady:\n- Przy wytwarzaniu Trudność ustala się jak dla Dostępności **Egzotycznej**.\n- Surowce kosztują na Ulthuanie **¼ wartości przedmiotu**, a za granicą znacznie więcej. Zdobywanie rudy ithilmaru czy drewna nightelm poza Ulthuanem budzi niepokój Elfów.\n- Podane ceny dotyczą sytuacji, gdy przedmiot trafi na rynek z kradzieży, szabru lub desperacji.\n- Przedmiot może zostać **przyznany** Postaci obiecującej w danej Profesji, ale jego nadużycie nie będzie tolerowane. Postać przyłapana na niegodnym użyciu staje się dla większości Asurów **wrogiem**.",
+    "refs": [
+      { "src": "helf-pg", "page": 32 }
+    ],
+    "see": ["hpg-bron-elfia", "hpg-pancerze-elfie", "cecha-przedmiotu-wytrzymaly", "cecha-przedmiotu-wysmienity"]
+  },
+  {
+    "id": "hpg-bron-elfia",
+    "title": "Broń Wysokich Elfów (tabela)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["elfy", "broń", "ceny"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "summary": "| Broń | Cena | Obc. | Dostępność | Zasięg | Obrażenia | Zalety i Wady |\n|---|---|---|---|---|---|---|\n| **Podstawowa** | | | | | | |\n| Miecz | 4 ZK | 1 | Powszechna | Średnia | +BS+4 | Wytrzymały 1, Wyśmienity 1 |\n| Sztylet | 3 ZK 4/– | 0 | Powszechna | Bardzo krótka | +BS+2 | Wytrzymały 1, Wyśmienity 1 |\n| Tarcza | 8 ZK | 1 | Powszechna | Bardzo krótka | +BS+2 | Parująca, Wytrzymały 1, Wyśmienity 1, Tarcza 2 |\n| **Kawaleryjska** | | | | | | |\n| Kopia | 4 ZK | 3 | Rzadka | Bardzo długa | +BS+6* | Wytrzymały 1, Wyśmienity 1, Przebijająca, Nadziewająca |\n| **Drzewcowa** | | | | | | |\n| Halabarda | 8 ZK | 3 | Powszechna | Długa | +BS+4 | Parująca, Wytrzymały 1, Wyśmienity 1, Rąbiąca, Nadziewająca |\n| Włócznia | 3 ZK | 2 | Powszechna | Bardzo długa | +BS+4 | Wytrzymały 1, Wyśmienity 1, Nadziewająca |\n| **Dwuręczna** | | | | | | |\n| (2R) Wielki topór | 16 ZK | 3 | Ograniczona | Długa | +BS+6 | Wytrzymały 1, Wyśmienity 1, Rąbiąca, Przebijająca, Ciężka |\n| (2R) Wielki miecz Hoetha | 2000 ZK | 2 | Unikatowa | Długa | +BS+6 | Druzgocząca, Wytrzymały 3, Wyśmienity 3, Rąbiąca |\n\n\\* Kopia liczy się jako Broń Improwizowana w Turze bez Szarży.",
+    "refs": [
+      { "src": "helf-pg", "page": 33 }
+    ],
+    "see": ["hpg-zbrojownia", "hpg-wielki-miecz-hoetha", "cecha-broni-parujaca", "cecha-broni-tarcza", "cecha-broni-nadziewajaca", "cecha-broni-przebijajaca", "cecha-broni-rabiaca", "cecha-broni-ciezka", "cecha-broni-druzgoczaca"]
+  },
+  {
+    "id": "hpg-wielki-miecz-hoetha",
+    "title": "Wielki miecz Hoetha",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["elfy", "broń", "broń dwuręczna", "taniec mieczy"],
+    "places": ["saphery"],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Cena": "2000 ZK", "Obc.": "2", "Dostępność": "Unikatowa", "Zasięg": "Długa", "Obrażenia": "+BS+6", "Zalety": "Druzgocząca, Wytrzymały 3, Wyśmienity 3, Rąbiąca" },
+    "summary": "(2R) Miecz wykuwany pod Wieżą Hoetha technikami, których zazdroszczą nawet kapłani Vaula. Jest niemal tak długi, jak Elf jest wysoki, doskonale wyważony i zdobiony – każdy egzemplarz to niepowtarzalne dzieło sztuki. Zaklęcia wplata się podczas kucia i hartowania, ale **samo ostrze nie jest zaczarowane**. Jest **niezbędne do technik tańca mieczy** (s. 68).",
+    "refs": [
+      { "src": "helf-pg", "page": 33 }
+    ],
+    "see": ["hpg-bron-elfia", "hpg-saphery-magowie"]
+  },
+  {
+    "id": "hpg-pancerze-elfie",
+    "title": "Pancerze Wysokich Elfów – ithilmar, Pancerz Smoczy, skóra Białego Lwa (tabela)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["elfy", "pancerz", "ceny"],
+    "places": ["ulthuan", "caledor", "chrace"],
+    "groups": ["wysokie-elfy"],
+    "summary": "| Pancerz | Cena | Obc. | Dostęp. | Kara | Lokacja | PP | Zalety i Wady |\n|---|---|---|---|---|---|---|---|\n| **Zbroja płytowa z ithilmaru\\*** | | | | | | | |\n| Napierśnik | 1280 ZK | 1 | Unikatowa | – | korpus | 2 | Wytrzymały 2, Wyśmienity 2, Nieprzebijalny, Wrażliwe punkty |\n| Hełm otwarty | 256 ZK | 0 | Unikatowa | –10 do Percepcji | głowa | 2 | Wytrzymały 2, Wyśmienity 2, Częściowy |\n| Naramienniki | 1024 ZK | 1 | Unikatowa | – | ramiona | 2 | Wytrzymały 2, Wyśmienity 2, Nieprzebijalny, Wrażliwe punkty |\n| Nagolenniki płytowe | 1280 ZK | 1 | Unikatowa | –10 do Skradania | nogi | 2 | Wytrzymały 2, Wyśmienity 2, Nieprzebijalny, Wrażliwe punkty |\n| Hełm | 384 ZK | 0 | Unikatowa | –20 do Percepcji | głowa | 2 | Wytrzymały 2, Wyśmienity 2, Nieprzebijalny, Wrażliwe punkty |\n| Hełm ithiltaenowy | 1536 ZK | 0 | Unikatowa | –20 do Percepcji | głowa | (brak) | Wytrzymały 2, Wyśmienity 4, Nieprzebijalny, Wrażliwe punkty |\n| **Pancerz Smoczy\\*** | | | | | | | |\n| Napierśnik | 10240 ZK | 3 | Unikatowa | – | korpus | 2 | Wytrzymały 3, Wyśmienity 2, Nieprzebijalny, Wrażliwe punkty |\n| Hełm otwarty | 2048 ZK | 1 | Unikatowa | –10 do Percepcji | głowa | 2 | Wytrzymały 3, Wyśmienity 2, Częściowy |\n| Naramienniki | 8192 ZK | 3 | Unikatowa | – | ramiona | 2 | Wytrzymały 3, Wyśmienity 2, Nieprzebijalny, Wrażliwe punkty |\n| Nagolenniki płytowe | 10240 ZK | 3 | Unikatowa | –10 do Skradania | nogi | 2 | Wytrzymały 3, Wyśmienity 2, Nieprzebijalny, Wrażliwe punkty |\n| Hełm | 3072 ZK | 2 | Unikatowa | –20 do Percepcji | głowa | 2 | Wytrzymały 3, Wyśmienity 2, Nieprzebijalny, Wrażliwe punkty |\n| **Skóra Białego Lwa** | | | | | | | |\n| Peleryna | 20 ZK | 2 | Egzotyczna | – | korpus | 2 | Wyśmienity 2, Częściowy |\n\n\\* Pancerze ithilmarowy i Smoczy działają jak zbroja płytowa, chyba że zaznaczono inaczej. Noszone nakładają karę **–10 do Testów Skradania**.\n\n(W tabeli PL wiersze hełmu otwartego i naramienników są przesunięte; kolejność Zalet przywrócono według wydania angielskiego. Hełm ithiltaenowy nie ma wartości PP także w oryginale.)",
+    "refs": [
+      { "src": "helf-pg", "page": 34 }
+    ],
+    "see": ["hpg-pancerz-ithilmarowy", "hpg-pancerz-smoczy", "hpg-peleryna-bialego-lwa", "cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty", "cecha-pancerza-czesciowy"]
+  },
+  {
+    "id": "hpg-pancerz-ithilmarowy",
+    "title": "Pancerz Ithilmarowy",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["elfy", "pancerz", "ithilmar", "ceny"],
+    "places": ["caledor"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Jedyna na świecie żyła ithilmaru jest w **Kowadle Vaula**, najwyższym wulkanie Gór Smoczego Grzbietu. Elfy nie drążą zboczy, tylko zbierają bryły rudy oderwane przez wstrząsy. *Ithilmar* znaczy „niebiańskie srebro” (lekki, lśniący, nie ulega zepsuciu) albo „gwiezdna stal”. Tajniki kucia strzegą **kapłani-kowale Vaula**. Pancerze z czasów Aenariona bywają lśniące jak nowe.\n\n**Zasady:**\n- Ithilmar jest lekki, ale nieporęczny: element zbroi płytowej ma **Obc. co najmniej 1, gdy jest niesiony**, a nie noszony.\n- Z ithilmaru można wykuć też zbroję łuskową, kolczą czy kropierz.\n- Dostępność jest zawsze **Unikatowa**.\n- **Cena = cena zwykłego odpowiednika × 128** (podwojona siedem razy). Przykłady: czepiec kolczy 1 ZK kosztuje 128 ZK, naramienniki płytowe 8 ZK – 1024 ZK.\n- Działa jak zbroja płytowa i daje –10 do Skradania.",
+    "refs": [
+      { "src": "helf-pg", "page": 34 }
+    ],
+    "see": ["hpg-pancerze-elfie", "hpg-pancerz-smoczy"]
+  },
+  {
+    "id": "hpg-pancerz-smoczy",
+    "title": "Pancerz Smoczy",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["elfy", "pancerz", "ogień", "ceny"],
+    "places": ["caledor"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Kuty w zbrojowniach Kowadła Vaula z zaklętej stali odpornej na skrajne temperatury. Pancerzem Smoczym mogą być **wyłącznie elementy zbroi płytowej**.\n- Jeśli chroni Miejsce Trafienia, w które trafia atak nakładający **Podpalenie**, Stan **nie zostaje nałożony**.\n- Postać w **pełnym** Pancerzu Smoczym jest chroniona przed Podpaleniem niezależnym od Miejsca Trafienia. Częściowy komplet nie chroni.\n- Przeciw atakom opartym na żarze (np. Zionięcie ogniem Smoka, zaklęcie z Tradycji Ognia) każde chronione Miejsce Trafienia: (1) nie może zostać zignorowane, nawet jeśli atak ignoruje pancerz; (2) ma **podwojone PP**.\n- Według uznania MG chroni przed innym gorącem, ale nie przed brakiem powietrza, trującymi oparami, dymem ani długim przebywaniem w upale. Zniesie ochlapanie lawą, ale nie kąpiel w kalderze.\n- Dostępność **Unikatowa**. **Cena = cena zwykłego odpowiednika × 1024** (podwojona dziesięć razy). Przykłady: hełm 3 ZK kosztuje 3072 ZK, napierśnik 10 ZK – 10240 ZK.\n\nPancerz Smoczy noszą wszyscy Smoczy Książęta i ich wierzchowce.",
+    "refs": [
+      { "src": "helf-pg", "page": 35 },
+      { "src": "helf-pg", "page": 43 }
+    ],
+    "see": ["hpg-pancerze-elfie", "stany-podpalenie", "hpg-smoki-asurowie"]
+  },
+  {
+    "id": "hpg-peleryna-bialego-lwa",
+    "title": "Peleryna z Białego Lwa",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["elfy", "pancerz", "obyczaje"],
+    "places": ["chrace"],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Cena": "20 ZK", "Obc.": "2", "Dostępność": "Egzotyczna", "Lokacja": "korpus", "PP": "2", "Zalety": "Wyśmienity 2, Częściowy" },
+    "summary": "Białe Lwy to drapieżniki północnych królestw, zwłaszcza Chrace. Ich skóry mają grube, ciężkie futro, które daje pewną ochronę. Część peleryn trafia na targi, ale **w Chrace noszenie peleryny uchodzi za prostackie, chyba że noszący sam wytropił i zabił lwa**.",
+    "refs": [
+      { "src": "helf-pg", "page": 35 }
+    ],
+    "see": ["hpg-pancerze-elfie", "hpg-sily-ulthuanu"]
+  },
+  {
+    "id": "hpg-grzebienie",
+    "title": "Grzebienie Wysokich Elfów",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["elfy", "obyczaje", "status"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Długie włosy to dla Elfów oznaka siły i znak wojownika. Grzebienie ze srebra i złota, wysadzane klejnotami, zdradzają wprawnemu oku pozycję społeczną i sympatie polityczne właściciela. Właściciele zazdrośnie ich strzegą, a **kradzież grzebienia to skandaliczna zniewaga**. Cen nie podano: na każdym elfim targowisku są grzebienie od tanich po dzieła sztuki. Elfy nie cofną się przed niczym, by zdobyć najokazalszy grzebień, na jaki je stać.",
+    "refs": [
+      { "src": "helf-pg", "page": 35 }
+    ],
+    "see": ["hpg-zbrojownia"]
+  },
+  {
+    "id": "hpg-ziola-ulthuanu",
+    "title": "Zioła na elfich targowiskach – ceny Ulthuanu i nowe towary",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["elfy", "zioła", "trucizny", "ceny"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Zioła są na Ulthuanie łatwo dostępne, często tańsze niż w Starym Świecie. Zmienione ceny towarów z *Przewodnika konsumenta* podręcznika podstawowego:\n\n| Przedmiot | Cena | Obc. | Dostęp. |\n|---|---|---|---|\n| **Trucizny** | | | |\n| Czarny lotos | 10 ZK | 0 | Ograniczona |\n| Księżycowy kwiat | 7 ZK | 0 | Egzotyczna |\n| **Zioła i napary** | | | |\n| Tonik trawienny | 1/– | 0 | Powszechna |\n| Korzeń ziemi | 1 ZK | 0 | Powszechna |\n| Faxtoryll | 5/– | 0 | Ograniczona |\n| Mikstura lecznicza | 4/– | 0 | Powszechna |\n| Okład leczniczy | 5/– | 0 | Powszechna |\n| Wilcza jagoda | 1 ZK | 0 | Ograniczona |\n| Solanka | 4/– | 0 | Powszechna |\n| Mikstura witalności | 6/– | 0 | Powszechna |\n\n**Niedostępne na Ulthuanie:** grzyby szalony kapelusz, Rozkosz Ranalda i Ślina.\n\n**Towary rzadkie gdzie indziej:**\n| Przedmiot | Cena | Obc. | Dostęp. |\n|---|---|---|---|\n| Sercolist (1 łodyga) | 1 ZK | 0 | Egzotyczna |\n| Wino Narinocha, butelka | 6/– | 0 | Ograniczona |\n| Wyciąg ze słonecznego korzenia, fiolka | 2 ZK | 0 | Ograniczona |\n| Zielony środek kojący, fiolka | 1 ZK | 0 | Rzadka |",
+    "refs": [
+      { "src": "helf-pg", "page": 36 }
+    ],
+    "see": ["cennik-narkotyki-ziola", "przedmiot-czarny-lotos", "przedmiot-ksiezycowy-kwiat", "hpg-sercolist", "hpg-wino-narinocha", "hpg-wyciag-slonecznego-korzenia", "hpg-zielony-srodek-kojacy"]
+  },
+  {
+    "id": "hpg-sercolist",
+    "title": "Sercolist",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["elfy", "zioła", "smoki"],
+    "places": ["caledor"],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Cena": "1 ZK (łodyga)", "Obc.": "0", "Dostępność": "Egzotyczna" },
+    "summary": "Wysuszona łodyga spalana daje ostrą woń i jaskrawe światło. Smoczy jeźdźcy z Caledoru budzą nim smoki lub wzywają je do boju. **Smok, który wdycha dym, traci 1 Stan Zmęczenie.** Przebudzony Smok, który widzi lub czuje płonący Sercolist, **natychmiast go zauważa**. Smok współpracujący z Elfami rozumie wezwanie i może zareagować, ale może mieć za złe niepotrzebne lub nieuprzejme budzenie. Dzikie lub wrogie Smoki raczej nie okażą życzliwości.",
+    "refs": [
+      { "src": "helf-pg", "page": 36 }
+    ],
+    "see": ["hpg-ziola-ulthuanu", "hpg-smoki-asurowie"]
+  },
+  {
+    "id": "hpg-wino-narinocha",
+    "title": "Wino Narinocha",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["elfy", "alkohol", "yenlui"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Cena": "6/– (butelka)", "Obc.": "0", "Dostępność": "Ograniczona" },
+    "summary": "Za Caradryela Aevin Thornchanter, próbując okiełznać Ghyran, zmienił się w roślinę narinocha. 750 lat później Alaesir Greydawn rozproszył tę magię. Razem stworzyli wino ze sfermentowanych strąków narinochy. Zamiast upojenia wywołuje ono odprężenie i wizje.\n\nKto wypije kielich, wykonuje **Wymagający (+0) Test Mocnej Głowy**. Porażka daje zwykłe skutki alkoholu. Elfy, które musiałyby rzucać na tabelę „Śmierdzący ochlapus”, rzucają zamiast tego tutaj:\n\n| 1k10 | Efekt narinochy |\n|---|---|\n| 1–2 | Kojący miraż. Zyskujesz Yenlui (Jasne). Do wytrzeźwienia Testy Percepcji –1 PS. |\n| 3–4 | Niepokojąca iluzja. Zyskujesz Yenlui (Mroczne). Do wytrzeźwienia Testy Percepcji –1 PS. |\n| 5–6 | Kalejdoskopowe zamroczenie. Do wytrzeźwienia Testy Percepcji –4 PS. |\n| 7–8 | Wizja Annulii. Zyskujesz Yenlui (Zrównoważone). |\n| 9 | Sen o sielskim Avelornie. Zyskujesz Yenlui (Mroczne). Do wytrzeźwienia Testy Percepcji –2 PS. |\n| 10 | Koszmar o Mirai. Zyskujesz Yenlui (Mroczne). Do wytrzeźwienia Testy Percepcji –2 PS. |\n\n(Wynik 9 „Sen o sielskim Avelornie” daje Yenlui Mroczne także w oryginale, choć nazwa sugeruje Jasne; por. UWAGI.)",
+    "refs": [
+      { "src": "helf-pg", "page": 36 }
+    ],
+    "see": ["umiejetnosc-mocna-glowa", "hpg-ziola-ulthuanu", "hpg-yenlui"]
+  },
+  {
+    "id": "hpg-wyciag-slonecznego-korzenia",
+    "title": "Wyciąg ze słonecznego korzenia",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["elfy", "zioła", "choroby"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Cena": "2 ZK (fiolka)", "Obc.": "0", "Dostępność": "Ograniczona" },
+    "summary": "Tonik zdrowotny, który działa przy regularnym stosowaniu. Fiolka ma **10 dawek**; dawkę dodaje się do szklanki wody źródlanej. Kto wypije napój, przez **następny tydzień** ma **+20 do wszystkich Testów chroniących przed zarażeniem chorobą**.",
+    "refs": [
+      { "src": "helf-pg", "page": 37 }
+    ],
+    "see": ["hpg-ziola-ulthuanu"]
+  },
+  {
+    "id": "hpg-zielony-srodek-kojacy",
+    "title": "Zielony środek kojący",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["elfy", "zioła", "yenlui", "psychologia"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Cena": "1 ZK (fiolka)", "Obc.": "0", "Dostępność": "Rzadka" },
+    "summary": "Bladozielony płyn, którym Elfy uciszają pragnienia; fiolka to 1 dawka. Przez **12 godzin** po wypiciu Elf:\n- nie może wpaść w **Szał Bojowy**;\n- ma Yenlui **Zrównoważone**;\n- nie korzysta z premii wynikających ze **Snu lub Obsesji** (ale może ignorować ich kary);\n- może **przerzucać nieudane Testy Opanowania przeciw Strachowi lub Grozie**;\n- musi ignorować **Uprzedzenie, Wrogość i Nienawiść**.",
+    "refs": [
+      { "src": "helf-pg", "page": 37 }
+    ],
+    "see": ["hpg-yenlui", "psychologia-szal-bojowy", "psychologia-uprzedzenie", "psychologia-wrogosc", "psychologia-nienawisc"]
+  },
+  {
+    "id": "hpg-zaklete-przedmioty",
+    "title": "Zaklęte przedmioty z elfich targowisk",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["elfy", "artefakty", "ceny"],
+    "places": ["ulthuan", "saphery", "ellyrion", "eataine", "yvresse"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Potężne artefakty wymagają pracy maga lub kapłana Vaula. Na targowiskach trafiają się jednak przedmioty z pomniejszymi zaklęciami.\n\n| Przedmiot | Cena | Obc. | Dostęp. |\n|---|---|---|---|\n| Eteroskop | 350 ZK | 1 | Egzotyczna |\n| Pióro Płomiennego Feniksa | 300 ZK | 0 | Egzotyczna |\n| Pióro Mroźnego Feniksa | 400 ZK | 0 | Egzotyczna |\n| Laska z nightelmu | 500 ZK | 1 | Egzotyczna |\n| Laska z Wiecznego Gaju | 350 ZK | 1 | Rzadka |\n| Odłamek węzłowy | 700 ZK | 0 | Rzadka |\n\n- **Eteroskop** (z Białej Wieży, mosiężne tarcze i kryształowe soczewki): **Wymagający (+0) Test Wiedzy (Magia)** określa względne natężenie Wiatrów Magii w okolicy. **Trudny (–20)** wskazuje najbliższe skupisko konkretnego Wiatru.\n- **Pióro Płomiennego Feniksa** płonie przez około rok. Świeci jak latarnia i podpala jak pochodnia.\n- **Pióro Mroźnego Feniksa** jest lodowate przez około rok. Świeci jak świeca i chłodzi jak bryła lodu. Pióra cenią magowie, poszukiwacze przygód i kulty rozkoszy; o bezpieczny transport martwi się kupujący.\n- **Laska z nightelmu** (gaje Ellyrionu, w większości zniszczone przez Druchii): gdy właściciel jest celem zaklęcia z Tradycji **Czarownictwa, Demonologii, Nekromancji, Mrocznej Magii lub dowolnej Tradycji Chaosu**, traktuje się go, jakby miał **Odporność na Magię 3**. Bywa drzewcem broni drzewcowej.\n- **Laska z Wiecznego Gaju** (Eataine): wyrób przedmiotu z tego drewna ma **–4 PS**. Broń drzewcowa i łuki z niego mają **Wytrzymały 4**.\n- **Odłamek węzłowy** – resztka lub miniatura kamienia węzłowego z cząstką elfiej duszy. Sprzedaje się go tylko zaufanym. Wskazuje drogę do najbliższego kamienia węzłowego (nawigacja we mgłach Yvresse). Pomaga w medytacji Yenlui (s. 46). **Wymagający (+0) Test Modlitwy** pozwala wyczuć kierunek najbliższego kamienia.",
+    "refs": [
+      { "src": "helf-pg", "page": 37 }
+    ],
+    "see": ["cecha-stworzenia-odpornosc-na-magie", "hpg-yenlui"]
+  },
+  {
+    "id": "hpg-potega-morska",
+    "title": "Potęga morska Ulthuanu – załogi, taktyka, lordowie mórz",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["elfy", "żeglarstwo", "wojsko"],
+    "places": ["ulthuan", "lothern", "cothique", "gory-annulii"],
+    "groups": ["wysokie-elfy", "mroczne-elfy"],
+    "summary": "Asurscy żeglarze spędzają na morzu czas równy wielu ludzkim żywotom. Niektórzy to **Elfy Morskie** – rzadko schodzą na ląd i są bardziej lojalni flocie i **Mathlannowi** niż królestwom. Na okrętach służy **Straż Morska** (piechota morska), a na większych także morscy zwiadowcy. Przy abordażu okręty wystrzeliwują harpuny z linami, po których piechota przechodzi na wrogi pokład. Marynarze walczą akrobatycznie jak tancerze wojny z Athel Loren. Ulubiona taktyka to „uderz i uciekaj”.\n\nOkręty przewożą osobistości i wojska, eskortują kupców i wykonują misje (zgładzenie wrogów, odzyskanie artefaktów, wsparcie wypraw). Kapitanowie unikają jednak walki, bo **lasy gwiezdnych drzew kurczą się**, a Asurów ubywa.\n\n**Budowa:** każdy okręt powstaje z **jednego gwiezdnego drzewa** z gajów u podnóża Annulii. Szkutnik (leśnik, artysta i inżynier w jednym) wplata magię, która utrzymuje drewno przy życiu. Kapłanka maluje na kadłubie **Oko Ishy**, by Isha ułagodziła Mathlanna.\n\n**Dowództwo:** największymi flotami dowodzą wysoko urodzeni **lordowie mórz**, odpowiedzialni tylko przed królem. Najsłynniejszy jest **Aislinn** (kilka flot i Straż Morska Lothern, mistrz morskich mgieł). Admirałowie zwykle odpowiadają przed lordami mórz. Książę **Yrellian** (pierworodny Finubara) słucha tylko ojca i Aislinna. Z bratem Bel-Ahorem dowodzi flotą z dwoma ognistymi Smokami, **Symielem i Aragnirem**.\n\n**Skład floty:** smocze okręty prowadzą eskadry orlich i jastrzębich okrętów. Niektórym flotom towarzyszą Wielkie Orły i smoczy jeźdźcy. Flota Lothern ma **Przecinacze Chmur** – powietrzne rydwany ciągnięte przez Bystropióre Roki, które zwiadują dla admirała. Okręty **nie używają prochu**, tylko Balist Orlego Szponu. Morscy magowie i tkacze burz nawigują, chronią, ukrywają i naprawiają okręty oraz przyzywają potwory. Bez nich żegluga przez Zmienne Wyspy i magiczne mgły jest niezwykle trudna.",
+    "refs": [
+      { "src": "helf-pg", "page": 39 }
+    ],
+    "see": ["hpg-okrety-wojenne", "hpg-statki-kupieckie", "hpg-utrzymanie-porzadku"]
+  },
+  {
+    "id": "hpg-okrety-wojenne",
+    "title": "Okręty wojenne Wysokich Elfów (tabela), Smoczy Taran, Balista Orlego Szponu",
+    "category": "podroze",
+    "kind": "tabela",
+    "tags": ["elfy", "żeglarstwo", "okręty", "artyleria"],
+    "places": ["ulthuan", "cothique"],
+    "groups": ["wysokie-elfy"],
+    "summary": "| Okręt | Załoga | Żagle Sz (W) | Zwr | Rozmiar | Wt | Żyw | Ładowność | Cechy i ulepszenia |\n|---|---|---|---|---|---|---|---|---|\n| Smoczy okręt | 80 | 12 (30) | +2 PS | 55 | 75 | 260 | 600 | Opancerzony, Bomkliwer, Smoczy Taran |\n| Orli okręt | 45 | 12 (15) | +2 PS | 45 | 75 | 175 | 350 | Opancerzony, Bomkliwer |\n| Jastrzębi okręt | 20 | 10 (10) | +3 PS | 35 | 65 | 110 | 100 | Opancerzony, Bomkliwer |\n| Krwawy Jastrząb | 18 | 11 (8) | +3 PS | 30 | 60 | 90 | 75 | Bomkliwer |\n| Sokół | 15 | 9 (8) | +2 PS | 25 | 55 | 80 | 50 | Bomkliwer |\n\n**Dodatkowe prędkości** (ponad tabelę z *Morza Szponów*, s. 104):\n| Ruch | Metry na Rundę | Mile na godz. (przybl.) | Węzły (bardzo przybl.) | Mile na 2-godz. Zmianę | Mile na 8-godz. Zmianę |\n|---|---|---|---|---|---|\n| 11 | 22 | 8,5 | 7,5 | 17 | 66,5 |\n| 12 | 24 | 9 | 8 | 18 | 72 |\n\n**Smoczy Taran:** smoczy okręt ma po jednym taranie na każdym dziobie. Tarany są z prawdziwego srebra, hartowane w smoczym ogniu i kształtowane przez kapłanów Vaula. Przed Obrażeniami ze **zderzenia czołowego** okręt chroni w praktyce **15 PP**. Jeśli to on doprowadzi do zderzenia czołowego, dodaje **20 do Bonusu z Wytrzymałości** przy liczeniu współczynnika zderzenia.\n\n**Balista Orlego Szponu** (zamiast dział; silniejsza od zwykłej Balisty z *Morza Szponów*, s. 100): zasięg **150 m**, Obrażenia **+13**, Zalety **Celna lub Salwa 6, Obsada 2**, Wada **Przeładowanie 3**.\n\n**Klasy:**\n- **Smoczy okręt** – dwukadłubowy katamaran o dwóch masztach z wysokimi wieżami rufowymi. Każdy kadłub ma baterię dziobową i baterie burtowe. Budowano je tylko z gwiezdnych drzew **Anhara Draconis**, które Druchii spalili w Rozdarciu, więc nowych się nie buduje. Pierwszy, *Indraugnir*, książę Aeltherin podarował Morathi, a ta Malerionowi. Wypływają tylko na wojnę.\n- **Orli okręt** – trzon floty; po trzy baterie na burtę.\n- **Jastrzębi okręt** – zwrotny katamaran z Cothique przeciw łodziom Norsów, z podwójną baterią dziobową.\n- **Krwawy Jastrząb** – szybszy i słabszy wariant z płatem nośnym.\n- **Sokół** – patrole przybrzeżne i eskorta. Ma jedną baterię dziobową i młodą załogę. Patroluje Morze Wewnętrzne.",
+    "refs": [
+      { "src": "helf-pg", "page": 40 }
+    ],
+    "see": ["hpg-potega-morska", "hpg-statki-kupieckie", "cecha-broni-celna", "cecha-broni-salwa", "cecha-broni-przeladowanie", "dpg-machiny-wodne"]
+  },
+  {
+    "id": "hpg-statki-kupieckie",
+    "title": "Statki kupieckie Wysokich Elfów (tabela) i życie na okręcie",
+    "category": "podroze",
+    "kind": "tabela",
+    "tags": ["elfy", "żeglarstwo", "okręty", "handel"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "summary": "| Statek | Załoga | Sz żagl. (rejs) | Zwr. | Rozmiar | Wt | Żyw | Ładowność | Cechy |\n|---|---|---|---|---|---|---|---|---|\n| Albatros | 75 | 10 (30) | +1 PS | 50 | 65 | 200 | 700 | – |\n| Złoty Orzeł | 20 | 8 (10) | +1 PS | 40 | 65 | 150 | 450 | – |\n| Alka | 4 | 6 (2) | +1 PS | 20 | 40 | 65 | 50 | – |\n\n- **Albatros** – największy trimaran; przewozi wielkie ładunki lub całe armie i prawie nie da się go wywrócić. Ma baterię Orlich Szponów na dziobie i po dwie burtowe na każdym pływaku.\n- **Złoty Orzeł** („orzeł handlowy”) – jednokadłubowy kliper z jedną baterią na burtę. Na oceanie polega na eskorcie.\n- **Alka** – zwrotny kecz pasażerski na Morze Wewnętrzne i przybrzeżne rejsy.\n\n**Życie na okręcie:** załogi są poważne, zdyscyplinowane i ciche; głos podnoszą tylko, by przekrzyczeć wiatr. Spory rozstrzyga rzeczowa dyskusja. W sprawach honorowych toczy się **rytualny pojedynek bez przelewu krwi**. O świcie i zmierzchu kapitan lub szantymen (*Morze Szponów*, s. 66) prowadzi hymny do Mathlanna, Ishy i Asuryana. Lubiane są recytacje poezji, wykłady historyczne i żeglarskie menuety.",
+    "refs": [
+      { "src": "helf-pg", "page": 42 }
+    ],
+    "see": ["hpg-okrety-wojenne", "hpg-rody-kupieckie"]
+  },
+  {
+    "id": "hpg-handel",
+    "title": "Znaczenie handlu dla Asurów – Traktat o Przyjaźni i Handlu, handel z Krasnoludami i Ludźmi",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["elfy", "handel", "dyplomacja"],
+    "places": ["marienburg", "lothern", "cothique", "yvresse", "tiranoc", "barak-varr"],
+    "groups": ["wysokie-elfy", "krasnoludy", "ludzie"],
+    "summary": "**Traktat o Przyjaźni i Handlu:** Elfy mają handlować ze Starym Światem **wyłącznie przez Marienburg**. W zamian za ochronę i wyłączne prawa handlowe mają monopol na handel Marienburga z Nowym Światem.\n- **2444 KI:** pirat Otto Steinrach napadł na Yvresse. Aislinn w odwecie zablokował Marienburg i zatopił dziesiątki statków. Dyrektoriat zaczął potajemnie szukać własnej drogi do Nowego Świata.\n- **2455 KI:** Asurowie zatopili flotę Norsów płynącą na Marienburg, co poprawiło stosunki.\n\nKrólestwa Wewnętrzne przestrzegają traktatu. **Cothique, Yvresse i Tiranoc** handlują z każdym portem, a Lothern korzysta z luk w przepisach (szlaki do Kisleva, Imperium, Bretonnii, Estalii i Tilei). Traktat nosi imiona nieżyjącego Bel-Hathora i dawno zmarłego barona Westerlandu – tytułu, który już nie istnieje.\n\nNieco ponad **400 lat temu** Elfy otworzyły się na świat i handel rozkwitł. Cenią rzadkości: jedwab z Kitaju i krasnoludzkie zegary. Ich posiadanie przysparza poważania. Bogactwo nie kupi statusu, ale poszerza wpływy, zwłaszcza w Lothern. W Caledorze, Avelornie i Saphery kupiectwo niesie piętno – runa **horinar** oznacza i handel, i zepsucie.\n\n**Handel z Krasnoludami:** zaczął się za Bel Shanaara dzięki umowom Maleriona i skończył Wojną Brody (którą też rozpętał Malerion). Potem odbywał się tylko przez ludzkich pośredników. Dziś handluje garstka Krasnoludów z Barak Varr i Lothern.\n\n**Handel z Ludźmi:**\n- z Kitajem od **699 KI** (przyprawy, jedwab, jadeit);\n- z Indem przez Miasto Iglic, obecnie przez marienburski **Ród Ulliogtha**;\n- enklawy w **Al-Haikk i Copher** w Arabii (towary z Południowych Ziem).",
+    "refs": [
+      { "src": "helf-pg", "page": 41 }
+    ],
+    "see": ["hpg-rody-kupieckie", "hpg-stosunek-do-innych-ras"]
+  },
+  {
+    "id": "hpg-rody-kupieckie",
+    "title": "Elfie rody kupieckie",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["elfy", "handel", "szlachta", "intryga"],
+    "places": ["lothern", "yvresse", "cothique", "marienburg", "altdorf", "tor-alessi", "luccini"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Przedsiębiorstwo kupieckie to zwykle szlachecki ród, od którego bierze nazwę. Przykład: **Lady Merelia Deliander** prowadzi Ród Deliander z Tor Yvresse. Służba domowa pracuje jako rachmistrze i magazynierzy, a ród ma 5 statków dowodzonych przez dziedzicznych zaufanych sług.\n\nNajwiększe zyski daje sprzedaż Ludziom w Lothern, Marienburgu lub portach kupujących. Rody specjalizują się w towarach albo regionach. Inne pośredniczą: przewożą towary, ubezpieczają statki, dają zbrojną ochronę. Niewielu Asurów wozi towary w głąb lądu – ryzyko karawan i barek zostawiają nabywcom.\n\nNajwiększe rody mają floty i wpływy polityczne. **Ród Emeraldsea** z Lothern ma 30 statków i pomógł Finubarowi wstąpić na tron. Rywalizacja rodów jest zażarta, a spory załatwia się daleko od Ulthuanu, gdzie hańba mniej szkodzi. Narasta konflikt między **Elfią Radą Rodów Kupieckich** w Marienburgu a kupcami z Cothique i Lothern, którzy ignorują Traktat i handlują w Altdorfie, L'Anguille, Luccini i Magritcie. Agenci Emeraldsea podkopują na dworze Ród Ulliogtha z Marienburga („zwykłe Elfy Morskie”).",
+    "refs": [
+      { "src": "helf-pg", "page": 42 }
+    ],
+    "see": ["hpg-handel", "hpg-lothern-dwor-feniksa"]
+  },
+  {
+    "id": "hpg-smoki-asurowie",
+    "title": "Smoki i Asurowie – Smoczy Książęta i pieśni smoków",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["elfy", "smoki", "zaczepki-przygod"],
+    "places": ["caledor"],
+    "groups": ["wysokie-elfy", "mroczne-elfy"],
+    "summary": "Caledor Poskramiacz Smoków zawarł ze Smokami pakt przeciw Chaosowi – bez nich Asurowie by zginęli. Więź jest najsilniejsza w Caledorze. Większość Elfów widziała Smoka tylko z daleka (dobry omen, wart ukłonu) albo na wojnie. Weterani noszą runę **sarathai** (Smok Świata: opór i niezłomność). „Smok sam w sobie jest armią” – przysłowie caledorskie.\n\n**Smoczy Książęta:** niegdyś wszyscy byli **beith caradan** (przyjaciółmi bestii) i jeździli na ognistych smokach. Dziś niewielu umie przebudzić Smoka, więc większość jeździ konno. Wszyscy oni i ich wierzchowce noszą **Pancerz Smoczy**. Ci, którzy budzą Smoki, należą do najpotężniejszych władców. Ich temperament trzyma w ryzach tylko król i groźba wygnania.\n\n**Pieśni smoków:** obrzędy budzenia odprawia się w **Dolinie Smoków** w Górach Smoczego Grzbietu, dokąd książęta zabierają dzieci. Coraz mniej Smoków odpowiada, nawet przy bezbłędnym wykonaniu z pomocą Smoczych Magów. Recytacja wyczerpuje ciało i duszę. Caledorczycy ukrywają skalę tego zaniku i bronią smoczych jaj przed Druchii. Więź zmienia Elfa – pojawia się porywcza gwałtowność, która może skończyć się upojeniem niszczeniem. Tytuł **Mistrza Smoków** dostają tylko najsilniejsi wolą.\n\n**Zaczepka – Rozważania o honorze:** Asarnil Władca Smoków, najemnik ze smokiem **Deathfang**, chce wrócić do Caledoru. Jego ziemie dostał książę Eldarion Firewing. Stronnicy Asarnila chcą ujawnić prawdę o zaniku przebudzeń.",
+    "refs": [
+      { "src": "helf-pg", "page": 43 }
+    ],
+    "see": ["hpg-pancerz-smoczy", "hpg-sercolist", "stwor-smoki"]
+  }
+]

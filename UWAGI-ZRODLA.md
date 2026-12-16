@@ -117,3 +117,19 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 127 / 129 | Runa Mistrzowska Łamania, Runa Szczęścia | Opisy urwane w połowie zdania. | Uzupełniono z oryginału (broń przeciwnika zostaje zniszczona; punkty Szczęścia wracają w następnej sesji). |
 | 131 | Runy Inżynieryjne | Pod tym nagłówkiem stoją runy działające na „objętych sojuszników” (Spowolnienia, Zabijania Robactwa, mistrzowskie Wypędzenia Chaosu, Grimnira, Grungniego, Stromniego, Valai). | Zaliczono je do Run Ochronnych. |
 | 137–141 | Runy kapłanów | Listy run kultów wymieniają runy bez opisu w książce (np. Kruszenia, Zachowania, Ciepła, Ostrzeżenia, Wody, Uzdrowienia, Światła, Ciszy, Sygnału, Razu, Losu, Porozumiewania, Fortuny, Strachu). | Wymieniono je bez zasad. |
+
+## Wysokie Elfy – Podręcznik Gracza (helf-pg)
+
+| Strona | Miejsce | Problem | Co zrobiono |
+|---|---|---|---|
+| 9–18 | Nazwy postaci | Przekład używa „Malerion” (Malekith) i „Gotrek Gwiazdołomca”. Krasnoludy PG mają „Malekith” i „Gwiazdołamacz”. | Zachowano nazwy z każdej książki; w wpisach elfich dopisano odpowiedniki. |
+| 11 / 15 | Wojna Brody | Wersja elfia (wina Krasnoludów, ogolono jednego posła) różni się od krasnoludzkiej w Krasnoludy PG. | To różne perspektywy, nie błąd. Obie wersje zapisano w osobnych wpisach. |
+| 14–17 | List kupca | Daty nie idą po kolei (np. −4164 KI po wpisach z −2198). | Ułożono chronologicznie we wpisie. |
+| 34 | Tabela pancerzy | Wiersze hełmu otwartego i naramienników mają przesunięte Zalety. Hełm ithiltaenowy nie ma PP (tak samo w oryginale). | Zalety ułożono według wydania angielskiego, PP oznaczono jako brak. |
+| 36 | Wino Narinocha | Wynik 9 „Sen o sielskim Avelornie” daje Yenlui Mroczne, choć nazwa sugeruje Jasne (tak samo w oryginale). | Zapisano jak w tekście, z dopiskiem. |
+| 40, 42 | Odesłania | Odsyła do „Morza Szponów” (Sea of Claws), którego nie ma w źródłach Kompendium. | Odesłania zostawiono. |
+| 48 | Przykładowe Obsesje | Wiersze 5 i 6 zlały się w składzie. | Rozdzielono według wydania angielskiego. |
+| 52 / 53 | Starsi – Czas Stali | Przykład mówi o Punkcie „na Przeznaczenie i Bohatera”, a tabela – „na Przeznaczenie lub Odporność”. | Zapisano obie wersje; obowiązuje tabela. |
+| 59 | Tabela Profesji | W kolumnie Królestw Zewnętrznych wynik 91 mają i Gwardzista (89–91), i Rycerz (91–92) – tak samo w oryginale. | Zapisano jak w tekście, z dopiskiem. |
+| 60, 63 | Odesłania | Nieprzetłumaczony tytuł „Up In Arms” (polskie wydanie: Pod Bronią). | Zapisano „Pod Bronią”. |
+| 61 | Szlachcic | Odsyła do Krwi Aenariona na „stronie 61” – opis jest na s. 51. | Podano właściwą stronę we wpisie. |

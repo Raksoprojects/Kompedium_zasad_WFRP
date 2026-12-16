@@ -1,0 +1,228 @@
+[
+  {
+    "id": "hpg-droga-miecza",
+    "title": "Droga Miecza – Testy Tańca Miecza",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "magia", "yenlui"],
+    "places": ["saphery"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Techniki Tańca Miecza sięgają po odmianę Wysokiej Magii za pomocą **miecza dwuręcznego Hoetha**. Może je wykonywać tylko ktoś o czystym sercu i umyśle. Codziennie o wschodzie lub zachodzie słońca Mistrz Miecza odprawia rytuał oczyszczenia (30 podstawowych form), by utrzymać Yenlui. Podobno w odosobnionych koloniach przetrwała starsza odmiana, która zamiast miecza Hoetha używa zaczarowanego miecza rodowego z czasów Aenariona.\n\n**Test Tańca Miecza** = **Test Broni Białej (Dwuręczna)**.\n- Jeśli PS osiągnie wartość podaną w opisie techniki, wykonujesz ją.\n- Porażka: **tracisz całą Przewagę**.\n- Zdumiewająca Porażka: dodatkowo rzut w **Tabeli Ups!** (podręcznik podstawowy s. 160).\n\n**Trudność zależy od Yenlui:**\n- Zrównoważone: Wymagający (+0)\n- Jasne: Wymagający (+0)\n- Mroczne: **Bardzo Trudny (–30)**\n\n**Techniki (PS):** Rytuał Oczyszczenia 1, Lot Feniksa 1, Ścieżka Słońca 1, Ścieżka Mrozu 1, Ścieżka Burzy 1, Ścieżka Deszczu 2, Cienie Loeca 2, Ścieżka Jastrzębia 3, Ścieżka Spadającej Wody 3, Ostatnie Cięcie Mistrza 4.",
+    "refs": [
+      { "src": "helf-pg", "page": 68 },
+      { "src": "helf-pg", "page": 69 }
+    ],
+    "see": ["talent-hpg-taniec-miecza", "hpg-wielki-miecz-hoetha", "hpg-yenlui", "profesja-hpg-mistrz-miecza"]
+  },
+  {
+    "id": "talent-hpg-taniec-miecza",
+    "title": "Taniec Miecza (talent)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["elfy", "taniec mieczy", "magia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Maks.": "1" },
+    "summary": "Zgłębiłeś starożytną tradycję Tańca Miecza i możesz przyswajać jego techniki. Poznajesz technikę **Rytuał Oczyszczenia**. Każda kolejna technika kosztuje **100 PD za każdą technikę, którą już znasz** (przy 3 znanych następna kosztuje 300 PD).",
+    "refs": [
+      { "src": "helf-pg", "page": 68 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "talent-hpg-sztuki-walki",
+    "title": "Sztuki Walki (talent)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["elfy", "bijatyka", "walka"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Maks.": "Bonus z Walki Wręcz" },
+    "summary": "Mistrzowie Miecza uczą się wszystkich stylów walki bez broni, by „oduczyć się wszystkiego i stać się bezkształtnym”. Twoje ataki bez broni **tracą Wadę Tępa**. Z każdym kolejnym poziomem możesz w walce bez broni korzystać z jednej z Zalet: **Druzgocząca, Parująca, Dekoncentrująca, Szybka, Przekłuwająca, Precyzyjna, Ogłuszająca**. Gdy zaczyna się walka lub twoja Tura, wybierz jedną z tych Zalet na następną Turę.",
+    "refs": [
+      { "src": "helf-pg", "page": 68 }
+    ],
+    "see": ["profesja-hpg-mistrz-miecza"]
+  },
+  {
+    "id": "technika-hpg-rytual-oczyszczenia",
+    "title": "Rytuał Oczyszczenia (Taniec Miecza, PS 1)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "yenlui"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "1" },
+    "summary": "Przechodzisz przez trzydzieści zawiłych form i w ciągu kilku minut wpadasz w medytacyjny trans. Możesz przesunąć swoje Yenlui: **ku Jasnemu o wschodzie słońca, ku Mrocznemu o zachodzie**.",
+    "refs": [
+      { "src": "helf-pg", "page": 68 }
+    ],
+    "see": ["hpg-droga-miecza", "hpg-yenlui"]
+  },
+  {
+    "id": "technika-hpg-lot-feniksa",
+    "title": "Lot Feniksa (Taniec Miecza, PS 1)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "rzucanie"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "1" },
+    "summary": "Obracasz się i ciskasz miecz. Ostrze leci na **BS + BSW metrów** i trafia z Obrażeniami twojej broni. Atak ma Zaletę **Przekłuwająca**. Każdy +1 PS zwiększa zasięg i Obrażenia o 1. **Nie możesz użyć tej techniki, gdy jesteś Związany Walką.**",
+    "refs": [
+      { "src": "helf-pg", "page": 68 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "technika-hpg-sciezka-slonca",
+    "title": "Ścieżka Słońca (Taniec Miecza, PS 1)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "dowodzenie"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "1" },
+    "summary": "Stajesz się stalową nawałnicą, która dodaje otuchy wszystkim w pobliżu. Na **BSW Rund** zyskujesz **+1 poziom Talentu Wódz** (podręcznik podstawowy s. 147). Za każdy +1 PS możesz zyskać kolejny poziom Wodza albo wydłużyć czas o 1 Rundę.",
+    "refs": [
+      { "src": "helf-pg", "page": 68 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "technika-hpg-sciezka-mrozu",
+    "title": "Ścieżka Mrozu (Taniec Miecza, PS 1)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "rany krytyczne"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "1" },
+    "summary": "Celujesz w słabe punkty. Przez **BWW Rund** wszystkie twoje udane trafienia **ignorują 1 PP**. Przez ten czas wyniki rzutów w tabeli Ran Krytycznych rosną o **+10 za każdy +1 PS** w Teście Tańca Miecza.",
+    "refs": [
+      { "src": "helf-pg", "page": 69 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "technika-hpg-sciezka-burzy",
+    "title": "Ścieżka Burzy (Taniec Miecza, PS 1)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "obrona"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "1" },
+    "summary": "Przechwytujesz pociski jak spadające liście. Przez **BI Rund +1 Runda za każdy +1 PS** możesz przeciwstawiać się **wszystkim atakom dystansowym** Testem Broni Białej (Dwuręczna). Strzały się łamią, a kule z broni prochowej ostrze przecina na pół.",
+    "refs": [
+      { "src": "helf-pg", "page": 69 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "technika-hpg-sciezka-deszczu",
+    "title": "Ścieżka Deszczu (Taniec Miecza, PS 2)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "unik"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "2" },
+    "summary": "Wykręcasz się z linii ataków. Przez **BZw Rund** masz **+1 PS do Testów Uniku**. Każdy +1 PS w Teście Tańca Miecza daje kolejne +1 PS do Uniku i wydłuża czas o 1 Rundę.",
+    "refs": [
+      { "src": "helf-pg", "page": 69 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "technika-hpg-cienie-loeca",
+    "title": "Cienie Loeca (Taniec Miecza, PS 2)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "ruch"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "2" },
+    "summary": "Wchodzisz w „cieniopęd” i widać cię tylko jako rozmytą smugę. Pojawiasz się w odległości do **PS × Szybkość metrów** (co najmniej 5 m); przeszkody i teren utrudniają ruch jak zwykle. Każdy wróg, z którym byłeś Związany Walką, musi zdać **Wymagający (+0) Test Inicjatywy** albo otrzymuje Stan **Zaskoczenie**.",
+    "refs": [
+      { "src": "helf-pg", "page": 69 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "technika-hpg-sciezka-jastrzebia",
+    "title": "Ścieżka Jastrzębia (Taniec Miecza, PS 3)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "obrażenia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "3" },
+    "summary": "Ostrze wydaje przenikliwy świst. Wybierz cel w odległości do **BSW metrów**. Jeśli nie zda **Problematycznego (–10) Testu Odporności**, otrzymuje **10 + PS Testu Tańca Miecza Obrażeń** (z pominięciem pancerza, ale nie BWt) i **2 Stany Ogłuszenie**. Zabici osuwają się na ziemię z krwią sączącą się z uszu. Każdy +1 PS może zwiększyć zasięg i liczbę celów o 1.",
+    "refs": [
+      { "src": "helf-pg", "page": 69 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "technika-hpg-sciezka-spadajacej-wody",
+    "title": "Ścieżka Spadającej Wody (Taniec Miecza, PS 3)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "atak"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "3" },
+    "summary": "Kaskada ciosów: wykonujesz **po jednym ataku przeciw każdemu wrogowi**, z którym jesteś Związany Walką i który jest w zasięgu twojej broni. Przeciw wrogowi z Cechą **Rój** możesz wykonać **trzy ataki**.",
+    "refs": [
+      { "src": "helf-pg", "page": 69 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "technika-hpg-ostatnie-ciecie-mistrza",
+    "title": "Ostatnie Cięcie Mistrza (Taniec Miecza, PS 4)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["elfy", "taniec mieczy", "obrażenia"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "PS": "4" },
+    "summary": "Jeden płynny cios z nienaturalną szybkością. Przeciwnik musi zdać **Bardzo Trudny (–30) Test Uniku**, inaczej cios zadaje **+4 do twoich Obrażeń**. Każdy +1 PS w Teście Tańca Miecza dodaje kolejne +1.",
+    "refs": [
+      { "src": "helf-pg", "page": 69 }
+    ],
+    "see": ["hpg-droga-miecza"]
+  },
+  {
+    "id": "hpg-dostosowanie-profesji",
+    "title": "Dostosowanie Profesji z podręcznika do Wysokich Elfów z Ulthuanu",
+    "category": "profesje",
+    "kind": "zasada",
+    "tags": ["elfy", "profesje", "tworzenie postaci"],
+    "places": ["ulthuan", "lothern"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Wskazówki i drobne zmiany Profesji z podręcznika podstawowego dla Asurów z Ulthuanu:\n- **Gladiator** – walki pokazowe są zrytualizowane i eleganckie. Na 1. poziomie możesz zastąpić Talent Cios Poniżej Pasa Talentem **Finta**.\n- **Żołnierz** – służy zwykle w milicji obywatelskiej. Z *Pod Bronią* można wybrać specjalizację Łucznika lub Artylerzysty (powtarzalne miotacze bełtów). **Nie można wybrać Broni Zasięgowej (Prochowej).**\n- **Kawalerzysta** – zastąp Broń Zasięgową (Prochową) **Tropieniem**, a pistolet **elfim łukiem i 10 strzałami**. Z *Pod Bronią*: „Lekka Kawaleria” (patrole przybrzeżne w Ellyrionie, Nagarythe, Tiranoc). Na poziomie kapitana zastąp Broń Zasięgową (Prochową) **Sekretnymi Znakami (Zwiadowców)**, a parę pistoletów **magiczną bronią**.\n- **Rycerz** – zwykle **Srebrne Hełmy** (tylko szlachta, prawo do ithiltaen) pod dowództwem **Wysokich Hełmów**; najznakomitsi to **Smoczy Książęta** z Caledoru.\n- **Czarodziej** – niezależni magowie spoza Białej Wieży (por. s. 90). Na 2. poziomie **nie potrzebują licencji** (uznaliby to za zabawne lub obraźliwe). Uchodzą za tych, którym zabrakło czegoś, by zostać Magiem.\n- **Szlachcic** – **wysoko urodzeni (tariour)** pochodzą od Aenariona lub jego książąt-wojowników; tytuł księcia lub księżniczki mają z urodzenia i nie można go nadać. **Szlachta (toriour)** ma ziemię i tytuł od króla lub królowej; nadania są bardzo rzadkie, a tytuł brzmi lord lub lady. Na dziedzictwo można czekać stulecia. Szlachcic rzuca na Krew Aenariona.\n- **Sługa** – w Starym Świecie Elfy unikają tej roli, ale na Ulthuanie słudzy odgrywają kluczową rolę w dworskich intrygach.\n- **Zarządca** – w Królestwach Zewnętrznych **Status +1 na wszystkich poziomach** (nie w Wewnętrznych).\n- **Kuglarz** – kiepskie przedstawienie to zniewaga. Na Ulthuanie **Status +1 na wszystkich poziomach**.\n- **Wieśniak** – **kith**, rolnicy traktujący plony jako świętą powinność. W ludzkich oczach wyglądają zdrowo i nienagannie.\n- **Łowca Nagród** – uważa się za obywatelskiego stróża, który sprowadza zhańbionych zbiegów.\n- **Przewoźnik** – mniej liczni; eleganckie kutry i barki na rzekach z Annulii.\n- **Rzemieślnik** – uważa swój fach za sztukę i z czasem wplata subtelną magię. Na Ulthuanie rywalizuje zamiast zrzeszać się w gildiach i szuka mecenatu. Poziom 2: Etykieta (Członkowie Gildii) → **Etykieta (Szlachta)**, Licencja Gildii → **Patronat Wysoko Urodzonego**. Poziom 3: Sekretne Znaki (Gildii) → **Wiedza (Magia)**. Poziom 4 to **Dostojny Twórca** (zamiast Cechmistrza): Gildia → **Stanowisko na Dworze**.\n- **Kupiec** – zamiast gildii wiąże się z domem handlowym (Ród Emeraldsea, Ród Silvermont). Poziom 2: Licencja Gildii → **Przywilej Kupiecki**.\n- **Strażnik** – oddział milicji pilnujący pojedynków i hulanek. Straż Miejska Lothern ma kapitana Haisplinna, który nie znosi Niziołków.\n- **Pilot Rzeczny** – prowadzi statki przez zmienne kanały wokół Ulthuanu i zna terytoria potworów morskich.\n- **Marynarz** (Żeglarz) – profesja z podręcznika to nieokrzesani żeglarze ze Starego Świata. Dla załóg najlepszych okrętów: poziom 1 – Mocna Głowa i Broń Biała (Bijatyka) → **Atletyka** i **Broń Biała (Podstawowa)**; poziom 2 – Atletyka → **Intuicja**.\n- **Przemytnik** – omija opłaty domów kupieckich Lothern i przemyca artefakty, stworzenia i osoby.\n- **Doker** – tylko wśród Elfów Morskich; nisko ceniony, używa dźwigów i ludzkich tragarzy.\n- **Rajfur** – oferuje wyrafinowane przyjemności i zwykle głośno odcina się od Kultów Rozkoszy. Z *Pod Bronią* można zamiast tego wybrać **Markietana**.\n- **Szarlatan** – żeruje na obsesjach i naciąga nie-Elfy.\n- **Banita** – rzadki na Ulthuanie. Bandy z Nagarythe działają jako banici w Lustrii, Naggaroth i Norsce.\n- **Zabijaka** – zaczepia Ludzi i Krasnoludy w dzielnicy cudzoziemców w Lothern. Na poziomie 1 kastet → **miecz**.\n\n(Tekst PL odsyła do „Up In Arms” – to *Pod Bronią*.)",
+    "refs": [
+      { "src": "helf-pg", "page": 60 },
+      { "src": "helf-pg", "page": 61 },
+      { "src": "helf-pg", "page": 62 },
+      { "src": "helf-pg", "page": 63 }
+    ],
+    "see": ["profesja-gladiator", "profesja-zolnierz", "profesja-kawalerzysta", "profesja-rycerz", "profesja-czarodziej", "profesja-szlachcic", "profesja-sluzaca", "profesja-zarzadca", "profesja-kuglarka", "profesja-chlopka", "profesja-lowczyni-nagrod", "profesja-przewoznik", "profesja-rzemieslniczka", "profesja-kupiec", "profesja-straznik", "profesja-pilotka-rzeczna", "profesja-zeglarz", "profesja-przemytniczka", "profesja-doker", "profesja-rajfur", "profesja-szarlatan", "profesja-banita", "hpg-etykieta-szlachty"]
+  },
+  {
+    "id": "hpg-etykieta-szlachty",
+    "title": "Jak się zachowywać w szlachetnym towarzystwie (etykieta Asurów)",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["elfy", "etykieta", "szlachta"],
+    "places": ["ulthuan"],
+    "groups": ["wysokie-elfy"],
+    "summary": "Wszyscy Asurowie znają najważniejsze reguły nawet bez Talentu **Etykieta (Szlachta)**. Ci, którzy go mają, pamiętają też wyjątkowo niejasne zasady. Wybrane reguły:\n- Dotknięcie wysoko urodzonego bez jego wyraźnej zgody jest **zniewagą**.\n- Srebrny **ithiltaen** może nosić tylko Szlachcic. Założenie go bez wcześniejszej bitwy u boku Srebrnych Hełmów to poważne naruszenie etykiety.\n- Każdy szlachecki ród ma **rodowy miecz** przekazywany od nobilitacji, często z czasów Aenariona – artefakt lub zwykłą broń, liczy się symbol. Można go nosić wszędzie na Ulthuanie. **Utrata miecza okrywa hańbą** cały ród.\n- Szlachcic **nigdy nie podaje ani nie proponuje jedzenia** – to oznaka służalczości.",
+    "refs": [
+      { "src": "helf-pg", "page": 61 }
+    ],
+    "see": ["hpg-lothern-dwor-feniksa", "hpg-dostosowanie-profesji"]
+  }
+]

@@ -106,6 +106,11 @@ _Brak._
 - [Podręcznik główny] **Przewaga (podstawka)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 164 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Przewaga w walce na dużą skalę – Przewaga Grupowa (Ekran MG, opcja)** – Ekran Mistrza Gry – broszura, s. 7 (`Sources/4ed/Ekran Mistrza Gry Broszura.pdf`)
 
+### rasa-wysokie-elfy
+
+- [Podręcznik główny] **Wysokie Elfy (Asurowie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 27–28 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Pochodzenie Wysokich Elfów – Umiejętności i Talenty rasowe wg królestwa** – Wysokie Elfy – Podręcznik Gracza, s. 54 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 55 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+
 ### testy-automatyczne
 
 - [Homebrew [dom]] **HR-004 Rzut 96–00 zawsze porażką** – Pomoc gracza A4, s. 1 (`Sources/4ed/Pomoce/Pomoc_gracza_A4.pdf`)
