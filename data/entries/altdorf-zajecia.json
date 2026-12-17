@@ -1,0 +1,72 @@
+[
+  {
+    "id": "zajecie-altdorf-pokuta",
+    "title": "Pokuta (Zajęcie w Altdorfie) – pielgrzymka pokutna, usuwanie Punktów Grzechu",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "sigmar", "grzech", "pielgrzymki", "modlitwa", "altdorf"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara"],
+    "summary": "Altdorf to serce Imperium i centrum kultu Sigmara – mimo świeckich rozrywek wyznawcy znajdują tu duchowe ukojenie. Sigmaryci, którzy upadli w łasce, często odbywają **pielgrzymkę pokutną** do Altdorfu, by odnowić wiarę i siły. Kto już jest w Altdorfie, może przejść jedną z wielu świętych ścieżek (podobno śladami Sigmara lub jego oddanych wyznawców).\n\n**Zasada:** po odbyciu odpowiedniej pielgrzymki wykonaj **Przeciętny (+20) Test Modlitwy**.\n- **Sukces:** usuń **1 Punkt Grzechu**, a przy **Imponującym Sukcesie (+4 PS)** lub lepszym – **2**.\n- **Porażka:** pierwszego dnia następnej przygody masz **1 Stan Zmęczenia** (fizyczne i duchowe wyczerpanie).\n- **Pech (Fumble):** zamiast tego rzuć na **Gniew Bogów** (WFRP s.218).",
+    "refs": [
+      { "src": "altdorf", "page": 219 }
+    ],
+    "see": ["altdorf-kulty-w-miescie", "stany-zmeczenie"]
+  },
+  {
+    "id": "zajecie-altdorf-trening-nietypowej-broni",
+    "title": "Trening z nietypową bronią (Zajęcie w Altdorfie) – opanowanie unikatowej broni",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "broń", "unikat", "broń biała", "broń zasięgowa", "altdorf"],
+    "places": ["altdorf"],
+    "groups": [],
+    "summary": "Niektóre bronie są tak nietypowe, że nowy właściciel musi długo ćwiczyć, by je opanować – np. mało kto wykorzysta w pełni **nóż do rzucania Magnin** „Brudnego” Haralda. Nauczyciele pomogą tylko trochę; prawdziwe mistrzostwo wymaga żmudnych prób i błędów.\n\n**Zasada:** po tym Zajęciu wykonaj **Trudny (–10) Test Broni Białej lub Broni Zasięgowej** w specjalizacji broni, którą chcesz opanować. **Sukces:** opanowałeś broń. **Porażka:** kolejna próba dopiero w następnym okresie między przygodami.",
+    "refs": [
+      { "src": "altdorf", "page": 219 }
+    ],
+    "see": ["bn-altdorf-harald-kleindienst", "zajecie-trening-walki", "zajecie-szkolenie"]
+  },
+  {
+    "id": "zajecie-altdorf-badanie-przedmiotu-magicznego",
+    "title": "Badanie przedmiotu magicznego (Zajęcie w Altdorfie) – tabela wyników Testu Badań Naukowych",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "artefakty", "badania naukowe", "zepsucie", "altdorf"],
+    "places": ["altdorf"],
+    "groups": [],
+    "summary": "BG mogą trafiać na przedmioty magiczne. Działanie bywa oczywiste albo daje efekty bierne, nawet gdy nie rozumie się funkcji; niektóre jednak działają tylko po wypowiedzeniu hasła, wykonaniu gestów lub rozwiązaniu innej zagadki. Specjaliści od pochodzenia artefaktów bywają drodzy lub niegodni zaufania. BG z umiejętnością **Badania Naukowe** może sam spróbować poznać cechy i kaprysy artefaktu – często ryzykownie.\n\n**Zasada:** wykonaj **Trudny (–10) Test Badań Naukowych**:\n\n| Wynik | Rezultat | Czego się dowiadujesz |\n|---|---|---|\n| +6 PS lub więcej | Zdumiewający Sukces | Dokładne zbadanie przedmiotu: wiesz, jak wykorzystać pełnię jego możliwości, i znasz wszystkie kaprysy i zagrożenia związane z użyciem. |\n| +4 do +5 | Imponujący Sukces | jw. |\n| +2 do +3 | Sukces | Poznajesz główne przeznaczenie artefaktu i sposób jego aktywacji. |\n| +0 do +1 | Nieznaczny Sukces | jw. |\n| –0 do –1 | Nieznaczna Porażka | Nie dowiadujesz się niczego przydatnego. |\n| –2 do –3 | Porażka | jw. |\n| –4 do –5 | Imponująca Porażka | Nieudolne obchodzenie się z artefaktem powoduje groźne skażenie magiczne: nie dowiadujesz się niczego i musisz zdać Test na **Umiarkowaną ekspozycję na Zepsucie**. |\n| –6 lub mniej | Zdumiewająca Porażka | jw. |",
+    "refs": [
+      { "src": "altdorf", "page": 219 }
+    ],
+    "see": ["zajecie-porada", "zajecie-zglebianie-wiedzy"]
+  },
+  {
+    "id": "zajecie-altdorf-badania-w-kolegium",
+    "title": "Badania w Kolegium (Zajęcie w Altdorfie) – tańsze zapamiętywanie zaklęć",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "kolegia magii", "zaklęcia", "doświadczenie", "badania naukowe", "altdorf"],
+    "places": ["altdorf-polnoc"],
+    "groups": ["magowie"],
+    "summary": "Kolegia Magii to główne skarbnice ludzkiej wiedzy magicznej w Imperium. Licencjonowani czarodzieje mogą odwiedzić swoją alma mater i korzystać z bibliotek i laboratoriów, by badać teorię i technikę magii – to pozwala łatwiej powtarzać i zapamiętywać zaklęcia.\n\n**Zasada:** wykonaj **Wymagający (+0) Test Badań Naukowych**. Każdy **+PS** pozwala zapamiętać jedno zaklęcie za **100 PD mniej** niż normalnie (minimum **100 PD**). Aby skorzystać ze zniżki, musisz kupić zaklęcia **od razu**.\n\nNie przyda się nowym czarodziejom, którzy jeszcze nie zapamiętali tylu zaklęć, ile wynosi ich **Bonus z Inteligencji** – ale doświadczeni magowie chętnie wpadają do Kolegiów odświeżyć dawno zapomniane lekcje.",
+    "refs": [
+      { "src": "altdorf", "page": 220 }
+    ],
+    "see": ["altdorf-hexxerbezrik", "altdorf-magia-w-miescie", "zajecie-zglebianie-wiedzy"]
+  },
+  {
+    "id": "zajecie-altdorf-mecenat",
+    "title": "Mecenat (Zajęcie w Altdorfie) – inwestycja w dramatopisarza, tabela wyników",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["pomiędzy przygodami", "zajęcia", "teatr", "pieniądze", "reputacja", "wycena", "altdorf"],
+    "places": ["altdorf"],
+    "groups": [],
+    "summary": "W Altdorfie mnóstwo aktorów, artystów i szarlatanów zabiega o bogatego mecenasa. Podczas Zajęcia **Oszczędzanie (bank)** (WFRP s.196) w Altdorfie możesz zamiast tego zainwestować w obiecującego dramatopisarza – to dobry sposób na reputację mecenasa sztuki, a czasem nawet odzyskasz pieniądze.\n\n**Zasada:** jak przy inwestowaniu, Zajęcie bierzesz **dwa razy** – raz przy inwestycji (**co najmniej 5 zk**), drugi raz przy próbie odzyskania. Przy odzyskiwaniu wykonaj **Wymagający (+0) Test Wyceny** (jak dobrego autora znalazłeś) i sprawdź tabelę:\n\n| Wynik | Rezultat |\n|---|---|\n| +6 PS lub więcej | Sztuka to natychmiastowy klasyk, a nawet drobni mecenasi uchodzą za wnikliwych sponsorów. W następnej przygodzie możesz **odwracać dowolne Testy Ogłady** wobec miłośników teatru. Inwestycja wraca z dodatkowymi **20%**. |\n| +3 do +5 PS | Umiarkowany sukces. Możesz **odwrócić jeden Test Ogłady** w następnej przygodzie wobec miłośnika sztuki. Inwestycja wraca. |\n| +0 do +2 PS | Sztuka uchodzi za nieco pedantyczną, ale bilety się sprzedają. Możesz **odwrócić jeden Test Ogłady** wobec miłośnika sztuki. Wraca **połowa** inwestycji. |\n| –0 do –2 PS | Nieliczni widzowie uważają sztukę za niezmiernie nudną. Inwestycja przepada. |\n| –3 do –5 PS | Sztuka jest obraźliwie zła, a kilka nieprzemyślanych żartów ze szlachty nie trafia. Inwestycja przepada, a urażony szlachcic przysięga **pojedynek każdemu sponsorowi**. |\n| –6 PS lub mniej | Katastrofa – może nieprzemyślany przekręt podatkowy albo rytuał Chaosu przebrany za sztukę. Zwracasz uwagę **Królewskiego Inspektora Podatkowego** Altdorfu albo miejscowego **łowcy czarownic** – ty wybierasz. |",
+    "refs": [
+      { "src": "altdorf", "page": 220 }
+    ],
+    "see": ["zajecie-oszczedzanie", "altdorf-teatr-vargra-breughla"]
+  }
+]

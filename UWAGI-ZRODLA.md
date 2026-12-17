@@ -138,3 +138,21 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 100–109 | Profesje kapłańskie | Kapłanów nie ma w Tabeli losowej Klasy i Profesji, więc książka nie podaje ich Klasy. | Przyjęto Klasę Maga (Uczeni), z którego się do nich wchodzi. |
 | 121 | Powszechne formy Dźwigni | Wynik 41 występuje w dwóch przedziałach (37–41 i 41–43) – tak samo w oryginale. | Zapisano jak w tekście, z dopiskiem. |
 | 126 | Tabela Komplikacji | Nagłówek „1k10”, a przedziały 01–00 wymagają 1k100. | Zapisano 1k100. |
+
+## Altdorf: Korona Imperium (altdorf, wydanie angielskie – przekład własny)
+
+| Strona | Miejsce | Problem | Co zrobiono |
+|---|---|---|---|
+| 22 / 82 | Adalmann von Hopfberg | Rozdział 2 umieszcza Lorda Mórz w Wielkim Hospicjum (od 15 lat nie bywa na radach). Rozdział 5 każe mu dowodzić z Domu Admiralicji. | Zapisano obie wersje w odpowiednich wpisach. |
+| 107 | Kupiec z Markt an der Wand | Ogłada 10 i Int 23 nie pasują do Umiejętności rzędu 80. | Zapisano jak w tekście, z dopiskiem o prawdopodobnym błędzie druku. |
+| 113 | Pałac von Königswaldów | Duch Schlichtera jest „noseless” (beznosy). To nie literówka od „headless”. | Zapisano „beznosy”. |
+| 133 | Hattie Adler | Linijka Cech zawiera i Rozmiar, i osobną cechę „Duży”. | Zapisano jak w tekście, z dopiskiem. |
+| 136 | Honoria Kohle | Linijka Cech jest identyczna z profilem Hattie Adler. | Zapisano jak w tekście, z dopiskiem o błędzie druku. |
+| 181 / 183 | Napierśnik Myrmidii | Tabela tawern przypisuje lokal Rybom. Opis mówi, że Ryby go odbiły, ale trzymają go Haki. | Zapisano obie informacje, z dopiskiem w tabeli. |
+| 187 | Dom Feniksa | Lokal opisano w rozdziale Fishemarkt, ale tekst mówi o wyprawie „do East Endu”. | Zapisano jak w tekście. |
+| 209 / 212 | Nazwiska szpiegów | „Gason” obok „Gaston D'Albuisse” oraz „Nastassia” obok „Natassia” Hess. | Przyjęto Gaston i Nastassia. |
+| 216 | Parzący Ćwiek | Wyposażenie Katariny wymienia ćwiek dwa razy i odsyła do „sidebar on page @@” (niewypełniony odsyłacz). Ramka stoi na tej samej stronie. | Ćwiek zapisano raz, z zasadą z ramki. |
+| 217 | Doktor Festus | Odsyłacz „see page @@” nie jest wypełniony. | Pominięto odsyłacz. |
+| 218 | Gridli Ahlquist | Pod nagłówkiem „Witchcraft” stoją głównie zaklęcia Tajemne (Pancerz Eteru, Wybuch, Pocisk, Przeskok i in.) obok zaklęć Czarownictwa. | Zapisano listę jak w tekście, z dopiskiem. |
+| 219 | Badanie przedmiotu magicznego | Pod tabelą wyników jest podpis „Patronage Result Table” (należy do tabeli Mecenatu ze s. 220). | Tabelę przypisano do właściwego Zajęcia. |
+| 185 | Wino Snów | Dodatkowe efekty (talenty, +30 do Intuicji, Punkt Szczęścia) zależą od **nieudanego** Testu Mocnej Głowy. | Zapisano jak w tekście. |
