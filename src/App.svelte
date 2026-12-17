@@ -1,6 +1,7 @@
 <script lang="ts">
   import { app, loadData, route, setTheme, user } from "./lib/app.svelte";
   import SearchPalette from "./components/SearchPalette.svelte";
+  import BackNav from "./components/BackNav.svelte";
   import Start from "./views/Start.svelte";
   import CategoryView from "./views/CategoryView.svelte";
   import EntryView from "./views/EntryView.svelte";
@@ -57,6 +58,7 @@
   <header class="top">
     <button class="icon only-mobile" aria-label="Menu" onclick={() => (navOpen = !navOpen)}>☰</button>
     <a href="#/" class="brand"><span class="logo">⚜</span> Kompendium <span class="muted">WFRP 4ed</span></a>
+    <BackNav />
     <button class="search-btn" onclick={() => (paletteOpen = true)}>
       <span>🔍 Szukaj zasad, miejsc, tagów…</span><kbd>Ctrl K</kbd>
     </button>

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { app, byId, go, searchEntries } from "../lib/app.svelte";
+  import { app, byId, go, goBack, historyLabel, nav, searchEntries } from "../lib/app.svelte";
   import { fold } from "../lib/fold";
 
   let { onclose }: { onclose: () => void } = $props();
@@ -8,6 +8,9 @@
   let input: HTMLInputElement;
 
   interface Hit { href: string; label: string; kind: string; icon: string; sub?: string }
+
+  /** Ostatnio oglądane widoki (najnowsze pierwsze). */
+  const recent = $derived(nav.history.map((h, i) => ({ h, i, ...historyLabel(h) })).reverse());
 
   const hits = $derived.by((): Hit[] => {
     const data = app.data;
@@ -82,6 +85,18 @@
     {:else if q.trim().length >= 2}
       <p class="muted small pad">Brak trafień w skrótach. <button class="btn small" onclick={() => choose()}>Szukaj dalej</button></p>
     {:else}
+      {#if recent.length}
+        <ul>
+          <li class="muted small pad">Ostatnio oglądane</li>
+          {#each recent as r (r.h)}
+            <li>
+              <button onclick={() => { goBack(r.i); onclose(); }}>
+                <span class="ic">{r.icon}</span><span class="lbl">{r.label}</span>
+              </button>
+            </li>
+          {/each}
+        </ul>
+      {/if}
       <p class="muted small pad">Wpisz co najmniej 2 znaki. Polskie znaki są opcjonalne, literówki wybaczane. ↑↓ wybór, Enter otwórz, Esc zamknij.</p>
     {/if}
   </div>

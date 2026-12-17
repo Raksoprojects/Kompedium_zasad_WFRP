@@ -124,7 +124,7 @@
   {/if}
 
   <article class="card summary gap">
-    <Markdown text={entry.summary} />
+    <Markdown text={entry.summary} self={entry.id} />
   </article>
   {/if}
 

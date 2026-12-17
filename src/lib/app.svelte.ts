@@ -2,6 +2,8 @@
 import type MiniSearch from "minisearch";
 import { deriveKey, loadKey, open, storeKey, verifyKey } from "./crypto";
 import { emptyState, normalizeState, type UserState } from "./merge";
+import { buildLinker, type Linker } from "./autolink";
+import { HISTORY_MAX, normHash, pushHistory } from "./history";
 import { resolveTopic, type Policy } from "./resolve";
 import { buildEntryIndex, buildFullTextIndex, type EntryDoc, type SectionDoc } from "./search";
 import { syncState, type SyncConfig } from "./sync";
@@ -24,11 +26,78 @@ function parseHash(): Route {
   return { view: view || "start", arg: decodeURIComponent(rest.join("/")), query: new URLSearchParams(qs ?? "") };
 }
 export const route = $state<Route>(parseHash());
-window.addEventListener("hashchange", () => {
+
+// ---------- historia (cofanie do 8 widoków wstecz) ----------
+const LS_HISTORY = "kompendium.history";
+function readHistory(): string[] {
+  try {
+    const h = JSON.parse(localStorage.getItem(LS_HISTORY) ?? "[]");
+    return Array.isArray(h) ? h.filter((x) => typeof x === "string").slice(-HISTORY_MAX) : [];
+  } catch {
+    return [];
+  }
+}
+export const nav = $state({ history: readHistory() });
+let goingBack = false;
+
+window.addEventListener("hashchange", (ev) => {
+  if (!goingBack) nav.history = pushHistory(nav.history, new URL(ev.oldURL).hash, location.hash);
+  goingBack = false;
+  localStorage.setItem(LS_HISTORY, JSON.stringify(nav.history));
   Object.assign(route, parseHash());
   window.scrollTo(0, 0);
 });
 export const go = (hash: string) => (location.hash = hash);
+
+/** Cofa do i-tego widoku z historii (domyślnie ostatniego); nowsze wpisy znikają. */
+export function goBack(i = nav.history.length - 1): void {
+  const target = nav.history[i];
+  if (!target) return;
+  nav.history = nav.history.slice(0, i);
+  if (normHash(target) === normHash(location.hash)) {
+    localStorage.setItem(LS_HISTORY, JSON.stringify(nav.history));
+    return;
+  }
+  goingBack = true;
+  location.hash = target;
+}
+
+/** Czytelna etykieta widoku z historii. */
+export function historyLabel(hash: string): { icon: string; label: string } {
+  const [path, qs] = hash.replace(/^#\/?/, "").split("?");
+  const [view, ...rest] = path.split("/");
+  const arg = decodeURIComponent(rest.join("/"));
+  const d = app.data;
+  switch (view || "start") {
+    case "e": {
+      const e = byIdMap.get(arg);
+      const c = d?.categories.find((x) => x.id === e?.category);
+      return { icon: c?.icon ?? "📄", label: e?.title ?? arg };
+    }
+    case "szukaj":
+      return { icon: "🔍", label: `„${new URLSearchParams(qs ?? "").get("q") ?? ""}”` };
+    case "k": {
+      const c = d?.categories.find((x) => x.id === arg);
+      return { icon: c?.icon ?? "📂", label: c?.label ?? arg };
+    }
+    case "tag":
+      return { icon: "🏷️", label: arg ? `#${arg}` : "Tagi" };
+    case "miejsca":
+      return { icon: "🗺️", label: d?.places.find((p) => p.id === arg)?.name ?? "Miejsca" };
+    case "grupy":
+      return { icon: "🛡️", label: d?.groups.find((g) => g.id === arg)?.name ?? "Grupy i kulty" };
+    case "warianty":
+      return { icon: "⚖️", label: "Warianty zasad" };
+    case "konflikty":
+      return { icon: "⚠️", label: "Konflikty" };
+    case "zrodla":
+      return { icon: "📚", label: "Źródła" };
+    case "ustawienia":
+      return { icon: "⚙️", label: "Ustawienia" };
+    default:
+      return { icon: "🏠", label: "Start" };
+  }
+}
 
 // ---------- dane ----------
 export const app = $state({
@@ -42,7 +111,10 @@ export const app = $state({
 
 let byIdMap = new Map<string, Entry>();
 let entryIndex: MiniSearch<EntryDoc> | null = null;
+let linker: Linker = { re: null, ids: [] };
 export const byId = (id: string) => byIdMap.get(id);
+/** Słownik automatycznych odnośników w treści wpisów. */
+export const getLinker = () => linker;
 export const searchEntries = (q: string) => entryIndex?.search(q) ?? [];
 
 export async function loadData(): Promise<void> {
@@ -52,6 +124,7 @@ export async function loadData(): Promise<void> {
     const data = (await res.json()) as DataIndex;
     byIdMap = new Map(data.entries.map((e) => [e.id, e]));
     entryIndex = buildEntryIndex(data);
+    linker = buildLinker(data);
     app.data = data;
     await restoreKey();
   } catch (e) {
