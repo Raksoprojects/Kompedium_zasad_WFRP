@@ -3,7 +3,7 @@ import type MiniSearch from "minisearch";
 import { deriveKey, loadKey, open, storeKey, verifyKey } from "./crypto";
 import { emptyState, normalizeState, type UserState } from "./merge";
 import { buildLinker, type Linker } from "./autolink";
-import { HISTORY_MAX, normHash, pushHistory } from "./history";
+import { HISTORY_MAX, normHash, pushHistory, stepBack, stepForward, type NavStacks } from "./history";
 import { resolveTopic, type Policy } from "./resolve";
 import { buildEntryIndex, buildFullTextIndex, type EntryDoc, type SectionDoc } from "./search";
 import { syncState, type SyncConfig } from "./sync";
@@ -29,37 +29,53 @@ export const route = $state<Route>(parseHash());
 
 // ---------- historia (cofanie do 8 widoków wstecz) ----------
 const LS_HISTORY = "kompendium.history";
-function readHistory(): string[] {
+const LS_FORWARD = "kompendium.forward";
+function readStack(key: string): string[] {
   try {
-    const h = JSON.parse(localStorage.getItem(LS_HISTORY) ?? "[]");
+    const h = JSON.parse(localStorage.getItem(key) ?? "[]");
     return Array.isArray(h) ? h.filter((x) => typeof x === "string").slice(-HISTORY_MAX) : [];
   } catch {
     return [];
   }
 }
-export const nav = $state({ history: readHistory() });
-let goingBack = false;
+/** `history` – wstecz, `forward` – dalej (po cofnięciu); w obu najbliższy widok jest ostatni. */
+export const nav = $state({ history: readStack(LS_HISTORY), forward: readStack(LS_FORWARD) });
+let moving = false;
+
+function saveNav() {
+  localStorage.setItem(LS_HISTORY, JSON.stringify(nav.history));
+  localStorage.setItem(LS_FORWARD, JSON.stringify(nav.forward));
+}
 
 window.addEventListener("hashchange", (ev) => {
-  if (!goingBack) nav.history = pushHistory(nav.history, new URL(ev.oldURL).hash, location.hash);
-  goingBack = false;
-  localStorage.setItem(LS_HISTORY, JSON.stringify(nav.history));
+  if (!moving) {
+    nav.history = pushHistory(nav.history, new URL(ev.oldURL).hash, location.hash);
+    nav.forward = [];
+  }
+  moving = false;
+  saveNav();
   Object.assign(route, parseHash());
   window.scrollTo(0, 0);
 });
 export const go = (hash: string) => (location.hash = hash);
 
-/** Cofa do i-tego widoku z historii (domyślnie ostatniego); nowsze wpisy znikają. */
+function moveTo(s: NavStacks & { target?: string }) {
+  if (s.target === undefined) return;
+  nav.history = s.back;
+  nav.forward = s.forward;
+  if (normHash(s.target) === normHash(location.hash)) return saveNav();
+  moving = true;
+  location.hash = s.target;
+}
+
+/** Cofa do i-tego widoku z historii (domyślnie ostatniego); bieżący i pominięte idą na stos „dalej”. */
 export function goBack(i = nav.history.length - 1): void {
-  const target = nav.history[i];
-  if (!target) return;
-  nav.history = nav.history.slice(0, i);
-  if (normHash(target) === normHash(location.hash)) {
-    localStorage.setItem(LS_HISTORY, JSON.stringify(nav.history));
-    return;
-  }
-  goingBack = true;
-  location.hash = target;
+  moveTo(stepBack({ back: nav.history, forward: nav.forward }, normHash(location.hash), i));
+}
+
+/** Przechodzi do j-tego widoku ze stosu „dalej” (domyślnie najbliższego). */
+export function goForward(j = nav.forward.length - 1): void {
+  moveTo(stepForward({ back: nav.history, forward: nav.forward }, normHash(location.hash), j));
 }
 
 /** Czytelna etykieta widoku z historii. */
@@ -111,7 +127,7 @@ export const app = $state({
 
 let byIdMap = new Map<string, Entry>();
 let entryIndex: MiniSearch<EntryDoc> | null = null;
-let linker: Linker = { re: null, ids: [] };
+let linker: Linker = { byFirst: new Map(), size: 0 };
 export const byId = (id: string) => byIdMap.get(id);
 /** Słownik automatycznych odnośników w treści wpisów. */
 export const getLinker = () => linker;

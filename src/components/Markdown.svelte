@@ -9,36 +9,62 @@
 
   /** Elementy, w których nie tworzymy odnośników. */
   const NO_LINK = new Set(["A", "CODE", "PRE", "H1", "H2", "H3", "H4"]);
+  /** Bloki wyznaczające kontekst (etykieta listy działa w obrębie bloku). */
+  const BLOCK = new Set(["P", "LI", "TD", "TH", "DD", "DT", "BLOCKQUOTE"]);
+
+  /** Nagłówek kolumny tabeli dla komórki. */
+  function columnHeader(cell: Element): string | undefined {
+    if (cell.tagName !== "TD") return undefined;
+    const row = cell.parentElement;
+    const table = cell.closest("table");
+    if (!row || !table) return undefined;
+    const idx = Array.prototype.indexOf.call(row.children, cell);
+    const head = table.querySelector("thead tr") ?? table.querySelector("tr");
+    return head?.children[idx]?.textContent ?? undefined;
+  }
 
   function autolink(html: string, selfId: string): string {
     const linker = getLinker();
-    if (!linker.re) return html;
+    if (!linker.size) return html;
     const tpl = document.createElement("template");
     tpl.innerHTML = html;
     const me = byId(selfId);
     // Nie linkuj do siebie ani do innych wariantów tej samej zasady.
-    const skip = new Set<string>([selfId, ...(me?.topic ? (app.data?.topics[me.topic] ?? []) : [])]);
+    const skip = new Set<string>(
+      [selfId, ...(me?.topic ? (app.data?.topics[me.topic] ?? []) : [])].map((id) => `e:${id}`)
+    );
     const walker = document.createTreeWalker(tpl.content, NodeFilter.SHOW_TEXT);
     const nodes: Text[] = [];
     for (let n = walker.nextNode(); n; n = walker.nextNode()) nodes.push(n as Text);
+    // tekst bloku przed bieżącym węzłem (węzły idą w kolejności dokumentu)
+    const seen = new Map<Element | null, string>();
     for (const node of nodes) {
       let p = node.parentElement;
       let blocked = false;
-      for (; p; p = p.parentElement) if (NO_LINK.has(p.tagName)) { blocked = true; break; }
+      let block: Element | null = null;
+      for (; p; p = p.parentElement) {
+        if (NO_LINK.has(p.tagName)) blocked = true;
+        if (!block && BLOCK.has(p.tagName)) block = p;
+      }
+      const prefix = seen.get(block) ?? "";
+      seen.set(block, (prefix + node.data).slice(-300));
       if (blocked) continue;
-      const segs = linkSegments(node.data, linker, skip);
-      if (segs.length === 1 && !segs[0].id) continue;
+      const segs = linkSegments(node.data, linker, skip, {
+        prefix,
+        header: block ? columnHeader(block) : undefined
+      });
+      if (segs.length === 1 && !segs[0].href) continue;
       const frag = document.createDocumentFragment();
       for (const s of segs) {
-        if (!s.id) {
+        if (!s.href) {
           frag.append(s.text);
           continue;
         }
-        const target = byId(s.id);
         const a = document.createElement("a");
-        a.href = `#/e/${target ? effectiveFor(target).id : s.id}`;
+        const target = s.key?.startsWith("e:") ? byId(s.key.slice(2)) : undefined;
+        a.href = target ? `#/e/${effectiveFor(target).id}` : s.href;
         a.className = "autolink";
-        a.title = target?.title ?? "";
+        a.title = s.title ?? "";
         a.textContent = s.text;
         frag.append(a);
       }
