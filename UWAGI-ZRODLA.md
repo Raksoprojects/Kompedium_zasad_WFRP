@@ -184,3 +184,6 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 29 | Heinrich Todbringer | Zaleta „Druzgoczący” zamiast „Druzgocząca”. | Zapisano Druzgocząca. |
 | 29 | Katarina Todbringer | „Wiedza (Heraldyka) 4 5”. | Przyjęto 45. |
 | 22, 33 | Zuntermein, Wasmeier | „Magia Chaosu (Tzeentcha)” obok „Magia Chaosu (Tzeentch)”; „Wasmaiera” zamiast „Wasmeiera”. | Zapisano jak w tekście; nazwisko Wasmeier. |
+| 37 | Sterowiec – pilotowanie | Wystarczy dowolne Żeglarstwo (−3 PS bez Wiedzy (Inżynier)); Krasnoludy – Podręcznik Gracza wymaga Żeglarstwa (Machiny Latające). | Obowiązuje Krasnoludy PG; kara IwR jako dodatkowy modyfikator (notka we wpisie). |
+| 41 | Nordlandzkie powstanie | „wynijające” zamiast „wymijające”. | Poprawiono. |
+| 44 | Nagrody, rozdz. 1 | „Y PD za poradzenie sobie z obsługą wyrzutni rakiet” – brak liczby PD. | Zapisano bez liczby. |
