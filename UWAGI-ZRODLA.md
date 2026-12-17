@@ -156,3 +156,18 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 218 | Gridli Ahlquist | Pod nagłówkiem „Witchcraft” stoją głównie zaklęcia Tajemne (Pancerz Eteru, Wybuch, Pocisk, Przeskok i in.) obok zaklęć Czarownictwa. | Zapisano listę jak w tekście, z dopiskiem. |
 | 219 | Badanie przedmiotu magicznego | Pod tabelą wyników jest podpis „Patronage Result Table” (należy do tabeli Mecenatu ze s. 220). | Tabelę przypisano do właściwego Zajęcia. |
 | 185 | Wino Snów | Dodatkowe efekty (talenty, +30 do Intuicji, Punkt Szczęścia) zależą od **nieudanego** Testu Mocnej Głowy. | Zapisano jak w tekście. |
+
+## Rogaty Szczur (rs)
+
+| Strona | Miejsce | Problem | Co zrobiono |
+|---|---|---|---|
+| 33 / 75 | Kapłan Morra | Raz „Yergard”, raz „Yegard” Weill. | Przyjęto Yegard. |
+| 17, 33, 59, 62–68 | Karl Zeitenalter | Dwie pisownie: „Zeitenalter” i „Zeigenalter”. | Zapisano obie, z dopiskiem. |
+| 60 | Sala tortur | Odsyła do Tabeli niebezpieczeństw „na stronie 57”, a tabela jest na s. 22. | Podano właściwą tabelę we wpisie. |
+| 115 | Kordon | Odsyła do intrygi z prochem „patrz strona 100”, a opis Habichta i Valerii jest na s. 112. | Wskazano właściwy rozdział. |
+| 115 | Hildegunda | „Test Teologii” – takiej Umiejętności nie ma; chodzi o Wiedzę (Teologia). | Zapisano Wiedzę (Teologia). |
+| 118 | Druga noc | „Wymagający (+20) Test Odporności” – nazwa i modyfikator się nie zgadzają. | Zapisano bez modyfikatora, z dopiskiem. |
+| 128 | Kordon | „Emmeline” obok „Emmiline” von Kärzburdger. | Przyjęto Emmiline. |
+| 134 | Pędzipiarg | Umiejętność „Walka Wręcz (Podstawowa)” – w podręczniku jest Broń Biała. | Zapisano jak w tekście. |
+| 153 | Schemat powiązań | „Snikket” zamiast „Snikkit”. | Przyjęto Snikkit. |
+| 8 | Broń spaczeniowa | Profile pistoletu i muszkietu spaczeniowego różnią się od Imperialnego Zwierzyńca. | Wspólny temat; obowiązuje wersja z Rogatego Szczura (uwzględnia amunicję). |
