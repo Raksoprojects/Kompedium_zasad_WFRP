@@ -187,3 +187,9 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 37 | Sterowiec – pilotowanie | Wystarczy dowolne Żeglarstwo (−3 PS bez Wiedzy (Inżynier)); Krasnoludy – Podręcznik Gracza wymaga Żeglarstwa (Machiny Latające). | Obowiązuje Krasnoludy PG; kara IwR jako dodatkowy modyfikator (notka we wpisie). |
 | 41 | Nordlandzkie powstanie | „wynijające” zamiast „wymijające”. | Poprawiono. |
 | 44 | Nagrody, rozdz. 1 | „Y PD za poradzenie sobie z obsługą wyrzutni rakiet” – brak liczby PD. | Zapisano bez liczby. |
+| 55 | Podsłuchiwanie | Kwestia Fassbindera podpisana „Quintus Zuntermein”. | Przypisano Quintusowi Fassbinderowi. |
+| 75, 121 | Notatka Hugo, Młockarze | W notatce „Fiona Młocarka”, w rozdz. 9 kapitan Młockarzy to „Fione Brecht”. | Zapisano obie formy; to prawdopodobnie ta sama osoba (pseudonim). |
+| 103 | Patroni misji | „Holzkurg” zamiast „Holzkrug”. | Poprawiono. |
+| 119 | Hans Knees | „Pest Percepcji” zamiast „Test Percepcji”. | Poprawiono. |
+| 140 | Nocny całun | Zasięg „Liczba metrów równa Bonusowi z Siły” – w pozostałych zaklęciach Małego ŁOOOMOTU! Zasięg zależy od Siły Woli. | Zapisano jak w tekście z adnotacją. |
+| 156 | Niebieski strachulec | Cechy wypisane pod nagłówkiem „Talenty”. | Zapisano jako Cechy. |
