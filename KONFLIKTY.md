@@ -435,6 +435,12 @@ _Brak._
 - [Oficjalne] **Włamywacz – wariant Profesji Złodzieja** – Zwinne Stopy, Lekkie Palce, s. 30 (`Sources/4ed/Przetłumaczone_dodatki/Zwinne_Stopy_Lekkie_Palce_PL.pdf`)
 - [Oficjalne] **Defraudant – wariant Profesji Złodzieja i losowe interesy** – Zwinne Stopy, Lekkie Palce, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Zwinne_Stopy_Lekkie_Palce_PL.pdf`)
 
+### bron-spaczeniowa-skavenow
+
+- [Oficjalne] **Skaveńska broń zasięgowa – pistolet, flinta i muszkiet spaczeniowy, kula trującego wichru; Zaleta Spaczeniowa** – Rogaty Szczur, s. 8 (`Sources/4ed/Rogaty_Szczur.pdf`)
+- [Oficjalne] **Muszkiet spaczeniowy (skaveni)** – Imperialny Zwierzyniec, s. 94 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Oficjalne] **Pistolet spaczeniowy (skaveni)** – Imperialny Zwierzyniec, s. 94 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+
 ### poscig
 
 - [Modyfikacje podstawki] **Skomplikowane pościgi (Pod Bronią)** – Pod Bronią, s. 128–130 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)

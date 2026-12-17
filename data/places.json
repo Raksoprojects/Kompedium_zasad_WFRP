@@ -54,7 +54,6 @@
   { "id": "tor-alessi", "name": "Tor Alessi", "type": "dawna kolonia elfów", "parent": "bretonnia", "aliases": ["L'Anguille"] },
   { "id": "naggaroth", "name": "Naggaroth", "type": "kraina" },
   { "id": "lustria", "name": "Lustria", "type": "kontynent" },
-
   { "id": "gory-szare", "name": "Góry Szare", "type": "góry", "parent": "stary-swiat" },
   { "id": "karak-azgaraz", "name": "Karak Azgaraz", "type": "twierdza krasnoludów", "parent": "gory-szare" },
   { "id": "karak-kadrin", "name": "Karak Kadrin", "type": "twierdza krasnoludów", "parent": "gory-krainca-swiata" },
@@ -66,7 +65,6 @@
   { "id": "wieza-czarny-kamien", "name": "Wieża Czarny Kamień", "type": "twierdza", "parent": "koslawy-korytarz" },
   { "id": "zamek-drachenfels", "name": "Zamek Drachenfels", "type": "ruiny", "parent": "gory-szare" },
   { "id": "helspire", "name": "Helspire", "type": "ruiny", "parent": "przelecz-uderzajacego-topora" },
-
   { "id": "hagerkryby", "name": "Hägerkryby", "type": "góry", "parent": "reikland", "aliases": ["Hagerkryby"] },
   { "id": "wzgorza-skaag", "name": "Wzgórza Skaag", "type": "wzgórza", "parent": "reikland" },
   { "id": "vorbergland", "name": "Vorbergland", "type": "region", "parent": "reikland", "aliases": ["Suden Vorbergland", "Ogród Ranalda"] },
@@ -85,7 +83,6 @@
   { "id": "mierzeje-altdorfskie", "name": "Mierzeje Altdorfskie", "type": "bagna", "parent": "reikland" },
   { "id": "moczary-reiker", "name": "Moczary Reiker", "type": "bagna", "parent": "reikland" },
   { "id": "trzesawiska-uhland", "name": "Trzęsawiska Uhland", "type": "bagna", "parent": "reikland", "aliases": ["Krukogłazy"] },
-
   { "id": "altdorf", "name": "Altdorf", "type": "miasto", "parent": "reikland", "aliases": ["Reikdorf"] },
   { "id": "altdorf-poludnie", "name": "Altdorf – Południowy Brzeg", "type": "część miasta", "parent": "altdorf", "aliases": ["Southbank"] },
   { "id": "altdorf-east-end", "name": "Altdorf – East End", "type": "część miasta", "parent": "altdorf" },
@@ -106,7 +103,6 @@
   { "id": "weissbruck", "name": "Weissbruck", "type": "miasto", "parent": "reikland" },
   { "id": "wheburg", "name": "Wheburg", "type": "miasto", "parent": "vorbergland" },
   { "id": "baronia-bohrn", "name": "Baronia Böhrn", "type": "domena", "parent": "vorbergland", "aliases": ["Siedlung"] },
-
   { "id": "dwor-steirlicha", "name": "Dwór Steirlicha", "type": "twierdza", "parent": "hagerkryby" },
   { "id": "kamien", "name": "Kamień (więzienie)", "type": "twierdza", "parent": "rzeka-reik" },
   { "id": "klasztor-swietego-slowa", "name": "Klasztor Świętego Słowa", "type": "miejsce święte", "parent": "reikwald" },
@@ -117,7 +113,6 @@
   { "id": "krag-czarnego-kamienia", "name": "Krąg Czarnego Kamienia", "type": "ruiny", "parent": "reikland" },
   { "id": "lorlay", "name": "Lorlay", "type": "miejsce", "parent": "rzeka-reik" },
   { "id": "spiewajace-kamienie", "name": "Śpiewające Kamienie", "type": "ruiny", "parent": "reikland" },
-
   { "id": "middenheim", "name": "Middenheim", "type": "miasto", "parent": "middenland" },
   { "id": "carroburg", "name": "Carroburg", "type": "miasto", "parent": "middenland" },
   { "id": "lustrzane-bagna", "name": "Lustrzane Bagna", "type": "bagna", "parent": "middenland" },
@@ -141,5 +136,13 @@
   { "id": "karak-hirn", "name": "Karak Hirn", "type": "twierdza krasnoludów", "parent": "gory-czarne" },
   { "id": "skarbce", "name": "Skarbce", "type": "góry", "parent": "stary-swiat" },
   { "id": "karak-izor", "name": "Karak Izor", "type": "twierdza krasnoludów", "parent": "skarbce" },
-  { "id": "karak-norn", "name": "Karak Norn", "type": "twierdza krasnoludów", "parent": "gory-szare" }
+  { "id": "karak-norn", "name": "Karak Norn", "type": "twierdza krasnoludów", "parent": "gory-szare" },
+  { "id": "gory-srodkowe", "name": "Góry Środkowe", "type": "góry", "parent": "middenland" },
+  { "id": "karak-skygg", "name": "Karak Skygg", "type": "twierdza krasnoludów", "parent": "gory-srodkowe" },
+  { "id": "mosiezna-twierdza", "name": "Mosiężna Twierdza", "type": "twierdza", "parent": "gory-srodkowe" },
+  { "id": "hovelhof", "name": "Hovelhof", "type": "miasto", "parent": "middenland" },
+  { "id": "hohenfahrt", "name": "Hohenfahrt", "type": "wieś", "parent": "middenland" },
+  { "id": "unterfraus", "name": "Unterfraus", "type": "wieś", "parent": "middenland" },
+  { "id": "gladbeich", "name": "Gladbeich", "type": "wieś", "parent": "middenland" },
+  { "id": "middenheim-podziemia", "name": "Podziemne Miasto Middenheim", "type": "dzielnica", "parent": "middenheim" }
 ]
