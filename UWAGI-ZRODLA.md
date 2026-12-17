@@ -171,3 +171,16 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 134 | Pędzipiarg | Umiejętność „Walka Wręcz (Podstawowa)” – w podręczniku jest Broń Biała. | Zapisano jak w tekście. |
 | 153 | Schemat powiązań | „Snikket” zamiast „Snikkit”. | Przyjęto Snikkit. |
 | 8 | Broń spaczeniowa | Profile pistoletu i muszkietu spaczeniowego różnią się od Imperialnego Zwierzyńca. | Wspólny temat; obowiązuje wersja z Rogatego Szczura (uwzględnia amunicję). |
+
+## Imperium w Ruinie (iwr)
+
+| Strona | Miejsce | Uwaga | Decyzja |
+|---|---|---|---|
+| 18 | Kultysta Chaosu | „Broń Ręcza” zamiast „Broń Ręczna”. | Poprawiono. |
+| 18 | Fanatyk religijny | Umiejętność „Broń (Podstawowa) 55” – brak słowa „Biała”. | Zapisano Broń Biała (Podstawowa). |
+| 19 | Sierżant | Brak przecinka między „Broń Zasięgowa (Prochowa) 65” a „Dowodzenie 60”. | Poprawiono. |
+| 23 | Wolfgang | „Wiedza (Inżynier)” – zapewne „Wiedza (Inżynieria)”. | Zapisano jak w tekście. |
+| 27 | Hermann von Feilbach | „Herman” obok „Hermann”; „Holswiga‑Schliensteina” zamiast „Holswig‑Schliestein”. | Przyjęto Hermann i Holswig‑Schliestein. |
+| 29 | Heinrich Todbringer | Zaleta „Druzgoczący” zamiast „Druzgocząca”. | Zapisano Druzgocząca. |
+| 29 | Katarina Todbringer | „Wiedza (Heraldyka) 4 5”. | Przyjęto 45. |
+| 22, 33 | Zuntermein, Wasmeier | „Magia Chaosu (Tzeentcha)” obok „Magia Chaosu (Tzeentch)”; „Wasmaiera” zamiast „Wasmeiera”. | Zapisano jak w tekście; nazwisko Wasmeier. |

@@ -1,0 +1,359 @@
+[
+  {
+    "id": "iwr-dramatis-personae",
+    "title": "Imperium w Ruinie: Dramatis Personae – kto jest kim na dworach Altdorfu i Middenheim",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "kampania", "polityka", "szlachta", "szpiegostwo", "tzeentch", "kultyści"],
+    "places": ["altdorf", "middenheim", "nuln", "nordland", "ostland"],
+    "groups": ["kultysci-chaosu", "tzeentch", "kult-sigmara", "kult-ulryka"],
+    "summary": "Rozdział przedstawia najważniejsze postacie kampanii z profilami, celami, wiedzą, **błędnymi przekonaniami i słabościami** oraz **stronnictwem** (zagorzali / umiarkowani sigmaryci lub ulrykanie, neutralni) – używaj ich przy ocenie reakcji na działania BG (por. Tabela Lojalności).\n\n**Altdorf**\n- **Liepmund Holzkrug** – Dostojny Ambasador, szef wewnętrznego kręgu **Czarnej Komnaty**; z niechęci do rodu Holswig‑Schliestein podsyca kryzys (sfabrykowane dowody przeciw Jungfreudom). Umiarkowany sigmaryta.\n- **Immanuel‑Ferrand Holswig‑Schliestein** – wuj Imperatora, Wielki Kanclerz, szef Graukappen; zwolennik władzy absolutnej, manipulowany przez Zuntermeina. Umiarkowany sigmaryta.\n- **Yann Zuntermein** – pomocnik Holzkruga i zarazem **Magister Magistri altdorfskiej Purpurowej Dłoni** (Ordo Terribilis); chce zrobić z księcia Wolfganga marionetkę. Agent Henrik Kappelmuller nie pozwala Imperatorowi wyzdrowieć.\n- **Książę koronny Wolfgang Holswig‑Abenhauer** – wychowany przez Dziewięcioro Oczu; w rzeczywistości przygotowany przez Kastora Lieberunga i Gideona jako naczynie dla **Sheerargetru**.\n- **Volkmar „Ponury” von Hindenstern** – Arcykanonik, zagorzały sigmaryta, łowca Chaosu, ślepy na intrygi pod nosem.\n- **Wielki Teogonista Yorri XV** – ostrożny, boi się schizmy; ufa Królewskim Doradcom.\n- **Hermann von Feilbach** – rycerz Czarnej Komnaty, **sobowtór chorego Karla‑Franza I** z podróbką Ghal‑Maraza.\n- **Emmanuelle von Liebwitz** – elektorka Nuln; szuka pretekstu do zajęcia **Sudenlandu** (coś mrocznego dzieje się w **Pfeildorfie**); od razu poznała, że „Imperator” to sobowtór.\n\n**O chorobie Imperatora i sobowtórze wiedzą:** Holzkrug, Immanuel‑Ferrand, Zuntermein, Wolfgang, Volkmar, Yorri XV, Hermann i Emmanuelle.\n\n**Middenheim**\n- **Graf Borys Todbringer** – coraz pewniejszy siebie, przychylny BG po Szarej Eminencji, zniecierpliwiony Altdorfem (Edykt o Mutantach, przejęcie Ubersreiku); podejrzewa, że Altdorf wspiera zbuntowanych Nordlandczyków.\n- **Todbringerowie:** prawowity syn **Stefan** (chory, pod opieką lekarza), dzieci z nieprawego łoża **baron Heinrich** (poseł, sieć szpiegów) i **Katarina „Księżniczka”** (cel zamachu).\n- **Ar‑Ulryk Emil Valgeir** – były wielki mistrz Białego Wilka, następca skompromitowanego brata Jarricka; pobłaża **Synom Ulryka**. Zagorzały ulrykanin.\n- **Vieran Thugenheim** – preceptor Rycerzy Pantery, przyjaciel Grafa; zazdrosny o pozycję BG.\n\n**Północ i pogranicze**\n- **Malthe Barthelm** – nordlandzki rajtar zradykalizowany przez Wasmeiera; zamierza uderzyć w Katarinę.\n- **Karl‑Heinz Wasmeier** – upadły Magister Magistri z Middenheim, zbiegły z Fauschlagu; organizuje powstanie w Nordlandzie i zamach na Katarinę; Zuntermein uważa go za obciążenie.\n- **Pułkownik Reikhardt Sievers** – dowódca Imperialnych Ostlandczyków, ostrzega przed orkami gromadzącymi się na Złych Ziemiach za Przełęczą Czarnego Ognia; podatny na wpływ Gideona, jeśli BG nie uwolnią Sheerargetru.",
+    "refs": [
+      { "src": "iwr", "page": 17 },
+      { "src": "iwr", "page": 20, "pageEnd": 34 }
+    ],
+    "see": ["iwr-typowe-profile", "bn-iwr-liepmund-holzkrug", "bn-iwr-immanuel-ferrand", "bn-iwr-yann-zuntermein", "bn-iwr-wolfgang", "bn-iwr-volkmar", "bn-iwr-yorri-xv", "bn-iwr-emmanuelle", "bn-iwr-hermann-von-feilbach", "bn-iwr-borys-todbringer", "bn-iwr-heinrich-todbringer", "bn-iwr-katarina-todbringer", "bn-iwr-emil-valgeir", "bn-iwr-vieran-thugenheim", "bn-iwr-malthe-barthelm", "bn-iwr-wasmeier", "bn-iwr-reikhardt-sievers", "iwr-dziewiecioro-oczu", "iwr-lojalnosc-i-daty"]
+  },
+  {
+    "id": "iwr-typowe-profile",
+    "title": "Typowe profile Imperium w Ruinie – kultysta, fanatyk, chłop, służba, rycerze, żołnierz, sierżant",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "kultyści", "rycerze", "wojsko", "szlachta"],
+    "places": ["imperium"],
+    "groups": ["kultysci-chaosu", "kult-ulryka", "kult-sigmara"],
+    "summary": "Gotowe profile do wielokrotnego użytku w kampanii.\n\n**Kultysta Chaosu (Srebro 2)** – Purpurowa Dłoń mści się na „Kastorze Lieberungu i jego wspólnikach”; co trzeci ma kuszę, reszta miecze i topory.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 40 | 35 | 35 | 34 | 35 | 34 | 35 | 41 | 30 | 13 |\n\n**Umiejętności:** Atletyka 45, Broń Biała (Podstawowa) 50, Broń Zasięgowa (Kusza) 50, Opanowanie 51, Percepcja 44, Unik 45. **Cechy:** Broń (Broń Ręczna) +7, Pancerz (1, Skórzana kurta), Strzelanie (Kusza) +9 (60), Wrogość (Kastor i jego przyjaciele). **Wyposażenie:** skórzana kurta, Broń Ręczna (miecz albo topór), kusza i 12 bełtów, 2k10 s.\n\n**Fanatyk religijny (Brąz 1)** – zdeterminowany pielgrzym dowolnej wiary.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 30 | 40 | 40 | 35 | 35 | 35 | 30 | 35 | 30 | 15 |\n\n**Umiejętności:** Atletyka 55, Broń Biała (Podstawowa) 55, Opanowanie 45, Unik 45, Zastraszanie 50. **Talenty:** Nieubłagany, Szał Bojowy. **Cechy:** Broń (Broń Ręczna) +8, Nienawiść (Wrogowie wiary), Uprzedzenie (Ci, którzy nie podzielają jego wiary). **Wyposażenie:** 1k10 p, inne wg MG.\n- **Synowie Ulryka:** Talent Wściekły Atak, Broń Biała (Podstawowa) 60.\n- **Sigmaryccy biczownicy:** Talent Berserkerska Szarża; Broń Biała (Podstawowa) zamień na Broń Biała (Korbacz); Cecha Broń (Korbacz) +9.\n\n**Chłop (Brąz 2)** – uchodźcy, wieśniacy, paranoiczni chłopi; nie muszą być wrodzy, ale reagują na zagrożenie.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 30 | 40 | 40 | 30 | 40 | 30 | 30 | 30 | 30 | 15 |\n\n**Umiejętności:** Atletyka 50, Broń Biała (Podstawowa) 45, Targowanie 40. **Cechy:** Broń (Topór) +8, Pancerz (1, Skórzany kaftan). **Wyposażenie:** skórzany kaftan, Broń Ręczna (topór), 2k10 p.\n\n**Służący (Srebro 1)** – plotkują, donoszą szpiegom i ostrzegają panów.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 30 | 30 | 40 | 40 | 40 | 40 | 30 | 30 | 30 | 30 | 15 |\n\n**Umiejętności:** Atletyka 50, Broń Biała (Podstawowa) 35, Percepcja 50, Skradanie (Miasto) 50, Unik 50. **Cechy:** Broń (Sztylet) +6. **Wyposażenie:** sztylet, 1k10 s.\n\n**Starszy służący (Srebro 3)** – pokojówki, kamerdynerzy, zarządcy, wyczuleni na zagrożenia.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | 30 | 45 | 45 | 45 | 45 | 35 | 40 | 40 | 35 | 16 |\n\n**Umiejętności:** Atletyka 55, Broń Biała (Podstawowa) 40, Opanowanie 45, Percepcja 60, Skradanie (Miasto) 60, Unik 55. **Talenty:** Ogłuszenie. **Cechy:** Broń (Miecz) +8, Pancerz (1, Skórzana kurta). **Wyposażenie:** skórzana kurta, Broń Ręczna (miecz), 3k10 s.\n\n**Rycerz (Srebro 5)** – elita, zwykle szlachta; świątynie sponsorują rycerzy świątynnych także z plebsu.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 50 | 30 | 50 | 35 | 50 | 45 | 35 | 30 | 40 | 40 | 15 |\n\n**Umiejętności:** Atletyka 55, Broń Biała (Kawaleryjska) 60, Broń Biała (Podstawowa) 60, Jeździectwo (Konie) 60, Leczenie 40, Opanowanie 50, Unik 55, Zastraszanie 60. **Talenty:** Silny Cios, Urodzony w Siodle. **Cechy:** Broń (Miecz) +10, Broń (Kopia) +12, Pancerz (4, Pełna zbroja płytowa i kolcza). **Wyposażenie:** rumak bojowy, pełna zbroja płytowa i kolcza, kopia, Broń Ręczna (miecz), 5k10 s.\n- **Rycerze Pantery** (Imperialna Jedność; w Middenheim lojalni wobec Todbringerów): w obronie Todbringerów Talenty Nieubłagany i Pomocny.\n- **Rycerze Białego Wilka:** walczą bez hełmów – przy trafieniu w głowę nie działa Cecha Pancerz; Broń Biała (Dwuręczna) 60, Broń (Młot Bojowy) +12.\n- **Rycerze Płonącego Serca:** byli kapłani Sigmara – Cecha Cuda (Sigmar) z Cudami: Aura odwagi, Młot Sigmara, Płomień wiary.\n- **Gwardia Reiklandu** (strażnicy rodziny Imperatora): Talenty Pomocny, Władcza Postura, Żelazna Wola.\n- **Szlachcice:** użyj profilu rycerza bez Cech Broń (Kopia) i Pancerz.\n\n**Starszy rycerz (Złoto 2)** – dowódcy oddziałów, pierwsi rycerze, kapitanowie‑kapłani, preceptorzy.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 55 | 30 | 60 | 35 | 55 | 55 | 35 | 30 | 50 | 40 | 17 |\n\n**Umiejętności:** Atletyka 65, Broń Biała (Kawaleryjska) 70, Broń Biała (Podstawowa) 70, Dowodzenie 55, Jeździectwo (Konie) 70, Leczenie 55, Opanowanie 60, Unik 65, Zastraszanie 75. **Talenty:** Niewzruszony, Silny Cios, Urodzony w Siodle. **Cechy:** Broń (Miecz) +11, Broń (Kopia) +13, Pancerz (4, Pełna zbroja płytowa i kolcza). **Wyposażenie:** rumak bojowy, pełna zbroja płytowa i kolcza, kopia, Broń Ręczna (miecz), 2 zk.\n\n**Żołnierz (Srebro 3)** – zwykle miecz albo kusza; gwardziści i strażnicy miejscy dodatkowo Percepcja 55.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 45 | 35 | 40 | 40 | 30 | 30 | 30 | 40 | 30 | 15 |\n\n**Umiejętności:** Atletyka 40, Broń Biała (Drzewcowa) 55, Broń Biała (Podstawowa) 55, Broń Zasięgowa (Kusza) 55, Opanowanie 50, Unik 40. **Cechy:** Broń (Miecz) +7, Broń (Halabarda) +7, Strzelanie (Kusza) +9 (60), Pancerz (2, Kaftan kolczy). **Wyposażenie:** kaftan kolczy, Broń Ręczna (miecz), kusza i 12 bełtów albo halabarda, 3k10 s.\n\n**Sierżant (Srebro 5)** – dowódcy w armii.\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 55 | 55 | 35 | 45 | 40 | 30 | 30 | 30 | 50 | 40 | 16 |\n\n**Umiejętności:** Atletyka 40, Broń Biała (Podstawowa) 75, Broń Zasięgowa (Prochowa) 65, Dowodzenie 60, Intuicja 55, Opanowanie 60, Percepcja 55, Unik 45. **Cechy:** Broń (Miecz) +7, Pancerz (4, Napierśnik, Kaftan kolczy i Hełm), Strzelanie (Pistolet) +8 (20). **Wyposażenie:** kaftan kolczy, napierśnik, hełm, Broń Ręczna (miecz), pas z 2 pistoletami i prochem na 12 strzałów, symbol rangi, 5k10 s.",
+    "refs": [
+      { "src": "iwr", "page": 18 },
+      { "src": "iwr", "page": 19 }
+    ],
+    "see": ["iwr-dramatis-personae"]
+  },
+  {
+    "id": "bn-iwr-liepmund-holzkrug",
+    "title": "Graf Liepmund Holzkrug – Dostojny Ambasador, szef Czarnej Komnaty",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szpiegostwo", "szlachta", "polityka", "intryga"],
+    "places": ["altdorf", "reikland"],
+    "groups": [],
+    "summary": "**Czarna Komnata** to najświetniejsza siatka wywiadowcza Reiklandu z siedzibą na Czarnej Wyspie w Altdorfie i agentami w całym Starym Świecie. Holzkrug, Dostojny Ambasador Rady Reiklandu, przewodzi jej wewnętrznemu kręgowi; ród Holzkrugów od dawna rywalizuje z dynastią Holswig‑Schliestein. Porywczy, ambitny, mściwy i pedantyczny, wymaga bezwzględnej lojalności; ma obsesję na punkcie Bretonii i Marienburga. Zapalony myśliwy – rozwiązuje sprawy państwowe jak tropienie zwierzyny.\n\n**Cele:** zdestabilizować Imperium na złość Holswig‑Schliesteinom; dopilnować, by Jungfreudowie z Ubersreiku nie oczyścili się z podejrzeń (sam podsunął agentom Imperatora sfabrykowane dowody, publicznie potępiając przejęcie miasta); ośmieszyć misję Volkmara w Middenheim. **Wiedza:** Imperator jest chory, zastępuje go sobowtór. **Słabość:** wierzy, że pomocnik **Yann Zuntermein** podziela jego cele – nie wie, że to przywódca Purpurowej Dłoni w Altdorfie. **Stronnictwo:** umiarkowani sigmaryci.\n\n**Człowiek, Mistrz Szpiegów (Złoto 4)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 65 | 53 | 46 | 49 | 58 | 57 | 57 | 63 | 60 | 57 | 18 |\n\n**Umiejętności:** Atletyka 72, Broń Biała (Podstawowa) 85, Broń Biała (Szermiercza) 90, Broń Zasięgowa (Łuk) 73, Broń Zasięgowa (Prochowa) 73, Charyzma 77, Dowodzenie 77, Hazard 83, Intuicja 78, Jeździectwo (Konie) 77, Język (Bretoński) 66, Język (Jałowej Krainy) 68, Język (Klasyczny) 73, Mocna Głowa 69, Odporność 64, Opanowanie 80, Oswajanie 70, Percepcja 78, Plotkowanie 77, Przekupstwo 77, Sekretne Znaki (Czarnej Komnaty) 83, Sekretne Znaki (Łowców) 83, Skradanie (Wieś) 67, Skradanie (Miasto) 77, Sztuka Przetrwania 78, Targowanie 77, Tropienie 78, Unik 72, Wiedza (Altdorf) 83, Wiedza (Zwierzęta) 73, Wiedza (Heraldyka) 83, Wiedza (Historia) 78, Wiedza (Polityka) 83, Wiedza (Reikland) 83, Wspinaczka 56, Występy (Aktorstwo) 72, Zastawianie Pułapek 72, Zastraszanie 66, Zwinne Palce 77. **Talenty:** Błękitna Krew, Celny Strzał 2, Cień, Czytanie/Pisanie, Etykieta (Szlachta), Finta, Gadanina, Hulaka, Intrygant, Łapówkarz, Majętny 5, Riposta, Szczęście, Towarzyski, Traper, Wróżba Losu (Dobosz wybije twój koniec). **Cechy:** Broń (Rapier) +8, Strzelanie (Pistolet) +10 (20). **Wyposażenie:** rapier, pas z 2 załadowanymi pistoletami, wyśmienity błękitno‑czerwony strój z herbem rodu, kałamarz i pióro, 10 kartek pergaminu, 10 zk.",
+    "refs": [
+      { "src": "iwr", "page": 20 }
+    ],
+    "see": ["iwr-dramatis-personae", "bn-iwr-yann-zuntermein", "bn-iwr-immanuel-ferrand"]
+  },
+  {
+    "id": "bn-iwr-immanuel-ferrand",
+    "title": "Immanuel‑Ferrand Holswig‑Schliestein – Szary strażnik i Wielki Kanclerz Królestwa",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szpiegostwo", "szlachta", "polityka", "czarodzieje", "ulgu"],
+    "places": ["altdorf"],
+    "groups": [],
+    "summary": "Wuj Imperatora i imperialny mistrz szpiegów; kieruje **Graukappen** – ramieniem Czarnej Komnaty działającym poza Altdorfem. Należy do Szarego Zakonu, ale nie szukał władzy w Kolegium Cienia, by nie stracić wpływów politycznych. Zasiada w Radzie Stanu; jako Wielki Kanclerz ma więcej władzy politycznej niż Holzkrug, ale to Holzkrug dowodzi całą Czarną Komnatą. Publicznie są przyjaciółmi, prywatnie głęboko sobie nie ufają.\n\nOstrożny dyplomata z jedną wadą: wierzy w **centralizację władzy** i w Karla‑Franza I jako władcę absolutnego. Zuntermein wykorzystał to i sfabrykowane dowody, by Immanuel‑Ferrand przekonał Imperatora do usunięcia Jungfreudów z Ubersreiku; dowody okazały się niewystarczające, ale szlachcic nie wie, że padł ofiarą intrygi.\n\n**Cele:** rozdarty – ulżyłby mu koniec okupacji, a jednocześnie chce dowieść zdrady Jungfreudów i słuszności władzy absolutnej. **Wiedza:** Imperator jest chory, zastępuje go sobowtór. **Słabość:** uważa Holzkruga i Zuntermeina za lojalnych; potrzebuje solidnych dowodów, by zmienić zdanie. **Stronnictwo:** umiarkowani sigmaryci.\n\n**Człowiek, Mistrz Szpiegów (Złoto 4)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 59 | 31 | 55 | 55 | 57 | 58 | 38 | 64 | 59 | 64 | 20 |\n\n**Umiejętności:** Atletyka 73, Broń Biała (Drzewcowa) 64, Broń Biała (Kawaleryjska) 79, Broń Biała (Podstawowa) 79, Broń Biała (Szermiercza) 79, Broń Zasięgowa (Prochowa) 41, Broń Zasięgowa (Łuk) 41, Charyzma 84, Dowodzenie 84, Hazard 84, Intuicja 77, Jeździectwo (Konie) 78, Język (Bitewny) 74, Język (Bretoński) 67, Język (Jałowej Krainy) 69, Język (Klasyczny) 74, Język (Magiczny) 74, Leczenie 79, Mocna Głowa 75, Nawigacja 77, Odporność 65, Opanowanie 79, Opieka nad Zwierzętami 79, Oswajanie 74, Percepcja 77, Plotkowanie 84, Powożenie 74, Przekupstwo 84, Rzemiosło (Podkuwanie Koni) 53, Sekretne Znaki (Czarnej Komnaty) 84, Skradanie (Miasto) 78, Splatanie Magii (Ulgu) 74, Targowanie 84, Tropienie 77, Unik 78, Wiedza (Altdorf) 84, Wiedza (Heraldyka) 84, Wiedza (Historia) 79, Wiedza (Polityka) 84, Wiedza (Reikland) 84, Wiedza (Sztuka Wojenna) 74, Wioślarstwo 75, Zastraszanie 75, Zwinne Palce 58. **Talenty:** Błękitna Krew, Błyskotliwość, Charyzmatyczny, Czytanie/Pisanie, Etykieta (Słudzy), Etykieta (Szlachta), Etykieta (Żołnierze), Gadanina, Hulaka, Intrygant, Magia Prosta, Magia Tajemna (Cienia), Majętny 7, Silny Cios 2, Szczęście, Towarzyski, Urodzony w Siodle, Władcza Postura, Wróżba Losu (Cienie, które zgnieść chcesz, ciebie na koniec przygniotą), Zimna Krew. **Cechy:** Broń (Miecz) +11. **Wyposażenie:** dobrej jakości szare ubranie z herbem rodu, aksamitny zielony płaszcz z kapturem, pióro i kałamarz, 10 kartek pergaminu, Broń Ręczna (miecz), 14 zk.\n\n**Zaklęcia** – Magia Prosta: Drganie, Magiczne żądło, Magiczny płomień, Odgłosy, Otwarcie zamka, Podsłuch. Powszechna Magia Tajemna: Pochwycenie, Przerażający wygląd. Tradycja Cieni: Dusiciel, Iluzja, Strefa zamętu.",
+    "refs": [
+      { "src": "iwr", "page": 21 }
+    ],
+    "see": ["iwr-dramatis-personae", "bn-iwr-liepmund-holzkrug", "bn-iwr-yann-zuntermein", "bn-iwr-hermann-von-feilbach"]
+  },
+  {
+    "id": "bn-iwr-yann-zuntermein",
+    "title": "Yann Zuntermein – przywódca Spionwerber i Magister Magistri altdorfskiej Purpurowej Dłoni",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "kultyści", "tzeentch", "szpiegostwo", "magia chaosu", "demony", "intryga"],
+    "places": ["altdorf"],
+    "groups": ["kultysci-chaosu", "tzeentch"],
+    "summary": "Pomocnik grafa Liepmunda, szef wydziału rekrutacji Czarnej Komnaty (**Spionwerber**) – odciąga uwagę szpiegów od kultów Chaosu. Członek wewnętrznego kręgu Komnaty i zarazem Magister Magistri altdorfskiej komórki **Purpurowej Dłoni**; pod jego rozkazami altdorfskie **Ordo Terribilis** (strategie i plany) zakorzeniło się wśród szpiegów i dyplomatów. Nie zna pozostałych magistrów, poda tylko ogólny opis.\n\nBardzo wysoki (ponad 180 cm), wygląda na swoje 58 lat, kaprawe błękitne oczy, rozwichrzone jasnobrązowe włosy; niezręczny, w tanich szatach, mówi chaotycznie i pretensjonalnie (dygresje filozoficzne, dziecięce opowiastki, bretońska poezja). Pod tym – bystry umysł i twarda ręka.\n\n**Cele:** destabilizacja Imperium, choroba i śmierć Imperatora; książę Wolfgang ma zostać regentem, potem cesarzem, a Zuntermein – szarą eminencją za tronem. **Wiedza:** Imperator jest chory i ma sobowtóra; **Henrik Kappelmuller** (jego agent) nie pozwala władcy wyzdrowieć; Dziewięcioro Oczu otworzyło księcia na idee Tzeentcha; Holzkrug nie lubi Imperatora; Wasmeier ma agentów wspierających rewolucję w Nordlandzie. **Słabość:** nie wie, że książę został przekształcony przez **Kastora Lieberunga i Gideona**.\n\n**Człowiek, Agent (Złoto 1)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 53 | 32 | 33 | 35 | 60 | 53 | 40 | 65 | 64 | 58 | 15 |\n\n**Umiejętności:** Badania Naukowe 70, Broń Biała (Podstawowa) 73, Charyzma 78, Dowodzenie 78, Hazard 80, Intuicja 80, Język (Bretoński) 75, Język (Magiczny) 80, Język (Mroczna Mowa) 75, Mocna Głowa 50, Opanowanie 84, Percepcja 80, Plotkowanie 90, Przekupstwo 78, Sekretne Znaki (Czarnej Komnaty) 85, Sekretne Znaki (Purpurowej Dłoni) 85, Skradanie (Miasto) 73, Skradanie (Wieś) 73, Splatanie Magii (Dhar) 84, Targowanie 85, Unik 68, Wiedza (Altdorf) 85, Wiedza (Averland) 75, Wiedza (Bretonia) 70, Wiedza (Jałowa Kraina) 75, Wiedza (Prawo) 70, Wiedza (Middenheim) 70, Wiedza (Middenland) 70, Wiedza (Nuln) 75, Wiedza (Ostland) 70, Wiedza (Nordland) 75, Wiedza (Polityka) 75, Wiedza (Stirland) 80, Wiedza (Talabheim) 75, Wiedza (Talabekland) 80, Wiedza (Teologia) 70, Wiedza (Tilea) 70, Wiedza (Tzeentch) 85, Wspinaczka 53, Wycena 68, Występy (Aktorstwo) 78, Zastraszanie 53, Zwinne Palce 60. **Talenty:** Cień, Czytanie/Pisanie, Czytanie z Ruchu Warg, Etykieta (Szlachta), Etykieta (Uczeni), Gadanina, Geniusz Arytmetyczny, Hulaka, Magia Chaosu (Tzeentcha), Magia Prosta, Magia Tajemna (Demonologii), Mól Książkowy, Mistrz Charakteryzacji, Niegodny Uwagi, Przestępca, Sekretna Tożsamość, Straszny, Towarzyski, Władcza Postura, Wróżba Losu (Odpadają głowy, gnijące oczy wypływają na wierzch, wyjące wnętrzności wybuchają, narasta nienaturalny głód), Wykrywanie Magii, Wyznawca Zmiany, Znawca (Prawo). **Cechy:** Broń (Miecz) +7. **Wyposażenie:** szacowne, ale tanie ubranie, sigmaryckie ikony, 7 zk, Broń Ręczna (miecz), 3 dawki czarnego lotosu, 3 dawki sercoboju (wolno działająca odmiana – zaczyna działać po 2k10 godzinach).\n\n**Zaklęcia** – Magia Prosta: Magiczny płomień, Odgłosy, Ostrzeżenie, Otwarcie zamka, Podsłuch, Wyssanie. Powszechna Magia Tajemna: Dekoncentracja, Magiczna ochrona, Pochwycenie, Przeskok, Żrąca krew. Tradycja Demonologii: Oktagram, Przyzwanie pomniejszego demona. Tradycja Tzeentcha: Burza ognia Tzeentcha, Dar Tzeentcha, Klątwa Tzeentcha, Migoczące płomienie kapryśnego losu, Niebieski płomień Tzeentcha, Pocisk przemiany, Purpurowa dłoń, Różowy płomień Tzeentcha, Słowo Tzeentcha, Wyczucie splotu, Zdradliwość Tzeentcha, Złota aura Tzeentcha.",
+    "refs": [
+      { "src": "iwr", "page": 22 }
+    ],
+    "see": ["iwr-dramatis-personae", "bn-iwr-liepmund-holzkrug", "bn-iwr-wolfgang", "bn-iwr-wasmeier", "iwr-dziewiecioro-oczu"]
+  },
+  {
+    "id": "bn-iwr-wolfgang",
+    "title": "Wolfgang Holswig‑Abenhauer – książę koronny Reiklandu",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szlachta", "polityka", "tzeentch", "demony"],
+    "places": ["altdorf", "reikland"],
+    "groups": ["tzeentch"],
+    "summary": "Plotki mówią o odrażającym mutancie, rewolucjoniście albo autorze gaf w rodzaju przejęcia Ubersreiku czy **Edyktu o Mutantach**. W rzeczywistości to godny szacunku młody dżentelmen, oddany jedności Imperium i ostrożnym reformom: inteligentny, kulturalny, przenikliwy, wrażliwy, odważny (i niezwykle przystojny).\n\nW dzieciństwie uczyło go dziewięcioro nauczycieli z całego Starego Świata – **Dziewięcioro Oczu**, w sekrecie wypaczających wiedzę w imię Tzeentcha. Nie jest wyznawcą Chaosu (to jedyna dziedzina, o której nic nie wie), ale sympatyzuje z ideami Purpurowej Dłoni. **Kastor Lieberung**, który zwerbował Dziewięcioro Oczu, chciał z niego zrobić **Czempiona w Cieniach** (wyszkolonego przez Egrimma van Horstmanna); ta obietnica to jednak przynęta podłożona dawno temu przez demona **Gideona** – tak przygotowany śmiertelnik staje się idealnym naczyniem dla powrotu **Sheerargetru**.\n\n**Cele:** świadomie – służyć rodzinie i narodowi, promować jedność, dawać przykład; podświadomie sympatyzuje z radykalnymi reformatorami. **Wiedza:** Imperator jest chory, zastępuje go sobowtór. **Słabość:** uważa Zuntermeina za lojalnego, a oddanie Dziewięciorga Oczu – za niepodważalne. **Stronnictwo:** umiarkowani sigmaryci.\n\n**Człowiek, Lord (Złoto 10)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 57 | 31 | 34 | 48 | 58 | 47 | 55 | 65 | 65 | 65 | 17 |\n\n**Umiejętności:** Atletyka 67, Badania Naukowe 80, Broń Biała (Szermiercza) 77, Charyzma 80, Hazard 80, Intuicja 78, Jeździectwo (Konie) 62, Język (Bretoński) 75, Język (Khazalid) 80, Język (Klasyczny) 80, Leczenie 75, Mocna Głowa 63, Odporność 58, Percepcja 68, Plotkowanie 75, Przekupstwo 70, Targowanie 75, Unik 67, Wiedza (Geologia) 75, Wiedza (Heraldyka) 80, Wiedza (Historia) 80, Wiedza (Inżynier) 75, Wiedza (Magia) 70, Wiedza (Nauka) 80, Wiedza (Polityka) 75, Wiedza (Prawo) 75, Wiedza (Reikland) 85, Wiedza (Teologia) 80, Występy (Gawędziarstwo) 75, Zastraszanie 49. **Talenty:** Atrakcyjny, Błękitna Krew, Czytanie/Pisanie, Etykieta (Szlachta) 2, Etykieta (Słudzy) 2, Etykieta (Uczeni), Etykieta (Żołnierze), Finta, Gadanina 3, Gładkie Słówka, Inspirujący, Intrygant, Krasomówstwo, Majętny 10, Mól Książkowy 2, Mówca, Odporny na (Choroby), Poliglota, Przekonujący, Rozproszenie Uwagi, Szczęście 2, Szybkie Czytanie, Towarzyski, Władcza Postura 3, Wróżba Losu (Skorupa nosząca zarodek istoty, uwolnionej w trakcie rytuału, zyskującej dostęp przez powtórzone formuły), Wieża Pamięci, Wytrwały, Zręczny, Żelazna Wola, Żyłka Handlowa. **Cechy:** Broń (Rapier) +7, Regeneracja. **Wyposażenie:** ubranie najlepszej jakości, biżuteria warta co najmniej 150 zk, **Jadeitowy Amulet** (daje Cechę Regeneracja), zestaw do pisania i kilka kartek pergaminu, rapier.",
+    "refs": [
+      { "src": "iwr", "page": 23 }
+    ],
+    "see": ["iwr-dramatis-personae", "iwr-dziewiecioro-oczu", "bn-iwr-yann-zuntermein"]
+  },
+  {
+    "id": "bn-iwr-volkmar",
+    "title": "Volkmar „Ponury” von Hindenstern – Arcykanonik Sigmara",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "sigmar", "kapłani", "chaos", "wojna"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara"],
+    "summary": "Arcykanonik sigmaryckiego kościoła w Altdorfie – pozycja niemal równie szanowana jak Arcylektora. Doświadczony kapłan bitewny, sławny z wiedzy, oddania doktrynie i skutecznego dowodzenia. Człowiek czynu, poważny aż do przesady, bez uśmiechu – wielu wielbicieli, mało przyjaciół. Ma obsesję na punkcie zniszczenia sług Chaosu; poza polem bitwy wertuje księgi w komnatach pod Wielką Katedrą.\n\n**Cele:** służyć kultowi, utrzymać stabilność Imperium, walczyć z Chaosem. Uważa Yorriego XV za zbyt ustępliwego i w głębi serca pragnie, by Wielkim Teogonistą był ktoś bardziej radykalny – jak on sam. **Wiedza:** Imperator jest chory, zastępuje go sobowtór; poszukiwania tajemnej wiedzy odwróciły jego uwagę od zagrożeń tuż pod nosem. **Słabość:** brak zainteresowania polityką – nieświadomy, ale bez szczególnie błędnych przekonań. **Stronnictwo:** zagorzali sigmaryci.\n\n**Człowiek, Lektor (Złoto 2)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 64 | 37 | 50 | 57 | 58 | 52 | 38 | 75 | 75 | 55 | 22 |\n\n**Umiejętności:** Atletyka 77, Badania Naukowe 80, Broń Biała (Dwuręczna) 84, Broń Biała (Podstawowa) 84, Charyzma 65, Dowodzenie 75, Intuicja 78, Język (Bitewny) 90, Język (Khazalid) 90, Język (Klasyczny) 85, Leczenie 90, Modlitwa 95, Odporność 77, Opanowanie 105, Percepcja 78, Plotkowanie 70, Sztuka (Pisarstwo) 53, Wiedza (Heraldyka) 80, Wiedza (Historia) 85, Wiedza (Polityka) 80, Wiedza (Reikland) 80, Wiedza (Teologia) 85, Wiedza (Sztuka Wojenna) 85, Występy (Gawędziarstwo) 65, Występy (Przemowy) 65, Zastraszanie 75. **Talenty:** Błogosławieństwo (Sigmar), Czysta Dusza, Czytanie/Pisanie, Inspirujący, Inwokacja (Sigmar), Mól Książkowy, Porywająca Gorliwość, Święta Nienawiść, Święte Wizje, Wódz, Wróżba Losu (Koniec twój twym końcem nie będzie, choć myśleć będziesz inaczej), Zmysł Bitewny, Znawca (Teologia). **Cechy:** Broń (Młot Bojowy) +11, Pancerz (4, Pełna zbroja płytowa i kolcza). **Wyposażenie:** pełna zbroja płytowa i kolcza, młot bojowy.\n\n**Błogosławieństwa:** Bitwy, Ochrony, Odwagi, Prawości, Siły, Wytrzymałości. **Cuda Sigmara:** Aura odwagi, Kometa Sigmara, Młot Sigmara, Pogrom.",
+    "refs": [
+      { "src": "iwr", "page": 24 }
+    ],
+    "see": ["iwr-dramatis-personae", "bn-iwr-yorri-xv"]
+  },
+  {
+    "id": "bn-iwr-yorri-xv",
+    "title": "Wielki Teogonista Yorri XV – Arcykapłan Altdorfu",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "sigmar", "kapłani", "polityka", "elektorzy"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara"],
+    "summary": "Głowa kościoła Sigmara i najpotężniejszy przywódca religijny Imperium; jest **elektorem** (a Arcylektorzy Wschodu i Południa głosują jak on). Z tradycji jest też Arcylektorem Zachodu, Teogonistą Imperium i Arcykapłanem Altdorfu (obowiązki ceremonialne, np. kazania w Wielkiej Katedrze, bez dodatkowej władzy). W Radzie Stanu zasiada jako **Wielki Spowiednik** – w sprawach dogmatów nikt nie może mu się sprzeciwić, nawet Imperator.\n\nWyważony i ostrożny, boi się schizmy. Częściowo popiera centralizację Immanuela‑Ferranda (Imperator reprezentuje Sigmara), ale przejęcie Ubersreiku uważa za pomyłkę; Edykt o Mutantach wprawił go w osłupienie – obwinia chorobę Karla‑Franza I i unika debat.\n\n**Cele:** stabilne Imperium, nawet za cenę poświęceń; dla dobra innych sigmarytów przyjmie twarde stanowisko wobec oporu lub braku szacunku. **Wiedza:** Imperator jest chory, zastępuje go sobowtór; wie, że młot Imperatora prawdopodobnie nie jest Młotem Sigmara, ale się tym nie przejmuje. **Słabość:** nie interesuje go przyczyna choroby; ufa Królewskim Doradcom. **Stronnictwo:** umiarkowani sigmaryci.\n\n**Człowiek, Lektor (Złoto 2)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 55 | 37 | 48 | 58 | 55 | 55 | 38 | 75 | 70 | 75 | 21 |\n\n**Umiejętności:** Atletyka 75, Badania Naukowe 85, Broń Biała (Dwuręczna) 65, Charyzma 95, Dowodzenie 90, Leczenie 95, Intuicja 75, Język (Khazalid) 95, Język (Klasyczny) 95, Modlitwa 95, Odporność 78, Opanowanie 90, Percepcja 70, Plotkowanie 95, Sztuka (Pisarstwo) 58, Unik 75, Wiedza (Heraldyka) 80, Wiedza (Historia) 95, Wiedza (Polityka) 80, Wiedza (Reikland) 85, Wiedza (Teologia) 105, Występy (Gawędziarstwo) 95, Występy (Przemowy) 95, Zastraszanie 68. **Talenty:** Błogosławieństwo (Sigmar), Czytanie/Pisanie, Inspirujący, Inwokacja (Sigmar), Mól Książkowy, Odporność Psychiczna, Porywająca Gorliwość, Święte Wizje, Waleczne Serce, Wódz, Wróżba Losu (Sigmar nękał wywyższony byt, szalejącą, tajemną, buntowniczą i gigantyczną istotę, zdrajcy powtarzają wersy), Znawca (Teologia). **Cechy:** Broń (Młot Bojowy) +10, Pancerz (4, Pełna zbroja płytowa i kolcza), Regeneracja. **Wyposażenie:** Jadeitowy Gryf, Kostur Dowodzenia, pełna zbroja płytowa i kolcza, młot bojowy.\n\n**Błogosławieństwa:** Bitwy, Ochrony, Odwagi, Prawości, Siły, Wytrzymałości. **Cuda:** Aura odwagi, Kometa Sigmara, Młot na czarownice, Młot Sigmara, Płomień wiary, Pogrom.",
+    "refs": [
+      { "src": "iwr", "page": 25 }
+    ],
+    "see": ["iwr-dramatis-personae", "artefakt-iwr-jadeitowy-gryf", "artefakt-iwr-kostur-dowodzenia", "bn-iwr-volkmar"]
+  },
+  {
+    "id": "artefakt-iwr-jadeitowy-gryf",
+    "title": "Jadeitowy Gryf – amulet Wielkiego Teogonisty (Regeneracja)",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "tags": ["artefakty", "sigmar"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara"],
+    "summary": "Szeroki, ciemnozielony kamień wprawiony w napierśnik Wielkiego Teogonisty; podobno pobłogosławił go Magnus Pobożny. **Zasada:** nosiciel zyskuje Cechę Stworzenia **Regeneracja**.\n\nPodobny **Jadeitowy Amulet** nosi książę koronny Wolfgang (również daje Regenerację).",
+    "refs": [
+      { "src": "iwr", "page": 25 },
+      { "src": "iwr", "page": 23 }
+    ],
+    "see": ["bn-iwr-yorri-xv", "bn-iwr-wolfgang"]
+  },
+  {
+    "id": "artefakt-iwr-kostur-dowodzenia",
+    "title": "Kostur Dowodzenia – stałe Błogosławieństwo Siły Wielkiego Teogonisty",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "tags": ["artefakty", "sigmar", "błogosławieństwa"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara"],
+    "summary": "**Zasada:** dzierżąc Kostur Dowodzenia, Wielki Teogonista otrzymuje stałe **Błogosławieństwo Siły** (+10 do Siły; nieuwzględnione w profilu Yorriego XV).",
+    "refs": [
+      { "src": "iwr", "page": 25 }
+    ],
+    "see": ["bn-iwr-yorri-xv"]
+  },
+  {
+    "id": "bn-iwr-emmanuelle",
+    "title": "Emmanuelle von Liebwitz – elektorka i hrabina Nuln (Imperium w Ruinie)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szlachta", "polityka", "elektorzy", "intryga"],
+    "places": ["nuln", "wissenland", "sudenland", "pfeildorf"],
+    "groups": [],
+    "summary": "Wielka Hrabina Nuln, przyjaciółka Imperatora z dzieciństwa; słynie z wystawnych balów, modnych strojów i romansów – ma reputację najpotężniejszej kobiety Imperium (każdy zamożny kawaler jest w kręgu jej zainteresowań). Uchodzi za porywczą i politycznie naiwną, ale znający ją przeczą tym plotkom: jest ostrożną, bystrą i kapryśną graczką (co potwierdziliby jej współkonspiratorzy, gdyby żyli). Przetrwała Wielkie Altdorfskie Zamieszki Mgielne i zniszczenie części Nuln przez skaveny osiem lat temu; wyszła z tego silniejsza i bywa bezwzględna, gdy chodzi o jej bezpieczeństwo.\n\n**Cele:** zdobyć pretekst do zajęcia **Sudenlandu** (nieudolna Wielka Hrabina Sudenlandu); od doradczyni **Elspeth von Draken** wie, że w **Pfeildorfie** dzieje się coś mrocznego, ale brak dowodów. **Wiedza:** od razu poznała, że sobowtór nie jest Karlem‑Franzem I. **Słabość:** miałaby dług wobec każdego, kto da jej pretekst do wojny z Sudenlandem; nie docenia konfliktów na północy. **Stronnictwo:** umiarkowani sigmaryci.\n\n**Człowiek, Lord (Złoto 15)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 48 | 31 | 31 | 38 | 67 | 51 | 57 | 59 | 68 | 80 | 15 |\n\n**Umiejętności:** Broń Biała (Szermiercza) 54, Charyzma 115, Dowodzenie 100, Hazard 89, Intuicja 93, Jeździectwo (Konie) 71, Jeździectwo (Pegazy) 56, Język (Klasyczny) 64, Język (Merogeński) 60, Język (Tileański) 79, Kuglarstwo (Taniec) 76, Mocna Głowa 63, Muzyka (Klawesyn) 64, Muzyka (Skrzypce) 67, Muzyka (Wirginał) 62, Odporność 48, Opanowanie 73, Percepcja 91, Plotkowanie 110, Przekupstwo 105, Sztuka (Kaligrafia) 62, Targowanie 100, Wiedza (Heraldyka) 84, Wiedza (Historia) 72, Wiedza (Imperium) 74, Wiedza (Nuln) 89, Wiedza (Polityka) 79, Wiedza (Prawo) 64, Wiedza (Sztuka) 69, Wiedza (Wissenland) 69, Wycena 64, Występy (Śpiewanie) 90, Zastraszanie 63, Zwinne Palce 62. **Talenty:** Atrakcyjny 8, Błękitna Krew, Błyskotliwość, Charyzmatyczny, Czujny, Czytanie z Ruchu Warg, Czytanie/Pisanie, Etykieta (Szlachta) 8, Gadanina 5, Gładkie Słówka 2, Hulaka 3, Inspirujący 4, Intrygant 5, Krasomówstwo 5, Łapówkarz, Majętny 25, Mówca 8, Oburęczność 2, Odporny na (Trucizny), Przekonujący, Straszny 2, Szczęście 4, Towarzyski 4, Ulicznik, Władcza Postura 6, Wódz, Wróżba Losu (Nie zakończy cię twój koniec), Wytrwały 2, Zimna Krew, Zręczny, Żelazna Wola, Żyłka Handlowa. **Cechy:** Broń (Magiczny Sztylet) +5. **Wyposażenie:** wszystko, na co stać skarbiec Nuln; publicznie strój książęcy najlepszej jakości, biżuteria warta co najmniej 300 zk i niewielki sztylet świetnej jakości (każde trafienie daje ofierze 1 poziom Stanu Krwawienie).",
+    "refs": [
+      { "src": "iwr", "page": 26 }
+    ],
+    "see": ["iwr-dramatis-personae", "cdnn-bn-emmanuelle"]
+  },
+  {
+    "id": "bn-iwr-hermann-von-feilbach",
+    "title": "Hermann von Feilbach – sobowtór Imperatora",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szpiegostwo", "rycerze", "szlachta"],
+    "places": ["altdorf"],
+    "groups": [],
+    "summary": "Pomniejszy szlachcic z lenna niedaleko Altdorfu. W Gwardii Reiklandu był obiektem żartów przez podobieństwo do ówczesnego księcia Karla‑Franza; z wiekiem podobieństwo wzrosło. Dostrzegł go **Immanuel‑Ferrand**: wprowadził do Czarnej Komnaty, nauczył szpiegostwa i dał nowe imiona i tożsamości. Teraz publicznie zastępuje chorego Imperatora – wie, że ma mądrze kiwać głową i niewiele mówić.\n\n**Cele:** uważa się za rycerza; szpiegostwo i udawanie mu nie odpowiadają, choć wypełnia przysięgę chronienia Imperatora – byłby zachwycony, gdyby mógł porzucić podwójne życie. **Wiedza:** Imperator jest chory; poza tym nic istotnego, słabo zna politykę. **Słabość:** wierzy, że Holzkrug i Zuntermein są lojalni. **Stronnictwo:** umiarkowani sigmaryci.\n\n**Człowiek, Pierwszy Rycerz (Złoto 2)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 66 | 37 | 51 | 38 | 52 | 64 | 55 | 44 | 59 | 51 | 16 |\n\n**Umiejętności:** Atletyka 84, Broń Biała (Dwuręczna) 83, Broń Biała (Podstawowa) 82, Broń Biała (Szermiercza) 73, Charyzma 65, Dowodzenie 66, Leczenie 60, Jeździectwo (Konie) 85, Język (Bitewny) 66, Mocna Głowa 54, Odporność 52, Opanowanie 73, Opieka nad Zwierzętami 63, Oswajanie 71, Percepcja 71, Plotkowanie 65, Przekupstwo 62, Rzemiosło (Podkuwanie Koni) 61, Skradanie (Miasto) 80, Unik 77, Wiedza (Heraldyka) 63, Występy (Aktorstwo) 69, Zastraszanie 75. **Talenty:** Błękitna Krew, Cień, Czytanie/Pisanie, Etykieta (Szlachta), Groźny, Hulaka, Sekretna Tożsamość, Silny Cios, Tarczownik, Wróżba Losu (Morr pannę pośle). **Cechy:** Broń (Młot Bojowy) +12, Ochrona (8+), Odporność na Magię (2), Pancerz (4, Pełna zbroja płytowa i kolcza). **Wyposażenie:** pełna zbroja płytowa i kolcza, Srebrna Pieczęć, podróbka Ghal‑Maraza.",
+    "refs": [
+      { "src": "iwr", "page": 27 }
+    ],
+    "see": ["iwr-dramatis-personae", "artefakt-iwr-podrobka-ghal-maraza", "artefakt-iwr-srebrna-pieczec", "bn-iwr-immanuel-ferrand"]
+  },
+  {
+    "id": "artefakt-iwr-podrobka-ghal-maraza",
+    "title": "Podróbka Ghal‑Maraza – słabnący magiczny młot bojowy (runy zguby goblinów i ognia)",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": true,
+    "tags": ["artefakty", "sigmar", "runy", "broń dwuręczna"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara"],
+    "summary": "Niegdyś potężny artefakt łączący mistrzostwo krasnoludzkich kowali run i sigmaryckie błogosławieństwa; w ostatnich latach jego moc zanika – jak Imperium słabnące od środka. Dzierży go sobowtór Imperatora.\n\n- **Magiczna broń:** jest Magiczna – rani istoty niewrażliwe na niemagiczne ataki.\n- **Świetlista aureola:** młot jaśnieje słabym blaskiem; istoty z Cechą **Niestabilny** walczące z dzierżącym tracą 1 Żywotność na końcu każdej swojej Tury.\n- **Runa zguby goblinów:** Zaleta **Druzgocząca** przeciw orkom, goblinom, snotlingom i hobgoblinom.\n- **Runa ognia:** trafieni otrzymują Stan **Podpalenie**.",
+    "refs": [
+      { "src": "iwr", "page": 27 }
+    ],
+    "see": ["bn-iwr-hermann-von-feilbach"]
+  },
+  {
+    "id": "artefakt-iwr-srebrna-pieczec",
+    "title": "Srebrna Pieczęć – Ochrona (8+) i Odporność na Magię (2)",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "tags": ["artefakty", "magia"],
+    "places": [],
+    "groups": [],
+    "summary": "Wykuta przez maga‑wojownika **Frederika von Tarnusa** dla Magnusa Pobożnego po Wielkiej Wojnie przeciw Chaosowi. **Zasada:** właściciel otrzymuje Cechy Stworzenia **Ochrona (8+)** i **Odporność na Magię (2)**.",
+    "refs": [
+      { "src": "iwr", "page": 27 }
+    ],
+    "see": ["bn-iwr-hermann-von-feilbach"]
+  },
+  {
+    "id": "bn-iwr-borys-todbringer",
+    "title": "Graf Borys Todbringer – Imperialny Elektor (Imperium w Ruinie)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szlachta", "polityka", "elektorzy", "ulryk"],
+    "places": ["middenheim", "middenland", "nordland"],
+    "groups": ["kult-ulryka"],
+    "summary": "Ponad 185 cm wzrostu, imponujący; od wyleczenia melancholii coraz pewniejszy siebie i niezależny. Darzy sympatią BG, którzy ocalili mu życie w Szarej Eminencji – chce ich promować i trzymać blisko (bez nieszlachetnych zachowań). Narasta w nim niecierpliwość wobec dworu w Altdorfie: Edykt o Mutantach (Altdorf latami zarzucał Middenheim łagodność wobec magii, a teraz zakazuje ścigania mutantów?) i przejęcie Ubersreiku („żaden prawdziwy Imperator nie pozbyłby się rodu w tak bezczelny sposób”). Podejrzewa, że Altdorf wspiera zbuntowanych Nordlandczyków, i wierzy, że mają oni własne problemy z Purpurową Dłonią.\n\n**Todbringerowie** rządzą Middenheim od czasów Magnusa Pobożnego; nie są najsilniejszymi stronnikami Karla‑Franza I, ale łączą ulrykańską wiarę z lojalnością wobec Imperium. Prawowity syn **Stefan** jest chory i pod stałą opieką lekarza; Graf ufa dzieciom z nieprawego łoża – **Heinrichowi** i **Katarinie**.\n\n**Człowiek, Lord (Złoto 7)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 71 | 42 | 52 | 57 | 68 | 53 | 55 | 62 | 68 | 66 | 26 |\n\n**Umiejętności:** Atletyka 73, Broń Biała (Kawaleryjska) 87, Broń Biała (Podstawowa) 91, Broń Biała (Szermiercza) 81, Broń Zasięgowa (Łuk) 62, Charyzma 86, Dowodzenie 91, Hazard 72, Intuicja 88, Jeździectwo (Konie) 73, Język (Bitewny) 72, Język (Khazalid) 67, Język (Klasyczny) 82, Język (Staroteutogeński) 72, Kuglarstwo (Taniec) 63, Leczenie 67, Mocna Głowa 62, Muzyka (Klawesyn) 65, Nawigacja 88, Odporność 77, Opanowanie 88, Percepcja 83, Plotkowanie 81, Powożenie 73, Przekupstwo 86, Sztuka (Kaligrafia) 75, Sztuka Przetrwania 82, Targowanie 81, Unik 73, Wiedza (Historia) 77, Wiedza (Imperium) 72, Wiedza (Middenheim) 82, Wiedza (Middenland) 82, Wiedza (Nordland) 77, Wiedza (Polityka) 77, Wiedza (Prawo) 72, Wiedza (Sztuka) 72, Wiedza (Sztuka Wojenna) 82, Wycena 72, Występy (Gawędziarstwo) 71, Występy (Przemowy) 76, Zastraszanie 72. **Talenty:** Bitewny Refleks 3, Błękitna Krew, Błyskotliwość, Charyzmatyczny, Czytanie/Pisanie, Etykieta (Członkowie Gildii), Etykieta (Szlachta), Etykieta (Żołnierze), Finta 2, Gadanina 2, Hulaka, Inspirujący 3, Majętny 10, Mówca 2, Niezwykle Odporny, Odwrócenie Szans, Riposta 2, Rozbrojenie 2, Rozproszenie Uwagi, Szczęście 2, Towarzyski, Twardziel, Waleczne Serce 2, Władcza Postura 3, Wódz 2, Wróżba Losu (Zemsta dokonana, by za zemstę odpłacić, ściągnie w dół, szarpnie i zgładzi), Wytrwały, Zbicie Broni 2, Zejście z Linii 2, Żelazna Wola 3, Żyłka Handlowa. **Cechy:** Wrogość (Każdy, kto w ocenie Grafa go skrzywdził). **Wyposażenie:** Runiczny Kieł Middenlandu (Zrównujący Szczyty), najlepszej jakości pełna zbroja płytowa, Wielkie Księstwo Middenheim, zwierzchnictwo nad baronią Nordlandu, królewski strój najlepszej jakości, skarbiec i klejnoty koronne Middenheim, ziemie i posiadłości w całym Imperium.",
+    "refs": [
+      { "src": "iwr", "page": 28 }
+    ],
+    "see": ["iwr-dramatis-personae", "bn-iwr-heinrich-todbringer", "bn-iwr-katarina-todbringer", "bn-iwr-vieran-thugenheim"]
+  },
+  {
+    "id": "bn-iwr-heinrich-todbringer",
+    "title": "Baron Heinrich Todbringer – poseł Middenheim (Imperium w Ruinie)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szlachta", "polityka", "szpiegostwo"],
+    "places": ["middenheim"],
+    "groups": [],
+    "summary": "Nieślubny syn Grafa: ponad 210 cm, potężny, ciemnokasztanowe włosy, niebieskoszare oczy i onieśmielająca bystrość. Pewny siebie, dźwiga ciężar spraw rodu i dba o przyszłość Middenheim; z racji pochodzenia nie może działać bez oskarżeń o uzurpację, więc służy jako dyplomata. Gdy spodziewa się kłopotów, zakłada pełną zbroję płytową i bierze magiczny miecz dwuręczny **Szczurorębacz** (Zaleta **Druzgocząca** przeciw skavenom; podobno otrzymany na dworze Miragliano).\n\n**Poseł, były doradca i namiestnik (Złoto 2)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 46 | 61 | 52 | 36 | 44 | 31 | 49 | 51 | 44 | 21 |\n\n**Umiejętności:** Atletyka 54, Broń Biała (Podstawowa) 55, Charyzma 54, Intuicja 46, Jeździectwo (Konie) 54, Mocna Głowa 57, Odporność 62, Opanowanie 61, Percepcja 46, Plotkowanie 54, Powożenie 54, Sekretne Znaki (Middenheimska Sieć Szpiegów) 54, Skradanie (Miasto) 59, Skradanie (Wieś) 54, Unik 54, Wiedza (Altdorf) 54, Wiedza (Middenheim) 59, Wiedza (Ostland) 54, Wioślarstwo 66. **Talenty:** Czytanie/Pisanie, Etykieta (Szlachta), Obieżyświat, Ogłuszenie, Widzenie w Ciemności. **Wyposażenie:** dokumenty dyplomatyczne, ładny, ale rozsądny strój dworski, sieć szpiegów w Middenheim.",
+    "refs": [
+      { "src": "iwr", "page": 29 }
+    ],
+    "see": ["bn-iwr-borys-todbringer", "bn-iwr-katarina-todbringer"]
+  },
+  {
+    "id": "bn-iwr-katarina-todbringer",
+    "title": "„Księżniczka” Katarina Todbringer – córka Grafa (Imperium w Ruinie)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "szlachta", "kult shallyi"],
+    "places": ["middenheim"],
+    "groups": [],
+    "summary": "Nazywana „Księżniczką”, choć formalnie nie ma prawa do tytułu. Drobna dziewiętnastolatka, jasnorude włosy, jasnoniebieskie oczy, dołeczek w brodzie; słodka, miła, o wyrafinowanym guście i manierach. Uważana za naiwną, ostatnio wyraźnie interesuje się sprawami państwa; silne poczucie uczciwości i sprawiedliwości, nie brak jej odwagi. Przez dwórki jest jedną z głównych patronek sierocińca świątyni Shallyi. W kampanii – cel zamachu Wasmeiera i Barthelma.\n\n**Człowiek, Szlachcianka (Złoto 3)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 38 | 32 | 31 | 31 | 42 | 32 | 44 | 34 | 37 | 51 | 12 |\n\n**Umiejętności:** Broń Biała (Szermiercza) 43, Charyzma 71, Dowodzenie 66, Hazard 39, Jeździectwo (Konie) 42, Język (Klasyczny) 49, Mocna Głowa 41, Muzyka (Lutnia) 59, Opanowanie 40, Plotkowanie 64, Przekupstwo 61, Wiedza (Heraldyka) 45, Wiedza (Middenheim) 49, Wiedza (Polityka) 39, Wycena 37, Zastraszanie 41. **Talenty:** Atrakcyjny, Błękitna Krew, Charyzmatyczny, Czytanie/Pisanie, Etykieta (Szlachta), Wróżba Losu (Świszczący wiatr z północy boleśnie gryzie), Zimna Krew. **Wyposażenie:** wspaniały strój dworski, biżuteria warta łącznie 50 zk, **magiczny złoty naszyjnik z herbem Todbringerów** – daje Cechę **Pancerz (3)** i **Odporność na Magię (3)**; wart co najmniej 25 zk dla nieświadomego jego mocy i co najmniej 250 zk dla wiedzącego.",
+    "refs": [
+      { "src": "iwr", "page": 29 }
+    ],
+    "see": ["bn-iwr-borys-todbringer", "bn-rs-katarina-todbringer", "bn-iwr-malthe-barthelm", "bn-iwr-wasmeier"]
+  },
+  {
+    "id": "bn-iwr-emil-valgeir",
+    "title": "Ar‑Ulryk Emil Valgeir – Arcykapłan Ulryka",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "ulryk", "kapłani", "rycerze"],
+    "places": ["middenheim"],
+    "groups": ["kult-ulryka"],
+    "summary": "Valgeirowie to jeden z najszlachetniejszych rodów Middenheim – nigdy nie chcieli władać, za to od pokoleń związani z kultem Ulryka (tylu Valgeirów było Ar‑Ulrykami, że żartuje się, iż to cud, że ród nie wyginął przez śluby czystości pierworodnych). Ar‑Ulryk to najwyższy przywódca kultu w Middenheim i całym Imperium. Emil wolał być wielkim mistrzem **Rycerzy Białego Wilka**, więc urząd objął młodszy brat **Jarrick**; po Szarej Eminencji Jarrick, skompromitowany, abdykował i wyruszył na północ. Emil – za stary i zesztywniały na świetnego rycerza – został Ar‑Ulrykiem; jest surowszy od brata i popiera wojownicze nurty ulrykanizmu.\n\n**Cele:** ulrykańska dominacja na północy; nie zamierzał wzbudzać antysigmaryckich nastrojów, ale się nimi nie przejmuje. **Wiedza:** nic istotnego dla fabuły. **Słabość:** wierzy, że pobłażanie **Synom Ulryka** (zakazanym za Jarricka) zdobędzie mu ich szacunek – fanatycy będą zadowoleni dopiero, gdy któryś z nich zostanie Ar‑Ulrykiem. **Stronnictwo:** zagorzali ulrykanie.\n\n**Człowiek, Lektor (Złoto 2)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 67 | 33 | 56 | 56 | 58 | 52 | 36 | 50 | 51 | 50 | 20 |\n\n**Umiejętności:** Atletyka 67, Badania Naukowe 60, Broń Biała (Dwuręczna) 87, Broń Biała (Kawaleryjska) 87, Broń Biała (Podstawowa) 87, Charyzma 60, Dowodzenie 70, Hazard 65, Intuicja 78, Jeździectwo (Konie) 72, Język (Bitewny) 70, Język (Klasyczny) 65, Język (Teutogeński) 65, Leczenie 70, Mocna Głowa 76, Modlitwa 70, Odporność 71, Opanowanie 71, Opieka nad Zwierzętami 65, Oswajanie 66, Percepcja 78, Plotkowanie 65, Przekupstwo 60, Rzemiosło (Podkuwanie Koni) 51, Targowanie 63, Unik 67, Wiedza (Heraldyka) 65, Wiedza (Middenheim) 65, Wiedza (Polityka) 65, Wiedza (Teologia) 65, Wiedza (Teutogenowie) 65, Wiedza (Sztuka Wojenna) 70, Występy (Gawędziarstwo) 65, Występy (Przemowy) 70, Zastraszanie 76. **Talenty:** Błogosławieństwo (Ulryk), Czytanie/Pisanie, Etykieta (Kultyści Ulryka), Etykieta (Szlachta), Etykieta (Żołnierze), Gadanina, Geniusz Arytmetyczny, Inspirujący, Inwokacja (Ulryk), Mól Książkowy, Nieustraszony (Zwierzoludzie), Nieustraszony (Banici), Pomocny, Silny Cios, Urodzony w Siodle, Wódz, Wróżba Losu (Wyniesiony przez śmierć tego, który wygląda jak inny, obalony przez wywyższenie tego, który wygląda jak inny), Zmysł Bitewny. **Cechy:** Broń (Młoto‑topór Skolla) +12, Niewrażliwość (Ogień), Odporność na Magię (2), Ochrona (9+), Pancerz (4, Wilczy Pancerz). **Wyposażenie:** niebieskie i szare szaty, kostur – symbol władzy, Młoto‑topór Skolla, Wilczy Pancerz.\n\n**Błogosławieństwa:** Bitwy, Dzikości, Nieustępliwości, Odwagi, Siły, Wytrzymałości. **Cuda:** Dar Ulryka, Futro zimowego wilka, Odmrożenia, Prawo Śnieżnego Króla, Zimowy chłód.",
+    "refs": [
+      { "src": "iwr", "page": 30 }
+    ],
+    "see": ["iwr-dramatis-personae", "artefakt-iwr-mloto-topor-skolla", "artefakt-iwr-wilczy-pancerz"]
+  },
+  {
+    "id": "artefakt-iwr-mloto-topor-skolla",
+    "title": "Młoto‑topór Skolla – legendarny oręż Ar‑Ulryków",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "tags": ["artefakty", "ulryk", "broń dwuręczna", "modlitwa"],
+    "places": ["middenheim"],
+    "groups": ["kult-ulryka"],
+    "summary": "Legendarny dwuręczny oręż, który podobno nosił każdy Ar‑Ulryk od czasów Sigmara. **Zasada:** broń jest **Magiczna**. Błogosławiony wyznawca Ulryka, władając nim z rozmysłem, może wykonać **Wymagający (+0) Test Modlitwy** – za każdy PS przyznaje broni jedną Zaletę spośród: **Druzgocząca, Nadziewająca, Przebijająca, Przekłuwająca**. Zalety trwają **2k10 Rund**.",
+    "refs": [
+      { "src": "iwr", "page": 30 }
+    ],
+    "see": ["bn-iwr-emil-valgeir"]
+  },
+  {
+    "id": "artefakt-iwr-wilczy-pancerz",
+    "title": "Wilczy Pancerz – 4 PP, Niewrażliwość (Ogień), Odporność na Magię (2), Ochrona (9+)",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "tags": ["artefakty", "ulryk", "pancerze"],
+    "places": ["middenheim"],
+    "groups": ["kult-ulryka"],
+    "summary": "Pancerz Ar‑Ulryka. **Zasada:** założony daje **4 Punkty Pancerza na wszystkich Miejscach Trafień** i Cechy Stworzenia: **Niewrażliwość (Ogień)**, **Odporność na Magię (2)** i **Ochrona (9+)**.",
+    "refs": [
+      { "src": "iwr", "page": 30 }
+    ],
+    "see": ["bn-iwr-emil-valgeir"]
+  },
+  {
+    "id": "bn-iwr-vieran-thugenheim",
+    "title": "Vieran Thugenheim – preceptor Rycerzy Pantery z Middenheim, przyjaciel Grafa",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "rycerze", "szlachta", "zakony"],
+    "places": ["middenheim"],
+    "groups": [],
+    "summary": "Thugenheimowie słyną z wystawnych przyjęć w posiadłościach na zachodzie Wielkiego Księstwa i od dawna współpracują z Todbringerami – stąd bliski związek z middenheimskimi **Rycerzami Pantery**, znanymi z lojalności wobec Todbringerów (podobno pakt zawarto w czasie arabskich krucjat). Vieran, głowa rodu, jest bliskim towarzyszem Grafa i preceptorem Rycerzy Pantery w Middenheim. Hałaśliwy, dowcipny, chętnie udaje głupca, by łagodzić napięcia – za tym kryje się umysł bezlitośnie skupiony na eliminowaniu zagrożeń dla miasta.\n\n**Kieł Horrosa** – magiczny miecz z zimnoniebieskiej stali, oczarowujący każdego, kto go ujrzy: jest **Magiczny**, zadaje dodatkowe Obrażenia, Zalety **Niełamliwa, Przebijająca, Wyśmienita**.\n\n**Cele:** odzyskać pozycję najbliższego doradcy Grafa (był w Wolfenburgu, gdy BG ocalili Borysa) – możliwy konflikt z BG; wierzy w militarną potęgę Middenheim i poprze wojnę z południem. **Wiedza:** nic istotnego dla fabuły. **Słabość:** przypisuje Altdorfowi złe intencje, co nie zawsze jest prawdą; przecenia zapał wojenny północy. **Stronnictwo:** umiarkowani ulrykanie.\n\n**Człowiek, Pierwszy Rycerz (Złoto 2)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 62 | 33 | 52 | 35 | 58 | 63 | 43 | 42 | 58 | 58 | 16 |\n\n**Umiejętności:** Atletyka 83, Broń Biała (Kawaleryjska) 82, Broń Biała (Podstawowa) 82, Charyzma 78, Dowodzenie 73, Jeździectwo (Konie) 83, Język (Bitewny) 62, Leczenie 62, Mocna Głowa 55, Odporność 55, Opanowanie 78, Opieka nad Zwierzętami 62, Oswajanie 78, Rzemiosło (Podkuwanie Koni) 58, Unik 83, Wiedza (Heraldyka) 57, Zastraszanie 72. **Talenty:** Błękitna Krew, Błyskotliwość, Czytanie/Pisanie, Etykieta (Szlachta), Groźny, Hulaka, Silny Cios, Szczęście, Tarczownik, Urodzony Wojownik, Wróżba Losu (Dowód służby pod kopytem, by umrzeć za oko). **Cechy:** Broń (Kieł Horrosa) +11, Pancerz (4, Pełna zbroja płytowa i kolcza). **Wyposażenie:** pełna zbroja płytowa i kolcza, Kieł Horrosa.",
+    "refs": [
+      { "src": "iwr", "page": 31 }
+    ],
+    "see": ["iwr-dramatis-personae", "bn-iwr-borys-todbringer"]
+  },
+  {
+    "id": "bn-iwr-malthe-barthelm",
+    "title": "Malthe Barthelm – nordlandzki skrytobójca",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "skrytobójstwo", "szlachta", "wojsko", "rewolucja"],
+    "places": ["nordland", "middenheim"],
+    "groups": [],
+    "summary": "Pierworodny syn barona **Harmana Barthelma** (pomniejszy szlachcic, dowódca przygranicznego regimentu nordlandzkiej Armii Prowincji). Służył jako rajtar, odznaczony w walkach z Norsmenami, zwierzoludźmi i orkami; awans na oficera zablokował baron **Nikse** na rzecz rozwiązłego ulrykanina z Middenheim. Malthe znienawidził Middenheim i jego władzę nad Nordlandem. „Przypadkowo” spotkał zbiegłego **Wasmeiera**, który podsycił nienawiść, skontaktował go z separatystami i przekonał, że tylko bezpośrednie działanie i jego poświęcenie obalą władzę Middenheim.\n\nPrzeszywające, niemrugające spojrzenie, zadbana ruda broda, nienaganny mundur rajtara; naszyjnik z sigmarycką kometą i przypinka w kształcie klepsydry. Nie bełkoczący fanatyk – opanowany i pewny, że trzeba uderzyć w ukochaną córkę Miasta Białego Wilka, nawet za cenę życia.\n\n**Cele:** bezpośredni atak na Todbringerów; wykorzysta każdą okazję, by się zbliżyć i wyrządzić jak największe szkody. **Wiedza:** mało wie o świecie; wie, że Wasmeier organizuje ruch oporu w Nordlandzie (będzie to ukrywał). **Słabość:** sądzi, że Wasmeiera usunięto za popieranie wolności Nordlandu; nic nie wie o Purpurowej Dłoni. **Stronnictwo:** umiarkowani sigmaryci.\n\n**Człowiek, Szlachcic (Złoto 3)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 64 | 58 | 47 | 36 | 55 | 41 | 45 | 34 | 34 | 44 | 13 |\n\n**Umiejętności:** Broń Biała (Kawaleryjska) 74, Broń Biała (Podstawowa) 87, Broń Zasięgowa (Prochowa) 73, Charyzma 54, Dowodzenie 57, Intuicja 60, Jeździectwo (Konie) 61, Język (Bitewny) 44, Mocna Głowa 46, Odporność 41, Opanowanie 54, Opieka nad Zwierzętami 44, Oswajanie 39, Percepcja 65, Plotkowanie 54, Sztuka Przetrwania 54, Wiedza (Nordland) 54, Wiedza (Reikland) 37, Wycena 37, Zastraszanie 57. **Talenty:** Artylerzysta, Bitewny Refleks, Błękitna Krew, Błyskawiczny Strzał, Charyzmatyczny, Czytanie/Pisanie, Etykieta (Żołnierze), Wróżba Losu (Zadanie śmierci mordercom twoją śmierć sprowadzi), Z Bata, Zmysł Bitewny. **Cechy:** Broń (Miecz) +8, Pancerz (2, Napierśnik), Strzelanie (Pistolet) +8 (20). **Wyposażenie:** mundur kawaleryjski z napierśnikiem, drogi miecz, 3 pistolety (każdy załadowany), przypinka z klepsydrą, naszyjnik z dwuogoniastą kometą (2 zk), 3 zk.",
+    "refs": [
+      { "src": "iwr", "page": 32 }
+    ],
+    "see": ["iwr-dramatis-personae", "bn-iwr-wasmeier", "bn-iwr-katarina-todbringer"]
+  },
+  {
+    "id": "bn-iwr-wasmeier",
+    "title": "Karl‑Heinz Wasmeier – upadły Magister Magistri z Middenheim",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "kultyści", "tzeentch", "magia chaosu", "rewolucja", "skrytobójstwo"],
+    "places": ["middenheim", "nordland", "altdorf"],
+    "groups": ["kultysci-chaosu", "tzeentch"],
+    "summary": "Około czterdziestki, wysoki i szczupły, falowane brązowe włosy, przenikliwe ciemnobrązowe oczy. Dawny Mistrz Prawa Middenheim; od ucieczki z Fauschlagu spychany na margines kultu, niedożywiony i brudny po podróży przez dzicz. Jego middenheimska komórka jest rozbita, najlepsi agenci zdemaskowani lub martwi. Zuntermein (znany mu tylko jako altdorfski Magister Magistri) trzyma go z dala od komórki w stolicy; jedyna misja – zmobilizować resztki zasobów, czyli nordlandzkich agentów, dziś zapewne martwych. Mimo to wciąż groźny czarownik – zapędzony w kozi róg walczy wszystkimi sztuczkami; Tzeentch wciąż ma wobec niego plany i poszerzył jego wiedzę magiczną.\n\n**Cele:** odzyskać prestiż w altdorfskiej komórce Purpurowej Dłoni, organizując **zamach na Katarinę Todbringer**; gdy zrozumie, jak mało ceni go Zuntermein – zemsta na nim i na BG. **Wiedza:** Zuntermein planuje coś wielkiego (bez szczegółów); zna własne plany powstania w Nordlandzie. **Słabość:** pozostali kultyści uważają go za obciążenie – Zuntermein chętnie poświęci go, by odwrócić uwagę BG. **Stronnictwo:** neutralni (Tzeentch), on sam.\n\n**Człowiek, Zdyskredytowany Obrońca (Brąz 1)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 33 | 32 | 24 | 46 | 58 | 53 | 55 | 64 | 57 | 64 | 15 |\n\n**Umiejętności:** Badania Naukowe 84, Broń Biała (Podstawowa) 43, Charyzma 84, Dowodzenie 84, Intuicja 73, Język (Klasyczny) 84, Język (Magiczny) 84, Mocna Głowa 61, Odporność 66, Opanowanie 80, Percepcja 78, Plotkowanie 82, Przekupstwo 84, Sekretne Znaki (Purpurowej Dłoni) 84, Sekretne Znaki (Szyfr Wasmeiera) 89, Skradanie (Miasto) 63, Splatanie Magii (Dhar) 82, Targowanie 84, Unik 68, Wiedza (Middenheim) 79, Wiedza (Polityka) 79, Wiedza (Prawo) 84, Wiedza (Teologia) 74, Wiedza (Tzeentch) 84, Wycena 77, Występy (Aktorstwo) 74, Zastraszanie 44, Zwinne Palce 75. **Talenty:** Błyskotliwość, Charyzmatyczny, Czytanie/Pisanie, Etykieta (Członkowie Gildii), Etykieta (Szlachta), Etykieta (Uczeni), Geniusz Arytmetyczny, Gadanina, Gładkie Słówka, Intrygant, Magia Chaosu (Tzeentch), Magia Prosta, Mistrz Charakteryzacji, Mól Książkowy, Niegodny Uwagi, Przekonujący, Przestępca, Pomocny, Sekretna Tożsamość, Szybkie Czytanie, Towarzyski, Władcza Postura, Wróżba Losu (Żaden żongler nie wytrzyma długo przed gniewną publicznością), Wyznawca Zmiany, Wykrywanie Magii, Znawca (Prawo). **Cechy:** Broń (Sztylet) +4. **Wyposażenie:** ubranie na grzbiecie, 2k10 p, kipiąca wściekłość.\n\n**Zaklęcia** – Magia Prosta: Magiczne żądło, Magiczny płomień, Ostrzeżenie, Oślepienie, Podsłuch. Powszechna Magia Tajemna: Lot, Magiczna broń, Most, Niezdarność, Odepchnięcie, Pancerz Eteru. Tradycja Tzeentcha: Burza ognia Tzeentcha, Dar Tzeentcha, Klątwa Tzeentcha, Niebieski płomień Tzeentcha, Pan losu, Pocisk przemiany, Różowy płomień Tzeentcha, Słowo Tzeentcha, Złota aura Tzeentcha, Zdradliwość Tzeentcha.",
+    "refs": [
+      { "src": "iwr", "page": 33 }
+    ],
+    "see": ["iwr-dramatis-personae", "bn-iwr-malthe-barthelm", "bn-iwr-yann-zuntermein", "bn-iwr-katarina-todbringer"]
+  },
+  {
+    "id": "bn-iwr-reikhardt-sievers",
+    "title": "Pułkownik Reikhardt Sievers – pogranicznik i patriota, Imperialni Ostlandczycy",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "wojsko", "zielonoskórzy", "wojna"],
+    "places": ["ostland", "wolfenburg", "altdorf", "gory-czarne", "przelecz-czarnego-ognia"],
+    "groups": [],
+    "summary": "**Imperialni Ostlandczycy** – regiment samowystarczalnych górali powołany za Dietera IV (Gerson von Tasseninck chwalił się, że będą skuteczni jak artyleria czy rycerze wobec hord **Groma Brzuchacza**). Nie wygrali wielkich bitew, ale ich potyczki, zwiad i wywiad ocaliły wiele żyć; Wolfenburg i Altdorf płacą im za patrolowanie granic. Ród Sieversów (nie szlachecki, ale szanowany przez pospólstwo i arystokrację) służy w regimencie od pokoleń; Reikhardt od dziecka ćwiczył miecz, łuk i halabardę do walki z orkami.\n\nCzłowiek czynu – lepiej czuje się w górach niż wśród hrabiów; teraz uczy się poruszać na salonach, bo orki i gobliny gromadzą się na **Złych Ziemiach** na południe od **Przełęczy Czarnego Ognia** i rosną w siłę – mogą znów najechać Imperium.\n\n**Cele:** niepokoją go wydarzenia na południe od Gór Czarnych i zachowanie Karla‑Franza I; bez poparcia szlachty sięgnie po bardziej bezpośrednie środki – tę słabość może wykorzystać **Gideon**, jeśli BG nie odzyskają młota i nie uwolnią **Sheerargetru**. **Wiedza:** nic istotnego dla fabuły. **Słabość:** skupiony na swoich sprawach, nie dostrzega nadchodzącej wojny domowej. **Stronnictwo:** umiarkowani sigmaryci.\n\n**Człowiek, Oficer (Złoto 1)**\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 60 | 56 | 37 | 58 | 60 | 33 | 33 | 30 | 62 | 25 | 19 |\n\n**Umiejętności:** Atletyka 53, Broń Biała (Drzewcowa) 65, Broń Biała (Podstawowa) 70, Broń Zasięgowa (Łuk) 71, Hazard 45, Język (Bitewny) 50, Leczenie 45, Mocna Głowa 78, Nawigacja 45, Odporność 78, Opanowanie 77, Percepcja 70, Plotkowanie 30, Skradanie (Wieś) 53, Sztuka Przetrwania 55, Targowanie 30, Unik 53, Wiedza (Ostland) 45, Wiedza (Sztuka Wojenna) 45, Wspinaczka 57. **Talenty:** Etykieta (Żołnierze), Waleczne Serce, Wódz, Wróżba Losu (Nie tego szukaj, o czym inni zapomnieli), Zmysł Bitewny. **Cechy:** Broń (Miecz) +7, Broń (Halabarda) +7, Pancerz (2, Kaftan kolczy), Strzelanie (Łuk) +6 (50). **Wyposażenie:** Broń Ręczna (miecz), łuk z 10 strzałami, halabarda, mundur, szara opończa, płaszcz, kaftan kolczy, 1 zk.",
+    "refs": [
+      { "src": "iwr", "page": 34 }
+    ],
+    "see": ["iwr-dramatis-personae"]
+  }
+]
