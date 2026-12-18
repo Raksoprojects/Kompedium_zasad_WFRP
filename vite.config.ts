@@ -27,6 +27,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,woff2}", "data/index.json"],
+        // index.json (wszystkie wpisy) przekracza domyślne 2 MiB – musi być w precache, by działać offline.
+        maximumFileSizeToCacheInBytes: 32 * 1024 * 1024,
         // Zaszyfrowane oryginały: pobierane na żądanie, potem dostępne offline.
         runtimeCaching: [
           {
