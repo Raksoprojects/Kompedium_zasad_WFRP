@@ -200,3 +200,5 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 |---|---|---|---|
 | 65 | Gregor Smiesdorf | „Biała Biała (Podstawowa)” zamiast „Broń Biała (Podstawowa)”. | Poprawiono. |
 | 66–67 | Historia Sheerargetru | Wpis „2225 KI” (Heimholtz i Numas) stoi po „2303 KI”; nagłówek „50-1152 IK” zamiast KI; na s. 66 numer rozdziału „VIII” zamiast „IX”. | Uporządkowano chronologicznie, zapisano KI. |
+| 84–85 | Oblężenie Diesdorfu – horda | Nazwisko czarodzieja raz „Heidlemann” (s. 84), raz „Heidelmann” (s. 85). | Zapisano „Heidelmann” (nagłówek profilu). |
+| 95, 100–101 | Oblężenie Diesdorfu | „Wernor Noll” i „Werner Noll”; „Wierne Ostrza Barta van Barta” (s. 95) i „Barta von Barta” (s. 101); tabela PZ wspomina Bramę Wschodnią, której nie ma na planie miasta (bramy: Północna, Południowa, Portowa, Warowna). | Zapisano „Wernor Noll”, „Bart van Bart”; Bramę Wschodnią zostawiono jak w tekście z adnotacją. |
