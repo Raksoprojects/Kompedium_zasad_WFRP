@@ -202,3 +202,12 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 66–67 | Historia Sheerargetru | Wpis „2225 KI” (Heimholtz i Numas) stoi po „2303 KI”; nagłówek „50-1152 IK” zamiast KI; na s. 66 numer rozdziału „VIII” zamiast „IX”. | Uporządkowano chronologicznie, zapisano KI. |
 | 84–85 | Oblężenie Diesdorfu – horda | Nazwisko czarodzieja raz „Heidlemann” (s. 84), raz „Heidelmann” (s. 85). | Zapisano „Heidelmann” (nagłówek profilu). |
 | 95, 100–101 | Oblężenie Diesdorfu | „Wernor Noll” i „Werner Noll”; „Wierne Ostrza Barta van Barta” (s. 95) i „Barta von Barta” (s. 101); tabela PZ wspomina Bramę Wschodnią, której nie ma na planie miasta (bramy: Północna, Południowa, Portowa, Warowna). | Zapisano „Wernor Noll”, „Bart van Bart”; Bramę Wschodnią zostawiono jak w tekście z adnotacją. |
+
+## Przygody w Ubersreiku (ubersreik)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 8, 14 | Gdyby wzrok mógł zabijać | Nazwisko majstra: „Nadrinsson” (s. 7) i „Nadrisson” (s. 8, 14). | Zapisano „Nadrinsson”. |
+| 61 | Serce ze szkła – podróż | Miejscowość raz „Elssen”, raz „Ellsen”. | Zapisano „Elssen” (alias „Ellsen”). |
+| 97–98 | Przynęta i zaklęcie | Łowczyni raz „Ingrid Wening” (s. 97), raz „Ingrid Wenig” (s. 98–99). | Zapisano „Wenig”. |
+| 104 | Cudowny Regeneracyjny Tonik Cordelii | „Trudnego (−10) Testu Odporności” – w 4 ed. Trudny to −20, a −10 to Problematyczny. | Zapisano jak w tekście z adnotacją (nazwa i modyfikator się nie zgadzają). |
