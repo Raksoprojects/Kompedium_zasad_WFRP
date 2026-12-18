@@ -174,5 +174,14 @@
   { "id": "ortschlamm", "name": "Ortschlamm", "type": "bagno", "parent": "reikland" },
   { "id": "verfelfluss", "name": "Verfelfluss", "type": "rzeka", "parent": "reikland" },
   { "id": "dawihafen", "name": "Dawihafen", "type": "dzielnica", "parent": "ubersreik" },
-  { "id": "gotheim", "name": "Gotheim", "type": "wieś", "parent": "reikland" }
+  { "id": "gotheim", "name": "Gotheim", "type": "wieś", "parent": "reikland" },
+  { "id": "zamek-czarna-skala", "name": "Zamek Czarna Skała", "type": "zamek", "parent": "ubersreik" },
+  { "id": "wieza-magnusa", "name": "Wieża Magnusa", "type": "wieża", "parent": "ubersreik" },
+  { "id": "dolina-pani", "name": "Dolina Pani", "type": "dolina", "parent": "reikland" },
+  { "id": "messingen", "name": "Messingen", "type": "miasteczko", "parent": "dolina-pani" },
+  { "id": "traisburg", "name": "Traisburg", "type": "osada", "parent": "dolina-pani" },
+  { "id": "bamenz", "name": "Bamenz", "type": "osada", "parent": "dolina-pani" },
+  { "id": "grunwacht", "name": "Grunwächt", "type": "miasteczko", "parent": "dolina-pani" },
+  { "id": "elssen", "name": "Elssen", "type": "wieś", "parent": "dolina-pani", "aliases": ["Ellsen"] },
+  { "id": "wiezyca-wiatrowskazu", "name": "Wieżyca Wiatrowskazu", "type": "wieża", "parent": "gory-szare" }
 ]
