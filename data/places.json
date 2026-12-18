@@ -17,7 +17,7 @@
   { "id": "jalowa-kraina", "name": "Jałowa Kraina", "type": "kraina", "parent": "stary-swiat" },
   { "id": "kislev", "name": "Kislev", "type": "państwo", "parent": "stary-swiat" },
   { "id": "norska", "name": "Norska", "type": "kraina", "parent": "stary-swiat" },
-  { "id": "bretonnia", "name": "Bretonnia", "type": "państwo", "parent": "stary-swiat" },
+  { "id": "bretonnia", "name": "Bretonnia", "type": "państwo", "parent": "stary-swiat", "aliases": ["Bretonia"] },
   { "id": "parravon", "name": "Parravon", "type": "księstwo", "parent": "bretonnia" },
   { "id": "athel-loren", "name": "Athel Loren", "type": "las", "parent": "stary-swiat" },
   { "id": "las-laurelorn", "name": "Las Laurelorn", "type": "las", "parent": "nordland" },
@@ -168,7 +168,6 @@
   { "id": "dietershafen", "name": "Dietershafen", "type": "miasto", "parent": "nordland" },
   { "id": "nehekhara", "name": "Nehekhara", "type": "kraina", "parent": "stary-swiat", "aliases": ["Krainy Umarłych", "Khemri"] },
   { "id": "numas", "name": "Numas", "type": "miasto", "parent": "nehekhara" },
-  { "id": "bretonia", "name": "Bretonia", "type": "królestwo", "parent": "stary-swiat" },
-  { "id": "la-maisontaal", "name": "La Maisontaal", "type": "klasztor", "parent": "bretonia" },
+  { "id": "la-maisontaal", "name": "La Maisontaal", "type": "klasztor", "parent": "bretonnia" },
   { "id": "frugelhofen", "name": "Frugelhofen", "type": "wieś", "parent": "reikland" }
 ]
