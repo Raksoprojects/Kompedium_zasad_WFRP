@@ -189,5 +189,12 @@
   { "id": "blutroch", "name": "Blutroch", "type": "miasteczko", "parent": "reikland" },
   { "id": "geissbach", "name": "Geissbach", "type": "wieś", "parent": "reikland" },
   { "id": "schrabwald", "name": "Schrabwald", "type": "miasteczko", "parent": "reikland" },
-  { "id": "havelfurt", "name": "Havelfurt", "type": "miasteczko", "parent": "reikland" }
+  { "id": "havelfurt", "name": "Havelfurt", "type": "miasteczko", "parent": "reikland" },
+  { "id": "gory-zalobne", "name": "Góry Żałobne", "type": "góry", "aliases": ["Mountains of Mourn"] },
+  { "id": "karak-rorkar", "name": "Karak-Rorkar", "type": "twierdza krasnoludów", "parent": "gory-zalobne", "aliases": ["Karaz-Rorkar"] },
+  { "id": "mroczne-ziemie", "name": "Mroczne Ziemie", "type": "kraina", "aliases": ["Dark Lands"] },
+  { "id": "pigbarter", "name": "Pigbarter", "type": "miasto", "parent": "gory-zalobne" },
+  { "id": "przelecz-u-szczytu", "name": "Przełęcz u Szczytu", "type": "przełęcz", "parent": "gory-krainca-swiata", "aliases": ["Peak Pass"] },
+  { "id": "wzgorza-stirhugel", "name": "Wzgórza Stirhügel", "type": "wzgórza", "parent": "stirland", "aliases": ["Stirhügel"] },
+  { "id": "ohlsdorf", "name": "Ohlsdorf", "type": "miasteczko", "parent": "stirland" }
 ]
