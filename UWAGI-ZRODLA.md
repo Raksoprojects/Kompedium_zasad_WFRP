@@ -211,3 +211,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 61 | Serce ze szkła – podróż | Miejscowość raz „Elssen”, raz „Ellsen”. | Zapisano „Elssen” (alias „Ellsen”). |
 | 97–98 | Przynęta i zaklęcie | Łowczyni raz „Ingrid Wening” (s. 97), raz „Ingrid Wenig” (s. 98–99). | Zapisano „Wenig”. |
 | 104 | Cudowny Regeneracyjny Tonik Cordelii | „Trudnego (−10) Testu Odporności” – w 4 ed. Trudny to −20, a −10 to Problematyczny. | Zapisano jak w tekście z adnotacją (nazwa i modyfikator się nie zgadzają). |
+
+## Journey to Karak-Rorkar (karak-rorkar, fanowska)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 2 | Zmarznięte stopy | Kara zapisana jako „−5 Agility” obok Testów Zręczności – w tekście cecha Zwinność. | Zapisano „−5 do Zwinności” za każdy stan. |
+| 41, 43 | Festyn Krachta | Imię banitki raz „Betruga”, raz „Bertruga Bennenungonce”; nazwa wsi raz „Enzesburg”, raz „Enzenburg”/„Enzeburg”. | Zapisano „Betruga” i „Enzesburg” (alias „Enzenburg”). |
+| 45, 64, 66 | Profile BN | Wiersze cech u dołu strony nie idą w kolejności opisów (np. s. 64: pierwszy wiersz to 8‑letni Torben, trzeci – Doris; s. 66: Irma, Mina, Pauline, Ronald). | Przypisano wiersze według zgodności z poziomami Umiejętności. |
+| 52–56 | Daty podróży | Dzień 21 to 25 Vorhexen, a dzień 23 też „25 Vorhexen”; dzień 24 to „26 Vorhexen” jak dzień 22. | Zapisano numery dni bez poprawiania dat. |
+| 65–66 | Ronald Raedler | Nazwisko raz „Raedler” (s. 52, 58, 61), raz „Readler” (s. 66). | Zapisano „Raedler”. |
