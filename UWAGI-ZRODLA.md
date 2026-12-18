@@ -193,3 +193,10 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 119 | Hans Knees | „Pest Percepcji” zamiast „Test Percepcji”. | Poprawiono. |
 | 140 | Nocny całun | Zasięg „Liczba metrów równa Bonusowi z Siły” – w pozostałych zaklęciach Małego ŁOOOMOTU! Zasięg zależy od Siły Woli. | Zapisano jak w tekście z adnotacją. |
 | 156 | Niebieski strachulec | Cechy wypisane pod nagłówkiem „Talenty”. | Zapisano jako Cechy. |
+
+## Imperium w Ruinie – Niezbędnik (iwr-n)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 65 | Gregor Smiesdorf | „Biała Biała (Podstawowa)” zamiast „Broń Biała (Podstawowa)”. | Poprawiono. |
+| 66–67 | Historia Sheerargetru | Wpis „2225 KI” (Heimholtz i Numas) stoi po „2303 KI”; nagłówek „50-1152 IK” zamiast KI; na s. 66 numer rozdziału „VIII” zamiast „IX”. | Uporządkowano chronologicznie, zapisano KI. |
