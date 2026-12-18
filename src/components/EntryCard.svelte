@@ -1,13 +1,15 @@
 <script lang="ts">
   import { app, effectiveFor, user } from "../lib/app.svelte";
-  import { entryTier } from "../lib/resolve";
+  import { adventureOf, entryTier } from "../lib/resolve";
   import type { Entry } from "../lib/types";
+  import AdventureBadge from "./AdventureBadge.svelte";
   import TierBadge from "./TierBadge.svelte";
 
   let { entry, compact = false }: { entry: Entry; compact?: boolean } = $props();
 
   const data = $derived(app.data!);
   const tier = $derived(entryTier(entry, data));
+  const adventure = $derived(adventureOf(entry, data));
   const cat = $derived(data.categories.find((c) => c.id === entry.category));
   const superseded = $derived(effectiveFor(entry).id !== entry.id);
   const variants = $derived(entry.topic ? (data.topics[entry.topic]?.length ?? 1) : 1);
@@ -23,16 +25,17 @@
   const srcShort = $derived(data.sources.find((s) => s.id === src?.src)?.short);
 </script>
 
-<a class="card entry" class:superseded href="#/e/{entry.id}">
+<a class="card entry" class:superseded class:adv={adventure} href="#/e/{entry.id}">
   <div class="head">
     <span class="title">{entry.title}</span>
     {#if user.favorites[entry.id]?.v}<span title="Ulubione">★</span>{/if}
   </div>
-  {#if !compact}<p class="preview muted small">{entry.spoiler ? "🔒 Spoiler – treść ukryta na karcie." : preview}</p>{/if}
+  {#if !compact}<p class="preview muted small">{entry.spoiler ? `🔒 ${adventure ? "Fabuła przygody" : "Sekrety MG"} – treść ukryta, otwórz i kliknij „Pokaż treść”.` : preview}</p>{/if}
   <div class="row meta">
+    {#if adventure}<AdventureBadge name={adventure} spoiler={entry.spoiler} />
+    {:else if entry.spoiler}<span class="chip warn" title="Sekrety MG – treść ukryta">spoiler</span>{/if}
     <TierBadge {tier} />
     {#if entry.kind && entry.kind !== "zasada"}<span class="chip kind">{data.taxonomy.kinds[entry.kind]}</span>{/if}
-    {#if entry.spoiler}<span class="chip warn" title="Zdradza fabułę przygody">spoiler</span>{/if}
     {#if srcShort}<span class="muted small">{srcShort} s. {src?.page}</span>{/if}
     {#if compact && cat}<span class="chip">{cat.icon} {cat.label}</span>{/if}
     {#if entry.status === "opcjonalne"}<span class="chip">opcjonalne</span>{/if}
@@ -50,6 +53,7 @@
   .preview { margin: 0.25rem 0 0.45rem; }
   .meta { gap: 0.4rem; margin-top: 0.3rem; }
   .superseded { opacity: 0.6; }
+  .adv { border-left: 4px solid var(--t-przygoda); }
   .warn { color: var(--warn); border-color: var(--warn); }
   .kind { color: var(--accent); border-color: var(--accent); }
 </style>

@@ -1,13 +1,14 @@
 <script lang="ts">
   import { app, byId, go, goBack, historyLabel, nav, searchEntries } from "../lib/app.svelte";
   import { fold } from "../lib/fold";
+  import { adventureOf } from "../lib/resolve";
 
   let { onclose }: { onclose: () => void } = $props();
   let q = $state("");
   let sel = $state(0);
   let input: HTMLInputElement;
 
-  interface Hit { href: string; label: string; kind: string; icon: string; sub?: string }
+  interface Hit { href: string; label: string; kind: string; icon: string; sub?: string; adv?: boolean }
 
   /** Ostatnio oglądane widoki (najnowsze pierwsze). */
   const recent = $derived(nav.history.map((h, i) => ({ h, i, ...historyLabel(h) })).reverse());
@@ -24,13 +25,16 @@
     const tags = new Set(data.entries.flatMap((e) => e.tags ?? []));
     for (const t of tags) if (fold(t).startsWith(f)) out.push({ href: `#/tag/${encodeURIComponent(t)}`, label: `#${t}`, kind: "Tag", icon: "🏷️" });
     const top = out.slice(0, 5);
+    const adv: Hit[] = [];
     for (const r of searchEntries(q).slice(0, 12)) {
       const e = byId(String(r.id));
       if (!e) continue;
       const cat = data.categories.find((c) => c.id === e.category);
-      top.push({ href: `#/e/${e.id}`, label: e.title, kind: cat?.label ?? "", icon: cat?.icon ?? "📄" });
+      const a = adventureOf(e, data);
+      if (a) adv.push({ href: `#/e/${e.id}`, label: e.title, kind: `🎭 ${a}`, icon: "🎭", sub: e.spoiler ? "spoiler" : cat?.label, adv: true });
+      else top.push({ href: `#/e/${e.id}`, label: e.title, kind: cat?.label ?? "", icon: cat?.icon ?? "📄" });
     }
-    return top;
+    return [...top, ...adv];
   });
 
   $effect(() => {
@@ -68,10 +72,10 @@
       <ul>
         {#each hits as h, i (h.href)}
           <li>
-            <button class:sel={i === sel} onmouseenter={() => (sel = i)} onclick={() => choose(h)}>
+            <button class:sel={i === sel} class:adv={h.adv} onmouseenter={() => (sel = i)} onclick={() => choose(h)}>
               <span class="ic">{h.icon}</span>
               <span class="lbl">{h.label}</span>
-              <span class="muted small">{h.kind}{h.sub ? ` · ${h.sub}` : ""}</span>
+              <span class="small" class:muted={!h.adv}>{h.kind}{h.sub ? ` · ${h.sub}` : ""}</span>
             </button>
           </li>
         {/each}
@@ -115,6 +119,8 @@
     padding: 0.5em 0.7em; border: none; border-radius: 8px; background: none;
   }
   li button.sel { background: var(--accent-soft); }
+  li button.adv { border-left: 3px solid var(--t-przygoda); }
+  li button.adv .small { color: var(--t-przygoda); }
   .ic { width: 1.4em; text-align: center; }
   .lbl { flex: 1; font-weight: 500; }
   .pad { padding: 0.6rem 0.4rem 0.2rem; }

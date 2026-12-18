@@ -61,3 +61,19 @@ export function choicesForTier(
   }
   return out;
 }
+
+/** Formy wpisów opisowych (miejsce, grupa, tło) – nie są oznaczane jako treść z przygody, chyba że to spoiler. */
+const DESCRIPTIVE_KINDS = new Set(["miejsce", "lore", "organizacja", "kult", "rasa"]);
+
+/**
+ * Nazwa przygody/kampanii, z której pochodzi wpis, albo null.
+ * Z ksiąg przygód i kampanii: fabuła (spoiler) zawsze, mechanika i postacie też, opisy miejsc i grup nie.
+ * Z innych ksiąg tylko gotowe przygody i zaczepki (kind „przygoda”); ich sekrety MG to zwykły spoiler.
+ */
+export function adventureOf(e: Entry, data: Pick<DataIndex, "sources">): string | null {
+  const src = data.sources.find((s) => s.id === e.refs?.[0]?.src);
+  const name = src?.campaign ?? (src?.tier === "przygoda" ? src.title : null);
+  if (name) return e.spoiler || e.kind === "przygoda" || !DESCRIPTIVE_KINDS.has(e.kind ?? "") ? name : null;
+  if (e.kind === "przygoda") return `Przygody – ${src?.short ?? "?"}`;
+  return null;
+}

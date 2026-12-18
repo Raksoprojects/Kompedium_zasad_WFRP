@@ -1,6 +1,7 @@
 <script lang="ts">
   import { app, byId, fullTextAvailable, go, loadFullText, searchEntries, searchFullText, sectionText } from "../lib/app.svelte";
   import { snippet } from "../lib/search";
+  import { adventureOf } from "../lib/resolve";
   import EntryCard from "../components/EntryCard.svelte";
   import type { Entry } from "../lib/types";
 
@@ -12,6 +13,17 @@
 
   const data = $derived(app.data!);
   const entries = $derived(searchEntries(q).map((r) => byId(String(r.id))).filter(Boolean) as Entry[]);
+  /** Zasady i opisy ogólne osobno od treści z przygód/kampanii (te pogrupowane wg przygody). */
+  const general = $derived(entries.filter((e) => !adventureOf(e, data)));
+  const byAdventure = $derived.by(() => {
+    const m = new Map<string, Entry[]>();
+    for (const e of entries) {
+      const a = adventureOf(e, data);
+      if (a) m.set(a, [...(m.get(a) ?? []), e]);
+    }
+    return [...m.entries()];
+  });
+  const advCount = $derived(entries.length - general.length);
 
   // Pełny tekst: domyślnie źródła kanoniczne; fanowskie na życzenie.
   let includeFan = $state(false);
@@ -50,11 +62,19 @@
   <button class="btn primary">Szukaj</button>
 </form>
 
-<h2 class="sec">Opracowane wpisy <span class="muted small">({entries.length})</span></h2>
-{#if entries.length}
-  <div class="grid list">{#each entries as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
+<h2 class="sec">Opracowane wpisy <span class="muted small">({general.length})</span></h2>
+{#if general.length}
+  <div class="grid list">{#each general as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
 {:else}
-  <p class="muted">Brak trafień w skrótach.</p>
+  <p class="muted">Brak trafień w skrótach{advCount ? " poza przygodami" : ""}.</p>
+{/if}
+
+{#if advCount}
+  <h2 class="sec adv">🎭 Z przygód i kampanii <span class="muted small">({advCount}) – fabuła ukryta jako spoiler</span></h2>
+  {#each byAdventure as [name, list] (name)}
+    <h3 class="sub">{name} <span class="muted small">({list.length})</span></h3>
+    <div class="grid list">{#each list as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
+  {/each}
 {/if}
 
 <h2 class="sec">Pełny tekst źródeł</h2>
@@ -86,6 +106,8 @@
 <style>
   .row .input { flex: 1; }
   .sec { margin: 1.6rem 0 0.6rem; }
+  .sec.adv { color: var(--t-przygoda); border-top: 2px solid var(--t-przygoda); padding-top: 0.8rem; }
+  .sub { margin: 1rem 0 0.5rem; font-size: 1rem; }
   .list { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
   .ft { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
   .hit { background: none; border: none; padding: 0; text-align: left; display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: baseline; }

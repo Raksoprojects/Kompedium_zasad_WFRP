@@ -16,6 +16,8 @@ export interface Source {
   file: string;
   kind?: string;
   note?: string;
+  /** Kampania lub przygoda, do której należy źródło (znacznik treści z przygód). */
+  campaign?: string;
   original?: { file: string };
 }
 
