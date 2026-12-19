@@ -295,3 +295,12 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 8–11 | Zalety w opisach run | Nieprzenikniony, Słabe Punkty, Niełamliwy – nazwy spoza podręcznika. | Zamieniono na Nieprzebijalny, Wrażliwe punkty, Niełamliwa. |
 | 15 | Mistrzowska Runa Obfitości | Liczba Inskrypcji „25” bez plusa (pozostałe runy mają „+”). | Zapisano +25. |
 | 6 | Na żywioł | Wspomina „Liczbę Wzmocnienia”, której dodatek nigdzie nie definiuje. | Zapisano jak w źródle. |
+
+## Stres (stres, fanowski – LAWhammer)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 3–10 | Całość | Zasady pisane pod system LAWhammer: Sukcesy/Porażki zamiast PS, „Trudność 0/1/3”, „test z Przewagą”, „Łatwy test”. | Zapisano jak w źródle z objaśnieniem; wersja przeliczona na zasady podstawowe – HR-003 w Kompendium MG (wariant tego samego tematu). |
+| 4–5 | Odreagowanie | „Przedsięwzięcie” – w podręczniku ta mechanika to Zajęcie (Endeavour). | We wpisach dopisano „(Zajęcie)”. |
+| 9 | Brawura, Uniesienie | „zdolność Nieustraszony z Wrogiem”, „zdolność Błogosławieństwo (Bóg)” – to Talenty. | Zapisano jako Talent Nieustraszony (typ wroga) i Talent Błogosławieństwo. |
+| 7 | Lęk | Ramka „Budowa Przypadłości” wpada w środek opisu Lęku. | Przeniesiono do wpisu o Przypadłościach. |

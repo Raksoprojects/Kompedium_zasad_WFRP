@@ -458,6 +458,11 @@ _Brak._
 - [Homebrew [dom]] **HR-002 Fuks i Pech poza walką** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Fuks i Pech w każdym Teście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### kmg-hr-003
+
+- [Homebrew [dom]] **HR-003 Stres (LAWhammer)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 9 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Fanowskie] **Stres – narastanie i Punkty Stresu (LAWhammer, pełne zasady)** – Stres PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Stres_WFRP4_PL.pdf`); Stres PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Stres_WFRP4_PL.pdf`)
+
 ### testy-trudnosc
 
 - [Homebrew [dom]] **HR-005 Łączenie modyfikatorów (−60 do +60)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
