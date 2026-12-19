@@ -846,6 +846,20 @@ _Brak._
 - [Modyfikacje podstawki] **Śrut i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Śrut i proch (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### profesja-kaplan
+
+- [Podręcznik główny] **Kapłan** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 56 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kultysta Mananna (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Morra (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Myrmidii (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Ranalda (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Rhyi (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 8 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Shallyi (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Sigmara (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Taala (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Ulryka (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+- [Fanowskie] **Kultysta Vereny (kapłan – Święte Profesje)** – Święte Profesje i Apostazja PL, s. 13 (`Sources/4ed/Przetłumaczone_dodatki/Swiete_Profesje_i_Apostazja_PL.pdf`)
+
 ### profesja-zlodziej
 
 - [Podręcznik główny] **Złodziej** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 108 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)

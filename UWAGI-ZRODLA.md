@@ -375,3 +375,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | Strona | Miejsce | Problem | Rozwiązanie |
 |---|---|---|---|
 | – | Nacje Ludzkości, Wojownicy Chaosu | Grupy „Cepy”, „Rzucana/Rzucanie”, „Plącząca” (zasięgowa), „Inżynieryjna”, „Szermierska” – w podręczniku Korbacz, Miotana, Oplątująca, Eksperymentalna, Szermiercza. | Poprawiono w specjalizacjach Umiejętności (fix-groups.cjs). |
+
+## Święte Profesje i Apostazja (swiete-prof, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 4 | Kultysta Mananna – Szafarz Adept | „Rybak” na liście Umiejętności – w podręczniku to Talent. | Zapisano jak w źródle. |
+| 7 | Kultysta Ranalda | Nazwa pierwszego Poziomu sklejona w składzie z nagłówkiem „Inicjacja”. | Rozdzielono. |
+| 4–13 | Schematy cech | Cechy oznaczone ikonami szachowymi (krzyż, pionek, wieża, hetman), bez tekstu. | Odczytano z pozycji ikon w PDF i renderu. |
+| 14 | Opcja alternatywna Skazy apostaty | Autor opisał tylko Mananna, Morra i Myrmidię („zarys koncepcji”). | Zapisano jak w źródle. |
+| 10 | Kultysta Sigmara | Brak przecinka między „Atrakcyjny” a „Odporność Psychiczna”. | Zapisano jak w źródle. |
