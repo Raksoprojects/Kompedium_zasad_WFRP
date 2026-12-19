@@ -1,0 +1,549 @@
+[
+  {
+    "id": "ekranfan-sciaga",
+    "title": "Ekran MG (fanowski) – zawartość ściągi",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["zasady domowe", "walka", "magia", "stany", "cechy"],
+    "facts": { "Charakter": "ściąga – streszczenie zasad z podręcznika, Pod Bronią, Wiatrów Magii i innych dodatków" },
+    "summary": "Sześciostronicowy fanowski ekran MG (przekład PL). Zbiera w skrócie zasady z podręcznika, **Pod Bronią** (Up in Arms – alternatywne Rany Krytyczne, Przewaga Grupowa, nowe Zalety), **Wiatrów Magii** i kilku dodatków przygodowych. Wiele nazw w nieoficjalnym przekładzie albo po angielsku (np. „Lot” = Latanie, „Ward” = Ochrona, „Ropiejąca Rana” = Uciążliwa Rana, „Brutal” = Siłacz).\n\n| Sekcja ściągi | Wpis w Kompendium |\n|---|---|\n| Szybkość, modyfikatory zasięgu, lokacje trafień | ruch-szybkosc, walka-dystansowa |\n| Przeznaczenie, Szczęście, Bohater, Determinacja | przeznaczenie-ogolne |\n| Urazy, Śmierć, leczenie (wg Pod Bronią s. 80) | pb-rany-krytyczne |\n| Wpływ Spaczenia, Mroczne Pakty, limity | zepsucie-zrodla, zepsucie-mroczne-pakty, zepsucie-poddanie |\n| Przewaga Grupowa (zdobywanie, utrata, wydatki) | walka-przewaga-grupowa, ekran-przewaga-grupowa |\n| Zalety i Wady Ekwipunku | wpisy „cecha-broni/pancerza/przedmiotu”; brakujące – osobne wpisy z tego ekranu |\n| Percepcja Magiczna, grymuar, Test Rzucania, pociski, wiry, Splatanie, Nadczarowanie, Składniki | wm-percepcja, wm-ksiegi-pociski-dotyk, wm-rzucanie, wm-splatanie, wm-nadczarowanie, wm-skladniki-ograniczenia |\n| Rozmiar | cecha-stworzenia-rozmiar |\n| Monety | 1 ZK = 20 s = 240 p; 1 s = 12 p |\n| Psychologia | psychologia-testy i kolejne |\n| Stany (w tym Umazany = Brudny, Roztrzęsiony = Zaniepokojenie) | stany-zasady, stany-brudny, stany-zaniepokojenie |\n| Cechy Stworzeń (I–II) | wpisy „cecha-stworzenia”; brakujące – osobne wpisy z tego ekranu |\n\nCechy i Zalety, których nie było w Kompendium, zapisano jako osobne wpisy „(Ekran MG fan)”. Wiele z nich pochodzi z dodatków, do których ekran odsyła (Sea of Claws, Lustria, Enemy in Shadows Companion, Death on the Reik Companion, Empire in Ruins Companion, Tribes and Tribulations).",
+    "refs": [
+      { "src": "ekran-fan", "page": 1, "from": "Szybkość (Sz)" }
+    ],
+    "see": ["walka-przewaga-grupowa", "wm-nadczarowanie", "pb-rany-krytyczne", "stany-zasady", "cecha-stworzenia-rozmiar"]
+  },
+  {
+    "id": "cecha-broni-ekranfan-pajeczy-pomiot-poziom",
+    "title": "Pajęczy Pomiot (Poziom) (Ekran MG fan)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "magia", "zasady domowe"],
+    "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Spiderborn (Poziom)" },
+    "summary": "Broń liczy się jako magiczna i posiada Cechę Sieć (Poziom).",
+    "refs": [
+      { "src": "ekran-fan", "page": 2, "from": "Spiderborn (Poziom)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-pancerza-ekranfan-ochronny-poziom",
+    "title": "Ochronny (Poziom) (Ekran MG fan)",
+    "category": "wyposazenie",
+    "kind": "cecha-pancerza",
+    "tags": ["zalety", "pancerz", "magia", "zasady domowe"],
+    "facts": { "Rodzaj": "Zaleta pancerza", "W źródle": "Warded (Poziom)" },
+    "summary": "Zbroja zapewnia Cechę Ochrona (Poziom).",
+    "refs": [
+      { "src": "ekran-fan", "page": 2, "from": "Warded (Poziom)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-broni-ekranfan-spaczokuta",
+    "title": "Spaczokuta (Ekran MG fan)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "spaczeń", "zasady domowe"],
+    "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Spaczokuta (Warpforged)" },
+    "summary": "Broń zyskuje Zaletę Przekłuwająca. Jeżeli już ją posiada, ignoruje pierwsze 2 PP metalowego pancerza i wszystkie PP pancerza niemetalowego.",
+    "refs": [
+      { "src": "ekran-fan", "page": 2, "from": "Spaczokuta (Warpforged)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-broni-ekranfan-spaczeniowa",
+    "title": "Spaczeniowa (Ekran MG fan)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "spaczeń", "zasady domowe"],
+    "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Spaczeń (Warpstone)" },
+    "summary": "Ataki liczą się jako magiczne, a trafienia krytyczne liczą się dodatkowo jako pomniejsza ekspozycja na Spaczenie.",
+    "refs": [
+      { "src": "ekran-fan", "page": 2, "from": "Spaczeń (Warpstone)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-broni-ekranfan-placzaca",
+    "title": "Płacząca (Ekran MG fan)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "trucizny", "zasady domowe"],
+    "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Płacząca (Weeping Weapon)" },
+    "summary": "Każde trafienie tą bronią zadaje dodatkowo 2 stany Zatrucie za każdy PS.",
+    "refs": [
+      { "src": "ekran-fan", "page": 2, "from": "Płacząca (Weeping Weapon)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-broni-ekranfan-grad-volley",
+    "title": "Grad (Volley) (Ekran MG fan)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka dystansowa", "zasady domowe"],
+    "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Volley" },
+    "summary": "Broń może wystrzelić X pocisków naraz. Każdy strzał rozpatruje się osobno, a obrażenia każdego z nich są zmniejszone o 4.",
+    "refs": [
+      { "src": "ekran-fan", "page": 2, "from": "Volley" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-broni-ekranfan-zzap",
+    "title": "ZZAP! (Ekran MG fan)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["zalety", "walka dystansowa", "zasady domowe"],
+    "facts": { "Rodzaj": "Zaleta broni", "W źródle": "ZZAP!" },
+    "summary": "Broń zmniejsza PP o 1 i ignoruje PP z metalowych zbroi.",
+    "refs": [
+      { "src": "ekran-fan", "page": 2, "from": "ZZAP!" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-przedmiotu-ekranfan-eksperymentalny",
+    "title": "Eksperymentalny (Ekran MG fan)",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["wady", "inżynieria", "zasady domowe"],
+    "facts": { "Rodzaj": "Wada przedmiotu", "W źródle": "Eksperymentalny (Experimental)" },
+    "summary": "Każda godzina użytkowania wymaga Wymagającego (+0) Testu Wiedzy (Inżynieria). Po X nieudanych testach lub wyrzuconych dubletach urządzenie psuje się i przestaje działać.",
+    "refs": [
+      { "src": "ekran-fan", "page": 2, "from": "Eksperymentalny # (Experimental #)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-lekliwy-cel",
+    "title": "Lękliwy (Cel) (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Lękliwy (Afraid) (Cel)" },
+    "summary": "Stworzenie otrzymuje Strach (0) (patrz podręcznik, s. 190) wobec celu.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Lękliwy (Afraid) (Cel)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-znieczulajaca-slina",
+    "title": "Znieczulająca Ślina (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Znieczulająca Ślina (Analgesic Saliva)" },
+    "summary": "Stworzenie może niepostrzeżenie przyssać się do śpiącej ofiary. Efekt ustępuje po 10 − Bonus z Wytrzymałości od chwili, gdy stworzenie się odczepi.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Znieczulająca Ślina (Analgesic Saliva)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-zwierzeca-telepatia",
+    "title": "Zwierzęca Telepatia (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Zwierzęca Telepatia (Animal Telepathy)" },
+    "summary": "Stworzenie może bezgłośnie porozumiewać się ze związanym z nim duchowo zaklinaczem.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Zwierzęca Telepatia (Animal Telepathy)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-przeciwzakrzepowa-slina",
+    "title": "Przeciwzakrzepowa Ślina (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Przeciwzakrzepowa Ślina (Anticoagulant Saliva)" },
+    "summary": "Ofiara ugryzienia stworzenia otrzymuje 1 stan Krwawienie.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Przeciwzakrzepowa Ślina (Anticoagulant Saliva)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-wodny",
+    "title": "Wodny (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Wodny (Aquatic)" },
+    "summary": "Stworzenie może oddychać i poruszać się pod wodą z pełną Szybkością. Nie może poruszać się na lądzie.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Wodny (Aquatic)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-przyssanie-i-zerowanie",
+    "title": "Przyssanie i Żerowanie (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Przyssanie i Żerowanie (Attach and Feed)" },
+    "summary": "Po udanym ataku Ugryzieniem stworzenie może przyssać się do ofiary, powodując utratę 1 punktu Żywotności co rundę. Ofiara sprowadzona do 0 punktów Żywotności traci przytomność. Stworzenie odczepia się samo po wyjedzeniu punktów Żywotności równych swojemu BWt; można je oderwać Przeciwstawnym testem Siły (co kosztuje ofiarę 1 punkt Żywotności) albo wystawiając je na cokolwiek, czego się boi.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Przyssanie i Żerowanie (Attach and Feed)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-kosz-zlowrogiego-ognia",
+    "title": "Kosz Złowrogiego Ognia (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Balefire Brazier (Kosz Złowrogiego Ognia)" },
+    "summary": "Wszystkie testy Wiedzy (Magia) wykonywane w promieniu 8 metrów od stworzenia otrzymują karę -20.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Balefire Brazier (Kosz Złowrogiego Ognia)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-zioniecie-spaczogien",
+    "title": "Zionięcie (Spaczogień) (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "topic": "cecha-stworzenia-zioniecie",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Zianie (Breath) (Poziom) (Spaczogień)" },
+    "summary": "Działa jak Zionięcie (podręcznik, s. 338): 2 Przewagi na darmowy atak na cel w odległości BWt metrów. Szczegóły: Death on the Reik Companion, s. 21.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Zianie (Breath) (Poziom) (Spaczogień)" }
+    ],
+    "see": ["ekranfan-sciaga", "cecha-stworzenia-zioniecie"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-kaprysny",
+    "title": "Kapryśny (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Kapryśny (Capricious)" },
+    "summary": "Wykonując test Ogd dotyczący stworzenia, rzuć 1k10. Wynik 1: odejmij 2 PS od testu, 2-3: odejmij 1 PS, 4-7: zachowaj wyrzucone PS, 8-9: dodaj 1 PS, 10: dodaj 2 PS.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Kapryśny (Capricious)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-kameleon",
+    "title": "Kameleon (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Kameleon (Chameleon)" },
+    "summary": "Testy Percepcji na dostrzeżenie stworzenia otrzymują -4 PS, zmniejszone do -2, jeżeli stworzenie się porusza. Testy strzelania do stworzenia otrzymują -2 PS.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Kameleon (Chameleon)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-pelzajacy",
+    "title": "Pełzający (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Pełzający (Creeping)" },
+    "summary": "Stworzenie nie może biegać.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Pełzający (Creeping)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-twarda-sztuka",
+    "title": "Twarda Sztuka (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Twarda Sztuka (Die Hard)" },
+    "summary": "Wszystkie Rany Krytyczne, które nie zakończyły się śmiercią, można wyleczyć. Jeżeli stworzenie zginie, przez liczbę rund równą BWt po śmierci może podejmować Wymagający (+0) test Odporności. Jeżeli zda go z co najmniej 6 PS, wraca do życia z 1 punktem Żywotności.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Twarda Sztuka (Die Hard)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-latwo-dezorientowany",
+    "title": "Łatwo Dezorientowany (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Łatwo Dezorientowany (Easily Confused)" },
+    "summary": "Stworzenie musi wykonać Łatwy (+40) test Inteligencji, ilekroć jego bezpośrednie okoliczności ulegną zmianie. W razie porażki otrzymuje stan Oszołomienie; może powtarzać ten sam test na początku każdej kolejnej tury, aby zdjąć stan.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Łatwo Dezorientowany (Easily Confused)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-pochloniecie",
+    "title": "Pochłonięcie (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Pochłonięcie (Engulf)" },
+    "summary": "Jeżeli jest dostatecznie duże, stworzenie po udanym ataku na cel może nałożyć nań jeden stan Pochwycenie o sile równej swojej Sile. Na początku każdej rundy ofiara otrzymuje kolejny stan Pochwycenie i traci 1 punkt Żywotności.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Pochłonięcie (Engulf)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-zrodlo-plomieni",
+    "title": "Źródło Płomieni (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Źródło Płomieni (Font of Flame)" },
+    "summary": "Jeżeli stworzenie zaczyna rundę bez wystarczającej Przewagi, by użyć ataku zianiem, rzuć 1k10. Przy wyniku 8 lub więcej może mimo to użyć ataku Zianiem.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Źródło Płomieni (Font of Flame)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-widmowa-sowa",
+    "title": "Widmowa Sowa (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Widmowa Sowa (Ghostly Owl)" },
+    "summary": "Stworzenie może wydać całą swoją Przewagę (minimum 2), aby wykonać darmowy atak. Wszystkie żywe istoty w promieniu metrów równym Inicjatywie stworzenia otrzymują 3 stany Ogłuszenie i tracą 1k10 punktów Żywotności z pominięciem BWt i Pancerza. Ofiary muszą też zdać Przeciętny (+20) test Odporności albo otrzymają stan Panika.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Widmowa Sowa (Ghostly Owl)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-halucynogen",
+    "title": "Halucynogen (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Halucynogen (Hallucinogen)" },
+    "summary": "Żywe cele w promieniu 2 metrów od stworzenia muszą zdać Przeciętny (+20) test Siły Woli albo otrzymają jeden stan Oszołomienie za każdy poziom porażki.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Halucynogen (Hallucinogen)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-bezcielesny",
+    "title": "Bezcielesny (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Bezcielesny (Incorporeal)" },
+    "summary": "Stworzenie nie potrafi się zmaterializować i nie może wchodzić w interakcje z otaczającymi je żywymi istotami. Dostrzec je mogą tylko osoby wrażliwe na magię, wyczuwające Dhar lub Shyish. Stworzenie może uderzyć Paraliżującym Chłodem (Paralysing Chill), jeżeli zda test SW.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Bezcielesny (Incorporeal)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-zarobaczony",
+    "title": "Zarobaczony (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Zarobaczony (Infestation)" },
+    "summary": "Wszyscy przeciwnicy otrzymują karę -10 do trafienia stworzenia w walce wręcz.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Zarobaczony (Infestation)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-niewidzialnosc",
+    "title": "Niewidzialność (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Niewidzialność (Invisibility)" },
+    "summary": "Stworzenie może raz dziennie stać się całkowicie przezroczyste. Testy Percepcji na jego zauważenie otrzymują karę -30. Gdy się ukrywa, dostrzec je mogą tylko postacie z talentem Wykrywanie Magii. Niewidzialność trwa tyle godzin, ile wynosi SW stworzenia, i nie można jej przerwać przedwcześnie.",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Niewidzialność (Invisibility)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-stworzenie-morskie",
+    "title": "Stworzenie Morskie (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Stworzenie Morskie (Marine Creature)" },
+    "summary": "W wodzie stworzenie porusza się z pełną Sz. Na lądzie jego Sz spada do 1, wszystkie jego testy otrzymują -2 PS i zaczyna się dusić (patrz podręcznik, s. 181).",
+    "refs": [
+      { "src": "ekran-fan", "page": 5, "from": "Stworzenie Morskie (Marine Creature)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-znak-khorne-a",
+    "title": "Znak Khorne'a (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe", "chaos"],
+    "facts": { "W źródle": "Znak Khorne'a (Mark of Khorne)" },
+    "summary": "Stworzenie zyskuje Szał Bojowy, Etykietę (Wyznawcy Khorne'a) i Wrogość (Wyznawcy Slaanesha). Nie może nauczyć się umiejętności Język (Magiczny), z wyjątkiem rozpraszania zaklęć. Może także kupować następujące talenty, jak gdyby były rozwinięciami profesji: Berserkerska Szarża, Zmysł Bitewny, Bitewny Refleks, Wściekły Atak, Nieubłagany, Odporność na Magię, Odporny na (Magię), Nieugięty, Silny Cios i Urodzony Wojownik.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Znak Khorne'a (Mark of Khorne)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-znak-nurgla",
+    "title": "Znak Nurgla (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe", "chaos"],
+    "facts": { "W źródle": "Znak Nurgla (Mark of Nurgle)" },
+    "summary": "Stworzenie zyskuje +10 Wt, Etykietę (Wyznawcy Nurgla) i Wrogość (Wyznawcy Tzeentcha). Może także kupować następujące talenty, jak gdyby były rozwinięciami profesji: Straszny, Twardziel, Nieubłagany, Żelazna Szczęka, Groźny, Odporny na (Trucizny), Odporny na (Choroby), Krzepki, Wytrwały i Niezwykle Odporny.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Znak Nurgla (Mark of Nurgle)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-znak-tzeentcha",
+    "title": "Znak Tzeentcha (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe", "chaos"],
+    "facts": { "W źródle": "Znak Tzeentcha (Mark of Tzeentch)" },
+    "summary": "Stworzenie zyskuje 1k10/3 mutacji (zaokrąglając w górę, na przemian umysłowych i fizycznych, losowanych z tabeli mutacji Tzeentcha w Enemy in Shadows Companion, s. 66), Etykietę (Wyznawcy Tzeentcha) i Wrogość (Wyznawcy Nurgla). Może także kupować następujące talenty, jak gdyby były rozwinięciami profesji: Zmysł Magii, Magia Tajemna (dowolna), Magia Chaosu (Tzeentch), Ruchliwe dłonie, Precyzyjne Inkantowanie, Wykrywanie Magii, Magia Prosta, Percepcja Magiczna, Mag Bitewny i Czarownica!.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Znak Tzeentcha (Mark of Tzeentch)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-znaki-pradawnych",
+    "title": "Znaki Pradawnych (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Znaki Pradawnych (Marks of the Old Ones)" },
+    "summary": "Zastosuj jedną z korzyści Znaków opisanych w Lustria, s. 151.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Znaki Pradawnych (Marks of the Old Ones)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-poslaniec",
+    "title": "Posłaniec (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Posłaniec (Messenger)" },
+    "summary": "Stworzenie może dostarczać wiadomości na odległość do swojej wartości Int w milach.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Posłaniec (Messenger)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-null",
+    "title": "Null (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Null" },
+    "summary": "Stworzenie nie może rzucać zaklęć ani być celem zaklęć. Zaklęcia rzucane w promieniu 10 m od stworzenia mają PZ podwojony lub zwiększony do 4 — zależnie od tego, co gorsze.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Null" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-przeszywajace-spojrzenie",
+    "title": "Przeszywające Spojrzenie (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Przeszywające Spojrzenie (Piercing Gaze)" },
+    "summary": "Jeżeli stworzenie poświęci jedną ze swoich akcji na przyglądanie się przeciwnikowi w walce, przy swoim następnym ataku ignoruje jego BWt i Pancerz.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Przeszywające Spojrzenie (Piercing Gaze)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-redukowalny",
+    "title": "Redukowalny (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Redukowalny (Reducible)" },
+    "summary": "Za każdym razem, gdy punkty Żywotności stworzenia spadną do wartości równej lub niższej niż odpowiadająca mniejszej kategorii Rozmiaru, jego Rozmiar i powiązane statystyki ulegają zmniejszeniu.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Redukowalny (Reducible)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-wspoldzielenie-zmyslow",
+    "title": "Współdzielenie Zmysłów (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Współdzielenie Zmysłów (Sensory Sharing)" },
+    "summary": "Rzucający zaklęcia może widzieć, słyszeć i czuć zapachy poprzez zmysły stworzenia, jeżeli łączy ich więź duchowa.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Współdzielenie Zmysłów (Sensory Sharing)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-nieruchomy-napastnik",
+    "title": "Nieruchomy Napastnik (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Nieruchomy Napastnik (Stationary Attacker)" },
+    "summary": "Stworzenie zyskuje cechę Niewrażliwość na Psychologię. Nie może wykonywać akcji Szarży, Ucieczki, Skoku, Biegu ani Wspinaczki, ani żadnych innych poza związanymi z jego atakami i cechami. Jeżeli niczego niepodejrzewający cel wejdzie w zasięg stworzenia, uznaje się go za związanego walką, a Nieruchomy Napastnik może zaatakować, nakładając na cel stan Zaskoczenia. Zasięg ataku zależy od Rozmiaru stworzenia (zob. Lustria, s. 166). Aby dostrzec stworzenie, Postacie muszą zdać Wymagający (+0) test Percepcji, a następnie odpowiedni test wiedzy, by je zidentyfikować.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Nieruchomy Napastnik (Stationary Attacker)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-telepatia",
+    "title": "Telepatia (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe"],
+    "facts": { "W źródle": "Telepatia (Telepathy)" },
+    "summary": "Stworzenie może porozumiewać się telepatycznie, używając umysłu do przekazywania lub odczytywania myśli. Postać może zdać Przeciętny (+20) test Opanowania, by nie dać odczytać swoich myśli.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Telepatia (Telepathy)" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  },
+  {
+    "id": "cecha-stworzenia-ekranfan-vigor-mortis",
+    "title": "Vigor Mortis (Cecha Stworzenia, Ekran MG fan)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["cechy", "potwory", "przeciwnicy", "zasady domowe", "nekromancja"],
+    "facts": { "W źródle": "Vigor Mortis" },
+    "summary": "Wszyscy Ożywieńcy w promieniu 8 metrów od stworzenia przestają podlegać cesze Niestabilny, a wszelkie próby rzucenia zaklęcia nekromancji na tym samym obszarze otrzymują premię +20.",
+    "refs": [
+      { "src": "ekran-fan", "page": 6, "from": "Vigor Mortis" }
+    ],
+    "see": ["ekranfan-sciaga"]
+  }
+]

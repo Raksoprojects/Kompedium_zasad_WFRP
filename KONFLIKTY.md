@@ -51,6 +51,11 @@ _Brak._
 - [Homebrew [dom]] **HR-017 Odporność na Magię (Cecha Stworzenia)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 20 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 340 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### cecha-stworzenia-zioniecie
+
+- [Fanowskie] **Zionięcie – rodzaje Zaraza i Para (Cecha Stworzenia, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 4 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
+- [Fanowskie] **Zionięcie (Spaczogień) (Cecha Stworzenia, Ekran MG fan)** – Ekran MG (fanowski) PL, s. 5 (`Sources/4ed/Fanowskie dodatki/Ekran_MG_WFRP4_PL-2.pdf`)
+
 ### dpg-runotworstwo-wstep
 
 - [Oficjalne] **Runotwórcy i magia runiczna – wiedza tajemna, uczniowie, prawo run, Kuźnia Kowadła** – Krasnoludy – Podręcznik Gracza, s. 121 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 122 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)

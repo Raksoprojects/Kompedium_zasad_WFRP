@@ -418,3 +418,15 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 |---|---|---|---|
 | 2 | Trudność | Trudności „Futile (−40)” i „Impossible (−50)” nie występują w podręczniku. | Przełożono jako Daremny i Niemożliwy, z nazwą EN. |
 | 1 | Wstęp | Dokument deklaruje pierwszeństwo przed podręcznikiem. | Wpisy oznaczone jako warianty zasad Testów. |
+
+## Ekran MG – fanowski (ekran-fan)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 1–6 | Cały ekran | Ściąga streszczająca podręcznik, Pod Bronią i Wiatry Magii; treść już jest w Kompendium. | Jeden wpis przeglądowy z odsyłaczami; osobno tylko brakujące Cechy Stworzeń i Zalety. |
+| 1–6 | Nazwy | Nieoficjalne lub angielskie: „Lot”, „Ward”, „Brutal”, „Bystry”, „Elitarny”, „Nadrzewny”, „Ropiejąca Rana”, „Odporność na Psychologię”, „Oszołomiony”, „Powalony”, „Zaskoczony”, „Animozja”, „Umazany” (Brudny), „Roztrzęsiony” (Zaniepokojenie), PZ (zamiast PP), PM (zamiast PZ). | Poprawione na nazwy z podręcznika. |
+| 2 | Spaczokuta | „Przebijająca (Penetrating)” – w podręczniku Penetrating to Przekłuwająca; Przebijająca to Damaging. | Poprawiono na Przekłuwająca. |
+| 2 | Zalety | Część Zalet tylko po angielsku: Spiderborn, Warded, Volley, Trap Blade, Trip. | Brakujące przełożono (Pajęczy Pomiot, Ochronny, Grad); Trap Blade i Trip to Łamacz mieczy i Przewracająca. |
+| 3 | Pechowe Splatanie | Treść skopiowana z „Krytycznego Splatania”. | Pominięto (zasady w wm-splatanie). |
+| 6 | Znaki Khorne'a, Nurgla, Tzeentcha | Listy Talentów po angielsku. | Zastąpiono oficjalnymi nazwami. |
+| 5–6 | Odległości | Jardy i stopy. | Zamieniono na metry (1 jard = 1 m, jak w podręczniku). |
