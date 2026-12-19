@@ -287,7 +287,7 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 
 | Strona | Miejsce | Problem | Rozwiązanie |
 |---|---|---|---|
-| 3 | Schemat rozwoju Runotwórcy | Talenty pod nazwami spoza podręcznika: Zręczne Palce, Rzemieślnik (Kowalstwo), Cios Ogłuszający, Potężny Cios, Zawzięty, Dowódca. | Zamieniono na oficjalne: Zwinne Palce, Wytwórca (Kowal), Ogłuszenie, Silny Cios, Wytrwały, Wódz (sprawdzone z oryginałem R7). |
+| 3 | Schemat rozwoju Runotwórcy | Talenty pod nazwami spoza podręcznika: Zręczne Palce, Rzemieślnik (Kowalstwo), Cios Ogłuszający, Potężny Cios, Zawzięty, Dowódca. | Zamieniono na oficjalne: Zręczny, Wytwórca (Kowal), Ogłuszenie, Silny Cios, Wytrwały, Wódz (sprawdzone z oryginałem R7). |
 | 2–6 | Umiejętność Runotwórstwa | Dodatek używa „Rzemiosło (Runotwórstwo)”, a Krasnoludy PG mają osobną Umiejętność Runotwórstwo. | Zapisano jak w źródle (to inna mechanika); adnotacja w profesji. |
 | 4 | Kowadła Zguby | Oficjalna nazwa z Krasnoludów PG to Kowadła Zagłady. | Zamieniono na nazwę oficjalną. |
 | 7–18 | Runy wspólne z Krasnoludami PG | Przekład fanowski nazywa inaczej runy, które w oryginale są tymi samymi runami co w Krasnoludach PG: Uraz (Grudges), Uzdrowienia (Restoration), Mistrzowska Runa Adamantu, Przejścia, Skalfa Czarnego Młota, Przeszywania, Snorriego Spangelhelma, Zawziętości (Spite), Spopielenia, Schronienia (Sanctuary), Poszukiwania (Seeking), Odporności (Resistance). | Zamieniono na nazwy oficjalne (Urazy, Odnowy, Runa Mistrzowska Nieugiętości, Przenikania, Skalfa Czarnomłota, Nadziewania, Snorriego Szyszaka, Złośliwości, Samospalenia, Azylu, Tropienia, Oporu); nazwa fanowska podana we wpisie. Wszystkie runy mistrzowskie zapisano jako „Runa Mistrzowska …”, jak w przekładzie oficjalnym. |
@@ -304,3 +304,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 4–5 | Odreagowanie | „Przedsięwzięcie” – w podręczniku ta mechanika to Zajęcie (Endeavour). | We wpisach dopisano „(Zajęcie)”. |
 | 9 | Brawura, Uniesienie | „zdolność Nieustraszony z Wrogiem”, „zdolność Błogosławieństwo (Bóg)” – to Talenty. | Zapisano jako Talent Nieustraszony (typ wroga) i Talent Błogosławieństwo. |
 | 7 | Lęk | Ramka „Budowa Przypadłości” wpada w środek opisu Lęku. | Przeniesiono do wpisu o Przypadłościach. |
+
+## Talenty (talenty-law, fanowski – LAWhammer Talents 4.3)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 2–26 | Nazwy talentów | Przekład fanowski nazywa inaczej talenty, które w oryginale są talentami z podręcznika: Barczysty (Sturdy), Zawzięty (Tenacious), Silny Umysł (Strong-minded), Krasomówstwa (Master Orator), Herszt (Kingpin), Negocjator (Dealmaker), Uczony (Savant), Szybki Opatrunek (Field Dressing), Doświadczony Wędrowiec bez specjalizacji (Seasoned Traveller), Szybkobiegacz (Fleet-footed), Sprinter (Sprinter), Ujeżdżacz (Roughrider), Strzał w Dziesiątkę (Sure Shot), Strzelec Doborowy (Sharpshooter), Walka Dwiema Broniami (Dual Wielder). | Zamieniono na oficjalne: Tragarz, Wytrwały, Odporność Psychiczna, Krasomówstwo, Szycha, Żyłka Handlowa, Znawca, Pierwsza Pomoc, Obieżyświat, Bardzo Szybki, Szybkobiegacz, Urodzony w Siodle (Specjalizacja), Strzał Przebijający, Strzał w Dziesiątkę, Dwie Bronie (sprawdzone z oryginałem EN); nazwa fanowska podana we wpisie. |
+| 14, 19 | Riposta, Urodzony w Siodle | Przekład użył nazw oficjalnych talentów dla innych talentów oryginału (Counter Attack, Saddleborn). | Do tytułu dopisano nazwę angielską; wpisy nie są wariantami oficjalnych. |
+| 2–26 | „Przedsięwzięcie” | Przekład używa „przedsięwzięć”, w podręczniku to Zajęcia (Endeavours). | Zamieniono na Zajęcia. |
+| 25 | Zręczność Rąk | „testów Zręcznych Palców” – oficjalna Umiejętność to Zwinne Palce. | Poprawiono. |
+| 2 | Awatar | „wszystkich Cech h w twojej Profesji Ścieżki, +40 do B, +30 do E, +20 do D i +10 do F” – litery to ikony z czcionki symboli, niewidoczne w tekście. | Zapisano jak w źródle. |

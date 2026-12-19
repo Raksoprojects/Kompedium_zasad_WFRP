@@ -524,11 +524,13 @@ _Brak._
 
 - [Homebrew [dom]] **HR-017 Odporność na Magię (Talent) – rzut obronny** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 17 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Odporność na Magię (LAWhammer)** – Talenty (LAWhammer) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-majetny
 
 - [Homebrew [dom]] **HR-018 Majętny** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Talenty (pomoc), s. 4 (`Sources/4ed/Pomoce/Talenty.pdf`)
 - [Podręcznik główny] **Majętny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Majętny (LAWhammer)** – Talenty (LAWhammer) PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### walka-inicjatywa-losowa
 
@@ -640,56 +642,67 @@ _Brak._
 
 - [Modyfikacje podstawki] **Artylerzysta (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Artylerzysta** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Artylerzysta (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-chodu
 
 - [Modyfikacje podstawki] **Chodu! (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Chodu!** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Chodu! (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-morderczy-atak
 
 - [Modyfikacje podstawki] **Morderczy Atak (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Morderczy Atak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Morderczy Atak (LAWhammer)** – Talenty (LAWhammer) PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-musztra
 
 - [Modyfikacje podstawki] **Musztra (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Musztra** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Musztra (LAWhammer)** – Talenty (LAWhammer) PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-nieustepliwy
 
 - [Modyfikacje podstawki] **Nieustępliwy (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Nieustępliwy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nieustępliwy (LAWhammer)** – Talenty (LAWhammer) PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-odwrocenie-szans
 
 - [Modyfikacje podstawki] **Odwrócenie Szans (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Odwrócenie Szans** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Odwrócenie Szans (LAWhammer)** – Talenty (LAWhammer) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-rozproszenie-uwagi
 
 - [Modyfikacje podstawki] **Rozproszenie Uwagi (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Rozproszenie Uwagi** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rozproszenie Uwagi (LAWhammer)** – Talenty (LAWhammer) PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-szybkie-przeladowanie
 
 - [Modyfikacje podstawki] **Szybkie Przeładowanie (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Szybkie Przeładowanie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szybkie Przeładowanie (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-tarczownik
 
 - [Modyfikacje podstawki] **Tarczownik (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Tarczownik** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Tarczownik (LAWhammer)** – Talenty (LAWhammer) PL, s. 18 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-urodzony-w-siodle
 
 - [Modyfikacje podstawki] **Urodzony w Siodle (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Urodzony w Siodle** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Urodzony w Siodle (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 19 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-zbicie-broni
 
 - [Modyfikacje podstawki] **Zbicie Broni (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Zbicie Broni** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zbicie Broni (LAWhammer)** – Talenty (LAWhammer) PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### rany-krytyczne
 
@@ -794,7 +807,708 @@ _Brak._
 - [Modyfikacje podstawki] **Skomplikowane pościgi (Pod Bronią)** – Pod Bronią, s. 128–130 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Pościg** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 166–167 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### talent-aptekarz
+
+- [Podręcznik główny] **Aptekarz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Aptekarz (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-arcydzielo
+
+- [Podręcznik główny] **Arcydzieło** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Arcydzieło (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-atak-wyprzedzajacy
+
+- [Podręcznik główny] **Atak Wyprzedzający** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Atak Wyprzedzający (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-atrakcyjny
+
+- [Podręcznik główny] **Atrakcyjny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Atrakcyjny (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-tragarz
+
+- [Podręcznik główny] **Tragarz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Tragarz (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-bardzo-silny
+
+- [Podręcznik główny] **Bardzo Silny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Bardzo Silny (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-berserkerska-szarza
+
+- [Podręcznik główny] **Berserkerska Szarża** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Berserkerska Szarża (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-biczownik
+
+- [Podręcznik główny] **Biczownik** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132–133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Biczownik (LAWhammer)** – Talenty (LAWhammer) PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-bitewna-furia
+
+- [Podręcznik główny] **Bitewna Furia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Bitewna Furia (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-bitewny-refleks
+
+- [Podręcznik główny] **Bitewny Refleks** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Bitewny Refleks (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-blekitna-krew
+
+- [Podręcznik główny] **Błękitna Krew** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Błękitna Krew (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-blogoslawienstwo-boska-tradycja
+
+- [Podręcznik główny] **Błogosławieństwo (Boska Tradycja)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Błogosławieństwo (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-blyskawiczny-strzal
+
+- [Podręcznik główny] **Błyskawiczny Strzał** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Błyskawiczny Strzał (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-blyskotliwosc
+
+- [Podręcznik główny] **Błyskotliwość** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Błyskotliwość (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-celny-strzal
+
+- [Podręcznik główny] **Celny Strzał** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Celny Strzał (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-charyzmatyczny
+
+- [Podręcznik główny] **Charyzmatyczny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Charyzmatyczny (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-chirurgia
+
+- [Podręcznik główny] **Chirurgia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Chirurgia (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-cios-mierzony
+
+- [Podręcznik główny] **Cios Mierzony** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133–134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Cios Mierzony (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-cios-ponizej-pasa
+
+- [Podręcznik główny] **Cios Poniżej Pasa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Cios Poniżej Pasa (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-czarownica
+
+- [Podręcznik główny] **Czarownica!** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Czarownica! (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-czlowiek-guma
+
+- [Podręcznik główny] **Człowiek Guma** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Człowiek Guma (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-czujny
+
+- [Podręcznik główny] **Czujny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Czujny (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-czysta-dusza
+
+- [Podręcznik główny] **Czysta Dusza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Czysta Dusza (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-czytanie-pisanie
+
+- [Podręcznik główny] **Czytanie/Pisanie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Czytanie/Pisanie (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-czytanie-z-ruchu-warg
+
+- [Podręcznik główny] **Czytanie z Ruchu Warg** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Czytanie z Ruchu Warg (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-defraudant
+
+- [Podręcznik główny] **Defraudant** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Defraudant (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-obiezyswiat
+
+- [Podręcznik główny] **Obieżyświat** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Obieżyświat (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-doswiadczony-wedrowiec-wybrany-teren
+
+- [Podręcznik główny] **Doświadczony Wędrowiec (Wybrany Teren)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 134 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Doświadczony Wędrowiec (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-etykieta-grupa-spoleczna
+
+- [Podręcznik główny] **Etykieta (Grupa Społeczna)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 135 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Etykieta (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-finta
+
+- [Podręcznik główny] **Finta** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 135 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Finta (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-gadanina
+
+- [Podręcznik główny] **Gadanina** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 135 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Gadanina (LAWhammer)** – Talenty (LAWhammer) PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-geniusz-arytmetyczny
+
+- [Podręcznik główny] **Geniusz Arytmetyczny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 135 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Geniusz Arytmetyczny (LAWhammer)** – Talenty (LAWhammer) PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-gladkie-slowka
+
+- [Podręcznik główny] **Gładkie Słówka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 135 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Gładkie Słówka (LAWhammer)** – Talenty (LAWhammer) PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-grozny
+
+- [Podręcznik główny] **Groźny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 135 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Groźny (LAWhammer)** – Talenty (LAWhammer) PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-szycha
+
+- [Podręcznik główny] **Szycha** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szycha (LAWhammer)** – Talenty (LAWhammer) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-hulaka
+
+- [Podręcznik główny] **Hulaka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 135 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Hulaka (LAWhammer)** – Talenty (LAWhammer) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-inspirujacy
+
+- [Podręcznik główny] **Inspirujący** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 135–136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Inspirujący (LAWhammer)** – Talenty (LAWhammer) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-intrygant
+
+- [Podręcznik główny] **Intrygant** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Intrygant (LAWhammer)** – Talenty (LAWhammer) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-inwokacja-boska-tradycja
+
+- [Podręcznik główny] **Inwokacja (Boska Tradycja)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Inwokacja (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-krasomowstwo
+
+- [Podręcznik główny] **Krasomówstwo** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Krasomówstwo (LAWhammer)** – Talenty (LAWhammer) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-krzepki
+
+- [Podręcznik główny] **Krzepki** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Krzepki (LAWhammer)** – Talenty (LAWhammer) PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-lapowkarz
+
+- [Podręcznik główny] **Łapówkarz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Łapówkarz (LAWhammer)** – Talenty (LAWhammer) PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-mag-bitewny
+
+- [Podręcznik główny] **Mag Bitewny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mag Bitewny (LAWhammer)** – Talenty (LAWhammer) PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-magia-chaosu-tradycja
+
+- [Podręcznik główny] **Magia Chaosu (Tradycja)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Magia Chaosu (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-magia-prosta
+
+- [Podręcznik główny] **Magia Prosta** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 136 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Magia Prosta (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-mistrz-charakteryzacji
+
+- [Podręcznik główny] **Mistrz Charakteryzacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mistrz Charakteryzacji (LAWhammer)** – Talenty (LAWhammer) PL, s. 8 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-mistrz-rzemiosla-rzemioslo
+
+- [Podręcznik główny] **Mistrz Rzemiosła (Rzemiosło)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mistrz Rzemiosła (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 8 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-mistrz-walki
+
+- [Podręcznik główny] **Mistrz Walki** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mistrz Walki (LAWhammer)** – Talenty (LAWhammer) PL, s. 8 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-mocne-plecy
+
+- [Podręcznik główny] **Mocne Plecy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mocne Plecy (LAWhammer)** – Talenty (LAWhammer) PL, s. 8 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-mol-ksiazkowy
+
+- [Podręcznik główny] **Mól Książkowy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 137–138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mól Książkowy (LAWhammer)** – Talenty (LAWhammer) PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-mowca
+
+- [Podręcznik główny] **Mówca** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mówca (LAWhammer)** – Talenty (LAWhammer) PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-naciagacz
+
+- [Podręcznik główny] **Naciągacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Naciągacz (LAWhammer)** – Talenty (LAWhammer) PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-na-cztery-lapy
+
+- [Podręcznik główny] **Na Cztery Łapy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Na Cztery Łapy (LAWhammer)** – Talenty (LAWhammer) PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-nasladowca
+
+- [Podręcznik główny] **Naśladowca** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Naśladowca (LAWhammer)** – Talenty (LAWhammer) PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zylka-handlowa
+
+- [Podręcznik główny] **Żyłka Handlowa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147–148 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Żyłka Handlowa (LAWhammer)** – Talenty (LAWhammer) PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-niegodny-uwagi
+
+- [Podręcznik główny] **Niegodny Uwagi** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Niegodny Uwagi (LAWhammer)** – Talenty (LAWhammer) PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-nieublagany
+
+- [Podręcznik główny] **Nieubłagany** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nieubłagany (LAWhammer)** – Talenty (LAWhammer) PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-nieugiety
+
+- [Podręcznik główny] **Nieugięty** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nieugięty (LAWhammer)** – Talenty (LAWhammer) PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-nieustraszony-typ-wroga
+
+- [Podręcznik główny] **Nieustraszony (typ wroga)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 138–139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nieustraszony (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-niewzruszony
+
+- [Podręcznik główny] **Niewzruszony** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Niewzruszony (LAWhammer)** – Talenty (LAWhammer) PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-niezwykle-odporny
+
+- [Podręcznik główny] **Niezwykle Odporny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Niezwykle Odporny (LAWhammer)** – Talenty (LAWhammer) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-nos-do-klopotow
+
+- [Podręcznik główny] **Nos do Kłopotów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nos do Kłopotów (LAWhammer)** – Talenty (LAWhammer) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-oburecznosc
+
+- [Podręcznik główny] **Oburęczność** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Oburęczność (LAWhammer)** – Talenty (LAWhammer) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-odporny-na-zagrozenie
+
+- [Podręcznik główny] **Odporny na (Zagrożenie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Odporny na (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-ogluszenie
+
+- [Podręcznik główny] **Ogłuszenie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Ogłuszenie (LAWhammer)** – Talenty (LAWhammer) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-oko-lowcy
+
+- [Podręcznik główny] **Oko Łowcy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139–140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Oko Łowcy (LAWhammer)** – Talenty (LAWhammer) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-percepcja-magiczna
+
+- [Podręcznik główny] **Percepcja Magiczna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Percepcja Magiczna (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-pilot
+
+- [Podręcznik główny] **Pilot** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pilot (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-pilot-rzeczny
+
+- [Podręcznik główny] **Pilot Rzeczny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pilot Rzeczny (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-poliglota
+
+- [Podręcznik główny] **Poliglota** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Poliglota (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-pomocny
+
+- [Podręcznik główny] **Pomocny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pomocny (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-porywajaca-gorliwosc
+
+- [Podręcznik główny] **Porywająca Gorliwość** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Porywająca Gorliwość (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-posluch-u-zwierzat
+
+- [Podręcznik główny] **Posłuch u Zwierząt** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Posłuch u Zwierząt (LAWhammer)** – Talenty (LAWhammer) PL, s. 13 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-precyzyjne-inkantowanie
+
+- [Podręcznik główny] **Precyzyjne Inkantowanie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Precyzyjne Inkantowanie (LAWhammer)** – Talenty (LAWhammer) PL, s. 13 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-prosto-miedzy-oczy
+
+- [Podręcznik główny] **Prosto Między Oczy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Prosto Między Oczy (LAWhammer)** – Talenty (LAWhammer) PL, s. 13 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-przestepca
+
+- [Podręcznik główny] **Przestępca** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140–141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Przestępca (LAWhammer)** – Talenty (LAWhammer) PL, s. 13 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
 ### talent-przyrzadzanie-mikstur
 
 - [Modyfikacje podstawki] **Przyrządzanie Mikstur (wersja z Wiatrów Magii)** – Wiatry Magii, s. 161 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Podręcznik główny] **Przyrządzanie Mikstur** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Przyrządzanie Mikstur (LAWhammer)** – Talenty (LAWhammer) PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-riposta
+
+- [Podręcznik główny] **Riposta** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Riposta (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-rozbrojenie
+
+- [Podręcznik główny] **Rozbrojenie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rozbrojenie (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-rozpoznanie-artefaktu
+
+- [Podręcznik główny] **Rozpoznanie Artefaktu** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rozpoznanie Artefaktu (LAWhammer)** – Talenty (LAWhammer) PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-ruchliwe-dlonie
+
+- [Podręcznik główny] **Ruchliwe dłonie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Ruchliwe Dłonie (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-rybak
+
+- [Podręcznik główny] **Rybak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rybak (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-sekretna-tozsamosc
+
+- [Podręcznik główny] **Sekretna Tożsamość** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 141–142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Sekretna Tożsamość (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-silne-nogi
+
+- [Podręcznik główny] **Silne Nogi** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Silne Nogi (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-silny-cios
+
+- [Podręcznik główny] **Silny Cios** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Silny Cios (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-odpornosc-psychiczna
+
+- [Podręcznik główny] **Odporność Psychiczna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Odporność Psychiczna (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-skrocenie-dystansu
+
+- [Podręcznik główny] **Skrócenie Dystansu** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Skrócenie Dystansu (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-sluch-absolutny
+
+- [Podręcznik główny] **Słuch Absolutny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Słuch Absolutny (LAWhammer)** – Talenty (LAWhammer) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-snajper
+
+- [Podręcznik główny] **Snajper** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Snajper (LAWhammer)** – Talenty (LAWhammer) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-sprezynka
+
+- [Podręcznik główny] **Sprężynka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Sprężynka (LAWhammer)** – Talenty (LAWhammer) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-szybkobiegacz
+
+- [Podręcznik główny] **Szybkobiegacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szybkobiegacz (LAWhammer)** – Talenty (LAWhammer) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-straszny
+
+- [Podręcznik główny] **Straszny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Straszny (LAWhammer)** – Talenty (LAWhammer) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-strzal-przebijajacy
+
+- [Podręcznik główny] **Strzał Przebijający** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Strzał Przebijający (LAWhammer)** – Talenty (LAWhammer) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-strzal-w-dziesiatke
+
+- [Podręcznik główny] **Strzał w Dziesiątkę** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Strzał w Dziesiątkę (LAWhammer)** – Talenty (LAWhammer) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-strzelec-wyborowy
+
+- [Podręcznik główny] **Strzelec Wyborowy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Strzelec Wyborowy (LAWhammer)** – Talenty (LAWhammer) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-szal-bojowy
+
+- [Podręcznik główny] **Szał Bojowy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szał Bojowy (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-szczescie
+
+- [Podręcznik główny] **Szczęście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szczęście (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-szosty-zmysl
+
+- [Podręcznik główny] **Szósty Zmysł** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szósty Zmysł (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-szuler
+
+- [Podręcznik główny] **Szuler** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142–143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szuler (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-szybkie-czytanie
+
+- [Podręcznik główny] **Szybkie Czytanie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szybkie Czytanie (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-pierwsza-pomoc
+
+- [Podręcznik główny] **Pierwsza Pomoc** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pierwsza Pomoc (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-szybki-refleks
+
+- [Podręcznik główny] **Szybki Refleks** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szybki Refleks (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-bardzo-szybki
+
+- [Podręcznik główny] **Bardzo Szybki** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Bardzo Szybki (LAWhammer)** – Talenty (LAWhammer) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-swietny-plywak
+
+- [Podręcznik główny] **Świetny Pływak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Świetny Pływak (LAWhammer)** – Talenty (LAWhammer) PL, s. 18 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-swieta-nienawisc
+
+- [Podręcznik główny] **Święta Nienawiść** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Święta Nienawiść (LAWhammer)** – Talenty (LAWhammer) PL, s. 18 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-swiete-wizje
+
+- [Podręcznik główny] **Święte Wizje** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 143–144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Święte Wizje (LAWhammer)** – Talenty (LAWhammer) PL, s. 18 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-talent-artystyczny
+
+- [Podręcznik główny] **Talent Artystyczny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Talent Artystyczny (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 18 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-towarzyski
+
+- [Podręcznik główny] **Towarzyski** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Towarzyski (LAWhammer)** – Talenty (LAWhammer) PL, s. 19 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-traper
+
+- [Podręcznik główny] **Traper** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Traper (LAWhammer)** – Talenty (LAWhammer) PL, s. 19 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-twardziel
+
+- [Podręcznik główny] **Twardziel** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Twardziel (LAWhammer)** – Talenty (LAWhammer) PL, s. 19 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-znawca-wiedza
+
+- [Podręcznik główny] **Znawca (Wiedza)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Znawca (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 19 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-urodzony-wojownik
+
+- [Podręcznik główny] **Urodzony Wojownik** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Urodzony Wojownik (LAWhammer)** – Talenty (LAWhammer) PL, s. 19 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-urodzony-zeglarz
+
+- [Podręcznik główny] **Urodzony Żeglarz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 144–145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Urodzony Żeglarz (LAWhammer)** – Talenty (LAWhammer) PL, s. 19 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-waleczne-serce
+
+- [Podręcznik główny] **Waleczne Serce** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Waleczne Serce (LAWhammer)** – Talenty (LAWhammer) PL, s. 20 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-walka-w-ciasnocie
+
+- [Podręcznik główny] **Walka w Ciasnocie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Walka w Ciasnocie (LAWhammer)** – Talenty (LAWhammer) PL, s. 20 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-widzenie-w-ciemnosci
+
+- [Podręcznik główny] **Widzenie w Ciemności** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Widzenie w Ciemności (LAWhammer)** – Talenty (LAWhammer) PL, s. 20 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wieza-pamieci
+
+- [Podręcznik główny] **Wieża Pamięci** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wieża Pamięci (LAWhammer)** – Talenty (LAWhammer) PL, s. 20 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wilk-morski
+
+- [Podręcznik główny] **Wilk Morski** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wilk Morski (LAWhammer)** – Talenty (LAWhammer) PL, s. 21 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wladcza-postura
+
+- [Podręcznik główny] **Władcza Postura** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Władcza Postura (LAWhammer)** – Talenty (LAWhammer) PL, s. 21 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wodniak
+
+- [Podręcznik główny] **Wodniak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wodniak (LAWhammer)** – Talenty (LAWhammer) PL, s. 21 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-woltyzerka
+
+- [Podręcznik główny] **Woltyżerka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Woltyżerka (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 21 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wodz
+
+- [Podręcznik główny] **Wódz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wódz (LAWhammer)** – Talenty (LAWhammer) PL, s. 21 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wrozba-losu
+
+- [Podręcznik główny] **Wróżba Losu** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 145–146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wróżba Losu (LAWhammer)** – Talenty (LAWhammer) PL, s. 21 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wstrzemiezliwy
+
+- [Podręcznik główny] **Wstrzemięźliwy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wstrzemięźliwy (LAWhammer)** – Talenty (LAWhammer) PL, s. 22 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wsciekly-atak
+
+- [Podręcznik główny] **Wściekły Atak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wściekły Atak (LAWhammer)** – Talenty (LAWhammer) PL, s. 22 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wtargniecie-z-wlamaniem
+
+- [Podręcznik główny] **Wtargnięcie z Włamaniem** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wtargnięcie z Włamaniem (LAWhammer)** – Talenty (LAWhammer) PL, s. 22 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wyborny-wspinacz
+
+- [Podręcznik główny] **Wyborny Wspinacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wyborny Wspinacz (LAWhammer)** – Talenty (LAWhammer) PL, s. 22 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wyczucie-kierunku
+
+- [Podręcznik główny] **Wyczucie Kierunku** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wyczucie Kierunku (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 22 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wyczulony-zmysl
+
+- [Podręcznik główny] **Wyczulony Zmysł** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wyczulony Zmysł (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 22 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wykrywanie-magii
+
+- [Podręcznik główny] **Wykrywanie Magii** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wykrywanie Magii (LAWhammer)** – Talenty (LAWhammer) PL, s. 22 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wytworca
+
+- [Podręcznik główny] **Wytwórca** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wytwórca (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 23 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-wytrwaly
+
+- [Podręcznik główny] **Wytrwały** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wytrwały (LAWhammer)** – Talenty (LAWhammer) PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-z-bata
+
+- [Podręcznik główny] **Z Bata** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 146–147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Z Bata (LAWhammer)** – Talenty (LAWhammer) PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zejscie-z-linii
+
+- [Podręcznik główny] **Zejście z Linii** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zejście z Linii (LAWhammer)** – Talenty (LAWhammer) PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zimna-krew
+
+- [Podręcznik główny] **Zimna krew** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zimna Krew (LAWhammer)** – Talenty (LAWhammer) PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zlota-raczka
+
+- [Podręcznik główny] **Złota Rączka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Złota Rączka (LAWhammer)** – Talenty (LAWhammer) PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zmysl-bitewny
+
+- [Podręcznik główny] **Zmysł Bitewny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zmysł Bitewny (LAWhammer)** – Talenty (LAWhammer) PL, s. 25 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zmysl-magii
+
+- [Podręcznik główny] **Zmysł Magii** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zmysł Magii (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 25 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zreczny
+
+- [Podręcznik główny] **Zręczny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zręczny (LAWhammer)** – Talenty (LAWhammer) PL, s. 25 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zelazna-szczeka
+
+- [Podręcznik główny] **Żelazna Szczęka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Żelazna Szczęka (LAWhammer)** – Talenty (LAWhammer) PL, s. 26 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-zelazna-wola
+
+- [Podręcznik główny] **Żelazna Wola** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Żelazna Wola (LAWhammer)** – Talenty (LAWhammer) PL, s. 26 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
