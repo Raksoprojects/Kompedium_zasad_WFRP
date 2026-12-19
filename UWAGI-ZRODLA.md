@@ -236,3 +236,11 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 199 | Lodowąs | W opisie stworzenie nazywane raz „Icewhisker Scurrier”, raz „Frostbite Skulker”. | Zapisano „lodowąs”. |
 | 216–217 | Klany Karak-Rorkar | Klan kowali run raz „Clan of Morgrim”, raz „Morglim”. | Zapisano „Morgrima”. |
 | 218 | Ostatnia obrona | Opis rund nie mówi, ile rund trwa obrona przed przełamaniem – tylko „przełamie obronę”. | Zapisano jak w źródle. |
+
+## Wood Elves (wood-elves, fanowska, 2 ed.)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 58 | Tabela 7.2 – Zagubieni w Czasie i Przestrzeni | Zakresy k10: „4–7”, „9–10”, „10” – brak wyniku 8, a wynik 10 występuje dwa razy. | Zapisano jak w źródle z adnotacją; MG może przyjąć 8–9 dla „Zyskanego życia”. |
+| 76 | Nawigacja w Laurëlorn | Odsyłacz „WFRP pg. 940” – podręcznik 2 ed. nie ma tylu stron (zapewne s. 94). | Pominięto numer strony. |
+| 64, 67 | Kopia Étoile de Chêne | S. 63–64 mówią, że kopię Tankreda ma być z ithilmaru i z Loren; s. 67 – że to dar Wysokich Elfów z 1601 KI znaleziony przez Tankreda. Nie jest to sprzeczność, ale źródło nie łączy wprost obu informacji. | Zapisano obie wersje przy właściwych lokacjach. |
