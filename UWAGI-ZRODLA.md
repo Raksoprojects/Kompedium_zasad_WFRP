@@ -395,3 +395,26 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 4–8 | Cechy „zmienione względem wersji” | Część Cech to przeróbki Cech z podręcznika (Zionięcie, Demoniczny, Latanie, Magiczny, Rój, Ożywieniec, Niestabilny…). | Oznaczone jako warianty Cech oficjalnych. |
 | 6 | Aura Obłędu – tabela | Numery wierszy 7–9 rozbite w składzie na osobne linie. | Przywrócono w tabeli. |
 | 1–9 | Testy | Trudności „Ciężki (–20%)”, „Trudny (-10)” – w podręczniku Trudny (−20), Problematyczny (−10). „Daremny (−40/−50)” nie występuje w podręczniku. | Dwie pierwsze poprawione; „Daremny” zapisano jak w źródle. |
+
+## Orzesz pech (orzesz, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 1 | Rozszerzona tabela „Ożeż!” | Literówki: „Musisz dość do siebie”, „Twoja wykonujesz turę”, „3 ran”, „Pochwycenia” bez Stanu. | Poprawiono w streszczeniu. |
+| 1 | Kolumna „Rzucanie” | W podręczniku grupa broni Miotana. | Zapisano nazwę oficjalną. |
+| 1 | Tytuł | Plik nazywa się „Orzesz pech”, tabela – „Ożeż!” (jak w podręczniku). | Użyto „Ożeż!”. |
+
+## Arcane Marks (arcane-marks, fanowski, EN)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 1 | Zdobywanie piętn | Odwołanie do Talentu „Arcane Mark”, którego nie ma w podręczniku ani w Wiatrach Magii. | Zapisano jak w źródle. |
+| 3 | Duszek Aqshy | Cechy „Fiery” i „Blast” nie występują w podręczniku; zasady chowańca – „#MakeYourOwnFamiliarRules”. | Nazwy EN w nawiasie, zasady chowańca – decyzja MG. |
+| 1–4 | Cała tabela | Inna tabela niż oficjalne Tajemne piętna Aqshy z Wiatrów Magii (k10). | Wpis jako wariant wm-pietna-aqshy. |
+
+## Windhammer Tests (windhammer, fanowski, EN)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 2 | Trudność | Trudności „Futile (−40)” i „Impossible (−50)” nie występują w podręczniku. | Przełożono jako Daremny i Niemożliwy, z nazwą EN. |
+| 1 | Wstęp | Dokument deklaruje pierwszeństwo przed podręcznikiem. | Wpisy oznaczone jako warianty zasad Testów. |

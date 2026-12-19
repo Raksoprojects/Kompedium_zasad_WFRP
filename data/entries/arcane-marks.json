@@ -1,0 +1,32 @@
+[
+  {
+    "id": "arcane-marks-zasady",
+    "title": "Tajemne piętna – zdobywanie i częstotliwość (Arcane Marks)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "wm-pietna-aqshy",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii", "ogień", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "Dwa sposoby zdobycia Tajemnego piętna:\n\n- **Talent** – po wykupieniu Talentu Tajemne Piętno od razu rzucasz na tabelę piętna i stosujesz wynik. To nie Test: nie przerzucasz go Punktem Szczęścia, ale możesz **Mrocznym Paktem**.\n- **Dzikie wiatry** – gdy Wiatry Magii wieją mocno, mogą odmienić maga. Częstotliwość ustala MG; zwykle uczeń zyskuje najwyżej jedno piętno, wyszkolony mag – kilka, weteran – kilkanaście.\n\n**Warianty częstotliwości (wybierz jeden):**\n\n| Wariant | Kiedy | Skutek |\n|---|---|---|\n| **Częsty** – krótkie kampanie, jednostrzały, Burza Magii | **dublet** przy Splataniu Magii (Aqshy) lub rzucaniu zaklęcia Tradycji Ognia | piętno (nawet jeśli Test przerzucisz) |\n| **Rzadki** – długie kampanie | wynik **77** przy Splataniu Magii (Aqshy) lub zaklęciu Tradycji Ognia | piętno (nawet po przerzucie) |\n| **Bardzo rzadki** – częstotliwość „realistyczna” | wynik **77** jak wyżej | Wymagający (+0) Test **Odporności** (nawet po przerzucie 77); porażka – piętno, Pech – dodatkowo **1k10 Punktów Zepsucia** |",
+    "refs": [
+      { "src": "arcane-marks", "page": 1, "from": "Developing an Arcane Mark" }
+    ],
+    "see": ["wm-pietna-aqshy", "arcane-marks-tabela-aqshy", "tradycja-ognia"]
+  },
+  {
+    "id": "arcane-marks-tabela-aqshy",
+    "title": "Tajemne piętna Aqshy – tabela k100 (Arcane Marks)",
+    "category": "magia",
+    "kind": "tabela",
+    "topic": "wm-pietna-aqshy",
+    "tags": ["czarowanie", "manifestacje", "wiatry magii", "ogień", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Liczba w nawiasie": "ile razy można zdobyć dane piętno" },
+    "summary": "| k100 | Piętno |\n|---|---|\n| 01–05 | **Drgawki** (3) – ciało drga w stresie; trwale **−5 Zręczności**. |\n| 06–10 | **Porywczość** (3) – ledwie tłumiony gniew. 1. raz: trwale **−5 Ogłady**; 2. raz: Talent **Szał Bojowy**; 3. raz: Talent **Nienawiść (dowolna)**. |\n| 11–15 | **Wrażliwość na zimno** (3) – w zimnym otoczeniu Testy SW i Wt z cyfrą **7** są nieudane (0 PS). 2. raz: także Testy Ogd; 3. raz: także Testy Zr. |\n| 16–20 | **Wojowniczość** – trudno skupić się na czymś innym niż konflikt. Nie przerzucasz ani nie odwracasz Testów Int niezwiązanych z konfliktem (decyduje MG) – nawet Punktem Szczęścia i Mrocznym Paktem. |\n| 21–25 | **Aura Aqshy** (3) – inni widzą w tobie gniewnego, niestabilnego człowieka. Testy **Charyzmy** z cyfrą 7 są nieudane (0 PS); 2. raz: także **Plotkowanie**; 3. raz: także **Targowanie**. |\n| 26–30 | **Płonące oczy** – oczy żarzą się przy gniewie i namiętności. MG może dać **−10 do Testów Ogd** albo **+20 do Zastraszania**, gdy to widać (półmrok, bliski kontakt). |\n| 31–35 | **Palący głód** (2) – **−10% masy ciała**, podwójne potrzeby jedzenia i picia, skóra gorąca jak w gorączce; w Testach starości wynik z 7 to porażka. 2. raz: potrójne potrzeby, za to nigdy kary do Testów Wt przeciw chorobom. |\n| 36–40 | **Płomienie** – przy Splataniu i rzucaniu Magii Ognia płoną włosy i tatuaże (kosmetycznie). Nie przerzucasz nieudanych Testów Ogd wobec niemagów, którzy to widzą; za to żadnych kar do Zastraszania niemagów, gdy płoniesz. |\n| 41–45 | **Tatuaże** – losowa Lokacja pokryta znakami Aqshy; liczy się jako źródło ognia przy ustalaniu lokalnych Wiatrów Magii. Głowa: trwale **−5 Ogłady**. |\n| 46–50 | **Oblicze Aqshy** (3) – wyższy, smuklejszy, pewny siebie, rudopomarańczowe oczy i włosy. **−5% masy**, **+1k10 cm wzrostu**, trwale **+5 Siły**. 2. raz: +5 Zręczności; 3. raz: +5 Siły Woli. |\n| 51–55 | **Siarka** (3) – przy Splataniu i czarowaniu cuchniesz siarką: **−10 Ogłady**, a wszyscy w promieniu 2 m mają **−10 do Testów Zr i SW**. |\n| 56–60 | **Duszek Aqshy** – przyczepia się do ciebie ognisty duszek (spite) z Kolegium Ognia. Zyskujesz chowańca z Cechami **Ognisty** (Fiery) i **Podmuch** (Blast); zasady chowańca ustala MG. |\n| 61–65 | **Lęk przed ogniem** – stworzenia z Cechą **Zwierzęcy** muszą zdać Test SW, by zostać w promieniu SW metrów; automatycznie oblewasz Testy **Oswajania**, **Opieki nad Zwierzętami** i **Tresury** wobec stworzeń bez Cechy **Wyszkolony (Magia)**. |\n| 66–70 | **Miraż** (3) – przy Splataniu Magii (Aqshy) lub zaklęciu Tradycji Ognia otacza cię drgające gorąco: do początku twojej następnej tury przeciwnicy mają **−5 do trafienia w walce wręcz i −10 dystansowo**. |\n| 71–75 | **Dzienny** (3) – za dnia (nawet pod ziemią) **+5 Siły Woli**. 2. raz: także Siła; 3. raz: także Zręczność. |\n| 76–80 | **Ogniste serce** – w Testach Strachu, Grozy i Paniki możesz przerzucić kość dziesiątek albo jedności (niezależnie od innych przerzutów). |\n| 81–85 | **Podpalacz** – płomienie w pobliżu dają **+1 PS** do użycia Czerwonego Wiatru. W emocjach suche i łatwopalne materiały w promieniu BSW metrów samoczynnie się zapalają; MG może dać **+20 do Zastraszania**. |\n| 86–90 | **Ognista energia** – kończyny trzaskają od energii; **+5 Zręczności**. |\n| 91–95 | **Ciało z Aqshy** (3) – Testy Odporności przeciw upałowi tylko w skrajnych warunkach (50°C+). 2. raz: odporność na każdy niemagiczny żar; 3. raz: także na magiczne ataki żarem. Nigdy nie chroni przed Klątwą Tzeentcha i ogniem Chaosu. |\n| 96–100 | **Znak Aqshy** (7) – runa Aqshy na losowej części ciała. Wszystkie próby czarowania z Aqshy w promieniu 10 m: **+1 PS** (maks. +1 niezależnie od liczby znaków). Widać go Wiedźmim Wzrokiem po Przeciętnym (+20) Teście Percepcji, nawet pod ubraniem. **7 znaków** – dusza przepada na rzecz Aqshy: postać staje się płonącym wcieleniem Czerwonego Wiatru (BN-przeciwnik). |",
+    "refs": [
+      { "src": "arcane-marks", "page": 2, "pageEnd": 4, "from": "01-05 Jitters" }
+    ],
+    "see": ["wm-pietna-aqshy", "arcane-marks-zasady", "tradycja-ognia"]
+  }
+]

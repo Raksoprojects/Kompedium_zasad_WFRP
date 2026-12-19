@@ -34,6 +34,12 @@ _Brak._
 - [Oficjalne] **Losowanie rasy z ogrami (Archiwa Imperium II)** – Archiwa Imperium, Tom II, s. 18 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
 - [Oficjalne] **Losowanie rasy z gnomami (Ciężkie Dnie i Niespokojne Noce)** – Ciężkie Dnie i Niespokojne Noce, s. 87 (`Sources/4ed/WFRP 4ed Ciezkie Dnie i Niespokojne Noce.pdf`)
 
+### wm-pietna-aqshy
+
+- [Modyfikacje podstawki] **Tajemne piętna Aqshy** – Wiatry Magii, s. 130 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Tajemne piętna – zdobywanie i częstotliwość (Arcane Marks)** – Arcane Marks, s. 1 (`Sources/4ed/Arcane-marks.pdf`)
+- [Fanowskie] **Tajemne piętna Aqshy – tabela k100 (Arcane Marks)** – Arcane Marks, s. 2–4 (`Sources/4ed/Arcane-marks.pdf`)
+
 ### cecha-stworzenia-niestabilny
 
 - [Modyfikacje podstawki] **Niestabilny (Grupowa Przewaga)** – Pod Bronią, s. 135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
@@ -458,6 +464,7 @@ _Brak._
 
 - [Homebrew [dom]] **HR-002 Fuks i Pech poza walką** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Fuks i Pech w każdym Teście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Windhammer – Fuks i Pech** – Windhammer Tests 1.0, s. 3 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
 
 ### kmg-hr-003
 
@@ -468,6 +475,7 @@ _Brak._
 
 - [Homebrew [dom]] **HR-005 Łączenie modyfikatorów (−60 do +60)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Trudność Testów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Windhammer – Trudność Testów i Szybka Trudność** – Windhammer Tests 1.0, s. 2 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
 
 ### walka-trudnosc
 
@@ -700,6 +708,12 @@ _Brak._
 - [Podręcznik główny] **Ludzie (Reiklandczycy)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Nacje Ludzkości – umiejętności i talenty rasowe ludzi według nacji (Albion, Arabia, Bretonia, Kataj, Estalia, Ind, Kislev, Nippon, Norska, Południowe Krainy, Strigańczycy, Tilea, Westerland)** – Nacje Ludzkości PL, s. 1–3 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
 - [Fanowskie] **Prowincje Imperium – umiejętności i talenty rasowe ludzi według prowincji (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 3–4 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### walka-pech
+
+- [Podręcznik główny] **Pech i Tabela „Ożeż!”** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 160 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rozszerzona tabela „Ożeż!” – walka wręcz (Orzesz pech)** – Orzesz pech, s. 1 (`Sources/4ed/Fanowskie dodatki/Orzesz_pech.pdf`)
+- [Fanowskie] **Rozszerzona tabela „Ożeż!” – walka dystansowa (Orzesz pech)** – Orzesz pech, s. 1 (`Sources/4ed/Fanowskie dodatki/Orzesz_pech.pdf`)
 
 ### talent-artylerzysta
 
@@ -1591,3 +1605,23 @@ _Brak._
 
 - [Podręcznik główny] **Żelazna Wola** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Żelazna Wola (LAWhammer)** – Talenty (LAWhammer) PL, s. 26 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### testy-proste
+
+- [Podręcznik główny] **Test Prosty** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 149 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Windhammer – Testy: słowniczek i Test Prosty** – Windhammer Tests 1.0, s. 1–2 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
+
+### testy-dublet-przerzut
+
+- [Podręcznik główny] **Dublet, przerzut, odwrócenie, modyfikatory** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 150 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Windhammer – odwracanie Sukcesów i Porażek** – Windhammer Tests 1.0, s. 4 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
+
+### testy-ryzykowne
+
+- [Podręcznik główny] **Test Ryzykowny i Poziomy Sukcesu (PS)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 152 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Windhammer – Test Ryzykowny, Umiejętności Zaawansowane, Szybkie Sukcesy** – Windhammer Tests 1.0, s. 3–4 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
+
+### testy-pomoc
+
+- [Podręcznik główny] **Pomoc w Teście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 155 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Windhammer – współpraca i pomoc w Teście** – Windhammer Tests 1.0, s. 4 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)

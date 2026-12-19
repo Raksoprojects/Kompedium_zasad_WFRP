@@ -1,0 +1,86 @@
+[
+  {
+    "id": "windhammer-testy-podstawy",
+    "title": "Windhammer – Testy: słowniczek i Test Prosty",
+    "category": "testy",
+    "kind": "zasada",
+    "topic": "testy-proste",
+    "tags": ["testy", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Zakres": "zastępuje zasady Testów z podręcznika (s. 148–154)" },
+    "summary": "Zbiór zasad Testów z LAWhammera (Andy Law) uzupełniony przez autora. Zasady tego dokumentu **mają pierwszeństwo przed podręcznikiem**.\n\n**Słowniczek:**\n\n- **Sukcesy / Porażki** – to samo co dodatnie / ujemne PS.\n- **Korzyść** (Boon) – dodatkowe Sukcesy do udanego Testu (zwykle z Talentów).\n- **Wartość Cechy / Umiejętności** – wartość początkowa + rozwinięcia + premie (dla Umiejętności: rozwinięcia + Cecha).\n- **Liczba docelowa** – wynik, który trzeba wyrzucić lub mniej.\n- **Wynik rzutu** – liczba na kościach bez modyfikatorów.\n- **Dublet** – równe cyfry dziesiątek i jedności (11, 22…).\n- **Odwrócenie** – zamiana kości dziesiątek z jednościami (25 → 52).\n- **Łatwy Test** – niektóre Talenty LAWhammera czynią Test „Łatwym”: **odwracasz Porażki**.\n\n**Wykonanie Testu:** Wartość Cechy lub Umiejętności ± modyfikator Trudności = Liczba docelowa; rzut k100 na nią lub mniej. Niektóre Talenty dają zdanie Testu z określoną liczbą Sukcesów **bez rzutu**.\n\n**Test Prosty:** liczy się tylko sukces lub porażka. MG może wyznaczyć **próg Sukcesów** – wtedy liczysz je jak w Teście Ryzykownym i Test udaje się po osiągnięciu progu.\n\n**Gra jak w LAWhammerze:** użyj tych zasad z wariantami Gwarantowany sukces i porażka, Szybkie Sukcesy i Szybka Trudność.",
+    "refs": [
+      { "src": "windhammer", "page": 1, "pageEnd": 2, "from": "Introduction" }
+    ],
+    "see": ["testy-proste", "windhammer-trudnosc", "windhammer-test-ryzykowny", "talenty-law-zasady"]
+  },
+  {
+    "id": "windhammer-trudnosc",
+    "title": "Windhammer – Trudność Testów i Szybka Trudność",
+    "category": "testy",
+    "kind": "tabela",
+    "topic": "testy-trudnosc",
+    "tags": ["testy", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Trudność | Modyfikator |\n|---|---|\n| Bardzo Łatwy | +60 |\n| Łatwy | +40 |\n| Przeciętny | +20 |\n| Wymagający | +0 |\n| Problematyczny | −10 |\n| Trudny | −20 |\n| Bardzo Trudny | −30 |\n| **Daremny** (Futile) | **−40** |\n| **Niemożliwy** (Impossible) | **−50** |\n\n**Wariant: Szybka Trudność.** Stosuj tylko Przeciętny i Wymagający. Bez stresu, z czasem i warunkami – Przeciętny (+20); w pozostałych sytuacjach – Wymagający (+0). Test wyjątkowo łatwy: **odwracasz Porażki**; wyjątkowo trudny: **odwracasz Sukcesy**.\n\n**Wariant: Gwarantowany sukces i porażka.** Gdy modyfikatory uniemożliwiają sukces: **01–05** zawsze udany (0 Sukcesów), **96–00** zawsze nieudany (0 Porażek).",
+    "refs": [
+      { "src": "windhammer", "page": 2, "from": "Difficulty Modifiers" }
+    ],
+    "see": ["testy-trudnosc", "testy-automatyczne", "windhammer-odwracanie"]
+  },
+  {
+    "id": "windhammer-test-ryzykowny",
+    "title": "Windhammer – Test Ryzykowny, Umiejętności Zaawansowane, Szybkie Sukcesy",
+    "category": "testy",
+    "kind": "zasada",
+    "topic": "testy-ryzykowne",
+    "tags": ["testy", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Test Ryzykowny:** gdy liczy się skala, oblicz Sukcesy lub Porażki:\n\n- **Sukcesy** = cyfra dziesiątek testowanej wartości − cyfra dziesiątek wyniku rzutu + liczba Korzyści.\n- **Porażki** = cyfra dziesiątek wyniku rzutu − cyfra dziesiątek testowanej wartości.\n\nSkutki – wg tabeli wyników z podręcznika (s. 152).\n\n**Umiejętności Zaawansowane:** najwyżej **1 Sukces na każde 10 rozwinięć** w Umiejętności; Sukcesy z Korzyści mogą przekroczyć limit. Talent, który dodaje daną Umiejętność Zaawansowaną do Umiejętności Profesji, pozwala testować ją jak Podstawową.\n\n**Wariant: Szybkie Sukcesy.** Udany Test Ryzykowny daje Sukcesów: **cyfra dziesiątek wyniku rzutu + liczba Korzyści**.\n\n**Liczba docelowa ponad 100:** zwykle bez zmian. Przy Szybkich Sukcesach udany Test daje **+1 Sukces za każde 10 ponad 100** (110 → +1, 154 → +5).",
+    "refs": [
+      { "src": "windhammer", "page": 3, "pageEnd": 4, "from": "Dramatic Tests" }
+    ],
+    "see": ["testy-ryzykowne", "testy-szybkie-ps", "testy-powyzej-100"]
+  },
+  {
+    "id": "windhammer-fuks-pech",
+    "title": "Windhammer – Fuks i Pech",
+    "category": "testy",
+    "kind": "zasada",
+    "topic": "testy-fuks-pech",
+    "tags": ["testy", "dublet", "pech", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "Dublet w Teście to Fuks (Test udany) albo Pech (Test nieudany).\n\n**Fuks:**\n\n1. Rzuć jeszcze raz k100 – Test zyskuje tyle Sukcesów, ile wynosi **cyfra dziesiątek** nowego rzutu. Jeśli nowy rzut też byłby Fuksem, powtarzaj.\n2. Spektakularny sukces – MG może dać efekt ponad zwykły skutek Testu.\n3. W Teście Umiejętności Zaawansowanej **brak limitu Sukcesów**.\n\n**Pech:**\n\n1. Jeśli liczą się Porażki – jak przy Fuksie, ale dodajesz Porażki i sprawdzasz kolejne Pechy.\n2. Spektakularna porażka: wypadek, pęknięty sprzęt w najgorszej chwili, śliskie błoto pod kępą trawy – albo ingerencja sił Chaosu.",
+    "refs": [
+      { "src": "windhammer", "page": 3, "from": "Critical Successes" }
+    ],
+    "see": ["testy-fuks-pech", "walka-pech"]
+  },
+  {
+    "id": "windhammer-odwracanie",
+    "title": "Windhammer – odwracanie Sukcesów i Porażek",
+    "category": "testy",
+    "kind": "zasada",
+    "topic": "testy-dublet-przerzut",
+    "tags": ["testy", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "Szczególny modyfikator Trudności – zwykle z magii lub innych mocy.\n\n- **Odwracasz Sukcesy** – gdy Test się udał, odwracasz wynik rzutu i przyjmujesz odwrócony, jeśli jest porażką.\n- **Odwracasz Porażki** – gdy Test się nie udał, odwracasz wynik i przyjmujesz odwrócony, jeśli jest sukcesem.\n\n*Przykład:* Loretta wspina się po śliskim murze w deszczu: Test Wspinaczki (61), odwracając Sukcesy. Wyrzuca 46 – normalnie sukces – ale odwraca na 64: porażka, 0 Porażek.",
+    "refs": [
+      { "src": "windhammer", "page": 4, "from": "Reversing Successes" }
+    ],
+    "see": ["testy-dublet-przerzut", "windhammer-trudnosc"]
+  },
+  {
+    "id": "windhammer-wspolpraca",
+    "title": "Windhammer – współpraca i pomoc w Teście",
+    "category": "testy",
+    "kind": "zasada",
+    "topic": "testy-pomoc",
+    "tags": ["testy", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Współpraca:** wszyscy uczestnicy wykonują Test Ryzykowny (zwykle ta sama wartość i Trudność). Jeśli choć jeden się uda – grupa ma **najwyższą liczbę Sukcesów + 1 za każdą inną osobę z udanym Testem**. Jeśli wszyscy zawiodą – grupa ma najwyższą liczbę Porażek.\n\n**Pomoc:** gdy MG uzna, że czyjś wkład może tylko wspierać, pomagający wykonuje Test Prosty – sukces dodaje **1 Sukces**, ale pomagający dzieli skutki porażki grupy.",
+    "refs": [
+      { "src": "windhammer", "page": 4, "from": "Teamwork" }
+    ],
+    "see": ["testy-pomoc", "testy-laczone"]
+  }
+]

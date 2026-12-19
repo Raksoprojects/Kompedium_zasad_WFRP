@@ -13,6 +13,7 @@
     "id": "testy-proste",
     "title": "Test Prosty",
     "category": "testy",
+    "topic": "testy-proste",
     "tags": ["test prosty", "test cechy"],
     "summary": "MG prosi o Test tylko, gdy wynik jest niepewny, sytuacja niebezpieczna albo ważna – inaczej po prostu orzeka.\n- Rzuć **k100** i porównaj z najlepiej pasującą Cechą lub Umiejętnością (po modyfikatorze Trudności).\n- **Wynik ≤ wartość** = sukces, **wynik > wartość** = porażka. Odpowiedź „tak/nie”.\n- Gdy porażka mocno wpływa na przygodę – użyj **Testu Ryzykownego**.\n- **Test Cechy:** gdy żadna Umiejętność nie pasuje, MG wskazuje Cechę; Test wykonuje się normalnie.",
     "refs": [
@@ -49,6 +50,7 @@
     "id": "testy-dublet-przerzut",
     "title": "Dublet, przerzut, odwrócenie, modyfikatory",
     "category": "testy",
+    "topic": "testy-dublet-przerzut",
     "tags": ["dublet", "przerzut", "odwrócenie", "trudność"],
     "summary": "Pojęcia rzutu k100 używane w całych zasadach:\n- **Dublet** – ta sama cyfra na obu kościach (11, 22… 00).\n- **Przerzut** – rzucasz ponownie i **musisz przyjąć drugi wynik**; zwykle nie ma trzeciego rzutu.\n- **Odwrócenie** – zamiana cyfr (58 → 85); dublet się nie zmienia.\n- **Modyfikatory** – dodawane do/odejmowane od wartości testowanej, najczęściej z Trudności.",
     "refs": [
@@ -92,6 +94,7 @@
     "title": "Test Ryzykowny i Poziomy Sukcesu (PS)",
     "category": "testy",
     "kind": "zasada",
+    "topic": "testy-ryzykowne",
     "tags": ["test ryzykowny", "poziomy sukcesu"],
     "summary": "Gdy liczy się, **jak dobrze** postać sobie poradziła, lub od Testu zależy postęp przygody. Porażka nie zatrzymuje przygody – utrudnia ją.\n\n**PS = dziesiątki wartości testowanej (z modyfikatorami) − dziesiątki rzutu.** Np. Jeździectwo 49, rzut 21 → 4 − 2 = **+2 PS**; Percepcja 39, rzut 82 → **−5 PS**. 0 PS = sukces/porażka o włos.\n\n| PS | Rezultat | Znaczenie |\n|---|---|---|\n| +6 i więcej | Zdumiewający Sukces | Tak! Idealnie! |\n| +4 do +5 | Imponujący Sukces | Tak, i… |\n| +2 do +3 | Sukces | Tak |\n| +0 do +1 | Znikomy Sukces | Tak, ale… |\n| −1 do −0 | Znikoma Porażka | Nie, ale… |\n| −2 do −3 | Porażka | Nie |\n| −4 do −5 | Krytyczna Porażka | Nie, i… |\n| −6 i mniej | Zdumiewająca Porażka | Nie, nie ma mowy! |",
     "refs": [
@@ -170,6 +173,7 @@
     "id": "testy-pomoc",
     "title": "Pomoc w Teście",
     "category": "testy",
+    "topic": "testy-pomoc",
     "tags": ["pomoc", "społeczne"],
     "summary": "Za zgodą MG rzuca postać z **największą szansą**; **każdy pomagający: +10**.\n\n**Ograniczenia:**\n- Pomagający muszą mieć testowaną Umiejętność (min. 1 Rozwinięcie) i być blisko.\n- **Nie można** pomagać w opieraniu się chorobom, truciznom, strachowi, czynnikom naturalnym itp.\n- Maks. pomagających = **Bonus odpowiedniej Cechy testującego**.",
     "refs": [
