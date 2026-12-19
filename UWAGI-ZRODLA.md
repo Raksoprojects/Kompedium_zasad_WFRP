@@ -232,3 +232,7 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 148 | Dzień 87 | Dwa dni oznaczone „Day 87 – 24th of Jahrdrung” (s. 140 i 148). | Zapisano jako kontynuację dnia 87. |
 | 156, 174 | Profile BN | U Rose Whitebucketter brak Żywotności („-”). | Zapisano „–” z adnotacją. |
 | 174 | Nagrody w Pigbarter | „35 exp for saving Ukrird” – w harmonogramie nie ma zdarzenia zagrażającego życiu Ukrirda (tylko ataki ogrów na karawanę). | Zapisano jak w źródle. |
+| 146, 198 | Gorger / archegozaur | Na s. 146 wiersze cech archegozaura i gorącego gorgera stoją w odwrotnej kolejności niż opisy; profil gorgera z s. 198 (6 · 55 · … · 50) rozstrzyga przypisanie. | Przypisano wg s. 198. |
+| 199 | Lodowąs | W opisie stworzenie nazywane raz „Icewhisker Scurrier”, raz „Frostbite Skulker”. | Zapisano „lodowąs”. |
+| 216–217 | Klany Karak-Rorkar | Klan kowali run raz „Clan of Morgrim”, raz „Morglim”. | Zapisano „Morgrima”. |
+| 218 | Ostatnia obrona | Opis rund nie mówi, ile rund trwa obrona przed przełamaniem – tylko „przełamie obronę”. | Zapisano jak w źródle. |

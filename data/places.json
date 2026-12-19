@@ -226,5 +226,7 @@
   { "id": "kraj-gnoblarow", "name": "Kraj Gnoblarów", "type": "kraina", "aliases": ["Gnoblar Country"] },
   { "id": "nawiedzony-las", "name": "Nawiedzony Las", "type": "las", "parent": "mroczne-ziemie", "aliases": ["Haunted Forest"] },
   { "id": "straszne-bagna", "name": "Straszne Bagna", "type": "bagna", "parent": "mroczne-ziemie", "aliases": ["Direbogs"] },
-  { "id": "gromthal-undaz", "name": "Gromthal-Undaz", "type": "twierdza", "parent": "gory-zalobne", "aliases": ["Strażnica Przodków"] }
+  { "id": "gromthal-undaz", "name": "Gromthal-Undaz", "type": "twierdza", "parent": "gory-zalobne", "aliases": ["Strażnica Przodków"] },
+  { "id": "ind", "name": "Ind", "type": "kraina", "aliases": ["Królestwa Ind", "Kraina Tysiąca Bogów"] },
+  { "id": "dholavira", "name": "Dholavira", "type": "miasto", "parent": "ind" }
 ]
