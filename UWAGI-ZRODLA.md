@@ -258,3 +258,15 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 48 | Tabela Jakości Grzybków | Zakresy „3–4” i „4–5” nakładają się; wynik „Zepsuty” nie ma zakresu (zapewne 10). | Zapisano jak w źródle, „(10)” dla Zepsutego. |
 | 47 | Tabela Punktów Waaagh! | W warstwie tekstowej tabela jest pomieszana. | Odczytano z renderu strony. |
 | 7–64 | Zaklęcia o nazwach z innych źródeł | Grimuar podaje własne wersje 16 zaklęć z podręcznika, WM i IwR (np. Zionięcie, Stojący wół, Gejzer) – inne PZ i efekty; 6 zaklęć ma tylko tę samą nazwę (Ukojenie, Ożywienie, Zgnilizna, Oślepienie, Dezorientowanie Chaosu). | Wspólne zaklęcia jako warianty (topic), różne – osobno. |
+
+## Nacje Ludzkości (nacje, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 27 | Almogawar | Status dwóch pierwszych poziomów zapisany jako „Miedź 3” i „Miedź 5” (w WFRP4 nie ma Miedzi). | Zapisano jako Brąz z adnotacją. |
+| 34 | Góral | Wszystkie poziomy mają status „Brąz 0”. | Zapisano jak w źródle. |
+| 5 | Regiment ze Stirlandu | Trzeci stopień nazwany „Śmiertelne Kaftany” zamiast „Sierżant”; talent Oficera „Twardziel na (Choroby)”. | Zapisano z adnotacją. |
+| 24–25, 30, 14–16, 32 | Talenty w profesjach a rozdział Nowe Talenty | Profesje używają nazw „Błyskawiczne uderzenie”, „Vendetta”, „Znak bogów”, „Umarli nie gadają”, a rozdział talentów – „Błyskawiczne Cięcie”, „Wendeta”, „Znamię Bogów”, „Martwi Nie Gadają”. | Wpisy talentów pod nazwami z rozdziału talentów. |
+| 52–54 | Zalety i Wady broni i pancerzy | Przekład fanowski używa innych nazw niż podręcznik (Obronna, Tłukąca, Raniąca, Przebijająca jako Impale, Penetrująca, Nieprzenikliwy, Słabe Punkty itd.). | Zamieniono na nazwy z podręcznika; oryginał podano we wpisach. |
+| 52–54 | Zapalająca, Kolczasty, Odporny na Pociski | Zalety użyte w tabelach bez opisu. | Zaznaczono brak opisu. |
+| 35 | Druid (Albion) | Talent „Zamawianie” nie występuje w podręczniku pod tą nazwą. | Zapisano jak w źródle. |

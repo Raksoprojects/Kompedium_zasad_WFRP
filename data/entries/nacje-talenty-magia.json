@@ -1,0 +1,1684 @@
+[
+  {
+    "id": "talent-nacje-sztuka-wojny",
+    "title": "Sztuka Wojny (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Jesteś prawdziwym mistrzem miecza i nie masz sobie równych na polu bitwy — do tego stopnia, że zauważyła Cię Jego Boska Łaskawość Niebios. Gdy walczysz mieczem, Twoje ataki są magiczne; ponadto wartość każdego Trafienia Krytycznego w głowę przeciwnika ulega podwojeniu na Tabeli Ran Krytycznych.",
+    "refs": [
+      { "src": "nacje", "page": 37 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-wezwanie-myrmidii",
+    "title": "Wezwanie Myrmidii (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Wszyscy Estalijczycy i większość Tileańczyków ma jakąś więź z Boginią, odnalezioną po wykazaniu się wzorową odwagą i honorem w bitwie; jednak tylko najgorliwsi z jej wyznawców — poza kapłanami i kapłanami wojennymi Myrmidii — potrafią sięgnąć po jej boską moc. Pobożny wyznawca Myrmidii może przywołać Cud Włócznia Myrmidii po udanym Przeciętnym (+0) Teście Modlitwy w trakcie walki, mimo że nie ma Talentu Inwokacja (Myrmidia). Jeśli kupi Talent Inwokacja (Myrmidia), zastępuje on automatycznie Wezwanie Myrmidii i dodaje Włócznię Myrmidii do listy znanych Cudów.",
+    "refs": [
+      { "src": "nacje", "page": 37 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-bojowa-moc",
+    "title": "Bojowa Moc (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "3" },
+    "summary": "Siła Twojego ramienia jest tak wielka, że władasz orężem ogromnych rozmiarów i wagi jedną ręką! Możesz używać dowolnej dwuręcznej broni białej jedną ręką z karą −20 do WW. Wszystkie Testy Broni Białej wykonywane bronią dwuręczną trzymaną w jednej ręce zastępuje się Bronią Białą (Podstawową) jako Testem głównym. Za każdy kolejny poziom Talentu kara maleje o 10, aż zupełnie zniknie. Na trzecim poziomie Talentu ignorujesz Wady oręża Powolna i Ciężka, gdy trzymasz broń białą w obu rękach.",
+    "refs": [
+      { "src": "nacje", "page": 37 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-martwi-nie-gadaja",
+    "title": "Martwi Nie Gadają (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "Bonus Siły", "Testy": "Ogłada i Zastraszanie wobec przedstawicieli prawa" },
+    "summary": "Jesteś prawdziwą plagą mórz i mało który łowca nagród, żeglarz, strażnik, żołnierz, najemnik, pachołek czy szlachcic odważy się rozważać starcie z Tobą. Gdy przedstawiciele prawa zwrócą się przeciw Tobie z powodu Twojej przestępczej działalności, używaj Bonusu Siły jako PS w każdym Teście społecznym; ponadto masz Poziom Strachu 1 (patrz s. 190) wobec przedstawicieli prawa i ich najemników. Dodaj +1 do tej wartości za każdy poziom tego Talentu.",
+    "refs": [
+      { "src": "nacje", "page": 37, "pageEnd": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-despierta-fierro",
+    "title": "¡¡Despierta, Fierro!! (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "Bonus Ogłady", "Testy": "Test Języka (bitewny) dotyczący tego Talentu" },
+    "summary": "Okrzyk bojowy Almogawarów, utrwalony w czasie bitwy pod Magrittą, gdy compañia Almogawarów samotnie utrzymała lewe skrzydło przeciw niezliczonym Arabom w czasie Wielkiej Krucjaty! Żołnierze młodzi i starzy sięgają po ten okrzyk, by odzyskać wigor — może i nie zapewnia zwycięstwa, ale daje drugi oddech. Raz na spotkanie, jako Akcję Darmową, Almogawar może w czasie walki wykonać Przeciętny (+0) Test Języka (bitewny), by zdobyć Przewagę za każdy +PS, najwyżej do wysokości Bonusu Inicjatywy. Jeśli mu się nie powiedzie, może powtarzać Test w każdej kolejnej rundzie aż do sukcesu, ale gdy raz mu się uda, nie może już powtórzyć Testu do końca spotkania.",
+    "refs": [
+      { "src": "nacje", "page": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-pies-wojny",
+    "title": "Pies Wojny (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "Brak" },
+    "summary": "Jesteś czynnym najemnikiem, który zarabia na konfliktach — i jesteś z tego rozpoznawalny. Przy zdobywaniu pieniędzy, zarówno w czasie gry, jak i przy wykonywaniu Przedsięwzięcia Dochód, korzystaj z poniższej tabeli: Poziom Profesji Dodatkowe pieniądze za każde wzięcie Talentu 1 +1k10 srebrnych szylingów 2 +2k10 srebrnych szylingów 3 +1 złota korona 4 +2 złote korony Twoje zajęcie musi przysparzać Ci wrogów. Przeciwnicy tych, którzy najmują Cię do usług, uważają Cię za osobę o niższym Statusie i mogą mieć wobec Ciebie dodatkowe Psychologie, jak Uprzedzenie czy Nienawiść, zależnie od decyzji MG — może kosztowałeś ich kawał ziemi, zniszczyłeś im interes, zabiłeś kogoś bliskiego, a może po prostu widzą w Tobie obce ścierwo. Dlatego siły przeciwne — wojsko i stróże prawa podlegli wrogom Twojego zleceniodawcy — zawsze patrzą na Ciebie i Twoją kompanię podejrzliwie i wątpią w Twoje pobudki, a im więcej razy masz ten Talent, tym gorzej, przy czym dokładne konsekwencje ustala MG.\n\nSkala tej wrogości bywa niewielka — wioska czy miasteczko — albo sięga całych prowincji i miast, zależnie od rozmachu konfliktu. Kary te nie dotyczą najemniczej służby przeciw powszechnie uznanym wrogom ludzkości, takim jak Zwierzoludzie, Zielonoskórzy, Mroczne Elfy, Skaveni czy rozmaite potwory pustoszące wieś.",
+    "refs": [
+      { "src": "nacje", "page": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-blyskawiczne-ciecie",
+    "title": "Błyskawiczne Cięcie (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "Bonus Zwinności", "Testy": "Test Broni Białej dotyczący tego Talentu" },
+    "summary": "Twoja klinga jest chyża jak błyskawica! Uderzasz, zanim przeciwnik zdąży zareagować. Jako Akcję możesz wydać całą swoją Przewagę (najmniej 1), by wykonać pojedynczy Test Broni Białej bez przeciwstawienia przeciw wrogowi. Akcja ta wymaga broni o Zalecie Szybka i pozbawia Cię Akcji Darmowej oraz reszty Ruchu w tej turze.",
+    "refs": [
+      { "src": "nacje", "page": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-chirurgiczna-precyzja",
+    "title": "Chirurgiczna Precyzja (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "Bonus Siły", "Testy": "Test Inteligencji dotyczący tego Talentu" },
+    "summary": "Postać opanowała sztukę pokonywania wrogów bez zabijania: zawsze gdy zada przeciwnikowi Trafienie Krytyczne, może zamiast tego wykonać Przeciętny (+0) Test Inteligencji. Jeśli mu się powiedzie, zadaje celowi 1 stan Zmęczenie za każdy +PS uzyskany w Teście Inteligencji. Ponadto postać zyskuje premię +40 do wszystkich Testów Umiejętności Leczenie przy opatrywaniu ran obezwładnionego celu.",
+    "refs": [
+      { "src": "nacje", "page": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-taniec-wojenny",
+    "title": "Taniec Wojenny (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "Bonus Zwinności", "Testy": "Test Występów (taniec) dotyczący tego Talentu" },
+    "summary": "Jesteś wichrem na polu bitwy, zabójczym pięknem w oczach wrogów. Opanowałeś sztukę tańca śmierci, doskonaląc swój styl walki finezją i wdziękiem. Jako Akcję w trakcie walki możesz wykonać Przeciętny (+0) Test Występów (taniec) i dodać PS do następnego ataku.",
+    "refs": [
+      { "src": "nacje", "page": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-barwy-wojenne",
+    "title": "Barwy Wojenne (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "Bonus Siły Woli" },
+    "summary": "Odrzucasz nowoczesny pancerz i ruszasz do boju odziany jedynie w proste szaty i barwy wojenne. Pradawne obyczaje i wierzenia dają tym barwom własną moc ochronną. Dzięki Barwom Wojennym zyskujesz +1 PZ na wszystkich częściach ciała za każdy poziom Talentu. Te PZ nie dają żadnych dodatkowych Wad ani Zalet i nie można ich uszkodzić; nie możesz jednak nosić żadnego pancerza, jeśli chcesz korzystać z działania tego Talentu.",
+    "refs": [
+      { "src": "nacje", "page": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-wendeta",
+    "title": "Wendeta (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "Bonus Siły Woli", "Testy": "Testy Ogłady, Zastraszania i walki dotyczące tego Talentu" },
+    "summary": "Waśnie bywają krwawe, a dla Ciebie ta jest osobista. Możesz wybrać jedną osobę, którą darzysz głęboką pogardą — od polityków po najemników, orkowych hersztów czy zwierzolordów, wedle uznania. Zyskujesz +1 PS do wszystkich Testów społecznych i bojowych wymierzonych w tę osobę i jesteś odporny na Strach i Zastraszanie z jej strony. Gdy już załatwisz cel w dowolny sposób, który daje pewność, że nigdy go nie zobaczysz, możesz wybrać nowy przedmiot swojego gniewu.",
+    "refs": [
+      { "src": "nacje", "page": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-kenjutsu-droga",
+    "title": "Kenjutsu (Droga) (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "4" },
+    "summary": "Cała sztuka walki powstała po to, by nauczyć właściwego posługiwania się mieczem samurajskim, i nazwano ją kenjutsu. Studiowanie kenjutsu jest dla samuraja kluczowe, bo biegłość w drodze miecza rozstrzyga o życiu i śmierci. Tych, którzy nie rozumieją zawiłości każdego oręża, uważa się za nieokrzesanych. Pomyśl, jak bezużyteczny byłby strzelec, gdyby nie umiał wystrzelić z broni na polu bitwy. Sztuka walki mieczem, jak każda sztuka walki, ma wymiar zarówno cielesny, jak i duchowy.\n\nKażdy klan samurajów ma niepowtarzalne szermiercze obyczaje, a różne szkoły poświęcają się różnym metodom i stylom walki. Samurajowie urodzeni w tych klanach spędzają większość życia, mozolnie opanowując te techniki, czyli „Drogi\", a ci, którzy przeżyją dość długo, stają się przerażającymi mistrzami miecza, zdolnymi ubić tuziny wrogów w każdej bitwie.\n\nWybierz jedną z wypisanych Dróg — i tylko jedną. Ten Talent możesz rozwijać raz na poziom Profesji Samuraja/Ronina, najwyżej czterokrotnie. Nie możesz zmienić Drogi ani wybrać dodatkowej. Talenty, jeśli Droga je daje, dopisuje się do Twojej Profesji oraz każdej, do której wstąpisz, i można je kupować oraz rozwijać na zwykłych zasadach. Możesz wykonać Test Przeciwstawny Broni Białej (Podstawowa/Dwuręczna) / Umiejętności Strzeleckich przeciw strzałom i broni miotanej użytej przeciw Tobie (z wyjątkiem broni prochowej), strącając je w locie własnym orężem. Nie można użyć do tego Testu oręża o Wadzie Niecelna, Powolna lub Ciężka.",
+    "refs": [
+      { "src": "nacje", "page": 38 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-droga-zolwia",
+    "title": "Droga Żółwia (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Zmniejszasz Wagę wszystkich noszonych elementów pancerza o 2 zamiast o 1.\n\nUczeń: Gdy dosięgnie Cię Trafienie Krytyczne, Twój wynik ma odtąd stałą premię −10 na Tabeli Ran Krytycznych.\n\nCzeladnik: Zyskujesz +1 PZ na wszystkich częściach ciała.\n\nMistrz: Zyskujesz Cechy Twardziel i Nie Czuje Bólu.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-droga-zurawia",
+    "title": "Droga Żurawia (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Możesz wyzwać przeciwnika na pojedynek. Zasady — patrz Cnota Pewności Siebie (s. 11).\n\nUczeń: Jesteś odporny na Strach i Zastraszanie wywołane przez przeciwnika, z którym się pojedynkujesz.\n\nCzeladnik: Zyskujesz +10 do WW w pojedynku, jeśli nie używasz tarczy.\n\nMistrz: W pojedynku zyskujesz dwie Przewagi zamiast jednej za udany Test Przeciwstawny WW przeciw przeciwnikowi.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-droga-smoka",
+    "title": "Droga Smoka (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Walcząc dwiema brońmi, nie ponosisz już kary −10 do WW przy obronie po ataku obiema brońmi.\n\nUczeń: Gdy zadasz wrogowi Trafienie Krytyczne, podnieś jego wynik na Tabeli Ran Krytycznych o +10, jeśli uderzasz obiema brońmi. Czeladnik: Zyskujesz +1 PS przy obronie obiema brońmi.\n\nMistrz: Możesz użyć Błyskawicznego Cięcia dowolną jednoręczną bronią białą, bez potrzeby posiadania Zalety Szybka.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-droga-tygrysa",
+    "title": "Droga Tygrysa (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Broniąc się dwuręczną bronią białą, nie ponosisz już kary −2 PS przeciw stworzeniom o Rozmiarze Duży. Nie dotyczy to stworzeń większych niż Duży.\n\nUczeń: Zyskujesz +1 Obrażeń, gdy używasz dwuręcznej broni białej. Czeladnik: Gdy używasz dwuręcznej broni białej, każdy rzut kończący się na dziesiątkę powoduje Trafienie Krytyczne — 10, 20, 30, 40 i tak dalej.\n\nMistrz: Możesz użyć Błyskawicznego Cięcia dowolną dwuręczną bronią białą, bez potrzeby posiadania Zalety Szybka.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-droga-nagi",
+    "title": "Droga Nagi (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Zyskujesz Talent Widzenie w Ciemności.\n\nUczeń: Zyskujesz Talent Chirurgiczna Precyzja.\n\nCzeladnik: Zyskujesz Cechę Sprytny na czas spotkania.\n\nMistrz: Jako Akcję Darmową możesz wydać całą Przewagę (najmniej 1) i resztę Ruchu, by dodać Bonus Inteligencji jako dodatkowe obrażenia następnego ataku w zwarciu lub zasięgowego.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-droga-weza",
+    "title": "Droga Węża (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Trucizny nałożone na Twoje klingi działają dwa razy dłużej.\n\nUczeń: Zyskujesz Talent Odporny na (trucizny).\n\nCzeladnik: Zawsze gdy nasączysz klingi trucizną, dodajesz Bonus Inteligencji jako dodatkowe obrażenia każdego udanego ataku w zwarciu. Mistrz: Po zadaniu wrogowi Trafienia Krytycznego podnieś wynik rzutu na Tabeli Ran Krytycznych o +5 za każdy stan Zatrucie, jaki ma wróg.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-droga-jelenia",
+    "title": "Droga Jelenia (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Zyskujesz Talenty Bardzo Szybki i Sprinter.\n\nUczeń: Zyskujesz Talenty Prosto Między Oczy i Wędrowiec.\n\nCzeladnik: Jesteś odporny na Zmęczenie wywołane podróżą oraz na stany Zatrucie i Oszołomienie.\n\nMistrz: Jeśli zostaniesz Powalony przy 0 Żywotności, wrogowie nie zyskują już +20 do Testów WW przeciw Tobie — to Ty zyskujesz +20 do Testów WW przeciw nim.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-droga-nio",
+    "title": "Droga Nio (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Zadajesz +1 Obrażeń wszystkim istotom skażonym Chaosem i Demonom.\n\nUczeń: Zyskujesz Talent Błogosławieństwo (Pomarańczowa Simca), a Umiejętność Modlitwa zostaje dopisana do Twojej Profesji Samuraja/Ronina.\n\nCzeladnik: Możesz wydać 1 Determinację, by objąć się wszystkimi Błogosławieństwami (Pomarańczowa Simca) na 6 rund.\n\nMistrz: Twoje ataki w zwarciu zyskują Zaletę oręża Druzgocząca przeciw sługom Chaosu — mutantom, Zwierzoludziom, Demonom, kultystom, Wojownikom Chaosu i skażonym bestiom.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-znamie-bogow",
+    "title": "Znamię Bogów (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "4" },
+    "summary": "Norskowie czczą wielu bogów, ale najwięcej władzy spoczywa w rękach Chaosu. Ten Talent możesz rozwijać raz na poziom Profesji, najwyżej czterokrotnie. Nie możesz go usunąć, zmienić Znamienia ani wybrać dodatkowego. Talenty, jeśli Znamię je daje, dopisuje się do Twojej Profesji oraz każdej, do której wstąpisz, i można je kupować oraz rozwijać na zwykłych zasadach. Po zakupie gracz zyskuje 8 Punktów Zepsucia pomniejszonych o Bonus Siły Woli, ale nie mniej niż 1 punkt za każdy poziom Znamienia Bogów. Tych Punktów Zepsucia nie można usunąć. Jeśli objawi się mutacja, MG losuje ją zgodnie z wybranym Znamieniem z tabel Mutacji Fizycznych i Psychicznych z Enemy in Shadows Companion (fizyczne s. 68–72, psychiczne s. 74–76). Każdy, kto ma Dar Widzenia, może wyczuć wokół Ciebie energię Chaosu po udanym Przeciętnym (+0) Teście Intuicji, z dodatkowym modyfikatorem trudności +20 za każdy kolejny poziom Znamienia Bogów, jaki masz.\n\nUwaga dla graczy i MG Jeśli nie chcecie kampanii, w której gracze z Norski zwracają się ku Chaosowi albo przysparzają drużynie kłopotów, dodaliśmy możliwość wzięcia zamiast Znamienia Bogów Talentu Zabójca. Znamię Bogów przeznaczone jest dla graczy z Norski po uzyskaniu pełnej zgody MG i reszty graczy, bo w drużynie i kampanii nienastawionych na Chaos może sprawiać problemy.",
+    "refs": [
+      { "src": "nacje", "page": 39 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-znamie-ogara-khorne",
+    "title": "Znamię Ogara (Khorne) (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Czciciel Ogara: Krew dla Boga Krwi! W czasie Furii możesz zadać Trafienie Krytyczne przy wyniku na dziesiątkę, gdy walczysz toporem — 10, 20, 30, 40 i tak dalej.\n\nWojownik Ogara: Czaszki dla Tronu Czaszek! W czasie Furii zyskujesz +1 Ruchu oraz Cechę Furia.\n\nCzempion Ogara: Gdy w czasie Furii władasz toporem, wszystkie jednoręczne topory zyskują Zaletę oręża Przebijająca. Dwuręczny topór używany w czasie Furii zyskuje Zaletę Druzgocząca albo traci na ten czas Wadę Ciężka lub Powolna.\n\nWybraniec Ogara: W czasie Furii nie zyskujesz stanu Powalenie przy 0 Żywotności, a stan Oszołomienie nie przerywa już Twojej Furii. Wszystkie pozostałe zasady po osiągnięciu 0 Żywotności nadal obowiązują. Spaczona Furia: w czasie Furii możesz tymczasowo zyskać kolejną losową mutację fizyczną na liczbę minut równą Bonusowi Wytrzymałości. Rzuć k10 na poniższej tabeli, by poznać mutację. Za użycie zyskujesz 1 Punkt Zepsucia.\n\nRzut Mutacje fizyczne 1 Żelazna skóra: +2 Punkty Zbroi na wszystkich lokacjach, −10 Zwinności 2 Wiele ramion: zyskujesz jeden Darmowy Atak 3 Wiele nóg: zyskujesz +1 Ruchu 4 Czaszkowate oblicze: zyskujesz Cechę Strach 2 5 Kolczasta skóra albo pancerz: +1 Punkt Zbroi na wszystkich lokacjach; przy szarży zyskujesz Darmowy Atak (BS+4) 6 Ciernista łuska: +1 Punkt Zbroi na wszystkich lokacjach 7 Troje oczu: zyskujesz Talent Wyczulony Zmysł (wzrok) 8 Przezroczysta skóra: zyskujesz Cechę Strach 2 9 Nierówne rogi: +1 Punkt Zbroi na Głowie i Rogi liczone jako Broń Naturalna o Obrażeniach równych BS+4 10 Skrzydła: zyskujesz Cechę Latanie 60",
+    "refs": [
+      { "src": "nacje", "page": 39, "pageEnd": 40 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-znamie-weza-slaanesh",
+    "title": "Znamię Węża (Slaanesh) (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Czciciel Węża: Zyskujesz Talent Atrakcyjny jako część Profesji oraz mutację Nieludzka Uroda (Enemy in Shadows Companion, s. 67). Wojownik Węża: Obrażenia takie jak Złamane Kości czy Zerwane Mięśnie goją się w połowie zwykłego czasu, a okaleczone części ciała odrastają po k10 dniach — z wyjątkiem odciętej głowy. Nie starzejesz się też ponad rozkwit sił, a jeśli jesteś w podeszłym wieku, ciało wraca do dawnej formy.\n\nCzempion Węża: Każde Trafienie Krytyczne, jakie otrzymasz od przeciwnika, daje Ci Przewagę bez względu na otrzymane stany, a utrata Żywotności w walce nie odbiera Ci już Przewagi. Nieudane Testy Przeciwstawne i stany zyskane w inny sposób nadal jednak odbierają Przewagę.\n\nWybraniec Węża: Dzięki Twojej książęcej urodzie wszyscy sprzymierzeńcy widzący Twoje wspaniałe oblicze zyskują +1 Przewagi na początku walki, a Ty zyskujesz Niewrażliwość na Psychologię. Pełne Wdzięku Cięcia: splatasz moc węża i jako Akcję możesz zakląć swoją broń białą mocami zniszczenia, by dodawać Bonus Ogłady do Obrażeń przez tyle rund, ile wynosi Bonus Siły Woli. Ataki tym orężem liczą się jako magiczne. Za użycie zyskujesz 1 Punkt Zepsucia.",
+    "refs": [
+      { "src": "nacje", "page": 40 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-znamie-kruka-nurgle",
+    "title": "Znamię Kruka (Nurgle) (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Czciciel Kruka: Twoje ciało stało się naczyniem dla dzieci Nurgla i straciło wszelkie czucie. Zyskujesz Cechę Nie Czuje Bólu, a Twoje ataki w zwarciu zyskują w walce Cechę Zakażenie. Ropiejąca Rana, jeśli ją złapiesz, działa natychmiast i nie wymaga okresu wylęgania. Wojownik Kruka: Twoja skóra kotłuje się od robactwa i pasożytów darowanych przez Nurgla. W walce zyskujesz Cechę Robactwo oraz Talent Odporny na (choroby) jako część Profesji.\n\nCzempion Kruka: Twoja krew gnije i staje się trująca, bo dary Nurgla dosłownie płyną Ci w żyłach. Zyskujesz Cechę Kwasowa Krew oraz Talent Odporny na (trucizny) jako część Profesji.\n\nWybraniec Kruka: Jesteś żywym wcieleniem Wielkiego Nieczystego i nie padniesz bez walki. Zyskujesz Cechę Twardziel. Wymiociny: Wybraniec Nurgla potrafi wypluć strumień żrącej żółci, oblewając przeciwników cuchnącym, na wpół strawionym plugastwem. W swojej turze, wydając 3 Przewagi, możesz użyć Wymiocin jako Darmowego Ataku. Wybraniec wskazuje 1 widoczny cel w odległości do tylu jardów, ile wynosi jego Bonus Wytrzymałości; trafieni zostają też wszyscy w promieniu dwóch jardów. Wybraniec wykonuje Test Przeciwstawny Umiejętności Strzeleckich / Uniku przeciw wszystkim objętym celom (jeden jego rzut przeciwstawiony rzutowi każdego celu z osobna). Ten Test Umiejętności Strzeleckich jest dla wymiotującego Wybrańca zwykle Łatwy (+40) — z uwagi na bliski zasięg — a dla przeciwników Przeciętny (+0). Wszystkie przegrywające cele otrzymują trafienie o Obrażeniach Oręża równych Bonusowi Wytrzymałości Wybrańca +4 oraz stan Oszołomienie. Cały pancerz i oręż niesiony przez trafionych otrzymuje 1 punkt uszkodzenia, bo kwaśne wymiociny go wyżerają. Za użycie zyskujesz 1 Punkt Zepsucia.",
+    "refs": [
+      { "src": "nacje", "page": 40 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-znamie-orla-tzeentch",
+    "title": "Znamię Orła (Tzeentch) (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Czciciel Orła: Zyskujesz Talenty Percepcja Magiczna i Dobrowolne Zepsucie (Death on the Reik Companion, s. 100) jako część Profesji. Zyskujesz Cechę Ochrona (10+).\n\nWojownik Orła: Moc Orła płynie przez Twoje ciało i umysł. Wszystkie Twoje ataki w zwarciu liczą się odtąd jako magiczne, a Ty zyskujesz Cechę Widzenie w Mroku. Zyskujesz Cechę Ochrona (9+).\n\nCzempion Orła: Twoja wiedza wzrosła, bo Orzeł obdarzył Cię darem języków. Zyskujesz Umiejętności Język (wszystkie) oraz Język (magiczny) jako część Profesji. Ponadto zyskujesz Talent Magia Tajemna (Tzeentch) jako część Profesji. Zyskujesz Cechę Ochrona (8+). Wybraniec Orła: Zyskujesz Cechę Ochrona (7+). Oko Orła: spojrzenie Wybrańca zmienia ciało w płomień. Jako Akcję może wydać całą Przewagę, by wyzwolić spojrzenie (najmniej 3). Wybraniec wykonuje Test Przeciwstawny Siły Woli / Inicjatywy, dodając 1 PS za każdą wydaną Przewagę. Przeciwnik zyskuje 1 stan Oszołomienie i 1 stan Podpalenie za każdy 1 PS przewagi Wybrańca. Jeśli Wybraniec wygra o co najmniej 6 PS, głowa celu wybucha różowym i błękitnym płomieniem, zabijając go na miejscu. Za użycie zyskujesz 1 Punkt Zepsucia.",
+    "refs": [
+      { "src": "nacje", "page": 40 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-znamie-osmioramiennej-gwiazdy-niepodzielony",
+    "title": "Znamię Ośmioramiennej Gwiazdy (Niepodzielony) (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Czciciel Mrocznych Bogów: Służysz Mrocznym Bogom jako prawdziwy sługa Chaosu. Zyskujesz Talent Etykieta (Chaos) oraz Umiejętność Język (mroczna mowa) jako część Profesji.\n\nWojownik Niepodzielony: Wystąpiłeś naprzód, by pomóc w prowadzeniu Sług Chaosu. Zyskujesz Talenty Groźny i Wojenny Przywódca jako część Profesji.\n\nCzempion Niepodzielony: Zyskujesz Talent Nienawiść (Porządek) jako część Profesji. Porządek obejmuje rasy takie jak Bretonnczycy, krasnoludy, Imperialni, Wysokie Elfy, Jaszczuroludzie, Królowie Grobowców i Leśne Elfy. Siła Ma Rację: wśród Chaosu potęga i władza są tym samym, a silni Wojownicy Chaosu w naturalny sposób uchodzą za przywódców w oczach słabszych. Słudzy Chaosu rozumieją, że szacunek należy się tylko temu, kto ma dość siły, by go zagarnąć. W kontaktach z innymi Sługami Chaosu Czempion może użyć swojej pozycji, by zjednać sobie inne siły Chaosu i uznać się za przywódcę, a w Testach społecznych może użyć Zastraszania zamiast innych Umiejętności. Talenty wpływające na Testy społeczne, jak Etykieta, mogą dodawać swoje korzyści do tej zdolności.\n\nWybraniec Niepodzielony: Zyskujesz Talent Nienawiść (Zniszczenie) jako część Profesji. Zniszczenie obejmuje rasy takie jak Mroczne Elfy, Nieumarli, Zielonoskórzy, Skaveni i ogry. Zyskujesz Cechę Czempion w walce z najbardziej znienawidzonymi wrogami. Zyskujesz dowolne dwie Mutacje Fizyczne z Tabeli Niepodzielonych (Enemy in Shadows Companion, s. 68–72).",
+    "refs": [
+      { "src": "nacje", "page": 40, "pageEnd": 41 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-mistrz-sztuk-walki-sciezka",
+    "title": "Mistrz Sztuk Walki (Ścieżka) (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "4" },
+    "summary": "Po wielu latach twardego treningu jesteś gotów wejść na jedną z ośmiu ścieżek wiodących ku mistrzostwu w sztukach walki. Twoje ataki bez broni nie mają już Wady oręża Tępa; ponadto zadają +2 dodatkowych Obrażeń, czyli BS+2. Obrażenia rosną o kolejny +1 za każdy rozwój tego Talentu, najwyżej do BS+5. Efekt nie sumuje się z bronią do bijatyki. Wybierz jedną z ośmiu wypisanych ścieżek — i tylko jedną. Ten Talent możesz rozwijać raz na poziom Profesji Mnicha, najwyżej czterokrotnie. Nie możesz zmienić Ścieżki ani wybrać dodatkowej. Talenty, jeśli Ścieżka je daje, dopisuje się do Twojej Profesji oraz każdej, do której wstąpisz, i można je kupować oraz rozwijać na zwykłych zasadach. Możesz wykonać Test Przeciwstawny Broni Białej (Bijatyka) / Umiejętności Strzeleckich przeciw strzałom i broni miotanej użytej przeciw Tobie (z wyjątkiem broni prochowej), chwytając je w locie.",
+    "refs": [
+      { "src": "nacje", "page": 41 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-sciezka-plomienia",
+    "title": "Ścieżka Płomienia (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Twoje pięści palą wrogów niczym ogień, bo ciosy zadawane zgodnie ze Ścieżką Płomienia powodują potężne krwotoki wewnętrzne. Jeśli trafisz gołą ręką w Korpus, wykonaj Test Przeciwstawny Siły / Odporności przeciw trafionemu przeciwnikowi. Jeśli wygrasz, przeciwnik zyskuje stan Krwawienie.\n\nUczeń: Jeśli wygrasz Test Siły / Odporności o +6 PS lub więcej, przeciwnik zyskuje tyle stanów Krwawienie, ile wynosi Twój Bonus Siły. Czeladnik: Zyskujesz Talent Nieubłagany.\n\nMistrz: Jako Akcję możesz wydać całą Przewagę (najmniej 1), by wykonać Test Przeciwstawny Bijatyki / Odporności przeciw przeciwnikowi. Jeśli Ci się uda, zadajesz zabójczy cios o Obrażeniach równych (liczba stanów Krwawienie + PS) × 2, których nie redukuje ani pancerz, ani Bonus Wytrzymałości.",
+    "refs": [
+      { "src": "nacje", "page": 41 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-sciezka-zelaza",
+    "title": "Ścieżka Żelaza (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Wyznawców tej ścieżki uważa się za nieśmiertelnych. Twoje pięści są twarde jak żelazo i z łatwością kruszą kamień oraz pancerz. Twoje ataki bez broni zyskują Zaletę oręża Ogłuszająca.\n\nUczeń: Dodaj kolejny +1 Obrażeń do ataków bez broni, podnosząc maksimum do BS+6.\n\nCzeladnik: Zyskujesz +1 PZ na wszystkich częściach ciała.\n\nMistrz: Przy udanym ataku bez broni z +6 PS lub więcej zadajesz obrażenie Złamana Kość (lekkie), a ponadto możesz wykonać Test Przeciwstawny Broni Białej (Bijatyka) / Umiejętności Strzeleckich przeciw broni prochowej, chwytając pociski w locie.",
+    "refs": [
+      { "src": "nacje", "page": 41 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-sciezka-cieni",
+    "title": "Ścieżka Cieni (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Wybierając Ścieżkę Cieni, działasz w mroku i uderzasz niewidziany, by kończyć wrogów bez ostrzeżenia. Zyskujesz Talent Widzenie w Ciemności.\n\nUczeń: Zyskujesz dodatkowe +10 do Testów WW, gdy uderzasz wroga od tyłu lub z boku (razem +30 bez Przewagi).\n\nCzeladnik: Zyskujesz Talenty Ulicznik i Wędrowiec.\n\nMistrz: Zyskujesz Cechę Szybki na czas spotkania.",
+    "refs": [
+      { "src": "nacje", "page": 41 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-sciezka-bestii",
+    "title": "Ścieżka Bestii (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Niczym Nefrytowe Tygrysy Kataju mocujesz się ze zdobyczą z furią szczytowego drapieżnika. Zyskujesz +10 do wszystkich Testów Bijatyki i Siły przy zapasach.\n\nUczeń: Po udanym Teście Przeciwstawnym zapasów możesz teraz wepchnąć wroga w stan Powalenie zamiast Unieruchomienia.\n\nCzeladnik: Zadajesz odtąd podwójny Bonus Siły w Obrażeniach przeciwnikom, których udało Ci się schwytać w zapasach albo powalić. Mistrz: Nie potrzebujesz już Krytycznego Sukcesu w Teście Przeciwstawnym Siły przy zapasach ze stworzeniami o Rozmiarze Duży — porównujesz PS na zwykłych zasadach.",
+    "refs": [
+      { "src": "nacje", "page": 41 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-sciezka-niebios",
+    "title": "Ścieżka Niebios (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Twój umysł i ciało są jednością z niebiosami. Legenda głosi, że idący tą Ścieżką są pobłogosławieni wielkim szczęściem i zdolnością uderzania z szybkością błyskawicy. Twoje ataki bez broni mają odtąd Zaletę oręża Szybka.\n\nUczeń: Jeśli trafisz gołą ręką w Głowę, wykonaj Test Przeciwstawny Siły / Inicjatywy przeciw trafionemu przeciwnikowi. Jeśli wygrasz, przeciwnik zyskuje stan Oślepienie.\n\nCzeladnik: Zyskujesz Talent Riposta.\n\nMistrz: Odzyskujesz jeden Punkt Szczęścia po pokonaniu jednym ciosem wroga o Rozmiarze Średni lub większym, który miał pełną Żywotność.",
+    "refs": [
+      { "src": "nacje", "page": 41 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-sciezka-swiatla",
+    "title": "Ścieżka Światła (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Mnisi idący Ścieżką Światła należą do najczystszych i nieprzekupnych istot w krainach ludzi, a ich ciosy budzą trwogę wśród potępionych. Twoje ataki bez broni zyskują Zaletę oręża Przebijająca przeciw sługom Chaosu — mutantom, Zwierzoludziom, Demonom, kultystom, Wojownikom Chaosu i skażonym bestiom.\n\nUczeń: Możesz wydać wszystkie Punkty Szczęścia (najmniej 1), by uderzeniem pięści odesłać pojedynczego Demona z powrotem do Osnowy. (MG rozstrzyga, co można wygnać.) Czeladnik: Zyskujesz Talent Nieustraszony (Demony).\n\nMistrz: Twoje ataki bez broni zyskują Zaletę oręża Druzgocząca przeciw sługom Chaosu — mutantom, Zwierzoludziom, Demonom, kultystom, Wojownikom Chaosu i skażonym bestiom.",
+    "refs": [
+      { "src": "nacje", "page": 41 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-sciezka-zycia",
+    "title": "Ścieżka Życia (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: Mnisi idący Ścieżką Życia słyną z życzliwości i współczucia dla ludu Kataju i z niezachwianą odwagą pomagają każdemu, kto nie potrafi sam stawić czoła niebezpieczeństwom świata. Możesz wydać jeden Punkt Szczęścia, by dodać modyfikator +40 do następnego Testu Leczenia u sprzymierzeńca poza walką.\n\nUczeń: Możesz wydać jeden Punkt Szczęścia, by skrócić czas gojenia złamanych kości albo zerwanych mięśni u sprzymierzeńca o 3k10 + Bonus Siły Woli dni. Zdolności tej można użyć w ciągu godziny od odniesienia obrażenia.\n\nCzeladnik: Zyskujesz Talent Odporny na (choroby).\n\nMistrz: Poza walką, raz dziennie możesz wykonać Łatwy (+20) Test Występów (medytacja) i odzyskać k10 + BSW + PS Żywotności.\n\nZdolność ta nie usuwa żadnych stanów. Trwa to 10 − Bonus Siły Woli godzin i pozostawia Cię bezbronnym aż do końca medytacji.",
+    "refs": [
+      { "src": "nacje", "page": 41, "pageEnd": 42 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "talent-nacje-sciezka-smierci",
+    "title": "Ścieżka Śmierci (talent, Nacje Ludzkości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty"],
+    "groups": ["ludzie"],
+    "facts": { "Maksimum": "—" },
+    "summary": "Nowicjusz: W Kataju grasuje wiele okropieństw, w tym nieumarli. O tych mnichach mówi się, że są jednymi z największych znawców w ich unicestwianiu. Twoje ataki bez broni zyskują Zaletę oręża Przebijająca przeciw Nieumarłym — zombi, szkieletom, duchom, banshee, nekromantom, wampirom i wszelkim ożywionym bestiom.\n\nUczeń: Twoje ataki bez broni są odtąd magiczne.\n\nCzeladnik: Zyskujesz Talent Nieustraszony (Nieumarli).\n\nMistrz: Twoje ataki bez broni zyskują Zaletę oręża Druzgocząca przeciw Nieumarłym — zombi, szkieletom, duchom, banshee, nekromantom, wampirom i wszelkim ożywionym bestiom.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "cud-nacje-blogoslawienstwo-dazha",
+    "title": "Błogosławieństwo Dazha (cud – Dazh, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dazh", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Bonus Ogłady rund" },
+    "summary": "Cel, którego dotkniesz, zostaje pobłogosławiony łaską Dazha. Na czas trwania zaklęcia cel traci wszystkie stany Podpalenie, nie może zyskać nowych i jest odporny na obrażenia od ognia z dowolnego niemagicznego źródła, w tym od Ataków Oddechem.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["kult-nacje-dazh"]
+  },
+  {
+    "id": "cud-nacje-blask",
+    "title": "Blask (cud – Dazh, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dazh", "Zasięg": "Obszar Ogłada jardów", "Cel": "Ty", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Twoje modlitwy przywołują oślepiającą falę świętego ognia. Wszystkie stworzenia w zasięgu muszą zdać Przeciętny (+0) Test Inicjatywy albo zostaną oślepione blaskiem. Dotknięte stworzenia otrzymują karę −20 do Testów Walki Wręcz, Umiejętności Strzeleckich, Zwinności i Percepcji. Cele pozbawione oczu albo takie, które osłoniły wzrok, są odporne na Blask.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["kult-nacje-dazh"]
+  },
+  {
+    "id": "cud-nacje-dazh-szheg",
+    "title": "Dazh Szheg! (cud – Dazh, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dazh", "Zasięg": "Bonus Ogłady jardów", "Cel": "Obszar", "Czas": "Natychmiastowy" },
+    "summary": "Wzywasz Dazha, by spalił swoich wrogów, a przeciwników pochłania promień świętego światła. Wszystkie stworzenia na obszarze muszą zdać Problematyczny (−10) Test Zwinności albo otrzymają Bonus Ogłady + 4 Obrażeń ignorujących pancerz. Cel, który straci 1 lub więcej Żywotności, zyskuje też tyle stanów Podpalenie, ile wynosi Twój Bonus Ogłady.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["kult-nacje-dazh"]
+  },
+  {
+    "id": "cud-nacje-taniec-alari",
+    "title": "Taniec Alari (cud – Dazh, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dazh", "Zasięg": "Bonus Ogłady mil", "Cel": "Specjalny", "Czas": "Bonus Ogłady godzin" },
+    "summary": "Prosisz Dazha, by rozświetlił noc, a on odpowiada, przysyłając swoje wojownicze towarzyszki — Alari. Północne niebo rozbłyska niesamowitymi ogniami, gdy Alari tańczą. Blask ten wystarcza, by widzieć.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["kult-nacje-dazh"]
+  },
+  {
+    "id": "cud-nacje-dar-ognia",
+    "title": "Dar Ognia (cud – Dazh, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dazh", "Zasięg": "Specjalny", "Cel": "Specjalny", "Czas": "Bonus Ogłady godzin" },
+    "summary": "Twoje modlitwy przywołują przyjazne ognisko, które pojawia się w dowolnym miejscu w zasięgu. Nie zużywa paliwa ani nie zapala rzeczy łatwopalnych, ale wydziela ciepło grzejące żywe ciało (i tylko żywe ciało), można na nim gotować, zagotować wodę i zniwelować skutki mroźnej pogody.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["kult-nacje-dazh"]
+  },
+  {
+    "id": "cud-nacje-rozbudzenie-wegli",
+    "title": "Rozbudzenie Węgli (cud – Dazh, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dazh", "Zasięg": "Bonus Siły Woli jardów", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Wypowiadasz modlitwę sławiącą Dazha budzącego się na wschodzie ze swojego łoża z węgli. Twój cel, jeśli jest łatwopalny (o czym rozstrzyga MG), natychmiast staje w płomieniach i otrzymuje k10+BSW stanów Podpalenie.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["kult-nacje-dazh"]
+  },
+  {
+    "id": "cud-nacje-swiety-gosc",
+    "title": "Święty Gość (cud – Dazh, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dazh", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Specjalny" },
+    "summary": "Wzywasz Dazha, by pobłogosławił Twój pobyt w cudzym domu. Jeśli gospodarz nadużyje swojej pozycji albo okaże się kiepskim gospodarzem, Dazh go przeklina. Klątwa, o której rozstrzyga MG, może obejmować: ognie, które nie chcą się zająć, ognie niedające ciepła albo paliwo palące się czterokrotnie szybciej. Klątwa trwa, póki gospodarz Cię nie przeprosi albo nie wymodli przebaczenia w świątyni Dazha.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["kult-nacje-dazh"]
+  },
+  {
+    "id": "cud-nacje-wieniec-plomieni",
+    "title": "Wieniec Płomieni (cud – Dazh, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dazh", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Twoje pieśni owijają Twoje ciało świętym płomieniem. Każdy, kto próbuje uderzyć Cię bronią ręczną, musi zdać Przeciętny (+0) Test Siły Woli albo otrzyma karę −30 do Testu WW lub US, bo żar odpycha go od ataku. Nawet udany Test nakłada karę −10. Póki wieniec płomieni działa, jesteś odporny na wszystkie obrażenia od ataków ognistych.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["kult-nacje-dazh"]
+  },
+  {
+    "id": "kult-nacje-dazh",
+    "title": "Dazh – bóg ognia i gościnności (Kislev) (Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religia", "ogień", "kulty"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "summary": "Dazh, bóg ognia i gościnności Błogosławieństwa i nakazy Dazha: Bitwa, Sumienie, Odwaga, Fortuna, Ochrona, Spryt Nigdy nie pozwól, by ogień zgasł w nocy. Wielu rozumie ten nakaz jako zakaz zostawiania ognia bez dozoru.\n\nNigdy nie rozniecaj ognia w brudnym palenisku.\n\nZawsze udzielaj gościny tym, którzy o nią proszą, nawet wrogom. Nikogo nie zostawiaj na mrozie.\n\nSkładaj Dazhowi ofiary pierwszego dnia zimowych śniegów, by rychło powrócił.\n\nCuda Dazha Dazh jest bogiem ognia, słońca i gościnności. Czczono go w krainach Kislevu przez niezliczone stulecia i wierzy się, że to on nauczył dawnych Ungołów tajemnicy ognia. Dazha często porównuje się z Shallyą, jeśli chodzi o dobroć i troskę o wyznawców, a nastawienie to silnie odbija się na jego kapłanach. Kapłani Dazha to ludzie o ciepłych sercach, dumni ze swoich ognisk i domów, a wielu z nich stroi się w święte złoto. Ci, którzy wzywają Dazha, wolą zwykle ciepło od chłodu i mogą czuć się nieswojo po zachodzie słońca.\n\n**Cuda (8):** Błogosławieństwo Dazha, Blask, Dazh Szheg!, Taniec Alari, Dar Ognia, Rozbudzenie Węgli, Święty Gość, Wieniec Płomieni.",
+    "refs": [
+      { "src": "nacje", "page": 42 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "cud-nacje-wezwanie-tora",
+    "title": "Wezwanie Tora (cud – Tor, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Tor", "Zasięg": "Obszar Bonus Siły Woli mil", "Cel": "Bonus Ogłady sprzymierzeńców", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Wznosisz modlitwy ku niebu, a Tor odpowiada potężnym gromem. Wszyscy Kislevici i sprzymierzeńcy w zasięgu mogą zaatakować dwa razy w jednej akcji szarży.",
+    "refs": [
+      { "src": "nacje", "page": 43 }
+    ],
+    "see": ["kult-nacje-tor"]
+  },
+  {
+    "id": "cud-nacje-rozciecie-nieba",
+    "title": "Rozcięcie Nieba (cud – Tor, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Tor", "Zasięg": "Bonus Siły Woli mil", "Cel": "Specjalny", "Czas": "Bonus Siły Woli dni" },
+    "summary": "Wzywasz Tora, by rozciął niebo swoim potężnym toporem bojowym. Chmury kotłują się wysoko, a po k10 rundach zaczyna się rzęsisty deszcz, deszcz ze śniegiem, śnieg albo grad (zależnie od pory). W każdej rundzie wszystkie objęte cele muszą zdać Przeciętny (+0) Test Zwinności albo ich Ruch spada o połowę. Rozcięcia nieba można próbować tylko wtedy, gdy niebo jest już zachmurzone.",
+    "refs": [
+      { "src": "nacje", "page": 43 }
+    ],
+    "see": ["kult-nacje-tor"]
+  },
+  {
+    "id": "cud-nacje-do-tor",
+    "title": "Do Tor! (cud – Tor, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Tor", "Zasięg": "Siła Woli jardów", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Do Tor! to magiczny pocisk, który zadaje +6 obrażeń ignorujących pancerz. Błagasz Tora, by wyzwolił swą furię, a ku celowi mknie piorun. Jeśli cel zginie, błyskawica przeskakuje na kolejnego wroga (jeśli jakiś został) w promieniu 4 jardów i robi tak dalej, aż któryś cel przeżyje. Przy +6 PS lub więcej albo przy Krytycznym Sukcesie Twój pocisk zadaje celowi stan Oszołomienie, a następnie cele muszą wykonać Trudny (−20) Test Odporności. W razie niepowodzenia zadaj celowi także stan Powalenie.",
+    "refs": [
+      { "src": "nacje", "page": 43 }
+    ],
+    "see": ["kult-nacje-tor"]
+  },
+  {
+    "id": "cud-nacje-nadciagajaca-burza",
+    "title": "Nadciągająca Burza (cud – Tor, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Tor", "Zasięg": "Ogłada jardów", "Cel": "Bonus Ogłady sprzymierzeńców", "Czas": "Siła Woli minut" },
+    "summary": "Twoje modlitwy zagęszczają powietrze, przygotowując otoczenie na nadciągające starcie. Zawsze gdy postać, która w chwili rzucania znajdowała się w zasięgu zaklęcia, zostanie Zaskoczona, może natychmiast wykonać Łatwy (+20) Test Siły Woli, by przezwyciężyć zaskoczenie i działać normalnie.",
+    "refs": [
+      { "src": "nacje", "page": 43 }
+    ],
+    "see": ["kult-nacje-tor"]
+  },
+  {
+    "id": "cud-nacje-grom-wojny",
+    "title": "Grom Wojny (cud – Tor, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Tor", "Zasięg": "Obszar Ogłada jardów", "Cel": "Ty", "Czas": "Natychmiastowy" },
+    "summary": "Twoje modlitwy wzmacniają odgłosy wszystkich pobliskich starć, gdy wokół Ciebie rozlega się huk gromu przeszywający bębenki wszystkich pobliskich wrogów. Wszyscy wrogowie w zasięgu muszą zdać Trudny (−20) Test Opanowania. W razie porażki zyskują stan Strach. Przy porażce o −6 PS lub więcej zyskują tyle stanów Panika, ile wynosi Twój Bonus Ogłady.",
+    "refs": [
+      { "src": "nacje", "page": 43 }
+    ],
+    "see": ["kult-nacje-tor"]
+  },
+  {
+    "id": "cud-nacje-furia-tora",
+    "title": "Furia Tora (cud – Tor, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Tor", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Błagasz Tora, by pobłogosławił Twój topór swoją boską mocą. Gdy używasz topora, każdy udany atak bronią białą automatycznie zadaje jedną Ranę Krytyczną. Jeśli przy działającym efekcie wyrzucisz Trafienie Krytyczne, rzuć dwa razy na Tabeli Ran Krytycznych i wybierz wyższy wynik.",
+    "refs": [
+      { "src": "nacje", "page": 43 }
+    ],
+    "see": ["kult-nacje-tor"]
+  },
+  {
+    "id": "cud-nacje-gniew-tora",
+    "title": "Gniew Tora (cud – Tor, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Tor", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Nad orężem trzaska energia, nasycając go łaską Tora. Broń zadaje +Bonus Ogłady Obrażeń, liczy się jako magiczna i zyskuje obrażenia piorunowe: wszelkie zadane Rany ignorują pancerz, a cel musi zdać Przeciętny (+0) Test Odporności albo zyskuje stan Oszołomienie. Ponadto Twoje modlitwy zmieniają właściwości powietrza, zwodząc wrażliwe zwierzęta wrażeniem nadciągającej burzy. Małe stworzenia i zwierzęta stadne automatycznie uciekają przed kapłanem. Inne zwierzęta albo takie, którymi ktoś kieruje, muszą zdać Łatwy (+20) Test Siły Woli albo uciekają.",
+    "refs": [
+      { "src": "nacje", "page": 43 }
+    ],
+    "see": ["kult-nacje-tor"]
+  },
+  {
+    "id": "kult-nacje-tor",
+    "title": "Tor – bóg wojny i gromu (Kislev) (Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religia", "wojna", "kulty"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "summary": "Tor, bóg wojny i gromu Błogosławieństwa i nakazy Tora: Bitwa, Odwaga, Hart, Potęga, Dzikość, Zawziętość Nigdy nie stawaj pod drzewem w czasie burzy.\n\nCuda Tora Tor jest bogiem gromu, błyskawicy i wojny. Cieszy się popularnością wśród wojowniczych Kislevitów, a czczono go na tych ziemiach na długo przed przybyciem Gospodarów. Topór Tora jest świętym symbolem dla ludu Kislevu, a wpływ boga jest tak potężny, że nawet w miastach złupionych przez maruderów świątynie Tora ponoć zostają nietknięte. Powiada się, że nawet plugawi słudzy Chaosu nie śmią kusić jego gniewu, bo sława rzeźnika demonów i nieumarłych jest legendarna, a jego wyznawcy tak pełni mściwej furii, że rozgniewanie starożytnego boga wojny to gwarantowany wyrok śmierci. Kapłani Tora bywają małomówni i zaczepni, a wielu włada toporami bojowymi zdobionymi świętym srebrem. Ci, którzy wzywają Tora, łatwo wpadają w gniew, a wielu ciągnie ku wysokim miejscom, takim jak góry czy wysokie wieże. Wedle uznania MG każde użycie toriańskiej modlitwy związanej z gromem, błyskawicą albo deszczem może sprowadzić prawdziwą burzę.\n\n**Cuda (7):** Wezwanie Tora, Rozcięcie Nieba, Do Tor!, Nadciągająca Burza, Grom Wojny, Furia Tora, Gniew Tora.",
+    "refs": [
+      { "src": "nacje", "page": 42, "pageEnd": 43 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "cud-nacje-blogoslawienstwo-zlizanej-lapy",
+    "title": "Błogosławieństwo Zlizanej Łapy (cud – Ursun, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ursun", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Natychmiastowy" },
+    "summary": "Warczysz prośbę do Ursuna, by uśmierzył ból rany. Kapłan liczy się, jakby otrzymał pomoc medyczną. Wyleczysz u siebie jedno obrażenie (złamaną kość albo zerwany mięsień) odniesione w ciągu ostatniej godziny; ponadto każdy +PS usuwa 1 stan Krwawienie i przywraca 1 punkt Żywotności.",
+    "refs": [
+      { "src": "nacje", "page": 44 }
+    ],
+    "see": ["kult-nacje-ursun"]
+  },
+  {
+    "id": "cud-nacje-blogoslawienstwo-ursuna",
+    "title": "Błogosławieństwo Ursuna (cud – Ursun, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ursun", "Zasięg": "Bonus Ogłady jardów", "Cel": "1", "Czas": "Bonus Siły Woli godzin" },
+    "summary": "Twoje modlitwy dają celowi premię +20 do wszystkich Testów Nawigacji i Sztuki Przetrwania w lasach, górach, na równinach i w jaskiniach.",
+    "refs": [
+      { "src": "nacje", "page": 44 }
+    ],
+    "see": ["kult-nacje-ursun"]
+  },
+  {
+    "id": "cud-nacje-ojciec-niedzwiedz",
+    "title": "Ojciec Niedźwiedź (cud – Ursun, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ursun", "Zasięg": "Bonus Ogłady mil", "Cel": "Specjalny", "Czas": "Specjalny" },
+    "summary": "Twoja modlitwa porusza jednego ze sług Ursuna. Jeden niedźwiedź w zasięgu nie zaatakuje, o ile sam nie zostanie zaatakowany, i odpowie na wszystkie zadane pytania, czerpiąc z własnej wiedzy (nie z wiedzy Ursuna). Jego głos jest donośny i szlachetny, a mówi w ojczystym języku kapłana. Kapłan może wykonać Łatwy (+20) Test Ogłady, by przyjąć niedźwiedzia do drużyny na czas, póki ten nie zapragnie wrócić do domu (wedle uznania MG).",
+    "refs": [
+      { "src": "nacje", "page": 44 }
+    ],
+    "see": ["kult-nacje-ursun"]
+  },
+  {
+    "id": "cud-nacje-warczaca-furia",
+    "title": "Warcząca Furia (cud – Ursun, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ursun", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Twoje pieśni napełniają Cię nieugiętą, dziką wściekłością. Zyskujesz Talenty +1 Bojowy Szał i Furia, premię +10 do Testów Walki Wręcz oraz Cechę Szybki.",
+    "refs": [
+      { "src": "nacje", "page": 44 }
+    ],
+    "see": ["kult-nacje-ursun"]
+  },
+  {
+    "id": "cud-nacje-skora-lodowego-niedzwiedzia",
+    "title": "Skóra Lodowego Niedźwiedzia (cud – Ursun, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ursun", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Twoje modlitwy ściągają w Ciebie ducha Lodowego Niedźwiedzia. Na czas trwania wszystkie Twoje ataki zadają +1 Obrażeń, zyskujesz +2 PZ na wszystkich częściach ciała oraz Talenty Wyczulone Zmysły (wszystkie) i +1 Nieustraszony (wszystko).",
+    "refs": [
+      { "src": "nacje", "page": 44 }
+    ],
+    "see": ["kult-nacje-ursun"]
+  },
+  {
+    "id": "cud-nacje-niedzwiedzia-sila",
+    "title": "Niedźwiedzia Siła (cud – Ursun, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ursun", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Siły rund" },
+    "summary": "Twoja pieśń użycza Ci części siły Ursuna. Zyskujesz premię +20 do Cechy Siła i Umiejętności Broń Biała (Bijatyka), kolejne +10 do Testów Siły przy zapasach ze stworzeniami o Rozmiarze Średni lub mniejszym (razem +30), a wszystkie Twoje ataki w zwarciu zadają +1 Obrażeń. Twoja siła jest tak wielka, że testy zapasów ze stworzeniami o Rozmiarze Duży nie wymagają już Krytycznego Sukcesu w Testach Przeciwstawnych Siły.",
+    "refs": [
+      { "src": "nacje", "page": 44 }
+    ],
+    "see": ["kult-nacje-ursun"]
+  },
+  {
+    "id": "cud-nacje-nieugiety-ursun",
+    "title": "Nieugięty Ursun (cud – Ursun, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ursun", "Zasięg": "Obszar Ogłada jardów", "Cel": "Bonus Ogłady sprzymierzeńców", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Twoje porywające modlitwy sięgają w głąb kislevskiej dumy narodowej. Wszyscy Kislevici i członkowie drużyny w zasięgu mogą zyskać Talenty +1 Nieustraszony (wszystko) i +1 Niewzruszony.",
+    "refs": [
+      { "src": "nacje", "page": 44 }
+    ],
+    "see": ["kult-nacje-ursun"]
+  },
+  {
+    "id": "cud-nacje-zimowy-sen",
+    "title": "Zimowy Sen (cud – Ursun, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ursun", "Zasięg": "Obszar Ogłada jardów", "Cel": "Ty", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Twoje modlitwy sprowadzają na wrogów głęboki sen zimy. Wszystkie żywe stworzenia na obszarze (w tym sprzymierzeńcy), poza rzucającym, muszą zdać Łatwy (+20) Test Siły Woli albo zapadają w głęboki sen. Śpiące postacie są bezbronne.",
+    "refs": [
+      { "src": "nacje", "page": 44 }
+    ],
+    "see": ["kult-nacje-ursun"]
+  },
+  {
+    "id": "kult-nacje-ursun",
+    "title": "Ursun – bóg niedźwiedzi i siły (Kislev) (Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religia", "zwierzęta", "kulty"],
+    "places": ["kislev"],
+    "groups": ["ludzie"],
+    "summary": "Ursun, bóg niedźwiedzi i siły Błogosławieństwa i nakazy Ursuna: Bitwa, Odwaga, Hart, Łowy, Potęga, Prawość Nigdy nie poluj na niedźwiedzia zimą — pozwól mu spać, jak on pozwala spać tobie.\n\nObudź niedźwiedzia na wiosnę i nakarm go dobrze przed zimowym spoczynkiem.\n\nNiedźwiedzia wolno zabić tylko siłą własnej ręki albo lotem strzały. Wystawiaj na pokaz jedynie skórę, pazur, ząb czy czaszkę niedźwiedzia, którego zabiłeś sam.\n\nUnikaj wygód życia pod dachem, kiedy tylko możesz. W szczególności wszelkie ablucje i kąpiele muszą odbywać się pod gołym niebem.\n\nJedz ryby co najmniej raz w tygodniu, tak jak niedźwiedź. Nigdy nie jedz ryby i innego mięsa tego samego dnia, bo to marnotrawstwo. Cuda Ursuna Ursun jest bogiem niedźwiedzi i patronem Kislevu. Jego kult przynieśli Gospodarzy prawie tysiąc lat temu i dziś jest najpotężniejszy w kraju. Kapłani Ursuna bywają dzikimi ludźmi, a wielu nosi święte skóry i poświęcone niedźwiedzie kości. Droga do kapłaństwa Ursuna jest brutalna, a najsłynniejsza jej wersja wymaga, by akolita zmierzył się w lesie z niedźwiedziem gołymi rękami. Wzywający Ursuna źle się czują wśród oznak cywilizacji i często zimą ogarnia ich ospałość. Kapłani Ursuna, zwłaszcza kapłani wojenni, bardzo często wracają do tych samych lasów, w których przeszli próbę kapłańską, odnawiają znajomość z niedźwiedziem, z którym się mocowali, i rozmaitymi sposobami wiążą się z nim, czyniąc zeń cennego sojusznika, wierzchowca i przyjaciela.\n\n**Cuda (8):** Błogosławieństwo Zlizanej Łapy, Błogosławieństwo Ursuna, Ojciec Niedźwiedź, Warcząca Furia, Skóra Lodowego Niedźwiedzia, Niedźwiedzia Siła, Nieugięty Ursun, Zimowy Sen.",
+    "refs": [
+      { "src": "nacje", "page": 43, "pageEnd": 44 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "zaklecie-nacje-kasajacy-wiatr",
+    "title": "Kąsający Wiatr (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "10", "Zasięg": "Siła Woli jardów", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Splatasz potężne prądy magii w wyjącą wichurę zimna. To magiczny pocisk. Każdy, kto znajduje się między Tobą a celem w promieniu 2 jardów od pocisku, zostaje pocięty niesionymi wiatrem odłamkami lodu, które zadają +6 obrażeń. Ponadto stworzenia, które straciły od tego zaklęcia 5 lub więcej Żywotności, zyskują stan Oszołomienie i muszą zdać Przeciętny (+0) Test Odporności albo zostaną powalone przez ostry wiatr i uderzające w nie odłamki lodu.",
+    "refs": [
+      { "src": "nacje", "page": 45 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-zamiec",
+    "title": "Zamieć (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "12", "Zasięg": "Siła Woli jardów", "Cel": "Obszar Siła Woli jardów", "Czas": "Bonus Wytrzymałości rund" },
+    "summary": "Z ziemi wznosi się wirująca kurzawa śniegu i lodu, mrożąc i oślepiając wszystko na swojej drodze. Dalekie cele mogą wymagać Testu Percepcji, by je wyraźnie dostrzec — wedle uznania MG. Ci, którzy znajdą się w promieniu zaklęcia (także sprzymierzeńcy), otrzymują co rundę Bonus Siły Woli + Bonus Wytrzymałości Obrażeń ignorujących pancerz, a ich pole widzenia zmniejsza się do 6 jardów. Cele otrzymują też karę −20 do Testów Umiejętności Strzeleckich i Zwinności, a ich Ruch spada o połowę.",
+    "refs": [
+      { "src": "nacje", "page": 45 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-chlod",
+    "title": "Chłód (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "4", "Zasięg": "Dotyk", "Cel": "Obszar Bonus Siły Woli jardów", "Czas": "1 dzień" },
+    "summary": "Twój dotyk zostawia za sobą lśniący szron. Powietrze na obszarze spada na czas trwania do temperatury mrozu, tak że widać oddech, a woda natychmiast zamienia się w lód.",
+    "refs": [
+      { "src": "nacje", "page": 45 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-lodowaty-glos",
+    "title": "Lodowaty Głos (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "4", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Ogłada minut" },
+    "summary": "Przemawiasz z bezlitosnym chłodem dawnych chan-królowych. Zyskujesz premię +20 do wszystkich Testów Targowania, Zastraszania i Dowodzenia, ale otrzymujesz karę −20 do wszystkich Testów Charyzmy, Występów i Plotkowania.",
+    "refs": [
+      { "src": "nacje", "page": 45 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-krysztalowy-plaszcz",
+    "title": "Kryształowy Płaszcz (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "7", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Przywołujesz wirującą, migotliwą mgłę pełną lodu i owijasz się nią. Każdy w promieniu Bonusu Wytrzymałości jardów od Ciebie otrzymuje karę −10 do wszystkich Testów Walki Wręcz, Umiejętności Strzeleckich i Zwinności, bo zimno płaszcza wsiąka w niego. Ponadto wszystko, co żyje i próbuje zaatakować Cię w zwarciu, musi zdać Łatwy (+20) Test Odporności albo traci akcję w następnej rundzie, bo przenikliwy chłód płaszcza ziębi je do szpiku kości. Test ten nie dotyczy stworzeń o Cechach Ożywieniec albo Demoniczny. Za każde +2 PS możesz zwiększyć trudność Testu Odporności o kolejne −10, najwyżej do kary −50.",
+    "refs": [
+      { "src": "nacje", "page": 45 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-smiertelny-szron",
+    "title": "Śmiertelny Szron (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "13", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Przywołujesz z ziemi zabójcze zimno. Cel, którego dotkniesz, musi zdać Trudny (−20) Test Odporności albo otrzyma k10 + Bonus Siły Woli Obrażeń tyle razy, ile wynosi Twój Bonus Wytrzymałości, ignorujących pancerz i BWt. Przy udanym teście cel otrzymuje tylko połowę Obrażeń. Jeśli Żywotność celu spadnie do 0, jego ciało zamarza i zamienia się w lity posąg z lodu — makabryczne odwzorowanie dawnej postaci.",
+    "refs": [
+      { "src": "nacje", "page": 45 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-mrozna-klinga",
+    "title": "Mroźna Klinga (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "5", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Siły Woli rund" },
+    "summary": "W Twojej dłoni formuje się skrząca klinga z lodu, przybierająca dowolny kształt. Liczy się jako broń magiczna zadająca BS + BSW Obrażeń i ogłusza cele, które tracą od pojedynczego ciosu 5 lub więcej Żywotności. Rozpływa się natychmiast, gdy ją puścisz. Za każde +3 PS możesz dodać Mroźnej Klindze 1 Zaletę na czas działania zaklęcia.",
+    "refs": [
+      { "src": "nacje", "page": 45 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-postac-frostfienda",
+    "title": "Postać Frostfienda (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "16", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Specjalny" },
+    "summary": "Zapraszasz w siebie dawne zimne duchy, by przemieniły Ciebie wraz z całym wyposażeniem w skrzeczącego, szponiastego frostfienda. Zachowujesz Inteligencję i Siłę Woli, ale pozostałe Cechy i Cechy Stworzeń masz jak frostfiend — duże, nietoperzoskrzydłe stworzenie o białym futrze, rodzime dla Kislevu. Twoje ataki pazurami w zwarciu liczą się jako mające Zalety Rąbiąca i Druzgocząca. Nie możesz jednak porozumiewać się inaczej niż wyciem, nie możesz rzucać zaklęć ani władać orężem. Postać Frostfienda kończy się, gdy otrzymasz Ranę Krytyczną, zaśniesz albo dobrowolnie przerwiesz zaklęcie. Za każde +3 PS możesz dodać swojej postaci frostfienda kolejną Cechę Stworzenia. Frostfiend: Ru WW US S Wt I Zw Zr Int SW Ogd Ż 6 60 0 55 45 30 65 35 30 85 15 42 Cechy: Pancerz 3, Ugryzienie +8, Widzenie w Mroku, Strach 2, Niewrażliwość (zimno), Rozmiar (Duży), Latanie 60, Doświadczony Wędrowiec (śnieg), Broń +9 Opcjonalne: Duży, Dekoncentrujący, Elita, Szał Bojowy, Furia, Twardziel, Twardy",
+    "refs": [
+      { "src": "nacje", "page": 45 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-gradobicie",
+    "title": "Gradobicie (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "7", "Zasięg": "Wytrzymałość jardów", "Cel": "Obszar Bonus Siły Woli", "Czas": "Bonus Wytrzymałości rund" },
+    "summary": "Splatasz Magię Lodu ku górze, tworząc wielkie bryły lodu, które spadają na ziemię z przerażającą prędkością. Wszystkie stworzenia w promieniu otrzymują Bonus Siły Woli + Bonus Wytrzymałości Obrażeń za każdą rundę spędzoną na obszarze. Otrzymują też karę −20 do wszystkich Testów Umiejętności Strzeleckich i Zwinności, a ich Ruch spada o połowę. Póki zaklęcie działa, Lodowa Wiedźma może wykonać Test Języka (magiczny) i przy powodzeniu przesunąć Gradobicie o 2 jardy za każdy +1 PS.",
+    "refs": [
+      { "src": "nacje", "page": 45, "pageEnd": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-jastrzebie-miski",
+    "title": "Jastrzębie Miski (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "9", "Zasięg": "Siła Woli jardów", "Cel": "Bonus Siły Woli jardów", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Powołując się na pakty przypieczętowane przez pierwsze chankrólowe, przywołujesz Jastrzębie Miski — zamarznięte duchy strachu, nienawiści i grozy. Lodowe ptaki krystalizują się z powietrza i krążą wokół celu, wydając przeraźliwe krzyki. Wszystkie stworzenia na obszarze muszą zdawać Test Strachu 1 w każdej rundzie działania zaklęcia, aż któryś zawiodą. Jeśli stworzenie wyrzuci Krytyczną Porażkę, otrzymuje tyle stanów Panika, ile wynosi jego −PS. Za każde +3 PS Jastrzębie Miski mogą zyskać +1 do Strachu.",
+    "refs": [
+      { "src": "nacje", "page": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-pocalunek-lodowej-panny",
+    "title": "Pocałunek Lodowej Panny (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "6", "Zasięg": "Bonus Wytrzymałości jardów", "Cel": "Specjalny", "Czas": "Natychmiastowy" },
+    "summary": "Tchniesz najczystszym chłodem, zamieniając wrogów w migotliwe lodowe posągi. Natychmiast wykonujesz atak Mroźnym Oddechem, tak jakbyś wydał 2 Przewagi na uruchomienie Cechy Stworzenia Zionięcie (patrz s. 338). Pocałunek Lodowej Panny to magiczny pocisk o Obrażeniach równych Twojemu Bonusowi Wytrzymałości, ignorujących pancerz. Jeśli Żywotność celu spadnie do 0, jego ciało zamarza i zamienia się w lity posąg z lodu — makabryczne odwzorowanie dawnej postaci.",
+    "refs": [
+      { "src": "nacje", "page": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-tafla-lodu",
+    "title": "Tafla Lodu (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "6", "Zasięg": "Siła Woli jardów", "Cel": "Obszar Bonus Siły Woli jardów", "Czas": "Specjalny" },
+    "summary": "Powlekasz obszar ziemi przed sobą cienką warstwą śliskiego lodu. Ci, którzy się na nim znajdą, muszą zdawać Problematyczny (−10) Test Zwinności za każdym razem, gdy próbują wykonać Akcję Ruchu, albo poślizgną się i przewrócą, padając na ziemię i tracąc resztę tury. Powodzenie oznacza, że postać działa normalnie, ale z połową Ruchu.",
+    "refs": [
+      { "src": "nacje", "page": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-wieczna-zmarzlina",
+    "title": "Wieczna Zmarzlina (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "10", "Zasięg": "Ty", "Cel": "Obszar Wytrzymałość jardów", "Czas": "Bonus Wytrzymałości dni" },
+    "summary": "Splatasz potężne prądy zimna w ziemię. Ciężki szron natychmiast pokrywa każdą objętą powierzchnię, zamieniając ją w teren śnieżny i uniemożliwiając ruch szybszy niż marsz. Po rzuceniu, tylko w tej rundzie, każdy dotknięty (w tym sprzymierzeńcy) otrzymuje też k10 + Bonus Siły Woli Obrażeń ignorujących pancerz i musi zdać Przeciętny (+0) Test Odporności albo traci następną Akcję. Po minucie zamarza cała woda na obszarze.",
+    "refs": [
+      { "src": "nacje", "page": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-burza-odlamkow",
+    "title": "Burza Odłamków (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "8", "Zasięg": "Siła Woli jardów", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Ciskasz w cel twardymi jak diament odłamkami lodu w liczbie równej Twojemu Bonusowi Siły Woli. Każdy odłamek to magiczny pocisk zadający +2 Obrażeń. Za każde +2 PS możesz posłać w cel kolejny magiczny pocisk.",
+    "refs": [
+      { "src": "nacje", "page": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-wezwanie-shoiki",
+    "title": "Wezwanie Shoiki (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "16", "Zasięg": "Wytrzymałość jardów", "Cel": "Obszar Wytrzymałość jardów", "Czas": "Bonus Inteligencji rund" },
+    "summary": "Wzywasz Prastarą Wdowę, przypominając jej o obietnicach danych chan-królowej Shoice, pierwszej carycy Kislevu, i sprawiasz, że z ziemi wystrzeliwują dwudziestostopowe macki lodu. Każde stworzenie o Rozmiarze Duży lub mniejszym na obszarze ma Ruch zmniejszony o połowę i musi zdawać co rundę Przeciętny (+0) Test Zwinności, bo inaczej macki oplatają je i zadają BS+4 Obrażeń ignorujących pancerz. Większe stworzenia macki po prostu atakują. Ponadto postać uznaje się za unieruchomioną — by się wyrwać, musi wygrać Test Przeciwstawny Siły. Macka ma Walkę Wręcz równą Twojej Cesze Siła Woli i Siłę równą Twojej Cesze Inteligencja.",
+    "refs": [
+      { "src": "nacje", "page": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-marsz-przez-bezkresny-step",
+    "title": "Marsz przez Bezkresny Step (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "7", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Wytrzymałości godzin" },
+    "summary": "Obniżasz temperaturę swojego ciała. Jesteś zupełnie odporny na skutki wystawienia na mróz i na obrażenia od ataków opartych na zimnie.",
+    "refs": [
+      { "src": "nacje", "page": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-sciana-lodu",
+    "title": "Ściana Lodu (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "6", "Zasięg": "Siła Woli jardów", "Cel": "Obszar (specjalny)", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Wznosisz z ziemi ścianę ze śnieżnego lodu. Lodowa ściana ma szerokość Bonusu Siły Woli jardów, wysokość Bonusu Inteligencji jardów i 2 jardy grubości. Za każde +2 PS możesz wydłużyć ścianę o +Bonus Siły Woli jardów. Nie może przechodzić przez obszar wydzielający ciepło (żywe ciała, ogień i tym podobne, wedle uznania MG). Ściana zasłania pole widzenia, ma BWt 5 i 10 Żywotności razy Twój Bonus Wytrzymałości. Ogień zadaje lodowej ścianie podwójne obrażenia.",
+    "refs": [
+      { "src": "nacje", "page": 46 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "zaklecie-nacje-zimowy-marsz",
+    "title": "Zimowy Marsz (zaklęcie – Domena Lodu, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Lodu", "PZ": "3", "Zasięg": "Ty", "Cel": "Ty", "Czas": "1 dzień" },
+    "summary": "Żądasz od duchów zimy, by przepuściły Cię wolno. Nie otrzymujesz kary do Ruchu w śniegu ani na lodzie i jesteś odporny na ujemne skutki i kary mroźnej pogody, w tym na zamiecie w czasie podróży.",
+    "refs": [
+      { "src": "nacje", "page": 46, "pageEnd": 47 }
+    ],
+    "see": ["nacje-domena-lodu"]
+  },
+  {
+    "id": "nacje-domena-lodu",
+    "title": "Domena Lodu – magia Lodowych Wiedźm Kislevu (Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magia", "czarownice", "zimno", "tradycje magii"],
+    "places": ["kislev"],
+    "groups": ["magowie"],
+    "summary": "Domena Lodu Magia Lodu, zwana też Domeną Lodu, jest najstarszą tradycją magiczną Kislevu, sięgającą wielu stuleci przed założeniem imperialnych Kolegiów Magii przez Magnusa Pobożnego, i władają nią wyłącznie kobiety Kislevu wyczulone na Wiatry Magii. Zanim w 1497 roku KI pod wodzą chan-królowej Miski najechały Kislev, pierwsze Lodowe Wiedźmy praktykowały swoją magię na Bezkresnym Stepie. W odróżnieniu od dawnych pobratymców, Hungów i Kurganów, którzy po upadku w Chaos zaczęli czcić Wielkie Oko, Gospodarzy nauczyli się czerpać zimną moc płynącą przez samą ziemię, nawiązując więź niepodobną tak bardzo od tej, jaka łączy Zakon Nefrytowy z naturą. Lodowe Wiedźmy Kislevu to więcej niż kobiety zdolne splatać zimne prądy Prastarej Wdowy — to zorganizowane siostrzeństwo działające wspólnie dla wspólnych celów na rozkaz cara lub caryca Kislevu. Choć magia ta nie niesie takiego ryzyka mutacji jak magia Chaosu, jest bardzo trudna do opanowania i często zabija nieostrożne i niedoświadczone wiedźmy. Wiele stuleci później niewiele się zmieniło. Jak można się spodziewać po magii wyrosłej z wojen na Bezkresnym Stepie, Magia Lodu jest zabójcza — i to niezwykle, nie tylko dla wrogów wiedźm, ale i dla nich samych. Wiele uczennic nie przeżywa nauki; niektóre po dziś dzień można znaleźć w odludnych zakątkach Obłasti, na wieki zamarznięte w skrzące się lodowe posągi przez magię, której nie zdołały opanować. Lodowe Wiedźmy noszą zwykle ciężkie zimowe stroje: futrzane płaszcze, peleryny i buty (nawet w cieplejszym klimacie), a starsze i bardziej doświadczone noszą na głowach korony z lodu.\n\n**Cecha Domeny:** Prądy Magii Lodu mają różną moc. Przy kislevskich miejscach mocy, wzdłuż tamtejszych linii sił, w mroźnym klimacie i w głębi zimy Magia Lodu jest bardzo silna i daje +10 do wszystkich Testów Splatania Magii i Języka Magicznego przy rzucaniu zaklęć Domeny Lodu. W cieplejszych stronach jest o wiele słabsza i słabnie tym bardziej, im bliżej równika i dalej od Kislevu. Przy rzucaniu w cieplejszym klimacie, jak w większości Imperium, liczy się to tak, jakby rzucać obok Zepsutego Wpływu, co powoduje Mniejszą Manifestację przy wyniku 8 na kości jedności. Jeśli już masz Mniejszą Manifestację, staje się ona Większą Manifestacją. W gorącym klimacie, jak na pustyni czy w dżungli, otrzymujesz stały stan Zmęczenie, póki nie przeniesiesz się w chłodniejsze strony. Możesz wydać punkt Determinacji, by na jedną rundę zniwelować ten stan Zmęczenie.\n\n**Składniki:** Większość składników Domeny Lodu stanowi lód wszelkiej postaci — od płatków śniegu, gradzin i sopli po rzeźbione lodowe figury. W zimnych krainach Kislevu jest go pod dostatkiem, ale ze względu na jego zamarzniętą naturę zdobycie albo zachowanie potrzebnych składników bywa o wiele trudniejsze — zależnie od regionu, klimatu i pory roku. Wiele zaklęć wykorzystuje też przedmioty związane z częściami ciała kislevskiej zwierzyny, w tym pazury frostfienda, kulę niedźwiedziego sadła, kły białego smoka czy język jastrzębia.\n\n**Zaklęcia (18):** Kąsający Wiatr, Zamieć, Chłód, Lodowaty Głos, Kryształowy Płaszcz, Śmiertelny Szron, Mroźna Klinga, Postać Frostfienda, Gradobicie, Jastrzębie Miski, Pocałunek Lodowej Panny, Tafla Lodu, Wieczna Zmarzlina, Burza Odłamków, Wezwanie Shoiki, Marsz przez Bezkresny Step, Ściana Lodu, Zimowy Marsz.",
+    "refs": [
+      { "src": "nacje", "page": 44, "pageEnd": 47 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "cud-nacje-plonace-piaski",
+    "title": "Płonące Piaski (cud – Ormazd, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["arabia"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ormazd", "Zasięg": "Ty", "Cel": "Obszar Bonus Ogłady jardów", "Czas": "Bonus Ogłady rund" },
+    "summary": "Wzywasz Ormazda, by oczyścił pole bitwy z heretyków, a wokół Ciebie wybucha gwałtownie wirujący wicher płonącego piasku. Każdy niewyznawca Ormazda w promieniu otrzymuje 1 stan Podpalenie i 1 stan Oślepienie oraz 1 punkt Obrażeń na koniec każdej tury, póki pozostaje w chmurze piasku. Za każde +2 PS otrzymują +1 dodatkowych Obrażeń na koniec każdej tury.",
+    "refs": [
+      { "src": "nacje", "page": 47 }
+    ],
+    "see": ["kult-nacje-ormazd"]
+  },
+  {
+    "id": "cud-nacje-pogrzeb-duszy",
+    "title": "Pogrzeb Duszy (cud – Ormazd, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["arabia"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ormazd", "Zasięg": "Ogłada jardów", "Cel": "1", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Błagasz Ormazda, by pogrzebał Twoich wrogów. Płuca celu bez przerwy wypełniają się piaskiem, póki Cud działa, a piasek sypie się z ust, nosa i uszu. Cel jest ogłuszony i nie może mówić; ponadto zyskuje stan Zmęczenie i podlega zasadom uduszenia (s. 181), póki Cud działa.",
+    "refs": [
+      { "src": "nacje", "page": 47 }
+    ],
+    "see": ["kult-nacje-ormazd"]
+  },
+  {
+    "id": "cud-nacje-przebaczenie-al-alnona",
+    "title": "Przebaczenie Al-Alnona (cud – Ormazd, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["arabia"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ormazd", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Natychmiastowy" },
+    "summary": "Padłszy na ziemię, intonujesz jedną z modlitw Wielkiego Proroka do Ormazda i błagasz o przebaczenie grzechów oraz oczyszczenie z wpływu Chaosu. Tracisz 1 punkt Zepsucia i 1 punkt Grzechu zdobyty w ciągu Ogłada minut. Za każde +2 PS możesz usunąć dodatkowy 1 punkt Zepsucia albo Grzechu. Nie możesz przywołać tego Cudu, jeśli popełniłeś czyny zasługujące na potępienie ze strony swojego bóstwa (wedle uznania MG) inne niż manifestacje albo zepsute wpływy.",
+    "refs": [
+      { "src": "nacje", "page": 47 }
+    ],
+    "see": ["kult-nacje-ormazd"]
+  },
+  {
+    "id": "cud-nacje-uzdrawiajace-piaski",
+    "title": "Uzdrawiające Piaski (cud – Ormazd, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["arabia"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ormazd", "Zasięg": "Ogłada jardów", "Cel": "1", "Czas": "Bonus Ogłady rund" },
+    "summary": "Prosisz Ormazda, by dał celowi siłę do wytrwania, a ciepłe piaski otulają jego rany i sińce, powoli lecząc poszarpane ciało. Cel traci wszystkie stany Krwawienie i odzyskuje Bonus Siły Woli Żywotności na koniec każdej rundy, póki Cud działa. Efekt trwa, aż cel odzyska całą Żywotność.",
+    "refs": [
+      { "src": "nacje", "page": 47 }
+    ],
+    "see": ["kult-nacje-ormazd"]
+  },
+  {
+    "id": "cud-nacje-miecz-ormazda",
+    "title": "Miecz Ormazda (cud – Ormazd, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["arabia"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ormazd", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Intonujesz modlitwę o potędze Ormazda, a Twoja klinga zaczyna lśnić i unoszą się wokół niej złote płatki jarzącego się światła. Jeśli władasz mieczem, liczy się on jako magiczny, zadaje +Bonus Ogłady Obrażeń, a każdy trafiony cel otrzymuje stany Podpalenie i Oślepienie. Trafieni nieumarli otrzymują dodatkowo +Bonus Siły Woli Obrażeń.",
+    "refs": [
+      { "src": "nacje", "page": 47 }
+    ],
+    "see": ["kult-nacje-ormazd"]
+  },
+  {
+    "id": "cud-nacje-wody-zycia",
+    "title": "Wody Życia (cud – Ormazd, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["arabia"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Ormazd", "Zasięg": "Dotyk", "Cel": "Ty", "Czas": "1 runda" },
+    "summary": "Intonujesz modlitwy Wielkiego Proroka, a w miejscu, którego dotkniesz, wytryska woda, tworząc jarzącą się sadzawkę. W każdej rundzie działania Cudu wytwarzasz dość wody, by napoić 1 osobę. Każdy, kto napije się z sadzawki, odzyskuje tyle Żywotności, ile wynosi Twój Bonus Ogłady, i wychodzi ze wszystkich negatywnych skutków pragnienia. Cud wymaga odpowiedniego ukształtowania terenu, w którym woda może się zebrać — dołka w piasku czy ziemi albo kolistej formacji skalnej w górach. Wodę trzeba wypić wkrótce po jej pojawieniu się, bo inaczej rozpływa się nawet w butelkach czy bukłakach.",
+    "refs": [
+      { "src": "nacje", "page": 47 }
+    ],
+    "see": ["kult-nacje-ormazd"]
+  },
+  {
+    "id": "kult-nacje-ormazd",
+    "title": "Ormazd i Kult Wielkiego Proroka (Arabia) (Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religia", "kulty"],
+    "places": ["arabia"],
+    "groups": ["ludzie"],
+    "summary": "Boska Domena Arabii Ten rozdział przeznaczony jest dla graczy, którzy chcą odgrywać kapłana albo kapłana wojennego religii arabskiej. Wszystkie informacje pochodzą z nieoficjalnych źródeł fanowskich.\n\nCuda Ormazda Choć jego korzenie sięgają głębiej, uczeni datują zwykle powstanie Kultu Wielkiego Proroka na jedenaste stulecie KI, co czyni go jedną z najmłodszych wielkich religii ludzkich. Kult Wielkiego Proroka narodził się w jego rodzinnym Marteku, kolebce nowoczesnej cywilizacji arabskiej, za życia proroka Mulhaeda al-Quyata. Zaczął on otrzymywać to, co Arabowie uważają za boskie objawienia przekazywane przez boga Ormazda. Powiada się, że później dał początek oazom w całej Arabii, obdarzając lud żyzną ziemią i cenną wodą. Od czasu „Wojny Śmierci\" i zniszczenia Bel-Aliad ręką Arkhana Czarnego przeszło tysiąc lat wcześniej Arabia była narodem złamanym, ale Mulhaed al-Quyat zjednoczył jej ludy i przez wiarę został pierwszym Wielkim Sułtanem. Dziś, mimo upadku Arabii po krucjatach w piętnastym stuleciu KI, wiara trzyma się mocno. Imperialni uczeni przypuszczają jednak, że istota, od której Wielki Prorok otrzymywał wizje, była bogiem jeszcze starszym — może czczonym przez inną, dawno zaginioną cywilizację.\n\nJego świętym symbolem jest półksiężyc, który widnieje na wielu arabskich sztandarach, a nawet w kształcie tamtejszych tarcz — wyznawcy wierzą, że pobłogosławi ich w bitwie.\n\nBłogosławieństwa i nakazy Ormazda: Bitwa, Odwaga, Wdzięk, Ochrona, Zawziętość, Mądrość Nie ma bogów równych Ormazdowi.\n\nMódl się do Ormazda trzy razy dziennie twarzą ku Martekowi: o świcie, dwie godziny po południu i dwie godziny po zachodzie słońca.\n\nOddawaj ustaloną część dochodu wiernym w potrzebie. Wielu władców i bogatych Arabów wznosi świątynie, wodotryski, szpitale, szkoły i inne instytucje zarówno z religijnego obowiązku, jak i po to, by zapewnić sobie błogosławieństwa płynące z jałmużny.\n\nW ciągu dnia dziewiątego miesiąca kalendarza imperialnego wszyscy zdrowi dorośli arabscy wierni muszą powstrzymywać się od jedzenia i picia. Przez to chwilowe wyrzeczenie odnawiają świadomość i wdzięczność za wszystko, czym obdarzył ich w życiu Wielki Prorok. Każdy arabski wierny, któremu pozwala na to zdrowie i majątek, musi raz w roku odbyć pielgrzymkę do świętego miasta Martek. Zgładź wszelkich nieumarłych — pamiętając o Bel-Aliad.\n\n**Cuda (6):** Płonące Piaski, Pogrzeb Duszy, Przebaczenie Al-Alnona, Uzdrawiające Piaski, Miecz Ormazda, Wody Życia.",
+    "refs": [
+      { "src": "nacje", "page": 47 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "zaklecie-nacje-klatwa-dzina",
+    "title": "Klątwa Dżina (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "8", "Zasięg": "Siła Woli jardów", "Cel": "1", "Czas": "Bonus Inteligencji dni" },
+    "summary": "Mag przepuszcza przez własne ciało ogromną moc dżina i rzuca na wroga straszliwą klątwę: siły go opuszczają, a pancerz przestaje chronić. Cel otrzymuje karę −10 do wszystkich Testów, oprócz wszelkich innych modyfikatorów, i nie może wydawać Punktów Szczęścia. Pancerz i oręż celu również go zawodzą: przy następnym trafieniu pękają i rozsypują się w proch, o ile nie są magiczne.",
+    "refs": [
+      { "src": "nacje", "page": 48 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "zaklecie-nacje-tanczacy-bulat",
+    "title": "Tańczący Bułat (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "6", "Zasięg": "Siła Woli jardów", "Cel": "1", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Mag przywołuje wirujący, płonący bułat, który atakuje jego wrogów. Zaklęcie to magiczny pocisk zadający +8 Obrażeń. Każdy trafiony wróg zyskuje +1 stan Podpalenie, a trafieni nieumarli otrzymują dodatkowo +Bonus Inteligencji Obrażeń i zostają powaleni. Za każde +2 PS pocisk może zadać celowi kolejny +1 stan Podpalenie.",
+    "refs": [
+      { "src": "nacje", "page": 48 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "zaklecie-nacje-latajacy-sluga",
+    "title": "Latający Sługa (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "6", "Zasięg": "Bonus Siły Woli jardów", "Cel": "1", "Czas": "Bonus Ogłady godzin" },
+    "summary": "Za pomocą kilimu, liny, miotły albo dywanu ożywiasz przedmiot zdolny wynieść Cię na wielkie wysokości. Na czas trwania zaklęcia zyskujesz Cechę Stworzenia Lot 60, gdy dosiadasz swojego świeżo ożywionego sługi i mkniesz po niebie. Ożywiony przedmiot ma Żywotność i Wagę równe Twojemu Bonusowi Siły Woli + Bonusowi Inteligencji. Gdy Żywotność przedmiotu spadnie do 0, staje się on z powrotem martwy. Za każde +2 PS możesz zwiększyć Żywotność i Wagę ożywionego przedmiotu o +Bonus Siły Woli.",
+    "refs": [
+      { "src": "nacje", "page": 48 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "zaklecie-nacje-fatamorgana",
+    "title": "Fatamorgana (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "5", "Zasięg": "Siła Woli jardów", "Cel": "Specjalny", "Czas": "Bonus Inteligencji rund" },
+    "summary": "Przywołujesz wybrany przez siebie złudny obraz, by zwieść wrogów, wykorzystując ich najskrytsze pragnienia i wabiąc ich w pułapkę fałszywym bogactwem złota albo myląc ich złudnymi kopiami Ciebie lub Twoich towarzyszy. Automatycznie zwodzisz każdego, kto nie ma Talentu Percepcja Magiczna. Ci, którzy go mają, muszą zdać Problematyczny (−10) Test Percepcji, by zauważyć złudzenie. Nie pozwala im to przejrzeć zaklęcia — by tego dokonać, muszą je rozproszyć. W walce złudne kopie mogą atakować i się bronić, tak jakby były prawdziwe, ale nie mogą zadawać ani otrzymywać Obrażeń; mogą jednak pomóc w uzyskaniu premii za przewagę liczebną nad wrogiem. Ci, którzy wdadzą się w starcie ze złudzeniem, muszą wykonać Trudny (−20) Test Siły Woli, by oprzeć się jego działaniu, a inaczej traktują je jak rzeczywiste i odpowiednio postępują.",
+    "refs": [
+      { "src": "nacje", "page": 48 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "zaklecie-nacje-podmuch-piasku",
+    "title": "Podmuch Piasku (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "9", "Zasięg": "Siła Woli jardów", "Cel": "Obszar Bonus Siły Woli jardów", "Czas": "Natychmiastowy" },
+    "summary": "Z ust maga wyrywa się miotająca burza piaskowa, która powala stojących przed nim na ziemię i zasypuje ich piaskiem. Zaklęcie to magiczny pocisk zadający +6 Obrażeń ignorujących pancerz. Każdy trafiony cel zyskuje stan Oślepienie i musi wykonać Przeciętny (+0) Test Odporności albo zostanie powalony.",
+    "refs": [
+      { "src": "nacje", "page": 48 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "zaklecie-nacje-burza-piaskowa",
+    "title": "Burza Piaskowa (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "8", "Zasięg": "Siła Woli jardów", "Cel": "Obszar Siła Woli jardów", "Czas": "Bonus Inteligencji rund" },
+    "summary": "Rozkazujesz duchom pustyni pochłonąć wrogów wirującym obłokiem duszącego piasku i pyłu. Każdy uwięziony w promieniu Burzy Piaskowej poza rzucającym otrzymuje karę −30 do wszystkich Testów Percepcji, nie widzi dalej niż na 4 jardy przed siebie i nie może używać broni miotanej ani strzeleckiej, bo wirujący piasek uniemożliwia porządne wycelowanie i oddanie strzału. Za każde +2 PS rzucający może uczynić jednego sprzymierzeńca odpornym na skutki Burzy Piaskowej na czas jej trwania.",
+    "refs": [
+      { "src": "nacje", "page": 48 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "zaklecie-nacje-przywolanie-dzina",
+    "title": "Przywołanie Dżina (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "12", "Zasięg": "Bonus Siły Woli jardów", "Cel": "Specjalny", "Czas": "Bonus Siły Woli minut" },
+    "summary": "Splatasz wiatry, na krótko zmuszając do służby potężnego sojusznika. Natychmiast objawia się dżin. Wykonaj z nim Test Przeciwstawny Splatania Magii / Siły Woli. Jeśli Ci się uda, dżin wykona każdy rozkaz rzucającego, a po upływie czasu trwania zniknie. Jeśli się nie uda, dżin natychmiast obraca się przeciw swojemu panu i trzeba go zniszczyć. Za każde +2 PS możesz dodać dżinowi kolejną Cechę Opcjonalną, ale zachowa on te Cechy również wtedy, gdy zwróci się przeciw Tobie. Żywioł, z którego objawia się dżin, ustala się losowo, a od wyniku zależą jego właściwości. Rzuć k10 i sprawdź w poniższej tabeli rodzaj przywołanego dżina: Rzut Żywioł dżina: obowiązują wszystkie efekty Domeny.\n\n1 Światło: zyskuje Zalety Przebijająca i Druzgocząca dla wszystkich ataków fizycznych przeciw Demonom.\n\n2 Metal: zyskuje +5 Punktów Zbroi.\n\n3 Życie: zyskuje Cechę Regeneracja.\n\n4 Niebiosa: zyskuje Cechę Zionięcie +5 (błyskawica).\n\n5 Cień: zyskuje Cechę Zionięcie +5 (dym).\n\n6 Śmierć: zyskuje Zalety Przebijająca i Druzgocząca dla wszystkich ataków fizycznych przeciw Nieumarłym.\n\n7 Ogień: zyskuje Cechę Zionięcie +5 (ogień).\n\n8 Bestie: zyskuje Cechę Furia.\n\n9 Lód: zyskuje Cechę Zionięcie +5 (mróz).\n\n10 Dhar: zyskuje Cechę Groza (3).",
+    "refs": [
+      { "src": "nacje", "page": 48, "pageEnd": 49 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "zaklecie-nacje-sloneczna-wlocznia",
+    "title": "Słoneczna Włócznia (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "8", "Zasięg": "Siła Woli jardów", "Cel": "Specjalny", "Czas": "Natychmiastowy" },
+    "summary": "Z oczu maga wystrzeliwują jaskrawe promienie palącej energii i kosą wszystko przed sobą. To magiczny pocisk o Obrażeniach +12. Trafia pierwsze stworzenie na swojej drodze. Jeśli cel straci choć trochę Żywotności, zadaj mu też +1 stan Podpalenie, po czym włócznia leci dalej i trafia w ten sam sposób każdy kolejny cel, ale za każdym razem z −1 Obrażeń. Jeśli włócznia nie zada żadnych Ran, jej lot się kończy, a zaklęcie wygasa. Słoneczna Włócznia zadaje minimalną 1 Ranę (patrz s. 236) tylko pierwszemu trafionemu celowi.",
+    "refs": [
+      { "src": "nacje", "page": 49 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "zaklecie-nacje-ruchome-piaski",
+    "title": "Ruchome Piaski (zaklęcie – Domena Pustyni, Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "facts": { "Domena": "Domena Pustyni", "PZ": "10", "Zasięg": "Siła Woli jardów", "Cel": "Obszar Bonus Siły Woli jardów", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Mag sprawia, że ziemia zapada się pod celami, a w jej miejscu pojawiają się ruchome piaski, powoli wiodące ich ku zgubie. Każdy trafiony Ruchomymi Piaskami musi wykonać Bardzo Trudny (−30) Test Zwinności albo zostaje powalony na czas, w którym pozostaje w promieniu zaklęcia. Objęci mogą powtarzać test na koniec każdej kolejnej rundy. Gdy zaklęcie wygaśnie, cele muszą wykonać dodatkowy Test Zwinności z karą −20, bo inaczej ruchome piaski wciągną je na śmierć. Za każde +2 PS rzucający może skrócić czas trwania zaklęcia o −1 rundę. Cel musi mieć Rozmiar Duży albo mniejszy. Zaklęcie wymaga odpowiedniego terenu, na przykład piasku albo ziemi.\n\nDżiny Dżinami arabscy magowie nazywają wiele rodzajów duchów żywiołów, które można uwięzić w magicznych dzbanach i związać, by wykonywały polecenia czarnoksiężnika, albo przywołać na pole bitwy potężnym czarem. Takie duchy często wykonują tylko jeden rozkaz, po czym rozpły‐",
+    "refs": [
+      { "src": "nacje", "page": 49 }
+    ],
+    "see": ["nacje-domena-pustyni"]
+  },
+  {
+    "id": "nacje-domena-pustyni",
+    "title": "Domena Pustyni – magia Arabii (Nacje Ludzkości)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magia", "tradycje magii", "żywiołaki"],
+    "places": ["arabia"],
+    "groups": ["magowie"],
+    "summary": "Domena Pustyni Domena Pustyni jest najważniejszą formą magii w Arabii, a jej magowie cieszą się wysoką pozycją w tamtejszej hierarchii. Domenę Pustyni uważa się za Wiatr trudny do dostrzeżenia i opanowania: nawet tym, którzy mają Dar Widzenia, jawi się rozproszony i przypomina chaotyczną burzę piaskową kłębiącą się wokół nich. Trudno go dlatego okiełznać, ale w rękach biegłego maga bywa niebezpieczny. Wiatr ten wiąże się z mocą, rozumem i prestiżem. Magowie Arabii słyną z biegłości, wiedzy i czystej determinacji — potrafią nawet nagiąć wolę dżinów, magicznych istot żywiołów, do własnej służby. Zaklęcia Domeny Pustyni należą do najosobliwszych: potrafią przywołać pustynny piasek nawet tam, gdzie to niemożliwe, albo sprowadzić dżiny na płaszczyznę śmiertelników. Są też bardziej podstępne zastosowania, którymi zwodzi się wrogów, przywołując zwierciadlane obrazy ich najskrytszych pragnień — stosy złota albo kopie samego siebie, przez co nie sposób stanąć z magiem oko w oko. Magowie Domeny Pustyni noszą zwykle wykwintne jedwabne szaty zwane w Arabii „thawb\" wraz z tradycyjnym nakryciem głowy zwanym „kefija\". Ze względu na wysoką pozycję w arabskiej hierarchii magowie rzadko ubierają się jednakowo: farbują szaty na egzotyczne kolory i każą zdobić je ekscentrycznymi, niepowtarzalnymi wzorami odzwierciedlającymi ich charakter, przedkładając modę nad praktyczność. Ci, których na to stać, obnoszą się z bogactwem, nosząc na szyjach lśniącą biżuterię, a na ramionach wykwintne bransolety i pierścienie.\n\n**Cecha Domeny:** Zaklęcia tajemne Domeny Pustyni przywołują zwykle wielkie ilości pyłu i piasku albo miotają nimi w cele, albo spowijają rzucającego wirującym piaskiem niczym pustynna burza. Zawsze gdy zaklęcie Domeny Pustyni zostanie rzucone na cel, jego Ruch spada o −1, a cel nie może szarżować do końca rundy.\n\n**Składniki:** Magowie Domeny Pustyni używają wielu przedmiotów związanych z surowymi suchymi ziemiami Arabii, uzupełniając je kryształami, szkłem, dzbanami, klejnotami, lampami i figurkami przedstawiającymi mistyczne istoty zwane dżinami. Powszechne są też białe świece, srebrne rzeźbienia i bielony papier.\n\n**Zaklęcia (9):** Klątwa Dżina, Tańczący Bułat, Latający Sługa, Fatamorgana, Podmuch Piasku, Burza Piaskowa, Przywołanie Dżina, Słoneczna Włócznia, Ruchome Piaski.",
+    "refs": [
+      { "src": "nacje", "page": 47, "pageEnd": 49 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "cud-nacje-awatar-vaishny",
+    "title": "Awatar Vaishny (cud – Dewowie Indu, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dewowie Indu", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Splatasz niebiański gniew Vaishny we własną duszę i stajesz się wcieleniem samego Zachowawcy. Twoje oczy jarzą się, a skóra staje się błękitna. Zyskujesz Cechę Elita i Niewrażliwość na Psychologię, póki chronisz coś o wielkim znaczeniu. Gdy Cud wygaśnie, wracasz do zwykłej postaci i pozostajesz nieprzytomny aż do następnego wschodu słońca, bo wysiłek władania tak boską mocą jest ogromny.",
+    "refs": [
+      { "src": "nacje", "page": 49, "pageEnd": 50 }
+    ],
+    "see": ["kult-nacje-dewowie"]
+  },
+  {
+    "id": "cud-nacje-wygnanie-niegodziwca",
+    "title": "Wygnanie Niegodziwca (cud – Dewowie Indu, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dewowie Indu", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Intonujesz modlitwę do Shaivi i uderzasz wroga otwartą dłonią, karząc go za niegodziwe czyny energią samej dewy zniszczenia. Zadajesz k10+PS Obrażeń ignorujących Bonus Wytrzymałości i Punkty Zbroi. Jeśli cel ma Cechę Zepsucie, otrzymuje dodatkowo k10 Obrażeń za każdy stopień tego Zepsucia.",
+    "refs": [
+      { "src": "nacje", "page": 50 }
+    ],
+    "see": ["kult-nacje-dewowie"]
+  },
+  {
+    "id": "cud-nacje-dar-brahmira",
+    "title": "Dar Brahmira (cud – Dewowie Indu, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dewowie Indu", "Zasięg": "Siła Woli jardów", "Cel": "Bonus Ogłady sprzymierzeńców", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Wzywasz dewę stworzenia, by uleczył ziemię i pozwolił płynąć życiu. Na czas trwania Cudu wszyscy sprzymierzeńcy w zasięgu, którzy stykają się bezpośrednio z ziemią, odzyskują na początku każdej rundy tyle Żywotności, ile wynosi Twój Bonus Siły Woli. Ten akt altruizmu ma jednak swoją cenę: za każdą rundę działania Cudu tracisz 1 punkt Żywotności.",
+    "refs": [
+      { "src": "nacje", "page": 50 }
+    ],
+    "see": ["kult-nacje-dewowie"]
+  },
+  {
+    "id": "cud-nacje-taniec-plomienia",
+    "title": "Taniec Płomienia (cud – Dewowie Indu, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dewowie Indu", "Zasięg": "Siła Woli jardów", "Cel": "Bonus Siły Woli sprzymierzeńców", "Czas": "Bonus Ogłady rund" },
+    "summary": "Tańczysz w imię Agniego, dewy ognia, a wokół Ciebie i Twoich towarzyszy krążą płomienie, dodając sprzymierzeńcom ducha i rozgrzewając im krew. Ty i Twoi sprzymierzeńcy zyskujecie Cechę Kwasowa Krew. Ty i Twoi sprzymierzeńcy jesteście odporni na wzajemne obrażenia od Kwasowej Krwi.",
+    "refs": [
+      { "src": "nacje", "page": 50 }
+    ],
+    "see": ["kult-nacje-dewowie"]
+  },
+  {
+    "id": "cud-nacje-fortuna-gilgadresha",
+    "title": "Fortuna Gilgadresha (cud – Dewowie Indu, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dewowie Indu", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Specjalny" },
+    "summary": "Pochylasz głowę i modlisz się do Gilgadresha, dewy o słoniowej głowie, o pomyślność i nowe początki. Zyskujesz +1 Punkt Szczęścia. Za każde +2 PS możesz zyskać kolejny +1 Punkt Szczęścia, nawet ponad zwykłe maksimum. Nie możesz przywołać tego Cudu ponownie, póki nie zejdziesz do 0 Punktów Szczęścia.",
+    "refs": [
+      { "src": "nacje", "page": 50 }
+    ],
+    "see": ["kult-nacje-dewowie"]
+  },
+  {
+    "id": "cud-nacje-wola-idrana",
+    "title": "Wola Idrana (cud – Dewowie Indu, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dewowie Indu", "Zasięg": "Bonus Siły Woli mil", "Cel": "Specjalny", "Czas": "Bonus Siły Woli minut" },
+    "summary": "Wzywasz Idrana, króla niebios, deszczu i błyskawic, by w jego imieniu spłynęły na ziemię ulewy. Wysoko w górze gromadzą się kotłujące chmury, a po 10 − Bonus Ogłady rundach zaczyna się rzęsisty deszcz. W czasie ulewy możesz wykonywać dodatkowe Testy Modlitwy, by ściągnąć piorun na jednego wroga, zadając mu k10 + Bonus Ogłady Obrażeń ignorujących pancerz.",
+    "refs": [
+      { "src": "nacje", "page": 50 }
+    ],
+    "see": ["kult-nacje-dewowie"]
+  },
+  {
+    "id": "cud-nacje-pot-stworzenia",
+    "title": "Pot Stworzenia (cud – Dewowie Indu, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dewowie Indu", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Siły Woli rund" },
+    "summary": "Sięgasz do Brahmira, prosząc dewę o opiekę. W zamian Twoje ciało zaczyna obficie się pocić, zamykając rany i dodając Ci wigoru. Zyskujesz Cechę Stworzenia Regeneracja. Gdy Cud wygaśnie, otrzymujesz 1 stan Zmęczenie.",
+    "refs": [
+      { "src": "nacje", "page": 50 }
+    ],
+    "see": ["kult-nacje-dewowie"]
+  },
+  {
+    "id": "cud-nacje-trojzab-shaivi",
+    "title": "Trójząb Shaivi (cud – Dewowie Indu, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Dewowie Indu", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Wzywasz dewę zniszczenia, przywołując jego trójząb z czystego światła, którym można walczyć, używając Umiejętności Broń Biała (Drzewcowa). Działa jak zwykła broń drzewcowa o bardzo długim zasięgu i Obrażeniach równych BS + BSW, i liczy się jako magiczny. Za każde +2 PS możesz dodać trójzębowi kolejny +1 Obrażeń albo Zaletę oręża.",
+    "refs": [
+      { "src": "nacje", "page": 50 }
+    ],
+    "see": ["kult-nacje-dewowie"]
+  },
+  {
+    "id": "kult-nacje-dewowie",
+    "title": "Dewowie – Boska Trójca i panteon Indu (Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religia", "kulty", "bogowie"],
+    "places": ["ind"],
+    "groups": ["ludzie"],
+    "summary": "Boska Domena Indu Cuda Dewów Ind jest krainą wielu tajemnic, ale mało co jest bardziej tajemnicze i osobliwe niż jego religia. Królestwa Indu zwane są też szeroko Krainą Tysiąca Bogów — i nie bez powodu. Pobożność, jaką się tam widzi, od marmurowych świątyń sięgających nieba po niezliczone symbole w każdym domu, na każdym stroju i klejnocie, wystarczy, by unieśli brwi wszyscy poza najbardziej zatwardziałymi wyznawcami Sigmara, Myrmidii i Ulryka. Religia indyjska jest politeistyczna: czci się nie jednego, lecz wielu bogów naraz (lud Indu nazywa ich „dewami\"), z których każdy odpowiada innemu aspektowi nauk wiary. Sama idea wyznawania wielu bogów nie jest nowa, ale osobliwe jest równe czczenie Boskiej Trójcy (Brahmira, Vaishny i Shaivi) oraz ich dzieci. W odróżnieniu od Imperium, gdzie kulty Sigmara i Ulryka wciąż się żrą, lud Indu czci jeden wspólny panteon. Niektórzy bogowie cieszą się większą łaską niż inni, ale niezwykle rzadko trafiają się sekty poświęcone tylko jednemu czy kilku bogom z pominięciem reszty. Kapłani Boskiej Trójcy noszą długie, barwne szaty i znaki na czołach. Znani są jako ludzie życzliwi i wyrozumiali, mędrcy i mędrczynie o wielkiej wiedzy, do których chętnie zwraca się po radę. Ich kapłani wojenni to zupełnie inna sprawa: powiada się, że kapłani wojenni Indu to olbrzymi mężczyźni i kobiety, awatarowie swoich bogów zesłani, by karać niegodziwych i oczyszczać Ind ze zepsucia. Chodzą w zbrojach i noszą wielkie turbany zwane dastaar, pokryte symbolami religijnymi rozmaitych bogów, które ponoć rosną wraz z doświadczeniem kapłana. Niektóre dastaary ważą nawet 50 kilogramów od samej liczby wpiętych w nie amuletów i trofeów wojennych.\n\nBłogosławieństwa i nakazy dewów: Bitwa, Fortuna, Uzdrowienie, Ochrona, Rekonwalescencja, Spryt Brahmir, dewa stworzenia: nie krzywdź krów, bo uosabiają życie dane przez dewów. Są źródłem dobra, a ich mleko karmi wszystkie stworzenia.\n\nVaishna, dewa zachowania: chroń swoje ziemie, lud i rodzinę za wszelką cenę. Nie pozwól, by zepsucie Mrocznych zatruło umysły niewinnych.\n\nShaivi, dewa zniszczenia: wyszukuj i niszcz chaos świata: zielonoskórych, pogan, szczuroludzi i Mrocznych — wszyscy muszą spłonąć, by stworzenie mogło płynąć dalej.\n\n**Cuda (8):** Awatar Vaishny, Wygnanie Niegodziwca, Dar Brahmira, Taniec Płomienia, Fortuna Gilgadresha, Wola Idrana, Pot Stworzenia, Trójząb Shaivi.",
+    "refs": [
+      { "src": "nacje", "page": 49, "pageEnd": 50 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  },
+  {
+    "id": "cud-nacje-dar-wschodzacego-slonca",
+    "title": "Dar Wschodzącego Słońca (cud – Pomarańczowa Simca, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Pomarańczowa Simca", "Zasięg": "Ty", "Cel": "Obszar", "Czas": "Natychmiastowy" },
+    "summary": "Wzywasz Pomarańczową Simcę, by oczyściła pole bitwy z niehonorowych wrogów, a naprzód wybucha oślepiający błysk złotego światła. Wszyscy niewyznawcy Simcy patrzący w Twoją stronę otrzymują 1 stan Oślepienie. Za każde +2 PS otrzymują +1 stan Oślepienie.",
+    "refs": [
+      { "src": "nacje", "page": 50 }
+    ],
+    "see": ["kult-nacje-pomaranczowa-simca"]
+  },
+  {
+    "id": "cud-nacje-oko-weza",
+    "title": "Oko Węża (cud – Pomarańczowa Simca, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Pomarańczowa Simca", "Zasięg": "Ogłada jardów", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Wzywasz Simcę, by przysłała boskiego sługę, który da Ci wiedzę o wrogach. Objawia się widmowy wąż i pełznie po ziemi. Wygląda i zachowuje się jak zwykły wąż, ale nie może fizycznie wpływać na świat ani nie da się go w żaden sposób skrzywdzić. Póki Cud działa, widzisz oczami węża i kierujesz jego ruchem, obserwując pole bitwy i szpiegując wrogów. Twój wzrok jest wyostrzony, ale nie masz dostępu do własnych Talentów wyostrzających zmysły, takich jak Widzenie w Ciemności. Gdy patrzysz oczami węża, nie widzisz własnymi oczami, przez co możesz być bezbronny.",
+    "refs": [
+      { "src": "nacje", "page": 50, "pageEnd": 51 }
+    ],
+    "see": ["kult-nacje-pomaranczowa-simca"]
+  },
+  {
+    "id": "cud-nacje-wezwanie-bushido",
+    "title": "Wezwanie Bushido (cud – Pomarańczowa Simca, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Pomarańczowa Simca", "Zasięg": "Ogłada jardów", "Cel": "Bonus Siły sprzymierzeńców", "Czas": "Bonus Ogłady rund" },
+    "summary": "Twoje modlitwy o honor napełniają sprzymierzeńców niezłomną odwagą wobec wrogów. Wszyscy objęci sprzymierzeńcy otrzymują Talenty +1 Musztra i Nieustraszony wobec każdego wroga, który z nimi się zewrze.",
+    "refs": [
+      { "src": "nacje", "page": 51 }
+    ],
+    "see": ["kult-nacje-pomaranczowa-simca"]
+  },
+  {
+    "id": "cud-nacje-szarza-banzai",
+    "title": "Szarża Banzai (cud – Pomarańczowa Simca, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Pomarańczowa Simca", "Zasięg": "Ogłada jardów", "Cel": "Bonus Siły sprzymierzeńców", "Czas": "Bonus Ogłady rund" },
+    "summary": "Twoja modlitwa rozpala w towarzyszach ognie wojny. Objęte cele zyskują Talent +1 Szarża Berserkera. Za każde +2 PS możesz zwiększyć Szarżę Berserkera o kolejne +1.",
+    "refs": [
+      { "src": "nacje", "page": 51 }
+    ],
+    "see": ["kult-nacje-pomaranczowa-simca"]
+  },
+  {
+    "id": "cud-nacje-tarcza-slonca",
+    "title": "Tarcza Słońca (cud – Pomarańczowa Simca, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Pomarańczowa Simca", "Zasięg": "Ogłada jardów", "Cel": "Bonus Siły sprzymierzeńców", "Czas": "Bonus Ogłady rund" },
+    "summary": "Twoje niezłomne modlitwy splatają blask Pomarańczowej Simcy, by osłonić sprzymierzeńców migotliwymi, pajęczymi pasmami światła odpierającymi ciosy wroga. Wszyscy objęci zyskują +1 PZ na wszystkich lokacjach.",
+    "refs": [
+      { "src": "nacje", "page": 51 }
+    ],
+    "see": ["kult-nacje-pomaranczowa-simca"]
+  },
+  {
+    "id": "cud-nacje-kara-czerwonego-slonca",
+    "title": "Kara Czerwonego Słońca (cud – Pomarańczowa Simca, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Pomarańczowa Simca", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus Ogłady rund" },
+    "summary": "Jeśli władasz naginatą, zyskuje ona Zaletę Druzgocząca i liczy się jako magiczna.",
+    "refs": [
+      { "src": "nacje", "page": 51 }
+    ],
+    "see": ["kult-nacje-pomaranczowa-simca"]
+  },
+  {
+    "id": "cud-nacje-latarnia-swietej-potegi",
+    "title": "Latarnia Świętej Potęgi (cud – Pomarańczowa Simca, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Pomarańczowa Simca", "Zasięg": "Ty", "Cel": "Obszar", "Czas": "Bonus Ogłady rund" },
+    "summary": "Gdy wznosisz donośne modlitwy w imię Simcy, przenikają Cię święte ognie wschodzącego słońca. Wszyscy sprzymierzeńcy mający Cię w polu widzenia natychmiast tracą wszystkie stany Panika i zyskują Talent Nieustraszony, póki Cud działa i póki pozostają w Twoim polu widzenia. Wszyscy słudzy Chaosu i Skaveni w Twoim polu widzenia podlegają Strachowi 1.",
+    "refs": [
+      { "src": "nacje", "page": 51 }
+    ],
+    "see": ["kult-nacje-pomaranczowa-simca"]
+  },
+  {
+    "id": "cud-nacje-sloneczny-ogien",
+    "title": "Słoneczny Ogień (cud – Pomarańczowa Simca, Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "modlitwa"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "facts": { "Bóstwo": "Pomarańczowa Simca", "Zasięg": "Ty", "Cel": "Obszar", "Czas": "Natychmiastowy" },
+    "summary": "Wzywasz moc Pomarańczowej Simcy, by pokarała sługi mrocznych bogów, dzieci Rogatego Szczura i tych, których skusiła czarna magia. Święty ogień wschodzącego słońca wybucha z Twojego ciała i rozchodzi się na Bonus Ogłady jardów. Wszystkie cele w zasięgu otrzymują k10 Ran ignorujących Bonus Wytrzymałości i PZ. Cele o Cechach Skaven, Ożywieniec i Demon zyskują też stan Podpalenie. Za każde +2 PS możesz zwiększyć obszar działania o +Bonus Ogłady jardów albo zadać dodatkowe +2 Obrażeń Skavenom, Nieumarłym lub sługom Mocy Zniszczenia.\n\nNowy oręż, pancerze i Zalety",
+    "refs": [
+      { "src": "nacje", "page": 51 }
+    ],
+    "see": ["kult-nacje-pomaranczowa-simca"]
+  },
+  {
+    "id": "kult-nacje-pomaranczowa-simca",
+    "title": "Pomarańczowa Simca – bogini wschodzącego słońca (Nippon) (Nacje Ludzkości)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religia", "kulty"],
+    "places": ["nippon"],
+    "groups": ["ludzie"],
+    "summary": "Boska Domena Nipponu Cuda Pomarańczowej Simcy Pomarańczowa Simca jest boginią wschodzącego słońca, honoru i wojny. Jej wyznawcy to głównie klany wojowników panujące nad Nipponem (choć wielu prostych ludzi czci ją dla ochrony i siły), a najzagorzalsi z nich to mnisi wojownicy. Składa się jej daninę ze srebra, rozkwitłych kwiatów, wężowych kości i jedwabiu. Powiada się, że jej wyznawcy czują większą dumę i wigor, gdy wygrzewają się w słońcu, a nocą stają się nieco melancholijni i wyciszeni. O mnichach mówi się, że są tak pobłogosławieni albo natchnieni jej świętym światłem, że nie potrzebują snu i bronią niewinnych, póki bogini spoczywa w niebiosach do następnego poranka.\n\nBłogosławieństwa i nakazy Pomarańczowej Simcy: Bitwa, Odwaga, Fortuna, Hart, Potęga, Prawość Nie patrz na zachodzące słońce, lecz bądź gotów ujrzeć jego wschód. Strzeż niewinnych, póki bogini śpi.\n\nZawsze proś trzykrotnie o pozwolenie, nim przyjmiesz dar od niewinnego — obowiązkiem wojownika jest chronić bezbronnych, a nie im zabierać.\n\nZawsze udzielaj pomocy wojownikom walczącym ze Skavenami, jeśli o nią proszą, bez względu na przynależność polityczną czy rasę. Składaj ofiary pierwszego ranka każdego miesiąca, w daninie za nowy miesiąc światła.\n\n**Cuda (8):** Dar Wschodzącego Słońca, Oko Węża, Wezwanie Bushido, Szarża Banzai, Tarcza Słońca, Kara Czerwonego Słońca, Latarnia Świętej Potęgi, Słoneczny Ogień.",
+    "refs": [
+      { "src": "nacje", "page": 50, "pageEnd": 51 }
+    ],
+    "see": ["nacje-ludzkosci"]
+  }
+]

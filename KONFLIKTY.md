@@ -375,6 +375,12 @@ _Brak._
 - [Modyfikacje podstawki] **Nadczarowanie (Wiatry Magii)** – Wiatry Magii, s. 23 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Podręcznik główny] **Format zaklęcia i dodatkowe PS** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 238 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 239 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### rasa-ludzie
+
+- [Podręcznik główny] **Ludzie (Reiklandczycy)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nacje Ludzkości – umiejętności i talenty rasowe ludzi według nacji (Albion, Arabia, Bretonia, Kataj, Estalia, Ind, Kislev, Nippon, Norska, Południowe Krainy, Strigańczycy, Tilea, Westerland)** – Nacje Ludzkości PL, s. 1–3 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Prowincje Imperium – umiejętności i talenty rasowe ludzi według prowincji (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 3–4 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
 ### talent-artylerzysta
 
 - [Modyfikacje podstawki] **Artylerzysta (Pod Bronią)** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
