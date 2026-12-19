@@ -44,10 +44,20 @@ _Brak._
 - [Homebrew [dom]] **HR-017 Odporność na Magię (Cecha Stworzenia)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 20 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 340 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### dpg-runotworstwo-wstep
+
+- [Oficjalne] **Runotwórcy i magia runiczna – wiedza tajemna, uczniowie, prawo run, Kuźnia Kowadła** – Krasnoludy – Podręcznik Gracza, s. 121 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 122 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Dar Thungniego – runotwórstwo krasnoludów (Runy – fan)** – Runy PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
 ### rasa-krasnoludy
 
 - [Podręcznik główny] **Krasnoludy (Dawi)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25–26 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Pochodzenie Krasnoludów – Umiejętności i Talenty rasowe wg twierdzy** – Krasnoludy – Podręcznik Gracza, s. 48 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 49 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 50 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### profesja-dpg-runotworca
+
+- [Oficjalne] **Runotwórca** – Krasnoludy – Podręcznik Gracza, s. 76 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 77 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runotwórca (profesja, Runy – fan)** – Runy PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`); Runy PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
 
 ### profesja-inzynier
 
@@ -83,6 +93,206 @@ _Brak._
 
 - [Podręcznik główny] **Żołnierz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 116 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Krasnoludzki Żołnierz (alternatywne poziomy)** – Krasnoludy – Podręcznik Gracza, s. 61 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
+### dpg-runy-zasady
+
+- [Oficjalne] **Tworzenie run – Prawa Run, Skazy Runiczne, Runy Zagłady** – Krasnoludy – Podręcznik Gracza, s. 125 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 126 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 132 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runotwórstwo – rodzaje run, Forma, materiały, koszty, zasady rzemiosła (Runy – fan)** – Runy PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`); Runy PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`); Runy PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### zajecie-dpg-wykuwanie-runy
+
+- [Oficjalne] **Wykuwanie Runy (nowe Zajęcie)** – Krasnoludy – Podręcznik Gracza, s. 123 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runokowalstwo – inskrypcja run (Zajęcie, Runy – fan)** – Runy PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### dpg-lista-run
+
+- [Oficjalne] **Lista run (Krasnoludy PG)** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 130 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 131 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 132 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Lista run (Runy – fan)** – Runy PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`); Runy PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-rozlupywania
+
+- [Oficjalne] **Runa Rozłupywania** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Rozłupywania** – Runy PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-ognia
+
+- [Oficjalne] **Runa Ognia** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Ognia** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-furii
+
+- [Oficjalne] **Runa Furii** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Furii** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-urazy
+
+- [Oficjalne] **Runa Urazy** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Urazy** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-potegi
+
+- [Oficjalne] **Runa Potęgi** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Potęgi** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-szybkosci
+
+- [Oficjalne] **Runa Szybkości** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Szybkości** – Runy PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-uderzenia
+
+- [Oficjalne] **Runa Uderzenia** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Uderzenia** – Runy PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-alarica-szalonego
+
+- [Oficjalne] **Runa Mistrzowska Alarica Szalonego** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Alarica Szalonego** – Runy PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-lamania
+
+- [Oficjalne] **Runa Mistrzowska Łamania** – Krasnoludy – Podręcznik Gracza, s. 127 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Łamania** – Runy PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-lotu
+
+- [Oficjalne] **Runa Mistrzowska Lotu** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Lotu** – Runy PL, s. 13 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-skalfa-czarnomlota
+
+- [Oficjalne] **Runa Mistrzowska Skalfa Czarnomłota** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Skalfa Czarnomłota** – Runy PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-snorriego-szyszaka
+
+- [Oficjalne] **Runa Mistrzowska Snorriego Szyszaka** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Snorriego Szyszaka** – Runy PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-hartu
+
+- [Oficjalne] **Runa Hartu** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Hartu** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-zelaza
+
+- [Oficjalne] **Runa Żelaza** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Żelaza** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-oslony
+
+- [Oficjalne] **Runa Osłony** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Osłony** – Runy PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-kamienia
+
+- [Oficjalne] **Runa Kamienia** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Kamienia** – Runy PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-nieugietosci
+
+- [Oficjalne] **Runa Mistrzowska Nieugiętości** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Nieugiętości** – Runy PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-gromrilu
+
+- [Oficjalne] **Runa Mistrzowska Gromrilu** – Krasnoludy – Podręcznik Gracza, s. 128 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Gromrilu** – Runy PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-stali
+
+- [Oficjalne] **Runa Mistrzowska Stali** – Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Stali** – Runy PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-pieca
+
+- [Oficjalne] **Runa Pieca** – Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Pieca** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-szczescia
+
+- [Oficjalne] **Runa Szczęścia** – Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Szczęścia** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-odnowy
+
+- [Oficjalne] **Runa Odnowy** – Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Odnowy** – Runy PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-lamania-zaklec
+
+- [Oficjalne] **Runa Łamania Zaklęć** – Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Łamania Zaklęć** – Runy PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-ochrony
+
+- [Oficjalne] **Runa Ochrony** – Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Ochrony** – Runy PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-rownowagi
+
+- [Oficjalne] **Runa Mistrzowska Równowagi** – Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Równowagi** – Runy PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-krolewskosci
+
+- [Oficjalne] **Runa Mistrzowska Królewskości** – Krasnoludy – Podręcznik Gracza, s. 129 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Królewskości** – Runy PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-przenikania
+
+- [Oficjalne] **Runa Mistrzowska Przenikania** – Krasnoludy – Podręcznik Gracza, s. 130 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Przenikania** – Runy PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-zlosliwosci
+
+- [Oficjalne] **Runa Mistrzowska Złośliwości** – Krasnoludy – Podręcznik Gracza, s. 130 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Złośliwości** – Runy PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-stromniego-rudobrodego
+
+- [Oficjalne] **Runa Mistrzowska Stromniego Rudobrodego** – Krasnoludy – Podręcznik Gracza, s. 131 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Stromniego Rudobrodego** – Runy PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-valai
+
+- [Oficjalne] **Runa Mistrzowska Valai** – Krasnoludy – Podręcznik Gracza, s. 131 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Valai** – Runy PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-celnosci
+
+- [Oficjalne] **Runa Celności** – Krasnoludy – Podręcznik Gracza, s. 131 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Celności (Forma)** – Runy PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-kucia
+
+- [Oficjalne] **Runa Kucia** – Krasnoludy – Podręcznik Gracza, s. 131 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Kucia** – Runy PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-obrony
+
+- [Oficjalne] **Runa Mistrzowska Obrony** – Krasnoludy – Podręcznik Gracza, s. 132 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Obrony** – Runy PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-samospalenia
+
+- [Oficjalne] **Runa Mistrzowska Samospalenia** – Krasnoludy – Podręcznik Gracza, s. 132 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Samospalenia** – Runy PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### runa-dpg-mistrzowska-nadziewania
+
+- [Oficjalne] **Runa Mistrzowska Nadziewania** – Krasnoludy – Podręcznik Gracza, s. 132 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Runa Mistrzowska Nadziewania** – Runy PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### talent-dpg-magia-run-mistrzowskich
+
+- [Oficjalne] **Magia Run Mistrzowskich** – Krasnoludy – Podręcznik Gracza, s. 82 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Rycie Run Mistrzowskich (Runy – fan)** – Runy PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### talent-dpg-magia-runiczna
+
+- [Oficjalne] **Magia Runiczna** – Krasnoludy – Podręcznik Gracza, s. 82 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Rycie Run Pomniejszych (Runy – fan)** – Runy PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
 
 ### postac-ambicje
 

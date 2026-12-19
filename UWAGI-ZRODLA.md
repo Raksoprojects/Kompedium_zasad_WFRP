@@ -282,3 +282,16 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 64 | Ciernie | Mutacja ma opis, ale nie ma jej w żadnej tabeli losowania. | Adnotacja: wybiera MG. |
 | 25–27, 68 | Tabele Zwierzęcego i Nienaturalnego Ciała; Uzbrojone Kończyny, Dziwaczne Ubarwienie | W polskim PDF tekst w komórkach tabel i w kilku akapitach nachodzi na siebie (błąd składu przekładu). | Odczytano z renderu strony. |
 | 20 | Tabela Nałogów | Zakresy „83-91” i „91-100” nakładają się na 91. | Zapisano jak w źródle. |
+
+## Runy (runy, fanowski – „Kuty na cztery nogi”)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 3 | Schemat rozwoju Runotwórcy | Talenty pod nazwami spoza podręcznika: Zręczne Palce, Rzemieślnik (Kowalstwo), Cios Ogłuszający, Potężny Cios, Zawzięty, Dowódca. | Zamieniono na oficjalne: Zwinne Palce, Wytwórca (Kowal), Ogłuszenie, Silny Cios, Wytrwały, Wódz (sprawdzone z oryginałem R7). |
+| 2–6 | Umiejętność Runotwórstwa | Dodatek używa „Rzemiosło (Runotwórstwo)”, a Krasnoludy PG mają osobną Umiejętność Runotwórstwo. | Zapisano jak w źródle (to inna mechanika); adnotacja w profesji. |
+| 4 | Kowadła Zguby | Oficjalna nazwa z Krasnoludów PG to Kowadła Zagłady. | Zamieniono na nazwę oficjalną. |
+| 7–18 | Runy wspólne z Krasnoludami PG | Przekład fanowski nazywa inaczej runy, które w oryginale są tymi samymi runami co w Krasnoludach PG: Uraz (Grudges), Uzdrowienia (Restoration), Mistrzowska Runa Adamantu, Przejścia, Skalfa Czarnego Młota, Przeszywania, Snorriego Spangelhelma, Zawziętości (Spite), Spopielenia, Schronienia (Sanctuary), Poszukiwania (Seeking), Odporności (Resistance). | Zamieniono na nazwy oficjalne (Urazy, Odnowy, Runa Mistrzowska Nieugiętości, Przenikania, Skalfa Czarnomłota, Nadziewania, Snorriego Szyszaka, Złośliwości, Samospalenia, Azylu, Tropienia, Oporu); nazwa fanowska podana we wpisie. Wszystkie runy mistrzowskie zapisano jako „Runa Mistrzowska …”, jak w przekładzie oficjalnym. |
+| 8, 10, 14 | Runa Oporu, Runa Odnowy, Mistrzowska Runa Ukrycia | Przekład fanowski użył nazw oficjalnych run dla innych run oryginału (Defiance, Renewal, Hiding; oficjalnie te nazwy mają Resistance, Restoration, Disguise). | Do tytułu dopisano nazwę angielską, wpisy nie są wariantami oficjalnych. |
+| 8–11 | Zalety w opisach run | Nieprzenikniony, Słabe Punkty, Niełamliwy – nazwy spoza podręcznika. | Zamieniono na Nieprzebijalny, Wrażliwe punkty, Niełamliwa. |
+| 15 | Mistrzowska Runa Obfitości | Liczba Inskrypcji „25” bez plusa (pozostałe runy mają „+”). | Zapisano +25. |
+| 6 | Na żywioł | Wspomina „Liczbę Wzmocnienia”, której dodatek nigdzie nie definiuje. | Zapisano jak w źródle. |
