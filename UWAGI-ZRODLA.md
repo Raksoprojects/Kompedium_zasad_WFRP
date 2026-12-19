@@ -221,3 +221,6 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 45, 64, 66 | Profile BN | Wiersze cech u dołu strony nie idą w kolejności opisów (np. s. 64: pierwszy wiersz to 8‑letni Torben, trzeci – Doris; s. 66: Irma, Mina, Pauline, Ronald). | Przypisano wiersze według zgodności z poziomami Umiejętności. |
 | 52–56 | Daty podróży | Dzień 21 to 25 Vorhexen, a dzień 23 też „25 Vorhexen”; dzień 24 to „26 Vorhexen” jak dzień 22. | Zapisano numery dni bez poprawiania dat. |
 | 65–66 | Ronald Raedler | Nazwisko raz „Raedler” (s. 52, 58, 61), raz „Readler” (s. 66). | Zapisano „Raedler”. |
+| 73 | Przełęcz u Szczytu | Dwa kolejne dni oznaczone „Day 30” (32 i 33 Vorhexen). | Zapisano drugi jako „Dzień 30 [sic]”. |
+| 88, 109 | Profile BN | U tana Stottina i orka Starego Dazaka brak wartości Żywotności („-”). | Zapisano „–” z adnotacją. |
+| 100 | Wątek „Wyprawa” | Odsyłacz „see new recruits at page –page–” bez numeru strony (rekruci są na s. 103); w tekście 10 zabójców, na s. 103 opisano 12. | Wskazano s. 103 i obie liczby. |
