@@ -62,6 +62,16 @@ export function choicesForTier(
   return out;
 }
 
+/**
+ * Edycja zasad źródła wpisu, jeśli inna niż 4 ed. (np. „2 ed.”), albo null.
+ * Fanowskie dodatki z innych edycji: lore wprost, mechanika do konwersji na 4 ed.
+ */
+export function editionOf(e: Entry, data: Pick<DataIndex, "sources">): string | null {
+  const ed = data.sources.find((s) => s.id === e.refs?.[0]?.src)?.edition;
+  const m = ed?.match(/^(\d)ed$/);
+  return m && m[1] !== "4" ? `${m[1]} ed.` : null;
+}
+
 /** Formy wpisów opisowych (miejsce, grupa, tło) – nie są oznaczane jako treść z przygody, chyba że to spoiler. */
 const DESCRIPTIVE_KINDS = new Set(["miejsce", "lore", "organizacja", "kult", "rasa"]);
 

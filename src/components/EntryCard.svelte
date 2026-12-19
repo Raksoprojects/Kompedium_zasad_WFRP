@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app, effectiveFor, user } from "../lib/app.svelte";
-  import { adventureOf, entryTier } from "../lib/resolve";
+  import { adventureOf, editionOf, entryTier } from "../lib/resolve";
   import type { Entry } from "../lib/types";
   import AdventureBadge from "./AdventureBadge.svelte";
   import TierBadge from "./TierBadge.svelte";
@@ -10,6 +10,7 @@
   const data = $derived(app.data!);
   const tier = $derived(entryTier(entry, data));
   const adventure = $derived(adventureOf(entry, data));
+  const edition = $derived(editionOf(entry, data));
   const cat = $derived(data.categories.find((c) => c.id === entry.category));
   const superseded = $derived(effectiveFor(entry).id !== entry.id);
   const variants = $derived(entry.topic ? (data.topics[entry.topic]?.length ?? 1) : 1);
@@ -35,6 +36,7 @@
     {#if adventure}<AdventureBadge name={adventure} spoiler={entry.spoiler} />
     {:else if entry.spoiler}<span class="chip warn" title="Sekrety MG – treść ukryta">spoiler</span>{/if}
     <TierBadge {tier} />
+    {#if edition}<span class="chip warn" title="Źródło do {edition} – mechanika niezgodna z 4 ed., do konwersji">{edition}</span>{/if}
     {#if entry.kind && entry.kind !== "zasada"}<span class="chip kind">{data.taxonomy.kinds[entry.kind]}</span>{/if}
     {#if srcShort}<span class="muted small">{srcShort} s. {src?.page}</span>{/if}
     {#if compact && cat}<span class="chip">{cat.icon} {cat.label}</span>{/if}

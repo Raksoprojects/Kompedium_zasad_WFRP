@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { adventureOf } from "../resolve";
+import { adventureOf, editionOf } from "../resolve";
 import type { Entry, Source } from "../types";
 
 const src = (id: string, tier: Source["tier"], campaign?: string): Source =>
@@ -22,5 +22,14 @@ describe("adventureOf", () => {
     expect(adventureOf(e("core", "przygoda", true), data)).toBe("Przygody – core");
     expect(adventureOf(e("alt", "bn", true), data)).toBeNull();
     expect(adventureOf(e("core", "talent"), data)).toBeNull();
+  });
+});
+
+describe("editionOf", () => {
+  const d2 = { sources: [src("core", "rdzen"), { ...src("we", "fan"), edition: "2ed" }, { ...src("lf", "fan"), edition: "3ed" }] };
+  it("oznacza tylko źródła z innych edycji niż 4 ed.", () => {
+    expect(editionOf(e("we", "talent"), d2)).toBe("2 ed.");
+    expect(editionOf(e("lf", "lore"), d2)).toBe("3 ed.");
+    expect(editionOf(e("core", "talent"), d2)).toBeNull();
   });
 });
