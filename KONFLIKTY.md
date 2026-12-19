@@ -853,6 +853,13 @@ _Brak._
 - [Oficjalne] **Włamywacz – wariant Profesji Złodzieja** – Zwinne Stopy, Lekkie Palce, s. 30 (`Sources/4ed/Przetłumaczone_dodatki/Zwinne_Stopy_Lekkie_Palce_PL.pdf`)
 - [Oficjalne] **Defraudant – wariant Profesji Złodzieja i losowe interesy** – Zwinne Stopy, Lekkie Palce, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Zwinne_Stopy_Lekkie_Palce_PL.pdf`)
 
+### profesja-kaplan-bitewny
+
+- [Podręcznik główny] **Kapłan Bitewny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 110 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kapłan-Wojownik Morra (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
+- [Fanowskie] **Kapłan-Wojownik Sigmara (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
+- [Fanowskie] **Kapłan-Wojownik Ulryka (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
+
 ### bron-spaczeniowa-skavenow
 
 - [Oficjalne] **Skaveńska broń zasięgowa – pistolet, flinta i muszkiet spaczeniowy, kula trującego wichru; Zaleta Spaczeniowa** – Rogaty Szczur, s. 8 (`Sources/4ed/Rogaty_Szczur.pdf`)

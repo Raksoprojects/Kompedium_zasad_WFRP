@@ -360,3 +360,18 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 51–64 | Profile BN | W tekście kolumnowym wiersze cech są oderwane od nazw. | Dopasowano po położeniu na stronie (skrypt profiles.py). |
 | 63 | Dżabbersmok | Wartości Ogd i Żyw nachodzą na siebie w składzie. | Odczytano z renderu: Ogd 10, Żyw 104. |
 | 64 | Razorgor, Skórowilk, Tuskgor | Strona jednokolumnowa – ekstrakcja ucina linie. | Przepisano z renderu strony. |
+
+## Wojownicy Zbawienia (woj-zbawienia, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 2–11 | Klasy Profesji | Klasy w nawiasach: „Zwiadowca”, „Łotrzyk”, „Wojownik” – w podręczniku Wędrowcy, Łotry, Wojownicy. | Zapisano nazwy oficjalne. |
+| 2–11 | Grupy broni | „Broń Biała (Bijaki)”, „(Szermierka)”, „Broń Zasięgowa (Rzucana)” – w podręczniku Korbacz, Szermiercza, Miotana. | Poprawiono (skrypt fix-groups.cjs). |
+| 5, 7, 9–10 | Nosiciel Wagi, Siostra Sigmara, Kapłani-Wojownicy | Niektóre Poziomy mają tylko 2 Talenty albo pole Wyposażenie wklejone w linię Talentów. | Pola rozdzielono; brakujące Talenty – jak w źródle. |
+| 9–11 | Kapłan-Wojownik Morra/Sigmara/Ulryka | To odpowiedniki oficjalnego Kapłana Bitewnego. | Wpisy oznaczone jako warianty Kapłana Bitewnego. |
+
+## Poprawka zbiorcza – grupy broni w dodatkach fanowskich
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| – | Nacje Ludzkości, Wojownicy Chaosu | Grupy „Cepy”, „Rzucana/Rzucanie”, „Plącząca” (zasięgowa), „Inżynieryjna”, „Szermierska” – w podręczniku Korbacz, Miotana, Oplątująca, Eksperymentalna, Szermiercza. | Poprawiono w specjalizacjach Umiejętności (fix-groups.cjs). |
