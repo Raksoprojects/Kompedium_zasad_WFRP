@@ -1,0 +1,223 @@
+[
+  {
+    "id": "uber-poradnik-wstep",
+    "title": "Uber Poradnik – czym jest, RAW i RAI",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry"],
+    "facts": { "Autor": "Rafał (Grim Dragon Studio)", "Wersja": "3.23 (18.05.2025)", "Charakter": "objaśnienie zasad podręcznika i Pod Bronią" },
+    "summary": "Fanowski poradnik do mechaniki WFRP 4ed – ułatwia start nowym graczom i prostuje częste błędy; **nie zastępuje podręcznika**. Opiera się na podręczniku (wyd. III) i zasadach **Pod Bronią**, z dodatkami z innych książek.\n\n- **RAW** (Rules as Written) – zasady wprost z podręcznika.\n- **RAI** (Rules as Intended) – przyjęta interpretacja, głównie z nieoficjalnego FAQ (uFAQ) i dwóch oficjalnych FAQ wydawcy. Według autora RAI bywa równie ważne jak RAW; angielski podręcznik jest ważniejszy od polskiego.\n- Znak **⁑** oznacza zasadę opcjonalną lub domową.\n\nTowarzyszą mu **Karty Uber Pomocy** (36 kart: psychologia, Stany, walka, zasady) – w Kompendium ich treść jest w zwykłych wpisach o Stanach, psychologii i walce.\n\nKażde zmienianie zasad należy robić ostrożnie – w WFRP wszystko jest ze sobą powiązane.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 4, "from": "Uber Poradnik WFRP" }
+    ],
+    "see": ["uber-poradnik-testy", "uber-poradnik-opcjonalne"]
+  },
+  {
+    "id": "uber-poradnik-rozwoj",
+    "title": "Uber Poradnik – rozwój postaci: awans, Umiejętności Grupowe, poziomy Talentów",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["rozwój postaci", "doświadczenie"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "- Początkującym graczom autor odradza profesje magiczne (Czarodziej, Guślarz, Czarownica) – wymagają dużo dodatkowych zasad.\n- **Koszt 6. rozwinięcia:** tabela (s. 47) daje 10 PD (RAW), ale większość drużyn liczy **15 PD** jako logiczniejsze.\n- **Awans:** do wymaganych rozwinięć wlicza się te z poprzednich profesji i rasowe (rasowych nie rozwija się za PD, chyba że są w obecnej profesji). Poziom I: 3 Cechy i 8 Umiejętności na min. 5 + 1 Talent z poziomu, potem 100 PD na awans; poziom II: 4 Cechy i 8 Umiejętności na min. 10; poziomy III i IV analogicznie (15 i 20).\n- Po awansie: Cechy i Umiejętności z obecnego i poprzednich poziomów, Talenty – tylko z obecnego; **nowego Wyposażenia nie dostajesz**, a Status – dopiero gdy wygląd, sprzęt i zachowanie pasują do profesji (decyzja MG).\n- **Umiejętność Grupowa „dowolna”:** po wykupieniu wybierasz specjalizację (np. Broń Biała (Parująca)); kolejna „dowolna” w schemacie pozwala wybrać następną. Broń Biała i Zasięgowa – tylko kategorie z tabel broni. Specjalizacje z tabeli Umiejętności Podstawowych (np. Skradanie (Wieś)) zapisuj wśród Zaawansowanych.\n- **Poziom Talentu:** Talent z linijką „Testy” daje **+1 PS za każdy poziom**, ale **tylko do zdanych Testów** – często pomijana zasada.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 5, "from": "Profesja [s.48]" }
+    ],
+    "see": ["talenty-zasady", "uber-poradnik-wstep"]
+  },
+  {
+    "id": "uber-poradnik-testy",
+    "title": "Uber Poradnik – Testy: zero, PS, Test Przeciwstawny, kary −10 a −1 PS",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["poziomy sukcesu", "dublet", "automatyczny sukces"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "- **Zero:** w k100 zero jedności to 0; gdy liczy się sama kość jedności (np. Druzgocząca, Gniew Bogów) – **0 = 10** (uFAQ).\n- **01–05 / 96–00** to automatyczny sukces (min. **+1 PS**) / porażka (min. **−1 PS**) – to **nie** Fuks ani Pech. Fuks i Pech daje dublet w walce.\n- **Test Prosty:** liczy się tylko zdanie Testu.\n- **Test Ryzykowny:** decyduje albo samo zdanie Testu, albo PS – zależnie od opisu. Możesz mieć udany Test z ujemnymi PS i nieudany z dodatnimi (uFAQ).\n- **Test Przeciwstawny:** wygrywa różnica PS, nie zdanie Testu. Przy obu ujemnych wygrywa mniejsze minus. **−0 PS = +0 PS**; remis rozstrzyga wyższa testowana wartość, potem MG (impas albo przerzut).\n- **−10 do Testu jest surowsze niż −1 PS:** kara do Testu utrudnia samo zdanie (aktywacja Talentów, czar, Fuks, trafienie); kara do PS liczy się po rzucie.\n\n*Przykład:* US 40, rzut 44 (−0 PS), +1 PS za Punkt Szczęścia – Test nadal nieudany, a dublet to Pech: strzał chybia.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 5, "pageEnd": 6, "from": "Test k100 i zero [s.6]" }
+    ],
+    "see": ["testy-ryzykowne", "testy-przeciwstawne", "testy-automatyczne", "testy-fuks-pech"]
+  },
+  {
+    "id": "uber-poradnik-umiejetnosci",
+    "title": "Uber Poradnik – przekonywanie, kłamstwo, ukrywanie się, zasadzka",
+    "category": "umiejetnosci",
+    "kind": "zasada",
+    "tags": ["społeczne", "charyzma"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "- **Przekonywanie** do zrobienia czegoś: Charyzma, zwykle przeciw **Opanowaniu**.\n- **Kłamstwo:** Charyzma, zwykle przeciw **Intuicji**.\n- **Udawanie** wyglądem i zachowaniem: Występy (Aktorstwo) przeciw Intuicji.\n- **Ukrywanie się, skradanie:** Skradanie przeciw Percepcji.\n- **Zasadzka:** Percepcję testuje każdy obserwator, Skradanie – skradający się z **najgorszym** Skradaniem. Wygrana skradających: obserwatorzy mają Stan **Zaskoczenie**.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 6, "from": "Przekonywanie, kłamanie [s.119 + s.135]" }
+    ],
+    "see": ["umiejetnosc-charyzma", "umiejetnosc-skradanie", "uber-poradnik-zaskoczenie"]
+  },
+  {
+    "id": "uber-poradnik-zaskoczenie",
+    "title": "Uber Poradnik – Stan Zaskoczenie: dwie interpretacje",
+    "category": "stany",
+    "kind": "zasada",
+    "tags": ["walka", "zaskoczenie"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "Opis Stanu w podręczniku jest sprzeczny: „każdy atakujący zyskuje +20” i „Zaskoczenie mija po pierwszym ataku”.\n\n**Interpretacja 1:** premię **+20** (i +1 Przewagi przy Grupowej Przewadze) ma **tylko pierwszy atak**. Akcję i Ruch traci się tylko wtedy, gdy Tura Zaskoczonego minęła w kolejce Inicjatywy, zanim go zaatakowano.\n\n- Atakujący ma wyższą Inicjatywę: atakuje, Zaskoczenie mija, a Zaskoczony działa normalnie w swojej Turze.\n- Atakujący ma niższą Inicjatywę: Tura Zaskoczonego przepada, po ataku Stan mija, w następnej Rundzie Zaskoczony działa pierwszy.\n\nW obu przypadkach szybszy nie atakuje dwa razy z rzędu.\n\n**Interpretacja 2 (uFAQ):** Zaskoczony traci **całą Rundę**; Stan znika na koniec Rundy.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 6, "from": "Stan Zaskoczenie [s.169]" }
+    ],
+    "see": ["stany-zaskoczenie"]
+  },
+  {
+    "id": "uber-poradnik-runda-akcje-ruch",
+    "title": "Uber Poradnik – Runda, rodzaje Akcji i Ruch",
+    "category": "ruch",
+    "kind": "zasada",
+    "tags": ["walka", "akcja", "akcja darmowa", "bieg", "chód"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "**Runda:** ① początek Rundy (efekty przed Turami), ② Tury w kolejności Inicjatywy (Akcja i Ruch w dowolnej kolejności lub razem), ③ koniec Rundy (efekty po Turach).\n\n**Akcje:** standardowa (jedna na Turę); **Darmowa** – drobiazg bez Testu (okrzyk, dobycie broni, wypicie mikstury; schowanie i dobycie naraz to za dużo) – nie zastąpi Akcji standardowej; **Specjalna** – Akcja standardowa na szczególnych zasadach (np. za Przewagę).\n\n**Ruch** (przykład dla Sz 4):\n\n- **Chód** 2×Sz (8 m), **Bieg** 4×Sz (16 m).\n- **Sprint** – Akcja: Test Atletyki (+20), dystans Biegu ± PS (przy −2 PS: 14 m); niezależnie od Ruchu.\n- **Szarża** – cel między Sz a Biegiem (4–16 m), nie jesteś Związany Walką; Ruch + atak z **+10** (Pod Bronią s. 136).\n- **Wspinaczka łatwa** (drabina): Ruchem ½ Sz (2 m); Akcją Test Wspinaczki (+20) – dodatkowo Sz + PS metrów. **Trudna:** Akcją Test Wspinaczki – ½ Sz + PS metrów.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 6, "pageEnd": 7, "from": "Rundy [s.156]" }
+    ],
+    "see": ["ruch-szybkosc", "ruch-szarza", "ruch-bieganie", "ruch-wspinaczka"]
+  },
+  {
+    "id": "uber-poradnik-ataki",
+    "title": "Uber Poradnik – skąd biorą się ataki w walce wręcz",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka", "atak", "darmowy atak", "dwie bronie"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "1. **Akcja** – zwykły atak; za **4 Przewagi** dodatkowa Akcja (Pod Bronią s. 134).\n2. **Dwie Bronie** – za Akcję standardową (deklaracja przed rzutem): jeśli pierwszy atak zadał Obrażenia, drugi atak drugą bronią z **odwróconym** wynikiem pierwszego rzutu (przy Trafieniu Krytycznym – wynik z tabeli Trafień Krytycznych). Testy obrony −10 do końca następnej Tury. *⁑ Opcja (uFAQ):* drugi atak to nowy rzut k100.\n3. **Wściekły Atak** – po trafieniu raz na Rundę Przewaga albo Ruch na dodatkowy atak.\n4. **Szał Bojowy** – atak za Akcję Darmową.\n5. **Cechy Stworzeń** – Darmowe Ataki, zwykle za Przewagę.\n6. **⁑ Śmiertelny cios** (opcja, s. 160) – zabicie jednym ciosem: wejdź na miejsce poległego i Darmowy Atak na kolejnego wroga w zasięgu; najwyżej tyle razy, ile wynosi BWW.\n7. **Większy Rozmiar** – udany atak na mniejszego zawsze aktywuje Śmiertelny cios; do tego **Tupnięcie** za 1 Przewagę.\n8. **Atak Wyprzedzający** – po Teście Inicjatywy (+0) Darmowy Atak na szarżującego.\n\n**Uwaga:** Dwóch Broni nie użyjesz z ataku za Akcję Darmową ani z dodatkowego ataku – Talent wymaga Akcji standardowej.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 7, "from": "Ataki [s.158]" }
+    ],
+    "see": ["talent-dwie-bronie", "talent-wsciekly-atak", "cecha-stworzenia-rozmiar"]
+  },
+  {
+    "id": "uber-poradnik-obrona",
+    "title": "Uber Poradnik – Testy walki wręcz i obrona",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka", "obrona", "bezbronny cel"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "- Atak z obroną to Test Przeciwstawny – „seria uderzeń i zasłon” w ciągu Rundy; Trudność w walce zwykle **+0**.\n- Gdy cel się nie broni: Test Ryzykowny, Obrażenia z PS atakującego. Cel celowo bez obrony = **Bezbronny** (automatyczny sukces).\n- **Bez limitu** Testów obrony na Rundę.\n\n**Sposoby obrony:**\n\n1. **Bronią Białą** – to nie parowanie jednego ciosu, więc możliwy obustronny Krytyk. PS do udanej obrony dają Odwrócenie Szans, Riposta i Tarczownik (z tarczą). Słabszą ręką bez Oburęczności **−20** (FAQ #2) – poza tarczą z Bronią Białą (Parującą).\n2. **Bijatyką** – jak każdą bronią (*⁑ MG może dać karę za obronę bez broni*).\n3. **Unikiem** – dublet nie daje Trafienia Krytycznego.\n4. **Zastraszaniem** albo **Charyzmą, Dowodzeniem** – też bez Krytyków.\n5. **⁑ Pozycja obronna** (s. 158, Pod Bronią s. 136) – Akcją wybierasz Umiejętność obrony z **+20** do początku następnej Tury.\n\n**Grupowa Przewaga:** przy „Grzmotnięciu” po wygranym Teście Przewagę dostaje przeciwnik – to nie błąd.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 7, "from": "Testy walki wręcz [s.157-158]" }
+    ],
+    "see": ["walka-przewaga-grupowa", "walka-bezbronni", "talent-riposta"]
+  },
+  {
+    "id": "uber-poradnik-rany-krytyki",
+    "title": "Uber Poradnik – Rany, Krytyki, odbijanie Krytyków, Żywotność 0",
+    "category": "urazy",
+    "kind": "zasada",
+    "tags": ["rany i leczenie", "rany krytyczne"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "- Efekt „Obrażenia” pomniejszasz o **Redukcję Obrażeń** (PP + BWt + Tarcza + Krzepki); efekt „Rany” – bez redukcji. Zwykłe Rany to zadrapania, siniaki i spadek morale (stąd Żywotność z BSW); poważne są dopiero Rany Krytyczne.\n- **Rana Krytyczna** przychodzi z Trafienia Krytycznego (Fuks, Nadziewająca) albo ze spadku Żywotności do 0. Trafienie Krytyczne z Fuksa – tylko przy ataku bronią, czarem i cudem oraz przy obronie bronią (nigdy przy Uniku).\n- **Kolejność (uFAQ):** ① Obrażenia z Testu Przeciwstawnego, ② efekt z tabeli, potem dodatkowe Rany z kolumny „Rany”. Jeden cios = najwyżej **jedna** Rana Krytyczna.\n- **Odbijanie Krytyków** (s. 299, Archiwa Imperium III s. 35): uszkodź 1 PP w trafionej lokacji (albo tarczy), by zignorować Trafienie Krytyczne – tylko z Fuksa lub innych efektów, **nie** ze spadku Żywotności poniżej 0 ani gdy pancerz jest ignorowany. RAW: dodatkowe Rany z tabeli i tak wchodzą (RAI: nie). Ustalcie też, czy decyzja zapada przed rzutem na tabelę, czy po.\n- **Żywotność 0:** wg podręcznika – Powalenie; wg **Pod Bronią** – bez efektu.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 8, "from": "Rany [s.172 / UiA s.80]" }
+    ],
+    "see": ["pb-rany-krytyczne", "pancerz-uszkodzenia", "uber-poradnik-smierc"]
+  },
+  {
+    "id": "uber-poradnik-smierc",
+    "title": "Uber Poradnik – kiedy postać umiera",
+    "category": "urazy",
+    "kind": "zasada",
+    "tags": ["rany i leczenie", "śmierć"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "1. **Liczba Ran Krytycznych** – Utrata Przytomności, 0 Żywotności i więcej Ran Krytycznych niż BWt: śmierć na koniec Rundy (Rany powierzchowne „P” się nie liczą; Pod Bronią s. 82).\n2. **Stany** przy Utracie Przytomności: każdy z odpowiednią bronią zabija Akcją; z Krwawieniem – 10% szans na śmierć; z Zatruciem – po BWt Rundach przy nieudanym Teście Odporności.\n3. **Efekt Rany Krytycznej** – „Śmierć” w kolumnie Rany.\n4. **Gniew Bogów** – „Pociągnięcie do odpowiedzialności”.\n5. **Manifestacja** – „Reakcja Eteru” (Wiatry Magii s. 25).\n6. **Mutacje** – więcej cielesnych niż BWt albo psychicznych niż BSW: dusza stracona, gracz traci postać.\n7. **Choroby** – Uwiąd po nieudanym Teście Odporności.\n8. **Brak tlenu** – Utrata Przytomności i 0 Żywotności podczas duszenia: śmierć po BWt Rundach.\n9. **⁑ Nagła Śmierć** (s. 173) – śmierć przy 0 Żywotności; przydatna dla pomniejszych przeciwników.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 8, "from": "Śmierć [UiA s.82]" }
+    ],
+    "see": ["uber-poradnik-rany-krytyki", "pb-rany-krytyczne"]
+  },
+  {
+    "id": "uber-poradnik-strach",
+    "title": "Uber Poradnik – Strach wobec wielu źródeł, Determinacja a psychologia",
+    "category": "psychologia",
+    "kind": "zasada",
+    "tags": ["strach", "psychika", "determinacja"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "**Strach z wielu źródeł:**\n\n- **RAW** – osobny Test Opanowania przeciw każdemu źródłu (4 BG i 4 stwory = 16 Testów).\n- **RAI (uFAQ)** – jeden **Wydłużony Test Opanowania** na początku Tury z karą za liczbę stworów; +X PS uodparnia na wszystkie źródła Strachu ≤ X, wyższe nadal działają.\n- **Wersja pośrednia (Forien)** – jeden Test na każdy rodzaj stwora.\n\n*Przykład:* Troll (Strach 1 wobec Średnich) i trzy Szkielety (Strach 2). RAI: jeden Test z ok. −30; +1 PS – boisz się tylko Szkieletów.\n\nStrach to też pierwotny lęk – postać boi się kolejnego takiego samego stwora, choć już jednego pokonała.\n\n**Punkt Determinacji:** wydany w dowolnej chwili daje odporność na psychologię do końca **następnej** Rundy – zwykle dwie Tury bez Testów psychologii; potem testujesz od nowa.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 8, "pageEnd": 9, "from": "Strach (X) [s.190]" }
+    ],
+    "see": ["psychologia-strach", "psychologia-testy", "przeznaczenie-determinacja"]
+  },
+  {
+    "id": "uber-poradnik-modlitwy-magia",
+    "title": "Uber Poradnik – Modlitwy i magia: Trudność, Małostkowość, Gniew Bogów, Atrybuty Tradycji",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "modlitwa", "gniew bogów"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "- **Trudność:** Modlitwa zwykle +0; Język (Magiczny) i Splatanie Magii nie mają domyślnej – ustala MG (w walce zwykle +0; inaczej w miejscach świętych, przeklętych, nasyconych magią lub jej pozbawionych).\n- **⁑ Małostkowość** (s. 220) – wielokrotne cuda w tej samej scenie, na tę samą ranę lub cel mogą dać Punkt Grzechu; autor zaleca, by kapłani mieli ograniczenie jak magowie Manifestacje.\n- **Gniew Bogów:** Pech w Teście Modlitwy albo kość jedności ≤ Punkty Grzechu (1 Punkt = 10% szans).\n- **Magia:** autor zaleca zasady z **Wiatrów Magii** (lepiej zbalansowane); Splatanie z Archiwów Imperium III zastąpiła errata. Przewagi działają w Teście Rzucania, nie w Splataniu ani Modlitwie.\n- **Obszar zaklęcia** to **średnica** (I wydanie polskiego podręcznika błędnie podaje promień).\n- **Cecha Rzucanie Czarów:** stworom często brakuje Języka (Magicznego), Splatania i Talentów – uzupełnij je (Precyzyjne Inkantowanie, Słuch Absolutny, szaty, kostur, chowaniec). *⁑ Albo uznaj, że czarują automatycznie.*\n- **Atrybuty Tradycji:** dotyczą też zaklęć Magii Powszechnej (traktowanej jak zaklęcie danej Tradycji); nie dotyczą Magii Prostej. W podręczniku i Wiatrach Magii są różne.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 9, "from": "Modlitwy" }
+    ],
+    "see": ["wm-skladniki-ograniczenia", "cecha-stworzenia-rzucanie-czarow", "uber-poradnik-wykrywanie-magii"]
+  },
+  {
+    "id": "uber-poradnik-wykrywanie-magii",
+    "title": "Uber Poradnik – wykrywanie magii i Zepsucia",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "artefakty"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "- **Percepcja Magiczna** – ciągłe, bierne widzenie Wiatrów (nie da się jej wyłączyć): silne anomalie, Splatanie, Rzucanie. Trwające zaklęcia – zależnie od ich mocy, wpływu na otoczenie i Trudności Testu Percepcji.\n- **Wykrywanie Magii** – wyczuwa Wiatry w ludziach: czy ktoś umie nimi władać, nawet gdy nie czaruje.\n- **Rozpoznanie Artefaktu** – udany Test Intuicji: czy przedmiot jest magiczny; każdy +1 PS – jedna właściwość. Bez Talentu – trudniej (Archiwa Imperium II s. 52).\n- **Zepsucie** – czarodziej wykrywa subtelne oznaki Testem Percepcji (−20) (Wiatry Magii s. 17).",
+    "refs": [
+      { "src": "uber-poradnik", "page": 9, "from": "Wykrywanie Magii" }
+    ],
+    "see": ["talent-percepcja-magiczna", "talent-wykrywanie-magii", "talent-rozpoznanie-artefaktu"]
+  },
+  {
+    "id": "uber-poradnik-bronie-przeciwnicy",
+    "title": "Uber Poradnik – broń magiczna i posrebrzana, Szybka i Powolna, trudniejsi przeciwnicy",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["walka", "broń", "cechy oręża"],
+    "facts": { "Charakter": "objaśnienie zasad (RAW/RAI)" },
+    "summary": "- **Broń magiczna** – rani stworzenia Eteryczne i z Niewrażliwością na zwykłą broń; poza tym bez dodatkowego efektu.\n- **Broń posrebrzana** – rani stworzenia z Niewrażliwością na zwykłą broń; wobec wampirów i ożywieńców zyskuje Zaletę Przebijająca.\n- **Szybka:** atakujesz poza kolejnością Inicjatywy, ale wcześniej możesz wykonać **tylko atak tą bronią** (bez Ruchu i innych Akcji) – musisz już być Związany Walką. Obrońca −10.\n- **Powolna:** w swojej Turze możesz się ruszyć i działać, ale **atak** tą bronią wykonasz na końcu Rundy (przeciwnik może się wycofać). Obrońca +1 PS.\n- **Bestiariusz** daje profile dla początkujących BG – z czasem dodawaj rozwinięcia, Cechy i Talenty.\n\n**Trudniejsza walka:** daj przeciwnikom Umiejętności (Broń Biała, Zasięgowa, Unik), Talenty (Dwie Bronie, Mistrz Walki, Odwrócenie Szans, Riposta, Celny Strzał, Silny Cios, Tarczownik, Wściekły Atak, Zejście z Linii), Cechy (Czempion, Dekoncentrujący, Zakażony, Strach, Groza, Pancerz), tarczę (+1 PS do obrony, PP na całe ciało, obrona przed pociskami) i przewagę Rozmiaru.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 9, "pageEnd": 10, "from": "Broń Magiczna" }
+    ],
+    "see": ["cecha-broni-szybka", "cecha-broni-powolna", "kmg-hr-013-szybka", "kmg-hr-013-powolna"]
+  },
+  {
+    "id": "uber-poradnik-opcjonalne",
+    "title": "Uber Podpowiedzi – zasady opcjonalne: Zadyszka, Czekaj, Ukryte Testy, pochodnia, Rozmiar w przewadze liczebnej",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["zasada opcjonalna", "prowadzenie gry", "walka"],
+    "facts": { "Charakter": "zasady opcjonalne i domowe autora (⁑)" },
+    "summary": "- **⁑ Zadyszka:** czynność dłuższa niż BWt Rund – Test Odporności (+0); porażka – 1 poziom Zmęczenia; każdy +PS wydłuża czas do kolejnego Testu.\n- **⁑ Akcja Czekaj (uFAQ):** w swojej Turze poświęcasz Akcję i wybierasz, na co czekasz. Gdy to nastąpi – natychmiastowa Akcja z **−10**; Ruch wykonujesz normalnie. Przerywa Turę innych; kilka czekających – wg Inicjatywy.\n- **⁑ Ukryte Testy (uFAQ):** MG rzuca za ekranem (Intuicja, Nawigacja, bierna Percepcja, Wiedza, Wycena). Aktywny Test: gracz z góry deklaruje, czy przerzuca za Szczęście i czy przyjmie Zepsucie za kolejny przerzut – koszty poznaje później. Bierna Percepcja bez ogłaszania rzutu zapobiega metagamingowi.\n- **⁑ Długość broni** – zasada opcjonalna z podręcznika (s. 297).\n- **⁑ Nazwa Zalety Parująca:** autor proponuje „Defensywna” (ang. Defensive), by nie mylić jej z kategorią Broń Parująca i parowaniem.\n- **⁑ Pochodnia:** światło w promieniu 15 m przez 1 godzinę, materiał 1 s; w walce Broń Improwizowana, która przy Trafieniu Krytycznym daje **Podpalenie**.\n- **⁑ Rozmiar a przewaga liczebna:** większa istota liczy się jak dodatkowa osoba za każdy stopień różnicy Rozmiaru – tylko gdy jej strona i tak jest liczniejsza.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 10, "pageEnd": 11, "from": "Uber Podpowiedzi" }
+    ],
+    "see": ["stany-zadyszka", "walka-przewaga-liczebna", "uber-poradnik-mocna-glowa"]
+  },
+  {
+    "id": "uber-poradnik-mocna-glowa",
+    "title": "Uber Podpowiedzi – Mocna Głowa: Wstawienie, Abstynent, siła trunku",
+    "category": "umiejetnosci",
+    "kind": "zasada",
+    "tags": ["zasada opcjonalna", "alkohol", "karczma"],
+    "facts": { "Charakter": "zasady domowe autora (⁑)" },
+    "summary": "Wspólne picie często pojawia się w przygodach, a podstawowe zasady tylko karzą za alkohol. Autor dodaje korzyści:\n\n- **⁑ Wstawienie** – udany Test Mocnej Głowy: **+5 do Testów Ogłady** wobec pijących razem i **+5 do Testów Siły Woli**.\n- **⁑ Abstynent** – odmowa picia w grupie, gdzie picie jest rytuałem (krasnoludy, dokerzy): MG może dać karę do Ogłady. Odwrotnie – pijany wobec trzeźwych też może mieć karę.\n\n**⁑ Siła trunku** – modyfikator Testu Mocnej Głowy:\n\n| Trunek | Porcja | Modyfikator |\n|---|---|---|\n| słabe piwo | 0,5 l | +20 |\n| mocne piwo | 0,5 l | +10 |\n| wino, miód, szampan | 0,2 l | +10 |\n| brandy, nalewka | 0,2 l | +0 |\n| wódka, rum, bimber | 0,03 l | −10 |\n| piwo Bugmana i inne krasnoludzkie | 0,5 l | −20 |",
+    "refs": [
+      { "src": "uber-poradnik", "page": 10, "from": "Mocna Głowa [s.123]" }
+    ],
+    "see": ["umiejetnosc-mocna-glowa", "uber-poradnik-opcjonalne"]
+  },
+  {
+    "id": "uber-poradnik-usprawnienie-walk",
+    "title": "Uber Porady – jak usprawnić walkę przy stole",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry", "walka"],
+    "facts": { "Charakter": "porady dla MG" },
+    "summary": "1. Każdy zna ogólne zasady i zasady walki (rozdział V podręcznika, Pod Bronią s. 80 i 133) oraz cechy swojej broni, pancerza, Umiejętności i Talenty – absolutne minimum.\n2. Figurki lub mapy taktyczne – każdy widzi, kto gdzie stoi.\n3. Karty pomocy przy stole; karty Stanów z kostkami k6 jako liczniki poziomów.\n4. Tabele organizacji walki do śledzenia stanu walczących.\n5. **Grupowa Przewaga** z Pod Bronią – dwie pule zamiast Przewagi każdego walczącego, więcej taktyki.\n6. Każdy gracz planuje akcję w Turach innych – w swojej działa od razu.\n7. Liczenie PS i Obrażeń przyspiesza z doświadczeniem.",
+    "refs": [
+      { "src": "uber-poradnik", "page": 11, "from": "Usprawnienie Walk" }
+    ],
+    "see": ["walka-przewaga-grupowa", "uber-poradnik-opcjonalne"]
+  }
+]

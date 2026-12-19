@@ -430,3 +430,18 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 3 | Pechowe Splatanie | Treść skopiowana z „Krytycznego Splatania”. | Pominięto (zasady w wm-splatanie). |
 | 6 | Znaki Khorne'a, Nurgla, Tzeentcha | Listy Talentów po angielsku. | Zastąpiono oficjalnymi nazwami. |
 | 5–6 | Odległości | Jardy i stopy. | Zamieniono na metry (1 jard = 1 m, jak w podręczniku). |
+
+## Uber Poradnik – Mechanika v3.23 (uber-poradnik, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 5 | Koszt rozwinięć | Autor wskazuje niejasność tabeli (s. 47 podręcznika): 6. rozwinięcie za 10 PD (RAW), większość drużyn liczy 15 PD. | Zapisano jako uwagę w wpisie. |
+| 6 | Stan Zaskoczenie | Autor wskazuje sprzeczność w opisie Stanu w podręczniku (premia dla „każdego atakującego” a „mija po pierwszym ataku”). | Zapisano obie interpretacje. |
+| 9 | Obszar zaklęcia | Według autora I wydanie polskiego podręcznika przełożyło „diameter” jako promień (w wyd. III poprawione). | Zapisano jako uwagę. |
+| 11 | Zaleta Parująca | Autor proponuje nazwę „Defensywna” (ang. Defensive), by nie mylić jej z kategorią Broń Parująca. | Zapisano jako propozycję; w Kompendium nazwa oficjalna. |
+
+## Ściągi i karty bez nowej treści
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| – | Karty Pomocy (broń biała, zasięgowa, pancerze, drużyna, Stany), Stany PL 2023, Karty stanów, Karty Uber Pomocy, Bestiary 2.0 (EN) | Streszczenia Pod Bronią, podręcznika i zasad KMG albo oryginał już opracowanego przekładu. Oznaczenia 🏠 na kartach odpowiadają HR-013, HR-014 i HR-016. | Bez nowych wpisów; wpisane do „_pominiete” w sources.json. |
