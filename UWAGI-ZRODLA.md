@@ -245,3 +245,5 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 76 | Nawigacja w Laurëlorn | Odsyłacz „WFRP pg. 940” – podręcznik 2 ed. nie ma tylu stron (zapewne s. 94). | Pominięto numer strony. |
 | 64, 67 | Kopia Étoile de Chêne | S. 63–64 mówią, że kopię Tankreda ma być z ithilmaru i z Loren; s. 67 – że to dar Wysokich Elfów z 1601 KI znaleziony przez Tankreda. Nie jest to sprzeczność, ale źródło nie łączy wprost obu informacji. | Zapisano obie wersje przy właściwych lokacjach. |
 | 95, 96 | Tabela skażenia fauny | S. 95 odsyła do „Table 11.1: Fauna Corruption (pg. 114)”, s. 96 – do „Table 11.2: Fauna Corruption (pg. 86)”. | Do sprawdzenia przy rozdz. XI; odsyłacze ogólne („tabela skażenia fauny”). |
+| 109, 114, 117 | Tabele skażenia flory i fauny (cd.) | Obie tabele mają numer „11.1” (flora s. 109, fauna s. 114); s. 117 nazywa tabelę fauny „11.2”. Odsyłacz z s. 96 do „s. 86” jest błędny – tabela fauny jest na s. 114. | Wpisy nazywają tabele opisowo („skażenie flory”, „skażenie fauny”). |
+| 58, 116–117 | Cyanathair | S. 58: „trzykrotnie zniszczony i wskrzeszony”; s. 116–117: „zniszczony dwukrotnie”. | W BN zapisano obie wersje. |
