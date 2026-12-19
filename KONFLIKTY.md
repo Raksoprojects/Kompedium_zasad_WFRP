@@ -38,6 +38,7 @@ _Brak._
 
 - [Modyfikacje podstawki] **Niestabilny (Grupowa Przewaga)** – Pod Bronią, s. 135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Niestabilny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 339 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Niestabilny (Cecha Stworzenia, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 8 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
 
 ### cecha-stworzenia-odpornosc-na-magie
 

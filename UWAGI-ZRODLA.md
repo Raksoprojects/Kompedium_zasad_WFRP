@@ -385,3 +385,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 4–13 | Schematy cech | Cechy oznaczone ikonami szachowymi (krzyż, pionek, wieża, hetman), bez tekstu. | Odczytano z pozycji ikon w PDF i renderu. |
 | 14 | Opcja alternatywna Skazy apostaty | Autor opisał tylko Mananna, Morra i Myrmidię („zarys koncepcji”). | Zapisano jak w źródle. |
 | 10 | Kultysta Sigmara | Brak przecinka między „Atrakcyjny” a „Odporność Psychiczna”. | Zapisano jak w źródle. |
+
+## Bestiariusz 2.0 (bestiariusz2, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 1–9 | Cała treść | Wiele nazw Talentów, Cech i Stanów po angielsku (Gregarious, Step Aside, Wallcrawler, Painless, Spellcaster…) lub w nieoficjalnym przekładzie (Morderczy Cios, Brutalny, Mistrz, Elitarny, Nadrzewny, Ropiejąca rana, Ward…). | Zamieniono na nazwy z podręcznika; nazwa ze źródła zachowana w fakcie „W źródle”. |
+| 4–8 | Nagłówki Cech Stworzeń | Nagłówki dwujęzyczne, np. „Undead (Nieumarły)”, „Flight (Poziom) — Lot”, „Immunity (Mundane Attacks) — Odporność”. | Tytuły oficjalne (Ożywieniec, Latanie, Niewrażliwość). |
+| 4–8 | Cechy „zmienione względem wersji” | Część Cech to przeróbki Cech z podręcznika (Zionięcie, Demoniczny, Latanie, Magiczny, Rój, Ożywieniec, Niestabilny…). | Oznaczone jako warianty Cech oficjalnych. |
+| 6 | Aura Obłędu – tabela | Numery wierszy 7–9 rozbite w składzie na osobne linie. | Przywrócono w tabeli. |
+| 1–9 | Testy | Trudności „Ciężki (–20%)”, „Trudny (-10)” – w podręczniku Trudny (−20), Problematyczny (−10). „Daremny (−40/−50)” nie występuje w podręczniku. | Dwie pierwsze poprawione; „Daremny” zapisano jak w źródle. |
