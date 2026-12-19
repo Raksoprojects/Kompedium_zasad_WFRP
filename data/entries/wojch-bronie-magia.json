@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "wlasciwosc-wojch-ozywiona",
+    "title": "Ożywiona (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Broń drży i podskakuje w pochwie lub na wieszaku. Użyta w walce uspokaja się i działa normalnie. Jako Akcję możesz wydać jej myślowe polecenie, a broń wyleci z twojej dłoni, by walczyć z twoim wrogiem. Walczy w powietrzu tak długo, jak pozostajesz od niej w odległości nie większej niż twój Bonus z Siły Woli w jardach. Broń liczy się jako Stworzenie z Cechą Konstrukt, z Walką Wręcz i odpowiednią Umiejętnością Broni Białej równymi twoim. Ma Siłę 45, Wytrzymałość 50, Zwinność 60 oraz 18 Punktów Żywotności. Broń zachowuje wszystkie swoje Zalety, jest niewrażliwa na Rozbrojenie i Rany Krytyczne oraz korzysta z wszelkich zdobytych przez ciebie Talentów do walki wręcz, tak jakbyś kierował nią osobiście; nie możesz jednak przerzucać nieudanych Testów za pomocą Szczęścia ani innych podobnych efektów, chyba że osobiście dzierżysz broń. Jeśli Punkty Żywotności broni spadną do 0, staje się ona nieruchoma na k10 minut, ale wciąż można jej normalnie używać, jeśli ktoś ją podniesie.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 35, "from": "Ożywiona" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-wygnanie",
+    "title": "Wygnanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Wykuta w ogniu płonących kości i zahartowana we krwi Czarnoksiężnika Chaosu broń ta ma upiorny wygląd – jest wyposażona w kościaną rękojeść, a na jej ostrzu wyryto tańczące szkielety. Ilekroć trafi cel posiadający Cechę Stworzenia Niestabilny, ignoruje jego Bonus z Wytrzymałości i Punkty Pancerza, zmuszając wszelkie demony do powrotu do Krainy Chaosu, skąd nigdy już nie wrócą, albo uniemożliwiając wskrzeszenie wszelkich nieumarłych za pomocą Nekromancji.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 35, "from": "Wygnanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-zaczarowana",
+    "title": "Zaczarowana (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Niepodzielny", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Ta broń jest arogancka i nienawidzi swojego właściciela. Rozkoszuje się prowadzeniem swego „pana” ku zgubie z czystej złośliwości. Na początku każdej Rundy musisz wykonać ze swoją bronią Przeciwstawny Test Siły Woli. Broń ma Siłę Woli 50. Jeśli broń zwycięży, przejmuje kontrolę nad Akcją swojego właściciela i działa w sposób, jaki uzna za stosowny. Jeśli zwyciężysz ty, przejmujesz kontrolę nad bronią na czas tej Rundy i możesz jej używać według własnego uznania. Broń dodaje swój Bonus z Siły Woli jako dodatkowe Obrażenia do każdego ataku, bez względu na to, kto sprawuje nad nią kontrolę. Jeśli zwycięży dzierżący broń, dodajesz różnicę PS jako dodatkowe Obrażenia na czas tej Rundy.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 35, "from": "Zaczarowana" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-krwiopijca",
+    "title": "Krwiopijca (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Gdy się nią zamachnąć, broń Krwiopijca wydaje upiorny jęk, wywoływany przez jej puste w środku ostrze. Mimo nietypowej budowy jest tak samo wytrzymała jak broń, z której ją wykuto. Jeśli trafisz przeciwnika jej ząbkowaną krawędzią, broń łapczywie pije krew ofiary, zadając dodatkowe Rany równe twojemu Bonusowi z Siły, z pominięciem Bonusu z Wytrzymałości i Punktów Pancerza. Jeśli cel nie ma krwi, jak duchy czy szkielety, broń zadaje jedynie zwykłe Obrażenia, gdyż nie ma krwi do wypicia.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 36, "from": "Krwiopijca" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-oddech",
+    "title": "Oddech (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Ostrze pokrywa wytrawiony łuskowaty wzór, a rękojeść owinięto rekinią skórą. Dopóki dzierżący ją trzyma, zawsze może bezpiecznie oddychać, nawet pod wodą. Z tą bronią możesz oddychać pod wodą i zyskujesz niewrażliwość na trujące gazy. Ignorujesz też piżmo i inne dziwne, szkodliwe wonie, w tym te, które nakładają kary wywoływane przez stworzenia posiadające Cechę Dekoncentrujący.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 36, "from": "Oddech" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-lancuchowy-miecz",
+    "title": "Łańcuchowy Miecz (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta ciężka broń niemal zawsze jest mieczem, choć znane są rzadkie topory, którym nadano tę właściwość. Choć przypomina stosunkowo zwyczajne ostrze, ma złożoną rękojeść wyposażoną w dźwignię, a ostrze wysadzane jest zębami. Gdy dźwignię się naciśnie, zęby budzą się do życia, wirując i zgrzytając, i rozbryzgują wszędzie cuchnący olej. Zamiast zadawać Obrażenia, udany atak Łańcuchowym Mieczem może uszkodzić broń przeciwnika lub trafiony element pancerza o 1+PS, o które wygrywasz Test Przeciwstawny, o ile atakowany przedmiot nie jest magiczny. Broń zyskuje także Zalety Rąbiąca i Łamacz mieczy.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 36, "from": "Łańcuchowy Miecz" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-lodowy-podmuch",
+    "title": "Lodowy Podmuch (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Tę broń wykonano z jednego kolca wiecznego, nigdy nietopniejącego lodu, wydobytego z lodowca na skraju Krainy Chaosu. Raz na starcie, jako Akcję, możesz wydać broni psychiczny rozkaz, by uwolniła potężny wybuch zimna w promieniu tylu jardów, ile wynosi twoja Siła Woli. Jest to pocisk magiczny o Obrażeniach +9, który obejmuje wszystkich w Obszarze Działania równym twojemu Bonusowi z Siły Woli. Tego pocisku magicznego nie można rozproszyć, a każdy trafiony nim cel musi wykonać Wymagający (+0) Test Odporności albo otrzymuje Stan Oszołomienie. Ponadto trafione cele tracą wszystkie Stany Krwawienie, gdyż krew zamarza im w żyłach.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 36, "from": "Lodowy Podmuch" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-rozkaz",
+    "title": "Rozkaz (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Ta broń jest wspaniale wypolerowana i pokryta złowrogimi runami Demonicznego Języka Tajemnego. Broń zyskuje Zaletę Wyśmienity 3 i pozwala ci wydawać rozkazy i rozmawiać z innymi z większą biegłością. Gdy nią władasz, zyskujesz premię +10 do początkowej wartości Cechy Ogłada.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 36, "from": "Rozkaz" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-opanowanie",
+    "title": "Opanowanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Wzdłuż całej broni jarzą się tajemne runy, napełniając jej władającego pewnością siebie i ufnością, dając ci wolę, by walczyć dalej w imię swego pana. Gdy nią władasz, zyskujesz premię +20 do wszystkich Testów Opanowania.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 36, "from": "Opanowanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-stwor",
+    "title": "Stwór (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Różna", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Broń Stwora to kategoria Broni Chaosu obejmująca wiele różnych rodzajów broni, wykonanych w taki sposób, że zawierają elementy pochodzące od jakiejś okropności Starego Świata. Zwykle oznacza to wkomponowanie części bestii albo użycie jej esencji podczas wytwarzania.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 36, "from": "Stwór" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-smiercionosca",
+    "title": "Śmiercionośca (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Gdy tę broń kuto, zahartowano ją we krwi i duchu jakiegoś stworzenia, zaszczepiając w niej głód kolejnych. Jeśli broń trafi stworzenie, do którego jest dostrojona, cel musi zdać Wymagający (+0) Test Odporności albo zostaje natychmiast uśmiercony i obrócony w kupkę drobnego, czarnego pyłu. Tę broń można dostroić tylko do wymienionych stworzeń: Zwierzęta (Niedźwiedzie, Dziki, Psy, Konie, Pająki, Jednorożce, Wilki itp.), Zwierzoludzie, Demony, Krasnoludy, Elfy, Duchy, Ghule, Olbrzymy, Gobliny, Gryfy, Niziołki, Hipogryfy, Ludzie, Jaszczuroludzie, Mantikory, Mutanci, Ogry (w tym Smocze Ogry), Orkowie, Rośliny (w tym Driady i Drzewce), Skaveny, Czarujący, Squigi, Trolle, Nieumarłe Konstrukty (Szkielety, Upiory, Zombie itp.), Wampiry, Zmiennokształtni (Dzieci Ulryka i Skórowilki) oraz Wiwerny.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Śmiercionośca" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-zadza-smierci",
+    "title": "Żądza Śmierci (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Wykuta w płomieniach płonących serc, ta broń łaknie smaku krwi z serca. Ostrze ma jaskrawoczerwony połysk i zwiększa bojową sprawność władającego. Gdy nią władasz, zyskujesz premię +10 do początkowej wartości Cechy Walka Wręcz.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Żądza Śmierci" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-odchylenie",
+    "title": "Odchylenie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "To dziwne ostrze jest upstrzone pęcherzykami powietrza i wydaje się wyjątkowo lekkie. Broń zyskuje Zalety Poręczny i Parująca. Jeśli władający przyjmie postawę do parowania, może spróbować sparować pojedynczy atak dystansowy, jeśli jest to strzała, bełt lub broń miotana. Ponadto możesz tą bronią przeciwstawiać się nadlatującym pociskom w twojej linii wzroku. Wykonaj Przeciwstawny Test Broni Białej/Umiejętności Strzeleckich przeciwko pociskom używanym przeciw tobie, takim jak strzały, bełty i broń miotana. Broń zasięgowa z Zaletą Prochowa ignoruje ten efekt.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Odchylenie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-degeneracja",
+    "title": "Degeneracja (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "To ostrze wygląda na zgniłe i ropiejące, jakby wykuto je z litego zepsucia i plugastwa. Gdy trafia wroga, zostawia w nim cząstkę siebie. Cele trafione tą bronią otrzymują k10 Ran na koniec każdej Rundy, pomniejszone o Bonus z Wytrzymałości, ale nie mniej niż 1. Kolejne trafienia tą bronią dodają +1 do otrzymywanych Obrażeń; tak więc trzy trafienia tego samego celu skutkują otrzymaniem 1k10+2 Obrażeń. Efekt broni trwa przez liczbę Rund równą Bonusowi z Wytrzymałości władającego i nie przedłuża się przy kolejnych trafieniach. Gdy efekt minie, cel staje się niewrażliwy na jego działanie na 24 godziny.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Degeneracja" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-odczarowanie",
+    "title": "Odczarowanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Tę broń wykonano z czarnego żelaza, ozdobiono cyzelowanym brązem i szkarłatnymi runami. Co dziwne, rzuca czerwony cień. Gdy zostanie użyta przeciw stworzeniu posiadającemu Cechy Demoniczny, Magiczny lub Rzucanie Czarów, cel otrzymuje przy Trafieniu Krytycznym dwie Rany Krytyczne zamiast jednej. Cel nie może Krytycznie Odbić tych Trafień Krytycznych.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Odczarowanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-zakleta",
+    "title": "Zaklęta (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Niepodzielny", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Ta broń jest zaklęta i znakomicie wykonana. Na całej jej długości migocą blade runy w barwie boga, z którym władający jest najmocniej związany — niebieskiej dla Tzeentcha, czerwonej dla Khorne’a, zielonej dla Nurgle’a i purpurowej dla Slaanesha. Broń zyskuje Zalety Wyśmienity i Szybka albo usuwa wszelkie Wady Powolna lub Ciężka, które broń by miała, lecz wtedy nie daje Zalety Szybka. Ponadto, jeśli jest to broń sieczna, taka jak sztylet czy miecz, ignoruje PP każdego pancerza z Wadą Wrażliwe punkty.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Zaklęta" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-oslabienie-s37",
+    "title": "Osłabienie (s. 37) (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta broń ma chorobliwie żółty odcień i w ogóle nie przypomina stali. Gdy trafi przeciwnika, przeklina go, wycinając mu w ciele runę Nurgle’a i trwale obniżając jego Cechę Wytrzymałość o 10. Klątwę można rozproszyć, wykonując Rozszerzony Test Języka (Magicznego), wymagający liczby PS równej Bonusowi z Siły Woli władającego. Kolejne trafienia nie wywołują dodatkowych efektów.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Osłabienie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-hipnotyzujaca",
+    "title": "Hipnotyzująca (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Tę broń wypolerowano do niemożliwie jasnego połysku. Użyta w walce działa hipnotycznie i dezorientuje przeciwników. Każdy wróg, który atakuje władającego w walce wręcz albo wykonuje atak dystansowy w promieniu tylu jardów od władającego, ile wynosi jego Siła Woli, musi zdać Wymagający (+0) Test Opanowania albo otrzymuje karę –10 do trafienia cię w walce, gdyż blask broni rozprasza go i przytłacza. Ponadto dotknięte cele tracą 1 Przewagę na koniec każdej Rundy.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Hipnotyzująca" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-zanikanie",
+    "title": "Zanikanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Bardzo Trudny (–30)", "Koszt materiałów": "30 ZK", "Wymagane PS": "30" },
+    "summary": "Tę broń wykonano z egzotycznego białego metalu. Chwilami zdaje się rozpływać, stając się jedynie smużką dymu. Broń zyskuje Zaletę Szybka i jest niewrażliwa na Zaletę Łamacz mieczy oraz Talent Rozbrojenie. Trafieni tą bronią muszą zdać Wymagający (+0) Test Siły Woli albo obniżać każdą Cechę o 5 na koniec każdej Rundy przez k10 Rund, gdyż zaczynają zanikać w nicość. Jeśli którakolwiek z Cech celu spadnie do 0 lub niżej, cel całkowicie znika, wciągnięty do Krainy Chaosu. Jeśli cel zdoła przetrwać to doświadczenie, wszystkie nagromadzone kary znikają po 24 godzinach. Kolejne trafienia nie wywołują dodatkowych efektów.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 37, "from": "Zanikanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-zajadlosc",
+    "title": "Zajadłość (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Wykuta ze zbroi poległego Czempiona Khorne’a, ta broń pulsuje plugawą, podsycaną furią energią. Gdy nią władasz, zyskujesz jeden Darmowy Atak na Rundę.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Zajadłość" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-ognisty-podmuch",
+    "title": "Ognisty Podmuch (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ten miecz wykuto z pojedynczego niebieskiego płomienia uwięzionego w migoczącym ostrzu z czarnego żelaza. Raz na starcie, jako Akcję, możesz wydać broni psychiczny rozkaz, by uwolniła potężny wybuch bezbożnego niebieskiego ognia w promieniu tylu jardów, ile wynosi twoja Siła Woli. Jest to pocisk magiczny o Obrażeniach +9, ignorujący pancerz, który obejmuje wszystkich w Obszarze Działania równym twojemu Bonusowi z Siły Woli. Tego pocisku magicznego nie można rozproszyć, a każdy trafiony nim cel otrzymuje Stan Podpalenie. Ponadto, jeśli Postać rozmiaru małego lub większego zostanie sprowadzona do 0 Żywotności przez to zaklęcie albo w czasie, gdy cierpi z powodu Stanu Podpalenie zadanego przez tę broń, rzuć 1k10. Przy wyniku 9 z wrzeszczącego ciała Postaci wydzierają się pazurami dwa Niebieskie Horrory, zabijając ją przy tym.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Ognisty Podmuch" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-plomien",
+    "title": "Płomień (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta broń po dobyciu wybucha niebieskimi i różowymi płomieniami — na jej bokach rozbłyskują niebieskie runy. Płomień daje tyle samo światła co pochodnia; co więcej, nie da się go ugasić, zdmuchnąć ani w żaden inny sposób stłumić, nawet jeśli broń zostanie całkowicie zanurzona w wodzie. Po udanym trafieniu cel otrzymuje 1 Stan Podpalenie.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Płomień" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-lot",
+    "title": "Lot (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Rękojeść tej broni wykonano z kości skrzydeł orła. Gdy władasz tą bronią, zyskujesz Cechę Stworzenia Latanie (Zwinność). Jeśli masz dobytą broń, twoja wartość Latania wzrasta o twoją szybkość Biegu w jardach — na przykład Postać o Szybkości 4 może dodać 16 do swojej wartości Latania.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Lot" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-zamrozenie",
+    "title": "Zamrożenie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Bardzo Trudny (–30)", "Koszt materiałów": "30 ZK", "Wymagane PS": "30" },
+    "summary": "Ta broń jest poszczerbiona i popękana, gdyż wykuto ją na kowadle z lodu, rozgrzano w nie-płomieniu szronu, a następnie zahartowano w sadzawce płynnego ognia. Cele otrzymują Stan Oszołomienie za każde pełne 5 Ran zadanych tą bronią, przy czym udane trafienie zawsze daje co najmniej 1 Stan Oszołomienie. Ponadto, jeśli Postać zostanie sprowadzona tą bronią do 0 Żywotności, na zawsze zamienia się w zamarzły posąg, gdyż krew zamarza jej w ciele — uwięziona na wieki jako ponura parodia samej siebie. Posągu nie da się rozmrozić niemagicznymi sposobami.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Zamrożenie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-lsnienie",
+    "title": "Lśnienie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "To ostrze magicznie wypolerowano obdartą skórą Demonetek, nadając mu doskonałe wykończenie. W walce broń emanuje oślepiającym światłem, osłabiając zdolności bojowe innych. W każdej Rundzie wszyscy wrogowie w promieniu tylu jardów od władającego, ile wynosi jego Bonus z Siły Woli, muszą zdać Wymagający (+0) Test Opanowania albo otrzymują 1 Stan Oślepienie i otrzymują 1 Stan Oślepienie na początku każdej Rundy, jak pod wpływem zaklęcia Olśnienie, przez cały czas trwania walki. Gdy Test zostanie zdany, cele nie otrzymują już kolejnych Stanów Oślepienie i są niewrażliwe na działanie tej broni przez 24 godziny.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Lśnienie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-siekanie",
+    "title": "Siekanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Poszarpaną krawędź tej straszliwej broni zaklęto tak, by raz po raz wbijała się w zadawane przez siebie rany. Ta broń musi być jakimś toporem. Zyskuje Zaletę Rąbiąca, jeśli jeszcze jej nie miała; ponadto w Rundzie następującej po udanym trafieniu celu wszystkie twoje ataki przeciw tym samym przeciwnikom, których trafiłeś, traktuje się tak, jakby miały Zaletę Druzgocząca. Ten efekt ignoruje Wadę broni Ciężka na potrzeby Zalety Druzgocząca, lecz wyłącznie Zalety Druzgocząca.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Siekanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-nienawisc",
+    "title": "Nienawiść (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Tę broń wykuto na umyśle i duszy określonego stworzenia, zaszczepiając w broni głęboką i nieprzemijającą nienawiść. Gdy władasz tą bronią, zyskujesz Psychologię Nienawiść wobec stworzenia, do którego broń jest dostrojona. Gdy jesteś pod wpływem Nienawiści i walczysz ze wskazanym stworzeniem, zyskujesz premię +10 do Cech Walka Wręcz i Siła oraz jeden Darmowy Atak przeciw niemu na Rundę. Tę broń można dostroić tylko do wymienionych stworzeń: Zwierzęta (Niedźwiedzie, Dziki, Psy, Konie, Pająki, Jednorożce, Wilki itp.), Zwierzoludzie, Demony, Krasnoludy, Elfy, Duchy, Ghule, Olbrzymy, Gobliny, Gryfy, Niziołki, Hipogryfy, Ludzie, Jaszczuroludzie, Mantikory, Mutanci, Ogry (w tym Smocze Ogry), Orkowie, Rośliny (w tym Driady i Drzewce), Skaveny, Czarujący, Squigi, Trolle, Nieumarłe Konstrukty (Szkielety, Upiory, Zombie itp.), Wampiry, Zmiennokształtni (Dzieci Ulryka i Skórowilki) oraz Wiwerny.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Nienawiść" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-wycie",
+    "title": "Wycie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta poczerniała broń wydaje niskie, nieziemskie wycie, odbierające ducha wszystkim, którzy je słyszą. Po jej dobyciu zyskujesz Cechy Strach 1 i Dekoncentrujący, dopóki broń pozostaje dobyta.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 38, "from": "Wycie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-miotanie",
+    "title": "Miotanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta broń ma nienaturalne wyważenie i ciężar. Można jej używać jako Broni Miotanej, o zasięgu w jardach równym twojemu BSx3, korzystając z Cechy Umiejętności Strzeleckie lub Umiejętności Broń Zasięgowa (Rzucana), jeśli używasz jej do ataku dystansowego. Co więcej, broń nie traci żadnej ze swoich Zalet w ataku dystansowym, nawet jeśli nie masz wyszkolenia w Broni Zasięgowej (Rzucanie). Jako Akcję Darmową możesz w myślach rozkazać broni, by do ciebie wróciła. Jeśli trafi cel, wyrywa się z rany ofiary, zadając k10 Obrażeń pomniejszonych o Wytrzymałość i Punkty Pancerza, ale nie mniej niż 1, i wraca ci do ręki. W przeciwnym razie broń leży tam, gdzie upadła.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Miotanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-iluzja",
+    "title": "Iluzja (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Bardzo Trudny (–30)", "Koszt materiałów": "30 ZK", "Wymagane PS": "30" },
+    "summary": "Ta broń jest pokryta rzeźbionymi runami, a jej głowicę wykonano ze zmniejszonej głowy Szarego Czarodzieja. Dopóki jest w twoim posiadaniu, tworzy iluzję normalności, która całkowicie ukrywa wszystkie twoje mutacje i inne dziwne cechy, przez co wydajesz się zupełnie zwyczajnym przedstawicielem swojej rasy i płci. Pod wpływem tego efektu nie korzystasz z dobrodziejstw żadnych Cech Strach ani Groza pochodzących z mutacji. Automatycznie zwodzisz każdego, kto nie ma Talentu Percepcja Magiczna. Ci, którzy go mają, muszą zdać Bardzo Trudny (–30) Test Percepcji, aby dostrzec iluzję. Iluzji nie można rozproszyć.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Iluzja" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-nietykalnosc",
+    "title": "Nietykalność (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Bardzo Trudny (–30)", "Koszt materiałów": "30 ZK", "Wymagane PS": "30" },
+    "summary": "Zahartowana we krwi dzielnych i szlachetnych mężów i obmyta łzami ich ukochanych, ta broń czyni swego władającego niemal niezniszczalnym. Jesteś całkowicie niewrażliwy na Obrażenia od niemagicznego zimna, chorób, ognia, elektryczności i trucizn, w tym od ataków zionięciem potworów, i ignorujesz wszelkie Stany Podpalenie, Zatrucie lub Oszołomienie, które otrzymałbyś w wyniku takich ataków.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Nietykalność" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-bezkarnosc",
+    "title": "Bezkarność (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Niepodzielny", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta odrażająca broń ma głowicę i rękojeść wykonane z żeber i wciąż żywego serca sługi Chaosu, który zawiódł. Po dobyciu broń daje ci Cechę Twardziel 2. Tych Ran nie traci się jako pierwszych, a jeśli broń zostanie schowana lub upuszczona, wszystkie otrzymane Rany nadal obowiązują.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Bezkarność" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-inteligencja",
+    "title": "Inteligencja (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Tę broń wykuto z czaszek dwóch płaczących uczonych i zahartowano w płomieniach ich cennych, zakazanych ksiąg. Gdy nią władasz, zyskujesz premię +10 do początkowej wartości Cechy Inteligencja.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Inteligencja" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-smagniecie",
+    "title": "Smagnięcie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "To ostrze wykonano z żywego metalu i zręcznie nadano mu kształt węża lub języka. Jako Akcję Darmową ta dziwaczna broń może przemienić się w bicz, jeśli jest bronią sieczną, jak miecz lub rapier. Po przemianie zyskuje parametry i Zalety Oręża bicza, przy czym jej Obrażenia zwiększają się do poziomu pierwotnej postaci broni. Ponadto bicz zyskuje jedną wybraną przez władającego Zaletę pierwotnej postaci broni. Na przykład jeśli w bicz przemieni się rapier, bicz może zyskać Zaletę Szybka lub Nadziewająca. Tę właściwość mogą otrzymać tylko jednoręczne ostrza. Bicz nie traci żadnej ze swoich Zalet w ataku dystansowym, nawet jeśli nie masz wyszkolenia w Broni Zasięgowej (Plącząca).",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Smagnięcie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-dowodzenie",
+    "title": "Dowodzenie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Niepodzielny", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "W tej broni zamieszkuje nieśmiertelny duch potężnego śmiertelnego wojownika. Gdy dobędziesz jej podczas bitwy, zyskujesz Cechę Przywódca. Gdy broń zostanie schowana lub upuszczona albo gdy nie toczy się żadna walka, tracisz Cechę Przywódca.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Dowodzenie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-lewitacja",
+    "title": "Lewitacja (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta pusta w środku broń brzęczy dźwiękiem uwięzionych w niej nieśmiertelnych os. Gdy nią władasz, możesz unosić się w powietrzu na wysokości do wartości twojej Szybkości w jardach nad ziemią, poruszać się w trakcie unoszenia z pełną Szybkością i unikać Obrażeń od upadku, bezpiecznie opadając na ziemię. Dotknięcie kogoś bronią pozwala ci przenieść efekt unoszenia na jedno stworzenie o równym lub mniejszym Rozmiarze na liczbę minut równą twojej Sile Woli. Dopóki efekt trwa, nie możesz używać efektu unoszenia broni na sobie; broni można jednak nadal normalnie używać w walce.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Lewitacja" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-obled",
+    "title": "Obłęd (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta purpurowo-brązowa broń rechocze, gdy się nią zamachnąć. W broń wprawiono kostki palców tuzina rozszalałych szaleńców. Po udanym trafieniu cel musi zdać Problematyczny (–10) Test Opanowania albo otrzymuje 1 Stan Panika.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Obłęd" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-pochlanianie-magii",
+    "title": "Pochłanianie Magii (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Wykuta z grzebieniastego kręgosłupa jednego z Cielesnych Ogarów Khorne’a, oprawiona w żelazo i brąz i zahartowana w moczu przerażonego Czarodzieja, ta broń potrafi pochłaniać magię. Po dobyciu broń może pochłonąć jedno zaklęcie o PZ 8 lub niższym, które obiera za cel lub dotyka ciebie, jej pana. Zaklęcie zostaje zamknięte w broni i może pozostać uwięzione przez liczbę Rund równą twojemu Bonusowi z Siły Woli, zanim zostanie gwałtownie uwolnione. Jako Akcję władający może w kolejnych Rundach odesłać zaklęcie z powrotem w rzucającego. Pochłonięte zaklęcie zachowuje PS, wyniki Krytycznego Rzucenia oraz efekty Nadczarowania, jakie miało w chwili rzucenia. Nie możesz pochłaniać kolejnych zaklęć, dopóki w broni jest zamknięte zaklęcie.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 39, "from": "Pochłanianie Magii" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-niszczyciel-magii",
+    "title": "Niszczyciel Magii (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta pokryta runami obsydianowa broń jest zmorą czarujących i kapłanów na całym świecie. Po udanym trafieniu trafione cele otrzymują karę –10 do Umiejętności Język (Magiczny) lub Modlitwa na k10 godzin. Kolejne ataki kumulują się, aż do kary maksymalnie –50.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Niszczyciel Magii" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-magiczna-moc",
+    "title": "Magiczna Moc (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "W tej broni tętnią fioletowe impulsy energii. Jeśli masz Umiejętność Język (Magiczny), możesz wykonać specjalny rzut na rzucanie czaru, aby tymczasowo zwiększyć moc broni. Jako Akcję możesz wykonać Wymagający (+0) Test Języka (Magicznego), przy czym każdy PS zwiększa Obrażenia broni o +1. Efekt trwa przez liczbę Rund równą twojemu Bonusowi z Inteligencji i nie możesz podjąć kolejnego Testu rzucania na swoją broń, dopóki efekt się nie skończy. Barwa broni zmienia się, odzwierciedlając Wiatry Magii, które ją wzmacniają.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Magiczna Moc" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-odbicie-magii",
+    "title": "Odbicie Magii (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta broń wygląda na prymitywnie wykonaną, zardzewiałą i niedokończoną. Jednak użyta przeciw czarującemu ujawnia swą prawdziwą moc. Ten miecz potrafi odbić każdy pocisk magiczny wymierzony w ciebie z powrotem w jego rzucającego. Możesz przeciwstawiać się nadlatującym pociskom magicznym w twojej linii wzroku, wykonując Przeciwstawny Test Broni Białej przeciwko PS, z jakim rzucono pocisk magiczny, i trafiając go w locie. Jeśli ci się uda, pocisk magiczny zostaje odrzucony w swojego rzucającego, zadając mu pełne Obrażenia, jakie zadałby tobie. Jeśli ci się nie uda, pocisk magiczny trafia cię normalnie. Pociskom magicznym o działaniu obszarowym również można się przeciwstawić.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Odbicie Magii" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-potega",
+    "title": "Potęga (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta krwistoczerwona broń pulsuje własnym życiem. Gdy zostanie sparowana, ostrze tryska krwią, jakby było ranne. Gdy jest dobyta, zyskujesz premię +3 do Bonusu z Siły w atakach wręcz, gdy jesteś w stanie Szału Bojowego, zamiast +1.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Potęga" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-potezny-cios",
+    "title": "Potężny Cios (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Wykonane z żebra Demona, to tępe, nienaostrzone ostrze skrywa niesamowitą moc. Raz na starcie, jako Akcję Darmową, możesz przywołać esencję Demona, aby na jedną Rundę podwoić swoją Cechę Siła, maksymalnie do 100 Siły. Efekt kończy się na początku twojej następnej tury.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Potężny Cios" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-pozeracz-umyslow",
+    "title": "Pożeracz Umysłów (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "To przezroczyste ostrze przecinają wzdłuż niebieskie żyły. Łaknie myśli i uczuć swoich ofiar. Gdy ta broń trafi przeciwnika, nie zadaje Obrażeń; zamiast tego każde trafienie obniża Cechy Inteligencja, Siła Woli i Ogłada ofiary o 5. Przy Trafieniu Krytycznym, zamiast zadawać Ranę Krytyczną, Cechy celu obniżają się o 10 zamiast o 5. Jeśli którakolwiek z Cech celu spadnie do 0 lub niżej, dusza ofiary zostaje pożarta przez broń, pozostawiając po sobie usychającą skorupę. Jeśli cel zdoła przetrwać to doświadczenie, wszystkie nagromadzone kary znikają po jednym dniu.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Pożeracz Umysłów" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-posepnosc",
+    "title": "Posępność (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Ta czarna broń wydaje się odłamkiem nocnego, gwiaździstego nieba, upstrzonym iskrzącymi się drobinkami światła. Po udanym trafieniu cel ogarnia smutek i melancholia, przez co otrzymuje karę –1 PS do wszystkich Testów przez liczbę Rund równą swojemu Bonusowi z Ogłady. Kolejne trafienia się kumulują.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Posępność" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-mutowanie",
+    "title": "Mutowanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta broń wygląda, jakby w całości wykonano ją z pulsującego ciała, a tuż pod jej plugawą skórą tańczą żyły. Gdy zostanie sparowana, broń wydaje z siebie przerażający wrzask i krwawi. Cele trafione tą bronią muszą zdać Problematyczny (–10) Test Odporności albo otrzymują 1 Mutację z Tabel Mutacji Tzeentcha zamieszczonych w Wróg w Cieniu – Towarzysz.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Mutowanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-parowanie",
+    "title": "Parowanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Broń Parująca ma poszczerbione ostrze przeznaczone do zatrzymywania ciosów. Broń zyskuje Zalety Parująca, Poręczny i Praktyczny 3. Jeśli jest to broń sieczna — jak miecz, sztylet czy rapier — zyskuje także Zaletę Łamacz mieczy.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Parowanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-przeszycie",
+    "title": "Przeszycie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Jak wiele broni Chaosu, to ostrze pragnie krwi swoich ofiar. Przypomina przerośnięty cierń i wije się, przenikając przez pancerz. Ta broń musi być ostrzem, gdyż zyskuje Zalety Szybka, Nadziewająca i Precyzyjna. Przy Trafieniu Krytycznym ta broń ignoruje Krytyczne Odbicia.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Przeszycie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-zaraza",
+    "title": "Zaraza (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Tę broń zakaziła straszliwa, zrodzona z Chaosu choroba. Gdy ją kuto, kowal sprawdzał jej ostrość, wbijając ją w skrępowanych, chorych Mutantów. Przy Trafieniu Krytycznym broń natychmiast zaraża ofiarę Krwawą Zgnilizną (Podręcznik podstawowy WFRP 4ed, strona 186).",
+    "refs": [
+      { "src": "woj-chaosu", "page": 40, "from": "Zaraza" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-jadowity",
+    "title": "Jadowity (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ostrze tej broni ma jaskrawozieloną barwę. Zahartowane w jadzie skorpiona, stało się toksyczne. Broń zyskuje Zaletę Nadziewająca, a twoje ataki liczą się jako posiadające Cechę Jad (Wymagający).",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Jadowity" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-ochrona",
+    "title": "Ochrona (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Gdy się je uchwyci, to dziwne, różowe ostrze wytwarza migoczący dysk pulsujący różową energią, który zwiększa twoje możliwości obronne. Gdy broń jest dobyta, zyskujesz +1 PP we wszystkich lokacjach. Ten PP można wykorzystać do Odbicia Trafienia Krytycznego, lecz energia potrzebuje k10 godzin, by się zgromadzić i przywrócić utracony PP.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Ochrona" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-relikwia",
+    "title": "Relikwia (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Niepodzielny", "Trudność": "Bardzo Trudny (–30)", "Koszt materiałów": "30 ZK", "Wymagane PS": "30" },
+    "summary": "Podczas wykuwania tej broni nasycono ją sproszkowanymi szczątkami istoty głęboko dobrej i szlachetnej. Co niesamowite, zamiast być wypaczoną i złą, broń ta jest w jakiś sposób cnotliwa i święta. Zapewnia ci Cechę Elita w walce ze Sługami Chaosu: Zwierzoludźmi, Kultystami Chaosu, Wojownikami Chaosu, Spaczonymi Zwierzętami, Spaczonymi Potworami, Demonami i Mutantami. Co więcej, za każdy tydzień, przez który broń pozostaje w twoim posiadaniu, musisz zdać Wymagający (+0) Test Siły Woli albo tracisz losową mutację oraz k10 Punktów Zepsucia. Jeśli ty, władający bronią, stracisz wszystkie mutacje i jakimś cudem przeżyjesz, zostajesz uwolniony z jarzma Chaosu i możesz powrócić do krain, w których się urodziłeś. Jeśli broń całkowicie pozbawi cię Punktów Zepsucia i mutacji, ulega zniszczeniu, dopełniwszy swego świętego dzieła. Dopóki broń jest w twoim posiadaniu, nie możesz zyskiwać Punktów Zepsucia ani mutacji. Nie odstąpi cię na krok, aktywnie odrzucając innych władających i wracając do twojego ekwipunku własnymi, magicznymi sposobami, dopóki w pełni nie oczyści cię ze skazy Chaosu.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Relikwia" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-niezlomnosc",
+    "title": "Niezłomność (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta broń jest niezwykle mocna, wykonana z doskonałego metalu bez najmniejszej skazy. Zyskuje Zaletę Niełamliwa. Gdy nią władasz, zyskujesz premię +10 do początkowej wartości Cechy Wytrzymałość.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Niezłomność" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-riposta",
+    "title": "Riposta (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Pośrodku jelca tego smukłego ostrza osadzone jest żywe oko. To chytre, przebiegłe oko, które łypie lubieżnie na swojego właściciela. Broń ta musi być jednoręcznym mieczem, sztyletem lub rapierem. Gdy jest dobyta, zapewnia ci Cechę Czempion.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Riposta" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-swietosc",
+    "title": "Świętość (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Wykuta z rozpaczy tych, którzy nie mogą umrzeć, i oczyszczona modlitwami tych, którzy lękają się śmierci, broń ta ma wielką moc przeciwko żywym trupom. Ataki tą bronią liczą się jako posiadające Zaletę Przebijająca przeciwko stworzeniom z Cechą Ożywieniec",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Świętość" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-dzikosc",
+    "title": "Dzikość (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "W tej plugawej, wykrzywionej broni zamknięty jest obłąkany umysł Berserkera, uwięziony w niej, gdy hartowano ją w jego krwi. Gdy jesteś w Szale Bojowym, twoje ataki w walce wręcz zyskują +1 do Obrażeń za każdego przeciwnika, którego zabijesz podczas Szału Bojowego, aż do końca jego trwania. Gdy czas trwania dobiegnie końca, Obrażenia twoich ataków w walce wręcz wracają do normy.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Dzikość" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-wrzask",
+    "title": "Wrzask (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Ostrze tego miecza wykuto tak, by przypominało wykrzywioną, wrzeszczącą twarz. Broń ta musi mieć ostrze, jak miecz albo zweihänder. Gdy zostaje dobyta, wydaje z siebie piekielny wrzask, od którego krwawią uszy tych, którzy go słyszą. Broń zapewnia władającemu Cechę Dekoncentrujący. Na końcu swojej tury rzuć k10. Przy wyniku 8 wszystkie cele (przyjaciele i wrogowie) objęte działaniem Cechy Dekoncentrujący otrzymują 1 Stan Krwawienie oraz Stan Ogłuszenie, gdy z uszu leje im się krew.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Wrzask" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-skowyt",
+    "title": "Skowyt (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Wkrótce po ukończeniu tej broni jej twórca obmył ją łzami młodych kobiet i dzieci, przez co metal pociemniał. Raz na starcie, jako Akcję Darmową, możesz rozkazać broni wydać straszliwy, zawodzący skowyt, który jest męczarnią dla wszystkich, którzy go słyszą. Wszystkie stworzenia (przyjaciele i wrogowie) znajdujące się w promieniu tylu jardów od ciebie, ile wynosi twój Bonus z Ogłady, zostają natychmiast porażone przytłaczającym skowytem, a ich przeciążone mózgi sączą krew przez oczy, uszy i usta. Ofiary muszą wykonać jeden rzut w tabeli Rany Krytyczne Głowy. Wyniki obowiązują zgodnie z opisem, z tym że nie występują złamania kości. Opisy należy odpowiednio zmienić, uwzględniając fakt, że nie padł żaden fizyczny cios.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Skowyt" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-spiew",
+    "title": "Śpiew (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Broń ta wygląda, jakby była zrobiona ze szkła, a w jej wnętrzu znajduje się bladoniebieski płyn. Gdy broń zostaje dobyta, płyn zaczyna bulgotać, a z broni dobywa się niesamowita pieśń. Gdy broń jest dobyta, wszystkie żywe stworzenia w promieniu tylu jardów, ile wynosi Bonus z Ogłady, muszą zdać Wymagający (+0) Test Opanowania w każdej Rundzie, inaczej będą zmuszone na początku swojej następnej tury wykorzystać swój Ruch na marsz w stronę broni. Dopóki pozostają zauroczone śpiewem, na końcu Rundy wszystkie objęte nim cele muszą zdać Wymagający (+0) Test Siły Woli, inaczej otrzymują Stan Zaskoczenie, gdyż są całkowicie zahipnotyzowane przez broń i ignorują wszystko inne wokół siebie.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 41, "from": "Śpiew" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-odretwienie",
+    "title": "Odrętwienie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Broń tę nasycono esencją duszy skradzionej śpiącemu starcowi i wykuto na grzbiecie gnuśnego młodzieńca. Gdy broń trafi przeciwnika, zamiast zadać Obrażenia, może przy każdym trafieniu obniżyć Cechę Zwinność ofiary o 10. Jeśli Zwinność celu spadnie do 0 lub niżej, ofiara zostaje sparaliżowana na k10 godzin i liczy się jako Bezbronny Cel. Gdy paraliż minie, Zwinność stworzenia zostaje przywrócona.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 42, "from": "Odrętwienie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-rzez",
+    "title": "Rzeź (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Broń ta jest pokryta wżerami i rysami, naznaczona licznymi szczerbami i wgnieceniami. Gdy jest dobyta, zapewnia władającemu Talent Zabójca. Gdy zabijesz w walce wręcz stworzenie o Rozmiarze (Duży) lub większym, zyskujesz na k10 Rund premię +10 do Cech Walka Wręcz i Siła. Efekt ten się kumuluje.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 42, "from": "Rzeź" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-sen",
+    "title": "Sen (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Broń tę wykuto z żywej ciemności i bezmyślnych szeptów Demonów. Jako Akcję możesz zmusić jedno żywe stworzenie znajdujące się w promieniu tylu jardów, ile wynosi twój Bonus z Siły Woli, by zapadło w głęboki sen na k10 godzin, otrzymując Stan Utrata Przytomności. Cel może przeciwstawić się temu efektowi Wymagającym (+0) Testem Siły Woli. Jeśli cel oprze się zaklęciu broni albo przebudzi się ze snu, przez 24 godziny jest odporny na jej działanie. Cel nie obudzi się ze snu, dopóki nie zostanie zaatakowany. Podczas snu ofiara cierpi straszliwe koszmary i zyskuje 1 Punkt Zepsucia.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 42, "from": "Sen" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-sluz",
+    "title": "Śluz (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Z tego cuchnącego, zielonego ostrza kapie śluz. Po udanym trafieniu żywego stworzenia cel musi zdać Problematyczny (–10) Test Odporności, inaczej dostaje gwałtownych mdłości, wyrzucając zawartość żołądka w powietrze i otrzymując 1 Stan Oszołomienie oraz Stan Powalenie. Jeśli stworzenie posiada Cechę Demoniczny, zwymiotowana zawartość formuje się w Szlam Chaosu o jeden Rozmiar mniejszy od stworzenia, z którego została wyrzucona.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 42, "from": "Śluz" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-zaklecie",
+    "title": "Zaklęcie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Bardzo Trudny (–30)", "Koszt materiałów": "30 ZK", "Wymagane PS": "30" },
+    "summary": "Jeśli wsłuchasz się uważnie w tę broń, usłyszysz słabe krzyki uwięzionego w niej Czarodzieja. Jako Akcję możesz rozkazać Czarodziejowi wewnątrz rzucić dowolne zaklęcie z Tradycji Tzeentcha (Kompendia Wróg w Cieniu i Śmierć na Reiku, odpowiednio strony 79–83 i 98–100). Czarodziej liczy się jako Poplecznik z Profesją Czarodzieja i pełną kartą postaci; otrzymuje połowę twoich PD, w zaokrągleniu w dół, które możesz wydawać w jego imieniu. W swojej turze Czarodziej może splatać magię lub rzucać zaklęcia zgodnie z decyzją MG. Podczas walki Czarodziej liczy się jako mający taką samą Inicjatywę jak władający bronią, lecz zawsze działa po nim i niezależnie od jego tury, jak gdyby był osobnym stworzeniem. Zaklęcia o Zasięgu Dotyk wymagają, by władający bronią wykonał w imieniu Czarodzieja atak w walce wręcz. Czarodziej rozpoczyna z połową PD władającego do wydania, liczoną w chwili, gdy ten po raz pierwszy otrzymał broń.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 42, "from": "Zaklęcie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-kradziez",
+    "title": "Kradzież (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Krawędzie broni Kradzieży, rozgrzewane nad ogniem z wygłodzonych dusz, wykuto w tysiąc maleńkich ust, z których każde kąsa i kłapie w powietrzu. Gdy broń trafi przeciwnika, zamiast zadać Obrażenia, możesz wybrać jeden Talent przeciwnika, wraz z jego poziomami, i usunąć go z jego profilu. Następnie dodajesz ten Talent i jego poziomy do swojego profilu. Jeśli już posiadasz ten Talent, jego poziomy dodaje się do twoich. Efekt trwa do końca walki, po czym tracisz zdobyty Talent. Jeśli cel przeżyje, Talent wraca do niego po zakończeniu walki. Od jednego przeciwnika możesz przejąć tylko jeden Talent, ale możesz przejąć wiele Talentów od różnych przeciwników (jeden Talent na przeciwnika).",
+    "refs": [
+      { "src": "woj-chaosu", "page": 42, "from": "Kradzież" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-sila",
+    "title": "Siła (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Ciężka i mocna, pokryta oleistym połyskiem broń Siły zdaje się mieć rytmiczny puls, przypominający bicie serca. Gdy nią władasz, zyskujesz premię +10 do początkowej wartości Cechy Siła.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 42, "from": "Siła" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-przywolanie",
+    "title": "Przywołanie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Broń Przywołania wykonana jest w całości z kości, na której całej długości wyryto czarne, bluźniercze runy. Jeśli ta broń zredukuje Żywotność żywego stworzenia o Rozmiarze Mały lub większym do 0, ostrze Przywołania rozbłyska bezbożnym światłem, a z wrzeszczącego ciała ofiary wydziera się pazurami Niebieski Horror, zabijając ją przy tym. Demona nie da się kontrolować i atakuje on losowo, zaczynając od najbliższego stworzenia, jakie znajdzie. Nie zaatakuje władającego bronią. Horror pozostaje w tym świecie, dopóki nie zostanie zabity, nie zabije jednego stworzenia albo nie upłynie k10 Rund.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 42, "from": "Przywołanie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-chyzosc",
+    "title": "Chyżość (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Slaanesh", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Wykonana z najlżejszych metali i w wielu miejscach przebita otworami broń pokryta jest zwiewnymi symbolami run w demonicznym języku. Gdy nią władasz, zyskujesz premię +10 do początkowej wartości Cechy Inicjatywa.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 43, "from": "Chyżość" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-kiel-tzeentcha",
+    "title": "Kieł Tzeentcha (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Tzeentch", "Trudność": "Bardzo Trudny (–30)", "Koszt materiałów": "30 ZK", "Wymagane PS": "30" },
+    "summary": "Ta dziwaczna broń jest bardziej technologicznym koszmarem niż mieczem. Gdy zostanie uchwycona, wybucha płomieniem surowej energii Chaosu. Broń zyskuje Zaletę Przekłuwająca. Ogień otaczający broń nie ma fizycznych właściwości – nie pali, nie rani ani nie wydziela ciepła. Wszystkie żywe stworzenia i Demony, które widzą ogień tej broni, mogą raz przerzucić każdy Test, jak gdyby wydały Punkt Szczęścia, nawet jeśli Test zdały. Za każdym razem, gdy to zrobią, muszą następnie zdać Wymagający (+0) Test Odporności, inaczej zyskują +1 Punkt Zepsucia. Postacie posiadające Talent Znak Tzeentcha lub jego wersję w postaci Cechy (Wróg w Cieniu, strona 82) są odporne na to Zepsucie. Choć sama w sobie jest potężną bronią, sieje spustoszenie u swojego władającego. Na końcu starcia, w którym jej użyto, musisz zdać Przeciętny (+20) Test Odporności, inaczej zyskujesz jedną mutację.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 43, "from": "Kieł Tzeentcha" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-osnowa",
+    "title": "Osnowa (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Niepodzielny", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "Ostrze to skaził dotyk wszystkich czterech Bogów Chaosu, a jego pojawienie się zwykle zwiastuje początek nowej Inwazji Chaosu. Metal wydaje się ciężki i niestabilny, jak gdyby był wypełniony cieczą. Przy bliższych oględzinach odbija zniekształcone i wykrzywione obrazy. Zamiast zadawać Obrażenia, udany atak bronią Osnowy automatycznie zsyła na cel 1k10+2/4 mutacji.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 43, "from": "Osnowa" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-oslabienie-s43",
+    "title": "Osłabienie (s. 43) (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "To ostrze łaknie siły życiowej i witalności żywych. Gdy broń trafi przeciwnika, zamiast zadać Obrażenia, może przy każdym trafieniu obniżyć Cechę Siła ofiary o 10. Jeśli Siła celu spadnie do 0 lub niżej, ofiara zostaje powalona na ziemię na k10 godzin – przygnieciona ciężarem własnego ubrania albo podobnym nieszczęściem – i liczy się jako Bezbronny Cel. Jeśli cel przeżyje, Siła stworzenia zostaje przywrócona.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 43, "from": "Osłabienie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-wola",
+    "title": "Wola (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Wymagający (+0)", "Koszt materiałów": "15 ZK", "Wymagane PS": "15" },
+    "summary": "Kuta na zimno i przepojona wyczuwalnym poczuciem jakiegoś nadrzędnego celu – choć jakiego dokładnie, nie wiadomo – broń ta swym wewnętrznym ogniem pcha siebie i swojego nosiciela naprzód, ku coraz śmielszym aktom skrajnej deprawacji. Gdy nią władasz, zyskujesz premię +10 do początkowej wartości Cechy Siła Woli.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 43, "from": "Wola" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-ranienie",
+    "title": "Ranienie (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Nurgle", "Trudność": "Problematyczny (–10)", "Koszt materiałów": "20 ZK", "Wymagane PS": "20" },
+    "summary": "Ta dziwna broń pokryta jest cierniami i kolcami. Właściwość ta zwiększa Obrażenia broni o +2, a przy Trafieniu Krytycznym twój przeciwnik otrzymuje Ropiejącą Ranę. Ropiejąca Rana rozwija się natychmiast i nie wymaga okresu inkubacji.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 43, "from": "Ranienie" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-wampir",
+    "title": "Wampir (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Bardzo Trudny (–30)", "Koszt materiałów": "30 ZK", "Wymagane PS": "30" },
+    "summary": "Ostrze ma nieugaszone pragnienie ciepłej krwi – wykuto je z poplamionego krwią żelaza, hartowano we krwi i polerowano zaschniętą krwią. Jego jedynym celem jest przelewanie kolejnej krwi; nic innego nie zaspokaja jego żądzy. Gdy jest dobyte, władający zyskuje korzyści z Cechy Wampiryczny przy atakach w walce wręcz tą bronią, odzyskując tyle Żywotności, ile traci przeciwnik. Dopóki broń jest w twoim posiadaniu, nie możesz leczyć się w żaden inny sposób, magiczny ani niemagiczny. Jeśli cel nie ma krwi, jak duchy czy szkielety, nie odzyskujesz Żywotności, bo nie ma krwi do wypicia.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 43, "from": "Wampir" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "wlasciwosc-wojch-okrucienstwo",
+    "title": "Okrucieństwo (właściwość Broni Chaosu)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "tags": ["magiczna broń", "broń", "chaos", "zasady domowe", "wytwarzanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Bóg": "Khorne", "Trudność": "Trudny (–20)", "Koszt materiałów": "25 ZK", "Wymagane PS": "25" },
+    "summary": "To ostrze żyje nienawiścią. Gdy przebija ciało, wije się i obraca w ranie. Gdy jest dobyte, za każdym razem, gdy zadajesz Ranę Krytyczną, cel traci dodatkowo 2k10 Żywotności. Przy Trafieniu Krytycznym broń ta ignoruje Odbicia Trafień Krytycznych.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 43, "from": "Okrucieństwo" }
+    ],
+    "see": ["wojch-bronie-chaosu"]
+  },
+  {
+    "id": "zaklecie-wojch-blogoslawienstwo-hashuta",
+    "title": "Błogosławieństwo Hashuta (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Proste", "PZ": "0", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Zwiększasz swoją Siłę albo Zręczność o +10.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 46, "from": "Błogosławieństwo Hashuta" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-oparzenie",
+    "title": "Oparzenie (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Proste", "PZ": "0", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiastowy" },
+    "summary": "Twój cel otrzymuje 1 Stan Podpalenie.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 46, "from": "Oparzenie" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-jezyk-demonow",
+    "title": "Język Demonów (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Proste", "PZ": "0", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Siła Woli w minutach" },
+    "summary": "Potrafisz mówić chaotycznym językiem demonów i go rozumieć, nawet jeśli nie posiadasz odpowiedniej Umiejętności.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 46, "from": "Język Demonów" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-zelazne-dlonie",
+    "title": "Żelazne Dłonie (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Proste", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Dotykasz dłoni celu, utwardzając je cienką powłoką metalu. Lokacja Ręce celu zyskuje +1 PP, a jego pięści tracą Wadę Tępa przy atakach bez broni.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 46, "from": "Żelazne Dłonie" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-magiczny-zamek",
+    "title": "Magiczny Zamek (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Proste", "PZ": "0", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Bonus z Siły Woli w godzinach" },
+    "summary": "Jeden niemagiczny zamek, którego dotkniesz, liczy się jako Magiczny i nakłada karę –10 na każdego, kto próbuje go otworzyć wytrychem. Co więcej, natychmiast zauważysz, jeśli zamek zostanie otwarty.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 46, "from": "Magiczny Zamek" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-chmura-popiolu",
+    "title": "Chmura Popiołu (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "8", "Zasięg": "Siła Woli w jardach", "Cel": "Obszar Działania (Bonus z Siły Woli w jardach)", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Czarnoksiężnik przywołuje chmurę gorącego wulkanicznego popiołu. Każdy w obrębie chmury podlega działaniu Popiołu, otrzymując po +1 Stanie Podpalenie, Oślepienie i Zmęczenie, które utrzymują się przez cały czas trwania zaklęcia. Każdy objęty działaniem, kto próbuje się poruszyć, musi zdać Wymagający (+0) Test Percepcji, w przeciwnym razie otrzymuje Stan Powalenie. Każdy, kto na początku Rundy znajduje się w obrębie chmury, otrzymuje +1 Stan Podpalenie i podlega zasadom dotyczącym duszenia się.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 46, "from": "Chmura Popiołu" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-burza-popiolu",
+    "title": "Burza Popiołu (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "16", "Zasięg": "Siła Woli w jardach", "Cel": "Obszar Działania (Siła Woli w jardach)", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Czarnoksiężnik ściąga piekielną burzę duszącego, gorącego popiołu, parzącego i oślepiającego wszystko, co miało nieszczęście znaleźć się na jej drodze. Każdy w obrębie burzy podlega działaniu Popiołu, otrzymując po +1 Stanie Podpalenie, Oślepienie i Zmęczenie, które utrzymują się przez cały czas trwania zaklęcia. Każdy objęty działaniem, kto próbuje się poruszyć, musi zdać Wymagający (+0) Test Percepcji, w przeciwnym razie otrzymuje Stan Powalenie. Każdy, kto na początku Rundy znajduje się w obrębie burzy, otrzymuje +1 Stan Podpalenie i podlega zasadom dotyczącym duszenia się.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 47, "from": "Burza Popiołu" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-oddech-nienawisci",
+    "title": "Oddech Nienawiści (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "8", "Zasięg": "Siła Woli w jardach", "Cel": "Obszar Działania (Bonus z Siły Woli w jardach)", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Złośliwość czarnoksiężnika zaraża wybranych przez niego sojuszników niczym podstępna choroba, popychając ich ku coraz głębszym otchłaniom okrucieństwa i dzikości. Sojusznicy objęci działaniem tracą wszystkie Stany Panika i Zmęczenie oraz zyskują po +1 poziomie Talentów Nieustraszony, Nienawiść i Morderczy Atak na czas działania zaklęcia.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 47, "from": "Oddech Nienawiści" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-plonacy-gniew",
+    "title": "Płonący Gniew (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "10", "Zasięg": "Siła Woli w jardach", "Cel": "Obszar Działania (Bonus z Siły Woli w jardach)", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Czarnoksiężnik wzywa ognie z głębi ziemi i przywołuje potok płonącej lawy, by spopielić swoich wrogów. Jest to pocisk magiczny o Obrażeniach +10, który zadaje celowi +2 Stany Podpalenie oraz Stan Powalenie. Każdy w Obszarze Działania wokół tego celu otrzymuje trafienie o Obrażeniach +5 i musi zdać Test Uniku, w przeciwnym razie również otrzymuje +1 Stan Podpalenie. Zaklęcie przestaje działać jak pocisk magiczny, gdyż przez cały czas jego trwania lawa wciąż wylewa się z Obszaru Działania. Każdy, kto na początku Rundy znajduje się w Obszarze Działania, otrzymuje 1k10+6 Obrażeń i +1 Stan Podpalenie. Wszystkie Pancerze i Bronie noszone przez cele objęte działaniem otrzymują 1 Uszkodzenie, gdyż lawa je roztapia.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 47, "from": "Płonący Gniew" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-klatwa-hashuta",
+    "title": "Klątwa Hashuta (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "8", "Zasięg": "Siła Woli w jardach", "Cel": "Specjalny", "Czas": "Natychmiastowy" },
+    "summary": "Kierując przekleństwo, które trawi twoje własne wypaczone ciało, obracasz mroczną Klątwę Kamienia przeciw komuś innemu, sprawiając, że jego kości kamienieją, a ciało staje się kruche i rozsypuje się w pył. Wykonaj Przeciwstawny Test Siły Woli, dodając do wyniku wszystkie PS z rzutu na rzucanie zaklęcia. Twój przeciwnik otrzymuje 1 Stan Oszołomienie i traci 1 punkt Cechy Szybkość za każde +2 PS przewagi, jaką wygrasz. Jeśli Cecha Szybkość celu spadnie do 0, twój przeciwnik na zawsze obraca się w kamień. Cel odzyskuje 1 punkt Szybkości za każdy Stan Oszołomienie, którego skutecznie się pozbędzie.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 47, "from": "Klątwa Hashuta" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-mroczne-zniewolenie",
+    "title": "Mroczne Zniewolenie (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "8", "Zasięg": "Siła Woli w jardach", "Cel": "1", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Przyzywając moc Hashuta, pana tyranii, czarnoksiężnik włada mroczną i złowrogą siłą swego władcy, by zmiażdżyć wolę przeciwnika. Cecha Siła Woli celu spada do 10, jeśli nie była już niższa, gdyż jego wola walki zostaje złamana. W swojej Turze cel musi zdać Wymagający (+0) Test Opanowania, w przeciwnym razie podlega Strachowi i otrzymuje Stan Powalenie, gdyż kłania się rzucającemu, błagając, by go nie karał, i głośno nawołuje sojuszników, by zrobili to samo i ulegli, jeśli chcą uniknąć zguby. W razie porażki cel traci również swoją następną Akcję, spędzając turę na płaszczeniu się i płaczu, błagając, by nie musiał umierać.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 47, "from": "Mroczne Zniewolenie" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-ryk-zaglady",
+    "title": "Ryk Zagłady (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "12", "Zasięg": "Ty", "Cel": "Specjalny", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Oczy czarnoksiężnika płoną mocą, a jego głowa powoli zaczyna się przemieniać, przybierając postać potężnego Boga-Byka Hashuta. Tymczasowo zyskujesz Mutację Fizyczną Głowa Byka, która zapewnia ci +1 PP na Głowie oraz Cechę Stworzenia Rogi +4, gdy z twoich skroni wyrastają masywne, poskręcane rogi, a wielkie, rozdęte nozdrza buchają dymem i ogniem. Przemieniony, unosisz byczy łeb i wydajesz ogłuszający ryk, który niesie się po polu bitwy w promieniu równym twojej Sile w jardach. Wszyscy sojusznicy w Obszarze Działania, którzy go usłyszą, natychmiast pozbywają się wszystkich Stanów Panika i zyskują Talent Nieustraszony, dopóki Ryk Zagłady działa, a oni pozostają w jego promieniu. Wszyscy wrogowie w Obszarze Działania, którzy usłyszą Ryk Zagłady, otrzymują Stan Ogłuszenie i podlegają Strachowi 1.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 47, "from": "Ryk Zagłady" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-erupcja",
+    "title": "Erupcja (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "12", "Zasięg": "Ty", "Cel": "Obszar Działania (Bonus z Siły w jardach)", "Czas": "Natychmiastowy" },
+    "summary": "Czarnoksiężnik intonuje słowa mocy i uderza kosturem o ziemię. Rozlega się niski pomruk, po czym ziemia wybucha, wyrzucając roztopioną lawę i chmury gorącego popiołu; wszystkie stworzenia w promieniu (oprócz ciebie) otrzymują 1k10+15 Obrażeń i 2 Stany Podpalenie oraz muszą wykonać Test Zwinności, w przeciwnym razie przewracają się, otrzymując Stan Powalenie. Wszystkie Pancerze i Bronie noszone przez cele objęte działaniem otrzymują 1 Uszkodzenie, gdyż lawa je roztapia. Za każde +2 PS możesz zadać dodatkowe +2 Obrażenia albo nałożyć +1 dodatkowy Stan Podpalenie na wszystkie stworzenia w Obszarze Działania.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 47, "from": "Erupcja" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-ogniste-piesci",
+    "title": "Ogniste Pięści (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "8", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Dłonie czarnoksiężnika oplatają jarzące się wstęgi magicznego ognia, które wężowymi ruchami wysuwają się i oplatają przeciwników w walce wręcz. Przez czas trwania zaklęcia twoje ataki bez broni wyprowadzane pięściami tracą Wadę Tępa, liczą się jako Magiczne, zyskują premię do Obrażeń równą twojemu Bonusowi z Siły Woli oraz Zaletę Przebijająca. Każdy trafiony twoimi pięściami otrzymuje +1 Stan Podpalenie. Ponadto, dopóki to zaklęcie działa, możesz wykonać Przeciwstawny Test Broni Białej (Bijatyka), podobnie jak przy Zaklęciu Dotykowym, by dotknąć celu i zadać mu 1 Stan Podpalenie.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 47, "from": "Ogniste Pięści" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-plomienie-azgorh",
+    "title": "Płomienie Azgorh (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "8", "Zasięg": "Specjalny", "Cel": "Specjalny", "Czas": "Natychmiastowy" },
+    "summary": "Ogień tryska z oczu i ust czarnoksiężnika, gdy wzywa on najstraszliwszych zaklęć ognia i zniszczenia, a na jego słowo ziemia pęka i w niszczycielskiej erupcji wybucha z niej wrząca magma. Natychmiast wykonujesz atak Zionięciem, tak jakbyś wydał 2 punkty Przewagi, by aktywować Cechę Stworzenia Zionięcie. Wybierz 1 cel, którego widzisz, w odległości do 20+Bonus z Siły jardów. Trafione zostają wszystkie postacie w promieniu tylu jardów od tego celu, ile wynosi twój Bonus z Siły, a także wszystkie postacie między stworzeniem a celem. Płomienie Azgorh są pociskiem magicznym o Obrażeniach równych twojemu Bonusowi z Siły. Wszystko, co łatwopalne, staje w ogniu, a każde stworzenie trafione Płomieniami Azgorh otrzymuje tyle Stanów Podpalenie, ile wynosi PS.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 48, "from": "Płomienie Azgorh" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-plonaca-skora",
+    "title": "Płonąca Skóra (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "9", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Intonujesz krótką modlitwę do Hashuta, a piekielne płomienie okrążają pojedynczy cel i szybko wnikają w jego ciało. Skóra dotkniętego zaczyna jarzyć się do czerwoności i migotać iskrami. Cel zyskuje tyle Punktów Pancerza we wszystkich lokacjach, ile wynosi Bonus z Siły Woli, Cechę Stworzenia Ochrona (8+) przeciw metalowym pociskom oraz Cechę Stworzenia Nie Czuje Bólu. Jeśli zostanie zaatakowany metalową bronią – taką jak sztylety, miecze czy włócznie z metalowymi grotami – broń atakującego otrzymuje 1 Uszkodzenie, gdyż Płonąca Skóra ją roztapia. Niemetalowe bronie wykonane głównie z drewna – takie jak pałki i kije bojowe albo rozmaite bronie improwizowane, na przykład krzesła – otrzymują 2 Uszkodzenia, gdyż spalają się na popiół.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 48, "from": "Płonąca Skóra" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-piekielny-mlot",
+    "title": "Piekielny Młot (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "12", "Zasięg": "Siła Woli w jardach", "Cel": "Obszar Działania (Bonus z Siły w jardach)", "Czas": "Natychmiastowy" },
+    "summary": "Czarnoksiężnik ukazuje moc Hashuta jako gromowy taran kłębiącej się energii w kształcie ogromnego, płonącego czarnego młota z potworną głową byka. Piekielny Młot jest pociskiem magicznym. Trafieni otrzymują trafienie o Obrażeniach +10 i +1 Stan Oszołomienie, a także tyle Stanów Podpalenie, ile wynosi twój Bonus z Siły, oraz Stan Powalenie.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 48, "from": "Piekielny Młot" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-burza-lawy",
+    "title": "Burza Lawy (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "7", "Zasięg": "Siła Woli w jardach", "Cel": "Obszar Działania (Siła w jardach)", "Czas": "Bonus z Siły Woli w Rundach" },
+    "summary": "Jednym zamachem ramienia czarnoksiężnik wypełnia powietrze kulami roztopionej lawy w liczbie równej jego Bonusowi z Siły. Kule lawy Burzy Lawy formują się w odległości 2 jardów od siebie, mają 1 jard szerokości i wysokości i unoszą się 1 jard nad ziemią. Za każde +2 PS możesz zwiększyć liczbę kul lawy o wartość Bonusu z Siły. Każdy trafiony kulami lawy otrzymuje 1 Stan Podpalenie oraz trafienie o Obrażeniach równych twojemu Bonusowi z Siły Woli, rozpatrywane jak pocisk magiczny, a wszelka trzymana broń i noszony pancerz otrzymują 1 Uszkodzenie. Na początku swojej następnej tury, jako Akcję, możesz zdetonować wszystkie kule lawy, które wybuchają z Obszarem Działania 2 jardów i zadają każdemu objętemu działaniem stworzeniu 1 Stan Podpalenie, Obrażenia +3 (rozpatrywane jak pocisk magiczny) oraz 1 Uszkodzenie każdej trzymanej broni i noszonemu pancerzowi.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 48, "from": "Burza Lawy" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-sadzawka-magmy",
+    "title": "Sadzawka Magmy (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "8", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Natychmiastowy" },
+    "summary": "Czarnoksiężnik zaczyna roztapiać się w płynną lawę, która spływa w głąb ziemi. Pojawiasz się na początku następnej Rundy w dowolnym miejscu w odległości do tylu jardów, ile wynosi twoja Siła Woli, przesączając się przez ziemię, a następnie stopniowo odtwarzając kształt i krzepnąc. Za każde +2 PS możesz zwiększyć przebytą odległość o tyle jardów, ile wynosi twoja Siła Woli. Wszyscy wrogowie, z którymi jesteś w Zwarciu w chwili zniknięcia lub ponownego pojawienia się, otrzymują Stan Podpalenie, a każda trzymana przez nich broń i noszony pancerz otrzymują 1 Uszkodzenie. To zaklęcie nie pozwala przemieszczać się przez wodę, ale pozwala przemieszczać się przez kamień.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 48, "from": "Sadzawka Magmy" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-cien-hashuta",
+    "title": "Cień Hashuta (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "10", "Zasięg": "Siła w jardach", "Cel": "Specjalny", "Czas": "Natychmiastowy" },
+    "summary": "Powietrze wokół czarnoksiężnika ochładza się, a obok niego zaczyna gęstnieć cienista postać. Przybiera ona oblicze Hashuta, potężnego Boga Krasnoludów Chaosu. Z ogłuszającym rykiem cienisty byk szarżuje naprzód, by zaatakować pojedynczy cel, miażdżąc wszystko, co stanie mu na drodze. Cienisty byk liczy się jako Stworzenie o Rozmiarze (Wielki) z Cechą Rogi i Cechą Siła równą Sile rzucającego+30. Ponadto jego Walka Wręcz i Umiejętność Broń Biała (Bijatyka) również są równe wartościom rzucającego. Cienisty byk szarżuje i atakuje w walce wręcz wszystkie postacie znajdujące się między nim a jego celem, zadając przy udanym trafieniu Obrażenia równe swojemu Bonusowi z Siły+4, z uwzględnieniem modyfikatorów Rozmiaru. Gdy cienisty byk skończy atakować swój główny cel, znika w cieniach.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 48, "from": "Cień Hashuta" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  },
+  {
+    "id": "zaklecie-wojch-klatwa-czarnoksieznika",
+    "title": "Klątwa Czarnoksiężnika (Tradycja Hashuta)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "magia chaosu", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Tradycja": "Hashut (Magia Chaosu)", "Rodzaj": "Zaklęcie Tajemne", "PZ": "16", "Zasięg": "Siła Woli w jardach", "Cel": "Specjalny", "Czas": "Bonus z Siły w dniach" },
+    "summary": "Czarnoksiężnik wskazuje wroga i napełnia go klątwą czarnoksiężników Krasnoludów Chaosu. Ofiara zaczyna powoli obracać się w kamień, od stóp ku górze. W każdej godzinie trwania zaklęcia twój cel musi zdać Przeciętny (+20) Test Wytrzymałości, w przeciwnym razie otrzymuje trwałą karę – 5 do Zwinności, gdyż jego ciało zaczyna twardnieć w kamień. Jeśli Zwinność celu spadnie do 0 lub niżej, jego Cecha Szybkość zmniejsza się następnie o 1 za każdy nieudany Test (patrz Klątwa Kamienia na stronie 45). Gdy Cecha Szybkość celu spadnie do 0, zostaje on na zawsze obrócony w kamienny posąg. Jeśli celowi uda się przetrwać Klątwę Czarnoksiężnika, to – o ile nie zostanie ona rozproszona – na zawsze zachowuje wszelkie kary nałożone przez Klątwę Kamienia.",
+    "refs": [
+      { "src": "woj-chaosu", "page": 48, "from": "Klątwa Czarnoksiężnika" }
+    ],
+    "see": ["wojch-tradycja-hashuta"]
+  }
+]

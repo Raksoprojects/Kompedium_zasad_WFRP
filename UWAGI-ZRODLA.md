@@ -340,3 +340,23 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 23 | Wampirzy Hrabia – Wampirzy Sługa | Umiejętność „Muzyka (organy)” nie istnieje w podręczniku. | Zapisano jak w źródle. |
 | 7, 13 | Cechy wampira | Dwie listy: tworzenie postaci (Wiek, Pazur, Klątwa Nocy…) i przemiana (Ugryzienie +3, Straszny 2, „Wampir”, „Klątwa Wampira”) – niespójne nazwy. | Zapisano obie jak w źródle. |
 | 39, 47–49 | Odwołania do „The Enemy in Shadows Companion” | Angielski tytuł podręcznika kampanii. | Podano jako Wróg w Cieniu – Towarzysz. |
+
+## Wojownicy Chaosu (woj-chaosu, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 3–7 | Tabele Cech ras | Wiersz „Odporność” – to Resilience, w podręczniku Punkty Bohatera. | Zapisano jako Punkty Bohatera. |
+| 3–7 | Tabele Profesji ras | Nazwy Klas i Profesji spoza podręcznika: Akademicy, Chłopi, Ludzie Rzeki, Rzezimieszki; Wytwórca, Łowca Szczurów, Strażnik Miejski/Stróż, Duelista/Duelant, Wysłannik, Włodarz/Zarządca, Wieśniak, Zamawiacz, Marynarz, Rozbitkarz/Szabrownik, Szantażysta/Gangster, Zabijaka, Gwardzista, Flisaczka, Pilot. | Zamieniono na oficjalne: Uczeni, Pospólstwo, Wodniacy, Łotry; Rzemieślnik, Szczurołap, Strażnik, Zwadźca, Poseł, Namiestnik, Chłop, Guślarz, Żeglarz, Pirat Rzeczny, Rekieter, Oprych, Ochroniarz, Flisak, Pilot Rzeczny. |
+| 3 | Tabela Profesji Krasnoludów Chaosu | Brak wyników 23–24. | Zapisano jak w źródle. |
+| 7 | Tabela Profesji Norskan | Wynik 33 przypisany dwóm Profesjom. | Zapisano jak w źródle. |
+| 8 | Berserker | Wszystkie cztery Poziomy mają Status „Brąz 0”. | Zapisano jak w źródle. |
+| 8–33 | Profesje | Źródło nie podaje Klasy większości Profesji. | Klasę wpisano tylko tam, gdzie wynika z tabel Profesji ras. |
+| 22, 29 | Gwardia Piekielna, Władca Niewolników | W tabelach ras: „Piekielna Gwardia”, „Nadzorca Niewolników”. | Użyto nazw z rozdziałów Profesji. |
+| 33 | Ulfwerener, Przemiana | „Punkt Odporności” – w podręczniku Punkt Bohatera. | Poprawiono. |
+| 44–45 | Oręż Spętany z Demonem | „Żrąca Krew”, „Magnum Opus” – w podręczniku Kwasowa Krew i Arcydzieło. | Poprawiono. |
+| 44 | Pancerz Chaosu | Ostatni punkt listy zalet urwany w składzie („…drugą skórę, której nie da się”). | Zaznaczono we wpisie. |
+| 37, 43 | Właściwości Broni Chaosu | Dwie różne właściwości o nazwie „Osłabienie” (Wytrzymałość i Siła). | Rozróżniono numerem strony. |
+| 50–64 | Bestiariusze | Cechy „Mutacje (…)” i „Brutal” – w podręczniku Mutacja i Siłacz; rozmiar „Wielki” nie występuje w podręczniku. | Mutacja i Siłacz poprawione; „Wielki” zapisano jak w źródle. |
+| 51–64 | Profile BN | W tekście kolumnowym wiersze cech są oderwane od nazw. | Dopasowano po położeniu na stronie (skrypt profiles.py). |
+| 63 | Dżabbersmok | Wartości Ogd i Żyw nachodzą na siebie w składzie. | Odczytano z renderu: Ogd 10, Żyw 104. |
+| 64 | Razorgor, Skórowilk, Tuskgor | Strona jednokolumnowa – ekstrakcja ucina linie. | Przepisano z renderu strony. |
