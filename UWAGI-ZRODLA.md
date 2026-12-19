@@ -314,3 +314,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 2–26 | „Przedsięwzięcie” | Przekład używa „przedsięwzięć”, w podręczniku to Zajęcia (Endeavours). | Zamieniono na Zajęcia. |
 | 25 | Zręczność Rąk | „testów Zręcznych Palców” – oficjalna Umiejętność to Zwinne Palce. | Poprawiono. |
 | 2 | Awatar | „wszystkich Cech h w twojej Profesji Ścieżki, +40 do B, +30 do E, +20 do D i +10 do F” – litery to ikony z czcionki symboli, niewidoczne w tekście. | Zapisano jak w źródle. |
+
+## Rozszerzone Trafienia Krytyczne (krytyki, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 1–87 | Całość | Przekład zostawia angielską nazwę dodatku „Up In Arms” (oficjalnie Pod Bronią) i angielskie nazwy zaklęć, cudów i przedmiotów (Cauterise, Earthblood, Healing Light, Nostrum, Rhya’s Touch, Shallya’s Tears, Blessing of Tenacity/Healing, Soulfire, Great Fires of U’Zhul, Faxtoryll, Earth Root, Weirdroot, Infected, Wounded). | Zamieniono na nazwy z podręcznika (Przypalenie, Krew ziemi, Leczące światło, Panaceum, Dotyk Rhyi, Złote łzy, Błogosławieństwo Nieustępliwości/Uzdrawiania, Płomień wiary, Pożoga zagłady U’zhula, Fakstoryl, Ziemny korzeń, Dziwnokorzeń, Zakażony, Uciążliwa Rana). |
+| 8–87 | Tabele | Stany i choroby spoza podręcznika: Oszołomiony, Powalony, Ropiejąca Rana, Zakażenie Krwi, Drobna Infekcja. | Zamieniono na Oszołomienie, Powalenie, Uciążliwa Rana, Zatrucie Krwi, Pomniejsza Infekcja. |
+| 2 | Żywotność a Rany Krytyczne | Zaleta „Raniąca” (Damaging) – w podręczniku Przebijająca. | We wpisie nazwa oficjalna. |
+| 77 | Szrapnel i Śrut – Noga | Ostatni wiersz kolumny Podst. ma „00” zamiast „100”. | Zapisano jak w źródle. |
+| 8–87 | Tabele | W około 50 wierszach opis i efekt nie dają się rozdzielić automatycznie (zdania w jednej linii). | Cały tekst w kolumnie Wynik. |

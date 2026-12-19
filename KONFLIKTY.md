@@ -562,6 +562,68 @@ _Brak._
 - [Homebrew [dom]] **HR-025 Zepsucie z umiarkowanego źródła** – Kompendium MG, s. 15 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Źródła spaczenia i Test Zepsucia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 182–183 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### rany-krytyczne
+
+- [Modyfikacje podstawki] **Rany Krytyczne – podejście alternatywne (Pod Bronią)** – Pod Bronią, s. 80 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 81 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Rany Krytyczne i Tabela Ran Krytycznych** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 172–173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 174–178 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rozszerzone Trafienia Krytyczne (fan) – założenia, kolumny Podst./PB, wyjaśnienia** – Trafienia Krytyczne PL, s. 1 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 2 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+
+### pb-krytyczne-glowa
+
+- [Modyfikacje podstawki] **Rany Krytyczne Głowy (Pod Bronią)** – Pod Bronią, s. 83 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Strzały i Bełty – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 8 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 9 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Kule – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 16 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 17 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Miażdżone – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 24 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 25 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Cięte – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 32 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 33 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Płomienie i Energia – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 40 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 41 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Kłute – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 48 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 49 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Szrapnel i Śrut – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 56 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 57 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Proce – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 64 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 65 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 72 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 73 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Bez Broni – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 80 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 81 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+
+### pb-krytyczne-rece
+
+- [Modyfikacje podstawki] **Rany Krytyczne Rąk (Pod Bronią)** – Pod Bronią, s. 84 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Strzały i Bełty – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 10 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 11 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Kule – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 18 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 19 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Miażdżone – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 26 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 27 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Cięte – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 34 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 35 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Płomienie i Energia – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 42 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 43 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Kłute – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 50 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 51 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Szrapnel i Śrut – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 58 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 59 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Proce – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 66 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 67 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 74 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 75 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Bez Broni – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 82 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 83 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+
+### pb-krytyczne-korpus
+
+- [Modyfikacje podstawki] **Rany Krytyczne Korpusu (Pod Bronią)** – Pod Bronią, s. 85 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Strzały i Bełty – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 12 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 13 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Kule – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 20 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 21 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Miażdżone – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 28 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 29 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Cięte – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 36 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 37 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Płomienie i Energia – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 44 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 45 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Kłute – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 52 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 53 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Szrapnel i Śrut – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 60 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 61 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Proce – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 68 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 69 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 76 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 77 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Bez Broni – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 84 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 85 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+
+### pb-krytyczne-nogi
+
+- [Modyfikacje podstawki] **Rany Krytyczne Nóg (Pod Bronią)** – Pod Bronią, s. 86 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Strzały i Bełty – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 14 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 15 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Kule – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 22 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 23 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Miażdżone – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 30 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 31 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Cięte – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 38 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 39 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Płomienie i Energia – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 46 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 47 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Rany Kłute – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 54 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 55 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Szrapnel i Śrut – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 62 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 63 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Proce – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 70 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 71 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 78 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 79 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+- [Fanowskie] **Trafienia Krytyczne: Bez Broni – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 86 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 87 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+
 ### magia-percepcja
 
 - [Modyfikacje podstawki] **Percepcja Magiczna (Wiatry Magii)** – Wiatry Magii, s. 19 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
@@ -703,11 +765,6 @@ _Brak._
 - [Modyfikacje podstawki] **Zbicie Broni (Pod Bronią)** – Pod Bronią, s. 141 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Zbicie Broni** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Zbicie Broni (LAWhammer)** – Talenty (LAWhammer) PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
-
-### rany-krytyczne
-
-- [Modyfikacje podstawki] **Rany Krytyczne – podejście alternatywne (Pod Bronią)** – Pod Bronią, s. 80 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 81 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Podręcznik główny] **Rany Krytyczne i Tabela Ran Krytycznych** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 172–173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 174–178 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### smierc
 
