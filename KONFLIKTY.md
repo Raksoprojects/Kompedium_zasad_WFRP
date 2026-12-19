@@ -375,6 +375,46 @@ _Brak._
 - [Modyfikacje podstawki] **Nadczarowanie (Wiatry Magii)** – Wiatry Magii, s. 23 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Podręcznik główny] **Format zaklęcia i dodatkowe PS** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 238 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 239 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### mutacja-chaotyczne-sny
+
+- [Podręcznik główny] **Chaotyczne sny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 185 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Chaotyczne Sny (mutacja, Podręcznik Mutanta)** – Podręcznik Mutanta PL, s. 30 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
+
+### mutacja-nieludzka-uroda
+
+- [Podręcznik główny] **Nieludzka uroda** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 184 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nieludzka Uroda (mutacja, Podręcznik Mutanta)** – Podręcznik Mutanta PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
+
+### mutacja-swiecaca-skora
+
+- [Podręcznik główny] **Świecąca skóra** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 184 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Świecąca Skóra (mutacja, Podręcznik Mutanta)** – Podręcznik Mutanta PL, s. 40 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
+
+### mutacja-wydluzone-palce
+
+- [Podręcznik główny] **Wydłużone palce** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 184 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wydłużone Palce (mutacja, Podręcznik Mutanta)** – Podręcznik Mutanta PL, s. 35 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
+
+### mutacja-zwierzece-nogi
+
+- [Podręcznik główny] **Zwierzęce nogi** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 184 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zwierzęce Nogi (mutacja, Podręcznik Mutanta)** – Podręcznik Mutanta PL, s. 24–27 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
+
+### zepsucie-tabela-fizyczna
+
+- [Podręcznik główny] **Tabela Spaczenia Fizycznego** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 184 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Tabele mutacji fizycznych – błahe, pomniejsze, poważne (Podręcznik Mutanta)** – Podręcznik Mutanta PL, s. 14–16 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
+
+### zepsucie-tabela-psychiczna
+
+- [Podręcznik główny] **Tabela Zepsucia Psychicznego** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 185 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Tabele mutacji psychicznych – błahe, pomniejsze, poważne (Podręcznik Mutanta)** – Podręcznik Mutanta PL, s. 17–18 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
+
+### zepsucie-poddanie
+
+- [Podręcznik główny] **Poddanie się Zepsuciu i mutacja** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 183 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zasady mutacji (Podręcznik Mutanta) – nabywanie, rasa, nasilenie, prawdopodobieństwo, poziomy, limity, Pomiot Chaosu** – Podręcznik Mutanta PL, s. 8–10 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
+
 ### rasa-ludzie
 
 - [Podręcznik główny] **Ludzie (Reiklandczycy)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)

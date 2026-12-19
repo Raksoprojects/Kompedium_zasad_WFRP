@@ -270,3 +270,15 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 52–54 | Zalety i Wady broni i pancerzy | Przekład fanowski używa innych nazw niż podręcznik (Obronna, Tłukąca, Raniąca, Przebijająca jako Impale, Penetrująca, Nieprzenikliwy, Słabe Punkty itd.). | Zamieniono na nazwy z podręcznika; oryginał podano we wpisach. |
 | 52–54 | Zapalająca, Kolczasty, Odporny na Pociski | Zalety użyte w tabelach bez opisu. | Zaznaczono brak opisu. |
 | 35 | Druid (Albion) | Talent „Zamawianie” nie występuje w podręczniku pod tą nazwą. | Zapisano jak w źródle. |
+
+## Podręcznik Mutanta (mutant, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 17 | Tabela Błahych Mutacji Psychicznych | Zakres „57-50” (powinno być 47–50). | Zapisano jak w źródle. |
+| 17 | Tabela Pomniejszych Mutacji Psychicznych | Zakres „19.21” (kropka zamiast myślnika). | Zapisano 19–21. |
+| 18 | Tabela Poważnych Mutacji Psychicznych | Zakres „56-55” przy Złowrogim Czarnoksiężniku (zapewne 46–55). | Zapisano jak w źródle. |
+| 15, 66–67 | Nienaturalne Kończyny / Nienaturalne Nogi | Tabela pomniejszych mutacji podaje „Nienaturalne Kończyny”, opis nazywa mutację „Nienaturalne Nogi”. | Zakres przypisano Nienaturalnym Nogom z adnotacją. |
+| 64 | Ciernie | Mutacja ma opis, ale nie ma jej w żadnej tabeli losowania. | Adnotacja: wybiera MG. |
+| 25–27, 68 | Tabele Zwierzęcego i Nienaturalnego Ciała; Uzbrojone Kończyny, Dziwaczne Ubarwienie | W polskim PDF tekst w komórkach tabel i w kilku akapitach nachodzi na siebie (błąd składu przekładu). | Odczytano z renderu strony. |
+| 20 | Tabela Nałogów | Zakresy „83-91” i „91-100” nakładają się na 91. | Zapisano jak w źródle. |
