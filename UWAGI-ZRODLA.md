@@ -445,3 +445,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | Strona | Miejsce | Problem | Rozwiązanie |
 |---|---|---|---|
 | – | Karty Pomocy (broń biała, zasięgowa, pancerze, drużyna, Stany), Stany PL 2023, Karty stanów, Karty Uber Pomocy, Bestiary 2.0 (EN) | Streszczenia Pod Bronią, podręcznika i zasad KMG albo oryginał już opracowanego przekładu. Oznaczenia 🏠 na kartach odpowiadają HR-013, HR-014 i HR-016. | Bez nowych wpisów; wpisane do „_pominiete” w sources.json. |
+
+## Uber Licencje i Rytuały v1.09 (uber-licencje, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 5, 15 | Imperialny Dekret o Magii | Rok wydania raz 2304, raz 2305 KI. | Podano oba. |
+| 10, 12 | Wyciąg z Kodeksu | „$40” zamiast „§40”. | Poprawiono. |
+| 6 | Egzamin Magisterski | Literówki: „prawo wicie wybranemu”, „Kostur, w którą”. | Poprawiono w streszczeniu. |
+| 5, 8 | Licencja Czarodzieja | Autor pisze, że Wiatry Magii nie są przełożone; polskie wydanie już istnieje, licencja jest w wm-licencja-magii. | Licencji nie powielono; ważność „trzy lata i jeden dzień” dopisano do wpisu o egzaminie. |
+| 7 | Uwagi końcowe | Imiona graczy autora. | Pominięto. |

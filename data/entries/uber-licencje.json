@@ -1,0 +1,72 @@
+[
+  {
+    "id": "uberlic-rytual-lowcy-czarownic",
+    "title": "Rytuał inicjacji Łowcy Czarownic (Uber Licencje)",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry", "religijne", "chaos"],
+    "groups": ["lowcy-czarownic", "kult-sigmara"],
+    "facts": { "Charakter": "scena do rozegrania przy awansie (produkcja własna autora, częściowo wg The Witch Hunter's Handbook)", "Miejsce": "Świątynia Sigmara, kapitularz Świętego Zakonu Templariuszy Świątynnych Sigmara" },
+    "summary": "**Uczestnicy:** inicjowany, Generał lub Kapitan Łowców Czarownic i co najmniej jeden świadek z Zakonu.\n\n**Modlitwa i Próby:**\n\n| Próba | Przebieg | Test |\n|---|---|---|\n| **Czystości** | Generał nakłuwa inicjowanego posrebrzanym ostrzem | Opanowanie (+0), **−5 za każdy Punkt Zepsucia** |\n| **Wytrzymałości** | dłoń nad płomieniem świecy | Odporność (+20) |\n| **Wiedzy** | wydobywanie wiedzy od opornych | 3 × Wiedza (Tortury) (+0), suma PS |\n| **Celności** | przeładowanie i strzał do kukły heretyka | Broń Zasięgowa (Kusza): Wydłużony (+0) na przeładowanie, potem Prosty (+20) |\n| **Miecza** | pojedynek na miecze treningowe | Przeciwstawny Broni Białej (Podstawowej) z łowcą o +10 lepszym |\n\n**Zaliczenie:** suma PS z Prób **> +0**. Albo oceniaj każdą Próbę osobno – np. Czystość: sukces – przechodzi; −1/−2 PS – syczy z bólu, ale wytrzymuje; −3/−4 PS – na chwilę traci przytomność; −5 PS i mniej – pada nieprzytomny, **niegodny** Zakonu.\n\n**Inicjacja i święcenia:** przysięga powtarzana za Generałem („Nazywać mnie będą Łowcą Czarownic, a to oznacza bycie unikanym, zastraszanym i pogardzanym…”), namaszczenie olejem z ziół ochronnych, księga o magii Chaosu i demonologii, poświęcenie srebrnego miecza (albo otrzymanie go od Zakonu), **srebrny łańcuch**, błogosławieństwo „w imię Sigmara” i podpisana **Licencja Łowcy Czarownic**.\n\n**Zakończenie:** wpis do księgi i budżetu Zakonu, wspólny posiłek, przekazanie tajemnic (Sześć Świętych Zasad, oznaki magii, walka z demonami). Inicjowany może złożyć drobną ofiarę (wino, chleb).",
+    "refs": [
+      { "src": "uber-licencje", "page": 3, "from": "RYTUAŁ INICJACJI ŁOWCY CZAROWNIC" }
+    ],
+    "see": ["profesja-lowca-czarownic", "uberlic-szesc-zasad", "uberlic-kodeks-lowcow"]
+  },
+  {
+    "id": "uberlic-szesc-zasad",
+    "title": "Sześć Świętych Zasad Zakonu Templariuszy Świątynnych Sigmara",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "chaos", "sąd i kara"],
+    "groups": ["lowcy-czarownic", "kult-sigmara"],
+    "facts": { "Charakter": "lore fanowskie" },
+    "summary": "1. **Posłuszeństwo Generałowi i wyrzeczenie się własnej woli** – majątek ucznia przepada na rzecz Zakonu: ziemie, bogactwa i dziedzictwa na zawsze.\n2. **Prawo oskarżania, wyrokowania, anatemy i ekskomuniki** – bracia mogą wykluczyć grzesznika z łaski Sigmara, ale tylko w ostateczności, gdy inne metody (łącznie z wyrokiem śmierci) nie dowiodły niewinności.\n3. **Strój i oręż** – proste, stonowane szaty, najlepiej czarne, tylko z Kometą o Dwóch Ogonach lub Ghal Marazem; czyste od popiołu i krwi; ostrza w pochwach, by czysto przebijały ciała potępionych.\n4. **Tajemnica Zakonu** – mówienie o przymierzach poza Wielką Świątynią to najcięższa herezja (ekskomunika i śmierć); zdradzenie kluczy, artefaktów czy świątyń – herezja mniejsza, „karana jedynie egzekucją”.\n5. **Strach przez publiczne egzekucje i próby wierności** – egzekucje przed tłumem, by lud i szlachta widzieli zgubę odstępców.\n6. **Tłumienie litości** – Templariusza nie rozpraszają prośby o łaskę ani logiczne argumenty.",
+    "refs": [
+      { "src": "uber-licencje", "page": 4, "from": "Sześć Świętych Zasad Zakonu Templariuszy Świątynnych Sigmara" }
+    ],
+    "see": ["uberlic-rytual-lowcy-czarownic", "uberlic-kodeks-lowcow", "profesja-lowca-czarownic"]
+  },
+  {
+    "id": "uberlic-kodeks-lowcow",
+    "title": "Licencja Łowcy Czarownic – wyciąg praw z Kodeksu Łowców Czarownic",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religijne", "sąd i kara", "prawo"],
+    "groups": ["lowcy-czarownic", "kult-sigmara"],
+    "facts": { "Charakter": "pomoc do gry (licencja do wydruku)", "Podpis": "Generał Łowców Czarownic lord Ottmar Vonhof" },
+    "summary": "Licencja nadaje „Tytuł Templariusza Zakonu Sigmara oraz uprawnienia Łowcy Czarownic” w imieniu Imperium i Imperatora Karla Franza. Templariusz bierze na siebie zwalczanie Chaosu i ściganie nielicencjonowanych czarodziejów i mutantów. Pełny Kodeks jest w każdej świątyni Sigmara; nieprzestrzeganie grozi usunięciem z Zakonu, a nawet uznaniem za heretyka.\n\n**Wyciąg:**\n\n- **§1** zwalczanie Chaosu w rejonie powierzonym przez Generała;\n- **§2** tropienie nielicencjonowanych czarodziejów, zwłaszcza demonologów i nekromantów;\n- **§8** zakaz używania magii (wiedza zakazana – tylko gdy bez niej zadanie jest niewykonalne);\n- **§15** prawo aresztowania podejrzanych, ale obowiązek **uczciwego procesu** – bez wyroku nie wolno nikogo spalić;\n- **§21** w sprawach o czary łowca jest **oskarżycielem**, nigdy prokuratorem, ławą ani sędzią;\n- **§28** postępowanie zgodne z prawem Imperium;\n- **§40** obywatele muszą wspierać łowcę; utrudnianie grozi uznaniem za współwinnego lub heretyka.\n\nNa licencji wpisuje się prowincje, w których łowca może działać.",
+    "refs": [
+      { "src": "uber-licencje", "page": 9, "pageEnd": 10, "from": "Licencja Łowcy Czarownic" }
+    ],
+    "see": ["uberlic-szesc-zasad", "imperium-magia-prawo"]
+  },
+  {
+    "id": "uberlic-egzamin-magisterski",
+    "title": "Egzamin Magisterski – przykład Kolegium Ognia (Uber Licencje)",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["prowadzenie gry", "kolegia magii", "czarowanie"],
+    "groups": ["magowie"],
+    "facts": { "Charakter": "scena do rozegrania przy awansie z Ucznia Czarodzieja na Czarodzieja (produkcja własna autora, częściowo wg Królestwa Magii 2 ed.)", "Miejsce": "komnata egzaminacyjna Kolegium Ognia" },
+    "summary": "Uczeń nie może czarować; pełnoprawnym czarodziejem staje się na II poziomie profesji, po **Egzaminie Magisterskim w Altdorfie**. Scenę warto rozegrać indywidualnie albo dać pozostałym graczom role komisji i przeciwnika w pojedynku.\n\n**Komisja:** Mentor, Arcymag prowadzący, Magister-Sekretarz z Wieży Volansa i co najmniej jeden doświadczony czarodziej. W komnacie kowadło z młotkiem i 10 zgaszonych koksowników.\n\n| Etap | Przebieg | Test |\n|---|---|---|\n| Modlitwa | Arcymag modli się do Sigmara, kandydat powtarza ostatnią frazę | – |\n| **Oczyszczenie** | woda z solą, przejście przez płomienie koksownika | Siła Woli (+20) |\n| **Przysięga** | 4 pytania: studia Magii Ognia, zwalczanie renegatów z Dharem, służba Sigmarowi i Imperatorowi, tylko wiatr Aqshy | Ogłada (+30) |\n| **Kuźnia Kluczy** | wykucie drugiego Klucza Kolegium | Zręczność albo Rzemiosło (Kowalstwo) (+20) |\n| **Wyzwanie Magii** | zagadka magiczna | 3 × Wiedza (Magia) (+0), suma PS |\n| **Kontrola Magii** | pokaz panowania nad Aqshy | Splatanie Magii (+20) |\n| **Pojedynek Magiczny** | wg Inicjatywy: specjalne zaklęcie (+20, PZ 4) zapala koksownik, każde +2 PS – kolejny; przeciwnik rozprasza; wolno splatać | wygrywa, kto pierwszy zapali 5 |\n\n**Zaliczenie:** suma PS **> +0**; wygrany pojedynek **+4 PS**.\n\n**Zakończenie:** odczytanie Licencji i Dekretu o Magii, podpis Magistra-Sekretarza i informacja o **podatku od czarowania – 10% dochodów**. Mentor daje zwykle **magiczny kostur**, Kolegium – **Praktyczną Szatę** (+1 PS do Splatania Magii; w Kolegium Ognia czerwono-pomarańczową). Mentor udostępnia jedno zaklęcie do przepisania (1 godzina + 1 godzina za PZ) – zapamiętać można tylko zaklęcia zapisane we własnej księdze. Na koniec kolacja wydana przez Mentora.\n\nLicencja (wg Wiatrów Magii) obowiązuje **trzy lata i jeden dzień**, potem trzeba ją odnowić. Modlitwę można dostosować do innego bóstwa lub Kolegium.",
+    "refs": [
+      { "src": "uber-licencje", "page": 5, "pageEnd": 6, "from": "Egzamin Magisterski" }
+    ],
+    "see": ["wm-licencja-magii", "wm-kolegium-ognia", "uberlic-dekret-o-magii"]
+  },
+  {
+    "id": "uberlic-dekret-o-magii",
+    "title": "Imperialny Dekret o Magii – postanowienia I–XV",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["kolegia magii", "prawo", "magiczne"],
+    "groups": ["magowie", "lowcy-czarownic", "kult-sigmara"],
+    "facts": { "Pochodzenie": "Królestwo Magii (2 ed.) i Warhammer Wiki, przytoczone w Uber Licencjach", "Wydany": "Magnus Pobożny, 2304/2305 KI, po zwycięstwie nad Chaosem w Kislevie i radach Teclisa i Finreira", "Edycja": "2 ed. – do konwersji na 4 ed." },
+    "summary": "Dekret dał Magistrom Kolegiów prawo do badań i praktyki magii „dla dobra Imperium” i **zakazał czarowania wszystkim spoza Kolegiów** (zwykle pod karą śmierci). Jest płytki i pełen niedomówień, które Kolegia wykorzystują na swoją korzyść i niekorzyść.\n\n1. Lojalność: prawo Imperium, Imperator, Najwyższy Patriarcha, własne Kolegium i jego Patriarcha, władze, którym Magister służy, wyżsi rangą z Kolegium.\n2. Zakaz działania na szkodę Imperium dla zysku lub polityki i dążenia do obalenia Imperatora.\n3. Przestrzeganie prawa w każdej prowincji; zgoda na badania i czary dla dobra Imperium.\n4. Kolegia badają magię wg zasad **Teclisa** i Dekretu.\n5. Kolegia przyjmują uczniów – wiedza tylko dla dobra Imperium.\n6. **Zakaz czarowania poza polem bitwy**, zwłaszcza publicznie, bez zgody Imperatora, elektorów lub upoważnionych – chyba że zachodzi słuszna potrzeba.\n7. Zakaz demonologii, nekromancji i innych czarnoksięstw – zdrada i **stos**.\n8. Wsparcie elektora na jego życzenie.\n9. Gotowość wsparcia armii, o ile nie prowadzi to do secesji ani nie szkodzi systemowi elektorskiemu i Imperatorowi.\n10. Ochrona misji dyplomatycznych i wojskowych na życzenie Imperatora.\n11. W służbie elektorów – traktowanie należne szlachcie.\n12. Prawo zatrudnienia u każdego, kto nie jest wrogiem Imperium.\n13. Obowiązek szukania osób z darem; jeśli szkolenie niemożliwe – powiadomić Zakon Sigmara albo samemu zgładzić groźnego.\n14. Pomoc Zakonowi Sigmara przeciw czarodziejom zaprzedanym mocom nieczystym.\n15. Walka z spiskami, kultami Chaosu i istotami nadprzyrodzonymi to **nadrzędny cel** – zaniedbanie cofa przywileje Dekretu.",
+    "refs": [
+      { "src": "uber-licencje", "page": 15, "from": "Imperialny Dekret o Magii" }
+    ],
+    "see": ["wm-licencja-magii", "imperium-magia-prawo", "uberlic-egzamin-magisterski"]
+  }
+]
