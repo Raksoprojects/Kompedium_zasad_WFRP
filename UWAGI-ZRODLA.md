@@ -247,3 +247,14 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 95, 96 | Tabela skażenia fauny | S. 95 odsyła do „Table 11.1: Fauna Corruption (pg. 114)”, s. 96 – do „Table 11.2: Fauna Corruption (pg. 86)”. | Do sprawdzenia przy rozdz. XI; odsyłacze ogólne („tabela skażenia fauny”). |
 | 109, 114, 117 | Tabele skażenia flory i fauny (cd.) | Obie tabele mają numer „11.1” (flora s. 109, fauna s. 114); s. 117 nazywa tabelę fauny „11.2”. Odsyłacz z s. 96 do „s. 86” jest błędny – tabela fauny jest na s. 114. | Wpisy nazywają tabele opisowo („skażenie flory”, „skażenie fauny”). |
 | 58, 116–117 | Cyanathair | S. 58: „trzykrotnie zniszczony i wskrzeszony”; s. 116–117: „zniszczony dwukrotnie”. | W BN zapisano obie wersje. |
+
+## Nieoficjalny Grimuar (grimuar, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 20–21 | Kapłan Druidzki – chowaniec | Talent nazwany raz „Duchowy Chowaniec”, raz „Przyzwanie Chowańca”. | Zapisano „Duchowy Chowaniec”. |
+| 26 | Elementalista, poziom 2 | „Rzemiosło (Zielarstwo)” stoi wśród Talentów (to Umiejętność). | Zapisano jak w źródle z adnotacją. |
+| 48 | Tabela Wywarów | Wiersz „Trudno dostępny” nie ma zakresu k10 (zapewne 9). | Zapisano „(9)”. |
+| 48 | Tabela Jakości Grzybków | Zakresy „3–4” i „4–5” nakładają się; wynik „Zepsuty” nie ma zakresu (zapewne 10). | Zapisano jak w źródle, „(10)” dla Zepsutego. |
+| 47 | Tabela Punktów Waaagh! | W warstwie tekstowej tabela jest pomieszana. | Odczytano z renderu strony. |
+| 7–64 | Zaklęcia o nazwach z innych źródeł | Grimuar podaje własne wersje 16 zaklęć z podręcznika, WM i IwR (np. Zionięcie, Stojący wół, Gejzer) – inne PZ i efekty; 6 zaklęć ma tylko tę samą nazwę (Ukojenie, Ożywienie, Zgnilizna, Oślepienie, Dezorientowanie Chaosu). | Wspólne zaklęcia jako warianty (topic), różne – osobno. |

@@ -106,6 +106,128 @@ _Brak._
 - [Podręcznik główny] **Przewaga (podstawka)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 164 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Przewaga w walce na dużą skalę – Przewaga Grupowa (Ekran MG, opcja)** – Ekran Mistrza Gry – broszura, s. 7 (`Sources/4ed/Ekran Mistrza Gry Broszura.pdf`)
 
+### zaklecie-zioniecie
+
+- [Podręcznik główny] **Zionięcie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 244 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Zionięcie (Magia Tajemna (lista ogólna) – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-cisza
+
+- [Modyfikacje podstawki] **Cisza** – Wiatry Magii, s. 26 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Cisza (Magia Tajemna (lista ogólna) – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 13 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-stojacy-wol
+
+- [Modyfikacje podstawki] **Stojący wół** – Wiatry Magii, s. 148 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Stojący wół (Tradycja Zwierząt – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-uwiezienie-duszy
+
+- [Modyfikacje podstawki] **Uwięzienie duszy** – Wiatry Magii, s. 125 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Uwięzienie duszy (Tradycja Śmierci – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-wrzaca-krew
+
+- [Modyfikacje podstawki] **Wrząca krew** – Wiatry Magii, s. 137 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Wrząca krew (Tradycja Ognia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-ognisty-posmak
+
+- [Modyfikacje podstawki] **Ognisty posmak** – Wiatry Magii, s. 136 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Ognisty posmak (Tradycja Ognia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-gwiezdny-blask
+
+- [Modyfikacje podstawki] **Gwiezdny blask** – Wiatry Magii, s. 99 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Gwiezdny blask (Tradycja Niebios – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-gejzer
+
+- [Modyfikacje podstawki] **Gejzer** – Wiatry Magii, s. 86 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Gejzer (Tradycja Życia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-jesienne-liscie
+
+- [Modyfikacje podstawki] **Jesienne liście** – Wiatry Magii, s. 86 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 87 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Jesienne liście (Tradycja Życia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-dezorientowanie
+
+- [Modyfikacje podstawki] **Dezorientowanie** – Wiatry Magii, s. 110 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Dezorientowanie (Tradycja Cieni – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-wieksza-iluzja
+
+- [Modyfikacje podstawki] **Większa iluzja** – Wiatry Magii, s. 113 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Większa iluzja (Tradycja Cieni – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 17–18 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-zwodniczy-wyglad
+
+- [Modyfikacje podstawki] **Zwodniczy wygląd** – Wiatry Magii, s. 113 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Zwodniczy wygląd (Tradycja Cieni – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 18 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-iwr-gork-to-naprawi
+
+- [Oficjalne] **Gork to naprawi** – Imperium w Ruinie, s. 140 (`Sources/4ed/Imperium_w_Ruinie.pdf`)
+- [Fanowskie] **Gork to naprawi (Tradycja Najmniejszego Waaagh! – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 50 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-iwr-nocny-calun
+
+- [Oficjalne] **Nocny całun** – Imperium w Ruinie, s. 140 (`Sources/4ed/Imperium_w_Ruinie.pdf`)
+- [Fanowskie] **Nocny całun (Tradycja Najmniejszego Waaagh! – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 50 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-iwr-msciwe-spojrzenie
+
+- [Oficjalne] **Mściwe spojrzenie** – Imperium w Ruinie, s. 140 (`Sources/4ed/Imperium_w_Ruinie.pdf`)
+- [Fanowskie] **Mściwe spojrzenie (Tradycja Najmniejszego Waaagh! – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 51 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-przemiana-kadona
+
+- [Modyfikacje podstawki] **Przemiana Kadona** – Wiatry Magii, s. 148–149 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Przemiana Kadona (rytuał, Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 59–60 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### magia-ksiegi-pociski-dotyk
+
+- [Modyfikacje podstawki] **Księgi zaklęć, magiczne pociski, losowe wiry, zaklęcia dotykowe (Wiatry Magii)** – Wiatry Magii, s. 19 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Księgi zaklęć, magiczne pociski, zaklęcia dotykowe** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 238 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Grimuary i nauka zaklęć Magii Tajemnej (wariant z Nieoficjalnego Grimuaru)** – Grimuar (Unofficial Grimoire) PL, s. 4–5 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### magia-rzucanie
+
+- [Modyfikacje podstawki] **Test Rzucania Zaklęcia, Krytyczne Rzucenie, Pech (Wiatry Magii)** – Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Zaklęcia, zapamiętywanie i Test Rzucania Zaklęcia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 234 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rzucanie zaklęć – korekty Nieoficjalnego Grimuaru: Przewaga, Pech, linia wzroku, Magia Prosta, szybkie rzucanie** – Grimuar (Unofficial Grimoire) PL, s. 5–6 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### magia-skladniki
+
+- [Modyfikacje podstawki] **Składniki, ograniczenia czarowania, Przewagi i magia (Wiatry Magii)** – Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Składniki zaklęć** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Składniki zaklęć – składnik mocy i składnik kontroli (wariant z Nieoficjalnego Grimuaru)** – Grimuar (Unofficial Grimoire) PL, s. 5 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### magia-splatanie
+
+- [Modyfikacje podstawki] **Splatanie Magii (Wiatry Magii)** – Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Splatanie Magii (Wydłużony Test)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 237 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Splatanie magii – korekty Nieoficjalnego Grimuaru: krytyczne, pechowe i nadmierne splatanie, przerwania, tarcze** – Grimuar (Unofficial Grimoire) PL, s. 5–6 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### magia-odpychanie-pancerz
+
+- [Modyfikacje podstawki] **Pancerz a czarowanie (Wiatry Magii)** – Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Odpychanie Wiatrów – stroje i pancerz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 237 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Odpychanie wiatrów – tarcze liczą się jako zbroja (wariant z Nieoficjalnego Grimuaru)** – Grimuar (Unofficial Grimoire) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### magia-manifestacje-mniejsze
+
+- [Modyfikacje podstawki] **Tabela Mniejszych Manifestacji (Wiatry Magii)** – Wiatry Magii, s. 24 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Tabela Mniejszych Manifestacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 234 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mniejsze Manifestacje – zmiana wyniku 31–35 (wariant z Nieoficjalnego Grimuaru)** – Grimuar (Unofficial Grimoire) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### magia-manifestacje-wieksze
+
+- [Modyfikacje podstawki] **Tabela Większych Manifestacji (Wiatry Magii)** – Wiatry Magii, s. 25 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Tabela Większych Manifestacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 235 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Większe Manifestacje – wynik 00 prowadzi do Katastrofalnych (wariant z Nieoficjalnego Grimuaru)** – Grimuar (Unofficial Grimoire) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
 ### rasa-wysokie-elfy
 
 - [Podręcznik główny] **Wysokie Elfy (Asurowie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 27–28 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -228,45 +350,10 @@ _Brak._
 - [Modyfikacje podstawki] **Percepcja Magiczna (Wiatry Magii)** – Wiatry Magii, s. 19 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Podręcznik główny] **Percepcja Magiczna (postrzeganie Wiatrów)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 233 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
-### magia-rzucanie
-
-- [Modyfikacje podstawki] **Test Rzucania Zaklęcia, Krytyczne Rzucenie, Pech (Wiatry Magii)** – Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Podręcznik główny] **Zaklęcia, zapamiętywanie i Test Rzucania Zaklęcia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 234 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### magia-manifestacje-mniejsze
-
-- [Modyfikacje podstawki] **Tabela Mniejszych Manifestacji (Wiatry Magii)** – Wiatry Magii, s. 24 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Podręcznik główny] **Tabela Mniejszych Manifestacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 234 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### magia-manifestacje-wieksze
-
-- [Modyfikacje podstawki] **Tabela Większych Manifestacji (Wiatry Magii)** – Wiatry Magii, s. 25 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Podręcznik główny] **Tabela Większych Manifestacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 235 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### magia-ksiegi-pociski-dotyk
-
-- [Modyfikacje podstawki] **Księgi zaklęć, magiczne pociski, losowe wiry, zaklęcia dotykowe (Wiatry Magii)** – Wiatry Magii, s. 19 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 20 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Podręcznik główny] **Księgi zaklęć, magiczne pociski, zaklęcia dotykowe** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 238 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### magia-skladniki
-
-- [Modyfikacje podstawki] **Składniki, ograniczenia czarowania, Przewagi i magia (Wiatry Magii)** – Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Podręcznik główny] **Składniki zaklęć** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
 ### magia-ograniczenia
 
 - [Modyfikacje podstawki] **Ograniczenia czarowania (Wiatry Magii)** – Wiatry Magii, s. 21 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Podręcznik główny] **Ograniczenia zaklęć i Przewaga w magii** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 236 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### magia-splatanie
-
-- [Modyfikacje podstawki] **Splatanie Magii (Wiatry Magii)** – Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Podręcznik główny] **Splatanie Magii (Wydłużony Test)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 237 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### magia-odpychanie-pancerz
-
-- [Modyfikacje podstawki] **Pancerz a czarowanie (Wiatry Magii)** – Wiatry Magii, s. 22 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Podręcznik główny] **Odpychanie Wiatrów – stroje i pancerz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 237 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### magia-rozpraszanie
 
