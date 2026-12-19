@@ -228,3 +228,7 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 119, 121 | Daty | Dzień 63 i 71 wypadają w Aubentag/„Festag”, a dzień 70 to Wellentag i dzień 72 też Wellentag – dni tygodnia się nie zgadzają. | Zapisano numery dni bez dni tygodnia. |
 | 119, 123, 126, 131 | Odsyłacze | Zasady crachdreoz i wielkich wilków odsyłają do „Blasted Wastes and Wolf Lands Bestiary” – w tym samym podręczniku (s. 132–133). | Wskazano s. 132–133. |
 | 130 | Bitwa o Kaz-Lammę | „Lower Numbers and Loyalty” – w zasadach wysiłku wojennego nie ma „Loyalty”, jest Morale. | Zapisano jako Morale z adnotacją. |
+| 145 | Bestiariusz Gnobjaskini | Trzy wiersze cech bez podpisów (kacops, żabokrewetki, homar-salamandra) – kacops miałby S 6 i Wt 4 przy WW 45; przypisanie niepewne. | Przypisano wg kolejności opisów z adnotacją. |
+| 148 | Dzień 87 | Dwa dni oznaczone „Day 87 – 24th of Jahrdrung” (s. 140 i 148). | Zapisano jako kontynuację dnia 87. |
+| 156, 174 | Profile BN | U Rose Whitebucketter brak Żywotności („-”). | Zapisano „–” z adnotacją. |
+| 174 | Nagrody w Pigbarter | „35 exp for saving Ukrird” – w harmonogramie nie ma zdarzenia zagrażającego życiu Ukrirda (tylko ataki ogrów na karawanę). | Zapisano jak w źródle. |
