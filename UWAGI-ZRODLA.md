@@ -324,3 +324,19 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 2 | Żywotność a Rany Krytyczne | Zaleta „Raniąca” (Damaging) – w podręczniku Przebijająca. | We wpisie nazwa oficjalna. |
 | 77 | Szrapnel i Śrut – Noga | Ostatni wiersz kolumny Podst. ma „00” zamiast „100”. | Zapisano jak w źródle. |
 | 8–87 | Tabele | W około 50 wierszach opis i efekt nie dają się rozdzielić automatycznie (zdania w jednej linii). | Cały tekst w kolumnie Wynik. |
+
+## Wampiry – wydanie połączone (wampiry, fanowski)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 3–27 | Klasy Profesji | Przekład używa nazw Klas „Zwiadowcy” i „Łotrzykowie” (w podręczniku: Wędrowcy, Łotry); Nocny Łupieżca raz jest Zwiadowcą, raz Łotrzykiem. | Zapisano nazwy oficjalne; Nocny Łupieżca jako Łotry (Klasa z rozdziału Profesji). |
+| 24 | Tabela zamian Profesji Alternatywnych | „Silny Umysł”, „Koci Język”, „Przywołanie (Tradycja Boska)”, „Błogosławieństwo (Tradycja Boska)” – nazwy spoza podręcznika. | Zamieniono na Odporność Psychiczna, Gładkie Słówka, Inwokacja (Boska Tradycja), Błogosławieństwo (Boska Tradycja). |
+| 18, 30 | Hart, Chory | „Twardziel na (choroby)” – w podręczniku Talent Odporny na (Choroby). | Poprawiono. |
+| 17, 47–50 | Stan Głód, bestiariusz | Cecha „Głodny” – w podręczniku Żarłoczny; „Chodzenie po Ścianach” jako Cecha – w podręczniku Wspinacz. | Poprawiono w opisach i profilach (Dar Krwi „Chodzenie po Ścianach” zachowuje nazwę). |
+| 52–53 | Zbrojownia (AN) | Zalety „Raniąca”, „Nieprzenikliwy”, „Słabe Punkty” – nazwy spoza podręcznika. | Zamieniono na Przebijająca, Nieprzebijalny, Wrażliwe punkty. |
+| 15–16 | Tabele Zepsucia | Tłumacz przenumerował zakresy k100 (oryginał miał nakładające się i brakujące przedziały). | Zapisano według przekładu. |
+| 21 | Nocny Łupieżca – Baron Łupieżców | Poziom ma tylko 3 Talenty. | Zapisano jak w źródle. |
+| 6 | Wampirzy Szpieg | Profesja w tabeli Lahmian bez pakietu Darów Krwi w rozdziale Profesji Alternatywnych. | Zaznaczono we wpisie. |
+| 23 | Wampirzy Hrabia – Wampirzy Sługa | Umiejętność „Muzyka (organy)” nie istnieje w podręczniku. | Zapisano jak w źródle. |
+| 7, 13 | Cechy wampira | Dwie listy: tworzenie postaci (Wiek, Pazur, Klątwa Nocy…) i przemiana (Ugryzienie +3, Straszny 2, „Wampir”, „Klątwa Wampira”) – niespójne nazwy. | Zapisano obie jak w źródle. |
+| 39, 47–49 | Odwołania do „The Enemy in Shadows Companion” | Angielski tytuł podręcznika kampanii. | Podano jako Wróg w Cieniu – Towarzysz. |

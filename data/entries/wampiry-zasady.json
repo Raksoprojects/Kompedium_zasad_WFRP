@@ -1,0 +1,852 @@
+[
+  {
+    "id": "wampiry-wstep",
+    "title": "Wampiry – wydanie połączone (fan): o dodatku, wampiry jako postacie graczy",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci", "rasy"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Wydanie łączy dwa nieoficjalne dodatki do WFRP 4ed: **R6 Special: Vampire Counts** (Adam Lowe – układ i większość treści) oraz **Aristocracy of the Night 1.0** (Naggaroth Anon – tworzenie postaci od zera, modyfikacja Cech, Krwawy Pocałunek, Stan Torpor, system Słabości, część Darów Krwi i zbrojowni). Pozycje z Vampire Counts mają dopisek (R6, s. NN), materiał z Arystokracji Nocy w rozdziałach R6 – (AN). Odległości w metrach. Tło świata – w Night’s Dark Masters (2 ed.).\n\n**Ostrzeżenie o treści:** kontrola umysłu, przymus, napaść, przemoc i znęcanie się. Wampiry Warhammera nie rozczulają się nad utraconym człowieczeństwem – są złe i dumne z tego.\n\n**Wampiry jako postacie graczy** są potężniejsze od początkujących postaci innych ras – zalecana drużyna złożona wyłącznie z wampirów. W drużynie mieszanej pozostali gracze biorą **3 dodatkowe Talenty** (z Tabeli Losowych Talentów albo bieżącego Poziomu Profesji) i **+300 PD** (równoważy 3 Dary Krwi i 9 Cech wampira, pomniejszone o 6 Słabości); przy Kroku opcjonalnym „Śmiertelne życie” – odpowiednio więcej Rozwinięć. Wampirzy BN-i powinni być jeszcze potężniejsi (profile z podręcznika + Cechy opcjonalne albo co najmniej dwie Profesje). Grywalne są tylko wampiry z ludzi; elfy umierają w mękach przy Krwawym Pocałunku, a wampiry krasnoludzkie i niziołcze to zagadka, której lepiej nie zgłębiać.",
+    "refs": [
+      { "src": "wampiry", "page": 1 },
+      { "src": "wampiry", "page": 2 }
+    ],
+    "see": ["wampiry-tworzenie-postaci", "wampiry-krwawy-pocalunek-przemiana", "stwor-wampiry"]
+  },
+  {
+    "id": "wampiry-tworzenie-postaci",
+    "title": "Tworzenie postaci wampira – kroki, Cechy, Umiejętności, Talenty, Dary Krwi",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "| Krok | Zasady |\n|---|---|\n| Linia Krwi | wybierz Linię Krwi (losowanie k100: +25 PD) |\n| Klasa i Profesja | wybierz wampirzą Profesję (losowanie z tabeli Linii: +25 PD) |\n| Cechy | 2k10 + modyfikator Linii dla każdej Cechy; Żywotność, Punkty Bohatera, Szybkość |\n| Umiejętności | 3 × 10 i 3 × 6 Rozwinięć w 12 Umiejętnościach Rasowych Linii; +40 Rozwinięć w 8 Umiejętnościach Profesji (najwyżej +10 w jednej) |\n| Talenty | 5 Talentów Linii Krwi + 1 Talent z 1. Poziomu Profesji |\n| Dary Krwi | 3 Dary Krwi zależne od Linii |\n| Cechy Stworzeń | 9 Cech |\n| Słabości | 5 Słabości plus Słońce albo 6 Słabości Linii |\n| Szczegóły | imię, wygląd, Ambicje |\n| Drużyna | typ Drużyny i jej Ambicje |\n| Powołanie do nieżycia | dziesięć pytań nadających postaci rys |\n| Krok opcjonalny: Śmiertelne życie | ludzkie Umiejętności, Talenty, Profesja i Klasa |\n\n**Cechy** (2k10 + modyfikator; za +0 PD można przerzucić wszystko i przestawić albo rozdzielić 100 punktów, 4–18 na Cechę). Zapisz 3 Cechy 1. Poziomu Profesji i rozdziel 5 Rozwinięć.\n\n| Cecha | von Carstein | Lahmianin | Krwawy Smok | Nekrarcha | Strigoi | Niezależny |\n|---|---|---|---|---|---|---|\n| WW | +50 | +40 | +50 | +30 | +40 | +30 |\n| US | +20 | +20 | +20 | +20 | +20 | +20 |\n| S | +40 | +40 | +40 | +40 | +50 | +30 |\n| Wt | +40 | +40 | +40 | +40 | +40 | +30 |\n| I | +40 | +50 | +40 | +40 | +40 | +30 |\n| Zw | +40 | +40 | +40 | +20 | +50 | +30 |\n| Zr | +40 | +40 | +40 | +40 | +40 | +30 |\n| Int | +20 | +20 | +20 | +50 | +20 | +20 |\n| SW | +50 | +50 | +50 | +50 | +40 | +40 |\n| Ogd | +30 | +40 | +20 | +10 | +10 | +20 |\n| Żywotność | BS+(2×BWt)+BSW | | | | | |\n| Przeznaczenie | 0 | 0 | 0 | 0 | 0 | 0 |\n| Punkty Bohatera | 3 | 3 | 3 | 3 | 3 | 3 |\n| Punkty dodatkowe | 1 | 1 | 1 | 1 | 1 | 1 |\n| Szybkość | 6 | 6 | 6 | 6 | 6 | 5 |\n\n**Przeznaczenie i Szczęście, Bohater i Determinacja.** Jako Ożywieńcy wampiry nie mają Przeznaczenia ani Szczęścia, w zamian więcej Punktów Bohatera i Determinacji. Nie unikną nagłej śmierci, ale mogą wydać Punkt Bohatera, by wygrać Test Przeciwstawny, który by je zabił; Dar Krwi Powstały daje szansę powstania z ran śmiertelnych.\n\n**Motywacja.** Wampir ma dwie: dowolną oraz wspólną wszystkim – **Krew**. Raz na noc, gdy się nakarmisz albo przelejesz krew w walce, odzyskujesz 1 Determinację. Udział w tyrańskich poczynaniach (masakry, wojny, krwawe orgie) może spełniać warunki odzyskania Punktów Bohatera; MG może dać 1 Punkt Bohatera za krew istoty czystej (jednorożca) albo stworzenia o co najmniej 2 Rozmiary większego. Bezmyślne żerowanie grozi Zepsuciem (Obżarstwo).\n\n**Szybkość** 6 (12 m), bieg 12 (24 m).\n\n**Talenty:** 5 z listy Linii (przy „lub” wybierz), ustal Wyczulony Zmysł; 1 dowolny z 1. Poziomu Profesji.\n\n**Dary Krwi:** Wrodzony Nekromanta, Ludzki Pozór* i jeden z listy Linii (albo k10 z tabeli Linii). *Zamiast Ludzkiego Pozoru Nekrarchowie biorą Krocząca Śmierć i Cechę Wrogość (żywi), Strigoi – Krwawa Furia i Wrogość (inne Linie Krwi). Według Arystokracji Nocy wszyscy mają Wrodzonego Nekromantę, a ponadto: von Carstein, Lahmianin, Krwawy Smok – Ludzki Pozór + Dar Linii; Nekrarcha – Groza 1 + Dar Linii; Strigoi – Objawienie Potwora + Dar Linii; Niezależny – Mieszana Krew + dowolny Dar.\n\n**Cechy Stworzeń** (9, nie do kupienia przez żywych): Wiek 2, Ugryzienie (+BS+3), Pazur (+BS+4), Widzenie w Ciemności, Strach 1 (kumuluje się z innymi źródłami, np. Talentem Straszny), Klątwa Nocy, Nie Czuje Bólu, Ożywieniec, Wampiryczny.",
+    "refs": [
+      { "src": "wampiry", "page": 1 },
+      { "src": "wampiry", "page": 6 },
+      { "src": "wampiry", "page": 7 }
+    ],
+    "see": ["wampiry-linie-krwi", "wampiry-cechy-stworzen", "wampiry-slabosci", "wampiry-dary-krwi-zasady", "wampiry-szczegoly-druzyna"]
+  },
+  {
+    "id": "wampiry-linie-krwi",
+    "title": "Linie Krwi wampirów – przegląd i losowanie",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci", "tabele losowe"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Wampiry zwykle należą do Linii Krwi stwórcy, chyba że zostały porzucone albo ją odrzuciły (Niezależni). Linia daje **12 Umiejętności Rasowych, 5 Talentów i Wyposażenie**, a także Preferowane Tradycje Magiczne, Preferowane Profesje i Słabości Linii (do wzięcia zamiast losowania). Vampire Counts daje każdej Linii Preferowane Profesje, Tradycje, tabelę Cech i tabelę 10 Darów Krwi (k10); Arystokracja Nocy – stałą listę 12 Umiejętności, 5 Talentów i 10 Darów, bez Profesji (obie wersje we wpisach Linii).\n\n| k100 | Linia Krwi |\n|---|---|\n| 01–15 | Krwawy Smok |\n| 16–40 | Lahmianin |\n| 41–50 | Nekrarcha |\n| 51–65 | Strigoi |\n| 66–90 | Von Carstein |\n| 91–00 | Niezależny |\n\nZa wylosowanie Linii: +25 PD.",
+    "refs": [
+      { "src": "wampiry", "page": 2 }
+    ],
+    "see": ["wampiry-linia-krwawe-smoki", "wampiry-linia-lahmianie", "wampiry-linia-nekrarchowie", "wampiry-linia-strigoi", "wampiry-linia-von-carstein", "wampiry-linia-niezalezni"]
+  },
+  {
+    "id": "wampiry-linia-krwawe-smoki",
+    "title": "Krwawe Smoki (Linia Krwi wampirów)",
+    "category": "postac",
+    "kind": "organizacja",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Wywodzące się od legendarnego **Abhorasha** Krwawe Smoki to straszliwi wojownicy. Założyciel podobno ugasił swoje pragnienie krwią smoka i na zawsze uwolnił się od Głodu. Potomkowie naśladują jego osobliwy kodeks rycerski i stają się najlepszymi Krwawymi Rycerzami Starego Świata; Zakon Krwawego Smoka (Ordo Draconis) słynie z okrucieństwa i dążenia do uwolnienia się od picia krwi. Nie zna się potomka Abhorasha spoza zakonu; często przybierają fałszywe tożsamości wśród śmiertelnych rycerzy. Wybierają za sprawność i wyszkolenie albo ludzi wielkiego honoru i dumy.\n\n**Wersja Vampire Counts**\n- **Umiejętności:** Charyzma, Opanowanie, Unik, Występy (Aktorstwo), Zastraszanie, Język (dowolny), Język (Bretoński), Wiedza (Heraldyka), Broń Biała (Podstawowa), Percepcja, Jeździectwo (Zmora), Skradanie (Wieś)\n- **Talenty:** Wyczulony Zmysł (dowolny), Wyczucie Kierunku, Obieżyświat, Doświadczony Wędrowiec (dowolny), Bardzo Silny lub Urodzony Wojownik\n- **Dary Krwi:** Mistrz Ostrza, Wybuch Krwi, Żelazne Ścięgna, Trwały Obraz, Przeszywający Cios, Wyssanie Duszy, Węch Krwi, Przyzwanie Wilków, Bezbożna Dusza, Skrzydła\n- **Preferowane Tradycje Magiczne:** Bestii lub Cieni, Nekromancja\n- **Preferowane Profesje (k100):** 01–60 Krwawy Rycerz (Wojownicy); 61–70 Wampirzy Kawalerzysta (Wojownicy); 71–80 Wampirzy Pojedynkowicz (Dworzanie); 81–90 Wampirza Straż (Wojownicy); 91–00 Wampirzy Żołnierz (Wojownicy)\n- **Słabości Linii Krwi:** Brak Odbicia, Symbole Religijne, Bieżąca Woda, Srebro, Słońce, Łzy\n- **Wyposażenie:** Płaszcz, Ubranie, Sztylet, Broń Ręczna, Sakiewka\n\n**Wersja Arystokracji Nocy (AN)** – Rycerze ciemności i potomkowie szlachetnego Abhorasha, najznamienitsi wojownicy wśród dzieci nocy. **Umiejętności:** Atletyka, Opanowanie, Splatanie Magii (Dhar), Broń Biała (Podstawowa), Broń Biała (Kawaleryjska), Broń Biała (dowolna), Zastraszanie, Dowodzenie, Wiedza (Krwawe Smoki), Wiedza (Nekromancja), Język (Magiczny), Jeździectwo (Konie). **Talenty:** Magia Tajemna (Nekromancja), Zmysł Bitewny, Mistrz Walki, Urodzony Wojownik, Czytanie/Pisanie. **Dary Krwi:** Mistrz Ostrza, Wściekła Szarża, Żelazne Ścięgna, Przeszywający Cios, Szybkokrwisty, Straszliwe Ciosy, Bezbożna Dusza, Bezbożna Regeneracja, Chodzenie po Wodzie, Postać Wilka.",
+    "refs": [
+      { "src": "wampiry", "page": 2 },
+      { "src": "wampiry", "page": 3 },
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 6 }
+    ],
+    "see": ["wampiry-linie-krwi", "wampiry-dary-krwi-losowanie"]
+  },
+  {
+    "id": "wampiry-linia-lahmianie",
+    "title": "Lahmianie (Linia Krwi wampirów)",
+    "category": "postac",
+    "kind": "organizacja",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Najstarsza Linia, od samej Królowej Wampirów **Neferaty**; przekonani o własnej wyższości, uważają się za prawdziwych władców nocy. Wolą kobiety, ale do Siostrzeństwa Neferaty należą też mężczyźni – każdy biegły w uwodzeniu, podstępie i czarach może wstąpić w szeregi Dworek Neferaty i Sanguinarchów (czarowników). Nazwani od miasta Lahmia, tęsknią za powrotem do jawnych rządów, a tymczasem infiltrują ludzkie struktury władzy. Wybierają za zdolności towarzyskie, urodę, koneksje, talent szpiegowski albo smykałkę do czarów.\n\n**Wersja Vampire Counts**\n- **Umiejętności:** Charyzma, Unik, Plotkowanie, Targowanie, Zastraszanie, Intuicja, Język (dowolny), Dowodzenie, Wiedza (Historia), Broń Biała (Podstawowa), Percepcja, Skradanie (Miasto)\n- **Talenty:** Wyczulony Zmysł (dowolny), Ulicznik lub Cień, Atrakcyjny lub Słuch Absolutny, Mistrz Charakteryzacji, Charyzmatyczny\n- **Dary Krwi:** Eteryczny Szyfr, Zepsuta Niewinność, Wyzwanie Świtu, Dominacja, Postać Chowańca, Nocna Wiedźma, Szlachetne Pochodzenie, Szybkokrwisty, Rtęć, Hipnotyczne Spojrzenie\n- **Preferowane Tradycje Magiczne:** Cieni, Nekromancja lub Czarostwo\n- **Preferowane Profesje (k100):** 01–60 Dworka (Dworzanie); 61–70 Lektor (Uczeni); 71–80 Wampirzy Łowca Nagród (Wędrowcy); 81–90 Wampirzy Hrabia (Dworzanie); 91–00 Wampirzy Szpieg (Dworzanie)\n- **Słabości Linii Krwi:** Demoniczny Korzeń i Wiedźmie Ziele, Ogień, Brak Odbicia, Bieżąca Woda, Srebro, Słońce\n- **Wyposażenie:** Sztylet, Wytworne Ubranie, Kapelusz, Kaptur lub Maska, Sakiewka, Torba\n\n**Wersja Arystokracji Nocy (AN)** – Uwodzicielskie siostry z Lahmii, córki Neferaty, skrycie rządzące śmiertelnymi narodami jak pasterz stadem. **Umiejętności:** Przekupstwo, Charyzma, Opanowanie, Splatanie Magii (Dhar), Występy (dowolne), Plotkowanie, Broń Biała (Szermiercza), Intuicja, Wiedza (Siostrzeństwo Lahmii), Wiedza (Nekromancja), Język (Magiczny), Zwinne Palce. **Talenty:** Magia Tajemna (Nekromancja), Atrakcyjny, Gładkie Słówka lub Towarzyski, Czytanie/Pisanie, Intrygant. **Dary Krwi:** Eteryczny Szyfr, Zepsuta Niewinność, Wyzwanie Świtu, Dominacja, Eteryczna Mgła, Postać Chowańca, Szlachetne Pochodzenie, Szybkokrwisty, Hipnotyczne Spojrzenie, Bezbożna Dusza.",
+    "refs": [
+      { "src": "wampiry", "page": 2 },
+      { "src": "wampiry", "page": 3 },
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 6 }
+    ],
+    "see": ["wampiry-linie-krwi", "wampiry-dary-krwi-losowanie"]
+  },
+  {
+    "id": "wampiry-linia-nekrarchowie",
+    "title": "Nekrarchowie (Linia Krwi wampirów)",
+    "category": "postac",
+    "kind": "organizacja",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci"],
+    "places": ["nehekhara"],
+    "groups": ["nieumarli"],
+    "summary": "Ohydni, podobni do trupów, wybierani za mądrość i przebiegłość – Krwawy Pocałunek dostają tylko geniusze. Linię założył **W’soran**, zwany Królem Wampirów, z obsesją na punkcie bluźnierstw Wielkiego Nekromanty **Nagasha**; w przeciwieństwie do Neferaty pozostał mu wierny i zbierał jego sekrety w Krainie Umarłych. Plugawa magia Nekromancji czyni ich wygląd najbardziej trupim – ich krew jest gęsta od skazy Dharu.\n\n**Wersja Vampire Counts**\n- **Umiejętności:** Splatanie Magii, Odporność, Zastraszanie, Język (dowolny), Język (Magiczny), Wiedza (Alchemia), Wiedza (Nekromancja), Wiedza (Nauka), Broń Biała (Podstawowa), Percepcja, Zwinne Palce, Skradanie (Wieś)\n- **Talenty:** Wyczulony Zmysł (dowolny), Straszny lub Szósty Zmysł, Poliglota lub Znawca (Magia), Percepcja Magiczna, Czytanie/Pisanie\n- **Dary Krwi:** Eteryczny Szyfr, Zimnokrwistość, Mroczny Majestat, Wzrok Śmierci, Władza nad Śmiercią, Nehekhariańskie Zwoje, Pasożyt, Przyzwanie Pradawnych, Krocząca Śmierć, Źródło Dharu\n- **Preferowane Tradycje Magiczne:** Śmierci lub Ognia lub Metalu lub Cieni, Nekromancja\n- **Preferowane Profesje (k100):** 01–60 Lektor (Uczeni); 61–70 Wampirzy Hrabia (Dworzanie); 71–80 Wampirzy Rabuś Grobów (Łotry); 81–90 Wampirzy Uczony (Uczeni); 91–00 Wampirzy Czarodziej (Uczeni)\n- **Słabości Linii Krwi:** Bariery, Demoniczny Korzeń i Wiedźmie Ziele, Symbole Religijne, Bieżąca Woda, Srebro, Słońce\n- **Wyposażenie:** Płaszcz, Sztylet, Wytworne Ubranie, Torba z Przyborami do Pisania i k10 arkuszy Pergaminu\n\n**Wersja Arystokracji Nocy (AN)** – Potomkowie W’sorana, niezrównani nekromanci i pokręceni uczeni. **Umiejętności:** Opanowanie, Splatanie Magii (Dhar), Wycena, Broń Biała (Podstawowa), Język (Klasyczny), Język (Nehekharański), Język (Magiczny), Wiedza (dowolna), Wiedza (Nekrarchowie), Wiedza (Nekromancja), Badania Naukowe, Rzemiosło (Aptekarstwo lub Balsamowanie). **Talenty:** Zmysł Magii, Magia Tajemna (Nekromancja), Rozpoznanie Artefaktu, Czytanie/Pisanie, Percepcja Magiczna. **Dary Krwi:** Nasycony Krwią, Mroczny Majestat, Wzrok Śmierci, Wyzwanie Świtu, Władza nad Śmiercią, Nehekhariańskie Zwoje, Szlachetne Pochodzenie, Posrebrzona Krew, Przyzwanie Pradawnych, Źródło Dharu. Nekrarchowie nie mogą zdobyć Ludzkiego Pozoru.",
+    "refs": [
+      { "src": "wampiry", "page": 3 },
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 6 }
+    ],
+    "see": ["wampiry-linie-krwi", "wampiry-dary-krwi-losowanie"]
+  },
+  {
+    "id": "wampiry-linia-strigoi",
+    "title": "Strigoi (Linia Krwi wampirów)",
+    "category": "postac",
+    "kind": "organizacja",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Choć bestialscy, są krwi szlachetnej – od księcia **Ushorana** z Lahmii, który ukradł Neferacie Eliksir Życia i założył nową cywilizację w dolinie Strigos; zdradzona przez Neferatę, padła pod falami orków, ludzi i wampirów. Od tej pory to Linia tułaczy żyjąca na cmentarzach i w głuszy, o zwierzęcych rysach i plugawej cerze Ghuli Krypt. Wybierają najgroźniejszych, najbardziej zdesperowanych i zdeprawowanych; cenią siłę, wytrzymałość i wilczą przebiegłość.\n\n**Wersja Vampire Counts**\n- **Umiejętności:** Atletyka, Oswajanie, Wspinaczka, Unik, Odporność, Zastraszanie, Broń Biała (Podstawowa), Broń Biała (Bijatyka), Sztuka Przetrwania, Percepcja, Skradanie (Wieś), Tropienie\n- **Talenty:** Wyczulony Zmysł (dowolny), Oburęczność lub Doświadczony Wędrowiec (dowolny), Twardziel, Tragarz lub Silne Nogi, Bardzo Silny\n- **Dary Krwi:** Postać Nietoperza, Zapalczywość, Nasycony Krwią, Żelazne Ścięgna, Potworna Masa, Powstały, Przyzwanie Ghuli, Przyzwanie Robactwa, Bezbożna Dusza, Krocząca Śmierć\n- **Preferowane Tradycje Magiczne:** Bestii, Nekromancja\n- **Preferowane Profesje (k100):** 01–60 Król Ghuli (Wędrowcy); 61–70 Lektor (Uczeni); 71–80 Nocny Łupieżca (Łotry); 81–90 Wampirzy Awanturnik (Wojownicy); 91–00 Wampirzy Zabójca (Wojownicy)\n- **Słabości Linii Krwi:** Demoniczny Korzeń i Wiedźmie Ziele, Czosnek, Symbole Religijne, Bieżąca Woda, Srebro, Słońce\n- **Wyposażenie:** Płaszcz, Sztylet, Broń Ręczna, Kaptur lub Maska, Znoszone Ubranie, Torba\n\n**Wersja Arystokracji Nocy (AN)** – Przeklęci i zgorzkniali; ich dwory pełne są ghuli, a królestwa to zapomniane cmentarze i krypty. **Umiejętności:** Atletyka, Wspinaczka, Opanowanie, Splatanie Magii (Dhar), Broń Biała (Bijatyka), Zastraszanie, Wiedza (Strigoi), Wiedza (Nekromancja), Język (Magiczny), Skradanie (Wieś), Sztuka Przetrwania, Percepcja. **Talenty:** Magia Tajemna (Nekromancja), Urodzony Wojownik, Włóczykij, Czytanie/Pisanie, Wyborny Wspinacz. **Dary Krwi:** Postać Nietoperza, Nasycony Krwią, Potworna Masa, Żelazne Ścięgna, Objawienie Potwora, Przyzwanie Ghuli, Przyzwanie Robactwa, Bezbożna Dusza, Krocząca Śmierć, Chodzenie po Wodzie. Strigoi nie mogą zdobyć Ludzkiego Pozoru.",
+    "refs": [
+      { "src": "wampiry", "page": 3 },
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 6 }
+    ],
+    "see": ["wampiry-linie-krwi", "wampiry-dary-krwi-losowanie"]
+  },
+  {
+    "id": "wampiry-linia-von-carstein",
+    "title": "Von Carsteinowie (Linia Krwi wampirów)",
+    "category": "postac",
+    "kind": "organizacja",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci"],
+    "places": ["sylvania"],
+    "groups": ["nieumarli"],
+    "summary": "Ród założył podobno **Vashanesh**, ulubieniec Nagasha i rywal Neferaty; sami wywodzą się od **Vlada von Carsteina**, który wyłonił się z mgieł Sylwanii i uczynił się jej władcą. Zdegenerowana arystokracja – zbyt leniwi, by polować, wprowadzili system krwawych danin. Równie dobrze prowadzą wojny, jak zarządzają włościami, ale pragną podbijać i rządzić. Wybierają ludzi ambitnych i sadystycznych (czasem ładną twarz do zepsucia), najchętniej szlachtę i kupców.\n\n**Wersja Vampire Counts**\n- **Umiejętności:** Charyzma, Unik, Plotkowanie, Targowanie, Zastraszanie, Dowodzenie, Język (dowolny), Wiedza (Heraldyka), Wiedza (Polityka), Broń Biała (Podstawowa), Percepcja, Skradanie (Wieś)\n- **Talenty:** Wyczulony Zmysł (dowolny), Żyłka Handlowa lub Intrygant, Błękitna Krew, Czytanie/Pisanie, Błyskotliwość lub Urodzony Wojownik\n- **Dary Krwi:** Postać Nietoperza, Wyzwanie Świtu, Eteryczna Mgła, Dręczyciel Umysłów, Szlachetne Pochodzenie, Trwały Obraz, Przyzwanie Burzy, Przyzwanie Wilków, Postać Wilka, Chodzenie po Ścianach\n- **Preferowane Tradycje Magiczne:** Bestii lub Śmierci lub Cieni, Nekromancja\n- **Preferowane Profesje (k100):** 01–10 Krwawy Rycerz (Wojownicy); 11–20 Lektor (Uczeni); 21–30 Wampirzy Doradca (Dworzanie); 31–90 Wampirzy Hrabia (Dworzanie); 91–00 Wampirzy Kasztelan (Dworzanie)\n- **Słabości Linii Krwi:** Brak Odbicia, Symbole Religijne, Bieżąca Woda, Srebro, Śpiący w Ziemi, Słońce\n- **Wyposażenie:** Płaszcz, Sztylet, Wytworne Ubranie, Broń Ręczna, Sakiewka\n\n**Wersja Arystokracji Nocy (AN)** – Wzorcowe wampiry Starego Świata – arystokraci nocy, którzy chcą zagarnąć Imperium; w czasie Wojen Wampirzych niemal im się udało. **Umiejętności:** Charyzma, Opanowanie, Splatanie Magii (Dhar), Wycena, Plotkowanie, Broń Biała (Podstawowa), Broń Biała (Szermiercza), Zastraszanie, Dowodzenie, Wiedza (von Carsteinowie), Wiedza (Nekromancja), Język (Magiczny). **Talenty:** Magia Tajemna (Nekromancja), Atrakcyjny lub Urodzony Wojownik, Władcza Postura, Błękitna Krew, Czytanie/Pisanie. **Dary Krwi:** Przyzwanie Burzy, Mroczny Majestat, Wyzwanie Świtu, Eteryczna Mgła, Trwały Obraz, Posrebrzona Krew, Przyzwanie Wilków, Hipnotyczne Spojrzenie, Krocząca Śmierć, Postać Wilka.",
+    "refs": [
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 6 }
+    ],
+    "see": ["wampiry-linie-krwi", "wampiry-dary-krwi-losowanie"]
+  },
+  {
+    "id": "wampiry-linia-niezalezni",
+    "title": "Niezależni (Linia Krwi wampirów)",
+    "category": "postac",
+    "kind": "organizacja",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Barwna zbieranina wyrzutków nieżycia: spłodzeni przez główną Linię, a potem odeszli (albo zostali wygnani), albo nie znają swojego dziedzictwa. Zaradni i elastyczni, niechętnie słuchają rozkazów, ale czasem potrzebują mentorów z innych Linii, by opanować Nekromancję i Dary Krwi.\n\n**Wersja Vampire Counts**\n- **Umiejętności:** Charyzma, Unik, Odporność, Plotkowanie, Targowanie, Zastraszanie, Język (dowolny), Broń Biała (Podstawowa), Nawigacja, Sztuka Przetrwania, Percepcja, Skradanie (dowolne)\n- **Talenty:** Wyczulony Zmysł (dowolny), Ulicznik lub Obieżyświat, Błyskotliwość lub Charyzmatyczny, 2 losowe Talenty\n- **Dary Krwi:** Odwieczna Przebiegłość, Wybuch Krwi, Eteryczna Mgła, Wyssanie Duszy, Węch Krwi, Posrebrzona Krew, Przyzwanie Robactwa, Postać Roju (rodzaj), Chodzenie po Wodzie, Skrzydła\n- **Preferowane Tradycje Magiczne:** Śmierci lub Cieni, Nekromancja lub Czarostwo\n- **Preferowane Profesje (k100):** 01–20 Nocny Łupieżca (Wędrowcy); 21–40 Wampirzy Łowca Nagród (Wędrowcy); 41–60 Wampirzy Banita (Łotry); 61–80 Wampirzy Awanturnik (Wojownicy); 81–00 Wampirzy Haracznik (Łotry)\n- **Słabości Linii Krwi:** Demoniczny Korzeń i Wiedźmie Ziele, Brak Odbicia, Symbole Religijne, Bieżąca Woda, Srebro, Słońce\n- **Wyposażenie:** Płaszcz, Sztylet, Broń Ręczna, Kaptur lub Maska, Znoszone Ubranie, Torba\n\n**Wersja Arystokracji Nocy (AN)** – Kundle wśród wampirów, potrafiące objawiać moce niemal wszystkich Linii; także pomniejsze Linie i wampiry, które odrzuciły własną. **Umiejętności:** Atletyka, Charyzma, Opanowanie, Splatanie Magii (Dhar), Wycena, Plotkowanie, Broń Biała (Podstawowa), Język (Magiczny), Język (dowolny), Wiedza (Wampiry), Skradanie (dowolne), Broń Zasięgowa (dowolna). **Talenty:** Ulicznik lub Włóczykij, Magia Tajemna (Nekromancja), Szał Bojowy, Czytanie/Pisanie, Nos do Kłopotów. **Dary Krwi:** Mieszana Krew.",
+    "refs": [
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 4 },
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 6 }
+    ],
+    "see": ["wampiry-linie-krwi", "wampiry-dary-krwi-losowanie"]
+  },
+  {
+    "id": "wampiry-cechy-stworzen",
+    "title": "Wampirze Cechy Stworzeń: Wiek, Pazur, Klątwa Nocy (i opcjonalna Furia)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["wampiry", "nieumarli", "cechy"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "**Wiek.** Im starszy wampir, tym rzadziej musi się karmić (Odstęp Karmienia). Karmić się trzeba po liczbie Odstępów równej BWt (godziny – nie licząc snu). Wiek rośnie automatycznie z czasem nieżycia.\n\n| Wiek | Czas w nieżyciu | Odstęp Karmienia |\n|---|---|---|\n| 1 | do 6 tygodni | godziny |\n| 2 | do 1 roku | noce |\n| 3 | do 10 lat | tygodnie |\n| 4 | do 100 lat | miesiące |\n| 5 | ponad 100 lat | 4 miesiące |\n\nPrzykład: Radu Rabinoff, BWt 6, Ożywieniec od 11 miesięcy (Wiek 2) – karmi się co 6 nocy; po tygodniu nieżycia musiałby co 6 godzin.\n\n**Pazur (wartość).** Ataki Pazurami jak bronią z Umiejętnością Broń Biała (Bijatyka), gdy nic nie trzymasz w wiodącej dłoni; obrażenia = wartość Cechy (zwykle BS+4). Dwie wolne ręce – Talent Dwie Bronie pozwala atakować obiema. Z Ludzkim Pozorem można chować pazury.\n\n**Klątwa Nocy.** Mają ją wszystkie wampiry: 6 Słabości (3 za zgodą MG wymienne, 2 łagodzone Darami Krwi) albo Słońce i 5 wylosowanych (k100).\n\n**Zasada opcjonalna: Furia.** Wszystkie wampiry mogą dostać Cechę Furia – mocne narzędzie, ale prowadzi do rzezi; Strigoi biorą wtedy inny Dar zamiast Krwawej Furii.",
+    "refs": [
+      { "src": "wampiry", "page": 7 },
+      { "src": "wampiry", "page": 8 }
+    ],
+    "see": ["wampiry-tworzenie-postaci", "wampiry-slabosci", "cecha-stworzenia-wampiryczny", "cecha-stworzenia-ozywieniec"]
+  },
+  {
+    "id": "wampiry-slabosci",
+    "title": "Słabości wampirów (Klątwa Krwi) – zasady i losowanie",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "tags": ["wampiry", "nieumarli", "słabości", "tabele losowe"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Za zdradę Nagasha i obrazę bogów wszystkie wampiry cierpią z powodu **Klątwy Krwi**, objawiającej się Słabościami. Domyślnie każdy wampir ma sześć: **Brak Odbicia, Demoniczny Korzeń i Wiedźmie Ziele, Symbole Religijne, Bieżąca Woda, Srebro i Słońce** (AN). Za zgodą MG trzy można wymienić na inne (pasujące do charakteru, nie pod mechanikę); Klątwa Krwi wymienia sześć klątw Nagasha – nigdy mniej niż sześć. Zmniejszyć liczbę Słabości mogą tylko Dary Krwi, najwyżej o dwie – **żaden wampir nie ma mniej niż 4 Słabości** (Dar, który zszedłby niżej, można przerzucić albo zamienić). Gdy Dar znosi Słabość, Dar ma pierwszeństwo. Słabości związanych z Cechami Wampiryczny i Ożywieniec nie da się usunąć.\n\n**Wariant losowy (Vampire Counts):** weź Słońce i wylosuj 5 Słabości (+20 PD):\n\n| k100 | Słabość |\n|---|---|\n| 01–05 | Bariery |\n| 06–10 | Poświęcona Broń |\n| 11–15 | Liczenie |\n| 16–25 | Demoniczny Korzeń i Wiedźmie Ziele |\n| 26–30 | Ogień |\n| 31–35 | Czosnek |\n| 36–40 | Gromril i Ithilmar |\n| 41–50 | Brak Odbicia |\n| 51–55 | Symbole Religijne |\n| 56–65 | Bieżąca Woda |\n| 66–70 | Trociny |\n| 71–80 | Srebro |\n| 81–85 | Śpiący w Ziemi |\n| 86–90 | Kołki |\n| 91–95 | Łzy |\n| 96–00 | Spaczeń |",
+    "refs": [
+      { "src": "wampiry", "page": 8 },
+      { "src": "wampiry", "page": 11 }
+    ],
+    "see": ["wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-bariery",
+    "title": "Słabość: Bariery (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Wampir nie może wejść do żadnej budowli, która nie należy do niego, jeśli nie zostanie zaproszony; po zaproszeniu wchodzi i wychodzi swobodnie. Zwykle mają ją Nekrarchowie.",
+    "refs": [
+      { "src": "wampiry", "page": 8, "from": "Bariery" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-biezaca-woda",
+    "title": "Słabość: Bieżąca Woda (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Wampir nie potrafi przekroczyć bieżącej wody (co najmniej 1 m szerokości, 30 cm głębokości i nurt; ochlapanie, deszcz czy wiadro wody nie wystarczą). Próba przekroczenia zadaje **k10 obrażeń za każdą rundę** w wodzie lub na niej, bez względu na BWt i pancerz; przy 0 Żywotności wampir ginie, rozpuszczając się jak błyskawicznie gnijące zwłoki. Przelot, przeskok, przejazd wierzchem, pojazdem, statkiem albo przejście po moście znosi kary.",
+    "refs": [
+      { "src": "wampiry", "page": 9, "from": "Bieżąca Woda" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-ithilmar",
+    "title": "Słabość: Ithilmar (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Jeśli wampir straci co najmniej 1 Żywotności od broni z ithilmaru, musi zdać **Problematyczny (−10) Test Atletyki** albo zyskuje Stan Podpalenie.\n\nWersja Vampire Counts (Gromril i Ithilmar): ciosy bronią z ithilmaru albo gromrilu ignorują BWt, pancerz chroni normalnie (R6, s. 8).",
+    "refs": [
+      { "src": "wampiry", "page": 9, "from": "Ithilmar" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-gromril",
+    "title": "Słabość: Gromril (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Zraniony orężem z gromrilu wampir nie odejmuje BWt od obrażeń.\n\nWersja Vampire Counts (Gromril i Ithilmar): ciosy bronią z ithilmaru albo gromrilu ignorują BWt, pancerz chroni normalnie (R6, s. 8).",
+    "refs": [
+      { "src": "wampiry", "page": 9, "from": "Gromril" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-brak-odbicia",
+    "title": "Słabość: Brak Odbicia (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Wampir nie widzi swojego oblicza w lustrze ani w cieniu rzucanym przez księżyc; lustra i inne odbijające powierzchnie nie pokazują jego wyglądu.",
+    "refs": [
+      { "src": "wampiry", "page": 9, "from": "Brak Odbicia" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-czosnek",
+    "title": "Słabość: Czosnek (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Wrażliwość na pospolitą roślinę: **−20 do wszystkich Testów** w promieniu 6 m od czosnku.",
+    "refs": [
+      { "src": "wampiry", "page": 9, "from": "Czosnek" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-demoniczny-korzen",
+    "title": "Słabość: Demoniczny Korzeń i Wiedźmie Ziele (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Wampira odpychają te zioła – musi zdać Test Opanowania, by podejść do nich bliżej niż na 2 m.",
+    "refs": [
+      { "src": "wampiry", "page": 9, "from": "Demoniczny Korzeń i Wiedźmie Ziele" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-kolki",
+    "title": "Słabość: Kołki (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Każdy atak kołkiem ze szczególnego drewna (jesion, głóg, róża) wystarczy: jeśli wampir straci co najmniej 1 Żywotności, jest unieruchomiony, póki kołka nie wyjmie się (Akcja), i nie może wykonywać Akcji Ruchu.",
+    "refs": [
+      { "src": "wampiry", "page": 9, "from": "Kołki" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-liczenie",
+    "title": "Słabość: Liczenie (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Obsesja liczenia: przed zbiorem drobnych przedmiotów (mak, monety, sznurki) **Problematyczny (−10) Test Opanowania** albo liczy je przez k10 minut; przy sukcesie −10 do wszystkich Testów, póki niepoliczone przedmioty są w polu widzenia.",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Liczenie" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-lzy",
+    "title": "Słabość: Łzy (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Wampir nie znosi łez cnotliwego śmiertelnika – nigdy nie żywi się niewinnymi, woli zepsutych, okrutnych i przestępców; często wypytuje ofiary, by ocenić ich „jakość”.",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Łzy" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-ogien",
+    "title": "Słabość: Ogień (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Wampir nie odejmuje BWt od obrażeń zadanych ogniem (magicznym czy zwykłym).",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Ogień" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-poswiecona-bron",
+    "title": "Słabość: Poświęcona Broń (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": { "Źródło": "Vampire Counts (R6), s. 8" },
+    "summary": "Poświęcona broń zyskuje przeciw wampirowi Zaletę Przebijająca. Woda święcona rani: k10 obrażeń na turę kontaktu (modyfikowane BWt i pancerzem, minimum 1). Przedmioty religijne przyciśnięte do gołej skóry: 1 obrażenie na turę, ignorując BWt i pancerz. (Krótsza wersja z Vampire Counts: oręż pobłogosławiony w świątyni zadaje podwójne obrażenia.)",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Poświęcona Broń" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-slonce",
+    "title": "Słabość: Słońce (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "W bezpośrednim świetle słońca wampir ma wszystkie Cechy o połowę mniejsze (w dół) i traci **1 Żywotności na minutę**, bez względu na BWt i pancerz; przy 0 ginie, podpalony światłem. Wyraźne zachmurzenie (80%+) znosi karę, ale co godzinę k10: 1–2 – niebo się przejaśnia. Za każdą rundę w słońcu **Problematyczny (−10) Test Atletyki** albo Stan Podpalenie.",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Słońce" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-spaczen",
+    "title": "Słabość: Spaczeń (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": { "Źródło": "Vampire Counts (R6), s. 9" },
+    "summary": "Postać jest mniej stabilna, spaczeń wywołuje mutacje. **Wymagający (+0) Test Opanowania**, by zbliżyć się na mniej niż 6 m do spaczenia; po godzinie w jego obecności trzeba przerzucić jeden Dar Krwi i jedną Słabość (zmiana na stałe). (Vampire Counts: bliskość spaczenia parzy i odbiera Żywotność.)",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Spaczeń" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-srebro",
+    "title": "Słabość: Srebro (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Dotyk srebra pali: jeśli wampir straci co najmniej 1 Żywotności od posrebrzanego oręża, traci automatycznie **3 kolejne**, z pominięciem pancerza i BWt.",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Srebro" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-symbole-religijne",
+    "title": "Słabość: Symbole Religijne (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Test Opanowania, by podejść bliżej niż na 2 m do osoby wznoszącej symbol religijny; **Trudny (−20) Test Opanowania**, by wejść do świątyni albo chwycić ikonę. MG może zmienić trudność zależnie od siły wiary.",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Symbole Religijne" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-spiacy-w-ziemi",
+    "title": "Słabość: Śpiący w Ziemi (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": { "Źródło": "Vampire Counts (R6), s. 9" },
+    "summary": "Wampir w pełni zaśnie tylko w ziemi z krain, które za życia nazywał domem: musi spać z co najmniej dwiema garściami tej ziemi, inaczej po przebudzeniu zyskuje +1 Stan Zmęczenie, którego nie usunie, dopóki nie prześpi całego dnia z rodzinną ziemią (kary nie obniżą Cechy poniżej 10).",
+    "refs": [
+      { "src": "wampiry", "page": 10, "from": "Śpiący w Ziemi" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-slabosc-trociny",
+    "title": "Słabość: Trociny (wampiry)",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "słabości"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "facts": {  },
+    "summary": "Wampira odpychają akcesoria grabarzy i balsamistów (trociny, płyn balsamujący) – musi zdać Test przeciw Grozie, gdy się z nimi zetknie.",
+    "refs": [
+      { "src": "wampiry", "page": 11, "from": "Trociny" }
+    ],
+    "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
+  },
+  {
+    "id": "wampiry-szczegoly-druzyna",
+    "title": "Wampiry: szczegóły postaci, Ambicje, imiona, typy Drużyny, Powołanie do nieżycia, Śmiertelne życie",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci", "drużyna", "ambicje"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "**Szczegóły.** Imię, wiek pozorny i rzeczywisty, włosy, oczy, wzrost jak u człowieka; wampir się nie starzeje (może zmienić się w potworną bestię, ale nie osiwieje). **Ambicje** bywają wypaczone i krótkowzroczne – wampiry chcą władzy i krwi. Krótkoterminowe: wykraść Wielbiciela rywala, ukraść starożytny tom, schwytać ludzi, którzy uciekli przed Krwawą Daniną. Długoterminowe: przejąć lenno rywala, oczyścić Imperium z von Carsteinów, popchnąć królestwa do wojny. **Imiona** – ludzkie, często z przydomkami budzącymi strach (Talunda Fleischer – Lady Talunda Rzeźniczka albo Lady Talon); nazwiska stwórców (Lady Talunda von Carstein) albo od cech (Vadik Verminghast).\n\n**Typy Drużyny:** **Pomiot** – spokrewnione wampiry (stwórca i dziecko, dzieci jednego stwórcy, wspólne ofiary napadu); najtrwalszy, ale faworyzowanie rodzi urazy. **Sabat** – wspólne poznawanie bluźnierczych sztuk (Lektorzy, wiedźmy, czarodzieje), zbieranie tekstów, rytuały; jednoczy ukrywanie się przed Łowcami Czarownic i Wampirów. **Kamaryla** – wampirzy dwór (prawdziwy, jak lenna Sylwanii, albo dwór cienia); dużo polityki, ale jasne role. **Komórka** – szpiedzy i wichrzyciele w ludzkim społeczeństwie; dobra przy zmiennym składzie graczy. **Wataha** – obrona terytorium lub terenów łowieckich; „my przeciw nim”, wyprawy łowieckie, Krwawe Daniny. **Zagon** – Łotry i Wędrowcy pod Nocnym Łupieżcą: napady na wioski, porwania, przemyt; ciągle w ruchu.\n\n**Powołanie do nieżycia** (obok pytań z podręcznika, s. 42–43): Kto jest twoim stwórcą i jakie są wasze stosunki? Jakie były twoje pierwsze doświadczenia wampira? Co pcha cię z nocy w noc? Jakie sojusze utrzymujesz? Jakie jest twoje najmroczniejsze pragnienie? Jaki jest twój najbardziej zwierzęcy lęk (która Słabość przeraża cię najbardziej)? Kto jest ci wierny i dlaczego? Czego wciąż szukasz i po co?\n\n**Krok opcjonalny: Śmiertelne życie.** Za zgodą MG: ludzkie Umiejętności rasowe (5 Rozwinięć w 3 i 3 w kolejnych 3), Talenty Wróżba Losu oraz Błyskotliwość albo Charyzmatyczny (bez 3 losowych). Do tego jeden pełny Poziom losowej ludzkiej Profesji: 15 Rozwinięć Cech, 40 Rozwinięć Umiejętności i 1 Talent. W drużynie mieszanej pozostali gracze dostają tyle samo Rozwinięć (+15 Cech, +40 Umiejętności, Talent) oraz nadal 3 Talenty z Tabeli Losowych Talentów i +300 PD.",
+    "refs": [
+      { "src": "wampiry", "page": 11 },
+      { "src": "wampiry", "page": 12 },
+      { "src": "wampiry", "page": 13 }
+    ],
+    "see": ["wampiry-tworzenie-postaci"]
+  },
+  {
+    "id": "wampiry-krwawy-pocalunek-przemiana",
+    "title": "Krwawy Pocałunek – przemiana istniejących bohaterów w wampiry (AN)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "tworzenie postaci"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Dla wampira mało co jest równie zabawne jak przemiana łowcy wampirów w wampira. Postać zostaje wampirem, jeśli: 1) zginie, gdy wampir wyssie z niej krew, i otrzyma od tego samego wampira **Krwawy Pocałunek** (jakaś wymiana krwi – szczegóły rozstrzyga MG; Night’s Dark Masters, s. 35); 2) jest człowiekiem.\n\nPo przemianie postać natychmiast zyskuje: **Ugryzienie +3, Dary Krwi, Straszny 2, Widzenie w Ciemności, Wampir, Klątwę Wampira**, należy do Linii stwórcy i zyskuje startowe Dary Krwi tej Linii, a do Cech dodaje:\n\n| Cecha | von Carstein | Lahmianin | Krwawy Smok | Nekrarcha | Strigoi | Niezależny |\n|---|---|---|---|---|---|---|\n| WW | +10 | +10 | +20 | +10 | +10 | +10 |\n| US | — | — | — | — | — | — |\n| S | +20 | +10 | +20 | +10 | +20 | +10 |\n| Wt | +10 | +10 | +10 | +10 | +10 | +10 |\n| I | +10 | +10 | +10 | +10 | +10 | +10 |\n| Zw | +10 | +10 | +10 | — | +20 | +10 |\n| Zr | +10 | +10 | +10 | +10 | +10 | +10 |\n| Int | — | — | — | +20 | +10 | — |\n| SW | +20 | +20 | +10 | +20 | +10 | +20 |\n| Ogd | +10 | +20 | +10 | −20 | −20 | +10 |\n| Przeznaczenie | −1 | −1 | −1 | −1 | −1 | −1 |\n| Punkty Bohatera | +1 | +1 | +1 | +1 | +1 | +1 |\n| Szybkość | +2 | +2 | +2 | +2 | +2 | +1 |\n\n**Krwawy Pocałunek w grze.** Ofiara zredukowana karmieniem do 0 Żywotności traci przytomność; oddając jej krew wartą 1 Żywotności, przemieniasz ją. Ciało leży martwe **k10 dni**, potem powstaje z pełną Żywotnością, premiami do Cech, Umiejętnościami, Talentami i Cechami Stworzeń, ze Stanem **Nienasycenie** i +1 Stanem **Głód** za każdą noc oczekiwania. Kto ma SW poniżej 30, wykonuje **Wymagający (+0) Test Opanowania**: porażka – rzut w Tabeli Zepsucia Psychicznego, Pech – dwa rzuty.",
+    "refs": [
+      { "src": "wampiry", "page": 13 },
+      { "src": "wampiry", "page": 14 }
+    ],
+    "see": ["wampiry-tworzenie-postaci", "wampiry-karmienie"]
+  },
+  {
+    "id": "stany-wampiry-torpor",
+    "title": "Torpor (Stan, wampiry – AN)",
+    "category": "stany",
+    "kind": "stan",
+    "tags": ["wampiry", "nieumarli", "stany", "śmierć"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Gdy wampir odniesie tyle ran, że powinien zginąć, zapada w bezśmiertny sen – **torpor**: ciało kurczy się i ukazuje trupią naturę. Trwa w nim w nieskończoność, póki go ktoś nie obudzi albo nie zniszczy. Po zdanym **Przeciętnym (+20) Teście Wiedzy (Nekromancja)** można go wybudzić, pojąc w ciągu jednej nocy krwią odpowiadającą dorosłemu człowiekowi; następnej nocy budzi się bez Ran Krytycznych, ale z Żywotnością = BWt. Wampir **nie** zapada w torpor, jeśli ginie od Rany Krytycznej ścinającej głowę, od Stanu Podpalenie albo od zetknięcia ze swoją Słabością.",
+    "refs": [
+      { "src": "wampiry", "page": 14 }
+    ],
+    "see": ["wampiry-zasady-niezycia"]
+  },
+  {
+    "id": "wampiry-zasady-niezycia",
+    "title": "Zasady nieżycia: krew, Stany, Zepsucie, Rany Krytyczne, Hart, Leczenie, Sen, Hibernacja",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "stany", "zepsucie", "leczenie"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "**Krew jest życiem** (Niezłomna Stała): za każdy punkt Żywotności odebrany przy karmieniu odzyskujesz 1 Żywotności; chętny śmiertelnik może się naciąć w tej samej proporcji. Wampir z 0 Żywotności nie ma krwi i nie krwawi. Karmić się trzeba z żywych (chyba że Dar Pasożyt albo zaklęcia); krew zwierzęca utrzymuje, ale poza Strigoi jest wstrętna – MG może dawać kumulującą się karę −10 do Ogłady, gdy żywisz się zwierzętami częściej z rzędu niż BWt.\n\n**Stany.** Nie Czuje Bólu: ignorujesz kary Ran Krytycznych poza amputacjami. Krwawienie i Zmęczenie usuniesz karmieniem (każdy jak 1 Żywotności); leczą się przed Żywotnością, Rany Krytyczne – na końcu. Krwawienie nigdy nie zabija wampira – przy 0 Żywotności znika i zastępuje je Utrata Przytomności. Wampira z Oszołomieniem lub Utratą Przytomności przy 0 Żywotności krew warta 1 punkt od razu cuci (Utrata Przytomności pierwsza). Obudzony za dnia zyskuje Zmęczenie do zachodu. Stany ze Słabości (Zatrucie, Panika od słońca, Podpalenie) usuwa się tylko wg opisu Słabości, a Głód i Nienasycenie – tylko karmieniem.\n\n**Zepsucie** wampira to wypaczona magiczna fizjologia, nie roszczenie bogów Chaosu – nie zawrze Mrocznego Paktu, a jego dusza należy tylko do niego. Część Zepsuć Fizycznych znika pod Ludzkim Pozorem i Iluzją. Za zgodą MG – wampirze tabele Zepsucia (osobny wpis).\n\n**Rany Krytyczne.** Leczy je Cecha Wampiryczny, Bezbożna Regeneracja albo magia – każdą, która nie niszczy serca lub mózgu (drobny uraz jak 10 Żywotności, utracona kończyna – 20), zawsze po innych obrażeniach. Rana Krytyczna od Słabości: Wymagający (+0) Test Opanowania albo 1 Punkt Zepsucia (Pech – 2). Zniszczone serce lub mózg: ciało gnije do stanu z chwili przemiany; ożywić może tylko Nekromancja (najpotężniejszych podobno nie zniszczy nawet to).\n\n**Hart.** Przemoc, tortury i cierpienie nie dają nowych Cech Psychologicznych ani Zepsucia Psychicznego; nieudane Testy Psychologii nie mają trwałych skutków. Niewrażliwość na Strach do własnej wartości Strachu i na Psychologię własnych Ożywieńców i Ghuli. Zwykle odporność na choroby i trucizny, ale można być nosicielem (Dar Chory); Talent Odporny na (Choroby) wyklucza Dar Chory. Dar Zakażony zwiększa ryzyko Uciążliwych Ran (kumuluje się z Chorym).\n\n**Obżarstwo.** Więcej niż 12 karmień w nocy – Wymagający (+0) Test Opanowania (każde kolejne o stopień trudniej); porażka – Tabela Zepsucia Psychicznego.\n\n**Leczenie** tylko przez Cechę Wampiryczny, Bezbożną Regenerację albo Mroczną Magię; Determinacja wydana na usunięcie Powalenia przywraca też 1 Żywotności. Krwawienie leczy się przed Żywotnością (1 Stan zamiast 1 punktu) i usunięte karmieniem nie daje Zmęczenia.\n\n**Hibernacja.** Poza słońcem i niepokojony wampir może spać wieki (Utrata Przytomności, wygląd zachowanych zwłok); po ponad roku Wymagający (+0) Test Odporności przy powstaniu (porażka – próba po tygodniu, Pech – po miesiącu). Nie karmi się i nie zyskuje Stanów.\n\n**Sen.** Po wschodzie słońca możesz czuwać najwyżej BSW/2 godzin (co godzinę Wymagający (+0) Test Odporności). Za dnia zakłócenia dostrzegasz po Problematycznym (−10) Teście Percepcji; obudzony wstajesz z +1 Zmęczeniem (słońce działa normalnie); dotyk lub zbliżenie na 2 m do legowiska budzi cię natychmiast. Po BSW minutach Wymagający (+0) Test Odporności, by nie zasnąć znowu. Przykład: BSW 6 – 3 godziny po wschodzie, potem co najmniej 8 godzin snu.\n\n**Przyzywanie.** Stworzenia przywołane Darem Krwi prowadzisz Darmową Akcją (nie krzywdzą Ożywieńców ani Ghuli; złożone polecenia – Oswajanie). Wrodzony Nekromanta pozwala tak samo przyzywać Ożywieńców i Ghule; Konstrukty nie mogą się oprzeć, inni tylko przy SW powyżej 40. Łącznie kierujesz stworzeniami do liczby = SW (rój = 1, olbrzymy mogą liczyć się za 2).\n\n**Przemiany.** W postaci zwierzęcia bierzesz jego Cechy, zachowując I, Int, SW, Ogd i Żywotność, Umiejętności i Talenty (w granicach anatomii). **Wieczny Ożywieniec:** Morr odrzuca dusze wampirów – po zniszczeniu ciała błąkają się między światami, często jako duchy; każdego może wskrzesić dość biegły Nekromanta.\n\n**Zasada opcjonalna: odzyskiwanie Determinacji** – 1 punkt o każdym zachodzie słońca albo (hojniej) pełna pula na początku sesji, jak Szczęście.",
+    "refs": [
+      { "src": "wampiry", "page": 14 },
+      { "src": "wampiry", "page": 15 },
+      { "src": "wampiry", "page": 16 },
+      { "src": "wampiry", "page": 18 },
+      { "src": "wampiry", "page": 19 },
+      { "src": "wampiry", "page": 20 }
+    ],
+    "see": ["wampiry-zepsucie-tabele", "wampiry-karmienie", "stany-wampiry-torpor", "cecha-stworzenia-wampiryczny"]
+  },
+  {
+    "id": "wampiry-zepsucie-tabele",
+    "title": "Wampirze Tabele Zepsucia Fizycznego i Psychicznego",
+    "category": "zepsucie",
+    "kind": "tabela",
+    "tags": ["wampiry", "nieumarli", "zepsucie", "mutacje", "tabele losowe"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Za zgodą MG zamiast tabel z podręcznika. Zepsucia Psychiczne działają cały czas, ale Głód i Nienasycenie mają pierwszeństwo. (Uwaga tłumacza: w oryginale zakresy nachodziły na siebie – przenumerowano na ciągłe 01–00.)\n\n**Zepsucie Fizyczne**\n\n| k100 | Zepsucie | Efekt |\n|---|---|---|\n| 01–04 | Kwasowa Krew | Cecha Kwasowa Krew |\n| 05–08 | Zwierzęce Uszy | Talent Wyczulony Zmysł (Słuch); nietoperz, szczur lub wilk |\n| 09–11 | Zwierzęce Oczy | Wyczulony Zmysł (Wzrok) |\n| 12–13 | Zwierzęce Nogi | +1 Szybkość |\n| 14–17 | Zwierzęcy Pysk | Wyczulony Zmysł (Węch) |\n| 18–21 | Plugawa Obecność | Dotknięty gołą skórą: Wymagający (+0) Test Odporności albo skutki zaklęcia Zaraza |\n| 22–25 | Nabrzmiały Krwią | −1 Szybkość, +5 S, +5 Wt |\n| 26–27 | Oddech Mgły | Cecha Zionięcie (Zimno); −10 Ogd |\n| 28–30 | Wyginające się Ciało | przeciskasz się przez każdą szczelinę mieszczącą głowę; +10 Zw |\n| 31–33 | Demoniczne Oczy | +10 I, −10 Ogd |\n| 34–36 | Diabelski Język | Strach +2; −5 do Testów Języka przy mówieniu |\n| 37–39 | Chory | Cecha Choroba |\n| 40–43 | Wydłużone Ramiona | przy tym samym Zasięgu broni twoja liczy się jako dłuższa |\n| 44–45 | Wydłużone Palce | +10 Zr |\n| 46–48 | Dodatkowe Stawy w Nogach | +5 Zw |\n| 49–50 | Dodatkowy Dar Krwi | rzut w Tabeli Losowych Darów Krwi |\n| 51–53 | Dodatkowa Słabość | rzut w Tabeli Losowych Słabości |\n| 54–56 | Futrzasty Tors | −5 Ogd |\n| 57–58 | Skoczek | Szybkość 3 (nie rośnie); Cecha Skoczny |\n| 59–61 | Nieludzkie Piękno | +10 Ogd; nie zostają blizny |\n| 62–63 | Żelazna Skóra | +2 PP we wszystkich lokacjach, −10 Zw |\n| 64–67 | Żelazne Zęby | Ugryzienie z Zaletą Przebijająca; −10 do Języka przy mówieniu |\n| 68–71 | Potworne Oblicze | −10 Ogd, +10 Zastraszania |\n| 72–73 | Ryjek | Cecha Macki (+BS+3); −10 do Języka |\n| 74–76 | Rozdziawiona Paszcza | +2 do obrażeń Ugryzienia; −10 Ogd |\n| 77–79 | Gnijące Ciało | Strach +2, Cecha Zakażony |\n| 80–82 | Grobowy Opar | Darmową Akcją mgła: wszyscy w k10 m −20 I przez BWt minut |\n| 83–85 | Zmiennokształtny | Cecha Zmiennokształtny*; przemiana mimowolna po nieudanym Teście SW |\n| 86–88 | Pocałunek Pająka | Cecha Jad (Wymagający) |\n| 89–92 | Szpony | Cecha Szpony |\n| 93–96 | Skrzydła | Dar Krwi Skrzydła |\n| 97–00 | Zeschłe Zwłoki | −10 S, +10 Wt |\n\n*Rodzaj ustala MG – zwykle najlepiej znana postać (np. ptak przy Postaci Chowańca, wilk przy Czempionie Wilku Zagłady).\n\n**Zepsucie Psychiczne**\n\n| k100 | Zepsucie | Efekt |\n|---|---|---|\n| 01–04 | Eteryczna Burza | Talent Czarownica!; −5 Ogd, −5 Int |\n| 05–07 | Zwierzęca Psychika | Cecha Zwierzęcy na k10 godzin po nieudanym Teście SW |\n| 08–11 | Wstrętne Zachcianki | −5 Ogd, −5 SW |\n| 12–14 | Bestialstwo | Zwierzęcy, gdy podlegasz Psychologii; −10 Ogd |\n| 15–17 | Bestia w Środku | +10 SW, −5 Ogd, −5 Int |\n| 18–19 | Poza Śmiercią | ignorujesz Rany Krytyczne; −20 I, −20 Int |\n| 20–23 | Bluźniercza Dusza | Nienawiść (religia); +10 SW |\n| 24–25 | Wypalony Umysł | Niewrażliwość na Psychologię na k10 rund zamiast Paniki, potem +k10 Stanów Panika |\n| 26–27 | Chaotyczne Sny | Zmęczenie przez pierwsze dwie godziny każdej nocy |\n| 28–30 | Chaotyczny Umysł | +10 Zw, −5 Int, −5 SW |\n| 31–32 | Uwstecznienie | −10 Int |\n| 33–35 | Fantasta | −5 I, −5 SW |\n| 36–44 | Nienawistne Odruchy | Wrogość wobec wszystkich spoza Linii Krwi |\n| 45–47 | Puste Serce | +10 SW, −10 Ogd |\n| 48–50 | Ogary Rozpaczy | Objaw Osłabienie na k10 godzin po nieudanym Teście SW |\n| 51–53 | Pospieszny Masochizm | Cecha Wojowniczy; nie możesz dobrowolnie Uciekać |\n| 54–56 | Zazdrosne Myśli | −10 Ogd |\n| 57–60 | Uporczywa Odraza | Objaw Nudności na k10 godzin po zetknięciu z niewinnością |\n| 61–62 | Megalomania | +10 SW, −10 Ogd |\n| 63–64 | Potworna Paranoja | Cecha Płochliwy; +10 I |\n| 65–66 | Panikarski Pośpiech | −10 SW, +10 Zw |\n| 67–70 | Ślinotok | potrzebujesz dwa razy więcej krwi |\n| 71–74 | Chwiejna Świadomość | Szał Bojowy po nieudanym Teście SW |\n| 75–76 | Chory Duch | Objaw Drgawki na k10 godzin po nieudanym Teście SW |\n| 77–80 | Podejrzliwy Umysł | −5 I, −5 Int |\n| 81–82 | Straszliwa Fobia | Cecha Lęk (obiekt z Tabeli Obsesji, Wróg w Cieniu – Towarzysz, s. 69) |\n| 83–84 | Poszukiwacz Wrażeń | +10 SW, −10 I |\n| 85–87 | Kompletnie Obłąkany | −20 Ogd, +10 SW |\n| 88–90 | Dręczące Wizje | −10 I |\n| 91–94 | Nieustająca Złośliwość | −10 do Testów niekrzywdzących innych; +10 do krzywdzących |\n| 95–96 | Puste Błądzenie | −10 Int, +10 SW; w samotności Cecha Głupi |\n| 97–00 | Nerwowe Drżenie | +5 Zw, −5 Ogd |",
+    "refs": [
+      { "src": "wampiry", "page": 15 },
+      { "src": "wampiry", "page": 16 }
+    ],
+    "see": ["wampiry-zasady-niezycia", "zepsucie-tabela-fizyczna", "zepsucie-tabela-psychiczna"]
+  },
+  {
+    "id": "wampiry-karmienie",
+    "title": "Karmienie wampirów – Odstęp Karmienia, Głód, Nienasycenie, karmienie wbrew woli i za zgodą",
+    "category": "bestiariusz",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "głód", "stany"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Ilość krwi mierzy się zadaną Żywotnością (Cecha Wampiryczny, podręcznik s. 343). Karmienie, które zaspokaja pragnienie, leczy całą brakującą Żywotność (celowi trzeba zadać co najmniej 3 obrażenia). Czas między karmieniami = BWt Odstępów Karmienia (Cecha Wiek); za dnia, śpiąc, nie musisz się karmić.\n\nPo BWt Odstępów bez karmienia – **Wymagający (+0) Test Opanowania** albo +1 Stan **Głód**; potem Test co każdy kolejny Odstęp (kary do SW działają). Przy +5 Głodu dochodzi Stan **Nienasycenie**. Pech w Teście Opanowania podczas Głodu: natychmiast Nienasycenie i krwiożerczy Szał Bojowy wobec najbliższej żywej istoty – także bliskich i sojuszników.\n\n**Talent Wstrzemięźliwy** zmniejsza o połowę minimalną ilość krwi odpędzającą głód (ale nie leczy dodatkowej Żywotności).\n\n**Karmienie wbrew woli** – Umiarkowana Ekspozycja na Wpływ Zepsucia (psychiczny) dla ofiary (ofiary powracające mogą się uodpornić); ugryzienie w walce – Test po walce; cel ugryziony w walce zawsze jest niechętny. **Karmienie za zgodą** – ofiara jest Bezbronnym Celem, ale nie testuje Zepsucia (chyba że wampir był brutalny); błogość działa jak Korzeń Mandragory przez k10×10 minut. **Przekarmienie** – można wysysać dalej po pełnym wyleczeniu, osłabiając i zabijając ofiarę: pierwszy krok do Krwawego Pocałunku albo pozbycia się świadka.",
+    "refs": [
+      { "src": "wampiry", "page": 17 },
+      { "src": "wampiry", "page": 18 }
+    ],
+    "see": ["stany-wampiry-glod", "stany-wampiry-nienasycenie", "wampiry-cechy-stworzen", "wampiry-zasady-niezycia"]
+  },
+  {
+    "id": "stany-wampiry-glod",
+    "title": "Głód (Stan, wampiry)",
+    "category": "stany",
+    "kind": "stan",
+    "tags": ["wampiry", "nieumarli", "stany", "głód"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Tymczasowo Cecha **Żarłoczny** (podręcznik s. 340); **−10 do Ogłady i Siły Woli** (wyglądasz i zachowujesz się jak potwór). Usunięcie: pobierz dość Żywotności, by wyleczyć się do pełna, plus 1 za każdy Stan Głód (minimum 3). Głód usuwa się zawsze po wyleczeniu Żywotności. Nie można wydać Determinacji na jego usunięcie.",
+    "refs": [
+      { "src": "wampiry", "page": 17 }
+    ],
+    "see": ["wampiry-karmienie", "stany-wampiry-nienasycenie"]
+  },
+  {
+    "id": "stany-wampiry-nienasycenie",
+    "title": "Nienasycenie (Stan, wampiry)",
+    "category": "stany",
+    "kind": "stan",
+    "tags": ["wampiry", "nieumarli", "stany", "głód"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Głód osiągnął rozmiary epickie. Ilekroć wyczujesz cel do karmienia (krwawiący czy nie) – **Wymagający (+0) Test Opanowania** albo Szał Bojowy: natychmiast i brutalnie atakujesz każdy dostępny cel, aż wyssiesz go do sucha (śmierć), i kolejne, póki nie usuniesz wszystkich Stanów. Usunięcie wymaga **5 Żywotności ponad** to, co potrzebne na Głód i wyleczenie obrażeń; Nienasycenie usuwa się zawsze ostatnie.",
+    "refs": [
+      { "src": "wampiry", "page": 17 }
+    ],
+    "see": ["wampiry-karmienie", "stany-wampiry-glod"]
+  },
+  {
+    "id": "choroba-wampiry-szkorbutowe-szalenstwo",
+    "title": "Szkorbutowe Szaleństwo (choroba, wampiry)",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["wampiry", "nieumarli", "choroby"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Szkorbutowe Szaleństwo powoduje opuchliznę warg, dziąseł i języka, które przy najlżejszym bodźcu pękają, wyrzucając zakaźną ropę. Głównymi objawami są omamy, gorączka i niewiarygodne pragnienie; chorych trzeba często polewać zimną wodą, by nie doszło do śmiertelnego przegrzania. Skutki Szkorbutowego Szaleństwa bywają tak silne, że ludzie wpadali w gwałtowny szał albo przyznawali się do najohydniejszych zbrodni.\n\n**Zarażenie:** gdy nie zdasz Testu Odporności o poziomie Wymagającym (+0) po kontakcie z ropą albo z zarażonymi.\n\n**Wylęganie:** k10 dni\n\n**Czas trwania:** 2k10 dni\n\n**Objawy:** Zaraza (umiarkowana), Kaszel i Kichanie, Gorączka (silna), Ospa",
+    "refs": [
+      { "src": "wampiry", "page": 30, "from": "Szkorbutowe Szaleństwo" }
+    ],
+    "see": []
+  },
+  {
+    "id": "stany-wampiry-przymus",
+    "title": "Przymus (Stan, wampiry)",
+    "category": "stany",
+    "kind": "stan",
+    "tags": ["wampiry", "nieumarli", "stany"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Stan Przymus wywołują nadprzyrodzone efekty naginające umysł i uczucia. Zwykle opierasz się im Opanowaniem (przeciwko Ogładzie albo Sile Woli sprawcy). Pod wpływem Stanu Przymus odczuwasz silne pragnienie wykonania wydanego ci polecenia. Jeśli nie zniesiesz Stanu natychmiast Determinacją, nie możesz wydawać ani odzyskiwać Punktów Determinacji ani Bohatera, dopóki polecenie nie zostanie wypełnione. Stan nie może zmusić cię do bezpośredniego skrzywdzenia kogoś, chyba że przymuszające stworzenie uzyska 6+ PS. Możesz natomiast zostać poproszony o zejście z drogi albo o przyzwolenie na coś, o ile nie naraża to bezpośrednio ciebie ani kogoś, kogo kochasz (jeśli wampirzyca prosi, byś zszedł jej z drogi, gdy chce uderzyć twojego pana, jest to dopuszczalne, o ile naprawdę tego pana nie kochasz). Jeśli polecenie kłóci się wprost z twoją osobowością albo Motywacją, możesz zamiast tego przyjąć +1 Stan Oszołomienie za każdy uzyskany PS. Naraża cię to na większą krzywdę fizyczną, ale oszczędza szkód duchowych, jakie taki czyn mógłby wyrządzić na dłuższą metę. Dopóki Stan trwa, masz karę -10 do wszystkich Testów, które nie służą wypełnieniu polecenia. Skutki wielu Stanów Przymus kumulują się. Stany Przymus ustępują same, gdy wykonasz polecenie najlepiej, jak potrafisz. Po wykonaniu zadania zyskujesz +1 Stan Zmęczenie i odzyskujesz +1 punkt Determinacji. Jeśli po godzinie nie zdołasz wypełnić zadania, możesz wykonać Test Opanowania o poziomie Wymagającym (+0), by usunąć 1 Stan Przymus — i natychmiast zyskujesz wtedy +1 Stan Zmęczenie. Rzut możesz powtarzać co godzinę, aż wszystkie Stany Przymus ustąpią; za każdy usunięty w ten sposób Stan zyskujesz +1 Stan Zmęczenie.",
+    "refs": [
+      { "src": "wampiry", "page": 30, "from": "Przymus" }
+    ],
+    "see": []
+  },
+  {
+    "id": "cecha-stworzenia-wampiry-unoszacy-sie",
+    "title": "Unoszący się (Cecha Stworzenia, wampiry)",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "tags": ["wampiry", "nieumarli", "cechy"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Możesz wznieść się na wysokość do 2 metrów nad ziemią i unosić się. Dzięki temu pokonujesz bez kar każdy trudny teren, w tym przeszkody i wodę. Twoja prędkość równa jest podstawowej Szybkości, ale nie możesz biec.",
+    "refs": [
+      { "src": "wampiry", "page": 31, "from": "Unoszący się" }
+    ],
+    "see": []
+  },
+  {
+    "id": "zajecie-wampiry-zniewolenie-czempiona",
+    "title": "Zniewolenie Czempiona (Zajęcie, wampiry)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["wampiry", "nieumarli", "zajęcia"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Jedno lub więcej Zajęć, by przekonać albo zmusić śmiertelnika do zostania Czempionem: **Rozszerzony Przeciwstawny Test Charyzmy/Intuicji (+0)** – zbierasz PS równe sumie BOgd i BSW celu (uwodzenie, zaprzyjaźnianie, omamianie). Trudność zależy od celu (stoicką zakonnicę trudniej niż ryzykanta, który już uważa cię za piękność); Dary Krwi Dominacja, Hipnoza i Hipnotyczne Spojrzenie obniżają ją o stopień każdy, pomagają Talenty Pomocny czy Atrakcyjny. Uzależnienie od dobrowolnego karmienia przyspiesza, męka karmienia wymuszonego utrudnia. Po zebraniu PS zyskujesz za darmo Dar Krwi **Czempion (rodzaj)**; Czempion to Poplecznik. Wynik Krytyczny – może też nabyć wobec ciebie Cechę Psychologiczną Miłość.",
+    "refs": [
+      { "src": "wampiry", "page": 17 }
+    ],
+    "see": ["dar-krwi-czempion-rodzaj"]
+  },
+  {
+    "id": "zajecie-wampiry-powazanie",
+    "title": "Wampirze Poważanie i Znużenie (Zajęcia, wampiry)",
+    "category": "pomiedzy",
+    "kind": "zajecie",
+    "tags": ["wampiry", "nieumarli", "zajęcia"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "**Wampirze Poważanie** – jak elfie Zajęcie Poważanie: sprawozdania panom, zarządzanie sługami, szlifowanie Darów Krwi, zabezpieczanie włości, utrzymywanie zapasowych tożsamości. Strigoi i Niezależni mogą tego nie potrzebować (decyzja MG).\n\n**Znużenie (Melancholia Wieków)** – po każdym stuleciu nieżycia **Wymagający (+0) Test Opanowania** albo nowe Zepsucie Psychiczne; trudność zależy od izolacji, obojętności czy bezczynności.",
+    "refs": [
+      { "src": "wampiry", "page": 17 }
+    ],
+    "see": ["wampiry-zepsucie-tabele"]
+  },
+  {
+    "id": "wampiry-profesje",
+    "title": "Wampirze Profesje – Preferowane, Profesje Alternatywne i pakiety Darów Krwi",
+    "category": "profesje",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "profesje", "dary krwi"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Linia Krwi wskazuje możliwości, Profesja – niszę wśród nieumarłych. Rzuć k100 w tabeli Preferowanych Profesji Linii (+25 PD za przyjęcie pierwszego wyniku) albo wybierz z listy. Preferowane Profesje to nowe Profesje wampirze albo **Profesje Alternatywne** – zwykłe Profesje z Darem Krwi na każdym Poziomie. Wybór Preferowanej Profesji pozwala kupić **1 dodatkowy Dar Krwi** z listy Linii na każdym Poziomie. Można przerabiać Profesje dla drużyny (wampirzy piraci?).\n\n**Zachowywanie pozorów.** Ożywieńcy zwykle nie płacą Kosztów Utrzymania (podręcznik s. 289) – biorą, dziedziczą lub kradną; MG ocenia, które koszty są stosowne. Status wampira opiera się na sile lub magii, nie na wydatkach.\n\n**Zasady ogólne Profesji Alternatywnych.** Wampir nie może uczyć się Modlitwy ani Talentów Błogosławieństwo (Boska Tradycja), Święta Nienawiść, Święte Wizje, Inwokacja (Boska Tradycja) i Czysta Dusza. Posiadane wcześniej (albo obecne w Profesji spoza Preferowanych) wymienia się:\n\n| Zamiast | Bierzesz |\n|---|---|\n| Modlitwa | Splatanie Magii (Dhar) |\n| Wiedza (Teologia) | Język (Magiczny) |\n| Mocna Głowa | Odporność |\n| Błogosławieństwo (Boska Tradycja) | Magia Prosta |\n| Inwokacja (Boska Tradycja) | Magia Tajemna (Nekromancja) |\n| Święta Nienawiść | Nienawiść (kultyści) |\n| Święte Wizje | Szósty Zmysł |\n| Czysta Dusza | Odporność Psychiczna |\n| Etykieta (kultyści) | Gładkie Słówka |\n| Znawca (Teologia) | Znawca (Nekromancja) |\n\nJeśli zamiennik już jest w Profesji, weź zamiast niego Umiejętność albo Talent z wampirzej listy rasowej lub listy Linii.\n\n**Pakiety Darów Krwi Profesji Alternatywnych** (Poziomy 1 / 2 / 3 / 4; pasują też do innych Profesji tej samej Klasy):\n\n| Profesja (Klasa) | Poziom 1 | Poziom 2 | Poziom 3 | Poziom 4 |\n|---|---|---|---|---|\n| Wampirzy Uczony (Uczeni) | Odwieczna Przebiegłość, Mroczny Majestat, Wzrok Śmierci, Zniekształcony | Zimnokrwistość, Eteryczna Mgła, Przyzwanie Wilków, Źródło Dharu | Nasycony Krwią, Wyssanie Duszy, Przyzwanie Robactwa, Potworna Masa | Eteryczny Szyfr, Mroczne Przeznaczenie, Przyzwanie Burzy, Krocząca Śmierć |\n| Wampirzy Czarodziej (Uczeni) | Eteryczny Szyfr, Mroczny Majestat, Wzrok Śmierci, Władza nad Śmiercią | Zimnokrwistość, Eteryczna Mgła, Przyzwanie Wilków, Źródło Dharu | Mroczny Akolita, Nieśmiertelni Słudzy, Wyssanie Duszy, Przyzwanie Robactwa | Odwieczna Przebiegłość, Szlachetne Pochodzenie, Przyzwanie Burzy, Krocząca Śmierć |\n| Wampirzy Doradca (Dworzanie) | Zepsuta Niewinność, Szlachetne Pochodzenie, Trwały Obraz, Szybkokrwisty | Odwieczna Przebiegłość, Mroczny Majestat, Dominacja, Rtęć | Hipnotyczne Spojrzenie, Eteryczna Mgła, Nocny Drapieżnik | Nieśmiertelni Słudzy, Wyzwanie Świtu, Władca Nocy, Posrebrzona Krew |\n| Wampirzy Pojedynkowicz (Dworzanie) | Odwieczna Przebiegłość, Mistrz Ostrza, Przeszywający Cios, Posrebrzona Krew | Postać Chowańca, Rtęć, Straszliwe Ciosy, Błędny Rycerz | Hipnotyczne Spojrzenie, Zimnokrwistość, Eteryczna Mgła, Wściekła Szarża | Krwawa Furia, Potworna Masa, Powstały, Twarda Skóra |\n| Wampirzy Kasztelan (Dworzanie) | Potworna Masa, Węch Krwi, Przyzwanie Robactwa, Chodzenie po Wodzie | Dominacja, Postać Chowańca, Przeszywający Cios, Przyzwanie Wilków | Lodowata Obecność, Zimnokrwistość, Eteryczna Mgła, Straszliwe Ciosy | Powstały, Przyzwanie Ghuli, Chodzenie po Ścianach, Potworna Masa |\n| Wampirzy Łowca Nagród (Wędrowcy) | Wyzwanie Świtu, Postać Chowańca, Węch Krwi, Hipnotyczne Spojrzenie | Dominacja, Iluzja, Bezbożna Dusza, Postać Wilka | Eteryczny Szyfr, Postać Nietoperza, Nocny Drapieżnik, Rtęć | Żelazne Ścięgna, Wyssanie Duszy, Postać Roju (rodzaj) |\n| Wampirzy Rabuś Grobów (Łotry) | Wzrok Śmierci, Chory (rodzaj), Twarda Skóra, Bezbożna Dusza | Postać Nietoperza, Lodowata Obecność, Zniekształcony, Pasożyt | Potworna Masa, Nocny Drapieżnik, Smród, Przyzwanie Ghuli | Diabelski Krzyk, Żarłoczna Bestia, Krocząca Śmierć, Skrzydła |\n| Wampirzy Banita (Łotry) | Postać Nietoperza, Węch Krwi, Przyzwanie Wilków, Postać Wilka | Nasycony Krwią, Trębacz, Nocny Drapieżnik, Chodzenie po Ścianach | Krwawa Furia, Pasożyt, Postać Roju (rodzaj), Chodzenie po Wodzie | Hipnotyczne Spojrzenie, Diabelski Krzyk, Żarłoczna Bestia, Twarda Skóra |\n| Wampirzy Haracznik (Łotry) | Eteryczny Szyfr, Dominacja, Eteryczna Mgła, Bezbożna Dusza | Postać Nietoperza, Zepsuta Niewinność, Nocny Drapieżnik, Postać Wilka | Kwasowa Krew, Przyzwanie Wilków, Błędny Rycerz, Chodzenie po Ścianach | Hipnotyczne Spojrzenie, Mroczny Majestat, Posrebrzona Krew, Kroczenie z Wiatrem |\n| Wampirzy Kawalerzysta (Wojownicy) | Zwierzęce Szepty, Rtęć, Straszliwe Ciosy, Awangarda | Opancerzone Ciało, Wściekła Szarża, Rycerski Honor, Błędny Rycerz | Zwierzęca Percepcja, Mistrz Ostrza, Hipnoza, Przeszywający Cios | Czempion (rodzaj), Żarłoczna Bestia, Twarda Skóra, Kroczenie z Wiatrem |\n| Wampirza Straż (Wojownicy) | Opancerzone Ciało, Węch Krwi, Straszliwe Ciosy, Bezbożna Dusza | Wybuch Krwi, Żelazne Ścięgna, Zniekształcony, Postać Wilka | Zapalczywość, Krwawa Furia, Potworna Masa, Przyzwanie Wilków | Niezmordowany, Szybkokrwisty, Powstały, Bezbożna Regeneracja |\n| Wampirzy Awanturnik (Wojownicy) | Eteryczny Szyfr, Postać Nietoperza, Zniekształcony, Błędny Rycerz | Zwierzęce Szepty, Nocny Drapieżnik, Bezbożna Dusza, Postać Wilka | Opancerzone Ciało, Krwawa Furia, Niezapadająca w Pamięć Twarz, Niezmordowany | Odwieczna Przebiegłość, Potworna Chwała, Potworna Masa, Twarda Skóra |\n| Wampirzy Zabójca (Wojownicy) | Zapalczywość, Przeszywający Cios, Szpony, Rycerski Honor | Krwawa Furia, Żelazne Ścięgna, Twarda Skóra, Potworna Masa | Wybuch Krwi, Krwawa Furia, Wściekła Szarża, Straszliwe Ciosy | Potworna Chwała, Potworna Masa, Bezbożna Regeneracja, Błędny Rycerz |\n| Wampirzy Żołnierz (Wojownicy) | Zimnokrwistość, Wyzwanie Świtu, Eteryczna Mgła, Przeszywający Cios | Żelazne Ścięgna, Straszliwe Ciosy, Powstały, Potworna Masa | Opancerzone Ciało, Mistrz Ostrza, Nasycony Krwią, Krwawa Furia | Krwawa Furia, Mroczny Majestat, Dominacja, Twarda Skóra |\n\n(Wampirzy Szpieg wymieniony w tabeli Lahmian nie ma pakietu w źródle. Nazwy Klas poprawione na oficjalne: Zwiadowcy → Wędrowcy, Łotrzykowie → Łotry.)",
+    "refs": [
+      { "src": "wampiry", "page": 5 },
+      { "src": "wampiry", "page": 20 },
+      { "src": "wampiry", "page": 24 },
+      { "src": "wampiry", "page": 25 },
+      { "src": "wampiry", "page": 26 },
+      { "src": "wampiry", "page": 27 }
+    ],
+    "see": ["wampiry-dary-krwi-zasady", "profesja-wampiry-krwawy-rycerz", "profesja-wampiry-krol-ghuli", "profesja-wampiry-dworka", "profesja-wampiry-lektor", "profesja-wampiry-nocny-lupiezca", "profesja-wampiry-wampirzy-hrabia"]
+  },
+  {
+    "id": "profesja-wampiry-krwawy-rycerz",
+    "title": "Krwawy Rycerz (wampirza profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wampiry", "nieumarli"],
+    "places": [],
+    "groups": ["wojownicy", "nieumarli"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "wampir (Krwawe Smoki, von Carsteinowie)", "Ścieżka": "Krwawy Giermek (Srebro 3) → Krwawy Rycerz (Srebro 5) → Krwawy Wawasor (Złoto 2) → Krwawy Kasztelan (Złoto 4)" },
+    "summary": "*Choć Krwawy Pocałunek wypaczył twoje spojrzenie na świat, pozostajesz wierny kodeksowi wojownika: śmierć albo honor, przetrwają tylko najsilniejsi, a oszczędzeni zostaną tylko godni.*\n\nZakony wampirzych wojowników idących wypaczoną ścieżką rycerskości Abhorasha i Krwawych Smoków. Cały świat to arena: każda rozmowa to pojedynek, każdy zatarg – bitwa; słabi polegną, a niegodni posłużą za osełkę. Czasem Krwawy Rycerz oszczędza prawdziwą niewinność, ale zwykle uznaje, że kto da się zabić, zasłużył na to. Sławni są Seneszalowie księcia Merovecha z Mousillon, Templariusze z Drakenhof Ottona von Draka, Rycerze Czerwonej Śmierci (Masakra w Modruinie) i Rycerze Czarnego Graala Mallobaude’a. Tytuły są bretońskie; w Sylwanii np. Wasal zamiast Wawasora, Kastelan zamiast Kasztelana.\n\n„Nasza ścieżka jest szlachetna i samotna. Nauczę cię, czego zdołam, ale potem musisz iść sam.” — Ademar Niespokojny, wojewoda Krwawych Smoków\n\n„Odrzucić wyzwanie? Nigdy! Przebiję cię na wylot i pożywię się twoim rozłupanym sercem!” — Osip Hasselvander, Templariusz z Drakenhof\n\n**1. Krwawy Giermek** – Srebro 3\n- **Cechy:** Siła, Inicjatywa, Zwinność\n- **Umiejętności:** Atletyka, Opieka nad Zwierzętami, Oswajanie, Zastraszanie, Język (Bitewny), Wiedza (Heraldyka), Broń Biała (Kawaleryjska), Jeździectwo (Zmora)\n- **Talenty:** Rozproszenie Uwagi, Sekretna Tożsamość, Wstrzemięźliwy, Tragarz\n- **Wyposażenie:** Puklerz, Skórzany Napierśnik, Miecz\n- **Dary Krwi:** Trębacz, Rycerski Honor, Przeszywający Cios, Szybkokrwisty\n\n**2. Krwawy Rycerz** – Srebro 5\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Opanowanie, Unik, Odporność, Wiedza (Wojskowość), Broń Biała (dowolna), Percepcja\n- **Talenty:** Zbicie Broni, Odwrócenie Szans, Urodzony w Siodle, Tarczownik\n- **Wyposażenie:** Ciężki Pancerz, Zmora w kropierzu, Kopia, Duża Tarcza\n- **Dary Krwi:** Mistrz Ostrza, Wściekła Szarża, Rtęć, Błędny Rycerz\n\n**3. Krwawy Wawasor** – Złoto 2\n- **Cechy:** Siła Woli\n- **Umiejętności:** Charyzma, Targowanie, Intuicja, Dowodzenie\n- **Talenty:** Nieustraszony (wszystko), Finta, Wściekły Atak, Nieustępliwy\n- **Wyposażenie:** Zmora w kolczastym kropierzu, Duża Tarcza z naostrzonymi krawędziami, Kopia Templariuszy, Oddział Żołnierzy\n- **Dary Krwi:** Krwawa Furia, Niezmordowany, Potworna Chwała, Awangarda\n\n**4. Krwawy Kasztelan** – Złoto 4\n- **Cechy:** Ogłada\n- **Umiejętności:** Język (dowolny), Wiedza (dowolna)\n- **Talenty:** Mistrz Walki, Inspirujący, Żelazna Wola, Wódz\n- **Wyposażenie:** Metalowy Napierśnik, Metalowy Hełm\n- **Dary Krwi:** Nasycony Krwią, Czempion (rodzaj), Mroczne Przeznaczenie, Potworna Masa\n\n(Cechy schematu odczytane z grafiki: poziom 1 – S, I, Zw; 2 – WW; 3 – SW; 4 – Ogd.)",
+    "refs": [
+      { "src": "wampiry", "page": 20 },
+      { "src": "wampiry", "page": 21 }
+    ],
+    "see": ["wampiry-profesje", "wampiry-dary-krwi-zasady"]
+  },
+  {
+    "id": "profesja-wampiry-krol-ghuli",
+    "title": "Król Ghuli (wampirza profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wampiry", "nieumarli"],
+    "places": [],
+    "groups": ["wedrowcy", "nieumarli"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "wampir (Strigoi)", "Ścieżka": "Ghulowy Brat (Brąz 3) → Pan Ghuli (Srebro 1) → Władca Ghuli (Srebro 5) → Król Ghuli (Złoto 1)" },
+    "summary": "*Twoja przerażająca postać jest błogosławieństwem – daje ci wyjątkową siłę, którą pokonasz wrogów.*\n\nStrigoi rozkoszujący się niepokojącym kształtem: żywią się umarłymi, mieszkają w kryptach i na cmentarzach, gardzą pretensjonalnymi pobratymcami. Dowodzą legionami Ghuli i upiornych sług, a przemieniając się, najchętniej przybierają postać nietoperza. Często są Nekromantami, czasem uczą się przesyconej Dharem Tradycji Bestii (robactwo, węże). Brak im rycerskości Krwawych Smoków, ale są znakomitymi wojownikami.\n\n„Uważasz moją twarz za przerażającą? Przypomina ci bestię w tobie samym? Zaraz, pozwól, że ją uwolnię!” — Diskittar Nabrzmiały\n\n„Na razie śpimy i śnimy. Ale pewnego dnia powstaniemy i uczynimy nasze sny znów rzeczywistością.” — Urzen Nieustępliwy\n\n**1. Ghulowy Brat** – Brąz 3\n- **Cechy:** Walka Wręcz, Zwinność, Siła Woli\n- **Umiejętności:** Opieka nad Zwierzętami, Oswajanie, Unik, Zastraszanie, Język (Bitewny), Wiedza (Bestie), Broń Biała (Bijatyka), Skradanie\n- **Talenty:** Posłuch u Zwierząt, Cios Poniżej Pasa, Walka w Ciasnocie, Szczur Tunelowy\n- **Wyposażenie:** Kastety, Skórzany Kaftan\n- **Dary Krwi:** Zwierzęce Szepty, Zapalczywość, Żelazne Ścięgna, Pasożyt\n\n**2. Pan Ghuli** – Srebro 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Tresura, Wspinaczka, Odporność, Broń Biała (Podstawowa), Percepcja, Tropienie\n- **Talenty:** Twardziel, Krzepki, Silny Cios, Doświadczony Wędrowiec (Moczary)\n- **Wyposażenie:** Świta Ghuli, Wataha Straszliwych Wilków\n- **Dary Krwi:** Postać Nietoperza, Zwierzęca Percepcja, Przyzwanie Ghuli, Przyzwanie Wilków\n\n**3. Władca Ghuli** – Srebro 5\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Dowodzenie, Broń Biała (Parująca), Sztuka Przetrwania, Jeździectwo (Straszliwy Wilk)\n- **Talenty:** Nieustraszony (wszystko), Nieubłagany, Atak Wyprzedzający, Cios Mierzony\n- **Wyposażenie:** Wierzchowiec: Straszliwy Wilk, Tarcza, Miecz, Orszak Strażników Grobów\n- **Dary Krwi:** Opancerzone Ciało, Potworna Masa, Szpony, Straszliwe Ciosy\n\n**4. Król Ghuli** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Opanowanie, Nawigacja\n- **Talenty:** Wściekły Atak, Żelazna Wola, Zabójca, Waleczne Serce\n- **Wyposażenie:** Świta Czarnych Rycerzy, Towarzysz: Wilk Zagłady, Wataha Straszliwych Wilków\n- **Dary Krwi:** Mroczny Majestat, Potworna Chwała, Bezbożna Regeneracja, Chodzenie po Wodzie\n\n(Cechy schematu odczytane z grafiki: poziom 1 – WW, Zw, SW; 2 – I; 3 – Wt; 4 – Int.)",
+    "refs": [
+      { "src": "wampiry", "page": 21 },
+      { "src": "wampiry", "page": 22 }
+    ],
+    "see": ["wampiry-profesje", "wampiry-dary-krwi-zasady"]
+  },
+  {
+    "id": "profesja-wampiry-dworka",
+    "title": "Dworka (wampirza profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wampiry", "nieumarli"],
+    "places": [],
+    "groups": ["dworzanie", "nieumarli"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "wampir (Lahmianie)", "Ścieżka": "Odaliska (Brąz 2) → Dworka (Srebro 1) → Królewska Dworka (Srebro 5) → Cesarska Dworka (Złoto 1)" },
+    "summary": "*Dworki wykorzystują tajemną wiedzę i niewiarygodną urodę, by infiltrować ośrodki władzy świata śmiertelników i naginać je do niezbadanych zamysłów swojej Pani.*\n\nPoczątki sięgają Nehekhary, gdzie kobiety nie miały wstępu do władzy ani nauki – aż księżniczka Neferata wykradła nauki Nagasha i założyła Lahmię, dając początek Linii Lahmian i całej rasie wampirów. Po upadku Lahmii poprowadziła sabat szpiegów, czarownic i uwodzicieli do twierdzy znanej dziś jako **Srebrna Iglica**, skąd kieruje Siostrzeństwem; jej plan to odbudowa Lahmii i wszechpotężny Kult Krwi. Lahmianie trzymają w garści bogatych i możnych i zdobywają Wielbicieli związanych Mrocznymi Darami.\n\n„Za każdym wielkim mężczyzną stoi wielka kobieta. A za tymi wielkimi kobietami stoję ja.” — Neferata, Królowa Lahmian\n\n„Po co rządzić jawnie i wystawiać się na cel, skoro możemy rządzić bezpiecznie i skutecznie z cienia?” — Lilia Kisstina, prorok-palatyn Kislevu\n\n**1. Odaliska** – Brąz 2\n- **Cechy:** Walka Wręcz, Zwinność, Ogłada\n- **Umiejętności:** Charyzma, Unik, Występy (dowolne), Plotkowanie, Intuicja, Hazard, Broń Biała (Podstawowa), Otwieranie Zamków\n- **Talenty:** Etykieta (Szlachta), Czytanie/Pisanie, Pomocny, Urodzony Wojownik\n- **Wyposażenie:** Wytworny Strój, Fryzura Pełna Sekretów, Broń Ręczna, Skórzany Gorset, Lina\n- **Dary Krwi:** Zepsuta Niewinność, Szybkokrwisty, Hipnotyczne Spojrzenie, Bezbożna Dusza\n\n**2. Dworka** – Srebro 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Opanowanie, Język (dowolny), Wiedza (Polityka), Broń Biała (Parująca), Percepcja, Skradanie (Miasto)\n- **Talenty:** Oburęczność, Gadanina, Na Cztery Łapy, Błękitna Krew\n- **Wyposażenie:** Wytworny Kapelusz, Wpływowi Klienci, Łamacz Mieczy\n- **Dary Krwi:** Dominacja, Postać Chowańca, Iluzja, Rtęć\n\n**3. Królewska Dworka** – Srebro 5\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Atletyka, Powożenie, Dowodzenie, Broń Zasięgowa (dowolna)\n- **Talenty:** Musztra, Dwie Bronie, Riposta, Szósty Zmysł\n- **Wyposażenie:** Narkotyki i Trucizny, Tron Sabatu (lektyka), Pistolet Kuszowy albo Łuk Żmii\n- **Dary Krwi:** Odwieczna Przebiegłość, Przyzwanie Robactwa, Straszliwe Ciosy, Awangarda\n\n**4. Cesarska Dworka** – Złoto 1\n- **Cechy:** Inteligencja\n- **Umiejętności:** Wiedza (dowolna), Broń Biała (dowolna)\n- **Talenty:** Gładkie Słówka, Inspirujący, Krasomówstwo, Sekretna Tożsamość\n- **Wyposażenie:** Imponująca Biżuteria, Sekretne Legowisko\n- **Dary Krwi:** Hipnotyczne Spojrzenie, Wyzwanie Świtu, Przyzwanie Burzy, Bezbożna Regeneracja\n\n(Cechy schematu odczytane z grafiki: poziom 1 – WW, Zw, Ogd; 2 – SW; 3 – US; 4 – Int.)",
+    "refs": [
+      { "src": "wampiry", "page": 21 },
+      { "src": "wampiry", "page": 22 }
+    ],
+    "see": ["wampiry-profesje", "wampiry-dary-krwi-zasady"]
+  },
+  {
+    "id": "profesja-wampiry-lektor",
+    "title": "Lektor (wampirza profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wampiry", "nieumarli"],
+    "places": [],
+    "groups": ["uczeni", "nieumarli"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "wampir (dowolna Linia)", "Ścieżka": "Nowicjusz Lektorów (Brąz 3) → Lektor (Srebro 3) → Kapłan Lektor (Złoto 1) → Lektor Hierofant (Złoto 5)" },
+    "summary": "*Twoja krew tętni mroczną magią, którą naginasz do własnej woli.*\n\nSekrety Nagasha są dziedzictwem wampirów, a Lektorzy specjalizują się w czarnych sztukach Nehekhary. Nekrarchowie przyjmują tytuły wysokonehekhariańskie: Wabhour (Nowicjusz), Semkahour (Lektor), Hemnetjour (Kapłan Lektor), Hemnetjour Hepi (Lektor Hierofant); Lahmianie mówią o sobie Sanguinarchowie, nekromanci von Carsteinów – Nekromantyczni Królowie. Wampirze armie używają ich jako magów bojowych, którzy przywracają poległych sług i leczą wampiry niezdolne leczyć się same. Lektorzy Nekrarchów marzą o imperium kości.\n\n„Na wieki zapanuje chłód pod słońcem, rzeki wyschną, a lasy uschną, gwiazdy przygasną, zamigoczą i pomrą, a śmierć zapanuje na wieki wieków.” — Czarna Klątwa Nekrarchów\n\n„Czarne Sztuki są w naszej krwi i dlatego mogą nas żywić. Z sekretami Nagasha odziedziczymy ziemię.” — Petubast Absolutny, Lektor Hierofant Nekrarchów\n\n**1. Nowicjusz Lektorów** – Brąz 3\n- **Cechy:** Inicjatywa, Inteligencja, Siła Woli\n- **Umiejętności:** Splatanie Magii, Unik, Odporność, Intuicja, Język (Magiczny), Dowodzenie, Wiedza (Magia), Broń Biała (Bijatyka)\n- **Talenty:** Błękitna Krew, Magia Prosta, Czytanie/Pisanie, Szósty Zmysł\n- **Wyposażenie:** Grimuar, Kostur\n- **Dary Krwi:** Mroczny Majestat, Wzrok Śmierci, Zniekształcony, Źródło Dharu\n\n**2. Lektor** – Srebro 3\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Charyzma, Opanowanie, Zastraszanie, Broń Biała (Drzewcowa), Percepcja, Badania Naukowe\n- **Talenty:** Magia Tajemna (Nekromancja), Ruchliwe dłonie, Percepcja Magiczna, Chirurgia\n- **Wyposażenie:** Kocioł, Kostnica\n- **Dary Krwi:** Eteryczna Mgła, Nehekhariańskie Zwoje, Przyzwanie Pradawnych, Przyzwanie Ghuli\n\n**3. Kapłan Lektor** – Złoto 1\n- **Cechy:** Zwinność\n- **Umiejętności:** Wycena, Wiedza (Nehekhara), Jeździectwo (dowolne), Skradanie (dowolne)\n- **Talenty:** Mól Książkowy, Twardziel, Wykrywanie Magii, Krzepki\n- **Wyposażenie:** Ołtarz (magiczny), Krypta\n- **Dary Krwi:** Władza nad Śmiercią, Wyssanie Duszy, Przyzwanie Robactwa, Krocząca Śmierć\n\n**4. Lektor Hierofant** – Złoto 5\n- **Cechy:** Ogłada\n- **Umiejętności:** Język (dowolny), Wiedza (dowolna)\n- **Talenty:** Magia Tajemna (dowolna), Nieubłagany, Znawca (dowolna), Mag Bitewny\n- **Wyposażenie:** Biblioteka (magiczna), Pracownia (magiczna)\n- **Dary Krwi:** Eteryczny Szyfr, Szlachetne Pochodzenie, Przyzwanie Burzy, Przyzwanie Wilków\n\n(Cechy schematu odczytane z grafiki: poziom 1 – I, Int, SW; 2 – Wt; 3 – Zw; 4 – Ogd.)",
+    "refs": [
+      { "src": "wampiry", "page": 22 },
+      { "src": "wampiry", "page": 23 }
+    ],
+    "see": ["wampiry-profesje", "wampiry-dary-krwi-zasady"]
+  },
+  {
+    "id": "profesja-wampiry-nocny-lupiezca",
+    "title": "Nocny Łupieżca (wampirza profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wampiry", "nieumarli"],
+    "places": [],
+    "groups": ["lotry", "nieumarli"],
+    "facts": { "Klasa": "Łotry", "Rasy": "wampir (dowolna Linia)", "Ścieżka": "Porywacz (Srebro 1) → Łupieżca (Srebro 3) → Kapitan Łupieżców (Srebro 5) → Baron Łupieżców (Złoto 1)" },
+    "summary": "*Skradając się nocą, porywasz śmiertelników na pokarm, dla okupu albo dla towarzystwa.*\n\nNajemnicy i grabieżcy wampirzego świata, działający w watahach: porywają Dziewice i Wielbicieli, by ich wysysać, sprzedawać na czarnym rynku albo trzymać dla okupu. Tworzą siatkę handlu śmiertelnikami przez kraje i narody; zbierają się w ruinach i jaskiniach, mają tajne kwatery w głuszy.\n\n„Co pijasz? Mam kislevską, bretońską, z Południowych Krain… Aha, wolisz krasnoludzką? To też załatwię.” — Ratimir Niekisch, kapitan łupieżców\n\n„Szukasz nowego Wielbiciela? Jasne, pomogę. Jaki kolor włosów sobie życzysz?” — Vadim Hirsch, Nocny Łupieżca\n\n**1. Porywacz** – Srebro 1\n- **Cechy:** Umiejętności Strzeleckie, Siła, Zwinność\n- **Umiejętności:** Atletyka, Wspinaczka, Opanowanie, Zastraszanie, Broń Biała (Podstawowa), Skradanie, Tropienie\n- **Talenty:** Ulicznik, Wtargnięcie z Włamaniem, Bardzo Szybki, Ogłuszenie\n- **Wyposażenie:** Maczuga, Skórzana Kurta\n- **Dary Krwi:** Eteryczny Szyfr, Eteryczna Mgła, Postać Chowańca, Węch Krwi\n\n**2. Łupieżca** – Srebro 3\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Powożenie (Wóz), Plotkowanie, Percepcja, Broń Zasięgowa (Łuki), Sztuka Przetrwania, Zastawianie Pułapek\n- **Talenty:** Musztra, Włóczykij, Cień, Szczur Tunelowy\n- **Wyposażenie:** Łuk z 10 strzałami, Koń z wozem, Tarcza\n- **Dary Krwi:** Niezmordowany, Potworna Masa, Przeszywający Cios, Nocny Drapieżnik\n\n**3. Kapitan Łupieżców** – Srebro 5\n- **Cechy:** Siła Woli\n- **Umiejętności:** Odporność, Intuicja, Dowodzenie, Broń Zasięgowa (dowolna)\n- **Talenty:** Zręczny, Czytanie/Pisanie, Nieustępliwy, Snajper\n- **Wyposażenie:** Banda Łupieżców, Hełm, Kolczuga, Szkieletowy Rumak\n- **Dary Krwi:** Hipnotyczne Spojrzenie, Wyssanie Duszy, Szpony, Twarda Skóra\n\n**4. Baron Łupieżców** – Złoto 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Wiedza (Imperium)\n- **Talenty:** Prosto Między Oczy, Nos do Kłopotów, Charyzmatyczny\n- **Wyposażenie:** Legowisko, Strażnicy Grobów\n- **Dary Krwi:** Opancerzone Ciało, Powstały, Bezbożna Dusza, Awangarda\n\n(Cechy schematu odczytane z grafiki: poziom 1 – US, S, Zw; 2 – WW; 3 – SW; 4 – Ogd.)\n\nBaron Łupieżców ma w źródle tylko 3 Talenty. Klasa w źródle: Łotrzykowie (oficjalnie Łotry); w tabelach Linii Krwi profesja raz przypisana do Zwiadowców.",
+    "refs": [
+      { "src": "wampiry", "page": 23 },
+      { "src": "wampiry", "page": 24 }
+    ],
+    "see": ["wampiry-profesje", "wampiry-dary-krwi-zasady"]
+  },
+  {
+    "id": "profesja-wampiry-wampirzy-hrabia",
+    "title": "Wampirzy Hrabia (wampirza profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "wampiry", "nieumarli"],
+    "places": [],
+    "groups": ["dworzanie", "nieumarli"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "wampir (dowolna Linia)", "Ścieżka": "Wampirzy Sługa (Złoto 1) → Wampirzy Hrabia (Złoto 3) → Wampirzy Władca (Złoto 5) → Wampirzy Król (Złoto 7)" },
+    "summary": "*Obdarzony Krwawym Pocałunkiem przez potężnego przywódcę wśród wampirów, jesteś przeznaczony do wielkich rzeczy.*\n\nWybitny nieumarły wódz i regent: wskazany przez mentora, stworzony do rządzenia albo samozwańczy – zawsze po krwi i kościach. Zaczyna jako Sługa innego wampira (czempion, porucznik – przydatny, lecz zbywalny), czasem przez dziesięciolecia, aż zdradzi albo zostanie wyniesiony. Rządzi lennem twardą ręką, nakłada krwawą daninę i wciela śmiertelników do armii; z czasem może zostać Wampirzym Władcą albo Królem.\n\n„Noc i te ziemie należą do mnie. Żaden śmiertelnik ani wampir mi ich nie odbierze.” — Lady Anastasia\n\n„Poddaj się i służ mi za życia albo giń i haruj dla mnie po śmierci.” — Vlad von Carstein, hrabia Sylwanii\n\n**1. Wampirzy Sługa** – Złoto 1\n- **Cechy:** Walka Wręcz, Siła, Inicjatywa\n- **Umiejętności:** Charyzma, Plotkowanie, Targowanie, Zastraszanie, Język (Klasyczny), Wiedza (Wampiry), Broń Biała (Podstawowa), Muzyka (Organy)\n- **Talenty:** Etykieta (Szlachta), Błękitna Krew, Czytanie/Pisanie, Charyzmatyczny\n- **Wyposażenie:** Skórzany Kaftan, Miecz, 10 zk\n- **Dary Krwi:** Eteryczna Mgła, Nocna Wiedźma, Przyzwanie Robactwa, Hipnotyczne Spojrzenie\n\n**2. Wampirzy Hrabia** – Złoto 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Opieka nad Zwierzętami, Opanowanie, Intuicja, Dowodzenie, Broń Biała (Szermiercza), Percepcja\n- **Talenty:** Przekonujący, Inspirujący, Intrygant, Odporność Psychiczna\n- **Wyposażenie:** Kareta ciągnięta przez Szkieletowe Rumaki, Złowieszczy Śmiech, Wytworne Ubranie, Kolczuga, Rapier, Sługa, Dwór, 50 zk\n- **Dary Krwi:** Nieśmiertelni Słudzy, Dominacja, Przyzwanie Wilków, Postać Wilka\n\n**3. Wampirzy Władca** – Złoto 5\n- **Cechy:** Siła Woli\n- **Umiejętności:** Oswajanie, Wspinaczka, Wiedza (Wojskowość), Jeździectwo (Zmora)\n- **Talenty:** Władcza Postura, Mówca, Szósty Zmysł, Majętny\n- **Wyposażenie:** Lenno, Zmora z siodłem i kropierzem, 100 zk, Niepohamowana Megalomania\n- **Dary Krwi:** Odwieczna Przebiegłość, Hipnotyczne Spojrzenie, Dręczyciel Umysłów, Nocna Wiedźma\n\n**4. Wampirzy Król** – Złoto 7\n- **Cechy:** Inteligencja\n- **Umiejętności:** Wiedza (dowolna), Język (dowolny)\n- **Talenty:** Zimna krew, Żyłka Handlowa, Krasomówstwo, Wódz\n- **Wyposażenie:** Powóz ciągnięty przez Widmowe Rumaki, 200 zk, Stajnia Nieumarłych Potworów, Skarb wart 1000 zk, Prowincja\n- **Dary Krwi:** Mroczny Majestat, Władca Nocy, Przyzwanie Burzy, Twarda Skóra\n\n(Cechy schematu odczytane z grafiki: poziom 1 – WW, S, I; 2 – Ogd; 3 – SW; 4 – Int.)\n\nUmiejętność „Muzyka (Organy)” – w podręczniku to Występy (Muzyka) albo Sztuka; zapisano jak w źródle.",
+    "refs": [
+      { "src": "wampiry", "page": 23 },
+      { "src": "wampiry", "page": 24 }
+    ],
+    "see": ["wampiry-profesje", "wampiry-dary-krwi-zasady"]
+  },
+  {
+    "id": "wampiry-dary-krwi-zasady",
+    "title": "Dary Krwi – zasady nabywania (wampiry)",
+    "category": "talenty",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "dary krwi", "talenty", "doświadczenie"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Dary Krwi to Talenty dostępne tylko wampirom – przejaw przeklętego istnienia; zwykle nie wymagają nauczyciela. Wedle MG nowy Dar może objawić się sam (gdy rośnie Wiek albo w chwilach napięcia) – dostajesz go od razu z długiem −100 PD, spłacanym przed dalszymi wydatkami.\n\n**Koszt:** Dar z bieżącego Poziomu Profesji – jak nowy Talent; spoza Profesji – podwójnie (poza premiowym Darem Linii przy wejściu na Poziom). MG decyduje, czego możesz się nauczyć (Dworka-szpieg raczej nie weźmie Potężnej Postaci z Rozmiarem (Duży)).\n\n**Limit:** 3 Dary przy tworzeniu postaci; 1 dodatkowy za każdy posiadany Talent (z bieżącego Poziomu Profesji); w Preferowanej Profesji – 1 premiowy Dar z listy Linii przy wejściu na każdy Poziom poza pierwszym. Nie możesz mieć więcej Darów niż Talentów (nie licząc 3 startowych i premiowych). Kolejne poziomy Darów liczą się do puli (Żelazne Ścięgna 1 + Przeszywający Cios 1 + Bezbożna Regeneracja 3 = 5).\n\nPrzykład: Wampirzy Król von Carstein z 12 Talentami na 4. Poziomie – 3 startowe + 12 z Profesji + 3 premiowe z Linii = 18 Darów.\n\nDary oznaczone (R6, s. NN) pochodzą z Vampire Counts; Dary z Arystokracji Nocy nie mają wartości Maks. (bierze się je raz, chyba że opis mówi inaczej; grając zasadami Vampire Counts, MG może przypisać im Maks. 1).",
+    "refs": [
+      { "src": "wampiry", "page": 28 }
+    ],
+    "see": ["wampiry-dary-krwi-losowanie", "wampiry-profesje"]
+  },
+  {
+    "id": "wampiry-dary-krwi-losowanie",
+    "title": "Losowanie Darów Krwi – tabele k10 Linii i k100 wszystkich Darów",
+    "category": "talenty",
+    "kind": "tabela",
+    "tags": ["wampiry", "nieumarli", "dary krwi", "tabele losowe"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "| k10 | Krwawy Smok | Lahmianin | Nekrarcha | Strigoi | Von Carstein | Niezależny |\n|---|---|---|---|---|---|---|\n| 1 | Mistrz Ostrza | Eteryczny Szyfr | Eteryczny Szyfr | Postać Nietoperza | Postać Nietoperza | Odwieczna Przebiegłość |\n| 2 | Wybuch Krwi | Zepsuta Niewinność | Zimnokrwistość | Zapalczywość | Wyzwanie Świtu | Wybuch Krwi |\n| 3 | Żelazne Ścięgna | Wyzwanie Świtu | Mroczny Majestat | Nasycony Krwią | Eteryczna Mgła | Eteryczna Mgła |\n| 4 | Trwały Obraz | Dominacja | Wzrok Śmierci | Żelazne Ścięgna | Dręczyciel Umysłów | Wyssanie Duszy |\n| 5 | Przeszywający Cios | Postać Chowańca | Władza nad Śmiercią | Potworna Masa | Szlachetne Pochodzenie | Węch Krwi |\n| 6 | Wyssanie Duszy | Nocna Wiedźma | Nehekhariańskie Zwoje | Powstały | Trwały Obraz | Posrebrzona Krew |\n| 7 | Węch Krwi | Szlachetne Pochodzenie | Pasożyt | Przyzwanie Ghuli | Przyzwanie Burzy | Przyzwanie Robactwa |\n| 8 | Przyzwanie Wilków | Szybkokrwisty | Przyzwanie Pradawnych | Przyzwanie Robactwa | Przyzwanie Wilków | Postać Roju (rodzaj) |\n| 9 | Bezbożna Dusza | Rtęć | Krocząca Śmierć | Bezbożna Dusza | Postać Wilka | Chodzenie po Wodzie |\n| 10 | Skrzydła | Hipnotyczne Spojrzenie | Źródło Dharu | Krocząca Śmierć | Chodzenie po Ścianach | Skrzydła |\n\n**Tabela k100 wszystkich Darów** – rzut k100 podaje każdy wpis Daru Krwi w polu „k100” (kolumna „Polecany dla” to podpowiedź, nie ograniczenie; „dowolna” – Dar nieprzypisany do Linii).",
+    "refs": [
+      { "src": "wampiry", "page": 27 },
+      { "src": "wampiry", "page": 28 }
+    ],
+    "see": ["wampiry-dary-krwi-zasady"]
+  },
+  {
+    "id": "wampiry-magia-ozywiencow",
+    "title": "Magia Ożywieńców – Dhar u wampirów, Źródła Dharu, nadczarowanie, kości Chaosu, panowanie nad Ożywieńcami",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "magia", "nekromancja", "magia chaosu"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Wampiry ciągnie do Nekromancji, ale uczą się też innych Tradycji – manifestując wtedy Dhar zamiast właściwego Wiatru: Stworzenie Małego Zwierzęcia daje robactwo, gady i nietoperze, Kora – ciało zeschłe i martwe, Tłustość Ziemi napycha sojuszników krwią i łuskowatym paskudztwem, Korona Płomieni płonie zielenią i chłodem. **Tradycji Światła wampir nigdy się nie nauczy.** Magia Ożywieńców jest mniej niestabilna niż magia Chaosu i nie psuje wampirów. Śmiertelni nekromanci używają zwykłych zasad Dharu (Wróg w Cieniu – Towarzysz).\n\n**Źródła Dharu** (Towarzysz s. 78): w legowisku wampira Splatanie (Dhar) +3 PS; cmentarz +2 do +3 (chyba że Słabość Symbole Religijne nie pozwala wejść, póki słudzy go nie zbezczeszczą); pojedynczy grób +1 przy kontakcie z ziemią; w promieniu SW m od nieumarłego roju, stada lub bestii o Rozmiarze Duży+ – +1. Maksimum +3 PS.\n\n**Nadczarowanie** wymaga nadal +2 PS, ale bez Drobnych Wpływów Zepsucia. **Kości Chaosu:** ósemka nie dotyka ani ciebie, ani twoich nieumarłych – skutki przechodzą na wszystkie żywe istoty w promieniu SW m (zwierzęta, Ghule, Wielbicieli, wrogów), bez wyboru.\n\n**Panowanie nad Ożywieńcami:** wampiry wrodzenie kierują Ożywieńcami i Ghulami (i zwierzętami jak wilki czy robactwo) – patrz Dar Wrodzony Nekromanta; śmiertelni nekromanci muszą mieć sługi w polu widzenia, zasięg 100 m.",
+    "refs": [
+      { "src": "wampiry", "page": 39 },
+      { "src": "wampiry", "page": 40 }
+    ],
+    "see": ["wampiry-tradycja-nekromancji", "dar-krwi-wrodzony-nekromanta", "dar-krwi-zrodlo-dharu"]
+  },
+  {
+    "id": "wampiry-tradycja-nekromancji",
+    "title": "Tradycja Nekromancji (wampirza) – przegląd i lista zaklęć",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["wampiry", "nieumarli", "magia", "nekromancja", "tradycje magii"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Dhar – Czarny Wiatr Magii, niebezpieczna mieszanka Wiatrów – przenika Nekromancję, dodając jej mocy, ale odcina od czystych Wiatrów innych Tradycji. Wampira dotyczą zasady Dharu (Magia Ożywieńców) przy wszystkich zaklęciach Nekromancji; zastępują też premie każdej innej Tradycji, jaką zna. **Nieumarłe cele zaklęć Czarnego Wiatru tracą wszystkie Stany Zmęczenie i Krwawienie** po rozpatrzeniu efektów.\n\n**Składniki:** kości, krew, cmentarna ziemia; wampiry sięgają też po spuściznę Nehekhary – tajemne hieroglify, pancerze skarabeuszy, organy w kanopach.\n\n**Zaklęcia:** Pocałunek Asaph, Wezwanie Piekielnego Rumaka, Panowanie nad Widmem, Trupie Ciało, Klątwa Lat, Śmiertelne Włości, Śmiertelny Homunkulus, Fontanny Krwi, Spojrzenie Nagasha, Wróżenie z Wnętrzności, Piekielny Wigor, Ożywcza Posoka, Inwokacja Neheka, Życie w Śmierci, Nalegania Nehekhary, Przekleństwo Nagasha, Krwawy Deszcz, Powstanie Wierzchowca, Odrodzenie we Krwi, Jazda przez Noc, Niewolnik Widm, Zaklęcie Przebudzenia, Zaklęcie Wiecznej Służby, Wędrówka Ducha, Złodziej Dusz, Nieumarła Maść, Danse Macabre Vanhela, Plugawy Wgląd, Plugawa Mądrość, Fala Uwiądu, Widmowy Całun, Wiatr Śmierci.",
+    "refs": [
+      { "src": "wampiry", "page": 40 }
+    ],
+    "see": ["wampiry-magia-ozywiencow"]
+  },
+  {
+    "id": "wampiry-armie-ozywiencow",
+    "title": "Armie Ożywieńców – Tabela Losowych Cech Ożywieńców",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "tags": ["wampiry", "nieumarli", "tabele losowe", "potwory"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "Ziemia pełna jest kości poległych przez tysiąclecia – ożywiane szczątki dają niespodzianki. Tabela nadaje hordom koloryt:\n\n| k100 | Cecha | Zasady |\n|---|---|---|\n| 01–05 | Opancerzony | Cecha Pancerz 2 |\n| 06–10 | Dziecko | Rozmiar (Mały) i Dar Krwi Zepsuta Niewinność |\n| 11–15 | Rozwścieczony | Cecha Furia i Strach +1 |\n| 16–20 | Znajoma Twarz | kto rozpozna stworzenie: Wymagający (+0) Test Opanowania albo +1 Oszołomienie |\n| 21–25 | Kruchy | −10 Wt |\n| 26–30 | Wolna Wola | Cecha Terytorialny |\n| 31–35 | Świeży | Cecha Dekoncentrujący |\n| 36–40 | Napoczęty | −3 Żywotności |\n| 41–45 | Bezgłowy | ciosy w głowę chybiają |\n| 46–50 | Zarobaczony | Cecha Robactwo |\n| 51–55 | Wielki | Rozmiar (Duży) |\n| 56–60 | Beznogi | Powalenie, nie wstaje; ciosy w nogi trafiają w korpus |\n| 61–65 | Mutant | losowa Mutacja Fizyczna |\n| 66–70 | Sączący | Dar Krwi Wybuch Krwi |\n| 71–75 | Zadżumiony | Cecha Choroba (Krwawa Zgnilizna) (Wymagający) |\n| 76–80 | Zatruty | Cecha Zakażony |\n| 81–85 | Chyży | Cecha Szybki |\n| 86–90 | Lokator | +1 Darmowy Atak od szczura albo węża mieszkającego w zwłokach |\n| 91–95 | Nadziany | wróg może chwycić tkwiącą broń – stworzenie zyskuje Darmowy Atak |\n| 96–00 | Weteran | Cecha Weteran |",
+    "refs": [
+      { "src": "wampiry", "page": 46 },
+      { "src": "wampiry", "page": 47 }
+    ],
+    "see": ["wampiry-tradycja-nekromancji"]
+  },
+  {
+    "id": "wampiry-zbrojownia",
+    "title": "Wampirza zbrojownia – artefakty, oręż i pancerze (Wampiry – fan)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["wampiry", "nieumarli", "artefakty", "broń", "pancerze", "magiczna broń"],
+    "places": [],
+    "groups": ["nieumarli"],
+    "summary": "**Artefakty i przedmioty (Vampire Counts)**\n- **Planetarium Algrunda** – zegarowy model ruchu ciał niebieskich (nawet Morrsliebu). Akcją rozlewa po niebie ciemność jak noc w promieniu 16 km na godzinę (raz dziennie); +20 do Wiedzy (Astronomia). Obecnie w rękach Kolegium Niebios – Lahmianie chcą je zdobyć.\n- **Pierścień Carsteinów** – podobno dzieło Nagasha do kontrolowania wampirów; nosił go Vlad. Von Carstein zyskuje Cechę Regeneracja i +3 PP we wszystkich lokacjach, a o zmierzchu po śmierci powstaje w pełni uleczony. Noszący może ulegać zamysłom Nagasha (Wróżba od MG, Mroczne Przeznaczenie, Zepsucie, Rozszerzone Testy Opanowania).\n- **Łuk Żmii** – z ruin świątyń bogini Asaph; jak długi łuk, ale każda strzała zmienia się w jadowitego węża (jad Czarnego Lotosu, podręcznik s. 306). Ożywieńcy są odporni; żywy użytkownik przy Pechu zostaje ukąszony.\n- **Krwawy Kielich** (Krwawe Smoki, szyderstwo z Rycerzy Graala) – Akcja: picie leczy k10 Żywotności; krew na broni zapala się – każdy cios +1 Podpalenie.\n- **Puchar Hrabiny Bathori** (Isabella von Carstein) – Akcja: k10 Żywotności i Cecha Nienawiść (wrogowie); bez efektu na broni.\n- **Sztylet z Gagatu** – za każdy zadany punkt Żywotności wampir leczy 1 (jak Ugryzienie); zraniony zyskuje +1 Zmęczenie.\n- **Portret Lady Zmady** – wchodzisz w pustą ramę i przeczekujesz dzień jako portret; rama ma twoją Żywotność, a jej zniszczenie zabija i ciebie.\n- **Pierścień Nocy** – Akcja: zasłona chmur blokująca słońce w promieniu BSW m, idzie z tobą przez godzinę; Ochrona (8+) przeciw magii.\n- **Miecz Bitewny** – wykradziony krasnoludom: +10 do Walki Wręcz przy atakach nim.\n- **Zguba Wampirów** – srebrny dwuręczny miecz Łowców Wampirów z czaszką na rękojeści: przeciw Ożywieńcom Zaleta Nadziewająca (oprócz działania srebra).\n- **Zawodząca Klinga** – ukochana broń Vlada: wszyscy w promieniu BSW m przerzucają udane Testy przeciw Strachowi i Grozie; dobyta łaknie mordu – Problematyczny (−10) Test Opanowania, by ją schować albo nie dobić powalonego.\n\n**Wampirzy oręż (AN)** – artefakty bez ceny, zdobywane wysiłkiem godnym broni:\n\n| Broń | Waga | Dostępność | Zasięg | Obrażenia | Zalety i Wady |\n|---|---|---|---|---|---|\n| Mroźna Klinga | 1 | Egzotyczna | Średni | BS+5 | Lodowaty Uścisk*, Magiczna |\n| Pijawica Krwi | 1 | Egzotyczna | Średni | BS+5 | Wampiryczna**, Magiczna |\n| Klinga Grobowca | 1 | Egzotyczna | Średni | BS+5 | Wskrzeszenie Zmarłych***, Magiczna |\n| Łuk Żmii | 3 | Egzotyczna | 100 | BS+5 | Przebijająca, Precyzyjna, Ukąszenie Żmii****, Magiczna |\n\n\\* może korzystać z Cechy Lodowaty Uścisk; \\*\\* z Cechy Wampiryczny przy udanym ataku; \\*\\*\\* zabici wracają jako zombi pod władzą wampira; \\*\\*\\*\\* przy udanym ataku PS/2 Stanów Zatrucie. Mroźna Klinga z błękitnej lodostali wysysa duszę i mrozi serce; Pijawica Krwi wchłania krew zabitych, odnawiając właściciela; Klinga Grobowca więzi dusze rozpłatanych w służbie pana.\n\n**Wampirze pancerze (AN)**\n\n| Pancerz | Cena | Waga | Dostępność | Kara | PZ | Lokacje | Zalety i Wady |\n|---|---|---|---|---|---|---|---|\n| Sylwański Płaszcz (miękka skóra) | 15/– | 1 | Rzadka | — | 1 | korpus, ramiona, nogi | — |\n| Płytowa Zbroja Krwawych Smoków | — | 7 | Egzotyczna | −20 Percepcji, −20 Skradania | 4 | wszystkie | Nieprzebijalny, Wrażliwe punkty |\n\nSylwański Płaszcz – pospolity i stylowy (u chłopów prosty, u arystokracji z czarnej skóry i czerwonego aksamitu, złocone guziki). Płytowa Zbroja Krwawych Smoków – wykuta w Krwawej Twierdzy, krwistoczerwona, zbyt ciężka dla śmiertelnika. **Efektowna Peleryna** – czarne sukno i czerwony aksamit, wysoki kołnierz.",
+    "refs": [
+      { "src": "wampiry", "page": 50 },
+      { "src": "wampiry", "page": 51 },
+      { "src": "wampiry", "page": 52 },
+      { "src": "wampiry", "page": 53 }
+    ],
+    "see": []
+  }
+]
