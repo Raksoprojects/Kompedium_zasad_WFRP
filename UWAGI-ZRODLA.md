@@ -490,3 +490,15 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 20 | Nazwiska (k1000) | Zakres „851–1000” rozbity na dwie linie. | Scalono. |
 | 8–9, 26–29 | Reikspiel | Autor celowo pominął umlauty i ß; niektóre słowa niemieckie z błędami (np. „sechs (zeks)”, „steigbugel (iron)”, „geld (gold)”). | Zapisano jak w źródle. |
 | 1–30 | Tabele opisowe | Po angielsku. | Przełożono; imiona, nazwiska i słowa w Reikspielu bez zmian. |
+
+## Expanded Characters Module (expanded-chars, fanowski, EN, 2 ed.)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| wszystkie | Całość | PDF bez warstwy tekstu (skan graficzny). | Przepisano i przełożono z renderów stron. |
+| 3 | Profesja startowa | W kolumnie człowieka brak wyniku 47 (po 46 jest 48–49). | Zapisano jak w źródle. |
+| 6 | Broń ręczna | Zakresy 86–92 i 91–100 nachodzą na siebie. | Zapisano jak w źródle. |
+| 11 | Budowa | W kolumnach krasnoluda i niziołka zakresy się powtarzają (np. krasnolud 55–61 i 60–65; niziołek 40–42 i 43–44 dwa razy). | Zapisano jak w źródle. |
+| 11 | Wzrost i waga | Stopy, cale i funty. | Przeliczono na cm i kg. |
+| 14–16 | Przepowiednie | Archaiczna angielszczyzna i gry słów. | Przekład swobodny. |
+| 3–25 | Nazwy profesji, Umiejętności i Talentów 2 ed. | Brak ustalonego polskiego przekładu części nazw 2 ed. | Odpowiedniki z 4 ed.; zasady bez odpowiednika – z nazwą angielską w nawiasie. |
