@@ -502,3 +502,22 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 11 | Wzrost i waga | Stopy, cale i funty. | Przeliczono na cm i kg. |
 | 14–16 | Przepowiednie | Archaiczna angielszczyzna i gry słów. | Przekład swobodny. |
 | 3–25 | Nazwy profesji, Umiejętności i Talentów 2 ed. | Brak ustalonego polskiego przekładu części nazw 2 ed. | Odpowiedniki z 4 ed.; zasady bez odpowiednika – z nazwą angielską w nawiasie. |
+
+## Supplement (supplement, fanowski, EN – Leo Gunnemarsson)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 7–38 | Schematy Cech | Zamiast ikon słowa „Teutonic Cross / Crossed Halberds / Skull / Shield” w komórkach; w tekście kolumny się gubią. | Odczytano z pozycji słów w PDF (scheme-words.py) i sprawdzono na renderze. |
+| 9, 33 | Umiejętności | „Deceive” – w 4 ed. oszustwo to Charyzma; „Bribe” – Przekupstwo. | Zapisano nazwy z podręcznika. |
+| 15, 22, 25 | Statusy | „Bronze 0/1/3” zamiast Brass. | Zapisano jako Brąz. |
+| 15 | Sługa Rodu Wampirów | Ostatni poziom ma 5 Talentów. | Zapisano jak w źródle. |
+| 22 | Niewolnik Skavenów | Talent „Enclosed Fighting” (w podręczniku Enclosed Fighter = Walka w Ciasnocie). | Poprawiono. |
+| 29 | Pirat | „Long Drong Silver” – w kanonie Long Drong Slayer. | Uwaga we wpisie. |
+| 30 | Nawigator z Tobaro | Pierwszy poziom ma 9 Umiejętności; Plotkowanie powtórzone na poziomie 2. | Zapisano jak w źródle. |
+| 35 | Wielki Miecz | Status „Silver 6”. | Zapisano jak w źródle. |
+| 36 | Najemnik | Drugi poziom ma 3 Talenty. | Zapisano jak w źródle. |
+| 37 | Pistolier | „Read/Write” wśród Umiejętności (to Talent). | Przeniesiono do Talentów z uwagą. |
+| 38 | Łamacz Tarcz | Nazwy dwóch pierwszych poziomów tylko w grafice. | Odczytano z renderu. |
+| 3–6 | Losowanie profesji | Powtórzenia i luki w zakresach (np. krasnolud 57, elf leśny 48, Tilea 98). | Zapisano jak w źródle. |
+| 14, 17, 29, 30, 33, 36 | Talenty Wendeta i Kupiecka Szlachta | Ten sam opis powtórzony na wielu stronach. | Jeden wpis na Talent. |
+| 47 | Wysoka Magia | Wszystkie 8 zaklęć ma oficjalne wersje w Podręczniku Gracza Wysokich Elfów. | Wpisy jako warianty (topic). |

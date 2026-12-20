@@ -1,0 +1,1351 @@
+[
+  {
+    "id": "profesja-supp-zwiastun-zguby",
+    "title": "Zwiastun Zguby (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "religijne"],
+    "places": [],
+    "groups": ["kult-morra", "uczeni", "ludzie"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek", "Ścieżka": "Głosiciel Zguby (Brąz 2) → Zwiastun Zguby (Srebro 1) → Widzący Los (Złoto 1) → Wizja Morra (Złoto 2)", "Schemat Cech": "Wt, Zw, SW – poziom 1; Ogd – poziom 2; I – poziom 3; Int – poziom 4", "W źródle": "Doomsayer", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Wędrowni kapłani Morra. W każdej wsi i mieście odczytują wróżby, wybierają kilkoro przerażonych dziesięciolatków i wyjawiają im ich ostateczny los.* Nie są lubiani – ludzie boją się zbyt bliskiego spotkania ze śmiercią – ale cieszą się szacunkiem, bo dźwigają ciężar i władają mocą. Nie ukrywają błogosławieństw i klątw ani nie przypisują sobie mocy, której nie mają, a mimo to krążą o nich plotki; wielu wierzy, że nie przepowiadają losu, lecz go piszą. Wędrują samotnie, z garstką wyznawców Morra albo z innymi podróżnymi, którym śmierć jest bliska. Każda przepowiednia trafia do ogromnego archiwum kultu Morra.\n\n**1. Głosiciel Zguby** (Doomspeaker) – Brąz 2\n- **Cechy:** Wt, Zw, SW\n- **Umiejętności:** Atletyka, Opanowanie, Odporność, Intuicja, Wiedza (Morr), Modlitwa, Zastraszanie, Nawigacja\n- **Talenty:** Wróżba Losu, Święte Wizje, Czytanie/Pisanie, Błogosławieństwo (Morr)\n- **Wyposażenie:** ciemne szaty, przybory do wróżenia\n\n**2. Zwiastun Zguby** (Doomsayer) – Srebro 1\n- **Cechy:** Ogd\n- **Umiejętności:** Percepcja, Występy (Wróżenie), Wiedza (Teologia), Leczenie, Sztuka Przetrwania, Broń Biała (Podstawowa)\n- **Talenty:** Inwokacja (Morr), Wykrywanie Magii, Nieustraszony (własna przepowiednia), Groźny\n- **Wyposażenie:** symbole religijne Morra, pisma Morra\n\n**3. Widzący Los** (Fateseer) – Złoto 1\n- **Cechy:** I\n- **Umiejętności:** Sztuka (Tatuaż), Wiedza (Wróżbiarstwo), Język (Dowolny), Wiedza (Heraldyka)\n- **Talenty:** Znawca (archiwa przepowiedni), Zimna krew, Czysta Dusza, Nienawiść (Ożywieńcy)\n- **Wyposażenie:** relikwia Morra\n\n**4. Wizja Morra** (Vision of Morr) – Złoto 2\n- **Cechy:** Int\n- **Umiejętności:** Wiedza (Polityka), Wiedza (Czasy Końca)\n- **Talenty:** Nieustraszony (Ożywieńcy), Odporny na (Dowolne), Znawca (Teologia), Szósty Zmysł\n- **Wyposażenie:** powracające wizje czasów końca",
+    "refs": [
+      { "src": "supplement", "page": 7, "from": "Doomsayer" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "umiejetnosc-supp-latanie",
+    "title": "Latanie (Umiejętność, Supplement)",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "tags": ["umiejętności", "zasady domowe", "inżynieria"],
+    "facts": { "Cecha": "Zwinność (Zw)", "Rodzaj": "Zaawansowana", "Grupa": "tak", "Specjalizacje": "Wirnikowiec, Bombowiec, Sterowiec", "W źródle": "Fly", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Umiejętność sterowania latającą machiną. Mając sprawną maszynę, testujesz Latanie tylko, gdy musisz ją przycisnąć – w wyścigu, przy szczególnie groźnych manewrach, w złej pogodzie. Zwykły lot przy łagodnym wietrze nie wymaga Testu (ale wymaga Umiejętności).\n\nSterowanie jedną krasnoludzką machiną niewiele różni się od innej: dowolna specjalizacja Latania sprawia, że pozostałe są dla ciebie Umiejętnościami Podstawowymi.",
+    "refs": [
+      { "src": "supplement", "page": 8, "from": "New Skill:" }
+    ],
+    "see": ["supp-wstep", "profesja-supp-pilot-wirnikowca"]
+  },
+  {
+    "id": "profesja-supp-pilot-wirnikowca",
+    "title": "Pilot Wirnikowca (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "inżynieria"],
+    "places": [],
+    "groups": ["krasnoludy", "uczeni"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "krasnolud", "Ścieżka": "Obsługa Naziemna (Brąz 3) → Pilot Wirnikowca (Srebro 1) → As Korpusu Powietrznego (Srebro 3) → Dowódca Skrzydła Wirnikowców (Złoto 1)", "Schemat Cech": "Wt, Zr, Int – poziom 1; US – poziom 2; I – poziom 3; Zw – poziom 4", "W źródle": "Gyrocopter Pilot", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Wirnikowce to jeden z najsłynniejszych wynalazków krasnoludów – latają nad górskimi twierdzami, wożąc wiadomości do odległych siedzib albo zgubę wrogom.* Starobrodzi narzekają na „nowomodne wynalazki, przez które krasnolud nie ma nóg na ziemi”, ale każda większa twierdza ma już swój Korpus Powietrzny. Najnowszy jest bombowiec wirnikowy – większa machina zrzucająca ciężkie bomby „pogromców uraz”, za cenę zwrotności. Pilotów uważa się za trochę głupich, bo wirnikowce się rozbijają – choć dziś rzadko i prawie zawsze przez wroga. Najlepsi trafiają do „Królewskiego Korpusu Lotniczego”, osobistych sił władcy twierdzy. Piloci należą do Gildii Inżynierów, ale rzadko są w niej cenieni – latanie to raczej szkoła dla młodych inżynierów, zanim sami zaczną wymyślać.\n\n**1. Obsługa Naziemna** (Ground-Crew) – Brąz 3\n- **Cechy:** Wt, Zr, Int\n- **Umiejętności:** Mocna Głowa, Opanowanie, Odporność, Wiedza (Inżynieria), Percepcja, Broń Zasięgowa (Materiały Wybuchowe), Rzemiosło (Mechanik), Rzemiosło (Materiały Wybuchowe)\n- **Talenty:** Czytanie/Pisanie, Hulaka, Wytwórca (Mechanik), Złota Rączka\n- **Wyposażenie:** narzędzia mechanika, dzban alkoholu na paliwo, skórzana kurtka\n\n**2. Pilot Wirnikowca** (Gyrocopter Pilot) – Srebro 1\n- **Cechy:** US\n- **Umiejętności:** Intuicja, Latanie (Wirnikowiec), Nawigacja, Broń Zasięgowa (Eksperymentalna), Broń Zasięgowa (Prochowa), Język (Gildii)\n- **Talenty:** Wyczucie Kierunku, Etykieta (Gildie), Na Cztery Łapy, Znawca (Wirnikowce)\n- **Wyposażenie:** gogle pilota, wirnikowiec albo bombowiec wirnikowy\n\n**3. As Korpusu Powietrznego** (Aircorp Ace) – Srebro 3\n- **Cechy:** I\n- **Umiejętności:** Język (Khazalid), Wiedza (Sztuka Wojenna), Latanie (Bombowiec), Sekretne Znaki (Gildii)\n- **Talenty:** Geniusz Arytmetyczny, Etykieta (Żołnierze), Zmysł Bitewny, Nienawiść (Zielonoskórzy)\n- **Wyposażenie:** przysięga służby w Korpusie Powietrznym\n\n**4. Dowódca Skrzydła Wirnikowców** (Gyro-Wing Commander) – Złoto 1\n- **Cechy:** Zw\n- **Umiejętności:** Wiedza (Geografia), Dowodzenie\n- **Talenty:** Niewzruszony, Musztra, Żelazna Szczęka, Snajper\n- **Wyposażenie:** królewski kontrakt z krasnoludzką twierdzą",
+    "refs": [
+      { "src": "supplement", "page": 8, "from": "Gyrocopter Pilot" }
+    ],
+    "see": ["supp-wstep", "umiejetnosc-supp-latanie", "supp-pojazdy"]
+  },
+  {
+    "id": "talent-supp-pan-umarlych",
+    "title": "Pan Umarłych (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "nekromancja"],
+    "facts": { "Maks.": "BSW", "Testy": "Splatanie Magii (Dhar)", "W źródle": "Master of the Dead", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Potrafisz wezwać wielkie hordy poległych. Udane rzucenie zaklęcia Wskrzeszenie Umarłych przywołuje dodatkowo tyle szkieletów, ile masz wykupień tego Talentu.",
+    "refs": [
+      { "src": "supplement", "page": 9, "from": "Master of the Dead" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-mistrz-trupiego-wozu",
+    "title": "Mistrz Trupiego Wozu (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "nekromancja"],
+    "facts": { "Maks.": "BSW", "Testy": "Powożenie przy kierowaniu trupim wozem", "W źródle": "Corpsemaster", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Umiesz prowadzić trupie wozy – konstrukty siejące śmierć i rozsiewające mroczną magię, która wzmacnia walczących obok ożywieńców. Kontrolowani przez ciebie ożywieńcy w promieniu 12 m od twojego trupiego wozu mają wszystkie Cechy zwiększone o liczbę wykupień tego Talentu.",
+    "refs": [
+      { "src": "supplement", "page": 9, "from": "Corpsemaster" }
+    ],
+    "see": ["supp-wstep", "supp-pojazdy"]
+  },
+  {
+    "id": "profesja-supp-nekromanta",
+    "title": "Nekromanta (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "nekromancja", "czarowanie"],
+    "places": [],
+    "groups": ["uczeni", "ludzie"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "człowiek", "Ścieżka": "Uczeń Nekromanty (Brąz 2) → Nekromanta (Srebro 2) → Mistrz Nekromanta (Srebro 5) → Pan Umarłych (Złoto 1)", "Schemat Cech": "WW, Int, SW – poziom 1; Wt – poziom 2; I – poziom 3; Zw – poziom 4", "W źródle": "Necromancer", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Nekromancję wymyślił przed tysiącleciami potężny Nagash w dalekiej Nehekharze, łącząc nauki nehekharskiego kapłaństwa z mroczną magią wydartą jeńcom – mrocznym elfom.* Mroczna magia jest groźna, a władza deprawuje; nekromanci sprowadzili na świat wiele cierpień i budzą strach i nienawiść nie mniejsze niż siły Chaosu. Adept musi szukać zakazanych tekstów – wszystkie pisma o tej wiedzy są zakazane, a łowcy czarownic palą je razem z właścicielami. Wielu nekromantów służy więc wampirom: ci mają stulecia doświadczenia w ukrywaniu się przed motłochem i zbiory wiedzy nekromanckiej, o jakich śmiertelnicy mogą tylko marzyć.\n\n**1. Uczeń Nekromanty** (Necromancer Apprentice) – Brąz 2\n- **Cechy:** WW, Int, SW\n- **Umiejętności:** Splatanie Magii (Dhar), Powożenie, Intuicja, Język (Magiczny), Wiedza (Nekromancja), Broń Biała (Podstawowa), Badania Naukowe, Percepcja\n- **Talenty:** Czytanie/Pisanie, Magia Prosta, Mól Książkowy, Zimna krew\n- **Wyposażenie:** sztylet, tekst nekromancki\n\n**2. Nekromanta** (Necromancer) – Srebro 2\n- **Cechy:** Wt\n- **Umiejętności:** Broń Biała (Drzewcowa), Broń Zasięgowa (Oplątująca), Zastraszanie, Jeździectwo (Szkieletowy Rumak), Charyzma (oszustwo), Opanowanie\n- **Talenty:** Mistrz Trupiego Wozu, Wykrywanie Magii, Groźny, Magia Tajemna (Nekromancja)\n- **Wyposażenie:** kostur albo bicz, bluźnierczy foliał\n\n**3. Mistrz Nekromanta** (Master Necromancer) – Srebro 5\n- **Cechy:** I\n- **Umiejętności:** Dowodzenie, Jeździectwo (Koszmar), Jeździectwo (Piekielny Rumak), Język (staronehekharski)\n- **Talenty:** Widzenie w Ciemności, Odporny na (Choroby), Błyskotliwość, Intrygant\n- **Wyposażenie:** magiczny przedmiot nasycony mocą nekromancką\n\n**4. Pan Umarłych** (Master of the Dead) – Złoto 1\n- **Cechy:** Zw\n- **Umiejętności:** Jeździectwo (Otchłanna Groza), Wiedza (Dowolna)\n- **Talenty:** Szybkie Czytanie, Odporność Psychiczna, Mag Bitewny, Pan Umarłych\n- **Wyposażenie:** co najmniej dwa magiczne przedmioty nasycone mocą nekromancką\n\n*W źródle „Deceive” – w 4 ed. oszustwo to Charyzma; „Arcane Lore (Necromancy)” = Magia Tajemna (Nekromancja).*",
+    "refs": [
+      { "src": "supplement", "page": 9, "from": "Necromancer" }
+    ],
+    "see": ["supp-wstep", "talent-supp-pan-umarlych", "talent-supp-mistrz-trupiego-wozu", "supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "talent-supp-odbijanie-pociskow",
+    "title": "Odbijanie Pocisków (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "walka"],
+    "facts": { "Maks.": "BWW", "Testy": "Broń Biała (Dwuręczna)", "W źródle": "Deflect Shots", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Opanowałeś niezwykłą sztukę przecinania strzał w locie. Z Wielkim Mieczem Hoetha możesz bronić się Bronią Białą (Dwuręczną) przed atakami dystansowymi.",
+    "refs": [
+      { "src": "supplement", "page": 10, "from": "Deflect Shots" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-analiza-stylu-walki",
+    "title": "Analiza Stylu Walki (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "walka"],
+    "facts": { "Maks.": "BInt", "Testy": "Wiedza (Style Walki)", "W źródle": "Fightstyle analyzer", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Znasz setki, jeśli nie tysiące stylów walki i po kilkadziesiąt kontr na każdy ruch. Akcją możesz przeanalizować styl przeciwnika: Test Wiedzy (Style Walki) – sukces daje **Przewagę**. Zajmuje Akcję i nie łączy się z atakiem.",
+    "refs": [
+      { "src": "supplement", "page": 10, "from": "Fightstyle analyzer" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-uczony-miecza-hoetha",
+    "title": "Uczony Miecza Hoetha (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "walka"],
+    "places": [],
+    "groups": ["wysokie-elfy", "uczeni"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "elf wysoki", "Ścieżka": "Student Wojny w Hoeth (Brąz 3) → Uczony Miecza Hoetha (Srebro 2) → Mistrz Miecza Hoetha (Srebro 5) → Władca Ostrzy Hoetha (Złoto 1)", "Schemat Cech": "Zr, Int, SW – poziom 1; I – poziom 2; S – poziom 3; WW – poziom 4", "W źródle": "Sword-Scholar of Hoeth", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Mistrzowie miecza z Hoetha to jedni z najznakomitszych szermierzy świata – nie dzięki bitwom i sile, lecz stuleciom drobiazgowej nauki.* Uczniowie studiują setki stylów walki i ćwiczą umysłowe panowanie nad mieczem, zanim w ogóle podniosą sygnowane miecze Mistrzów; uczy się tego w Wieży Hoetha, największym ośrodku wiedzy Ulthuanu. Gdy po raz pierwszy biorą do ręki doskonale wyważone stalowe wielkie miecze Hoetha, są już lepsi od większości ludzi – a jako mistrzowie miecza czy władcy ostrzy tną strzały w locie, przecinają świece, nie gasząc płomienia, i walczą z zawiązanymi oczami.\n\n**1. Student Wojny w Hoeth** (Student of War at Hoeth) – Brąz 3\n- **Cechy:** Zr, Int, SW\n- **Umiejętności:** Wiedza (Sztuka Wojenna), Wiedza (Style Walki), Wiedza (Magia), Badania Naukowe, Język (Magiczny), Język (Eltharin), Opanowanie, Sztuka (Dowolna)\n- **Talenty:** Czytanie/Pisanie, Wyczulony Zmysł (Propriocepcja), Analiza Stylu Walki, Cios Mierzony\n- **Wyposażenie:** 4 elfie księgi o wojnie, święta ikona (Hoeth)\n\n**2. Uczony Miecza Hoetha** (Sword-Scholar of Hoeth) – Srebro 2\n- **Cechy:** I\n- **Umiejętności:** Broń Biała (Dwuręczna), Wiedza (Historia), Intuicja, Wycena, Sztuka (Kaligrafia), Percepcja\n- **Talenty:** Mól Książkowy, Błyskotliwość, Zbicie Broni, Wściekły Atak\n- **Wyposażenie:** Wielki Miecz Hoetha\n\n**3. Mistrz Miecza Hoetha** (Swordmaster of Hoeth) – Srebro 5\n- **Cechy:** S\n- **Umiejętności:** Język (Dowolny), Wiedza (Dowolna), Unik, Atletyka\n- **Talenty:** Szybkie Czytanie, Wyczulony Zmysł (Słuch), Atak Wyprzedzający, Odbijanie Pocisków\n- **Wyposażenie:** pełna zbroja łuskowa (na razie jak kolczuga)\n\n**4. Władca Ostrzy Hoetha** (Bladelord of Hoeth) – Złoto 1\n- **Cechy:** WW\n- **Umiejętności:** Wiedza (Dowolna), Dowodzenie\n- **Talenty:** Znawca (Style Walki), Mistrz Walki, Morderczy Atak, Wieża Pamięci\n- **Wyposażenie:** dowództwo oddziału Mistrzów Miecza",
+    "refs": [
+      { "src": "supplement", "page": 10, "from": "Sword-Scholar of Hoeth" }
+    ],
+    "see": ["supp-wstep", "talent-supp-odbijanie-pociskow", "talent-supp-analiza-stylu-walki", "supp-wyposazenie"]
+  },
+  {
+    "id": "profesja-supp-artysta-kanapki-z-wielkiego-kraju",
+    "title": "Artysta Kanapki z Wielkiego Kraju (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "miasto"],
+    "places": [],
+    "groups": ["niziolki", "mieszczanie"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "niziołek", "Ścieżka": "Chłopiec na Posyłki (Brąz 3) → Artysta Kanapki (Srebro 1) → Kierownik Punktu (Srebro 4) → Kierownik Sieci (Złoto 1)", "Schemat Cech": "I, Zw, Ogd – poziom 1; Int – poziom 2; Wt – poziom 3; Zr – poziom 4", "W źródle": "Big Moot Sandwich Artist", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Kuchnia niziołków słynie w całym Starym Świecie, ale najpospolitszym jadłem z Krainy Zgromadzenia nie są pasztety ani uczty, lecz Kanapki z Wielkiego Kraju – może nie najsmaczniejsze, za to wszędzie dostępne dzięki niziołczym sieciom jadłodajni (McMurty’s, HalfWays, Big Moot King).* Są w większości dużych miast Imperium i w niektórych mniejszych; w przeciwieństwie do zwykłych gospód mają niskie ceny i dowożą jedzenie. Klasyczna kanapka: trzy kotlety z samego mięsa, sos Hot Pot, sałata, ser, cebula i pikle w bułce z kminkiem – ale każda sieć, a nawet każdy punkt, ma własne, strzeżone przepisy.\n\n*Autor przyznaje, że to nie jest kanon (Big Moot Sandwiches pochodzą z Blood Bowla), ale kariera nie łamie lore.*\n\n**1. Chłopiec na Posyłki** (Deliveryboy) – Brąz 3\n- **Cechy:** I, Zw, Ogd\n- **Umiejętności:** Atletyka, Charyzma, Wspinaczka, Mocna Głowa, Powożenie, Unik, Plotkowanie, Targowanie\n- **Talenty:** Niegodny Uwagi, Na Cztery Łapy, Człowiek Guma, Bardzo Szybki\n- **Wyposażenie:** koszula z naszytym logo sieci\n\n**2. Artysta Kanapki** (Big Moot Sandwich Artist) – Srebro 1\n- **Cechy:** Int\n- **Umiejętności:** Rzemiosło (Kucharz), Wycena, Intuicja, Sztuka (Kanapka)*, Broń Zasięgowa (Hotpot), Hazard\n- **Talenty:** Wyczulony Zmysł (Smak), Gładkie Słówka, Wytwórca (Kucharz), Żyłka Handlowa\n- **Wyposażenie:** komplet noży, składniki\n\n**3. Kierownik Punktu** (Big Moot Store Manager) – Srebro 4\n- **Cechy:** Wt\n- **Umiejętności:** Opanowanie, Język (Dowolny), Percepcja, Przekupstwo\n- **Talenty:** Defraudant, Mistrz Rzemiosła (Kucharz), Znawca (Kanapki), Czytanie/Pisanie\n- **Wyposażenie:** punkt z kanapkami z obsługą, 25 ZK\n\n**4. Kierownik Sieci** (Big Moot Chain Manager) – Złoto 1\n- **Cechy:** Zr\n- **Umiejętności:** Wiedza (Polityka), Zastraszanie\n- **Talenty:** Atrakcyjny**, Łapówkarz, Arcydzieło (przepis na kanapkę), Numizmatyka\n- **Wyposażenie:** sieć co najmniej trzech punktów, 100 ZK\n\n*Zwykle część Rzemiosła (Kucharz) – intensywny lobbing zamożnych niziołków sprawił, że w tym dodatku kanapka to sztuka. **„Nie ma to nic wspólnego z dużymi datkami niziołczego złota, które otrzymałem” – żart autora.",
+    "refs": [
+      { "src": "supplement", "page": 11, "from": "Big Moot Sandwich Artist" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "supp-tileanczycy",
+    "title": "Człowiek z Tilei – rasa (Supplement)",
+    "category": "postac",
+    "kind": "rasa",
+    "topic": "rasa-ludzie",
+    "tags": ["tworzenie postaci", "zasady domowe"],
+    "places": ["tilea"],
+    "facts": { "W źródle": "Human (Tilean)", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Dwie profesje dodatku są tileańskie, a podręcznik nie pozwala grać Tileańczykiem – stąd te zasady. Tileańczyk to człowiek jak Reiklandczyk, ale z innymi Umiejętnościami i Talentami rasowymi:\n\n- **Umiejętności:** Opieka nad Zwierzętami, Charyzma, Opanowanie, Wycena, Plotkowanie, Targowanie, Język (estalijski), Język (Grumbarath), Wiedza (Tilea), Broń Biała (Podstawowa), Broń Biała (Drzewcowa), Broń Zasięgowa (Kusza).\n- **Talenty:** Tileańskie Dziedzictwo, Etykieta (Najemnicy) albo Wendeta (dowolna), 3 losowe Talenty.\n\n**Losowa rasa (k100):** 01–84 człowiek (Reikland), 85–90 człowiek (Tilea), 91–94 niziołek, 95–98 krasnolud, 99 elf wysoki, 00 elf leśny.",
+    "refs": [
+      { "src": "supplement", "page": 2, "from": "Playing a Tilean Human" }
+    ],
+    "see": ["supp-wstep", "talent-supp-tileanskie-dziedzictwo", "talent-supp-wendeta", "supp-losowanie-profesji"]
+  },
+  {
+    "id": "talent-supp-tileanskie-dziedzictwo",
+    "title": "Tileańskie Dziedzictwo (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe"],
+    "facts": { "Maks.": "1", "Testy": "Język (tileański) i Wiedza (Tilea)", "W źródle": "Tilean Heritage", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Jesteś Tileańczykiem i mówisz po tileańsku tak swobodnie jak Reiklandczyk w reikspielu: nigdy nie testujesz Języka (tileańskiego), by mówić lub rozumieć – władasz nim biegle. Reikspiel nadal rozumiesz i mówisz w nim dobrze.",
+    "refs": [
+      { "src": "supplement", "page": 2, "from": "Tilean Heritage" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-wendeta",
+    "title": "Wendeta (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe"],
+    "facts": { "Maks.": "BOgd", "Testy": "ataki (fizyczne albo intrygi) na cel wendety", "W źródle": "Vendetta (Group)", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Dumny Tileańczyk nie zniesie zniewagi wyrządzonej rodzinie. Wybierz grupę – konkretną rodzinę, dom kupiecki, świątynię („Rodzina królewska Leonceur”, „Rodzina Belladonna”, „Świątynia Lucana w Luccini”), nie ogólną („szlachta”, „kupcy”, „kapłani”). Każdy Test, by zaszkodzić jej członkom intrygą lub atakiem, daje **+1 PS za każde wykupienie**.",
+    "refs": [
+      { "src": "supplement", "page": 2, "from": "Vendetta (Group)" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-kominiarz",
+    "title": "Kominiarz (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "miasto"],
+    "places": [],
+    "groups": ["mieszczanie", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "niziołek, człowiek, krasnolud", "Ścieżka": "Sadzownik (Brąz 1) → Kominiarz (Brąz 4) → Organizator Kominiarzy (Srebro 2) → Mistrz Kominiarski (Srebro 4)", "Schemat Cech": "I, Zw, Zr – poziom 1; S – poziom 2; SW – poziom 3; Wt – poziom 4", "W źródle": "Chimneysweep", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*W całym Starym Świecie pali się węglem i drewnem, a kominy zarastają sadzą.* Kominiarzami są najczęściej dzieci i niziołki, które mieszczą się w przewodach; wielu zostaje przy tym fachu i jako dorośli – kiepsko płatnym, ale zawsze to praca. Krasnoludy też dają tę robotę młodym, choć z innego powodu: czyszczenie kominów to tylko konserwacja, bez honoru i chwały, więc klany wysyłają brodaczy na przerwę od terminu i oczekują ich powrotu. Kominiarze zwykle pracują parami – jeden podaje szczotkę z paleniska, drugi (dziecko lub niziołek) wspina się w komin.\n\n**1. Sadzownik** (Sootlad) – Brąz 1\n- **Cechy:** I, Zw, Zr\n- **Umiejętności:** Wiedza (Imperium), Odporność, Targowanie, Percepcja, Wspinaczka, Intuicja, Skradanie (Miasto), Sekretne Znaki (Kominiarzy)\n- **Talenty:** Człowiek Guma, Wyborny Wspinacz, Doświadczony Wędrowiec (Dachy), Niegodny Uwagi\n- **Wyposażenie:** k5 szczotek, okopcone ubranie\n\n**2. Kominiarz** (Chimneysweep) – Brąz 4\n- **Cechy:** S\n- **Umiejętności:** Mocna Głowa, Plotkowanie, Nawigacja, Broń Zasięgowa (Proca), Język (niziołczy), Kuglarstwo (Chodzenie po Linie)\n- **Talenty:** Na Cztery Łapy, Ulicznik, Odporny na (Duszenie), Widzenie w Ciemności\n- **Wyposażenie:** 8 szczotek, okopcone ubranie, pracujący dla ciebie sadzownik\n\n**3. Organizator Kominiarzy** (Sweep Organiser) – Srebro 2\n- **Cechy:** SW\n- **Umiejętności:** Opanowanie, Unik, Dowodzenie, Zastraszanie\n- **Talenty:** Nos do Kłopotów, Sprężynka, Cień, Silne Nogi\n- **Wyposażenie:** 10 szczotek, co najmniej pięć brygad kominiarzy\n\n**4. Mistrz Kominiarski** (Sweep Master) – Srebro 4\n- **Cechy:** Wt\n- **Umiejętności:** Wiedza (Polityka), Język (Dowolny)\n- **Talenty:** Czujny, Znawca (Miasto*), Szybki Refleks, Dobrze Przygotowany\n- **Wyposażenie:** 12 szczotek, co najmniej dziesięć brygad kominiarzy\n\n*Miasto, w którym pracujesz i w którym spędziłeś większość kariery.",
+    "refs": [
+      { "src": "supplement", "page": 12, "from": "Chimneysweep" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-latarnik",
+    "title": "Latarnik (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "miasto", "ciemność"],
+    "places": [],
+    "groups": ["mieszczanie", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "niziołek, człowiek, krasnolud", "Ścieżka": "Lampiarz (Brąz 3) → Latarnik (Srebro 1) → Latarnik Lepszej Dzielnicy (Srebro 2) → Mistrz Latarników Dzielnicy (Srebro 4)", "Schemat Cech": "I, Zr, Int – poziom 1; Ogd – poziom 2; SW – poziom 3; Zw – poziom 4", "W źródle": "Lamplighter", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Największe miasta Imperium mają cud niespotykany gdzie indziej – latarnie uliczne, choć tylko w lepszych dzielnicach kupców i szlachty.* Każda oświetlona dzielnica ma latarników: od zmierzchu obchodzą ją, zapalają latarnie, wymieniają świece i uzupełniają oliwę – w burzliwe noce bez przerwy, w spokojne prawie wcale. O świcie sprawdzają usterki, notują je, wracają po zapasy i naprawiają – dopiero potem idą spać. To samotnicy w bogatych okolicach, więc muszą uważać: przestępcy widzą w nich łatwy łup albo dywersję, a strażnicy proszą ich czasem o pilnowanie okolicy, co nie zmniejsza ryzyka.\n\n**1. Lampiarz** (Lamper) – Brąz 3\n- **Cechy:** I, Zr, Int\n- **Umiejętności:** Percepcja, Wiedza (Lokalna), Mocna Głowa, Skradanie (Miasto), Rzemiosło (Konserwacja Latarni), Targowanie, Sztuka Przetrwania, Wspinaczka\n- **Talenty:** Widzenie w Ciemności, Wyczulony Zmysł (Wzrok), Błyskotliwość, Chodu!\n- **Wyposażenie:** oliwa do lamp, 20 zapałek, latarnia sztormowa, tyczka latarnika\n\n**2. Latarnik** (Lamplighter) – Srebro 1\n- **Cechy:** Ogd\n- **Umiejętności:** Powożenie, Atletyka, Plotkowanie, Broń Biała (Podstawowa), Sekretne Znaki (Złodziei), Intuicja\n- **Talenty:** Cios Poniżej Pasa, Ulicznik, Bardzo Szybki, Zmysł Bitewny\n- **Wyposażenie:** krzesiwo, 8 woskowych świec\n\n**3. Latarnik Lepszej Dzielnicy** (Top-District Lamplighter) – Srebro 2\n- **Cechy:** SW\n- **Umiejętności:** Wiedza (Prawo), Jeździectwo (Konie), Wycena, Język (Dowolny)\n- **Talenty:** Wyczulony Zmysł (Słuch), Szybki Refleks, Szczęście, Zręczny\n- **Wyposażenie:** umowa o pracę latarnika lepszej dzielnicy\n\n**4. Mistrz Latarników Dzielnicy** (District Lamp-Master) – Srebro 4\n- **Cechy:** Zw\n- **Umiejętności:** Wiedza (Polityka), Dowodzenie\n- **Talenty:** Nos do Kłopotów, Czytanie/Pisanie, Czujny, Odporność Psychiczna\n- **Wyposażenie:** nadzór nad całą dzielnicą latarników",
+    "refs": [
+      { "src": "supplement", "page": 13, "from": "Lamplighter" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-kupiecka-szlachta",
+    "title": "Kupiecka Szlachta (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-blekitna-krew",
+    "tags": ["talenty", "zasady domowe"],
+    "facts": { "Maks.": "1", "Testy": "każdy Test, na który wpływa Status", "W źródle": "Merchant-Nobility", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Urodziłeś się w tileańskiej kupieckiej szlachcie albo wspiąłeś się do niej handlem lub najemnictwem. Odpowiednio ubrany w Tilei zawsze masz wyższy Status niż inni (chyba że też mają ten Talent – wtedy porównujecie normalnie); w Tilei stoisz wyżej niż postacie z Błękitną Krwią. Poza Tileą uchodzisz za wysoko postawionego, ważnego kupca – twój Status jest najwyższy, chyba że obecny jest ktoś z Błękitną Krwią.",
+    "refs": [
+      { "src": "supplement", "page": 14, "from": "Merchant-Nobility" }
+    ],
+    "see": ["supp-wstep", "talent-blekitna-krew"]
+  },
+  {
+    "id": "profesja-supp-obywatel-republiki",
+    "title": "Obywatel Republiki (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "miasto"],
+    "places": [],
+    "groups": ["mieszczanie", "ludzie", "krasnoludy", "niziolki", "wysokie-elfy"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "niziołek, człowiek, krasnolud, elf wysoki", "Ścieżka": "Mieszkaniec Republiki (Brąz 5) → Obywatel Republiki (Srebro 1) → Kupiec Republiki (Srebro 5) → Prezydent (Złoto 2)", "Schemat Cech": "Zw, Int, Ogd – poziom 1; Zr – poziom 2; SW – poziom 3; I – poziom 4", "W źródle": "Republic Citizen", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Republiki Tilei – przede wszystkim Remas i Verezzo – w praktyce niewiele różnią się od księstw kupieckich: głosować i być wybieranym mogą tylko bogaci kupcy, więc rządzą kupieccy książęta, tyle że wybierani.* Różnica: każdy obywatel może teoretycznie dorobić się majątku, prawa głosu i szansy na władzę. Codzienne życie obywatela przypomina życie mieszczanina gdzie indziej, ale w ich mniemaniu różnica jest ogromna – zaciekle bronią swojego ustroju jako lepszego od wszystkich innych, nie dlatego, że daje im więcej władzy, lecz dlatego, że nie rządzi nimi szlachta, a każdy mógłby zostać prezydentem.\n\n**1. Mieszkaniec Republiki** (Republic Towner) – Brąz 5\n- **Cechy:** Zw, Int, Ogd\n- **Umiejętności:** Charyzma, Wiedza (Tilea), Język (tileański), Mocna Głowa, Powożenie, Hazard, Plotkowanie, Targowanie\n- **Talenty:** Ulicznik, Przekonujący, Wendeta (dowolna), Zimna krew\n- **Wyposażenie:** mieszkanie, tileański kapelusz\n\n**2. Obywatel Republiki** (Republic Citizen) – Srebro 1\n- **Cechy:** Zr\n- **Umiejętności:** Przekupstwo, Wycena, Intuicja, Unik, Broń Biała (Szermiercza), Muzyka (Dowolna)\n- **Talenty:** Żyłka Handlowa, Defraudant, Nienawiść (Szlachta), Towarzyski\n- **Wyposażenie:** skromne mieszkanie w tileańskiej republice, służący albo najemnik\n\n**3. Kupiec Republiki** (Republican Merchant) – Srebro 5\n- **Cechy:** SW\n- **Umiejętności:** Opanowanie, Wiedza (Polityka), Percepcja, Badania Naukowe\n- **Talenty:** Łapówkarz, Majętny, Czytanie/Pisanie, Wendeta (dowolna)\n- **Wyposażenie:** powóz z woźnicą, szpieg albo ochroniarz, kamienica w tileańskiej republice\n\n**4. Prezydent** (President) – Złoto 2\n- **Cechy:** I\n- **Umiejętności:** Wiedza (Polityka), Zastraszanie\n- **Talenty:** Władcza Postura, Mówca, Intrygant, Kupiecka Szlachta\n- **Wyposażenie:** władza nad tileańską republiką",
+    "refs": [
+      { "src": "supplement", "page": 14, "from": "Republic Citizen" }
+    ],
+    "see": ["supp-wstep", "talent-supp-wendeta", "talent-supp-kupiecka-szlachta", "supp-tileanczycy"]
+  },
+  {
+    "id": "profesja-supp-sluga-rodu-wampirow",
+    "title": "Sługa Rodu Wampirów (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "wampiry"],
+    "places": [],
+    "groups": ["dworzanie", "ludzie"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek", "Ścieżka": "Zniewolony Śmiertelnik (Brąz 3) → Sługa Rodu (Srebro 1) → Osobisty Sługa Arystokracji Nocy (Srebro 2) → Śmiertelny Doradca (Srebro 4)", "Schemat Cech": "WW, Zw, Ogd – poziom 1; SW – poziom 2; I – poziom 3; Int – poziom 4", "W źródle": "Bloodline Thrall", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Rody wampirów wzywają hordy zombie i armie szkieletów – nic dziwnego, że ich potęga przyciąga też śmiertelnych sług: ze strachu, z uwielbienia albo z nadziei, że kiedyś zostaną przemienieni.* Wampiry cenią śmiertelników, którzy chodzą za dnia, rozmawiają z pospólstwem i nie mają słabości nieumarłych; dla wielu to też poczucie oficjalnej władzy nad żywymi.\n\n**Umiejętności, Talent i wyposażenie rodu:** gdzie w schemacie stoi „Umiejętności rodu”, „Talent rodu”, „Wyposażenie rodu”, dodaj wartości z tabeli; „(Ród)” zamień na nazwę rodu (np. Wiedza (Necrarchowie)).\n\n| Ród | Umiejętności | Talent | Wyposażenie |\n|---|---|---|---|\n| Krwawe Smoki – rzadko dbają o śmiertelników, czasem biorą obiecującego, by sprawdzić, czy dorośnie do zakonu | Broń Biała (Kawaleryjska), Jeździectwo (Szkieletowy Rumak) | Urodzony Wojownik | koń albo szkieletowy rumak, siodło i uprząż, kopia |\n| Jadeitowa Krew – tradycjonaliści z Kitaju, wymagają bezbłędnego przestrzegania obcych obyczajów | Wiedza (Kitaj), Język (kitajski) | Etykieta (Szlachta) | osiem kitajskich strojów dworskich |\n| Lahmianki – cenią władzę nad śmiertelnikami, otaczają się sługami i donosicielami | Występy (Aktorstwo), Plotkowanie | Atrakcyjny | uwodzicielski strój, sztylet Wyśmienity albo złoty pierścień |\n| Mathmasi – zdeprawowane potwory z południowych pustyń | Skradanie (Wieś), Atletyka | Doświadczony Wędrowiec (Pustynia) | 30 ZK, dowolna broń biała |\n| Necrarchowie – rzadko biorą śmiertelnych sług, wolą ożywieńców | Badania Naukowe, Język (staronehekharski) | Błyskotliwość | trzy zwoje wiedzy nekromanckiej |\n| Strzyganie – potworni, potrzebują sług do kontaktu ze śmiertelnikami | Oswajanie, Wspinaczka | Oko Łowcy | 5 kg mięsa, narzędzia rzeźnickie |\n| Von Carsteinowie – uważają się za prawowitych władców Sylvanii i chcą więcej; lubią sługi znające swoje miejsce | Wiedza (Sylvania), Plotkowanie | Cień | mundur w starych barwach Sylvanii, tarcza Wyśmienita z herbem von Carsteinów |\n\n**1. Zniewolony Śmiertelnik** (Enthralled Mortal) – Brąz 3\n- **Cechy:** WW, Zw, Ogd\n- **Umiejętności:** Umiejętności rodu, Charyzma, Skradanie (Dowolne), Powożenie, Występy (Dowolne), Sekretne Znaki (Ród), Targowanie\n- **Talenty:** Talent rodu, Niegodny Uwagi, Mocne Plecy, Gładkie Słówka\n- **Wyposażenie:** kościany amulet\n\n**2. Sługa Rodu** (Bloodline Thrall) – Srebro 1\n- **Cechy:** SW\n- **Umiejętności:** Jeździectwo (Konie), Opieka nad Zwierzętami, Broń Biała (Dowolna), Broń Zasięgowa (Dowolna), Opanowanie, Wiedza (Ród)\n- **Talenty:** Zimna krew, Przestępca, Rozproszenie Uwagi, Nieustraszony (Łowcy Czarownic)\n- **Wyposażenie:** wyposażenie rodu\n\n**3. Osobisty Sługa Arystokracji Nocy** (Personal Servant to the Aristocracy of the Night) – Srebro 2\n- **Cechy:** I\n- **Umiejętności:** Jeździectwo (Koszmar), Wiedza (Nekromancja), Odporność, Wycena\n- **Talenty:** Czytanie/Pisanie, Etykieta (Ród), Bardzo Szybki, Nieubłagany\n- **Wyposażenie:** dwa stroje dworskie\n\n**4. Śmiertelny Doradca** (Mortal Advisor) – Srebro 4\n- **Cechy:** Int\n- **Umiejętności:** Wiedza (Dowolna), Przekupstwo\n- **Talenty:** Mól Książkowy, Łapówkarz, Rozpoznanie Artefaktu, Numizmatyka, Znawca (Ród)\n- **Wyposażenie:** herb rodu, broń Wyśmienita\n\n*Ostatni poziom ma w źródle pięć Talentów.*",
+    "refs": [
+      { "src": "supplement", "page": 15, "from": "Bloodline Thrall" }
+    ],
+    "see": ["supp-wstep", "wampiry-linie-krwi"]
+  },
+  {
+    "id": "profesja-supp-degustator",
+    "title": "Degustator (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "dwór i intryga", "trucizny"],
+    "places": [],
+    "groups": ["dworzanie", "ludzie", "niziolki", "wysokie-elfy"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, niziołek, elf wysoki", "Ścieżka": "Degustator Rezerwowy (Srebro 2) → Degustator (Srebro 4) → Pierwszy Degustator (Złoto 1) → Królewski Degustator (Złoto 2)", "Schemat Cech": "Wt, I, SW – poziom 1; Int – poziom 2; Zr – poziom 3; Ogd – poziom 4", "W źródle": "Food Taster", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Na dworach Starego Świata pełno intryg, a groźba skrytobójstwa jest zawsze obecna – możni zatrudniają degustatorów, by sprawdzali, czy jedzenie nie jest zatrute.* Przez jakiś czas to dobra posada: dobrze płatna i lekka, ale prawie zawsze kończy się przedwczesną, często bolesną śmiercią. Niektórzy żyją długo – królewski degustator, niziołek Lodo Halfbelly, ma 87 lat i służy na dworze Bretonii od czasów króla Charlena. Także w Ulthuanie: elfy rzadko trują się nawzajem, ale szpiedzy i skrytobójcy mrocznych elfów używają trucizn przeciw szlachcie. W Nagarythe opowiada się o degustatorze, który powąchał danie, zanurzył nóż w sosie i rzucił nim w serce kucharza – ukrytego mrocznego elfa – a w chwili zamieszania zniknął, zostawiając amulet ze znakiem Króla Cieni Alitha Anara.\n\n**1. Degustator Rezerwowy** (Reserve Taster) – Srebro 2\n- **Cechy:** Wt, I, SW\n- **Umiejętności:** Odporność, Percepcja, Intuicja, Plotkowanie, Wycena, Mocna Głowa, Hazard, Targowanie\n- **Talenty:** Zimna krew, Wyczulony Zmysł (Smak), Niegodny Uwagi, Etykieta (Służba)\n- **Wyposażenie:** metalowe sztućce, śliniak\n\n**2. Degustator** (Food Taster) – Srebro 4\n- **Cechy:** Int\n- **Umiejętności:** Wiedza (Trucizny), Wiedza (Gastronomia), Charyzma, Opanowanie, Występy (Dowolne), Język (Klasyczny)\n- **Talenty:** Hulaka, Niezwykle Odporny, Odporny na (Trucizny), Nos do Kłopotów\n- **Wyposażenie:** śliniak Wyśmienity\n\n**3. Pierwszy Degustator** (First Taster) – Złoto 1\n- **Cechy:** Zr\n- **Umiejętności:** Przekupstwo, Język (Dowolny), Broń Biała (Szermiercza), Sekretne Znaki (Gildia Skrytobójców)\n- **Talenty:** Szuler Kościany, Gadanina, Wyczulony Zmysł (Węch), Szczęście\n- **Wyposażenie:** srebrne sztućce\n\n**4. Królewski Degustator** (Royal Taster) – Złoto 2\n- **Cechy:** Ogd\n- **Umiejętności:** Wiedza (Dowolna), Język (Dowolny)\n- **Talenty:** Nieustraszony (Skrytobójcy), Twardziel, Czysta Dusza, Znawca (Trucizny)\n- **Wyposażenie:** królewski kontrakt*\n\n*Albo kontrakt z inną wysoko postawioną osobą – kontrakt z elektorem, władcą królestwa Ulthuanu czy księciem Bretonii liczy się jak królewski.",
+    "refs": [
+      { "src": "supplement", "page": 16, "from": "Food Taster" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-kupiec-tileanskiej-dynastii",
+    "title": "Kupiec Tileańskiej Dynastii (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "handel", "dwór i intryga"],
+    "places": ["tilea"],
+    "groups": ["dworzanie", "ludzie"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek", "Ścieżka": "Aspirujący Kupiec Dynastii (Złoto 1) → Kupiec Dynastii (Złoto 3) → Płatnik (Złoto 5) → Tileański Książę Kupiecki (Złoto 7)", "Schemat Cech": "WW, Zw, Ogd – poziom 1; SW – poziom 2; I – poziom 3; Int – poziom 4", "W źródle": "Tilean Dynasty Merchant", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Tileańskimi miastami-państwami rządzą kupieccy książęta – nie z prawa dziedzicznego, lecz dzięki bogactwu i najemnym armiom (w kraju mało jest wojsk innych niż najemne).* Teoretycznie każdy może rządzić, w praktyce jedna rodzina trzyma władzę prawie tak trwale jak szlachta Estalii, Bretonii czy Imperium i wybiera spośród siebie księcia. Część miast to republiki – oligarchie, w których dynastie wystawiają kandydatów wybieranych przez obywateli (czasem głos waży według majątku). Bez dziedzicznego prawa każdy książę musi uważać na rywali, także we własnej rodzinie; walki o władzę to bijatyki uliczne albo otwarta wojna. Stąd tileańska tradycja **wendety** – niepisanego, pamiętanego i odnawianego celu zemsty na wrogu.\n\n**1. Aspirujący Kupiec Dynastii** (Aspiring Dynasty Merchant) – Złoto 1\n- **Cechy:** WW, Zw, Ogd\n- **Umiejętności:** Opieka nad Zwierzętami, Przekupstwo, Charyzma, Język (tileański), Wiedza (Tilea), Hazard, Broń Biała (Szermiercza), Targowanie\n- **Talenty:** Kupiecka Szlachta, Żyłka Handlowa, Czytanie/Pisanie, Wendeta (dowolna)\n- **Wyposażenie:** strój dworski, floret albo liczydło, 10 ZK, biżuteria warta k10 ZK\n\n**2. Kupiec Dynastii** (Dynasty Merchant) – Złoto 3\n- **Cechy:** SW\n- **Umiejętności:** Wycena, Jeździectwo (Konie), Język (Klasyczny), Język (Gildii), Dowodzenie, Plotkowanie\n- **Talenty:** Łapówkarz, Wendeta (dowolna), Etykieta (Gildie), Atrakcyjny\n- **Wyposażenie:** powóz albo rasowy koń z siodłem i uprzężą, strój dworski dobrej jakości, lewak albo notes Wyśmienity, 100 ZK\n\n**3. Płatnik** (Paymaster) – Złoto 5\n- **Cechy:** I\n- **Umiejętności:** Charyzma, Mocna Głowa, Wiedza (Polityka), Sekretne Znaki (Gildii)\n- **Talenty:** Wódz, Mówca, Numizmatyka, Wendeta (dowolna)\n- **Wyposażenie:** najemna armia, 2 stroje dworskie Wyśmienite, magazyn, sygnet, 400 ZK\n\n**4. Tileański Książę Kupiecki** (Tilean Merchant-Prince) – Złoto 7\n- **Cechy:** Int\n- **Umiejętności:** Zastraszanie, Intuicja\n- **Talenty:** Władcza Postura, Wendeta (dowolna), Intrygant, Majętny\n- **Wyposażenie:** 4 stroje dworskie Wyśmienite, floret Wyśmienity albo liczydło z kości słoniowej i srebra, 1500 ZK, tileańskie miasto-państwo\n\n*Talenty Kupiecka Szlachta i Wendeta – zob. osobne wpisy (opis powtórzony w źródle).*",
+    "refs": [
+      { "src": "supplement", "page": 17, "from": "Tilean Dynasty Merchant" }
+    ],
+    "see": ["supp-wstep", "talent-supp-kupiecka-szlachta", "talent-supp-wendeta", "supp-tileanczycy"]
+  },
+  {
+    "id": "talent-supp-moj-szef-pobije-twojego-szefa",
+    "title": "Mój szef pobije twojego szefa! (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "strach"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "My boss can beat your boss!", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Służysz potężnemu ogrzemu tyranowi, który przed obiadem siłuje się z olbrzymami, poluje na mamuty i bez pomocy zdobywa najwyższe szczyty. Gdy jesteś w pobliżu sojusznika wywołującego Strach, ignorujesz Strach wszystkiego, co ma Strach równy lub niższy niż ten sojusznik.",
+    "refs": [
+      { "src": "supplement", "page": 18, "from": "My boss can beat your boss!" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-postrach-slumsow",
+    "title": "Postrach Slumsów (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "status"],
+    "facts": { "Maks.": "BOgd", "Testy": "Zastraszanie wobec osób o niższym Statusie", "W źródle": "Shantytown Bully", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Służysz najlepszemu szefowi w całym plemieniu – co czyni cię lepszym od wszystkich innych niewolników ogrów, i chętnie im to wypominasz. W kontaktach z innymi możesz przyjąć Status swojego ogrzego pana jako własny, jeśli rozmówcy o nim słyszeli.",
+    "refs": [
+      { "src": "supplement", "page": 18, "from": "Shantytown Bully" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-pochlebca-tyrana",
+    "title": "Pochlebca Tyrana (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "ogry", "dwór i intryga"],
+    "places": [],
+    "groups": ["dworzanie", "ludzie", "niziolki", "ogry"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "człowiek, niziołek, gnoblar", "Ścieżka": "Wielbiciel Osiłków (Brąz 4) → Pochlebca Tyrana (Srebro 1) → Przynoszący Szczęście Tyranowi (Srebro 2) → Ulubieniec Tyrana (Srebro 5)", "Schemat Cech": "Zw, Zr, Ogd – poziom 1; Int – poziom 2; Wt – poziom 3; I – poziom 4", "W źródle": "Tyrant-Appeaser", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Daleko na wschód od Gór Krańca Świata, za wyjącymi równinami i ziemiami krasnoludów Chaosu, w Górach Żałoby rządzą ogrze tyrani.* W Starym Świecie ogry uchodzą za dzikusów – co jest prawdą – ale ich królestwa dorównują wielkością prowincjom Imperium, a plemię Złotozębych przewyższa niektóre. Ogry są chciwe i próżne jak ludzie; tyrani chcą uznania swojej wielkości, więc zręczny pochlebca może się dorobić – zwłaszcza że alternatywą jest niewola albo zjedzenie. Gnoblarzom to przychodzi naturalnie, ale nie są dla ogra trofeum; człowiek mówiący tyranowi, jaki jest wielki – to dopiero dowód wyższości. Niziołki mają z ogrami dziwną więź, której żadna rasa nie umie wyjaśnić – po prostu się dogadują, co dla niziołków szczęśliwe, bo inaczej ogry uznają je za przysmak.\n\n**1. Wielbiciel Osiłków** (Bruiser-Admirer) – Brąz 4\n- **Cechy:** Zw, Zr, Ogd\n- **Umiejętności:** Kuglarstwo (Dowolne), Intuicja, Charyzma, Unik, Język (Grumbarath), Wiedza (Królestwa Ogrów), Percepcja\n- **Talenty:** Mój szef pobije twojego szefa!, Gadanina, Pomocny, Niegodny Uwagi\n- **Wyposażenie:** znak plemienia ogrów, któremu służysz; k10 niepasujących do siebie sztućców\n\n**2. Pochlebca Tyrana** (Tyrant-Appeaser) – Srebro 1\n- **Cechy:** Int\n- **Umiejętności:** Mocna Głowa, Opanowanie, Wycena, Hazard, Zastraszanie, Występy (Ryk)*\n- **Talenty:** Etykieta (Gnoblary), Defraudant, Postrach Slumsów, Gładkie Słówka\n- **Wyposażenie:** łachmany Wyśmienite\n\n**3. Przynoszący Szczęście Tyranowi** (Tyrant’s Luckbringer) – Srebro 2\n- **Cechy:** Wt\n- **Umiejętności:** Występy (Gawędziarstwo), Skradanie (Dowolne), Język (Dowolny), Wiedza (Dowolna)\n- **Talenty:** Rozproszenie Uwagi, Charyzmatyczny, Szczęście, Nos do Kłopotów\n- **Wyposażenie:** opinia przynoszącego szczęście\n\n**4. Ulubieniec Tyrana** (Tyrant’s Favorite) – Srebro 5\n- **Cechy:** I\n- **Umiejętności:** Zwinne Palce, Przekupstwo\n- **Talenty:** Łapówkarz, Hulaka, Znawca (plemię ogrów, któremu służysz), Dobrze Przygotowany\n- **Wyposażenie:** jawny status ulubionego sługi ogrzego tyrana\n\n*Prawie wyłącznie ogry i gnoblary uważają „po prostu bardzo głośne krzyczenie” za rozrywkę samą w sobie.",
+    "refs": [
+      { "src": "supplement", "page": 18, "from": "Tyrant-Appeaser" }
+    ],
+    "see": ["supp-wstep", "talent-supp-moj-szef-pobije-twojego-szefa", "talent-supp-postrach-slumsow"]
+  },
+  {
+    "id": "profesja-supp-klanowy-krasnolud",
+    "title": "Klanowy Krasnolud (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "krasnoludy"],
+    "places": [],
+    "groups": ["krasnoludy", "pospolstwo"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "krasnolud", "Ścieżka": "Brodacz (Brąz 3) → Klanowy Krasnolud (Brąz 4) → Starobrody (Srebro 2) → Starszy Klanu (Srebro 4)", "Schemat Cech": "Wt, Zr, SW – poziom 1; Int – poziom 2; Ogd – poziom 3; WW – poziom 4", "W źródle": "Clansdwarf", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Dla krasnoludów klan i przodkowie są wszystkim – honor to sprawa nie jednostki, lecz całego klanu.* Brodacz zaczyna, jak należy: słucha starszych, uczy się dawnych królestw, Khazalidu i klinkarhun, rzemiosła klanu i walki toporem. Z czasem staje do boju u boku klanowych braci, poznaje opowieści i wiedzę gór, zwykle specjalizuje się w gildii, ale więzi z klanem są najważniejsze. Starzejąc się, wie, że jego miejsce jest w rodzinnej twierdzy. Gdy broda sięga podłogi (zwykle około 500. roku życia), w wielkiej ceremonii zostaje Starobrodym – tanowie i władcy radzą się ich w pokoju i na wojnie. Najstarszy w klanie zostaje Starszym Klanu i zwykle mu przewodzi.\n\n*„Co ja właściwie robię?” – Klanowy Krasnolud może pochodzić z każdego klanu i zawodu, ale łączy go głęboki szacunek dla tradycji i więzi z klanem: pracuje dla klanu, ucząc się od starszych albo ucząc brodaczy.*\n\n**1. Brodacz** (Beardling) – Brąz 3\n- **Cechy:** Wt, Zr, SW\n- **Umiejętności:** Język (Khazalid), Wiedza (Krasnoludy), Rzemiosło (dowolne jedno), Broń Biała (Podstawowa), Mocna Głowa, Odporność, Broń Zasięgowa (Kusza), Wiedza (Metalurgia)\n- **Talenty:** Czytanie/Pisanie, Nieustępliwy, Nieugięty, Odporność Psychiczna\n- **Wyposażenie:** broń ręczna (młot, topór albo kilof), kolczuga, kufel\n\n**2. Klanowy Krasnolud** (Clansdwarf) – Brąz 4\n- **Cechy:** Int\n- **Umiejętności:** Występy (Gawędziarstwo), Wycena, Zastraszanie, Wiedza (Geologia), Wiedza (Historia), Broń Biała (Dwuręczna)\n- **Talenty:** Musztra, Hulaka, Waleczne Serce, Nienawiść (Dowolna)\n- **Wyposażenie:** hełm, nogawice kolcze, fajka, osobista Księga Uraz\n\n**3. Starobrody** (Longbeard) – Srebro 2\n- **Cechy:** Ogd\n- **Umiejętności:** Dowodzenie, Intuicja, Broń Biała (Dowolna), Wiedza (Sztuka Wojenna)\n- **Talenty:** Majętny, Inspirujący, Etykieta (Krasnoludy), Obieżyświat\n- **Wyposażenie:** broda do samej podłogi, ozdoby brody\n\n**4. Starszy Klanu** (Clan Elder) – Srebro 4\n- **Cechy:** WW\n- **Umiejętności:** Wiedza (Dowolna), Charyzma\n- **Talenty:** Gadanina, Nieustraszony (Dowolny), Władcza Postura, Żelazna Szczęka\n- **Wyposażenie:** krasnoludzki klan",
+    "refs": [
+      { "src": "supplement", "page": 19, "from": "Clansdwarf" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-pasterz",
+    "title": "Pasterz (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "dzicz", "zwierzęta"],
+    "places": [],
+    "groups": ["pospolstwo", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, niziołek, krasnolud", "Ścieżka": "Uczeń Pasterza (Brąz 2) → Pasterz (Brąz 3) → Stróż Stada (Brąz 4) → Właściciel Rancza (Srebro 2)", "Schemat Cech": "WW, I, SW – poziom 1; Wt – poziom 2; Zw – poziom 3; US – poziom 4", "W źródle": "Herdsman", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Pasterze to częsty widok w Starym Świecie – niedoceniana i niebezpieczna praca.* Prowadzenie stad bydła, owiec, kóz czy świń przez dzicz czyni z nich cel bandytów, zwierzoludzi i zielonoskórych, więc wielu uczy się bronić kosturem i procą; inni dokarmiają Strażników Dróg i Strażników Pól mięsem i serem, by ci mieli ich na oku. Najsłynniejsi są pasterze z Carcassonne w Bretonii, znani z roli wojskowej – nękają nadciągające Waaagh! i zwiadują dla panów i książąt. W krasnoludzkich twierdzach klany pasterskie mają najniższy status: wierzy się, że od przebywania na powierzchni dostaje się udaru słonecznego, a praca ze zwierzętami to nie zajęcie dla krasnoluda.\n\n**1. Uczeń Pasterza** (Apprentice Herdsman) – Brąz 2\n- **Cechy:** WW, I, SW\n- **Umiejętności:** Oswajanie, Opieka nad Zwierzętami, Sztuka Przetrwania, Odporność, Intuicja, Nawigacja, Broń Biała (Drzewcowa)\n- **Talenty:** Wyczulony Zmysł (Słuch), Chodu!, Czujny, Niegodny Uwagi\n- **Wyposażenie:** pasterski kij (jak kostur), słodkie jagniątko albo prosiaczek, samotne cielątko albo koźlątko, skórzany kaftan\n\n**2. Pasterz** (Herdsman) – Brąz 3\n- **Cechy:** Wt\n- **Umiejętności:** Percepcja, Broń Zasięgowa (Proca), Skradanie (Wieś), Wspinaczka, Unik, Sekretne Znaki (Strażników Dróg)\n- **Talenty:** Strzelec Wyborowy, Posłuch u Zwierząt, Włóczykij, Bardzo Szybki\n- **Wyposażenie:** proca, owczarek\n\n**3. Stróż Stada** (Herdkeeper) – Brąz 4\n- **Cechy:** Zw\n- **Umiejętności:** Wiedza (Lokalna), Muzyka (Flet), Występy (Gawędziarstwo), Tropienie\n- **Talenty:** Bitewny Refleks, Wyczucie Kierunku, Szybkie Przeładowanie, Strzał w Dziesiątkę\n- **Wyposażenie:** stado owiec, świń, bydła albo kóz\n\n**4. Właściciel Rancza** (Ranch owner) – Srebro 2\n- **Cechy:** US\n- **Umiejętności:** Targowanie, Przekupstwo\n- **Talenty:** Nieustraszony (Banici), Szczęście, Charyzmatyczny, Twardziel\n- **Wyposażenie:** ranczo",
+    "refs": [
+      { "src": "supplement", "page": 20, "from": "Herdsman" }
+    ],
+    "see": ["supp-wstep", "supp-zwierzeta"]
+  },
+  {
+    "id": "profesja-supp-koniarz",
+    "title": "Koniarz (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "handel", "zwierzęta"],
+    "places": [],
+    "groups": ["pospolstwo", "ludzie", "niziolki"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "człowiek, niziołek", "Ścieżka": "Stajenny Koniarza (Brąz 4) → Koniarz (Srebro 2) → Handlarz Końmi (Srebro 5) → Mistrz Handlu Końmi (Złoto 1)", "Schemat Cech": "I, SW, Ogd – poziom 1; Int – poziom 2; Wt – poziom 3; US – poziom 4", "W źródle": "Horse Coper", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Koniarze, czyli handlarze końmi, słyną z nieuczciwości – zdarza się uczciwy, ale przy prawie każdej stajni ktoś oferuje „najlepsze konie na rynku po szalonych cenach”.* Konie są ważne i drogie, rynek bezwzględny, a o rzetelnego sprzedawcę trudno (Gildia Hodowców z Averlandu jest rzetelna, ale bierze ponad dwa razy więcej). Najgorsi malują psujące się zęby na biało i perfumami maskują smród choroby. Taki koniarz długo nie pociągnie – oszukanie niewłaściwej osoby kończy się pobiciem albo śmiercią – więc większość dobrze traktuje stałych klientów, a prawdziwe przekręty zostawia dla przejezdnych.\n\n**1. Stajenny Koniarza** (Coper Stablehand) – Brąz 4\n- **Cechy:** I, SW, Ogd\n- **Umiejętności:** Opieka nad Zwierzętami, Oswajanie, Tresura, Charyzma, Targowanie, Występy (Aktorstwo), Jeździectwo (Konie), Powożenie\n- **Talenty:** Przekonujący, Gładkie Słówka, Posłuch u Zwierząt, Charyzmatyczny\n- **Wyposażenie:** dobre ubranie, ubranie robocze, siodło\n\n**2. Koniarz** (Horse Coper) – Srebro 2\n- **Cechy:** Int\n- **Umiejętności:** Przekupstwo, Wycena, Wiedza (Konie), Zwinne Palce, Hazard, Broń Zasięgowa (Oplątująca)\n- **Talenty:** Żyłka Handlowa, Atrakcyjny, Gadanina, Przestępca\n- **Wyposażenie:** 5 koni różnej jakości, 5 ZK, arkan albo bicz\n\n**3. Handlarz Końmi** (Horse Merchant) – Srebro 5\n- **Cechy:** Wt\n- **Umiejętności:** Język (Dowolny), Tropienie, Plotkowanie, Mocna Głowa\n- **Talenty:** Szuler, Czytanie/Pisanie, Defraudant, Numizmatyka\n- **Wyposażenie:** 10 koni, 15 ZK\n\n**4. Mistrz Handlu Końmi** (Master Horse Merchant) – Złoto 1\n- **Cechy:** US\n- **Umiejętności:** Intuicja, Wiedza (Dowolna)\n- **Talenty:** Szycha, Szuler Kościany, Znawca (Konie), Błyskotliwość\n- **Wyposażenie:** 20 koni, 25 ZK",
+    "refs": [
+      { "src": "supplement", "page": 21, "from": "Horse Coper" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-niewolnik-skavenow",
+    "title": "Niewolnik Skavenów (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "skaveni", "podziemia"],
+    "places": [],
+    "groups": ["pospolstwo", "skaveni"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "skaven brunatny, każdy pojmany przez skavenów", "Ścieżka": "Nowy Niewolnik (Brąz 0) → Niewolnik Skavenów (Brąz 0) → Ocalały Niewolnik (Brąz 0) → Stary Wyjadacz (Srebro 0)", "Schemat Cech": "S, Wt, Zw – poziom 1; US – poziom 2; I – poziom 3; WW – poziom 4", "W źródle": "Skavenslave", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Głęboko pod ziemiami ludzi i krasnoludów leży Podimperium skavenów – jego gospodarka opiera się na ogromnej kaście niewolników, głównie szczuroludzi, ale też nieszczęśników innych ras.* Życie niewolnika jest warte mniej niż odłamek wydobywanego spaczenia; ci, którzy zawiodą albo umrą, trafiają do jutrzejszej zupy. Większość nowych nie wytrzymuje; nieliczni uczą się zasad przetrwania – skąd brać jedzenie, jak żebrać dość żałośnie, by darowano im życie, jak z byle śmiecia zrobić groźną broń. Rzadcy „Starzy Wyjadacze” żyją latami, a ich sztuczki są wiele warte. Niewolników posyła się też do boju, by wyczerpali amunicję i siły wroga; jeśli któryś kogoś zrani, chwała spada… na wodza i jego genialną taktykę. Czasem niewolnik dostaje „przywilej” tłumaczenia się za klan, gdy coś pójdzie nie tak.\n\n*„Nie mam dochodu!” – celowo: niewolnik nie dostaje zapłaty, ale ma (niewystarczające) jedzenie i (ciasne, wspólne) legowisko. MG może dawać przy zarabianiu ochłapy jedzenia: poziom 1 – k10, 2 – 2k10, 3 – 4k10, 4 – 6k10.*\n\n**1. Nowy Niewolnik** (New Slave) – Brąz 0\n- **Cechy:** S, Wt, Zw\n- **Umiejętności:** Atletyka, Wspinaczka, Odporność, Język (Queekish), Broń Biała (Bijatyka), Sztuka Przetrwania, Występy (Żałosne Żebranie)*\n- **Talenty:** Niegodny Uwagi, Wstrzemięźliwy, Cios Poniżej Pasa, Chodu!\n- **Wyposażenie:** łachmany\n\n**2. Niewolnik Skavenów** (Skavenslave) – Brąz 0\n- **Cechy:** US\n- **Umiejętności:** Unik, Broń Biała (Podstawowa), Rzemiosło (Robienie Kosików), Wiedza (Skaveni), Zwinne Palce, Percepcja\n- **Talenty:** Ruchliwe dłonie, Walka w Ciasnocie, Widzenie w Ciemności, Odporny na (Zepsucie od Spaczenia)\n- **Wyposażenie:** tandetne narzędzie\n\n**3. Ocalały Niewolnik** (Skavenslave Survivor) – Brąz 0\n- **Cechy:** I\n- **Umiejętności:** Zastraszanie, Intuicja, Pływanie, Broń Zasięgowa (Proca)\n- **Talenty:** Odporny na (Choroby), Wyborny Wspinacz, Doświadczony Wędrowiec (Sterty Stratowanych Trupów), Doświadczony Wędrowiec (Gruzowisko)\n- **Wyposażenie:** maleńki odłamek spaczenia\n\n**4. Stary Wyjadacz** (Skavenslave Old-timer) – Srebro 0\n- **Cechy:** WW\n- **Umiejętności:** Skradanie (Podziemia), Charyzma\n- **Talenty:** Pomocny, Odporny na (Trucizny), Odporny na (Mutacje), Doświadczony Wędrowiec (Jaskinie)\n- **Wyposażenie:** skuteczna strategia przetrwania\n\n*W źródle „Bronze 0” (zamiast Brass) i Talent „Enclosed Fighting” (= Walka w Ciasnocie).",
+    "refs": [
+      { "src": "supplement", "page": 22, "from": "Skavenslave" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-skradanie-w-pancerzu",
+    "title": "Skradanie w Pancerzu (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "skradanie", "pancerz"],
+    "facts": { "Maks.": "BZw", "Testy": "Skradanie", "W źródle": "Armoured Stealth", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Krasnoludzcy zwiadowcy noszą kolczugi także na zwiadzie – wszystko inne uważają za niegodne wojny – i nauczyli się skradać w ciężkim pancerzu. Kara do Skradania i Percepcji za noszenie kolczugi zmniejsza się o **3 × liczba wykupień**.",
+    "refs": [
+      { "src": "supplement", "page": 23, "from": "Armoured Stealth" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-krasnoludzki-zwiadowca",
+    "title": "Krasnoludzki Zwiadowca (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "dzicz", "góry"],
+    "places": [],
+    "groups": ["krasnoludy", "wedrowcy"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "krasnolud", "Ścieżka": "Leśny Krasnolud (Brąz 3) → Zwiadowca (Brąz 4) → Weteran Zwiadu (Srebro 1) → Mistrz Zwiadu (Srebro 2)", "Schemat Cech": "US, S, I – poziom 1; Int – poziom 2; Zw – poziom 3; WW – poziom 4", "W źródle": "Dwarf Ranger", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Nawet wśród krasnoludów, którzy nie znoszą przebywania na zewnątrz, są tacy, co zwiadują i polują – mało chwalebna robota, a większość krasnoludów jest zdania, że zwiadowców prędzej czy później dopada udar słoneczny.* Uczą się każdego skrótu i ukrytej ścieżki na zboczach, zagrożeń i tego, czego twierdza musi się dowiedzieć; często pochodzą z klanów łowieckich. Na wojnie są bezcenni. Ich znakiem rozpoznawczym jest wielki topór – równie dobry na wroga jak na szybkie wycięcie drzew – więc niejeden ork na dziku odbił się od ściany stali. Większość strzela z kusz żelaznymi bełtami; ci, którzy wolą walkę wręcz, noszą dobrze wyważone toporki do rzucania.\n\n**1. Leśny Krasnolud** (Outdoorsman) – Brąz 3\n- **Cechy:** US, S, I\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Zasięgowa (Kusza), Nawigacja, Wspinaczka, Percepcja, Tropienie, Wiedza (Lokalna), Skradanie (Wieś)\n- **Talenty:** Na Cztery Łapy, Oko Łowcy, Nienawiść (Zielonoskórzy), Bardzo Szybki\n- **Wyposażenie:** broń ręczna (topór), kusza z 12 bełtami, skórzana kurta, skórzane nogawice, ciepły płaszcz\n\n**2. Zwiadowca** (Ranger) – Brąz 4\n- **Cechy:** Int\n- **Umiejętności:** Atletyka, Intuicja, Broń Biała (Dwuręczna), Broń Zasięgowa (Miotana), Skradanie (dowolne jedno), Zastawianie Pułapek\n- **Talenty:** Skradanie w Pancerzu, Wstrzemięźliwy, Silne Nogi, Doświadczony Wędrowiec (Góry)\n- **Wyposażenie:** kolczuga, topór dwuręczny\n\n**3. Weteran Zwiadu** (Ranger Veteran) – Srebro 1\n- **Cechy:** Zw\n- **Umiejętności:** Wiedza (Sztuka Wojenna), Rzemiosło (Kartograf), Dowodzenie, Występy (Gawędziarstwo)\n- **Talenty:** Sprężynka, Wyczucie Kierunku, Odporny na (Zimno), Wściekły Atak\n- **Wyposażenie:** hełm, oddział zwiadowców pod twoją komendą\n\n**4. Mistrz Zwiadu** (Master Ranger) – Srebro 2\n- **Cechy:** WW\n- **Umiejętności:** Skradanie (dowolne jedno), Wycena\n- **Talenty:** Nos do Kłopotów, Włóczykij, Wyborny Wspinacz, Nieubłagany\n- **Wyposażenie:** topór dwuręczny z co najmniej dwukrotną Zaletą Wytrzymały, ciężko zdobyty szacunek Starobrodych twierdzy",
+    "refs": [
+      { "src": "supplement", "page": 23, "from": "Dwarf Ranger" }
+    ],
+    "see": ["supp-wstep", "talent-supp-skradanie-w-pancerzu"]
+  },
+  {
+    "id": "profesja-supp-straznik-pol",
+    "title": "Strażnik Pól (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "dzicz"],
+    "places": [],
+    "groups": ["niziolki", "wedrowcy"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "niziołek", "Ścieżka": "Aspirujący Strażnik Pól (Brąz 2) → Strażnik Pól (Brąz 4) → Konny Strażnik Pól (Srebro 1) → Kapitan Strażników Pól (Srebro 2)", "Schemat Cech": "US, I, Zw – poziom 1; SW – poziom 2; WW – poziom 3; Ogd – poziom 4", "W źródle": "Fieldwarden", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Krainy Zgromadzenia nie chroni szczęście ani ludzie – jej granic strzegą Strażnicy Pól, wprawni harcownicy, którzy odpierają bandytów, zielonoskórych, zwierzoludzi, ożywieńców i gorsze.* Kraina ma własne wojska, ale to Strażnicy są pierwszą linią obrony i kupują czas, aż nadejdą włócznie, łuki, hotpoty i półczołgi. Gdy nie stoją na granicy, objeżdżają osady, pokazując, że na razie jest bezpiecznie: naprawiają płoty, pomagają przy żniwach, szukają zagubionych jagniąt – dlatego wszyscy ich lubią, a w karczmach i domach dostają darmowe piwo i pasztety. Graniczą z Sylvanią, więc nauczyli się radzić sobie z ożywieńcami – i wiedzą, z którymi bez pomocy z zewnątrz sobie nie poradzą.\n\n**1. Aspirujący Strażnik Pól** (Aspiring Fieldwarden) – Brąz 2\n- **Cechy:** US, I, Zw\n- **Umiejętności:** Broń Zasięgowa (Proca), Unik, Wiedza (Niziołki), Język (niziołczy), Plotkowanie, Skradanie (Wieś), Sztuka Przetrwania, Percepcja\n- **Talenty:** Bardzo Szybki, Błyskotliwość, Włóczykij, Szybkie Przeładowanie\n- **Wyposażenie:** proca, latarnia, oliwa do lamp, szpadel\n\n**2. Strażnik Pól** (Fieldwarden) – Brąz 4\n- **Cechy:** SW\n- **Umiejętności:** Intuicja, Wiedza (Nekromancja), Charyzma, Opanowanie, Tropienie, Atletyka\n- **Talenty:** Strzał Przebijający, Celny Strzał, Wyczulony Zmysł (Wzrok), Zmysł Bitewny\n- **Wyposażenie:** skórzana kurta\n\n**3. Konny Strażnik Pól** (Fieldrider) – Srebro 1\n- **Cechy:** WW\n- **Umiejętności:** Wiedza (Sztuka Wojenna), Jeździectwo (Kucyki), Oswajanie, Opieka nad Zwierzętami\n- **Talenty:** Bitewny Refleks, Prosto Między Oczy, Żelazna Wola, Czysta Dusza\n- **Wyposażenie:** kucyk z siodłem i uprzężą\n\n**4. Kapitan Strażników Pól** (Fieldwarden Captain) – Srebro 2\n- **Cechy:** Ogd\n- **Umiejętności:** Dowodzenie, Mocna Głowa\n- **Talenty:** Atrakcyjny, Nieustraszony (Ożywieńcy), Inspirujący, Snajper\n- **Wyposażenie:** oddział Strażników Pól albo konnych Strażników",
+    "refs": [
+      { "src": "supplement", "page": 24, "from": "Fieldwarden" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-blogoslawienstwa-pradawnych",
+    "title": "Błogosławieństwa Pradawnych (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "czarowanie"],
+    "facts": { "Maks.": "BI", "Testy": "Splatanie Magii", "W źródle": "Blessings of the Ancients", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Związany z pradawną magią lasu, przywołujesz moce większe od własnych. Splatając Magię w lesie (za zgodą MG), zyskujesz dodatkowo tyle PS, ile masz wykupień tego Talentu.",
+    "refs": [
+      { "src": "supplement", "page": 25, "from": "Blessings of the Ancients" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-tkacz-wysokiej-magii",
+    "title": "Tkacz Wysokiej Magii (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "czarowanie"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Highweaver", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Studiujesz Tradycję Wysokiej Magii. Możesz zapamiętywać zaklęcia tej Tradycji – najwyżej cztery – za PD:\n\n| Znasz już zaklęć | Koszt nowego |\n|---|---|\n| 1 | 200 PD |\n| 2 | 400 PD |\n| 3 | 600 PD |\n| 4 | 800 PD |\n\nPełne zasady nauki zaklęć – rozdział 8 podręcznika. Mając ten Talent, nigdy nie możesz wykupić Talentu **Tkacz Mrocznej Magii**.",
+    "refs": [
+      { "src": "supplement", "page": 25, "from": "Highweaver" }
+    ],
+    "see": ["supp-wstep", "supp-magia-wysoka", "supp-magia-mroczna"]
+  },
+  {
+    "id": "talent-supp-tkacz-mrocznej-magii",
+    "title": "Tkacz Mrocznej Magii (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "czarowanie"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Darkweaver", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Studiujesz Tradycję Mrocznej Magii. Możesz zapamiętywać zaklęcia tej Tradycji – najwyżej cztery – za PD:\n\n| Znasz już zaklęć | Koszt nowego |\n|---|---|\n| 1 | 200 PD |\n| 2 | 400 PD |\n| 3 | 600 PD |\n| 4 | 800 PD |\n\nPełne zasady nauki zaklęć – rozdział 8 podręcznika. Mając ten Talent, nigdy nie możesz wykupić Talentu **Tkacz Wysokiej Magii**.",
+    "refs": [
+      { "src": "supplement", "page": 25, "from": "Darkweaver" }
+    ],
+    "see": ["supp-wstep", "supp-magia-wysoka", "supp-magia-mroczna"]
+  },
+  {
+    "id": "profesja-supp-spiewak-zaklec",
+    "title": "Śpiewak Zaklęć (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "czarowanie"],
+    "places": ["athel-loren"],
+    "groups": ["lesne-elfy", "wedrowcy"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "elf leśny", "Ścieżka": "Młodzik Rodu Kel-Isha (Brąz 1) → Śpiewak Zaklęć (Brąz 3) → Tkacz Zaklęć (Srebro 1) → Tkacz Wysokiej / Mrocznej Magii (Srebro 2)", "Schemat Cech": "I, Int, SW – poziom 1; Zr – poziom 2; Zw – poziom 3; Ogd – poziom 4", "W źródle": "Spellsinger", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Wszystkie leśne elfy łączy więź z Athel Loren i Korzeniami Świata, ale dla większości to tylko omeny i przeczucia – nie dla Rodu Kel-Isha, śpiewaków zaklęć.* Zamiast osłaniać się przed magią lasu, by nie oszaleć od potęgi Athel Loren, otwierają się na nią rytuałami. Kształtują las i zmieniają prawa natury nie wyuczonymi zaklęciami ani wiarą, lecz intuicyjną więzią z lasem, a przez niego z Wiatrami Magii. Dlatego w rzadkich próbach dyplomacji leśnych elfów to ich wysyła się pierwszych – po prostu rozumieją reakcje lasu. Nie muszą martwić się wyborem ani mieszaniem Wiatrów; najwięksi Tkacze Zaklęć instynktownie przywołują magię, której Mistrzowie Wiedzy wysokich elfów uczą się przez stulecia, albo – myślą o skażonych Dharem częściach Korzeni Świata – magię, którą mroczne elfy rozwijały w okrutnych rytuałach.\n\n**1. Młodzik Rodu Kel-Isha** (Kel-Isha Kindred Youngling) – Brąz 1\n- **Cechy:** I, Int, SW\n- **Umiejętności:** Język (Eltharin), Intuicja, Sztuka Przetrwania, Występy (Śpiew), Język (Magiczny), Splatanie Magii, Wiedza (Athel Loren), Oswajanie\n- **Talenty:** Percepcja Magiczna, Magia Prosta, Wykrywanie Magii, Szósty Zmysł\n- **Wyposażenie:** silna więź z Athel Loren\n\n**2. Śpiewak Zaklęć** (Spellsinger) – Brąz 3\n- **Cechy:** Zr\n- **Umiejętności:** Percepcja, Jeździectwo (Konie), Leczenie, Skradanie (Las), Nawigacja, Wspinaczka\n- **Talenty:** Błogosławieństwa Pradawnych, Słuch Absolutny, Magia Tajemna (Dowolna), Święte Wizje*\n- **Wyposażenie:** bardzo silna więź z Athel Loren\n\n**3. Tkacz Zaklęć** (Spellweaver) – Srebro 1\n- **Cechy:** Zw\n- **Umiejętności:** Opieka nad Zwierzętami, Jeździectwo (Jednorożec), Jeździectwo (Wielki Orzeł), Tropienie\n- **Talenty:** Znawca (Athel Loren), Wyczucie Kierunku, Doświadczony Wędrowiec (Roślinność), Posłuch u Zwierząt\n- **Wyposażenie:** niemal niezrównana więź z Athel Loren\n\n**4. Tkacz Wysokiej / Mrocznej Magii** (Highweaver/Darkweaver) – Srebro 2\n- **Cechy:** Ogd\n- **Umiejętności:** Skradanie (Wieś), Charyzma\n- **Talenty:** Tkacz Mrocznej Magii, Tkacz Wysokiej Magii (do wyboru), Znawca (Magia), Etykieta (Duchy Lasu)\n- **Wyposażenie:** stan pomiędzy elfem a duchem lasu\n\n*Wizje mogą zsyłać różni bogowie panteonu, najczęściej Isha. W źródle „Bronze” zamiast Brass.",
+    "refs": [
+      { "src": "supplement", "page": 25, "from": "Spellsinger" }
+    ],
+    "see": ["supp-wstep", "talent-supp-blogoslawienstwa-pradawnych", "talent-supp-tkacz-wysokiej-magii", "talent-supp-tkacz-mrocznej-magii"]
+  },
+  {
+    "id": "talent-supp-straznik-dzikiej-puszczy",
+    "title": "Strażnik Dzikiej Puszczy (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "walka", "strach"],
+    "facts": { "Maks.": "BSW", "Testy": "Broń Biała (Dwuręczna) przy atakach na wrogów wywołujących Strach", "W źródle": "Guardian of the Wildwood", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Wyszkolono cię do obrony przed przerażającymi wrogami – ich widok tylko wzmacnia twoją determinację. Ataki wręcz na wrogów wywołujących Strach zadają dodatkowo tyle Obrażeń, ile masz wykupień tego Talentu.",
+    "refs": [
+      { "src": "supplement", "page": 26, "from": "Guardian of the Wildwood" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-straznik-dzikiej-puszczy",
+    "title": "Strażnik Dzikiej Puszczy (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "dzicz"],
+    "places": ["athel-loren"],
+    "groups": ["lesne-elfy", "wedrowcy"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "elf leśny", "Ścieżka": "Strażnik Kamienia Drogi (Srebro 1) → Strażnik Dzikiej Puszczy (Srebro 3) → Opiekun Dzikiej Puszczy (Srebro 5) → Pan Opiekun Dzikiej Puszczy (Złoto 1)", "Schemat Cech": "WW, I, SW – poziom 1; S – poziom 2; Int – poziom 3; Zw – poziom 4", "W źródle": "Wildwood Ranger", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Nawet dla elfów Athel Loren las nie jest bezpieczny ani oswojony – są duchy lasu, które chętnie by ich wypędziły; najgorsze trzyma Dzika Puszcza, zamknięta pradawną magią i elfimi Kamieniami Drogi.* Gdy magia zawodzi, a groźne duchy się wyrywają, granic pilnują Strażnicy Dzikiej Puszczy. Mają hart ducha, który onieśmiela nawet inne elfy – prawie wszyscy wiele wycierpieli od mieszkańców Puszczy, często tracąc rodziny. Nie podlegają nikomu, ale czasem przystają na prośbę wysoko urodzonego i walczą na wojnie z tym samym stoicyzmem, z jakim pełnią straż.\n\n**1. Strażnik Kamienia Drogi** (Waystone Guardian) – Srebro 1\n- **Cechy:** WW, I, SW\n- **Umiejętności:** Opanowanie, Percepcja, Sztuka Przetrwania, Wiedza (Duchy Lasu), Intuicja, Zastawianie Pułapek, Wspinaczka, Broń Biała (Podstawowa)\n- **Talenty:** Zmysł Bitewny, Bitewny Refleks, Zimna krew, Musztra\n- **Wyposażenie:** miecz, skórzana kurta\n\n**2. Strażnik Dzikiej Puszczy** (Wildwood Ranger) – Srebro 3\n- **Cechy:** S\n- **Umiejętności:** Nawigacja, Tropienie, Broń Biała (Dwuręczna), Skradanie (Wieś), Zastraszanie, Atletyka\n- **Talenty:** Nieustraszony (Duchy Lasu), Nieustępliwy, Strażnik Dzikiej Puszczy, Waleczne Serce\n- **Wyposażenie:** topór dwuręczny, pełny pancerz skórzany, płaszcz\n\n**3. Opiekun Dzikiej Puszczy** (Wildwood Warden) – Srebro 5\n- **Cechy:** Int\n- **Umiejętności:** Dowodzenie, Sekretne Znaki (Strażników Dróg), Wspinaczka, Leczenie\n- **Talenty:** Żelazna Wola, Zabójca, Odporność Psychiczna, Niewzruszony\n- **Wyposażenie:** oddział Strażników Dzikiej Puszczy\n\n**4. Pan Opiekun Dzikiej Puszczy** (Lord Warden of the Wildwood) – Złoto 1\n- **Cechy:** Zw\n- **Umiejętności:** Broń Biała (Dowolna), Wiedza (Athel Loren)\n- **Talenty:** Znawca (Dzika Puszcza), Wykrywanie Magii, Groźny, Wódz\n- **Wyposażenie:** kilka oddziałów Strażników Dzikiej Puszczy",
+    "refs": [
+      { "src": "supplement", "page": 26, "from": "Wildwood Ranger" }
+    ],
+    "see": ["supp-wstep", "talent-supp-straznik-dzikiej-puszczy"]
+  },
+  {
+    "id": "talent-supp-blogoslawiony-przez-mathlanna",
+    "title": "Błogosławiony przez Mathlanna (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "morze", "bogowie"],
+    "facts": { "Maks.": "2 × BSW", "Testy": "–", "W źródle": "Blessed by Mathlann", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Pan Głębin cię zauważył – co może ocalić ci życie, ale Mathlann to groźny i kapryśny bóg. Możesz w dowolnej chwili wydać Punkt Szczęścia, by morskie stworzenie postanowiło cię nie atakować – przez tyle Tur, ile masz wykupień, wybiera inne cele. Talent pozwala też dosiadać mererwyrma (co nie gwarantuje jego przyjaźni; potrzebna też Umiejętność Jeździectwo (Merwyrm)).",
+    "refs": [
+      { "src": "supplement", "page": 27, "from": "Blessed by Mathlann" }
+    ],
+    "see": ["supp-wstep", "supp-zwierzeta"]
+  },
+  {
+    "id": "profesja-supp-morska-straz-lothernu",
+    "title": "Morska Straż Lothernu (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "morze", "okręty"],
+    "places": ["lothern"],
+    "groups": ["wysokie-elfy", "wodniacy"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "elf wysoki", "Ścieżka": "Pospolity Wojownik (Srebro 2) → Morski Strażnik (Srebro 3) → Mistrz Morski (Srebro 5) → Morski Hełm (Złoto 1)", "Schemat Cech": "WW, US, Zw – poziom 1; Ogd – poziom 2; I – poziom 3; SW – poziom 4", "W źródle": "Lothern Sea Guard", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Stolica Eataine strzeże przejścia między wewnętrznym a zewnętrznym morzem Ulthuanu; stąd pochodzą najlepsi żeglarze wyspy – Morska Straż Lothernu, zdyscyplinowana siła szkolona w wielu rodzajach broni i działań morskich.* Widząc Jastrzębie Okręty i Niebolotnie floty wysokich elfów, łatwo zrozumieć ich renomę. Panowanie Ulthuanu na morzach nie oznacza bezpiecznej służby – są mroczne elfy i mnóstwo morskich potworów. Dlatego Straż często czci Mathlanna, w innych częściach Ulthuanu uważanego za boga niszczycielskiego – lekceważenie boga morskich potworów może być zgubne. Podobno właśnie dlatego jedynymi elfami, którym okazywały szacunek groźne merwyrmy, byli wybrani Morscy Hełmowie.\n\n**1. Pospolity Wojownik** (Levyman) – Srebro 2\n- **Cechy:** WW, US, Zw\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Biała (Drzewcowa), Broń Zasięgowa (Łuk), Żeglarstwo (Jastrzębi Okręt), Pływanie, Wiedza (Stwory Morskie), Wiedza (Ulthuan), Nawigacja\n- **Talenty:** Urodzony Żeglarz, Doświadczony Wędrowiec (Wybrzeże), Dobrze Przygotowany, Musztra\n- **Wyposażenie:** włócznia, łuk z 6 strzałami, lekka zbroja łuskowa (na razie jak kolczuga)\n\n**2. Morski Strażnik** (Sea Guard) – Srebro 3\n- **Cechy:** Ogd\n- **Umiejętności:** Opanowanie, Żeglarstwo (Niebolotnia), Broń Zasięgowa (Elfia Balista), Atletyka, Percepcja, Intuicja\n- **Talenty:** Rybak, Wyczucie Kierunku, Atak Wyprzedzający, Odporny na (Utonięcie)\n- **Wyposażenie:** tarcza, hełm\n\n**3. Mistrz Morski** (Sea Master) – Srebro 5\n- **Cechy:** I\n- **Umiejętności:** Dowodzenie, Występy (Dowolne), Żeglarstwo (Dowolne), Muzyka (Róg)\n- **Talenty:** Wilk Morski, Pilot, Świetny Pływak, Błogosławiony przez Mathlanna\n- **Wyposażenie:** oddział Morskiej Straży\n\n**4. Morski Hełm** (Sea Helm) – Złoto 1\n- **Cechy:** SW\n- **Umiejętności:** Charyzma, Jeździectwo (Merwyrm)\n- **Talenty:** Inspirujący, Znawca (Ocean), Waleczne Serce, Wódz\n- **Wyposażenie:** Jastrzębi Okręt",
+    "refs": [
+      { "src": "supplement", "page": 27, "from": "Lothern Sea Guard" }
+    ],
+    "see": ["supp-wstep", "talent-supp-blogoslawiony-przez-mathlanna", "supp-pojazdy"]
+  },
+  {
+    "id": "profesja-supp-marynarz-floty-wojennej",
+    "title": "Marynarz Floty Wojennej (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "morze", "okręty"],
+    "places": [],
+    "groups": ["wodniacy", "ludzie", "krasnoludy", "niziolki", "wysokie-elfy"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, niziołek, krasnolud, elf wysoki", "Ścieżka": "Rekrut Floty (Srebro 1) → Marynarz Floty (Srebro 3) → Kapitan Floty (Srebro 5) → Admirał (Złoto 1)", "Schemat Cech": "WW, US, Zw – poziom 1; Ogd – poziom 2; Wt – poziom 3; SW – poziom 4", "W źródle": "Navyman", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Z morza przychodzi wiele zagrożeń – norskie wilcze okręty, orkowie piraci, korsarze mrocznych elfów, bukanierzy z Sartosy, piraci-zombie z Wampirzego Wybrzeża – i ktoś musi stać na straży cywilizowanych brzegów.* W Imperium ciężar ten dźwiga prawie sam Nordland, częściowo z Ostlandem. W Tilei miasta-państwa wynajmują najemne floty – do obrony przed piratami z Sartosy albo jako kaprów. Większość krasnoludzkich twierdz nie ma okrętów, ale Barak Varr ma może najsilniejsze pojedyncze jednostki świata: parowe pancerniki, podwodne Nautilusy i lotniskowce dla Korpusu Powietrznego. Najpotężniejszą flotą pozostaje jednak marynarka Ulthuanu, obecna we wszystkich zakątkach świata.\n\n**1. Rekrut Floty** (Navy Recruit) – Srebro 1\n- **Cechy:** WW, US, Zw\n- **Umiejętności:** Broń Biała (Podstawowa), Pływanie, Unik, Opanowanie, Odporność, Język (Bitewny), Żeglarstwo (Dowolne), Wioślarstwo\n- **Talenty:** Urodzony Żeglarz, Urodzony Wojownik, Świetny Pływak, Mocne Plecy\n- **Wyposażenie:** mundur, broń ręczna (kordelas), zwój liny\n\n**2. Marynarz Floty** (Navyman) – Srebro 3\n- **Cechy:** Ogd\n- **Umiejętności:** Atletyka, Mocna Głowa, Hazard, Broń Zasięgowa (Prochowa), Broń Biała (Bijatyka), Występy (Śpiew)\n- **Talenty:** Musztra, Etykieta (Flota), Szybkie Przeładowanie, Strzelec Wyborowy\n- **Wyposażenie:** pistolet z 10 strzałami, skórzana kurtka\n\n**3. Kapitan Floty** (Navy Captain) – Srebro 5\n- **Cechy:** Wt\n- **Umiejętności:** Dowodzenie, Percepcja, Intuicja, Żeglarstwo (Dowolne)\n- **Talenty:** Wilk Morski, Wódz, Zmysł Bitewny, Niewzruszony\n- **Wyposażenie:** dowództwo okrętu wojennego\n\n**4. Admirał** (Admiral) – Złoto 1\n- **Cechy:** SW\n- **Umiejętności:** Wiedza (Sztuka Wojenna), Wiedza (Stwory Morskie)\n- **Talenty:** Inspirujący, Mówca, Obieżyświat, Waleczne Serce\n- **Wyposażenie:** dowództwo floty",
+    "refs": [
+      { "src": "supplement", "page": 28, "from": "Navyman" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-kaper",
+    "title": "Kaper (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "morze", "przestępstwo"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Privateer (Any)", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Zawarłeś układ z jakimś państwem: łupisz jego wrogów i mu służysz. Masz list kaperski – obie strony cię nie lubią, ale państwo, z którym masz umowę, cię toleruje. Wybierz państwo pasujące do gry (w razie potrzeby z MG). W nim ignorujesz karę do Statusu za Talent Przestępca i możesz się tam ukryć przed sprawiedliwością za zbrodnie popełnione gdzie indziej.",
+    "refs": [
+      { "src": "supplement", "page": 29, "from": "Privateer (Any)" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-pirat",
+    "title": "Pirat (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "morze", "przestępstwo"],
+    "places": ["sartosa"],
+    "groups": ["wodniacy", "ludzie", "krasnoludy", "niziolki", "wysokie-elfy"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, krasnolud, niziołek, elf wysoki", "Ścieżka": "Morski Pies (Srebro 1) → Pirat (Srebro 3) → Kapitan Piratów (Srebro 5) → Piracka Księżniczka (Złoto 1)", "Schemat Cech": "WW, US, Zw – poziom 1; Ogd – poziom 2; Wt – poziom 3; S – poziom 4", "W źródle": "Pirate", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Na pełnym morzu żerują straszni piraci, którzy topią statki i zabierają skarby; legend o nich jest mnóstwo i trudno odróżnić prawdę.* Niektóre są prawdziwe – tileańska Sartosa to wyspiarskie królestwo piratów, gdzie rządzące rody wiąże kodeks piracki. Najczęściej piratem zostaje się przez nieludzkie warunki na statkach: na pirackim okręcie panuje więcej demokracji, a nawet drobna poprawa wiele znaczy dla schorowanego szkorbutem wilka morskiego. Krasnoludzcy piraci są rzadcy, ale się zdarzają – słynny Long Drong Slayer i jego Piraci-Zabójcy atakują głównie statki zielonoskórych, Norsów, mrocznych elfów i skavenów. Ulthuan zaprzecza, ale są i wysokoelfi piraci – nieliczni, za to groźni jak korsarze mrocznych elfów.\n\n**1. Morski Pies** (Sea Dog) – Srebro 1\n- **Cechy:** WW, US, Zw\n- **Umiejętności:** Broń Biała (Bijatyka), Pływanie, Unik, Atletyka, Broń Zasięgowa (Prochowa), Mocna Głowa, Żeglarstwo (Dowolne), Wioślarstwo\n- **Talenty:** Urodzony Żeglarz, Strzelec Wyborowy, Świetny Pływak, Przestępca\n- **Wyposażenie:** pistolet z 10 strzałami, bandana, butelka rumu\n\n**2. Pirat** (Pirate) – Srebro 3\n- **Cechy:** Ogd\n- **Umiejętności:** Opanowanie, Percepcja, Hazard, Odporność, Broń Biała (Podstawowa), Występy (Śpiew)\n- **Talenty:** Oburęczność, Etykieta (Piraci), Szybkie Przeładowanie, Urodzony Wojownik\n- **Wyposażenie:** kordelas (broń ręczna), skórzana kurtka\n\n**3. Kapitan Piratów** (Pirate Captain) – Srebro 5\n- **Cechy:** Wt\n- **Umiejętności:** Dowodzenie, Broń Biała (Dowolna), Intuicja, Żeglarstwo (Dowolne)\n- **Talenty:** Wilk Morski, Wódz, Kaper (Dowolny), Dwie Bronie\n- **Wyposażenie:** piracki okręt z załogą, kapitański kapelusz\n\n**4. Piracka Księżniczka** (Pirate Princess) – Złoto 1\n- **Cechy:** S\n- **Umiejętności:** Język (tileański), Wiedza (Stwory Morskie)\n- **Talenty:** Inspirujący, Błyskawiczny Strzał, Obieżyświat, Kupiecka Szlachta\n- **Wyposażenie:** dobre mieszkanie na Sartosie, co najmniej pięć pirackich okrętów z załogami\n\n*W źródle „Long Drong Silver” – w kanonie Long Drong Slayer.*",
+    "refs": [
+      { "src": "supplement", "page": 29, "from": "Pirate" }
+    ],
+    "see": ["supp-wstep", "talent-supp-kaper", "talent-supp-kupiecka-szlachta"]
+  },
+  {
+    "id": "talent-supp-pilot-skaly-glupcow",
+    "title": "Pilot Skały Głupców (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "morze"],
+    "facts": { "Maks.": "BInt", "Testy": "Nawigacja, Wioślarstwo, Wiedza, Żeglarstwo", "W źródle": "Fool’s Pilot", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Znasz sekrety prowadzenia statków przez Skałę Głupców: **+20** do Testów przeprowadzenia statku przez nią, a wszystkie Testy Wiedzy o Tobaro są dla ciebie Podstawowe. Każde wykupienie ponad pierwsze daje dodatkowo +5 do Nawigacji i Wiedzy z tym związanych.",
+    "refs": [
+      { "src": "supplement", "page": 30, "from": "Fool’s Pilot" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-nawigator-z-tobaro",
+    "title": "Nawigator z Tobaro (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "morze", "handel"],
+    "places": ["tilea"],
+    "groups": ["wodniacy", "ludzie", "krasnoludy", "niziolki", "wysokie-elfy"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "człowiek, niziołek, krasnolud, elf wysoki", "Ścieżka": "Przewodnik Głupców (Srebro 1) → Nawigator z Tobaro (Srebro 3) → Mistrz Nawigator (Złoto 1) → Głowa Domu (Złoto 3)", "Schemat Cech": "Zw, Int, SW – poziom 1; Zr – poziom 2; I – poziom 3; Ogd – poziom 4", "W źródle": "Tobaro Navigator", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Tobaro, miasto syren i głupców, słynie z niebezpiecznego wejścia – Skały Głupców: ostrych urwisk, silnych prądów i ukrytych raf.* Mówi się, że przeprowadzić przez nią potrafią tylko rody Nawigatorów – sprawdzano to wiele razy. Morski Hełm Elthriona, wysłana przeciw skavenom, by zdjąć oblężenie miasta, uznała, że to problem tylko dla ludzi – osiadła na mieliźnie i za pomoc w wydobyciu cennego okrętu oddała magiczny miecz, który ród Del Sagona przechowuje do dziś. Rody Nawigatorów strzegą swej wiedzy i trzymają oligopol na handel morski miasta. Wywodzą się z tobarańskich domów, które walczyły o władzę: przegrani buntownicy byli zrzucani z klifów, inni odeszli – w głąb jaskiń (słuch o nich zaginął) albo na skały i wyspy Skały Głupców, gdzie stali się domami Nawigatorów. Mimo rywalizacji trzymają wspólny front przeciw władcom Tobaro.\n\n**1. Przewodnik Głupców** (Fool’s Guide) – Srebro 1\n- **Cechy:** Zw, Int, SW\n- **Umiejętności:** Mocna Głowa, Plotkowanie, Intuicja, Wiedza (Tobaro), Język (tileański), Język (estalijski), Percepcja, Nawigacja, Pływanie\n- **Talenty:** Pilot Skały Głupców, Etykieta (Żeglarze), Urodzony Żeglarz, Czytanie/Pisanie\n- **Wyposażenie:** pieczęć domu Nawigatorów, sekstant, mapy, stylowy tileański kapelusz\n\n**2. Nawigator z Tobaro** (Tobaro Navigator) – Srebro 3\n- **Cechy:** Zr\n- **Umiejętności:** Charyzma, Opanowanie, Plotkowanie, Żeglarstwo (Dowolne), Wioślarstwo, Sekretne Znaki (dom Nawigatorów)\n- **Talenty:** Wyczucie Kierunku, Żyłka Handlowa, Numizmatyka, Pilot\n- **Wyposażenie:** szyfrowane mapy domu Nawigatorów, sakiewka z monetami tileańskimi i estalijskimi\n\n**3. Mistrz Nawigator** (Master Navigator) – Złoto 1\n- **Cechy:** I\n- **Umiejętności:** Targowanie, Zastraszanie, Występy (Gawędziarstwo), Wiedza (Estalia)\n- **Talenty:** Etykieta (Piraci), Nieustraszony (Rekiny), Poliglota, Wilk Morski\n- **Wyposażenie:** statek pełnomorski, załoga\n\n**4. Głowa Domu** (Head of House) – Złoto 3\n- **Cechy:** Ogd\n- **Umiejętności:** Dowodzenie, Przekupstwo\n- **Talenty:** Łapówkarz, Intrygant, Kupiecka Szlachta, Majętny\n- **Wyposażenie:** tobarański dom Nawigatorów\n\n*Pierwszy poziom ma w źródle 9 Umiejętności (Plotkowanie powtarza się na poziomie 2).*",
+    "refs": [
+      { "src": "supplement", "page": 30, "from": "Tobaro Navigator" }
+    ],
+    "see": ["supp-wstep", "talent-supp-pilot-skaly-glupcow", "talent-supp-kupiecka-szlachta"]
+  },
+  {
+    "id": "talent-supp-mistrz-rzutek",
+    "title": "Mistrz Rzutek (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "hazard", "karczma"],
+    "facts": { "Maks.": "BUS", "Testy": "Broń Zasięgowa (Miotana) przy rzucaniu lotkami", "W źródle": "Dartmaster", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Grywasz w rzutki i wygrywasz – choć twoja metoda może polegać na upijaniu przeciwnika bardziej niż siebie. Przy udanym Teście Hazardu albo Broni Zasięgowej (Miotanej) w zawodach w rzutki możesz przyjąć jako PS wynik rzutu albo cyfrę jedności (udane 28 = +8 PS). Grając naprawdę w rzutki dla odwzorowania sceny, możesz stać o 10% bliżej tarczy za każde wykupienie.",
+    "refs": [
+      { "src": "supplement", "page": 31, "from": "Dartmaster" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-hazardzista",
+    "title": "Hazardzista (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "hazard", "karczma"],
+    "places": [],
+    "groups": ["lotry", "ludzie", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, niziołek", "Ścieżka": "Hazardzista-Amator (Brąz 1) → Hazardzista (Brąz 2) → Zawodowy Hazardzista (Brąz 5) → Król Hazardzistów (Srebro 2)", "Schemat Cech": "US, Zr, Ogd – poziom 1; I – poziom 2; Zw – poziom 3; Int – poziom 4", "W źródle": "Gambler", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Większość ludzi uznaje hazard za kuszący, ale niepewny zarobek i woli uczciwą pracę; niektórzy widzą w nim złoto bez pracy.* Uczą się wielu gier i wędrują od karczmy do karczmy, namawiając ludzi do przegrania ciężko zarobionych pieniędzy. Większość prędzej czy później zauważa, że oszustwo zapewnia wygraną – a że zdemaskowanego szulera łatwo zlinczować, wszyscy uczą się nie dać złapać. Z zewnątrz to wesołe noce w gwarnych gospodach, ale z bliska – praca i poświęcenie: trzeba stale inwestować, a większość ledwie wychodzi na zero.\n\n**1. Hazardzista-Amator** (Amateur Gambler) – Brąz 1\n- **Cechy:** US, Zr, Ogd\n- **Umiejętności:** Hazard, Mocna Głowa, Charyzma, Plotkowanie, Kuglarstwo (Sztuczki Karciane), Zwinne Palce, Broń Zasięgowa (Miotana), Targowanie\n- **Talenty:** Szuler Kościany, Szuler, Mistrz Rzutek, Hulaka\n- **Wyposażenie:** kości, talia kart, komplet lotek\n\n**2. Hazardzista** (Gambler) – Brąz 2\n- **Cechy:** I\n- **Umiejętności:** Wiedza (Gry), Wycena, Przekupstwo, Występy (Gawędziarstwo), Broń Biała (Bijatyka), Percepcja\n- **Talenty:** Atrakcyjny, Gładkie Słówka, Przestępca, Szczęście\n- **Wyposażenie:** talia ze znaczonymi asami albo obciążone kości albo identyczne komplety wyważonych i niewyważonych lotek\n\n**3. Zawodowy Hazardzista** (Gambling Pro) – Brąz 5\n- **Cechy:** Zw\n- **Umiejętności:** Intuicja, Występy (Dowolne), Język (Dowolny), Skradanie (Miasto)\n- **Talenty:** Gadanina, Rozproszenie Uwagi, Towarzyski, Żyłka Handlowa\n- **Wyposażenie:** dobre ubranie, 10 ZK\n\n**4. Król Hazardzistów** (King of Gamblers) – Srebro 2\n- **Cechy:** Int\n- **Umiejętności:** Występy (Dowolne), Język (Dowolny)\n- **Talenty:** Łapówkarz, Etykieta (Szlachta), Szycha, Numizmatyka\n- **Wyposażenie:** strój dworski, 25 ZK",
+    "refs": [
+      { "src": "supplement", "page": 31, "from": "Gambler" }
+    ],
+    "see": ["supp-wstep", "talent-supp-mistrz-rzutek"]
+  },
+  {
+    "id": "profesja-supp-kryminalista",
+    "title": "Kryminalista (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "przestępstwo", "sąd i kara"],
+    "places": [],
+    "groups": ["lotry", "ludzie", "niziolki", "wysokie-elfy"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, niziołek, elf wysoki", "Ścieżka": "Były Skazaniec (Brąz 1) → Kryminalista (Brąz 2) → Kozioł Ofiarny (Brąz 5) → Wierzyciel Przysługi (Srebro 2)", "Schemat Cech": "WW, S, Wt – poziom 1; SW – poziom 2; Ogd – poziom 3; Zr – poziom 4", "W źródle": "Jailfarer", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Dla większości przestępców pobyt w jednym z imperialnych więzień to koszmar – dla niektórych to już przeszłość.* Byli skazańcy są trojakiego rodzaju: biorą drobne zlecenia, dopóki nie wyjdą na prostą; są ostrożniejsi i dzięki więziennym znajomościom pną się w półświatku; albo wracają do tego, za co siedzieli, i znowu trafiają za kraty – czasem z nawyku, czasem bo nie umieją żyć na wolności. Dla tych ostatnich zawsze jest robota: organizacje przestępcze płacą za kozła ofiarnego, który weźmie na siebie winę i karę. Większość takich „frajerów” umiera w więzieniu, ale niektórzy wyświadczają ważnemu gangsterowi przysługę i po wyjściu żyją wygodnie pod jego opieką.\n\n**1. Były Skazaniec** (Ex-Convict) – Brąz 1\n- **Cechy:** WW, S, Wt\n- **Umiejętności:** Skradanie (Miasto), Zastraszanie, Zwinne Palce, Broń Biała (Bijatyka), Rzemiosło (Robienie Kosików), Język (Grypsera), Sekretne Znaki (Złodziei)\n- **Talenty:** Wytwórca (Robienie Kosików), Przestępca, Etykieta (Przestępcy), Wstrzemięźliwy\n- **Wyposażenie:** broń improwizowana z wybraną Zaletą, więzienne ubranie\n\n**2. Kryminalista** (Jailfarer) – Brąz 2\n- **Cechy:** SW\n- **Umiejętności:** Unik, Intuicja, Otwieranie Zamków, Wiedza (Prawo), Odporność, Atletyka\n- **Talenty:** Cios Poniżej Pasa, Urodzony Wojownik, Mistrz Rzemiosła (Robienie Kosików), Odporny na (Zakażenie)\n- **Wyposażenie:** broń improwizowana z co najmniej dwiema Zaletami, więzienne ubranie\n\n**3. Kozioł Ofiarny** (Fall guy) – Brąz 5\n- **Cechy:** Ogd\n- **Umiejętności:** Charyzma, Plotkowanie, Występy (Gawędziarstwo), Opanowanie\n- **Talenty:** Krzepki, Żelazna Szczęka, Groźny, Chodu!\n- **Wyposażenie:** broń improwizowana z co najmniej trzema Zaletami, więzienne ubranie\n\n**4. Wierzyciel Przysługi** (Favour man) – Srebro 2\n- **Cechy:** Zr\n- **Umiejętności:** Mocna Głowa, Hazard\n- **Talenty:** Hulaka, Szuler Kościany, Ruchliwe dłonie, Żelazna Wola\n- **Wyposażenie:** przysługa, którą jest ci winien potężny przestępca (MG ustala, kto to)",
+    "refs": [
+      { "src": "supplement", "page": 32, "from": "Jailfarer" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-maska-smierci",
+    "title": "Maska Śmierci (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "strach", "miasto"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Mask of Death (Any)", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Jesteś osławionym Vendettą – przestępcy i stróże prawa szepczą twoje imię ze strachem. Wybierz miasto, w którym twoja reputacja budzi grozę: tam, w stroju Vendetty, wywołujesz **Strach**.",
+    "refs": [
+      { "src": "supplement", "page": 33, "from": "Mask of Death (Any)" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-uliczny-zabijaka",
+    "title": "Uliczny Zabijaka (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "miasto", "przestępstwo", "walka"],
+    "places": [],
+    "groups": ["lotry", "ludzie", "krasnoludy", "niziolki", "wysokie-elfy"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, niziołek, krasnolud, elf wysoki", "Ścieżka": "Uliczny Bijatyk (Brąz 1) → Uliczny Zabijaka (Brąz 3) → Vendetta (Srebro 1) → Mistrz Vendett (Srebro 5)", "Schemat Cech": "WW, S, Wt – poziom 1; I – poziom 2; US – poziom 3; Zw – poziom 4", "W źródle": "Street Fighter", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Ulice miast Starego Świata są niebezpieczne, a niektórym to wcale nie przeszkadza.* W wojnach gangów o terytorium organizacje przestępcze najpierw wysyłają ulicznych zabijaków – wyszkolonych do walk ulicznych i szukających pretekstu i paru monet, by spuścić łomot. Na dole są zwykli zabijacy za kilka pensów, na szczycie – osławione tileańskie **Vendetty**, elitarni harcownicy miejscy, cenieni nie tylko przez półświatek, ale też gildie i kupiecką szlachtę. Ich szkolenie rozeszło się po innych krajach; podobno Marienburg ma nawet ich gildię – urzędnik dzielnicy tileańskiej odmawia komentarza.\n\n**1. Uliczny Bijatyk** (Street Brawler) – Brąz 1\n- **Cechy:** WW, S, Wt\n- **Umiejętności:** Zastraszanie, Broń Biała (Bijatyka), Unik, Mocna Głowa, Hazard, Występy (Docinki), Odporność, Język (Grypsera)\n- **Talenty:** Hulaka, Zmysł Bitewny, Przestępca, Cios Poniżej Pasa\n- **Wyposażenie:** kastety, butelka gorzałki, pas\n\n**2. Uliczny Zabijaka** (Street Fighter) – Brąz 3\n- **Cechy:** I\n- **Umiejętności:** Broń Biała (Podstawowa), Broń Zasięgowa (Miotana), Sekretne Znaki (Złodziei), Wspinaczka, Atletyka, Intuicja\n- **Talenty:** Oburęczność, Zbicie Broni, Cios Mierzony, Walka w Ciasnocie\n- **Wyposażenie:** para sztyletów\n\n**3. Vendetta** (Vendetta) – Srebro 1\n- **Cechy:** US\n- **Umiejętności:** Opanowanie, Percepcja, Skradanie (Miasto), Broń Biała (Szermiercza)\n- **Talenty:** Ulicznik, Wendeta (dowolna), Na Cztery Łapy, Dwie Bronie\n- **Wyposażenie:** płaszcz, kotwiczka, dowolna broń szermiercza\n\n**4. Mistrz Vendett** (Master of Vendettas) – Srebro 5\n- **Cechy:** Zw\n- **Umiejętności:** Skradanie (Podziemia), Otwieranie Zamków\n- **Talenty:** Wendeta (dowolna), Mistrz Walki, Finta, Maska Śmierci (dowolne miasto)\n- **Wyposażenie:** zabójcza reputacja",
+    "refs": [
+      { "src": "supplement", "page": 33, "from": "Street Fighter" }
+    ],
+    "see": ["supp-wstep", "talent-supp-maska-smierci", "talent-supp-wendeta"]
+  },
+  {
+    "id": "profesja-supp-samozwanczy-msciciel",
+    "title": "Samozwańczy Mściciel (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "miasto", "sąd i kara", "walka"],
+    "places": [],
+    "groups": ["lotry", "ludzie", "krasnoludy", "niziolki"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek, niziołek, krasnolud", "Ścieżka": "Rozgoryczony Mieszczanin (Brąz 1) → Samozwańczy Mściciel (Brąz 3) → Uliczny Sędzia (Srebro 1) → Samozwańczy Bohater (Srebro 3)", "Schemat Cech": "WW, S, SW – poziom 1; Zw – poziom 2; US – poziom 3; Wt – poziom 4", "W źródle": "Vigilante", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Wymiar sprawiedliwości w Imperium jest daleki od doskonałości: skorumpowani strażnicy przymykają oko za datek, kultyści Chaosu działają pod nosem szukających ich, a potężni przestępcy praktycznie rządzą niektórymi miastami.* Nic dziwnego, że niektórzy tracą wiarę i biorą prawo w swoje ręce. Mają dobre intencje, ale robią co najmniej tyle szkód, ile naprawiają – śledczy muszą wyjaśniać zabójstwo przestępcy przez mściciela tak samo jak zabójstwo mieszczanina przez przestępcę. Za „sprawiedliwość” nikt nie płaci, więc mściciele zabierają, co mogą, swoim ofiarom. Większość nie pożyje długo – jakaś organizacja w końcu każe ich usunąć. Nieliczni przetrwają, bo gang wykorzystuje ich przeciw rywalom, podsuwając tropy i śmiejąc się z naiwnego „bohatera”; niektórzy porzucają tę drogę i wstępują do straży.\n\n**1. Rozgoryczony Mieszczanin** (Disgruntled Citizen) – Brąz 1\n- **Cechy:** WW, S, SW\n- **Umiejętności:** Odporność, Broń Biała (Bijatyka), Broń Biała (Podstawowa), Percepcja, Intuicja, Unik, Mocna Głowa, Atletyka\n- **Talenty:** Ulicznik, Szał Bojowy, Hulaka, Nienawiść (Przestępcy)\n- **Wyposażenie:** rosnąca nienawiść do przestępców i nieufność do wymiaru sprawiedliwości\n\n**2. Samozwańczy Mściciel** (Vigilante) – Brąz 3\n- **Cechy:** Zw\n- **Umiejętności:** Broń Biała (Dowolna), Broń Zasięgowa (Dowolna), Skradanie (Miasto), Rzemiosło (Krawiec), Zastraszanie, Występy (Aktorstwo)\n- **Talenty:** Oburęczność, Berserkerska Szarża, Cios Poniżej Pasa, Sekretna Tożsamość\n- **Wyposażenie:** przebranie, jedna broń dowolnego rodzaju\n\n**3. Uliczny Sędzia** (Street Judge) – Srebro 1\n- **Cechy:** US\n- **Umiejętności:** Jeździectwo (Konie), Wspinaczka, Broń Biała (Dowolna), Broń Zasięgowa (Dowolna)\n- **Talenty:** Bitewna Furia, Wtargnięcie z Włamaniem, Mistrz Walki, Rozbrojenie\n- **Wyposażenie:** pełny pancerz skórzany, dwie bronie dowolnego rodzaju\n\n**4. Samozwańczy Bohater** (Self-proclaimed Hero) – Srebro 3\n- **Cechy:** Wt\n- **Umiejętności:** Broń Biała (Dowolna), Broń Zasięgowa (Dowolna)\n- **Talenty:** Zmysł Bitewny, Dwie Bronie, Nieustraszony (Przestępcy), Twardziel\n- **Wyposażenie:** pełny pancerz skórzany, cztery bronie dowolnego rodzaju",
+    "refs": [
+      { "src": "supplement", "page": 34, "from": "Vigilante" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-wielki-miecz",
+    "title": "Wielki Miecz (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "wojsko", "walka"],
+    "places": [],
+    "groups": ["wojownicy", "ludzie"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek z Imperium", "Ścieżka": "Dzielny Rekrut (Srebro 1) → Chorąży Wojsk Krajowych (Srebro 4) → Wielki Miecz (Srebro 6) → Czempion Elektora (Złoto 1)", "Schemat Cech": "WW, Wt, SW – poziom 1; I – poziom 2; Ogd – poziom 3; S – poziom 4", "W źródle": "Greatsword", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Wielkie Miecze to elita imperialnych wojsk krajowych, słynna z odwagi i umiejętności.* Do ich szeregów trafiają tylko najlepsi – niemal każdy dokonał na polu bitwy bohaterskiego czynu. Nie przypadkiem stanowią gwardię przyboczną elektorów: słyną z tego, że nigdy nie ustępują pola. Uratowali niezliczone bitwy Imperium. Spośród nich elektor wybiera osobistego czempiona, który chroni go ponad wszystkich i w razie potrzeby walczy w jego imieniu w pojedynkach.\n\n*Autor celowo umieścił Wielki Miecz dopiero na 3. poziomie – nie mógł postawić tych bohaterów na równi ze zwykłym żołnierzem, więc dał im osobną ścieżkę żołnierską.*\n\n**1. Dzielny Rekrut** (Brave Recruit) – Srebro 1\n- **Cechy:** WW, Wt, SW\n- **Umiejętności:** Atletyka, Wspinaczka, Opanowanie, Odporność, Język (Bitewny), Broń Biała (Podstawowa), Broń Biała (Drzewcowa), Muzyka (Bęben albo Piszczałka)\n- **Talenty:** Hulaka, Zimna krew, Mocne Plecy, Urodzony Wojownik\n- **Wyposażenie:** broń ręczna (miecz) i tarcza albo halabarda albo włócznia, pancerz skórzany (mundur)\n\n**2. Chorąży Wojsk Krajowych** (State trooper Colour Sergeant) – Srebro 4\n- **Cechy:** I\n- **Umiejętności:** Mocna Głowa, Hazard, Charyzma, Broń Biała (Dowolna), Unik, Sztuka Przetrwania\n- **Talenty:** Musztra, Inspirujący, Zmysł Bitewny, Odporność Psychiczna\n- **Wyposażenie:** napierśnik, hełm, sztandar Imperium\n\n**3. Wielki Miecz** (Greatsword) – Srebro 6\n- **Cechy:** Ogd\n- **Umiejętności:** Zastraszanie, Intuicja, Broń Biała (Dwuręczna), Percepcja\n- **Talenty:** Nieustraszony (Dowolny), Mistrz Walki, Nieubłagany, Żelazna Wola\n- **Wyposażenie:** pełna zbroja płytowa, miecz dwuręczny, uznanie za bohaterskie czyny w wojsku Imperium\n\n**4. Czempion Elektora** (Count’s Champion) – Złoto 1\n- **Cechy:** S\n- **Umiejętności:** Broń Biała (Dowolna), Występy (Gawędziarstwo)\n- **Talenty:** Etykieta (Szlachta), Silny Cios, Waleczne Serce, Twardziel\n- **Wyposażenie:** pełna zbroja płytowa, miecz dwuręczny, status osobistego czempiona elektora\n\n*Status „Srebro 6” – tak w źródle (zwykle Pozycja to 1–5).*",
+    "refs": [
+      { "src": "supplement", "page": 35, "from": "Greatsword" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-wolna-kompania",
+    "title": "Wolna Kompania (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "wojsko", "przestępstwo"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Free Company", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Za swoje zbrodnie przyjąłeś kontrakt w Wolnych Kompaniach Imperium. Po wykupieniu usuń wszystkie wykupienia Talentu Przestępca (bez płacenia za ich usunięcie) i zyskaj 2k10 s.",
+    "refs": [
+      { "src": "supplement", "page": 36, "from": "Free Company" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-najemnik",
+    "title": "Najemnik (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "wojsko", "walka"],
+    "places": [],
+    "groups": ["wojownicy", "ludzie", "krasnoludy", "niziolki", "wysokie-elfy", "lesne-elfy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek, niziołek, krasnolud, elf wysoki, elf leśny", "Ścieżka": "Najemny Miecz (Srebro 2) → Najemnik (Srebro 5) → Kapitan Najemników (Złoto 1) → Generał Najemników (Złoto 3)", "Schemat Cech": "WW, US, S – poziom 1; Ogd – poziom 2; Wt – poziom 3; Zw – poziom 4", "W źródle": "Mercenary", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Groźba wojny jest w Starym Świecie wszechobecna, a żołnierzy zawsze brakuje – tu wkraczają najemnicy, Psy Wojny, które za zapłatą walczą dla najwyższej oferty na czasowym kontrakcie.* Najsłynniejsza z najemników jest Tilea: miasta-państwa utrzymują wielkie armie najemne i rzadko stałe wojska, więc zawodowi najemnicy prędzej czy później tam trafiają, a oficer najemny prawie musi mówić po tileańsku. W Imperium najemników jest mniej (stała armia), ale istnieją Wolne Kompanie – często banici, którym obiecano ułaskawienie za służbę. Krasnoludzcy najemnicy to zwykle młodzi z klanów wojowników, cenieni; niziołków współplemieńcy uważają za „dziwaków żądnych przygód”, ale kapitanowie cenią ich celność i katapulty na hotpoty. Ogry dzielą z Tileańczykami sławę najsłynniejszych najemników – gdy dopada je żądza wędrówki, ruszają w świat, walcząc z każdym stworem i jedząc wszystko.\n\n**1. Najemny Miecz** (Sellsword) – Srebro 2\n- **Cechy:** WW, US, S\n- **Umiejętności:** Unik, Targowanie, Język (Bitewny), Broń Biała (Podstawowa), Broń Biała (Dowolna), Broń Zasięgowa (Dowolna), Opanowanie, Wiedza (Sztuka Wojenna)\n- **Talenty:** Wolna Kompania, Etykieta (Najemnicy), Oburęczność, Strzelec Wyborowy\n- **Wyposażenie:** broń ręczna, sztylet, skórzana kurtka, kolczuga\n\n**2. Najemnik** (Mercenary) – Srebro 5\n- **Cechy:** Ogd\n- **Umiejętności:** Mocna Głowa, Hazard, Atletyka, Odporność, Jeździectwo (Konie), Język (tileański)\n- **Talenty:** Urodzony Wojownik, Celny Strzał, Dwie Bronie\n- **Wyposażenie:** broń zasięgowa i biała do wyboru\n\n**3. Kapitan Najemników** (Mercenary Captain) – Złoto 1\n- **Cechy:** Wt\n- **Umiejętności:** Przekupstwo, Dowodzenie, Język (Grumbarath), Broń Biała (Dowolna)\n- **Talenty:** Łapówkarz, Mistrz Walki, Żyłka Handlowa, Inspirujący\n- **Wyposażenie:** dowództwo słynnego regimentu\n\n**4. Generał Najemników** (Mercenary General) – Złoto 3\n- **Cechy:** Zw\n- **Umiejętności:** Jeździectwo (Pegaz), Zastraszanie\n- **Talenty:** Kupiecka Szlachta, Majętny, Władcza Postura, Twardziel\n- **Wyposażenie:** dowództwo armii najemnej\n\n*Drugi poziom ma w źródle tylko 3 Talenty. W tabeli losowania Najemnik zastępuje Najemnika z podręcznika (Pod Bronią).*",
+    "refs": [
+      { "src": "supplement", "page": 36, "from": "Mercenary" }
+    ],
+    "see": ["supp-wstep", "talent-supp-wolna-kompania", "talent-supp-kupiecka-szlachta"]
+  },
+  {
+    "id": "profesja-supp-pistolier",
+    "title": "Pistolier (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "wojsko", "walka konna", "broń prochowa"],
+    "places": [],
+    "groups": ["wojownicy", "ludzie"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek z Imperium", "Ścieżka": "Ochotnik Pistolkorpsu (Srebro 1) → Pistolier (Srebro 5) → Forytarz Pistolkorpsu (Złoto 1) → Strzelec Wyborowy Pistolkorpsu (Złoto 2)", "Schemat Cech": "US, I, Zw – poziom 1; Int – poziom 2; Wt – poziom 3; SW – poziom 4", "W źródle": "Pistolier", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Wielu młodych szlachciców marzy o życiu rycerza, karmiąc się opowieściami o chwale; zamiast pokornie prosić o posadę giermka, wstępują do Pistolkorpsu, by jako pistolierzy wywalczyć sobie miejsce w zakonie rycerskim.* Prawie wszyscy umieją strzelać i jeździć (ci, co nie umieją, szybko zostają wyśmiani i odchodzą), ale szkolenie jest ciężkie, służba wymaga pracy godnej sług, a bitwy okazują się bardziej przerażające niż chwalebne – wielu wraca do domu. Pozostali, dla których pistolet staje się przedłużeniem ręki, zostają prawdziwymi pistolierami pod okiem doświadczonego forytarza i walczą jako szybka, groźna jazda. Większość zdobywa uznanie zakonu albo ginie gwałtownie. Forytarze to zahartowani weterani, którzy porzucili marzenia o chwale – zamiast krążyć wokół wroga wybierają dobrą pozycję, rusznicę powtarzalną i szybkiego konia. Najlepsi z nich, strzelcy wyborowi, znają zaawansowaną broń, ale opowieści o nich jest mało – kto tyle wytrwał, nie marzy już o sławie.\n\n**Pistolierzy i rycerze:** szlachcic może przejść z Pistoliera do profesji Rycerz tak, jakby był to następny poziom ścieżki – bez etapu giermka.\n\n**1. Ochotnik Pistolkorpsu** (Pistolkorp Volonteer) – Srebro 1\n- **Cechy:** US, I, Zw\n- **Umiejętności:** Opieka nad Zwierzętami, Oswajanie, Wiedza (Heraldyka), Broń Zasięgowa (Prochowa), Mocna Głowa, Hazard, Jeździectwo (Konie)\n- **Talenty:** Bitewny Refleks, Oburęczność, Błękitna Krew, Etykieta (Szlachta), Czytanie/Pisanie*\n- **Wyposażenie:** pistolet, napierśnik albo hełm płytowy Wyśmienity, koń wierzchowy z siodłem i rzędem\n\n**2. Pistolier** (Pistolkorp Pistolier) – Srebro 5\n- **Cechy:** Int\n- **Umiejętności:** Charyzma, Sztuka Przetrwania, Opanowanie, Występy (Gawędziarstwo), Broń Biała (Podstawowa), Broń Zasięgowa (Eksperymentalna)\n- **Talenty:** Błyskawiczny Strzał, Urodzony w Siodle, Z Bata, Dwie Bronie\n- **Wyposażenie:** napierśnik, hełm płytowy Wyśmienity, koń wierzchowy z siodłem i rzędem, para pistoletów\n\n**3. Forytarz Pistolkorpsu** (Pistolkorp Outrider) – Złoto 1\n- **Cechy:** Wt\n- **Umiejętności:** Zastraszanie, Percepcja, Język (Bitewny), Wiedza (Sztuka Wojenna)\n- **Talenty:** Strzelec Wyborowy, Etykieta (Żołnierze), Artylerzysta, Woltyżerka\n- **Wyposażenie:** rusznica powtarzalna, przybory do pielęgnacji\n\n**4. Strzelec Wyborowy Pistolkorpsu** (Pistolkorp Sharpshooter) – Złoto 2\n- **Cechy:** SW\n- **Umiejętności:** Broń Zasięgowa (Materiały Wybuchowe), Intuicja\n- **Talenty:** Celny Strzał, Szybki Refleks, Prosto Między Oczy, Szybkie Przeładowanie\n- **Wyposażenie:** broń zasięgowa z grupy Eksperymentalnej, przybory do pielęgnacji\n\n*W źródle Czytanie/Pisanie stoi wśród Umiejętności (to Talent).",
+    "refs": [
+      { "src": "supplement", "page": 37, "from": "Pistolier" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "talent-supp-gromrilowy-mur-tarcz",
+    "title": "Gromrilowy Mur Tarcz (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "walka", "tarcza"],
+    "facts": { "Maks.": "BWt", "Testy": "Broń Biała (Podstawowa) z gromrilową tarczą", "W źródle": "Gromril Shieldwall", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Stoisz niewzruszenie wobec wszystkiego, co chce zniszczyć ciebie i twoich pobratymców. Każdy atak trafiający w rękę trzymającą gromrilową tarczę ma Wadę **Tępa**.",
+    "refs": [
+      { "src": "supplement", "page": 38, "from": "Gromril Shieldwall" }
+    ],
+    "see": ["supp-wstep", "supp-wyposazenie"]
+  },
+  {
+    "id": "talent-supp-zelazna-broda",
+    "title": "Żelazna Broda (Talent, Supplement)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "zasady domowe", "podziemia", "wojsko"],
+    "facts": { "Maks.": "BSW", "Testy": "Dowodzenie pod ziemią", "W źródle": "Ironbeard", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Jesteś chwalebnym dowódcą podziemnych sił Żelaznych Łamaczy – nawet starzy władcy krasnoludów dwa razy pomyślą, zanim zakwestionują twoje zdanie o wojnie podziemnej. Pod ziemią wpływasz Testami Dowodzenia na **dziesięć razy więcej** osób, a dowodzone przez ciebie pod ziemią oddziały mają premię do wszystkich Testów równą liczbie wykupień (3 wykupienia = +3).",
+    "refs": [
+      { "src": "supplement", "page": 38, "from": "Ironbeard" }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "profesja-supp-lamacz-tarcz",
+    "title": "Łamacz Tarcz (Supplement)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zasady domowe", "podziemia", "wojsko"],
+    "places": [],
+    "groups": ["krasnoludy", "wojownicy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "krasnolud", "Ścieżka": "Rekrut Łamaczy Tarcz (Srebro 2) → Łamacz Tarcz (Srebro 5) → Żelazny Łamacz (Złoto 1) → Żelazny Smok (Złoto 2)", "Schemat Cech": "WW, Wt, SW – poziom 1; I – poziom 2; US – poziom 3; S – poziom 4", "W źródle": "Shieldbreaker", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "*Krasnoludy toczą większość walk pod ziemią i szkolą żołnierzy do boju w tunelach – Łamaczy Tarcz, którzy bronią twierdz przed zielonoskórymi i skavenami.* Najbardziej obiecujących i wytrwałych wybiera się do elitarnych **Żelaznych Łamaczy**, legendarnych nawet wśród krasnoludów; w najlepszych gromrilowych płytach mało co przełamie ich mur tarcz. W ich szeregach **Żelazne Smoki** z najlepszą bronią Gildii Inżynierów odpierają nadciągające fale i prowadzą kontrnatarcia, by potem znów schronić się za splecionymi gromrilowymi tarczami.\n\n**1. Rekrut Łamaczy Tarcz** (Shieldbreaker Recruit) – Srebro 2\n- **Cechy:** WW, Wt, SW\n- **Umiejętności:** Wspinaczka, Broń Biała (Podstawowa), Odporność, Opanowanie, Atletyka, Skradanie (Podziemia), Percepcja, Nawigacja\n- **Talenty:** Wyczulony Zmysł (Słuch), Tarczownik, Musztra, Walka w Ciasnocie\n- **Wyposażenie:** pełny pancerz skórzany, tarcza, broń ręczna\n\n**2. Łamacz Tarcz** (Shieldbreaker) – Srebro 5\n- **Cechy:** I\n- **Umiejętności:** Broń Zasięgowa (Kusza), Wiedza (Undgrin Ankor – Podziemna Droga), Występy (Gawędziarstwo), Mocna Głowa, Język (Bitewny), Tropienie\n- **Talenty:** Ogłuszenie, Nieubłagany, Nienawiść (Zielonoskórzy), Nienawiść (Skaveni)\n- **Wyposażenie:** pełna kolczuga\n\n**3. Żelazny Łamacz** (Ironbreaker) – Złoto 1\n- **Cechy:** US\n- **Umiejętności:** Wiedza (Skaveni), Wiedza (Zielonoskórzy), Dowodzenie, Broń Zasięgowa (Materiały Wybuchowe)\n- **Talenty:** Mistrz Walki, Gromrilowy Mur Tarcz, Żelazna Broda, Krzepki\n- **Wyposażenie:** gromrilowa zbroja płytowa, gromrilowa tarcza, gromrilowa broń ręczna\n\n**4. Żelazny Smok** (Irondrake) – Złoto 2\n- **Cechy:** S\n- **Umiejętności:** Broń Zasięgowa (Eksperymentalna), Zastraszanie\n- **Talenty:** Doświadczony Wędrowiec (Płonące Gruzy), Twardziel, Szybkie Przeładowanie, Strzał Przebijający\n- **Wyposażenie:** smocza rusznica, gromrilowa zbroja płytowa wypróbowana w kuźni",
+    "refs": [
+      { "src": "supplement", "page": 38, "from": "Shieldbreaker" }
+    ],
+    "see": ["supp-wstep", "talent-supp-gromrilowy-mur-tarcz", "talent-supp-zelazna-broda", "supp-wyposazenie"]
+  },
+  {
+    "id": "supp-wstep",
+    "title": "Supplement – fanowski dodatek z 32 profesjami (Leo Gunnemarsson)",
+    "category": "profesje",
+    "kind": "zasada",
+    "tags": ["profesje", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Fanowski dodatek do WFRP 4 ed.: **32 nowe ścieżki profesji** (po cztery w każdej klasie) z nowymi Talentami, Umiejętnościami, wierzchowcami, wyposażeniem i zaklęciami, nowe tabele losowania rasy i profesji oraz zasady gry Tileańczykiem (dwie profesje są tileańskie).\n\nSchematy Cech w źródle oznaczono słowami zamiast ikon: krzyż (Teutonic Cross) – poziom 1, czaszka – 2, tarcza – 3, skrzyżowane halabardy – 4.",
+    "refs": [
+      { "src": "supplement", "page": 2, "from": "About this supplement." }
+    ],
+    "see": ["supp-losowanie-profesji", "supp-tileanczycy"]
+  },
+  {
+    "id": "supp-losowanie-profesji",
+    "title": "Losowanie profesji (k100 wg rasy) – Supplement",
+    "category": "profesje",
+    "kind": "tabela",
+    "tags": ["profesje", "tworzenie postaci", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Zastępuje tabelę losowania profesji z podręcznika; obejmuje profesje z podręcznika, innych dodatków (np. Zakonnica, Wiedźma Żywopłotu) i nowe z tego dodatku (oznaczone *).\n\n| Klasa | Profesja | Człowiek (Reikland) | Człowiek (Tilea) | Krasnolud | Niziołek | Elf wysoki | Elf leśny |\n|---|---|---|---|---|---|---|---|\n| Uczeni | Aptekarz | 01 | 01 | 01 | 01 | 01–02 | – |\n|  | Zwiastun Zguby* | 02 | – | – | – | – | – |\n|  | Inżynier | 03 | 02–03 | 02–04 | 02 | – | – |\n|  | Pilot Wirnikowca* | – | – | 05 | – | – | – |\n|  | Prawnik | 04 | 04 | 06 | 03–04 | 03–06 | – |\n|  | Nekromanta* | 05 | 05 | – | – | – | – |\n|  | Zakonnica | 06–07 | 06–07 | – | – | – | – |\n|  | Lekarz | 08 | 08 | 07 | 05–06 | 07–08 | – |\n|  | Kapłan | 09–11 | 09–12 | – | – | – | – |\n|  | Uczony | 12–13 | 13–14 | 08–09 | 07–08 | 09–11 | 01 |\n|  | Uczony Miecza Hoetha* | – | – | – | – | 12–13 | – |\n|  | Czarodziej | 14 | – | – | – | 14–16 | – |\n| Mieszczanie | Agitator | 15 | 15 | 10 | 09–10 | – | – |\n|  | Rzemieślnik | 16–17 | 16–17 | 11–16 | 11–13 | 17–19 | 02–06 |\n|  | Żebrak | 18–19 | 18–19 | 17 | 14–16 | – | – |\n|  | Artysta Kanapki z Wielkiego Kraju* | – | – | – | 17–20 | – | – |\n|  | Kominiarz* | 20 | 20 | 18 | 21–23 | – | – |\n|  | Badacz | 21 | 21 | 19 | 24 | 20–21 | – |\n|  | Latarnik* | 22 | – | 20 | 25 | – | – |\n|  | Kupiec | 23 | 22 | 21–24 | 26–27 | 22–26 | – |\n|  | Szczurołap | 24 | 23–24 | 25 | 28 | – | – |\n|  | Obywatel Republiki* | – | 25 | – | – | – | – |\n|  | Mieszczanin | 25–26 | 26 | 26 | 29–31 | 27–28 | – |\n|  | Strażnik | 27 | 27 | 27–30 | 32–33 | 29 | – |\n| Dworzanie | Doradca | 28 | 28 | 31–32 | 34 | 30–31 | 07–10 |\n|  | Artysta | 29 | 29 | 33 | 35–36 | 32 | 11–14 |\n|  | Sługa Rodu Wampirów* | 30 | 30 | – | – | – | – |\n|  | Kupiec Tileańskiej Dynastii* | – | 31 | – | – | – | – |\n|  | Zwadźca | 31 | 32 | 34 | – | 33–34 | – |\n|  | Poseł | 32 | 33 | 35–36 | 37 | 35–37 | 15–21 |\n|  | Degustator* | 33 | 34 | – | 38–39 | 38 | – |\n|  | Szlachcic | 34 | – | 37 | – | 39–40 | 22–27 |\n|  | Służący | 35 | 35 | 38 | 40–42 | – | – |\n|  | Szpieg | 36 | 36 | 39 | 43 | 41–43 | 28–31 |\n|  | Pochlebca Tyrana* | 37 | 37 | – | 44–45 | – | – |\n|  | Namiestnik | 38 | 38 | 40–41 | 46 | 44–45 | – |\n| Pospólstwo | Poborca | 39 | 39 | 42 | 47 | – | – |\n|  | Klanowy Krasnolud* | – | – | 43–47 | – | – | – |\n|  | Wiedźma Żywopłotu | 40 | 40 | – | – | – | – |\n|  | Pasterz* | 41 | 41 | 48 | 48 | – | – |\n|  | Zielarz | 42 | 42 | – | 49–50 | 46–47 | 32–38 |\n|  | Koniarz* | 43 | 43 | – | 51 | – | – |\n|  | Łowca | 44 | 44 | 49 | 52 | 48–50 | 39–48 |\n|  | Górnik | 45 | 45 | 50–54 | 53 | – | – |\n|  | Mistyk | 46 | 46 | – | – | – | 48–52 |\n|  | Zwiadowca | 47 | 47 | 55 | 54 | 51–55 | 53–62 |\n|  | Niewolnik Skavenów* | 48 | 48 | 56 | 55 | 56 | 63 |\n|  | Chłop | 49–50 | 49–50 | 57 | 56–57 | – | – |\n| Wędrowcy | Łowca Nagród | 51 | 51 | 57–58 | 58 | 57–59 | 64 |\n|  | Woźnica | 52 | 52 | 59 | 59 | – | – |\n|  | Krasnoludzki Zwiadowca* | – | – | 60–62 | – | – | – |\n|  | Kuglarz | 53–54 | 53–54 | 63–64 | 60–61 | 60–62 | 65–66 |\n|  | Strażnik Pól* | – | – | – | 62–63 | – | – |\n|  | Biczownik | 55–56 | 55–56 | – | – | – | – |\n|  | Posłaniec | 57 | 57 | 65 | 64–65 | 63 | 67–69 |\n|  | Domokrążca | 58 | 58–59 | 66–67 | 66–67 | – | – |\n|  | Strażnik Dróg | 59 | 60 | 68 | 68 | – | – |\n|  | Śpiewak Zaklęć* | – | – | – | – | – | 70–74 |\n|  | Strażnik Dzikiej Puszczy* | – | – | – | – | – | 75–78 |\n|  | Łowca Czarownic | 60 | – | – | – | – | – |\n| Wodniacy | Przewoźnik | 61–62 | 61 | 69 | 69 | 64 | – |\n|  | Flisak | 63 | 62 | 70 | 70 | – | – |\n|  | Morska Straż Lothernu* | – | – | – | – | 65–69 | – |\n|  | Marynarz Floty Wojennej* | 64 | 63 | 71 | 71 | 70 | – |\n|  | Pirat* | 65 | 64–65 | 72 | 72 | 71 | – |\n|  | Strażnik Rzeczny | 66–67 | – | – | 73 | – | – |\n|  | Rybaczka | 68–69 | 66 | 73 | 74–76 | – | – |\n|  | Żeglarz | 70 | 67–68 | 74 | 77 | 72–79 | – |\n|  | Przemytnik | 71 | 69 | 75 | 78–81 | 80 | – |\n|  | Doker | 72–73 | 70–71 | 76–77 | 82 | – | – |\n|  | Nawigator z Tobaro* | – | 72–73 | – | – | – | – |\n|  | Pirat Rzeczny | 74 | 74 | 78 | – | – | 79 |\n| Łotry | Rajfur | 75–76 | 75–76 | – | 83–84 | 81–82 | – |\n|  | Szarlatan | 77 | 77 | – | 85 | 83–84 | – |\n|  | Paser | 78 | 78 | 79 | 86 | – | – |\n|  | Hazardzista* | 79 | 79 | – | 87 | – | – |\n|  | Rabuś Grobów | 80 | 80 | – | 88 | – | – |\n|  | Kryminalista* | 81 | 81 | – | 89 | 85 | – |\n|  | Banita | 82–83 | 82–83 | 80 | 90 | 86–87 | 80–85 |\n|  | Rekieter | 84 | 84 | 81 | 91 | – | – |\n|  | Uliczny Zabijaka* | 85 | 85 | 82 | 92 | 88 | – |\n|  | Złodziej | 86 | 86 | 83 | 93 | – | – |\n|  | Samozwańczy Mściciel* | 87 | 87 | 84 | 94 | – | – |\n|  | Czarownica | 88 | 88 | – | – | – | – |\n| Wojownicy | Kawalerzysta | 89 | 89–90 | – | – | 89–92 | 86–90 |\n|  | Wielki Miecz* | 90 | – | – | – | – | – |\n|  | Ochroniarz | 91–92 | 91–92 | 85–87 | 95–96 | 93–94 | 91–92 |\n|  | Rycerz | 93 | 93 | – | – | 95 | 93 |\n|  | Najemnik* | 94 | 94–96 | 88–89 | 97 | 96 | 94 |\n|  | Pistolier* | 95 | – | – | – | – | – |\n|  | Gladiator | 96 | 97 | 90 | 98 | 97 | 95–96 |\n|  | Oprych | 97 | 98 | 91 | – | 98 | – |\n|  | Łamacz Tarcz* | – | – | 92–93 | – | – | – |\n|  | Żołnierz | 98–99 | 99 | 94–96 | 99–100 | 99–100 | 97–100 |\n|  | Zabójca | – | – | 97–100 | – | – | – |\n|  | Kapłan Bitewny | 100 | 100 | – | – | – | – |\n\n*Kilka zakresów w źródle się powtarza albo ma luki (np. krasnolud 57 u Chłopa i Łowcy Nagród, elf leśny 48 u Łowcy i Mistyka; człowiek Tilea – brak 30 i 100 u Najemnika, 2 razy 98). Zapisano jak w źródle.*",
+    "refs": [
+      { "src": "supplement", "page": 3 },
+      { "src": "supplement", "page": 4 },
+      { "src": "supplement", "page": 5 },
+      { "src": "supplement", "page": 6 }
+    ],
+    "see": ["supp-wstep"]
+  },
+  {
+    "id": "supp-wyposazenie",
+    "title": "Rozszerzona zbrojownia: gromril, ithilmar i Wielki Miecz Hoetha (Supplement)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["wyposażenie", "broń", "pancerz", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "**Zalety metali.** Zamiast liczyć je jak zwykłą Zaletę przy wycenie, zmieniają koszt jak niżej. Domyślnie tylko przedmioty z metalu (kolczuga – tak, skóra – nie).\n\n- **Gromril** (cena ×10) – najtrwalszy metal świata. Przedmiot ma automatycznie 5 razy Zaletę Wytrzymały (można dokupić więcej). Pancerz: +1 PP, którego nie można poświęcić na zignorowanie Trafienia Krytycznego. Broń: 7 razy Wytrzymały; Zaleta Tarcza +1.\n- **Gromril wypróbowany w kuźni** (cena ×20, tylko pełne pancerze) – ze zbiorem run chroniących przed alchemicznymi płomieniami Żelaznych Smoków. Ma też Zaletę Gromril. Ataki ogniem trafiające w ten pancerz mają Wadę Tępa, a noszący co Turę usuwa tyle Stanów Podpalenie, ile wynosi PP pancerza.\n- **Ithilmar** (cena ×3) – mocny jak stal, ale znacznie lżejszy, tylko z Ulthuanu. Obc. ÷3 (w dół, min. 1). Pancerz: kara do Skradania o połowę. Broń: −1 Obrażenie, ale Zaleta Płynna. Kropierz z ithilmaru może mieć tę Zaletę; pierwszy taki kropierz nie liczy się do udźwigu wierzchowca.\n\n**Wielki Miecz Hoetha** – stalowe miecze Hoetha, doskonalsze nawet od dzieł kapłanów Vaula; Broń Biała (Dwuręczna), dwuręczna; jako stalowe i idealnie wyważone nie mogą mieć Zalet metali.\n\n| Cena | Obc. | Dostępność | Długość | Obrażenia | Zalety i Wady |\n|---|---|---|---|---|---|\n| 20 ZK | 3 | Egzotyczna | Długa* | +BS+5 | Przebijająca, Parująca, Precyzyjna, Płynna |\n\n**Płynna** (Zaleta) – broń wykorzystuje rozpęd do płynnych ruchów i groźnych wypadów: jeśli w poprzedniej Turze trafiła, jej Długość liczy się o stopień większa. Broń Płynna nigdy nie jest też Powolna (Płynna ma pierwszeństwo).",
+    "refs": [
+      { "src": "supplement", "page": 39, "from": "Metal Qualities" }
+    ],
+    "see": ["dpg-gromril", "hpg-pancerz-ithilmarowy", "supp-bron-zasiegowa"]
+  },
+  {
+    "id": "supp-bron-zasiegowa",
+    "title": "Rozszerzona broń zasięgowa: broń inżynieryjna krasnoludów, bomby, elfie balisty i amunicja (Supplement)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["wyposażenie", "broń", "broń zasięgowa", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "**Eksperymentalna (inżynieryjna):**\n\n| Broń | Cena | Obc. | Dostępność | Zasięg | Obrażenia | Zalety i Wady |\n|---|---|---|---|---|---|---|\n| Działko siarkowe | – | – | część wirnikowca | 25 | +10 | Podmuch Alchemicznej Furii, Przekłuwająca, Wielostrzał (6), Przeładowanie (12), uzbrojenie wirnikowca |\n| Klekotnica | – | – | część bombowca | 50 | +9 | Wielostrzał (12), Przeładowanie (12), uzbrojenie wirnikowca |\n| Smocza rusznica | 25 ZK | 4 | Egzotyczna | 25 | +10 | Podmuch Alchemicznej Furii, Przekłuwająca, Wielostrzał (3), Przeładowanie (6) |\n| Smoczy pistolet | 30 ZK | 2 | Egzotyczna | 20 | +9 | Podmuch Alchemicznej Furii, Przekłuwająca, Pistolet, Wielostrzał (2), Przeładowanie (4) |\n| Działko parowe | – | – | część wirnikowca | 5 | +6 | Odłamkowa (5), Przekłuwająca, uzbrojenie wirnikowca, specjalna amunicja |\n| Torpeda Trollowego Młota | 40 ZK | 4 | Egzotyczna | 50 | +18 | Druzgocząca, Nadziewająca, Przeładowanie (5), specjalna amunicja |\n\n**Materiały wybuchowe:**\n\n| Broń | Cena | Obc. | Dostępność | Zasięg | Obrażenia | Zalety i Wady |\n|---|---|---|---|---|---|---|\n| Bomba żużlowa (Cinderblast) | 6 ZK | 0 | Egzotyczna | BS | +12 | Przekłuwająca, Odłamkowa (5), Niebezpieczna, Druzgocząca |\n| Bomba zrzutowa | 6 ZK | 2 | Rzadka | specjalny | +12 | Przekłuwająca, Odłamkowa (5), Niebezpieczna, Druzgocząca, zrzucana, uzbrojenie wirnikowca |\n| Pogromca Uraz | 12 ZK | 6 | Egzotyczna | specjalny | – | Przekłuwająca, Odłamkowa (3k10), Niebezpieczna, Druzgocząca, zrzucana, uzbrojenie wirnikowca |\n\n**Elfie balisty:**\n\n| Broń | Cena | Obc. | Dostępność | Zasięg | Obrażenia | Zalety i Wady |\n|---|---|---|---|---|---|---|\n| Balista Orle Oko | 20 ZK | 5 | Egzotyczna | 80 | +11 | Przekłuwająca, Nadziewająca, Celna, Załoga (2) |\n| Balista Orli Szpon | 25 ZK | 6 | Egzotyczna | 200 | +18 | Przekłuwająca, Nadziewająca, Celna, Załoga (2), balista powtarzalna |\n| — nabita wielostrzałowo | – | – | – | 175 | +9 | Przekłuwająca, Nadziewająca, Celna, Załoga (2), Wielostrzał (6) |\n\n**Nowe Zalety:**\n\n- **Podmuch Alchemicznej Furii** – oprócz Obrażeń cel dostaje 2 Stany Podpalenie; amunicja zawsze „kanister ognia alchemicznego”.\n- **Załoga (X)** – przy X członkach załogi przeładowujących broń ma ona bazowe Przeładowanie; każdy brakujący – Przeładowanie +1 (bez Przeładowania – staje się Przeładowanie (2)).\n- **Uzbrojenie wirnikowca** – tylko jako część krasnoludzkiej machiny latającej (wg MG – też w innych stanowiskach).\n- **Zrzucana** – bez zasięgu, tylko na wrogów bezpośrednio pod spodem.\n- **Balista powtarzalna** – przy przeładowaniu, mając odpowiednią amunicję, można nabić ją według profilu „nabita wielostrzałowo”.\n- **Specjalna amunicja** – tylko amunicja przeznaczona dla tej broni (np. broń eksperymentalna tej kategorii nie strzela pociskiem i prochem).\n\n**Amunicja:**\n\n| Amunicja | Do | Cena | Obc. | Dostępność | Zasięg | Obrażenia | Zalety |\n|---|---|---|---|---|---|---|---|\n| Kanister alchemiczny (3) | broń z Podmuchem Alchemicznej Furii | 4 ZK | – | Egzotyczna | jak broń | – | – |\n| Woda (5) | działko parowe | 1 p | 2 | Powszechna | jak broń | – | – |\n| Tani alkohol (2) | działko parowe | 8 s | 1 | Powszechna | jak broń | +2 | – |\n| Torpeda Trollowego Młota | torpeda | 10 ZK | 1 | Egzotyczna | – | – | – |\n| Duży bełt | elfie balisty | 1 ZK | 1 | Rzadka | jak broń | – | – |\n| Bełt z ithilmaru | elfie balisty | 3 ZK | – | Egzotyczna | ×2 | −1 | – |\n| Małe bełty (6) | elfie balisty | 1 ZK | 1 | Rzadka | jak broń | – | pozwalają nabić wielostrzałowo, jeśli broń ma tę zasadę |",
+    "refs": [
+      { "src": "supplement", "page": 40, "from": "Ranged Weapons Expanded" },
+      { "src": "supplement", "page": 41, "from": "Ranged Weapons Qualities" }
+    ],
+    "see": ["supp-wyposazenie", "supp-pojazdy"]
+  },
+  {
+    "id": "supp-pojazdy",
+    "title": "Nowe pojazdy: wirnikowiec, bombowiec, Jastrzębi Okręt, Niebolotnia, trupi wóz (Supplement)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["wyposażenie", "okręty", "inżynieria", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "„Wyposażenie” – uzbrojenie i inne rzeczy wliczone w cenę; udźwig jest dodatkowy.\n\n| Pojazd | Cena | Dostępność | Udźwig | Wyposażenie | Umiejętność | Załoga |\n|---|---|---|---|---|---|---|\n| Trupi wóz | specjalna | specjalna | 30 | – | Powożenie | 1 mistrz trupiego wozu i co najmniej 6 zombie |\n| Bombowiec wirnikowy | 600 ZK | Egzotyczna | 60 | klekotnica, 8 bomb Pogromca Uraz | Latanie (Bombowiec) | 1 pilot |\n| Wirnikowiec | 400 ZK | Egzotyczna | 20 | działko parowe albo siarkowe, bomba zrzutowa | Latanie (Wirnikowiec) | 1 pilot |\n| Jastrzębi Okręt | 1500 ZK | Egzotyczna | 900 | dwie burty po 6 balist Orli Szpon i 6 Orle Oko, na dziobie 1 Orli Szpon i 4 Orle Oko | Żeglarstwo (Jastrzębi Okręt) | 70 żołnierzy Morskiej Straży Lothernu |\n| Niebolotnia | 225 ZK | Egzotyczna | 30 | balista Orle Oko | Żeglarstwo (Niebolotnia) | 2 żołnierzy Morskiej Straży Lothernu |\n\n- **Trupi wóz** – przeklęte narzędzie nekromanty; zdobywa się go, odnajdując i odprawiając właściwy rytuał albo zabijając poprzedniego mistrza i zajmując jego miejsce. Profil – osobny wpis.\n- **Bombowiec wirnikowy** – cięższa wersja wirnikowca, większy ładunek; spala około pinty spirytusu na 2 minuty lotu.\n- **Wirnikowiec** – cud krasnoludzkiej inżynierii, mały silnik na mocny alkohol; około pinty na 10 minut lotu.\n- **Jastrzębi Okręt** – okręt liniowy floty wysokich elfów, dobrze uzbrojony i zwrotny.\n- **Niebolotnia** – z magicznego drewna unoszącego się na Wiatrach Magii, ciągnięta przez roki Szybkopióre.",
+    "refs": [
+      { "src": "supplement", "page": 42, "from": "New Vehicles" }
+    ],
+    "see": ["umiejetnosc-supp-latanie", "stwor-supp-trupi-woz", "supp-bron-zasiegowa"]
+  },
+  {
+    "id": "supp-zwierzeta",
+    "title": "Nowe zwierzęta i wierzchowce – ceny (Supplement)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["zwierzęta", "wierzchowce", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "| Zwierzę | Cena | Obc. | Dostępność | Udźwig |\n|---|---|---|---|---|\n| bydło | 4 ZK | – | Powszechna | – |\n| koza | 1 ZK | – | Powszechna | – |\n| Piekielny Rumak | – | – | wskrzeszany nekromancją | 16 |\n| merwyrm | pakt z Mathlannem – często za cenę życia, w zamian za chwilowy sojusz | – | Egzotyczna | 35 |\n| koszmar | – | – | wskrzeszany nekromancją | 22 |\n| pegaz | 300 ZK | – | Rzadka | 14 |\n| królewski pegaz | 400 ZK* | – | Egzotyczna | 20 |\n| owca | 1 ZK | – | Powszechna | – |\n| owczarek | 2 ZK | 5 | Rzadka | – |\n| szkieletowy rumak | – | – | wskrzeszany nekromancją | 15 |\n| rok Szybkopióry | 250 ZK | – | Egzotyczna | 8 |\n| świnia | 10 s | – | Powszechna | – |\n\n*Prócz złota – przysięga wasalna wobec księcia Bretonii (albo króla).",
+    "refs": [
+      { "src": "supplement", "page": 43, "from": "New Animals" }
+    ],
+    "see": ["stwor-supp-piekielny-rumak", "stwor-supp-merwyrm", "stwor-supp-koszmar", "stwor-supp-krolewski-pegaz", "stwor-supp-szkieletowy-rumak", "stwor-supp-rok-szybkopiory"]
+  },
+  {
+    "id": "stwor-supp-piekielny-rumak",
+    "title": "Piekielny Rumak (Supplement)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "zwierzęta", "zasady domowe", "ożywieńcy"],
+    "places": [],
+    "facts": { "W źródle": "Hellsteed", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Szczególny rodzaj koszmaru: na pierwszy rzut oka jak skrzydlaty, makabrycznie opancerzony koń, ale „ozdoby” pancerza to części samego potwora – łuski i kolce; nietoperze skrzydła kończą się okrutnymi szponami.\n\n*Premia WW z Wyszkolenia (Bojowy) wliczona w profil.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 45 | – | 48 | 45 | 20 | 32 | – | 8 | 12 | 4 | 26 |\n\n**Cechy:** Pancerz (1), Zwierzęcy, Widzenie w Mroku, Strach (2), Latanie (100), Staje Dęba, Rozmiar (Duży), Długi Krok, Wyszkolony (Bojowy*), Ożywieniec, Niewrażliwość na Psychologię\n\n**Opcjonalne:** Ugryzienie (6), Furia, Twardziel, Rogi (7), Żarłoczny, Atak Ogonem (4), Wyszkolony (Złamany, Magia, Wierzchowiec), Wampiryczny, Szał Bojowy",
+    "refs": [
+      { "src": "supplement", "page": 43, "from": "Hellsteed" }
+    ],
+    "see": ["supp-zwierzeta"]
+  },
+  {
+    "id": "stwor-supp-merwyrm",
+    "title": "Merwyrm (Supplement)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "zwierzęta", "zasady domowe", "morze"],
+    "places": [],
+    "facts": { "W źródle": "Merwyrm", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Potężne morskie stworzenia związane z elfim bogiem Mathlannem. Biada tym, którzy muszą z nimi walczyć – są ogromne i brutalne, a przy tym mają nienaturalną grację i szybkość.\n\n*Do czasu własnej Tradycji Mathlanna – Tradycja Mananna.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 9 | 65 | – | 65 | 65 | 65 | 45 | 15 | 30 | 70 | 5 | 85 |\n\n**Cechy:** Pancerz (5), Ugryzienie +10, Widzenie w Ciemności, Rozmiar (Ogromny), Atak Ogonem +10, Niewrażliwość (Woda), Ziemnowodny, Groza\n\n**Opcjonalne:** Wyszkolony (Wierzchowiec), Szybki, Przebiegły, Cuda (Mathlann*), Ochrona (9)",
+    "refs": [
+      { "src": "supplement", "page": 44, "from": "Merwyrm" }
+    ],
+    "see": ["supp-zwierzeta", "talent-supp-blogoslawiony-przez-mathlanna"]
+  },
+  {
+    "id": "stwor-supp-koszmar",
+    "title": "Koszmar (Supplement)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "zwierzęta", "zasady domowe", "ożywieńcy"],
+    "places": [],
+    "facts": { "W źródle": "Nightmare", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Zbiorcza nazwa wielu wykrzywionych ożywionych rumaków, na których do boju ruszają wampiry i nekromanci – zawsze brutalnych i zabójczych.\n\n*Premia WW wliczona w profil.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 45 | – | 48 | 45 | 20 | 32 | – | 8 | 12 | 4 | 26 |\n\n**Cechy:** Zwierzęcy, Widzenie w Mroku, Strach (2), Staje Dęba, Rozmiar (Duży), Długi Krok, Wyszkolony (Bojowy*), Ożywieniec, Niewrażliwość na Psychologię\n\n**Opcjonalne:** Ugryzienie (6), Furia, Twardziel, Rogi (7), Żarłoczny, Wyszkolony (Złamany, Magia, Wierzchowiec), Wampiryczny, Szał Bojowy",
+    "refs": [
+      { "src": "supplement", "page": 44, "from": "Nightmare" }
+    ],
+    "see": ["supp-zwierzeta"]
+  },
+  {
+    "id": "stwor-supp-krolewski-pegaz",
+    "title": "Królewski Pegaz (Supplement)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "topic": "stwor-pegazy",
+    "tags": ["wierzchowce", "zwierzęta", "zasady domowe"],
+    "places": ["bretonnia"],
+    "facts": { "W źródle": "Royal Pegasus", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Cenione, rasowe wierzchowce Bretonii – książęta z dumą dosiadają ich w bitwie; prawie nikt poza bretońskimi szlachcicami ich nie dosiada.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 40 | – | 50 | 45 | 35 | 50 | – | 25 | 40 | 10 | 38 |\n\n**Cechy:** Latanie (100), Rozmiar (Duży), Długi Krok, Broń +8\n\n**Opcjonalne:** Wyszkolony (Złamany, Zaprzęgowy, Magia, Wierzchowiec, Bojowy)",
+    "refs": [
+      { "src": "supplement", "page": 44, "from": "Royal Pegasus" }
+    ],
+    "see": ["supp-zwierzeta", "stwor-pegazy"]
+  },
+  {
+    "id": "stwor-supp-szkieletowy-rumak",
+    "title": "Szkieletowy Rumak (Supplement)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "zwierzęta", "zasady domowe", "ożywieńcy"],
+    "places": [],
+    "facts": { "W źródle": "Skeletal Steed", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Niewiele więcej niż końskie kości, którym przywrócono bieg.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 45 | – | 48 | 45 | 20 | 32 | – | 8 | 12 | 4 | 26 |\n\n**Cechy:** Widzenie w Mroku, Strach (1), Staje Dęba, Rozmiar (Duży), Długi Krok, Ożywieniec, Niestabilny, Niewrażliwość na Psychologię",
+    "refs": [
+      { "src": "supplement", "page": 45, "from": "Skeletal Steed" }
+    ],
+    "see": ["supp-zwierzeta"]
+  },
+  {
+    "id": "stwor-supp-rok-szybkopiory",
+    "title": "Rok Szybkopióry (Supplement)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "zwierzęta", "zasady domowe"],
+    "places": [],
+    "facts": { "W źródle": "Swiftfeather Roc", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Przypomina Wielkie Orły z Ulthuanu, ale nie ma ich intelektu – imponująca bestia, ale tylko zwierzę.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2 | 55 | – | 42 | 35 | 41 | 26 | – | 10 | 23 | 10 | 22 |\n\n**Cechy:** Latanie (90), Rozmiar (Duży), Broń +8, Zwierzęcy, Wyszkolony (Magia)\n\n**Opcjonalne:** Wyszkolony (Złamany, Zaprzęgowy, Bojowy)",
+    "refs": [
+      { "src": "supplement", "page": 45, "from": "Swiftfeather Roc" }
+    ],
+    "see": ["supp-zwierzeta"]
+  },
+  {
+    "id": "stwor-supp-trupi-woz",
+    "title": "Trupi Wóz (Supplement)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "zwierzęta", "zasady domowe", "ożywieńcy", "nekromancja"],
+    "places": [],
+    "facts": { "W źródle": "Corpsecart", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Przeklęte pojazdy niesione przez hordy niespokojnych zmarłych – zombie pchają wóz i rozszarpują każdego, kto podejdzie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | – | – | – | 80 | 10 | 10 | – | – | – | – | 66 |\n\n**Cechy:** Kontrola Mistrza Trupiego Wozu, Hordy Zombie, Regeneracja (3), Pancerz (1)\n\n**Opcjonalne:** Nieświęty Kamień Przyciągania, Złowrogi Ogień\n\n- **Kontrola Mistrza Trupiego Wozu** – wóz zawsze może testować WW, US, S, Zr, Int, SW i Ogd mistrza (albo, jeśli mistrz woli, cechy zombie). Gdy mistrz zginie – testuje cechami zombie i co Rundę traci k10 Żywotności, bo więź słabnie.\n- **Hordy Zombie** – co Rundę w walce wręcz k10+2 ataków cechami zombie, dowolnie rozdzielanych między walczących z wozem.\n- **Nieświęty Kamień Przyciągania** – ożywieńcy w promieniu 30 m zyskują Regenerację (1).\n- **Złowrogi Ogień** – zaklęcia z innej Tradycji niż Nekromancja rzucane w promieniu 120 m mają −1 PS.",
+    "refs": [
+      { "src": "supplement", "page": 45, "from": "Corpsecart" }
+    ],
+    "see": ["supp-zwierzeta", "talent-supp-mistrz-trupiego-wozu", "supp-pojazdy"]
+  },
+  {
+    "id": "supp-artefakty-nekromanckie",
+    "title": "Artefakty nekromanckie (Supplement)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Dziewięć artefaktów związanych z nekromancją – każdy ma osobny wpis: Skabscrath, Nocny Całun, Sztandar Kurhanów, Wyjący Sztandar, Czarny Periapt, Kostur Potępienia, Przeklęta Księga Har-ak Imana, Księga Arkhana, Pręt Płonącej Śmierci.",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "Necromantic Artefacts" }
+    ],
+    "see": ["artefakt-supp-skabscrath", "artefakt-supp-czarny-periapt", "artefakt-supp-ksiega-arkhana"]
+  },
+  {
+    "id": "artefakt-supp-skabscrath",
+    "title": "Skabscrath (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "Skabscrath", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Legendarne ostrze nieumarłego najemnika Ennia Mordiniego, nieustannie migoczące bladym płomieniem. Nie można go schować ani odłożyć, nie odbierając życia – inaczej wysysa życie właściciela: trwale −1 Żywotności; przy 0 właściciel zostaje zniszczony ciałem i duszą (nie ratuje go nawet Punkt Przeznaczenia). Ostrze ma mroczny umysł: dobyte wypełnia powietrze krzykiem poległych, który właściciel kieruje na wroga. W walce wręcz zadaje **+BS+BSW+4**, Zaleta Nadziewająca; dobyte daje Cechę **Upiorne Wycie**. Przy każdym dobyciu właściciel dostaje 1 Punkt Zepsucia bez Testu.",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "Skabscrath" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "artefakt-supp-nocny-calun",
+    "title": "Nocny Całun (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "The Nightshroud", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Utkany z szat pogrzebowych króla Pharatohepa i nasączony krwią czarowników – w tym świecie istnieje go niewiele. Aura mroku smaga mackami cienia każdego, kto ośmieli się uderzyć noszącego. Pancerz: 1 PP na wszystkich lokacjach, nie łączy się z innym. Ataki wręcz na noszącego mają Zalety **Powolna** i **Niebezpieczna**. Noszący: −20 do Charyzmy, Plotkowania i Dowodzenia, +10 do Skradania i Zastraszania; zawsze spowija go ciemność, co w złych warunkach (np. w biały dzień) przyciąga uwagę.",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "The Nightshroud" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "artefakt-supp-sztandar-kurhanow",
+    "title": "Sztandar Kurhanów (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "Banner of the Barrows", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Podobno utkany z wiatru i zimna w zamierzchłych czasach – powietrze wokół jest mroźne, sztandar zawsze łopocze w nienaturalnym wietrze, którego wycie przypomina krzyk bólu. Dawna moc i symbolika są nieznane, ale upiory Imperium odpowiadają na jego znaki. Każdy upiór walczący pod nim zyskuje 1 Przewagę na Rundę, a każdy walczący z takim upiorem traci 1 Przewagę na Rundę.",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "Banner of the Barrows" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "artefakt-supp-wyjacy-sztandar",
+    "title": "Wyjący Sztandar (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "The Screaming Banner", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Z postrzępionej tkaniny słychać zawodzenie umarłych i konających – słuchający rozpoznają głosy bliskich poległych na wojnie, błagających o ulgę. Kto zetknie się ze sztandarem: Test Opanowania (−20), porażka – Zepsucie Psychiczne. Sztandar wywołuje **Strach (X)**, gdzie X = liczba bliskich przyjaciół i krewnych postaci, którzy zginęli w bitwie albo zostali zamordowani.",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "The Screaming Banner" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "artefakt-supp-czarny-periapt",
+    "title": "Czarny Periapt (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "Black Periapt", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Klejnot tej wielkości jest bardzo cenny, ale pełnię mocy pokazuje dopiero w rękach czarującego. Przy Teście Splatania Magii można zmagazynować w nim PS – najwyżej 10. Zmagazynowane PS nie przepadają i można ich użyć przy rzucaniu zaklęcia.",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "Black Periapt" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "artefakt-supp-kostur-potepienia",
+    "title": "Kostur Potępienia (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "The Staff of Damnation", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Skąpany we krwi zdradzieckiego nekromanty Ulbrechta Trzykroć Przeklętego, wycięty z poczerniałego rdzenia drzewa wisielca, obwiązany kośćmi morderców. Nekromanta, który go dzierży, zna zaklęcie poniżej. Może je też zapamiętać na stałe – wtedy od razu dostaje 6 Punktów Zepsucia.\n\n**Klątwa Wisielca** – PZ 10, Zasięg 30 m, Cel: wszyscy sprzymierzeni ożywieńcy w zasięgu, Czas: natychmiast. Każdy objęty ożywieniec natychmiast atakuje poza kolejnością Inicjatywy (nie zmienia to jego późniejszych Akcji).",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "The Staff of Damnation" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "artefakt-supp-przekleta-ksiega-har-ak-imana",
+    "title": "Przeklęta Księga Har-ak Imana (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "The Cursed Book of Har-ak Iman", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Autor uchodzi za najbardziej zdeprawowanego człowieka w historii – jego mroczna obecność czuć w księdze. Właściciel może rzucać (i zapamiętać) jak zaklęcia Nekromancji: Wir Dusz (Śmierć), Gwiezdny Pech (Niebiosa), Sieć Amyntoka (Światło), Duszące Cienie i Mamiący Miazmat (Cienie), Zarazę, Klątwę Okaleczającego Bólu i Klątwę Pecha (Czarownictwo). Rzucając z księgi niezapamiętane zaklęcie, nie podwaja PZ – zamiast tego zaklęcie znika ze stron i wraca przy najbliższej pełni Morrsliba (jeśli Morrslib jest w pełni, nie znika).",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "The Cursed Book of Har-ak Iman" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "artefakt-supp-ksiega-arkhana",
+    "title": "Księga Arkhana (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "Book of Arkhan", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Podobno należała do osławionego porucznika Nagasha, Arkhana Czarnego. Kto czyta staronehekharski, znajdzie w niej wszystkie zaklęcia Nekromancji z podręcznika. Trzymając ją, raz na Rundę może za darmo rzucić **Wezwanie Vanhela** – jak udany Test z 3 PS i BInt 3 dla efektu; zaklęcie można rozproszyć.",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "Book of Arkhan" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "artefakt-supp-pret-plonacej-smierci",
+    "title": "Pręt Płonącej Śmierci (Supplement)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["artefakty", "nekromancja", "zasady domowe"],
+    "facts": { "W źródle": "Rod of Flaming Death", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Kostur zwieńczony czaszką z płonącymi magicznym ogniem oczami i bezustannie kłapiącymi szczękami. Raz na minutę rzuca **Pożogę Zagłady U’zhula** – jak sukces z 4 PS i SW 40. Gdy dzierżący wyrzuci Pecha, pręt natychmiast rzuca to zaklęcie na losową żywą istotę w zasięgu.",
+    "refs": [
+      { "src": "supplement", "page": 46, "from": "Rod of Flaming Death" }
+    ],
+    "see": ["supp-artefakty-nekromanckie"]
+  },
+  {
+    "id": "supp-magia-wysoka",
+    "title": "Wysoka Magia – atrybut Tradycji (Supplement)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "hpg-wysoka-magia",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "**Atrybut:** przy każdym rzuceniu Wysokiej Magii możesz dać sobie albo jednemu celowi zaklęcia Cechę **Ochrona (9)** na 1 Rundę. Za każdą inną Tradycję, z której rzucałeś zaklęcia w ciągu ostatnich BSW godzin, **+10** do Splatania i Rzucania Wysokiej Magii (np. Śmierć, Cienie i Światło = +30).\n\nZaklęcia: Zgaszenie Duszy, Wysysanie Magii, Apoteoza, Dłoń Chwały, Krok Między Światami, Nawałnica, Tajemne Rozkucie, Ognista Konwokacja – wszystkie mają oficjalne wersje w Podręczniku Gracza Wysokich Elfów (te są wariantami).",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "High Magic" }
+    ],
+    "see": ["hpg-wysoka-magia", "talent-supp-tkacz-wysokiej-magii"]
+  },
+  {
+    "id": "zaklecie-supp-zgaszenie-duszy",
+    "title": "Zgaszenie Duszy (Wysoka Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-hpg-zgaszenie-duszy",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "10", "Zasięg": "SW m", "Cel": "Obszar (BSW + PS m)", "Czas": "natychmiast", "W źródle": "Soul Quench", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Wybuch białego światła wygania duchy, których dotknie. Magiczny pocisk, Obrażenia +10, każdy trafiony dostaje Stan **Oszołomienie**; trafieni wszyscy w obszarze. Przeciw demonom – podwójne Obrażenia.",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "Soul Quench" }
+    ],
+    "see": ["supp-magia-wysoka", "zaklecie-hpg-zgaszenie-duszy"]
+  },
+  {
+    "id": "zaklecie-supp-wysysanie-magii",
+    "title": "Wysysanie Magii (Wysoka Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-hpg-wysysanie-magii",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "8", "Zasięg": "SW m", "Cel": "jedna istota albo przedmiot", "Czas": "BSW Rund", "W źródle": "Drain Magic", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Mały wir antymagii uspokaja pole bitwy. Wszystkie zaklęcia i magiczne efekty na celu natychmiast się kończą, a cel na czas zaklęcia ma Talent **Odporność na Magię**.",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "Drain Magic" }
+    ],
+    "see": ["supp-magia-wysoka", "zaklecie-hpg-wysysanie-magii"]
+  },
+  {
+    "id": "zaklecie-supp-apoteoza",
+    "title": "Apoteoza (Wysoka Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-hpg-apoteoza",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "11", "Zasięg": "SW m", "Cel": "jedna istota", "Czas": "BSW Rund", "W źródle": "Apotheosis", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Fale czystej magii wzmacniają sojusznika: odzyskuje całą utraconą Żywotność i na czas zaklęcia ma Talent **Straszny**.",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "Apotheosis" }
+    ],
+    "see": ["supp-magia-wysoka", "zaklecie-hpg-apoteoza"]
+  },
+  {
+    "id": "zaklecie-supp-dlon-chwaly",
+    "title": "Dłoń Chwały (Wysoka Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-hpg-dlon-chwaly",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "12", "Zasięg": "SW m", "Cel": "jedna istota", "Czas": "BSW Rund", "W źródle": "Hand of Glory", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Prostym znakiem czarodziej daje sojusznikowi dawną potęgę: cel zwiększa WW, US, I i Zw łącznie o wartość SW czarującego (podział wg czarującego). Nie można korzystać z kilku Dłoni Chwały naraz.",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "Hand of Glory" }
+    ],
+    "see": ["supp-magia-wysoka", "zaklecie-hpg-dlon-chwaly"]
+  },
+  {
+    "id": "zaklecie-supp-krok-miedzy-swiatami",
+    "title": "Krok Między Światami (Wysoka Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-hpg-krok-miedzy-swiatami",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "14", "Zasięg": "SW m", "Cel": "jedna istota", "Czas": "BSW Rund", "W źródle": "Walk Between Worlds", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Sojusznik na chwilę kroczy nieśmiertelnymi ścieżkami: do początku następnej Tury czarującego ma Cechę **Eteryczny**, a zaraz po rzuceniu może wykonać darmowy Ruch.",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "Walk Between Worlds" }
+    ],
+    "see": ["supp-magia-wysoka", "zaklecie-hpg-krok-miedzy-swiatami"]
+  },
+  {
+    "id": "zaklecie-supp-nawalnica",
+    "title": "Nawałnica (Wysoka Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-hpg-nawalnica",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "10", "Zasięg": "SW m", "Cel": "Obszar (BSW + PS m)", "Czas": "BSW Rund", "W źródle": "Tempest", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Bez ostrzeżenia nad wrogiem rozpętuje się burza ośmiu wiatrów: każdy w obszarze dostaje Obrażenia jak od pocisku +8, ma **−20 do ataków** do końca Tury lub dopóki jest w burzy i nie może latać. Strefa utrzymuje się BSW Rund.",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "Tempest" }
+    ],
+    "see": ["supp-magia-wysoka", "zaklecie-hpg-nawalnica"]
+  },
+  {
+    "id": "zaklecie-supp-tajemne-rozkucie",
+    "title": "Tajemne Rozkucie (Wysoka Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-hpg-tajemne-rozkucie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "16", "Zasięg": "SW m", "Cel": "jeden magiczny przedmiot", "Czas": "trwały", "W źródle": "Arcane Unforging", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Magia rozkucia mknie z wyciągniętych dłoni – cel zostaje całkowicie zniszczony.",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "Arcane Unforging" }
+    ],
+    "see": ["supp-magia-wysoka", "zaklecie-hpg-tajemne-rozkucie"]
+  },
+  {
+    "id": "zaklecie-supp-ognista-konwokacja",
+    "title": "Ognista Konwokacja (Wysoka Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-hpg-ognista-konwokacja",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Wysoka Magia", "PZ": "18", "Zasięg": "SW m", "Cel": "jedna istota", "Czas": "specjalny", "W źródle": "Fiery Convocation", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Jedno tajemne słowo – i ogień pożera ciało. Cel od razu dostaje 1 Stan Podpalenie; dopóki czarujący nie rzuci innego zaklęcia albo Konwokacja nie zostanie rozproszona, cel dostaje BSW czarującego Stanów Podpalenie na początku każdej Rundy czarującego i na początku każdej swojej.",
+    "refs": [
+      { "src": "supplement", "page": 47, "from": "Fiery Convocation" }
+    ],
+    "see": ["supp-magia-wysoka", "zaklecie-hpg-ognista-konwokacja"]
+  },
+  {
+    "id": "supp-magia-mroczna",
+    "title": "Mroczna Magia – atrybut Tradycji (Supplement)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "chaos", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "**Atrybut:** zapamiętaj każdego wroga, który zadał ci Obrażenia – do końca tygodnia zadajesz temu konkretnemu osobnikowi (nie całemu gatunkowi) **+2 Obrażenia**. Za każdą Ranę ponad maksimum **+4** do Splatania i Rzucania Mrocznej Magii.\n\nZaklęcia: Moc Ciemności, Pocisk Zagłady, Lodowy Wicher, Słowo Bólu, Wichura Ostrzy, Całun Rozpaczy, Złodziej Dusz, Czarna Groza Arnzipala.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Dark Magic" }
+    ],
+    "see": ["magia-elfy-dhar-spaczen", "talent-supp-tkacz-mrocznej-magii", "zaklecie-grim-pocisk-zaglady"]
+  },
+  {
+    "id": "zaklecie-supp-moc-ciemnosci",
+    "title": "Moc Ciemności (Mroczna Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Mroczna Magia", "PZ": "4", "Zasięg": "BSW m", "Cel": "czarujący i do BSW sojuszników w zasięgu", "Czas": "3 × BSW", "W źródle": "Power of Darkness", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Czarująca czerpie niestabilną moc z Królestwa Chaosu, wzmacniając zaklęcia i sługi: ona i sojusznicy mają Siłę +5 na czas zaklęcia. Czarująca dostaje 1 Punkt Zepsucia i 8 Przewag, jakby je wysplotła.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Power of Darkness" }
+    ],
+    "see": ["supp-magia-mroczna"]
+  },
+  {
+    "id": "zaklecie-supp-pocisk-zaglady",
+    "title": "Pocisk Zagłady (Mroczna Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Mroczna Magia", "PZ": "11", "Zasięg": "SW m", "Cel": "jeden cel", "Czas": "natychmiast", "W źródle": "Doombolt", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Czarujący ciska w wroga płonący czarnym ogniem pocisk: magiczny pocisk, Obrażenia +16.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Doombolt" }
+    ],
+    "see": ["supp-magia-mroczna"]
+  },
+  {
+    "id": "zaklecie-supp-lodowy-wicher",
+    "title": "Lodowy Wicher (Mroczna Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Mroczna Magia", "PZ": "11", "Zasięg": "SW m", "Cel": "jedna istota", "Czas": "BSW Rund", "W źródle": "Chillwind", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Mroźna wichura: cel dostaje tyle trafień magicznym pociskiem (Obrażenia +4 każde), ile wynosi BSW czarującej, i na czas zaklęcia ma −10 do ataków.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Chillwind" }
+    ],
+    "see": ["supp-magia-mroczna"]
+  },
+  {
+    "id": "zaklecie-supp-slowo-bolu",
+    "title": "Słowo Bólu (Mroczna Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Mroczna Magia", "PZ": "12", "Zasięg": "SW m", "Cel": "jedna istota", "Czas": "BSW Rund", "W źródle": "Word of Pain", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Czarujący wypowiada zakazane imię, a członki wroga przeszywa okaleczający ból: cel zmniejsza WW, US, I i Zw łącznie o SW czarującego (podział wg czarującego, żadna Cecha poniżej 5). Nie kumuluje się.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Word of Pain" }
+    ],
+    "see": ["supp-magia-mroczna"]
+  },
+  {
+    "id": "zaklecie-supp-wichura-ostrzy",
+    "title": "Wichura Ostrzy (Mroczna Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Mroczna Magia", "PZ": "11", "Zasięg": "SW m", "Cel": "do 2 × BSW postaci", "Czas": "natychmiast", "W źródle": "Bladewind", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Gromada łaknących krwi mieczy przetacza się przez pole bitwy: każdy cel wykonuje Test WW, porażka – trafienie z Obrażeniami +5.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Bladewind" }
+    ],
+    "see": ["supp-magia-mroczna"]
+  },
+  {
+    "id": "zaklecie-supp-calun-rozpaczy",
+    "title": "Całun Rozpaczy (Mroczna Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Mroczna Magia", "PZ": "12", "Zasięg": "SW m", "Cel": "Obszar (BSW + PS m)", "Czas": "natychmiast", "W źródle": "Shroud of Despair", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Na rozkaz czarującego światło ucieka z pola bitwy, a pustkę wypełnia odrętwiająca ciemność: każdy objęty dostaje tyle Stanów **Panika**, ile wynosi BSW czarującego.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Shroud of Despair" }
+    ],
+    "see": ["supp-magia-mroczna"]
+  },
+  {
+    "id": "zaklecie-supp-zlodziej-dusz",
+    "title": "Złodziej Dusz (Mroczna Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Mroczna Magia", "PZ": "11", "Zasięg": "SW m", "Cel": "BSW wrogów w zasięgu", "Czas": "natychmiast", "W źródle": "Soul Stealer", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Macki zastygłej ciemności wysysają siły życiowe wrogów: każdy cel traci 3 Żywotności (bez BWt i PP), a czarująca odzyskuje tyle samo.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Soul Stealer" }
+    ],
+    "see": ["supp-magia-mroczna"]
+  },
+  {
+    "id": "zaklecie-supp-czarna-groza-arnzipala",
+    "title": "Czarna Groza Arnzipala (Mroczna Magia, Supplement)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "zasady domowe"],
+    "facts": { "Tradycja": "Mroczna Magia", "PZ": "20", "Zasięg": "specjalny", "Cel": "specjalny", "Czas": "specjalny", "W źródle": "Arnzipal’s Black Horror", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
+    "summary": "Czarujący rozdziera ściany rzeczywistości – czarna chmura kłębiącej się energii przetacza się po polu bitwy, a z jej głębi śliskie macki wciągają krzyczące ofiary w nieznane. Wezwij Grozę i wybierz kierunek jej pierwszej Rundy. Trwa, dopóki czarujący nie rzuci innego zaklęcia albo nie zostanie rozproszona. Co Rundę przemieszcza się o k10 w losowym kierunku (pierwszy wybiera czarujący); każdy, nad kim przejdzie, wykonuje Test Siły – porażka: **zostaje wymazany z istnienia**.",
+    "refs": [
+      { "src": "supplement", "page": 48, "from": "Arnzipal’s Black Horror" }
+    ],
+    "see": ["supp-magia-mroczna"]
+  }
+]

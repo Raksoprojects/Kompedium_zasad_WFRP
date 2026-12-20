@@ -51,6 +51,11 @@ _Brak._
 - [Homebrew [dom]] **HR-017 Odporność na Magię (Cecha Stworzenia)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 20 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 340 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### stwor-pegazy
+
+- [Podręcznik główny] **Pegazy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 323 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Królewski Pegaz (Supplement)** – Supplement, s. 44 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
 ### cecha-stworzenia-zioniecie
 
 - [Fanowskie] **Zionięcie – rodzaje Zaraza i Para (Cecha Stworzenia, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 4 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
@@ -451,10 +456,55 @@ _Brak._
 - [Podręcznik główny] **Tabela Większych Manifestacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 235 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Większe Manifestacje – wynik 00 prowadzi do Katastrofalnych (wariant z Nieoficjalnego Grimuaru)** – Grimuar (Unofficial Grimoire) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
 
+### hpg-wysoka-magia
+
+- [Oficjalne] **Wysoka Magia (Qhaysh) – pochodzenie, nauka, Biała Wieża, kult Ishy i Lileath** – Wysokie Elfy – Podręcznik Gracza, s. 76 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 77 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 78 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Wysoka Magia – atrybut Tradycji (Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
 ### rasa-wysokie-elfy
 
 - [Podręcznik główny] **Wysokie Elfy (Asurowie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 27–28 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Pochodzenie Wysokich Elfów – Umiejętności i Talenty rasowe wg królestwa** – Wysokie Elfy – Podręcznik Gracza, s. 54 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 55 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+
+### zaklecie-hpg-apoteoza
+
+- [Oficjalne] **Apoteoza (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 86 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Apoteoza (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### zaklecie-hpg-tajemne-rozkucie
+
+- [Oficjalne] **Tajemne Rozkucie (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 86 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Tajemne Rozkucie (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### zaklecie-hpg-wysysanie-magii
+
+- [Oficjalne] **Wysysanie Magii (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 87 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Wysysanie Magii (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### zaklecie-hpg-ognista-konwokacja
+
+- [Oficjalne] **Ognista Konwokacja (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 87 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Ognista Konwokacja (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### zaklecie-hpg-dlon-chwaly
+
+- [Oficjalne] **Dłoń Chwały (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 88 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Dłoń Chwały (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### zaklecie-hpg-zgaszenie-duszy
+
+- [Oficjalne] **Zgaszenie Duszy (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 89 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Zgaszenie Duszy (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### zaklecie-hpg-nawalnica
+
+- [Oficjalne] **Nawałnica (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 89 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Nawałnica (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### zaklecie-hpg-krok-miedzy-swiatami
+
+- [Oficjalne] **Krok Między Światami (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 89 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Krok Między Światami (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 
 ### testy-automatyczne
 
@@ -746,6 +796,7 @@ _Brak._
 - [Podręcznik główny] **Ludzie (Reiklandczycy)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Nacje Ludzkości – umiejętności i talenty rasowe ludzi według nacji (Albion, Arabia, Bretonia, Kataj, Estalia, Ind, Kislev, Nippon, Norska, Południowe Krainy, Strigańczycy, Tilea, Westerland)** – Nacje Ludzkości PL, s. 1–3 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
 - [Fanowskie] **Prowincje Imperium – umiejętności i talenty rasowe ludzi według prowincji (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 3–4 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Człowiek z Tilei – rasa (Supplement)** – Supplement, s. 2 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 
 ### walka-pech
 
@@ -1355,6 +1406,12 @@ _Brak._
 - [Modyfikacje podstawki] **Skomplikowane pościgi (Pod Bronią)** – Pod Bronią, s. 128–130 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Pościg** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 166–167 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### talent-blekitna-krew
+
+- [Podręcznik główny] **Błękitna Krew** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kupiecka Szlachta (Talent, Supplement)** – Supplement, s. 14 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+- [Fanowskie] **Błękitna Krew (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
 ### talent-aptekarz
 
 - [Podręcznik główny] **Aptekarz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 132 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -1404,11 +1461,6 @@ _Brak._
 
 - [Podręcznik główny] **Bitewny Refleks** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Bitewny Refleks (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
-
-### talent-blekitna-krew
-
-- [Podręcznik główny] **Błękitna Krew** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Błękitna Krew (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-blogoslawienstwo-boska-tradycja
 
