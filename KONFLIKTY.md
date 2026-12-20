@@ -74,6 +74,17 @@ _Brak._
 - [Oficjalne] **Nosorożnik** – Archiwa Imperium, Tom II, s. 34 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
 - [Fanowskie] **Nosorożnik (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 19 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
 
+### ai2-znaki-gwiezdne
+
+- [Oficjalne] **Znaki gwiezdne i tworzenie postaci (opcja)** – Archiwa Imperium, Tom II, s. 39 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Znaki gwiezdne – kiedy i dlaczego: daty i efekty przy tworzeniu postaci (Podręcznik Akademika)** – Liber Fanatica IV – Podręcznik Akademika PL, s. 63 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 64 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`)
+
+### lf3-umiejetnosci-wiedza
+
+- [Fanowskie] **Umiejętności Wiedzy Akademickiej – poddziedziny, studia, nauczyciele (Podręcznik Akademika)** – Liber Fanatica IV – Podręcznik Akademika PL, s. 23 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`)
+- [Fanowskie] **Porozumiewanie się w obcych językach – macierz taksonomii, modyfikatory, rozumienie (Podręcznik Akademika)** – Liber Fanatica IV – Podręcznik Akademika PL, s. 36 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 37 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 38 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`)
+- [Fanowskie] **Stopnie sukcesu: Nauka, Wiedza, Wycena, Czytanie i pisanie, języki, Czytanie z warg (LF III)** – Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 24 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 25 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 26 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 28 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 31 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 33 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 35 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`)
+
 ### wm-pietna-aqshy
 
 - [Modyfikacje podstawki] **Tajemne piętna Aqshy** – Wiatry Magii, s. 130 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)

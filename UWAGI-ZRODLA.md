@@ -631,3 +631,13 @@ Te same nazwy poprawiono w danych Generatora BN (`professions.json`, `talents.js
 - s. 67: w tabeli zdarzeń *From Eve to Mourning* ma w kolumnie wsi „19” (powtórzone z *Child Errand* 19–20); prawidłowo 39. Tytuł w tabeli to „Mourning”, w opisie „Morning”.
 - s. 69: opis zdarzenia *Fire* nie ma pozycji w tabeli losowania.
 - Mechanika (stopnie sukcesu, Punkty Obłędu, testy, ceny w zk/s/p) jest z 2 ed. – wpisy oznaczone „do konwersji na 4 ed.”.
+
+## Liber Fanatica IV – Podręcznik Akademika (akademik, fanowski przekład PL, 2 ed.)
+
+- Plik „Magia i Nauka, i Alchemia.pdf” (źródło lf-magia) to angielski oryginał tej samej książki (*The Academic’s Handbook*) – usunięty z listy źródeł, wpisany jako `original` źródła akademik i do `_pominiete`.
+- Przekład używa nazw znaków gwiezdnych z polskiego wydania 2 ed. (Linia Malarza, Zmierzch, Mammit Mędrzec, Mummit Głupiec, Dobosz, Flecista, Vobist Blady, Złamany Wóz, Zatłuszczona Koza, Cackelfax Kogut, Piła do Kości, Gwiazda Wiedźmy, Gnuthus Wół, Dragomas Smok). W Kompendium zamieniono je na oficjalne nazwy z Archiwów Imperium II: Sznur Limnera, Gwiazdozbiór Wieczorny, Mędrzec Mammit, Głupiec Mummit, Bębniarz, Dudy, Vobist Ulotny, Rozbity Wóz, Tłusty Kozioł, Złoty Kogut, Lancet, Gwiazda Uroku, Wół Gnuthus, Smok Dragomas.
+- s. 29–30: w tabelach spotkań bibliotecznych zakresy się nakładają (52–55 i 55–60; 69–71 i 71–76).
+- s. 36: macierz taksonomii językowej to grafika z angielskimi nazwami języków – przepisana z renderu.
+- s. 40–42: planeta Ghyranu raz jako „Verda”, raz „Verdra”; dzień słaby Azyru „Zahltag” to zapewne Bezahltag.
+- s. 49: w tabeli transmutacji brakuje zakresu 132–140 (po 121–131 jest od razu 141–150).
+- Wiedza Akademicka i umiejętności językowe z tej książki zastępują tabele z LF III (*Win, Lose or Draw*) – wpisy połączone tematem `lf3-umiejetnosci-wiedza`; tabela znaków gwiezdnych to wariant `ai2-znaki-gwiezdne`.

@@ -254,5 +254,8 @@
   { "id": "kataj", "name": "Kataj", "type": "kraina", "aliases": ["Cathay", "Wielki Kataj"] },
   { "id": "nippon", "name": "Nippon", "type": "kraina" },
   { "id": "albion", "name": "Albion", "type": "wyspa" },
-  { "id": "poludniowe-krainy", "name": "Południowe Krainy", "type": "kraina", "aliases": ["Ziemie Południowe", "Southlands"] }
+  { "id": "poludniowe-krainy", "name": "Południowe Krainy", "type": "kraina", "aliases": ["Ziemie Południowe", "Southlands"] },
+  { "id": "wurtbad", "name": "Wurtbad", "type": "miasto", "parent": "stirland" },
+  { "id": "uniwersytet-altdorfski", "name": "Uniwersytet Altdorfski", "type": "miejsce", "parent": "altdorf", "aliases": ["Uniwersytet w Altdorfie"] },
+  { "id": "siedziba-czujnej-sowy", "name": "Siedziba Czujnej Sowy", "type": "miejsce", "parent": "wurtbad", "aliases": ["Świątynia Czujnej Sowy"] }
 ]
