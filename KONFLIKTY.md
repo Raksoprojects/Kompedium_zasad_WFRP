@@ -320,6 +320,7 @@ _Brak._
 
 - [Modyfikacje podstawki] **Rozrzucająca** – Pod Bronią, s. 89 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Oficjalne] **Rozrzut (Krasnoludy PG) = Rozrzucająca z Pod Bronią** – Krasnoludy – Podręcznik Gracza, s. 92 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Rozpryskowy (X) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 7 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### przewaga
 
@@ -487,6 +488,7 @@ _Brak._
 - [Homebrew [dom]] **HR-008 Zasięg broni – modyfikatory** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 3 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Zalety i wady broni i pancerzy, s. 2 (`Sources/4ed/Pomoce/Zalety_i_Wady_broni_pancerzy.pdf`)
 - [Homebrew [dom]] **HR-009 Ciasnota** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Trudność w walce (tabela modyfikatorów)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 161–162 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Broń zasięgowa – modyfikatory zasięgu i ruchu (Projekt Bronie Zasięgowe)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### walka-przewaga-liczebna
 
@@ -507,21 +509,25 @@ _Brak._
 
 - [Homebrew [dom]] **HR-014 Korbacz – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Korbacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kiścień (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-kiscien
 
 - [Homebrew [dom]] **HR-014 Kiścień – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Kiścień** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kiścień wojskowy (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-kusza-pistoletowa
 
 - [Homebrew [dom]] **HR-014 Kusza pistoletowa – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Kusza pistoletowa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kusza pistoletowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### bron-kusza
 
 - [Homebrew [dom]] **HR-014 Kusza – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Kusza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kusza wojskowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### cecha-broni-prochowa
 
@@ -533,6 +539,7 @@ _Brak._
 - [Homebrew [dom]] **HR-016 Zaleta Sztylet** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Modyfikacje podstawki] **Sztylet** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Sztylet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Sztylet (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### talent-odpornosc-na-magie
 
@@ -806,65 +813,252 @@ _Brak._
 - [Modyfikacje podstawki] **Walka z wierzchowca – zasady rozszerzone (Pod Bronią)** – Pod Bronią, s. 105 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 106 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Walka z wierzchowca (podstawka)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 163 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### cecha-broni-niewywazona
+
+- [Modyfikacje podstawki] **Niewyważona** – Pod Bronią, s. 89 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Niezbalansowana (Projekt Bronie)** – Projekt Bronie 1.2, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### cecha-broni-przewracajaca
+
+- [Modyfikacje podstawki] **Przewracająca** – Pod Bronią, s. 89 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Obalająca (Projekt Bronie)** – Projekt Bronie 1.2, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### cecha-broni-sieczna
+
+- [Modyfikacje podstawki] **Sieczna** – Pod Bronią, s. 89 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Przecinająca (X) (Projekt Bronie)** – Projekt Bronie 1.2, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`); Projekt Bronie Zasięgowe, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
 ### cecha-broni-tarcza
 
 - [Modyfikacje podstawki] **Tarcza (Pod Bronią)** – Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Tarcza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 298 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Tarcza (wartość) (Projekt Bronie)** – Projekt Bronie 1.2, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-bulat
+
+- [Modyfikacje podstawki] **Bułat** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Bułat (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-buzdygan
+
+- [Modyfikacje podstawki] **Buzdygan** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Buzdygan (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-bron-improwizowana
 
 - [Modyfikacje podstawki] **Broń Improwizowana** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Broń Improwizowana** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Broń improwizowana (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-miecz
+
+- [Modyfikacje podstawki] **Miecz** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Miecz (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-mizerykordia
+
+- [Modyfikacje podstawki] **Mizerykordia** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Nóż bojowy (mizerykordia) (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-mlot-jednoreczny
+
+- [Modyfikacje podstawki] **Młot jednoręczny** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Młot ręczny (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-nadziak-jednoreczny
+
+- [Modyfikacje podstawki] **Nadziak jednoręczny** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Nadziak (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-palka
+
+- [Modyfikacje podstawki] **Pałka** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Pałka (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-topor
+
+- [Modyfikacje podstawki] **Topór** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Toporek (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-pawez
+
+- [Modyfikacje podstawki] **Pawęż** – Pod Bronią, s. 92 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 92 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Pawęż (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-mlot-kawaleryjski
 
 - [Modyfikacje podstawki] **Młot kawaleryjski** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Młot kawaleryjski** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Młot kawaleryjski (Projekt Bronie)** – Projekt Bronie 1.2, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-lanca
+
+- [Modyfikacje podstawki] **Lanca** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Lanca (Projekt Bronie)** – Projekt Bronie 1.2, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-szabla
+
+- [Modyfikacje podstawki] **Szabla** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Szabla kawaleryjska (Projekt Bronie)** – Projekt Bronie 1.2, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-szpada
+
+- [Modyfikacje podstawki] **Szpada** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Szpada (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-bosak
+
+- [Modyfikacje podstawki] **Bosak** – Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Hak do łodzi (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-garota
+
+- [Modyfikacje podstawki] **Garota** – Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Garota (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-kastet
 
 - [Modyfikacje podstawki] **Kastet** – Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Kastet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kastety (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-kolczasta-rekawica
+
+- [Modyfikacje podstawki] **Kolczasta rękawica** – Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Kolczasta rękawica (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-tluk
+
+- [Modyfikacje podstawki] **Tłuk** – Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Sap (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-zamknieta-rekawica
+
+- [Modyfikacje podstawki] **Zamknięta rękawica** – Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 94 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Zamknięta rękawica (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-lewak
 
 - [Modyfikacje podstawki] **Lewak** – Pod Bronią, s. 95 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 95 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Lewak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Lewak (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-obciazona-siec
+
+- [Modyfikacje podstawki] **Obciążona sieć** – Pod Bronią, s. 95 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Wyważona siatka (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-plaszcz
+
+- [Modyfikacje podstawki] **Płaszcz (broń)** – Pod Bronią, s. 95 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Płaszcz/peleryna (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-halabarda
 
 - [Modyfikacje podstawki] **Halabarda** – Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Halabarda** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Halabarda (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-kostur
 
 - [Modyfikacje podstawki] **Kostur** – Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Kostur** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kostur (Projekt Bronie)** – Projekt Bronie 1.2, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-lapacz
+
+- [Modyfikacje podstawki] **Łapacz** – Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Łapacz ludzi (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-partyzana-albo-glewia
+
+- [Modyfikacje podstawki] **Partyzana albo glewia** – Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 97 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Partyzana/glewia (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-szydlo
+
+- [Modyfikacje podstawki] **Szydło** – Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 97 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Szydło (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-flamberg
+
+- [Modyfikacje podstawki] **Flamberg** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 97 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Flamberg (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-poltorak
 
 - [Modyfikacje podstawki] **Półtorak** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 97 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Półtorak** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Półtorak (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-wielki-topor
 
 - [Modyfikacje podstawki] **Wielki topór** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 97 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Wielki topór** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wielki topór (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-garlacz
 
 - [Modyfikacje podstawki] **Garłacz** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Garłacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Garłacz (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### bron-muszkiet-hochlandzki
 
 - [Modyfikacje podstawki] **Muszkiet hochlandzki** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Muszkiet hochlandzki** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Muszkiet hochlandzki (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-strzala-przebijajaca
+
+- [Modyfikacje podstawki] **Strzała przebijająca (12)** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Strzała z wąskim grotem (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-strzala-zabkowana
+
+- [Modyfikacje podstawki] **Strzała ząbkowana (12)** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Strzała z zadziorami (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-zaostrzony-patyk
+
+- [Modyfikacje podstawki] **Zaostrzony patyk (1)** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Ostry patyk (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-kamyk
+
+- [Modyfikacje podstawki] **Kamyk (1)** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Kamyk (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-duzy-pocisk-i-proch
+
+- [Modyfikacje podstawki] **Duży pocisk i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 103 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Duży pocisk i proch (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-nasaczony-aqshy-proch
+
+- [Modyfikacje podstawki] **Nasączony Aqshy proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Proch Aqshy (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-patron
+
+- [Modyfikacje podstawki] **Patron (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Nabój papierowy (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-pocisk-hakowy
+
+- [Modyfikacje podstawki] **Pocisk hakowy (1)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Lina z kotwiczką (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### amunicja-srut-i-proch
 
 - [Modyfikacje podstawki] **Śrut i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Śrut i proch (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Śrut i proch (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pb-szmelc-i-proch
+
+- [Modyfikacje podstawki] **Szmelc i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Złom i proch (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### profesja-kaplan
 
@@ -893,6 +1087,236 @@ _Brak._
 - [Fanowskie] **Kapłan-Wojownik Morra (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
 - [Fanowskie] **Kapłan-Wojownik Sigmara (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
 - [Fanowskie] **Kapłan-Wojownik Ulryka (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
+
+### cecha-broni-przekluwajaca
+
+- [Podręcznik główny] **Przekłuwająca** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 298 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Przekłuwająca (X) (Projekt Bronie)** – Projekt Bronie 1.2, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`); Projekt Bronie Zasięgowe, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### cecha-broni-rabiaca
+
+- [Podręcznik główny] **Rąbiąca** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 298 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rąbiąca (Projekt Bronie)** – Projekt Bronie 1.2, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`); Projekt Bronie Zasięgowe, s. 7 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### cecha-broni-ciezka
+
+- [Podręcznik główny] **Ciężka** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 299 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Ciężki (Projekt Bronie)** – Projekt Bronie 1.2, s. 7 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### cecha-broni-nieprecyzyjna
+
+- [Podręcznik główny] **Nieprecyzyjna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 299 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nieprecyzyjna (Projekt Bronie)** – Projekt Bronie 1.2, s. 7 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-noz
+
+- [Podręcznik główny] **Nóż** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nóż (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-tarcza-puklerz
+
+- [Podręcznik główny] **Tarcza (puklerz)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Tarcza (puklerz) (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-tarcza
+
+- [Podręcznik główny] **Tarcza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Tarcza (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-tarcza-duza
+
+- [Podręcznik główny] **Tarcza (duża)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Tarcza (duża) (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-piesci-i-kopniaki
+
+- [Podręcznik główny] **Pięści i kopniaki** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pięści i kopniaki (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-cep-bojowy
+
+- [Podręcznik główny] **Cep bojowy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Mały cep wiejski (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-floret
+
+- [Podręcznik główny] **Floret** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Floret (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-rapier
+
+- [Podręcznik główny] **Rapier** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rapier (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-lamacz-mieczy
+
+- [Podręcznik główny] **Łamacz mieczy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Łamacz mieczy (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-miecz-dwureczny
+
+- [Podręcznik główny] **Miecz dwuręczny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Miecz dwuręczny (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-mlot-bojowy
+
+- [Podręcznik główny] **Młot bojowy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Młot bojowy (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pika
+
+- [Podręcznik główny] **Pika** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pika (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-wlocznia
+
+- [Podręcznik główny] **Włócznia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Włócznia (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-kopia
+
+- [Podręcznik główny] **Kopia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kopia (Projekt Bronie)** – Projekt Bronie 1.2, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pistolet
+
+- [Podręcznik główny] **Pistolet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pistolet (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-rusznica
+
+- [Podręcznik główny] **Rusznica** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rusznica (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-pistolet-samopowtarzalny
+
+- [Podręcznik główny] **Pistolet samopowtarzalny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pistolet samopowtarzalny (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-rusznica-samopowtarzalna
+
+- [Podręcznik główny] **Rusznica samopowtarzalna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Rusznica samopowtarzalna (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-ladunek-zapalajacy
+
+- [Podręcznik główny] **Ładunek zapalający** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Ładunek zapalający (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-bomba
+
+- [Podręcznik główny] **Bomba** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Bomba (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-krotki-luk
+
+- [Podręcznik główny] **Krótki łuk** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Łuk krótki (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-luk
+
+- [Podręcznik główny] **Łuk** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Łuk wojskowy (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-luk-dlugi
+
+- [Podręcznik główny] **Łuk długi** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Łuk długi (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-ciezka-kusza
+
+- [Podręcznik główny] **Ciężka kusza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kusza ciężka (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-proca
+
+- [Podręcznik główny] **Proca** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Proca (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-proca-drzewcowa
+
+- [Podręcznik główny] **Proca drzewcowa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Proca drzewcowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-improwizowany-srut-i-proch
+
+- [Podręcznik główny] **Improwizowany śrut i proch (1)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Improwizowany śrut i proch (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pocisk-i-proch
+
+- [Podręcznik główny] **Pocisk i proch (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pocisk i proch (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-strzala
+
+- [Podręcznik główny] **Strzała (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Strzała (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-belt
+
+- [Podręcznik główny] **Bełt (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Bełt (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pocisk-olowiany
+
+- [Podręcznik główny] **Pocisk ołowiany (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pocisk ołowiany (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### amunicja-pocisk-kamienny
+
+- [Podręcznik główny] **Pocisk kamienny (12)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 296 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Pocisk kamienny (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### pancerz-skorzana-kurta
+
+- [Podręcznik główny] **Skórzana kurta** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kolet z rękawami (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-kolet
+
+- [Podręcznik główny] **Kolet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kolet (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-skorzane-nogawice
+
+- [Podręcznik główny] **Skórzane nogawice** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Skórzane nogawice (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-skorzany-helm
+
+- [Podręcznik główny] **Skórzany hełm** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Skórzany hełm (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-nogawice-kolcze
+
+- [Podręcznik główny] **Nogawice kolcze** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Nogawice kolcze (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-kolczuga
+
+- [Podręcznik główny] **Kolczuga** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kolczuga (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-czepiec-kolczy
+
+- [Podręcznik główny] **Czepiec kolczy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Czepiec kolczy (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-kaftan-kolczy
+
+- [Podręcznik główny] **Kaftan kolczy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kaftan kolczy (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-napiersnik
+
+- [Podręcznik główny] **Napierśnik** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Napierśnik (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
+### pancerz-helm-otwarty
+
+- [Podręcznik główny] **Hełm otwarty** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Hełm otwarty (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
 
 ### bron-spaczeniowa-skavenow
 

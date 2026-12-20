@@ -455,3 +455,17 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 6 | Egzamin Magisterski | Literówki: „prawo wicie wybranemu”, „Kostur, w którą”. | Poprawiono w streszczeniu. |
 | 5, 8 | Licencja Czarodzieja | Autor pisze, że Wiatry Magii nie są przełożone; polskie wydanie już istnieje, licencja jest w wm-licencja-magii. | Licencji nie powielono; ważność „trzy lata i jeden dzień” dopisano do wpisu o egzaminie. |
 | 7 | Uwagi końcowe | Imiona graczy autora. | Pominięto. |
+
+## Projekt Bronie 1.2, Projekt Bronie Zasięgowe, Projekt Pancerze 1.2 (proj-bronie, proj-bronie-zas, proj-pancerze, fanowskie)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| wszystkie | Tabele broni, amunicji i pancerzy | Tabele są obrazami – brak warstwy tekstowej. | Przepisano z renderów stron. |
+| 1–7 | Zalety i Wady | „Niezbalansowana” to mechanicznie Niewyważona z Pod Bronią; „Celny”, „Niebezpieczny”, „Plączący” – w podręczniku Celna, Niebezpieczna, Plącząca. | W wpisach broni nazwy oficjalne; wpis Zalety „Niezbalansowana” zachowany jako wariant Niewyważonej. |
+| 1–7 | Zalety oznaczone „[Zmiana]” | Przekłuwająca (X), Rąbiąca, Ciężki – inne zasady niż w podręczniku. | Wpisy jako warianty Zalet z podręcznika. |
+| 6 (zas.) | Finezyjna | W dokumencie o broni zasięgowej opis mówi o „teście na atak bronią białą”. | Zapisano jak w źródle, z uwagą. |
+| 2 | Korbacze | Nazwy odwrotne niż w podręczniku: „Kiścień” (1R, +BS+4) odpowiada Korbaczowi, „Kiścień wojskowy” (2R) – Kiścieniowi. | Powiązano z odpowiednikami, z uwagą w wpisie. |
+| 4 | Berdysz | Gwiazdka przy nazwie bez objaśnienia w przypisie. | Zapisano jak w źródle. |
+| 1–7 | Tekst | Liczne literówki („zmiejsza”, „rostawienia”, „oderzająć rękowa”, „Kuszez”, „wartkości”, „Przkłuwająca”) i „SL” zamiast PS. | Poprawiono w streszczeniach. |
+| 3 (zas.) | Lina z kotwiczką | Stan „Unieruchomienie” – w podręczniku Pochwycenie. | Poprawiono. |
+| 1 (panc.) | Wierzchna / Wierzchni | Nagłówek Zalety „Wierzchna”, w tabelach „Wierzchni”. | Zapisano obie formy. |
