@@ -622,3 +622,12 @@ Podręcznik podstawowy w kilku ścieżkach profesji używa innej nazwy niż w op
 - **Rzemiosło (Trucizny)** (Zielarka s. 83; *Przygody w Ubersreiku*) – w pozostałych miejscach podręcznika jest **Rzemiosło (Truciciel)** (Aptekarka, Mistrz Rzemiosła (Truciciel)).
 
 Te same nazwy poprawiono w danych Generatora BN (`professions.json`, `talents.json`). Poprawiono tam też ucięte wyposażenie siedmiu profesji podstawki, statusy i Cechy rozwinięć kilku profesji z *Wiatrów Magii* oraz brakujące Cechy rozwinięć profesji z *Pod Bronią* i *Nieoficjalnego Grimuaru*.
+
+## Liber Fanatica III – The Game Master’s Guide (lf-kampanie, fanowski, EN, 2 ed.)
+
+- Plik „Kampanie i porady GM.pdf” to angielski *Liber Fanatica Volume III: The Game Master’s Guide* (2005), nie polski przekład – w sources.json poprawiono tytuł i język (en).
+- s. 23–36 (*Win, Lose or Draw*) i s. 39–49 (*Character Traits*): warstwa tekstu PDF ma porozrzucane litery (tekst w cache przeplata kolumny) – czytane narzędziem kolumnowym i z renderów stron.
+- s. 57: w tabeli rodzaju ksiąg zakresy się nakładają – „Religious Doctrine 71–90” i „Scholarship 81–98”; zapewne miało być 71–80.
+- s. 67: w tabeli zdarzeń *From Eve to Mourning* ma w kolumnie wsi „19” (powtórzone z *Child Errand* 19–20); prawidłowo 39. Tytuł w tabeli to „Mourning”, w opisie „Morning”.
+- s. 69: opis zdarzenia *Fire* nie ma pozycji w tabeli losowania.
+- Mechanika (stopnie sukcesu, Punkty Obłędu, testy, ceny w zk/s/p) jest z 2 ed. – wpisy oznaczone „do konwersji na 4 ed.”.
