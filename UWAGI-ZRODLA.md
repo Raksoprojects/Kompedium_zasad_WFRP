@@ -612,3 +612,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 44 | Wierzchowce latające | Szybkość 2 przy feniksach, orłach, roku i jastrzębiu. | Zapisano z uwagą. |
 | 5–36 | Profesje | Straż Morska, Wojownik Cienia i Mistrz Miecza mają oficjalne wersje w Podręczniku Gracza Wysokich Elfów; Tancerz Wojny, Śpiewak Zaklęć i Jeździec Jastrzębia – w fanowskim Wood Elves (2 ed.). | Warianty (topic). |
 | 37 | Błogosławieństwo Hekarti | Ten sam talent jest w LAWhammer Talents. | Wariant (topic). |
+
+## Ujednolicone nazwy w ścieżkach profesji (podręcznik podstawowy i dodatki)
+
+Podręcznik podstawowy w kilku ścieżkach profesji używa innej nazwy niż w opisie talentu albo umiejętności. W Kompendium nazwy ujednolicono do formy z opisu, żeby odnośniki prowadziły do właściwego wpisu:
+
+- **Szczur Kanałowy** (Szczurołap s. 66, Hiena Cmentarna s. 103) – talent nazywa się **Szczur Tunelowy** (opis s. 142; tak też Górnik s. 78 i Specjalista Oblężniczy w *Pod Bronią* s. 46).
+- **Wiedza (Wojna)** (Czarodziej s. 54) – w pozostałych ścieżkach podręcznika jest **Wiedza (Sztuka Wojenna)**. Tak samo poprawiono fanowskich *Wojowników Chaosu* i *Wojowników Zbawienia*.
+- **Rzemiosło (Trucizny)** (Zielarka s. 83; *Przygody w Ubersreiku*) – w pozostałych miejscach podręcznika jest **Rzemiosło (Truciciel)** (Aptekarka, Mistrz Rzemiosła (Truciciel)).
+
+Te same nazwy poprawiono w danych Generatora BN (`professions.json`, `talents.json`). Poprawiono tam też ucięte wyposażenie siedmiu profesji podstawki, statusy i Cechy rozwinięć kilku profesji z *Wiatrów Magii* oraz brakujące Cechy rozwinięć profesji z *Pod Bronią* i *Nieoficjalnego Grimuaru*.
