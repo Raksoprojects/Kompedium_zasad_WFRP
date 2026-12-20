@@ -641,3 +641,12 @@ Te same nazwy poprawiono w danych Generatora BN (`professions.json`, `talents.js
 - s. 40–42: planeta Ghyranu raz jako „Verda”, raz „Verdra”; dzień słaby Azyru „Zahltag” to zapewne Bezahltag.
 - s. 49: w tabeli transmutacji brakuje zakresu 132–140 (po 121–131 jest od razu 141–150).
 - Wiedza Akademicka i umiejętności językowe z tej książki zastępują tabele z LF III (*Win, Lose or Draw*) – wpisy połączone tematem `lf3-umiejetnosci-wiedza`; tabela znaków gwiezdnych to wariant `ai2-znaki-gwiezdne`.
+
+## Liber Fanatica VII – Encounters, Cards and Teamplay (lf7, fanowski, EN, 3 ed.)
+
+- s. 49–50: tabela znaków szczególnych to grafika – przepisana z renderu. Wynik 100 u ludzi odsyła do „tabeli dalekiego pochodzenia”, której w numerze nie ma; efekt „szyderczej blizny nad ustami” jest urwany („0,5 □” bez umiejętności).
+- s. 49: „Utyka” daje 0,5 kości szczęścia do Wt – zapewne pomyłka (powinna być kość pecha).
+- s. 46: w tabeli profesji niebohaterskich pomysły dla Studenta powtarzają pomysły Służącego.
+- s. 58–71 (*Revenant*): data oblężenia Krwawej Twierdzy raz 1943, raz 1946; w kalendarium wpis „1707” stoi po „2310”.
+- s. 73–96: 44 gotowe postacie 3 ed. są wyłącznie grafikami kart – w Kompendium tylko lista imion i profesji, statystyki do przepisania przy konwersji.
+- Mechanika 3 ed. (karty akcji, kości wyzwania i fortuny, stres, zmęczenie) oznaczona „do konwersji na 4 ed.”.
