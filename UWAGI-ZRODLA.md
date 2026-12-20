@@ -521,3 +521,23 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 3–6 | Losowanie profesji | Powtórzenia i luki w zakresach (np. krasnolud 57, elf leśny 48, Tilea 98). | Zapisano jak w źródle. |
 | 14, 17, 29, 30, 33, 36 | Talenty Wendeta i Kupiecka Szlachta | Ten sam opis powtórzony na wielu stronach. | Jeden wpis na Talent. |
 | 47 | Wysoka Magia | Wszystkie 8 zaklęć ma oficjalne wersje w Podręczniku Gracza Wysokich Elfów. | Wpisy jako warianty (topic). |
+
+## Unofficial Treasure & Artefacts (treasure, fanowski, EN – Chris MacLean)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 13–14 | Tabele zaklęć w przedmiotach | Nazwy zaklęć tylko po angielsku, część spoza oficjalnych podręczników. | Zostawiono po angielsku z uwagą. |
+| 6, 14 | Tabele losowe | Zakresy nachodzą na siebie (np. 76–95 i 95–99). | Zapisano jak w źródle. |
+| 18 | Pojemniki | Zakresy w tabeli się nakładają. | Zapisano jak w źródle. |
+| 25 | Pierścienie | Tabela pomija wyniki 11–15. | Uwaga we wpisie. |
+| 26 | Szaty | Tabela pomija wyniki 36–40. | Uwaga we wpisie. |
+| 27 | Różdżka Rozkazu | Czas paraliżu podany raz jako „PS minut”, raz jako „BSW minut”. | Podano oba. |
+| 27 | Różdżka Korozji | Literówka „Wand of Corroson”. | Poprawiono. |
+| 29–30 | Drobiazgi | Naszyjnik Wroga Ptaków (Featherfoe Torc) i Wisior Skubacza Gołębi mają identyczny opis; nazwa raz „Pidgeon Pucker”, raz „Pidgeon Plucker”. Talizman Klątwy opisany jako „rod”. | Jeden opis dla obu, uwaga we wpisie. |
+| 31–32 | Zdolności broni | Zdolność Mocy: zakres „99–98” zamiast 96–98. Nazwa „Sigmar’s Golden Sigil” w tabeli, „Gold Sigil” w opisie. „Lycanththrope”. | Poprawiono na 96–98 z uwagą; ujednolicono nazwy. |
+| 34 | Broń demoniczna | Nagłówek tabeli rodzaju demona to „No. of Abilities”. | Zapisano jako rodzaj demona. |
+| 36 | Runy broni | We wstępie „for each rune inscribed on the armour”. | Pominięto błąd. |
+| 34–39 | Runy krasnoludzkie i mistrzowskie | Działanie różni się od oficjalnych run z podręcznika krasnoludów o tych samych nazwach. | Użyto oficjalnych polskich nazw z uwagą, że działanie jest fanowskie. |
+| 39 | Talent Remove Curse | Ten sam talent autor podaje w Nieoficjalnym Grimuarze i Bestiariuszu 2.0. | Wpis jako wariant (topic). |
+| 39 | Leczenie klątwy | Dostępność „Scarce or Rare”. | Zapisano jako Ograniczona lub Rzadka. |
+| 10–12 | Przedmioty znane z imienia | Dostępność „Scarce” przy kilku przedmiotach. | Zapisano jako Ograniczona. |

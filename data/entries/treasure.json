@@ -1,0 +1,1795 @@
+[
+  {
+    "id": "treas-wstep",
+    "title": "Skarby i Artefakty – nieoficjalne kompendium (wstęp)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["skarby", "zasady domowe", "prowadzenie gry"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Fanowski dodatek inspirowany systemem skarbów i magicznych przedmiotów z WFRP 1 ed. Autor żałował, że piękny podręcznik 4 ed. nie ma takich tabel; zebrał zdolności i przedmioty z kilku edycji (także Warhammer Fantasy Battle 8 ed.) i dodał własne. Magiczne przedmioty bardzo często są przeklęte albo ich opanowanie szkodzi; inne mają wątpliwą użyteczność albo są po prostu zabawne do opisania. **Wszystkie zasady są opcjonalne** – można pominąć klątwy i opanowanie, wybierać przedmioty, zmieniać wyniki i przenosić zdolności.\n\nZawartość: łupy z ciał i wady ekwipunku BN-ów, tabele losowego skarbu, magiczne przedmioty (identyfikacja, opanowanie, limity, niszczenie, przedmioty znane), losowe artefakty z tabelami zaklęć, opisy kategorii przedmiotów, broń Chaosu i demoniczna, magiczne runy, przeklęte przedmioty z nowym Talentem i przykładowe przedmioty.",
+    "refs": [
+      { "src": "treasure", "page": 3, "from": "A PERSONAL NOTE" }
+    ],
+    "see": ["treas-lupy", "treas-losowy-skarb"]
+  },
+  {
+    "id": "treas-lupy",
+    "title": "Łupy z ciał i wady broni i pancerzy BN-ów (Skarby i Artefakty)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["skarby", "zasady domowe", "prowadzenie gry", "broń", "pancerz"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przeszukiwanie ciał to jedna z radości gracza, ale zbyt wiele łupu zbyt wcześnie psuje równowagę. MG ustala, ile drobiazgów i monet ma BN; broń i pancerz to co innego – strażnik, który strzelał z łuku, ma przy sobie łuk.\n\n**Przeszukiwanie** – zwykle trzeba przyklęknąć (do końca przeszukania Stan Powalenie albo Zaskoczenie); z pozycji stojącej, gotowej do walki – co najmniej Wymagający (+0) Test Percepcji, by zauważyć szczegóły na wierzchu.\n\n**Wady ekwipunku BN-ów** – by uniknąć postaci obwieszonych łupami wartymi wiele koron, „szef” nosi rzeczy co najmniej zwykłej jakości, a „mięso armatnie” – kiepskie lub zaniedbane. Duplikaty przerzucaj (poza „rzuć dwa razy”).\n\n| k100 | Wada broni |\n|---|---|\n| 01–10 | **Nieporęczna** – Obc. +1 |\n| 11–25 | **Niebezpieczna** – każdy nieudany Test z 9 na którejkolwiek kości to Pech |\n| 26–35 | **Nieprecyzyjna** – −1 PS do ataku |\n| 36–50 | **Tandetna** – łamie się przy Pechu |\n| 51–60 | **Powolna** – uderza zawsze ostatnia, obrońcy +1 PS |\n| 61–70 | **Brzydka** – −10 do powiązanych Testów Ogd |\n| 71–80 | **Tępa** – PP podwojone, brak minimum 1 Rany |\n| 81–95 | **Zawodna** – −1 PS do nieudanych Testów |\n| 96–00 | rzuć dwa razy |\n\n| k100 | Wada pancerza |\n|---|---|\n| 01–15 | **Nieporęczny** – Obc. +1 |\n| 16–30 | **Częściowy** – parzysty wynik trafienia albo Trafienie Krytyczne ignoruje PP |\n| 31–50 | **Tandetny** – Trafienie Krytyczne w lokację niszczy pancerz (bez PP przeciw temu atakowi) |\n| 51–65 | **Brzydki** – −10 do powiązanych Testów Ogd |\n| 66–80 | **Zawodny** – ma też Wadę Częściowy, kary za noszenie podwojone |\n| 81–95 | **Wrażliwe punkty** – broń Nadziewająca przy Trafieniu Krytycznym ignoruje PP |\n| 96–00 | rzuć dwa razy |\n\n**Zamiast tabel wad:** przedmiot jest zepsuty albo pęknie przy następnym użyciu; ma Cechę Spaczenie (pomniejsze); pancerz pasuje tylko w 25% (dopasowanie – ⅓ ceny); okoliczni mieszkańcy lub straż widzą grabież ciał i będą chcieli zemsty albo sprawiedliwości; „ukradł go czarodziej”.",
+    "refs": [
+      { "src": "treasure", "page": 3, "from": "NPC ARMOUR & WEAPONS" },
+      { "src": "treasure", "page": 4, "from": "Alternatives to the Flaw Tables" }
+    ],
+    "see": ["treas-wstep", "cecha-przedmiotu-tandetny"]
+  },
+  {
+    "id": "treas-losowy-skarb",
+    "title": "Losowy skarb wg miejsca i osoby (Skarby i Artefakty)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["skarby", "zasady domowe", "prowadzenie gry", "pieniądze"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ważni BN-i i „szefowie” powinni mieć wyposażenie ustalone przy pisaniu przygody, ale resztę (gracze często zbaczają z planu) można losować. Kolory to Status.\n\n**Miejsca i osoby:** chałupa (Brąz) – chłopska chata; dom (Srebro) – drobny kupiec, sklepikarz, rzemieślnik, uczony; posiadłość (Złoto) – bogaci kupcy, ziemiaństwo, arystokracja; dom czarodzieja (Złoto); warsztat (Srebro) – rzeczy związane z fachem i przechowywane depozyty; kapliczka (Brąz) – pomniejszy bóg lub dawny lokalny bohater; świątynia (Złoto) – od złotych lichtarzy po skrzynkę na datki; mały potwór (Srebro) – gobliny, fimirowie i inne lubiące błyskotki; duży potwór (Złoto) – gromadzi skarby w kryjówkach; skrzynie (Srebro, Złoto, skarbiec) – w twierdzach i bankach, strzeżone pułapkami, zamkami, żołnierzami i może demonem; chłop (Brąz), mieszczanin (Srebro), szlachcic (Złoto), czarodziej (Złoto).\n\n| Miejsce / osoba | Pensy | Szylingi | Korony | Sprzęty domowe | Klejnoty | Dzieła sztuki | Tkaniny | Zwoje | Grymuar | Magiczny przedmiot |\n|---|---|---|---|---|---|---|---|---|---|---|\n| chałupa | 50%: 1–10 | 10%: 1–5 | 1%: 1 | 10%: 1–5 | – | – | 10%: 1 | – | – | – |\n| dom | 6–60 | 2–20 | 25%: 1–10 | 1–10 | 5%: 1–5 | 10%: 1–2 | 25%: 1–5 | 1%: 1 | – | 1%: 1 |\n| posiadłość | 2–200 | 1–100 | 1–100 | 2–20 | 90%: 1–10 | 75%: 1–10 | 1–10 | 5%: 1 | – | 5%: 1 |\n| dom czarodzieja | 3–30 | 75%: 5–50 | 50%: 3–30 | 25%: 1–5 | 75%: 1–5 | 75%: 1–2 | 25%: 1–5 | 75%: 1–5 | 75%: 1 | 25%: 1–5 |\n| warsztat | 75%: 1–100 | 50%: 3–30 | 25%: 1–10 | 10%: 1–5 | 5%: 1–5 | 1%: 1 | 25%: 1–2 | – | – | – |\n| kapliczka | 1–100 | 50%: 1–10 | 5%: 1–5 | – | 25%: 1 | 75%: 1 | 5%: 1 | 5%: 1 | – | 5%: 1 |\n| świątynia | 5–500 | 75%: 1–100 | 50%: 5–50 | 25%: 1–10 | 75%: 1–5 | 50%: 1–5 | 1–10 | 1–5 | 50%: 1–2 | 50%: 1–2 |\n| mały potwór | 50%: 1–10 | 15%: 2–20 | 15%: 1–5 | – | 15%: 1 | – | – | 5%: 1 | 1%: 1 | 1%: 1 |\n| duży potwór | 75%: 2–200 | 50%: 1–100 | 25%: 1–100 | 5%: 1–10 | 75%: 1–10 | – | – | 25%: 1–5 | 25%: 1–2 | 25%: 1–2 |\n| skrzynia otwarta | 25%: 1–100 | 25%: 1–10 | 5%: 1–10 | 5%: 1 | 5%: 1 | – | 5%: 1 | 1%: 1 | – | – |\n| skrzynia zabezpieczona | 5–50 | 3–30 | 50%: 2–20 | 10%: 1 | 15%: 1–10 | 5%: 1 | 15%: 1 | 15%: 1 | 1%: 1 | 10%: 1 |\n| skarbiec | 5–500 | 4–400 | 3–300 | – | 1–100 | 1–10 | 25%: 1 | 50%: 1–10 | 10%: 1–5 | 10%: 1–5 |\n| chłop | 15%: 1–10 | 5%: 1–2 | – | – | – | – | 1%: 1 | – | – | – |\n| mieszczanin | 75%: 1–10 | 75%: 1–10 | 5%: 1–5 | – | 1%: 1 | – | 5%: 1 | – | – | – |\n| szlachcic | 1–100 | 2–20 | 1–10 | – | 50%: 1–2 | 5%: 1 | 1–5 | – | – | 1%: 1 |\n| czarodziej | 25%: 2–20 | 50%: 2–20 | 50%: 1–10 | – | 5%: 1 | – | 1%: 1 | 35%: 1 | 50%: 1 | 25%: 1 |\n\n**Rzuty:** procent to szansa obecności, zakres – ilość (bez procentu – zawsze). Przy 1–10 (i wielokrotnościach, także 1–100) każde maksimum przerzuć i dodaj. MG może przyjąć Tier 1 dla każdego koloru Statusu i mnożyć wynik przez Tier.\n\n**Sprzęty domowe** (komplet sztućców, zestaw talerzy itp.) – po k10 monet typu właściwego dla miejsca: 1 kandelabr ze świecami, 2 kubki i kieliszki, 3 sztućce, 4 puchary, 5 latarnia z oliwą, 6 fajka z tytoniem, 7 talerze i miski, 8 serwis do herbaty, 9 wino i trunki, 10 inny przedmiot.\n\n**Klejnoty i biżuteria** – 2k10 monet właściwego typu. k10: 1–5 kamień, 6–10 biżuteria.\n\n| k10 | Brąz | Srebro | Złoto |\n|---|---|---|---|\n| 1 | bursztyn | ametyst | beryl |\n| 2 | agat | akwamaryn | diament |\n| 3 | hematyt | heliotrop | szmaragd |\n| 4 | lapis lazuli | cytryn | granat |\n| 5 | malachit | jaspis | jadeit |\n| 6 | rodochrozyt | kamień księżycowy | opal |\n| 7 | obsydian | onyks | perła |\n| 8 | kwarc | perydot | rubin |\n| 9 | tygrysie oko | topaz | szafir |\n| 10 | turkus | cyrkon | spinel |\n\n**Biżuteria (k100):** **01–05** amulet · **06–09** naramiennik · **10–14** bransoleta · **15–18** broszka · **19–22** łańcuszek · **23–25** obroża · **26–29** diadem · **30–33** spinki do mankietów · **34–42** kolczyki · **43–46** spinka do włosów · **47–50** szpilka do kapelusza · **51–55** medalionik · **56–60** medalion · **61–65** naszyjnik · **66–69** wisior · **70–73** zegarek kieszonkowy · **74–77** różaniec · **78–82** pierścień ozdobny · **83–86** pierścień zaręczynowy · **87–90** obrączka · **91–95** sygnet · **96–00** torkwes\n\n**Dzieła sztuki** – od miniatur w medalionikach po posągi naturalnej wielkości; warte tyle, ile da się za nie dostać (Test Wyceny może podpowiedzieć), orientacyjnie k10 × 5 monet właściwego Statusu. k100: **01–03** liczydło · **04–06** rzeźbione smocze jajo · **07–09** broń ceremonialna · **10–12** kielich · **13–15** maska kostiumowa · **16–18** korona (prawdziwa lub fałszywa) · **19–21** ozdobny grzebień · **22–24** lalka · **25–27** grawerowane kości · **28–30** figurka · **31–33** piersiówka · **34–36** flet · **37–39** portret w ramie · **40–42** plansza z pionkami · **43–45** harfa (zabawka) · **46–48** bożek · **49–51** instrument · **52–54** róg do picia z kości słoniowej · **55–57** szkatułka na biżuterię · **58–60** duży posąg · **61–63** nóż do listów · **64–66** miniaturowy sarkofag · **67–69** pozytywka · **70–72** planetarium · **73–75** obraz · **76–78** przycisk do papieru · **79–81** cynowy kufel · **82–84** berło · **85–87** małe lusterko · **88–90** statuetka · **91–93** wazon · **94–96** maska wojenna · **97–99** rzeźba w drewnie · **100** inny przedmiot",
+    "refs": [
+      { "src": "treasure", "page": 4, "from": "RANDOM TREASURE" },
+      { "src": "treasure", "page": 5, "from": "TREASURE DICE ROLLS" }
+    ],
+    "see": ["treas-inne-przedmioty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-inne-przedmioty",
+    "title": "Inne przedmioty – tabele losowe (Skarby i Artefakty)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["skarby", "zasady domowe", "prowadzenie gry", "wyposażenie"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Tabele dla wyniku „inny przedmiot”. Nazwy według cennika podręcznika.\n\n**Torby i pojemniki (k100):** **01–10** plecak · **11–15** beczka · **16–20** baryłka · **21–30** manierka · **31–35** dzban · **36–40** cynowy kufel · **41–50** sakwa · **51–60** sakiewka · **56–65** worek · **66–70** duży worek · **71–75** juki · **76–85** torba na ramię · **86–90** tuba na zwoje · **91–00** bukłak\n\n**Jedzenie i picie (k100):** **01–10** kufel ale · **11–15** beczułka ale · **16–20** kufel Piwa Bugmana · **21–25** zakupy na dzień · **26–30** imperialne śniadanie · **31–40** posiłek w gospodzie · **41–50** racje na dzień · **51–60** racje na tydzień · **61–70** pasztet Rumstera · **71–75** kufel mocnego trunku · **76–80** butelka wina · **81–85** butelka dobrego wina · **86–90** butelka rzadkiego wina · **91–00** kieliszek wina lub trunku\n\n**Księgi i dokumenty (k100):** **01–05** księga aptekarska · **06–10** księga o sztuce · **11–15** księga kryptograficzna · **16–20** księga inżynierska · **21–25** księga iluminowana · **26–30** księga prawnicza · **31–50** literatura · **51–55** księga magiczna · **56–60** księga medyczna · **61–75** książka drukowana · **76–85** księga religijna · **86–90** dokument prawny · **91–95** mapa · **96–00** pergamin (12)\n\n**Protezy i przebrania (k100):** **01–10** kostium · **11–20** zestaw do charakteryzacji · **21–30** opaska na oko · **31–40** puder · **41–50** sztuczne oko · **51–60** sztuczna noga · **61–70** złocony nos · **71–75** hak · **76–80** cud inżynierii · **81–85** maska kostiumowa · **86–90** maska wojenna · **91–00** drewniane zęby\n\n**Narzędzia (k100):** **01–02** liczydło · **03–05** pułapka na zwierzęta · **06–07** bosak · **08–09** miotła · **10–11** wiadro · **12–13** dłuto · **14–15** spinacze (12) · **16–17** grzebień · **18–20** łom · **21–22** wykałaczka do uszu · **23–24** okulary · **25–26** haczyki (12) · **27–28** żyłka (szpula) · **29–30** wędka · **31–32** szczotka do podłóg · **33–34** młotek sędziowski · **35–36** młotek · **37–38** lusterko · **39–40** motyka · **41–44** klucz · **45–48** nóż · **49–50** wytrychy · **51–52** lupa · **53–54** kajdany · **55–56** monokl · **57–58** mop · **59–60** gwoździe (12) · **61–62** mapy nawigacyjne · **63–64** pędzel · **65–66** moździerz z tłuczkiem · **67–68** kilof · **69–70** tyczka (3 m) · **71–72** pióro · **73–74** grabie · **75–76** soczewka do czytania · **77–78** piła · **79–80** sierp · **81–82** wnyki z drutu · **83–84** szpadel · **85–87** szpikulec · **88–89** grawerowana pieczęć · **90–91** stalowe szczypce · **92–93** luneta · **94–96** narzędzia rzemieślnicze · **97–98** pęseta · **99–00** przybory do pisania\n\n**Zioła, leki i narkotyki (k100):** **01–02** żmijowy korzeń · **03–04** alfunas · **05–08** zestaw odtrutek · **09–10** averlandzki błękitnolist · **11–15** bandaż · **16–17** czarny lotos · **18–20** czyste szmatki (12) · **21–22** kula · **23–24** tonik trawienny · **25–26** ziemny korzeń · **27–28** fakstoryl · **29–30** polowy zestaw medyczny (12) · **31–32** gesundheit · **33–34** głóg · **35–36** napój leczniczy · **37–38** kataplazm leczniczy · **39–40** zabójca serc · **41–42** maść ziołowa · **43–44** juck · **45–46** przywrotnik · **47–48** mydło ługowe · **49–50** szalone grzyby · **51–52** magiczny liść · **53–54** korzeń mandragory · **55–58** narzędzia medyczne · **59–60** alkohol medyczny · **61–62** kwiat księżyca · **63–64** igła i nici · **65–66** tonik na nerwy · **67–68** wilcza jagoda · **69–70** wołolist · **71–72** rozkosz Ranalda · **73–74** solniczka · **75–76** liść Sigmara · **77–78** czarnoziele · **79–80** pajęczy liść · **81–82** ślina · **83–84** tarrabeth · **85–86** kozłek · **87–88** vanera · **89–90** ocet · **91–92** napój witalności · **93–94** dziwnokorzeń · **95–96** wierzba · **97–98** krwawnik · **99–00** drżączka\n\n**Odzież i dodatki (k100):** **01–05** amulet albo drobiazg · **06–07** skóra zwierzęcia · **08–10** pas · **11–15** buty · **16–17** bryczesy · **18–20** peleryna · **21–24** płaszcz · **25–26** dobre ubranie · **27–30** praktyczne ubranie · **31–33** ubranie podróżne · **34–36** kurta · **37–38** strój dworski · **39–40** piękna suknia · **41–42** futro · **43–44** futrzana etola · **45–46** eleganckie rękawiczki · **47–50** praktyczne rękawice · **51–52** futrzane rękawice · **53–55** chusteczka · **56–57** elegancki kapelusz · **58–60** praktyczny kapelusz · **61–62** kaptur · **63–66** biżuteria · **67–68** maska · **69–70** chusta na szyję · **71–75** perfumy · **76–77** szpilki (6) · **78–80** symbol religijny · **81–82** buty do jazdy z ostrogami · **83–84** szaty · **85–86** szal · **87–88** berło · **89–90** chusta · **91–92** trzewiki · **93–94** sygnet · **95–96** tatuaż · **97–98** mundur · **99–00** laska\n\n**Różne (k100):** **01–02** piłka · **03–04** pałeczka · **05–06** posłanie · **07–08** dzwonek · **09–10** koc · **11–12** miska · **13–14** świece (12) · **15–16** płachta · **17–18** łańcuch (1 m) · **19–20** kreda · **21–22** węgielek · **23–24** róg pocztowy · **25–26** garnek · **27–28** kubek · **29–30** zwykłe sztućce · **31–32** sztućce wysadzane klejnotami · **33–34** lampa Davricha · **35–36** talia kart · **37–38** kości · **39–40** lalka · **41–44** kotwiczka · **45–48** czajnik · **49–50** drewno na opał · **51–52** oliwa do lamp · **53–54** latarnia · **55–56** latarnia sztormowa · **57–58** pościel · **59–60** zapałki · **61–62** pierzyna · **63–64** menażka · **65–66** drumla · **67–68** instrument muzyczny · **69–70** patelnia · **71–72** fajka z tytoniem · **73–74** tabliczka · **75–76** talerz · **77–78** kaganek · **79–80** szmaty · **81–82** lina (10 m) · **83–84** dywan · **85–86** sznurek (10 m) · **87–88** gobelin · **89–90** namiot · **91–93** krzesiwo · **94–98** pochodnie (12) · **99–00** gwizdek\n\n*W tabeli pojemników zakresy 51–60 i 56–65 nachodzą na siebie (tak w źródle).*",
+    "refs": [
+      { "src": "treasure", "page": 6 }
+    ],
+    "see": ["treas-losowy-skarb"]
+  },
+  {
+    "id": "treas-magiczne-przedmioty",
+    "title": "Magiczne przedmioty – identyfikacja, opanowanie, limity, niszczenie (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "ai2-magiczne-artefakty",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Magiczne artefakty są w świecie Warhammera rzadkie – rzadsze niż ktoś z Percepcją Magiczną, rzadsze niż złota moneta w ręku chłopa; większość „zaklętych” amuletów i relikwii ma tylko moc wiary właściciela. Im potężniejszy przedmiot, tym rzadszy; najpotężniejsze mają tylko najgroźniejsi przeciwnicy.\n\n**Identyfikacja.** Z Talentem **Rozpoznanie Artefaktu**: dotykaj i skupiaj się przez BSW przedmiotu minut, potem Test Intuicji – sukces: wiesz, że jest magiczny, a każdy PS ujawnia jedną zasadę specjalną; Zdumiewający Sukces – wszystko; Pech albo Zdumiewająca Porażka – MG może podać fałsz. Zwykle jedna próba na przedmiot. **Konsultacja z ekspertem** (Przedsięwzięcie) – ale przeklęty, splugawiony albo potężny przedmiot eksperci mogą chcieć zatrzymać. Bez Talentu – czarodziej, mistyk czy inny uczony BN: ok. 1 ZK + k10 s za każdą zasadę (w tym klątwy i Zepsucie), czasem Znacząca Przysługa. **Wiedza (Magia)** potwierdza tożsamość przedmiotu z legendą (nie moce spoza niej); **Percepcja Magiczna** pozwala Intuicją lub Percepcją wyczuć, czy przedmiot jest magiczny, jakie Wiatry go przyciągają i czy jest źródłem Zepsucia.\n\n**Opanowanie.** Wiele artefaktów ma pseudo-świadomość i własną SW (w opisie przedmiotu albo kategorii). Bez SW (strzały, grymuary, mikstury, zwoje) używasz ich swobodnie. Z SW: medytuj, nosząc/dzierżąc przedmiot przez jego SW minut, potem **Przeciwstawny Test SW**:\n\n- wygrana o 1+ PS – opanowałeś go, aż zginiesz, ktoś inny go opanuje albo przedmiot się zużyje;\n- remis 0 PS – nic; nowa próba po BSW przedmiotu sesjach;\n- przegrana o 1+ PS – to on opanował ciebie: tyle Stanów Zmęczenie, ile PS; nieudany Test Odporności – Punkt Zepsucia; czujesz, że powinieneś go rzucić (może zareagować wrogo). Kolejne próby – automatycznie Punkt Zepsucia;\n- Fuks – +2 PS, ale zderzenie woli wywołuje Mniejszą Manifestację (nawet przy sukcesie);\n- Pech – Pomniejsza Klątwa.\n\nOdzyskanie kontroli nad przedmiotem, który już opanowałeś – Test Przeciętny (+20).\n\n| k100 | Wroga reakcja (po porażce o 1+ PS) |\n|---|---|\n| 01–25 | artefakt cię obraża, wyzywa od głupców marnujących jego czas – czujesz się źle |\n| 26–50 | broń atakuje cię (strzała leci w ciebie), z SW jako Bronią Białą/Zasięgową; inne przedmioty wdzierają się w umysł – Trudny (−10) Test Odporności albo tyle Stanów Oszołomienie, ile PS porażki |\n| 51–59 | Mniejsza Manifestacja na tobie |\n| 60 | Pomniejsza Klątwa |\n| 61–80 | wysysa wszystkie Punkty Szczęścia na resztę tej i co najmniej następnej sesji |\n| 81–90 | do końca sesji we wszystkich Testach odwracasz wynik, jeśli to go pogarsza |\n| 91–95 | świeci i rozsyła fale energii na mile przez 2k10 godzin – każdy z Percepcją Magiczną w promieniu BSW przedmiotu mil wyczuwa miejsce i może cię wytropić; resztkowa energia znaczy cię jak źródło Chaosu |\n| 96–00 | umysł implozji: musisz wydać Punkt Przeznaczenia, by uniknąć pewnej śmierci w BWt Rund; za każdą zwłokę – Trafienie Krytyczne w głowę; do tego ból głowy i Zmęczenie; przedmiot jest bezwładny przez BSW dni |\n\n**Limity.** Każdy rodzaj przedmiotu ma limit (w nagłówku kategorii). Przy konflikcie silniejsza SW tłumi słabszy przedmiot, dopóki ten jest w pobliżu; przy równej SW oba nie działają, dopóki nie zostaną rozdzielone na duży dystans.\n\n**Niszczenie.** Przedmioty zawierają skupione Wiatry Magii i trudniej je zniszczyć – MG ustala sposób (roztrzaskanie na kowadle, na którym powstał, kwas potwora, wulkan…); zniszczenie ważnego artefaktu może być całą przygodą.",
+    "refs": [
+      { "src": "treasure", "page": 7, "from": "IDENTIFYING MAGIC ITEMS" },
+      { "src": "treasure", "page": 8, "from": "MAGIC ITEM LIMITS" }
+    ],
+    "see": ["treas-handel-artefaktami", "treas-przedmioty-znane", "talent-rozpoznanie-artefaktu"]
+  },
+  {
+    "id": "treas-handel-artefaktami",
+    "title": "Artefakty na sprzedaż? – dostępność i wycena (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["skarby", "artefakty", "zasady domowe", "handel"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "W świecie Warhammera nie ma przemysłu wytwarzania i sprzedaży zaczarowanych przedmiotów, za to pełno szarlatanów. W wielkich miastach trafiają się prawdziwe artefakty – zwykle unikalne, z własną historią, często z klątwą. Poszukiwacz przygód ma szczęście, jeśli w życiu znajdzie jeden; Kolegia, świątynie, Templariusze, Imperialna Zbrojownia i łowcy czarownic starają się je przejmować, a kto publicznie się chwali swoim artefaktem, ściąga uwagę najpotężniejszych. Nieliczne sklepy czarodziejów mają głównie sztuczki i zioła; jeśli już coś prawdziwego – zwykle wadliwe albo przeklęte.\n\n| Dostępność | Wieś | Miasteczko | Miasto |\n|---|---|---|---|\n| Powszechna* | 15% | 30% | 45% |\n| Ograniczona | 1% | 10% | 25% |\n| Rzadka | tylko łup | tylko łup | 5% |\n| Egzotyczna | tylko łup | tylko łup | tylko łup |\n| Unikalna | nie do znalezienia | nie do znalezienia | nie do znalezienia |\n\n*Powszechne magiczne przedmioty nie istnieją – kategoria tylko dla porównania; złośliwy MG może jej użyć dla bezwartościowych pamiątek, które prosty lud uważa za magiczne (różaniec, kość wroga, mosiężny medalionik, rzeźbione kości, złamana rękojeść, wilczy wisiorek, miedziany dzwonek, gwóźdź na łańcuszku, cynowy kufel, dziwne suszone ziele, kryształek, susz zapachowy).\n\n**Wycena (orientacyjna).** Gracze powinni postrzegać artefakty jako bezcenne, ale wpływowi szlachcice mogą je kupować. Cena bazowa zwykłego przedmiotu × 2 za każdą Zaletę × 1000 za każdy „punkt” zdolności (np. +10 WW albo 1 Talent) × 5000 za bardzo potężną zdolność × 10 dla unikalnych × 2 dla egzotycznych × 1 dla rzadkich; połowa dla ograniczonych; połowa za każdą Wadę, ograniczenie, szkodę lub klątwę.",
+    "refs": [
+      { "src": "treasure", "page": 8, "from": "ARTEFACTS & CURIOSITIES" },
+      { "src": "treasure", "page": 9, "from": "Artefact Availability" }
+    ],
+    "see": ["treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-przedmioty-znane",
+    "title": "Magiczne przedmioty znane z imienia – lista (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przedmioty o bardzo małej szansie znalezienia: unikalne, porzucone przez skutki uboczne, skradzione wraz ze śmiercią twórcy, nieudane albo zrobione z zemsty. Wartości w ZK, orientacyjne; egzotyczne i unikalne nie są na sprzedaż poza półświatkiem (po zawyżonych cenach). Opisy – w osobnych wpisach.\n\n| Przedmiot | SW | Wartość (ZK) | Obc. | Dostępność |\n|---|---|---|---|---|\n| Arabski Dywan (Arabyan Carpet) | 33 | 10000 | 2 | Egzotyczna |\n| Czarny Amulet (The Black Amulet) | 55 | 3333 | 0 | Egzotyczna |\n| Pijący Krew (Blood Drinker) | 65 | 7000 | 1 | Egzotyczna |\n| Amulet Hoteka (Charm of Hotek) | 35 | 500 | 0 | Rzadka |\n| Sztylet z Krainy Zgromadzenia (Dagger of the Moot) | – | 400 | 0 | Rzadka |\n| Kamień Świtu (Dawnstone) | 75 | 50000 | 1 | Egzotyczna |\n| Krzesiwo Dazha (Dazh’s Flint) | – | – | 0 | Unikalna |\n| Zaczarowana Lina (Enchanted Rope) | 43 | 4200 | 1 | Egzotyczna |\n| Pierścień z Fauschlagu (Fauschlag Ring) | 25 | 500 | 0 | Egzotyczna |\n| Ostrza Szermierza (Fencer’s Blades) | 25 | 5000 | 2 | Egzotyczna |\n| Klejnot Nurgla (Gem of Nurgle) | – | – | 0 | Unikalna |\n| Złocona Zbroja (The Gilded Armour) | 55 | – | 6 | Unikalna |\n| Złote Oko Tzeentcha (The Golden Eye of Tzeentch) | 88 | 1000 | 0 | Rzadka |\n| Szpon Gryfa (Griffon Claw) | 40 | 2000 | 1 | Rzadka |\n| Uprząż Nieustraszoności (Harness of Fearlessness) | 30 | 600 | 4 | Rzadka |\n| Serce Niedoli (The Heart of Woe) | 45 | 2000 | 0 | Ograniczona |\n| Hełm Otuchy (Helm of Encouragement) | 35 | 1500 | 2 | Rzadka |\n| Hełm Telepatii (Helm of Telepathy) | 40 | 32000 | 2 | Egzotyczna |\n| Laska Helstruma (Helstrum’s Staff) | 45 | – | 2 | Unikalna |\n| Latarnia Dni (Lantern of Days) | – | 1000 | 1 | Rzadka |\n| Lekka Szabla (Light Sabre) | 50 | 5000 | 0 | Rzadka |\n| Lira Melodii (Lyre of Melody) | 35 | 2000 | 1 | Ograniczona |\n| Kula Ghrondu (Orb of Ghrond) | – | 10000 | 1 | Egzotyczna |\n| Pióro Niekończącego się Atramentu (Pen of Endless Ink) | 10 | 2000 | 0 | Egzotyczna |\n| Miecz Psychiczny (Psychic Sword) | 55 | 3000 | 1 | Egzotyczna |\n| Runiczne Kły (Runefang) | 75 | – | 1 | Unikalna |\n| Piasek Ciskania (Sand of Flinging) | 45 | 1100 | 0 | Egzotyczna |\n| Świeca Skryby (Scrivener’s Candle) | – | 10 | 2 | Ograniczona |\n| Zwój Piątej Tradycji (Scroll of the Fifth Lore) | 45 | – | 0 | Unikalna |\n| Lśniąca Zbroja (Shiny Armour) | 40 | 42000 | 4 | Egzotyczna |\n| Srebrna Pieczęć (Silver Seal) | 35 | – | 0 | Unikalna |\n| Włócznia Tropiąca (Spear of Seeking) | 55 | 2250 | 2 | Rzadka |\n| Kostur Potępienia (Staff of Damnation) | 66 | 1150 | 2 | Egzotyczna |\n| Kostur Białego Grzyba (Staff of the Whitespore) | – | 300 | 2 | Rzadka |\n| Hełm Burzy (Storm Helm) | 35 | 1400 | 2 | Egzotyczna |\n| Miecz Bitewny (Sword of Battle) | – | 4000 | 1 | Egzotyczna |\n| Miecz Sprawiedliwości (Sword of Justice) | – | – | 1 | Unikalna |\n| Talizman Ulryka (Talisman of Ulric) | 45 | – | 0 | Unikalna |\n| Grobowe Ostrze Arkhana (The Tomb-Blade of Arkhan) | 88 | – | 1 | Unikalna |\n| Pogromca Wyrmów (Wyrmslayer) | 50 | 4500 | 4 | Egzotyczna |",
+    "refs": [
+      { "src": "treasure", "page": 9, "from": "MAGIC ITEMS OF RENOWN" }
+    ],
+    "see": ["treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "artefakt-treas-arabski-dywan",
+    "title": "Arabski Dywan (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "33", "Wartość (ZK)": "10000", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Arabyan Carpet", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Sterowany wyłącznie wolą pana (inaczej bezwładny). Po opanowaniu unosi ciebie i pięciu pasażerów jak Cecha **Latanie (70)**; każdy pasażer −10 do wartości. Inni mogą trzymać się krawędzi (Test Siły co minutę lotu, dalej obniżają wartość). Lata do SW minut; potem albo przy wartości 0 opada na resztę dnia, a wszyscy dostają obrażenia od upadku. Ogień może go zniszczyć (Wt 10, Żyw 20).",
+    "refs": [
+      { "src": "treasure", "page": 9, "from": "Arabyan Carpet" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-czarny-amulet",
+    "title": "Czarny Amulet (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "55", "Wartość (ZK)": "3333", "Obc.": "0", "Dostępność": "Egzotyczna", "W źródle": "The Black Amulet", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Lśniący kamień barwy północy z płonącym znakiem nieznanego pochodzenia. Daje Cechę **Ochrona (6)** przeciw wszystkim atakom i efektom zadającym Rany; Rany z walki wręcz odbite przez amulet spadają na atakującego (pancerz nie chroni). Przy każdym odbiciu 5% (96–00) szans na Punkt Zepsucia.",
+    "refs": [
+      { "src": "treasure", "page": 9, "from": "The Black Amulet" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-pijacy-krew",
+    "title": "Pijący Krew (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "65", "Wartość (ZK)": "7000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Blood Drinker", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Pałasz wykuty przez nekromantów z krwi wampirów, by wysysał życie. Działa jak broń ręczna, ale każde trafienie odbiera ofierze **10 Siły** i daje +1 Stan Zmęczenie. Przy Sile 0 ofiara traci przytomność i można ją swobodnie zabić; jeśli przeżyje, odzyskuje 5 Siły dziennie w łóżku. W świetle stal mieni się czerwonawo.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Blood Drinker" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-amulet-hoteka",
+    "title": "Amulet Hoteka (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "35", "Wartość (ZK)": "500", "Obc.": "0", "Dostępność": "Rzadka", "W źródle": "Charm of Hotek", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wielokrotnie przerabiane szczątki narzędzi, którymi Hotek wykuł czarną zbroję Malekitha, Króla-Czarnoksiężnika mrocznych elfów. Noszony na ciele daje Cechę **Niewrażliwość (Ogień)** i +1 PP na wszystkich lokacjach, ale jest nasycony Mroczną Magią: −20 do wszystkich Testów Zepsucia (MG nie zdradza, że to przez amulet).",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Charm of Hotek" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-sztylet-z-krainy-zgromadzenia",
+    "title": "Sztylet z Krainy Zgromadzenia (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "400", "Obc.": "0", "Dostępność": "Rzadka", "W źródle": "Dagger of the Moot", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Dzieło dawno zmarłego czarodzieja Imperium, znanego z agresywnych niziołczych sług. Moc działa tylko w rękach niziołka: wtedy liczy się jako zwykły miecz pod każdym względem i daje +10 do Broni Białej (Podstawowej). Dla innych – zwykły sztylet.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Dagger of the Moot" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-kamien-switu",
+    "title": "Kamień Świtu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "75", "Wartość (ZK)": "50000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Dawnstone", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Niezwykle rzadka broń z krzemiennego albo obsydianowego sztyletu lub pięściaka (czasem znajdowanego w kurhanach), zaczarowana potężną magią. Ma ogólne i specjalne zdolności magicznej broni (rzuty jak dla broni). Dodatkowo: chroni cię stale zaklęcie **Strefa Schronienia**, które podąża za tobą (gdy dotknie go inna Strefa, obie znikają, a Strefa Kamienia wraca po godzinie); +10 SW, gdy trzymasz go w dłoni (prawdziwy druid – nie Jadeitowy Czarodziej – +20); nie może być przeklęty.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Dawnstone" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-krzesiwo-dazha",
+    "title": "Krzesiwo Dazha (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Dazh’s Flint", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Klinowaty kawałek wulkanicznej skały, znaleziony na Mrocznych Ziemiach przez krasnoludzkiego poszukiwacza skarbów Grugniego Goldfindera. Przyłożony do czegoś łatwopalnego (hubka, tkanina, włosy, papier) natychmiast to zapala. Uważany przez Kolegium Ognia za dawno zaginiony – podobno zapłacą sowitą nagrodę.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Dazh’s Flint" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-zaczarowana-lina",
+    "title": "Zaczarowana Lina (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "43", "Wartość (ZK)": "4200", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Enchanted Rope", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Robi się je tylko w Arabii; odcinki k10+2 stóp są w Starym Świecie egzotyczne, dłuższe – prawie niespotykane poza Arabią. Lina jest ożywiona, walczy jak postać, owija się wokół broni jednoręcznej.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 41 | – | 33 | 33 | 100 | 88 | 66 | 15 | 43 | – | 13 |\n\n**Cechy:** Pancerz 3, Dusiciel, Niewrażliwość na Psychologię, Rozmiar i Ochrona: 1–1,5 m – Mały, Ochrona 10; 2–3,5 m – Przeciętny, Ochrona 9+; 4–6 m – Duży, Ochrona 8+. Nie odzyskuje Żywotności. Na rozkaz wiąże węzły i pęta, chwyta konkretne przedmioty i istoty; jej ataki nie są magiczne, chyba że trzyma magiczną broń. 50% szans, że znaleziona nie ma żywego właściciela – trzeba ją opanować; mająca właściciela słucha innego tylko na jego rozkaz.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Enchanted Rope" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-pierscien-z-fauschlagu",
+    "title": "Pierścień z Fauschlagu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "25", "Wartość (ZK)": "500", "Obc.": "0", "Dostępność": "Egzotyczna", "W źródle": "Fauschlag Ring", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Żelazny pierścień z odłamkiem skały wydobytej w Middenheimie, podobno z mocą samego Ulryka; ceniony przez kapłanów Ulryka. **+5 WW**, wyznawcy Ulryka **+10**.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Fauschlag Ring" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-ostrza-szermierza",
+    "title": "Ostrza Szermierza (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "25", "Wartość (ZK)": "5000", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Fencer’s Blades", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Bliźniacze rapiery: **+10 WW**, gdy walczysz oboma naraz. W Imperium znanych jest kilkadziesiąt kompletów, głównie u szlachty; czasem trafiają na aukcje egzotycznych towarów.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Fencer’s Blades" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-klejnot-nurgla",
+    "title": "Klejnot Nurgla (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Gem of Nurgle", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zielony klejnot – podobno z pierścienia samego Nurgla (niepotwierdzone). Plotki mówią o tajemniczej gnijącej chorobie u wszystkich, którzy go dotykają; ostatnio miał zostać przemycony do Nuln i rozsiać chorobę w kryjówce półświatka zwanej Azylem. Mówi się, że radny Albrecht Oldenhaller sam wynajął przemytników i ma klejnot – władze Nuln stanowczo zaprzeczają.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Gem of Nurgle" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-zlocona-zbroja",
+    "title": "Złocona Zbroja (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "55", "Wartość (ZK)": "–", "Obc.": "6", "Dostępność": "Unikalna", "W źródle": "The Gilded Armour", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Złota zbroja płytowa podarowana Magnusowi Pobożnemu przez elfy po Wielkiej Wojnie z Chaosem. Dziwna siła odpycha każdą broń: **+1 PP** na wszystkich lokacjach, a każdy przeciwnik w walce wręcz musi zdać Test Siły, by w ogóle spróbować cię uderzyć. Przechowywana w imperialnym skarbcu, noszona od święta przez Imperatora lub jego czempiona.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "The Gilded Armour" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-zlote-oko-tzeentcha",
+    "title": "Złote Oko Tzeentcha (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "88", "Wartość (ZK)": "1000", "Obc.": "0", "Dostępność": "Rzadka", "W źródle": "The Golden Eye of Tzeentch", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Amulet w kształcie misternie rzeźbionego złotego berła z hipnotycznymi, wijącymi się wzorami. Na początku każdej Rundy wszyscy wrogowie w walce wręcz wykonują Przeciętny (+20) Test SW albo dostają tyle Stanów Oszołomienie, ile PS porażki (min. 1). Aktywować go mogą tylko kultyści Tzeentcha; inny posiadacz co tydzień testuje Zepsucie (poważne), dopóki go nie wyrzuci.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "The Golden Eye of Tzeentch" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-szpon-gryfa",
+    "title": "Szpon Gryfa (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "40", "Wartość (ZK)": "2000", "Obc.": "1", "Dostępność": "Rzadka", "W źródle": "Griffon Claw", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wyborne ostrze z wąską głownią z gromrilu i rękojeścią w kształcie szponu, o niepokojąco bystrej inteligencji. **+10 do Broni Białej (Podstawowej)** w ataku i obronie. Nagroda dla najlepszych szermierzy Imperium.",
+    "refs": [
+      { "src": "treasure", "page": 10, "from": "Griffon Claw" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-uprzaz-nieustraszonosci",
+    "title": "Uprząż Nieustraszoności (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "30", "Wartość (ZK)": "600", "Obc.": "4", "Dostępność": "Rzadka", "W źródle": "Harness of Fearlessness", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Uprząż z najlepszej brązowej skóry i twardego, niebieskawego gromrilu, pożądana przez jeźdźców rumaków bojowych. Założona na zwykłego konia daje mu Cechę **Niewrażliwość na Psychologię**.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Harness of Fearlessness" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-serce-niedoli",
+    "title": "Serce Niedoli (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "45", "Wartość (ZK)": "2000", "Obc.": "0", "Dostępność": "Ograniczona", "W źródle": "The Heart of Woe", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wielki rubin w kształcie serca, migoczący własnym życiem. Gdy jego nosiciel zginie, kamień rozpryskuje się na tysiąc kawałków w promieniu tylu metrów, ile wynosi jego maksymalna Żywotność: każdy w obszarze dostaje automatyczne trafienie z Obrażeniami = maks. Żywotność nosiciela + k10 (przy 10 także Trafienie Krytyczne; BWt i PP chronią). Noszony często jawnie przez ważnych szlachciców dla odstraszenia skrytobójców – i przez straceńców.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Heart of Woe" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-helm-otuchy",
+    "title": "Hełm Otuchy (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "35", "Wartość (ZK)": "1500", "Obc.": "2", "Dostępność": "Rzadka", "W źródle": "Helm of Encouragement", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Prosty metalowy hełm (zwykłe PP), który szepcze w myślach słowa otuchy: BSW poziomów Talentu **Nieustraszony (Wszystko)**. Rzucasz się jednak w sytuacje, których należałoby unikać, nadmiernie pewny siebie – MG podsuwa gorsze rozwiązania, do których czujesz przymus.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Helm of Encouragement" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-helm-telepatii",
+    "title": "Hełm Telepatii (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "40", "Wartość (ZK)": "32000", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Helm of Telepathy", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Lity srebrny czepiec – jak hełm płytowy, z Zaletą Wytrzymały (4). Wysyłasz myśli każdemu w promieniu SW metrów (musi znać twój język) i zaglądasz w cudze myśli (Przeciwstawny Test SW; przy 0 PS MG może podać fałsz). Po BSW tygodniach noszenia przy każdym użyciu telepatii – rozsadzający ból głowy, Stan Oszołomienie na k10 minut. Zdejmiesz go tylko, wygrywając Przeciwstawny Test SW (raz dziennie).",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Helm of Telepathy" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-laska-helstruma",
+    "title": "Laska Helstruma (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "45", "Wartość (ZK)": "–", "Obc.": "2", "Dostępność": "Unikalna", "W źródle": "Helstrum’s Staff", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wbrew nazwie nigdy nie należała do pierwszego Teogonisty Johanna Helstruma – była symbolem urzędu przez prawie tysiąc lat i zaginęła w zamętach po Czarnej Zarazie 1111 KI; kult Sigmara zrobił kopię. Noszona daje maksymalny poziom Talentów **Porywająca Gorliwość, Krasomówstwo i Mówca**.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Helstrum’s Staff" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-latarnia-dni",
+    "title": "Latarnia Dni (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "1000", "Obc.": "1", "Dostępność": "Rzadka", "W źródle": "Lantern of Days", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ozdobna latarnia z ciemnego drewna – świeci jak latarnia sztormowa, ale jedna porcja oliwy starcza na k10 dni.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Lantern of Days" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-lekka-szabla",
+    "title": "Lekka Szabla (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "50", "Wartość (ZK)": "5000", "Obc.": "0", "Dostępność": "Rzadka", "W źródle": "Light Sabre", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rapier lekki jak piórko (Obc. 0). Na początku każdej twojej Tury daje **+1 Przewagi**.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Light Sabre" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-lira-melodii",
+    "title": "Lira Melodii (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "35", "Wartość (ZK)": "2000", "Obc.": "1", "Dostępność": "Ograniczona", "W źródle": "Lyre of Melody", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Gra piękne, nawiedzające melodie: daje Umiejętność Występy (Lira) z 20 rozwinięciami; możesz odwrócić nieudany Test Występów (Lira), jeśli to da sukces.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Lyre of Melody" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-kula-ghrondu",
+    "title": "Kula Ghrondu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "10000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Orb of Ghrond", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obsydianowa kula ukazująca straszny wgląd w Królestwo Chaosu i fragmenty przyszłości. Każdy poza mrocznymi elfami, kto w nią spojrzy, testuje Zepsucie (poważne) z Trudnością Bardzo Trudny (−30) – ale wyraźnie widzi ważne przyszłe wydarzenie (wybiera MG).",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Orb of Ghrond" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-pioro-niekonczacego-sie-atramentu",
+    "title": "Pióro Niekończącego się Atramentu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "10", "Wartość (ZK)": "2000", "Obc.": "0", "Dostępność": "Egzotyczna", "W źródle": "Pen of Endless Ink", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ma w sobie cały atrament, jakiego kiedykolwiek będzie potrzebować.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Pen of Endless Ink" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-miecz-psychiczny",
+    "title": "Miecz Psychiczny (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "55", "Wartość (ZK)": "3000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Psychic Sword", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wygląda jak zwykły miecz, ale jego ciosy nie mają formy fizycznej – przenikają przedmioty i atakują duszę. Cel dostaje Stan **Zaskoczenie** i nie może parować (Test bez przeciwstawienia); uważny przeciwnik nauczy się następnym razem robić unik. Obrażenia liczy się z BSW zamiast BS. Nie działa na stworzenia z Niewrażliwością na Psychologię i bez SW.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Psychic Sword" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-runiczne-kly",
+    "title": "Runiczne Kły (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "75", "Wartość (ZK)": "–", "Obc.": "1", "Dostępność": "Unikalna", "W źródle": "Runefang", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wszystkie noszą Mistrzowską Runę Alarica Szalonego. Po bitwie na Przełęczy Czarnego Ognia król Kurgan Żelaznoręki kazał runotwórcy Alaricowi wykuć miecz dla każdego z dwunastu wodzów armii Sigmara; gdy skończył, Sigmar odszedł na wschód, a wodzowie nie żyli – miecze trafiły do Imperatora, który rozdzielił je między elektorów prowincji. Dziś elektorów jest mniej; dwa zapasowe Kły przechowuje Imperator w skarbcu w Altdorfie i czasem wydaje bohaterom w godzinie próby.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Runefang" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-piasek-ciskania",
+    "title": "Piasek Ciskania (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "45", "Wartość (ZK)": "1100", "Obc.": "0", "Dostępność": "Egzotyczna", "W źródle": "Sand of Flinging", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Egzotyczna substancja zaczarowana podobno przez czarowników z Kitaju – w Imperium nie wiadomo, jak ją robić. Fiolka albo saszetka na k10 użyć. Szczyptę rzucasz do 12 m; chmura piasku w promieniu 4 m – wszyscy w obszarze dostają tyle Stanów **Oślepienie**, ile wynosi twoja BZr.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Sand of Flinging" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-swieca-skryby",
+    "title": "Świeca Skryby (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "10", "Obc.": "2", "Dostępność": "Ograniczona", "W źródle": "Scrivener’s Candle", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Duże świece z rzadkiego wosku olbrzymich pszczół z bajecznego Indu, częste na najlepszych uniwersytetach Imperium; piżmowy zapach. Czytając przy ich świetle, masz **+20 Int**. Jedna oświetla przeciętny pokój przez 24 godziny.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Scrivener’s Candle" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-zwoj-piatej-tradycji",
+    "title": "Zwój Piątej Tradycji (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "45", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Scroll of the Fifth Lore", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Każdy czytający widzi w nim to, czego się spodziewa – piśmienny strażnik, któremu powiesz, że to list żelazny, zobaczy list żelazny. Stary, popękany welin; większość Magistrów uważa, że to dzieło pierwszych Patriarchów Szarego Kolegium sprzed rozprawy z ich złodziejskimi skłonnościami. Plotki o nim wracają przy głośnych kradzieżach, infiltracjach i sabotażach; ostatnio widziany w Marienburgu.",
+    "refs": [
+      { "src": "treasure", "page": 11, "from": "Scroll of the Fifth Lore" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-lsniaca-zbroja",
+    "title": "Lśniąca Zbroja (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "40", "Wartość (ZK)": "42000", "Obc.": "4", "Dostępność": "Egzotyczna", "W źródle": "Shiny Armour", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Złoty napierśnik z wielkim, wytłaczanym wizerunkiem płonącej komety Sigmara – zbyt bogato zdobiony, by go zakryć. **4 PP**, bez Wady Wrażliwe punkty. +2 poziomy Talentu Atrakcyjny i +20 Ogd wobec tych, którym taki przepych imponuje (oburzonych – odwrotnie, decyduje MG). Przyciąga ataki dystansowe i pociski (nie magiczne) w swoją lokację, z +20 do trafienia. Podobno miała wielu krótko żyjących właścicieli.",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Shiny Armour" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-srebrna-pieczec",
+    "title": "Srebrna Pieczęć (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "35", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Silver Seal", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wszystkie ataki na noszącego mają **−10**; noszący ma poziom Talentu **Odporność na Magię**. Magiczna ochrona wykuta dla Magnusa Pobożnego po Wielkiej Wojnie z Chaosem: brylant w srebrnym dysku, wisi dziś na szyi Imperatora. Krążą kopie i fałszerstwa – jedna czy dwie podobno działają.",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Silver Seal" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-wlocznia-tropiaca",
+    "title": "Włócznia Tropiąca (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "55", "Wartość (ZK)": "2250", "Obc.": "2", "Dostępność": "Rzadka", "W źródle": "Spear of Seeking", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Czarne drzewce, srebrny grot z wijącymi się grawerunkami. Wypatruje nazwanego wroga do 150 m, omijając innych, i wbija się w jego pierś. Trzeba wykrzyczeć pełne imię celu – przy najmniejszym błędzie wraca i trafia rzucającego. Atak: k100 przeciw Broni Zasięgowej 100 (5% porażki).",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Spear of Seeking" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-kostur-potepienia",
+    "title": "Kostur Potępienia (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "66", "Wartość (ZK)": "1150", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Staff of Damnation", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Tylko dla nekromantów: dwumetrowy kostur z czarnej kości słoniowej rzeźbiony w czaszki, kości i dręczone ciała. Ożywieńcy w promieniu SW metrów od dzierżącego mają podwojoną Szybkość i +1 Przewagi na Rundę (bez kumulacji). Na koniec każdej Rundy MG rzuca k10 – wynik poniżej liczby Rund działania: moc się wyczerpuje, ponowne użycie po 24 godzinach. Nie-nekromanta noszący go 8 dni lub dłużej dostaje k10 Punktów Zepsucia (umysł), potem 1 tygodniowo, dopóki go nie wyrzuci.",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Staff of Damnation" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-kostur-bialego-grzyba",
+    "title": "Kostur Białego Grzyba (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "300", "Obc.": "2", "Dostępność": "Rzadka", "W źródle": "Staff of the Whitespore", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Jeden koniec rzeźbiony w wskazującą dłoń, drugi w szponiastą stopę; dzieło czarownika Nurgla Helmuta Whitespore’a, kopiowane przez kultystów. Nie działa na nie-czarujących; czarującemu chętnie się oddaje: poziom Talentu **Percepcja Magiczna**, +1 PS do udanych Testów Splatania i Języka (Magicznego) przy zaklęciach Magii Chaosu (Nurgle) i Magii Tajemnej (Demonologia). Śnią ci się kuszące oblicza Chaosu; jeśli się opierasz, MG potajemnie rzuca za ciebie Bardzo Łatwy (+60) Test Opanowania przy każdym śnie – pierwsza porażka daje Talent **Magia Chaosu (Nurgle)** za darmo (dalej za zwykłe PD).",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Staff of the Whitespore" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-helm-burzy",
+    "title": "Hełm Burzy (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "35", "Wartość (ZK)": "1400", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Storm Helm", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Lśniący biały hełm z wielką, nieporęczną przyłbicą; głos noszącego brzmi grzmiąco i złowieszczo. **+4 PP na głowę**, ale −20 do wszystkich Testów US, Ogd, Języka i Percepcji. Po opanowaniu nie da się go zdjąć bez zdjęcia klątwy.",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Storm Helm" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-miecz-bitewny",
+    "title": "Miecz Bitewny (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "4000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Sword of Battle", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Dar dla ludzi, którzy wyświadczyli krasnoludom wielką przysługę. Każdy wygląda i ma Zalety inaczej, ale wszystkie są z gromrilowego stopu z Runą Furii na rękojeści.",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Sword of Battle" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-miecz-sprawiedliwosci",
+    "title": "Miecz Sprawiedliwości (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "–", "Wartość (ZK)": "–", "Obc.": "1", "Dostępność": "Unikalna", "W źródle": "Sword of Justice", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Unikalny miecz z Runą Uraz i Runą Furii, przekazywany od czempiona do czempiona za kolejnych Imperatorów – broń i symbol lojalności, umiejętności i przyjaźni krasnoludów i ludzi. Dzierży go Ludwig Schwarzhelm, Czempion Imperatora.",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Sword of Justice" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-talizman-ulryka",
+    "title": "Talizman Ulryka (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "45", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Talisman of Ulric", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Amulet w kształcie srebrnego wilczego łba: na początku twojej Tury odzyskujesz 1 Żywotność (jeśli żyjesz). Wyznawca Ulryka nie musi go opanowywać. Rodowa pamiątka Todbringerów z Middenlandu, nosi ją elektor Boris Todbringer – oznaka władzy jak rodowy Runiczny Kieł. Krąży wiele kopii i fałszerstw bez mocy.",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Talisman of Ulric" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-grobowe-ostrze-arkhana",
+    "title": "Grobowe Ostrze Arkhana (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "88", "Wartość (ZK)": "–", "Obc.": "1", "Dostępność": "Unikalna", "W źródle": "The Tomb-Blade of Arkhan", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Czarny, runiczny miecz potężnego nekromanty Arkhana Czarnego – więzi dusze zabitych, a ich puste ciała służą dzierżącemu. Zabity tym ostrzem wykonuje Przeciwstawny Test SW: sukces – umiera normalnie (może użyć Punktu Przeznaczenia); porażka – ciało natychmiast spływa z kości, a szkielet wstaje jako sługa dzierżącego (bez Punktu Przeznaczenia). Duszę może ocalić tylko kapłan Morra. Bezpiecznie władają nim tylko nekromanci, wampiry i lisze; inni co dzień mają 50% szans na Grobową Zgniliznę i ekspozycję na Zepsucie (pomniejsze).",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "The Tomb-Blade of Arkhan" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "artefakt-treas-pogromca-wyrmow",
+    "title": "Pogromca Wyrmów (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "50", "Wartość (ZK)": "4500", "Obc.": "4", "Dostępność": "Egzotyczna", "W źródle": "Wyrmslayer", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zaczarowana pika do przebijania łusek i skóry potwornych gadów (bazyliszek, smok, hydra, jabberslythe, wiwerna): przeciw nim udane trafienie ignoruje PP i BWt. Przeciw innym – tylko Cecha Magiczny. Nie wiadomo, ile ich zostało – większość zniszczono dawno temu.",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "Wyrmslayer" }
+    ],
+    "see": ["treas-przedmioty-znane"]
+  },
+  {
+    "id": "treas-losowe-artefakty",
+    "title": "Losowe magiczne artefakty – tabele rodzaju, Zalet, Cech, Tradycji i gatunków (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Najlepiej planować przedmioty razem z wątkami, potworami i skarbami przygody; gdy trzeba wylosować – te tabele. Można mieszać zdolności dobre i złe, by artefakty były mniej zrozumiałe, w duchu Warhammera. Losowe przedmioty domyślnie mają dostępność egzotyczną.\n\n| k100 | Artefakt | Obc. |\n|---|---|---|\n| 01–02 | wszechwidzące lustra | 0–4 za lustro |\n| 03–10 | amunicja | 0 |\n| 11–20 | amulety | 0 |\n| 21–30 | pancerze i tarcze | jak pancerz |\n| 31–32 | buty | 1 |\n| 33–34 | płaszcze | 1 |\n| 35–36 | pojemniki | jak przedmiot |\n| 37–38 | rękawice | 0 |\n| 39–40 | rogi | 1 |\n| 41–42 | klejnoty mocy | 0 |\n| 43–50 | mikstury | 0 |\n| 51–60 | pierścienie | 0 |\n| 61–62 | szaty | 1 |\n| 63–67 | różdżki i berła | 0 |\n| 68–69 | zwoje | 0 |\n| 70–71 | foliały | 1 |\n| 72–75 | drobiazgi | jak przedmiot |\n| 76–95 | broń | jak broń |\n| 95–99 | kostury czarodziejskie | 2 |\n| 00 | przedmiot znany z imienia | jak artefakt |\n\n**Zalety i Wady (k100):** 01–05 dwa rzuty / dwa rzuty; 06–15 rzuć na Wadę / bez; 16–30 bez / bez; 31–40 Poręczny / Nieporęczny; 41–55 Wytrzymały (1) / Zawodny; 56–60 Wytrzymały (2) / Zawodny; 61–75 Wyśmienity (1) / Brzydki; 76–80 Wyśmienity (2) / Brzydki; 81–90 Praktyczny / Tandetny; 91–99 dwa rzuty / dwa rzuty; 00 trzy rzuty / trzy rzuty. Bez sensu dla danego przedmiotu – pomiń (np. amulet Poręczny). Broń i pancerze mają własne tabele.\n\n**Losowa Cecha (k10):** 1 WW, 2 US, 3 S, 4 Wt, 5 I, 6 Zw, 7 Zr, 8 Int, 9 SW, 10 Ogd.\n\n**Tradycja zaklęć w przedmiocie (k100)** – jeden przedmiot nie miesza Tradycji: 01–05 inna (wybiera MG, np. Dzika Magia, Waaagh!), 06–25 Magia Prosta, 26–40 Magia Tajemna, 41–45 Zwierząt, 46–50 Śmierci, 51–55 Ognia, 56–60 Niebios, 61–65 Życia, 66–70 Światła, 71–75 Metalu, 76–80 Cieni, 81–85 Guślarstwo, 86–90 Czarownictwo, 91–94 Demonologia, 95–98 Nekromancja, 99–00 Magia Chaosu.\n\n**Gatunek celu (k100)** – dla przedmiotów chroniących przed rodzajem wroga albo działających na niego: 01–05 wszystkie bestie i zwierzęta; 06–10 wszystkie demony i stworzenia Chaosu; 11–15 wszystkie gady; 16–20 wszyscy ożywieńcy; 21–25 skażeni, mutanci i kultyści; 26–30 demony (i broń demoniczna); 31–35 smoki i potworne bestie; 36–40 krasnoludy, gnomy i niziołki; 41–45 elfy; 46–50 fimirowie; 51–60 olbrzymie zwierzęta; 61–70 zielonoskórzy; 71–75 ludzie; 76–80 skaveni; 81–85 trolle, drzewce, olbrzymy i ogry; 86–90 ożywieńcy cieleśni; 91–95 ożywieńcy eteryczni; 96–00 wampiry i wilkołaki. MG może zawęzić cel (np. 37 – tylko niziołki, słabszy efekt na krasnoludy i gnomy; 07 – tylko zwierzoludzie).",
+    "refs": [
+      { "src": "treasure", "page": 12, "from": "RANDOM MAGIC ARTEFACTS" },
+      { "src": "treasure", "page": 13, "from": "Random Magic Items Table" }
+    ],
+    "see": ["treas-tabele-zaklec", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-tabele-zaklec",
+    "title": "Losowe zaklęcia w przedmiotach – tabele Tradycji (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe", "czarowanie"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)", "Uwaga": "nazwy zaklęć w oryginale angielskim – polskie odpowiedniki w podręczniku, Wiatrach Magii i Nieoficjalnym Grimuarze" },
+    "summary": "Po wylosowaniu Tradycji rzuć na listę zaklęć (wiele pochodzi z Nieoficjalnego Grimuaru tego samego autora). Nazwy pozostawiono po angielsku – w Kompendium są przełożone w wpisach zaklęć.\n\n**Magia Prosta (k100, po ok. 3):** Animal Friend, Bearings, Belligerence, Careful Step, Comfort, Conserve, Converse By Candle, Dart, Dazzle, Drain, Eavesdrop, Find, Gust, Induce Flavour, Light, Magic Flame, Magic Lock, Marsh Lights, Mend, Murmured Whisper, Open Lock, Petty Curse, Produce Small Animal, Protection from Rain, Purify Water, Read Out, Reinforce, Rot, Shock, Sleep, Sly Hands, Sounds, Spring, Twitch, Warning\n\n**Magia Tajemna (k100, po 2):** Accelerate, Aethyric Armour, Aethyric Arms, Aethyric Arrow, Alarm, Arrow Shield, Berserk, Blast, Bolt, Breath, Bridge, Chain Attack, Corrosive Blood, Dark Vision, Deadly Touch, Deft Hands, Dispirit, Distracting, Dome, Drop, Enthuse, Forbidding, Entangle, Fearsome, Flight, Magic Shield, Mental Duel, Move Object, Mundane Aura, Observe, Painless, Panic, Paralyse, Provocation, Push, Rally, Repress, Sanctuary, Silence, Slippery Ground, Sluggish, Smash, Steal Aura, Subvert Blessing, Subvert Miracle, Teleport, Terrifying, Tongues, Ward, Word of Invulnerability\n\n**Dzika Magia (k100, po 5):** Absorb Corruption, Animal Mastery, Aura of Purity, Autumn’s Decay, Call Animal, Call Lightning, Drawing Down the Moon, Earthpower, Heal Animal, Mend Bones, Morning Mist, Quickening, Renew Growth, Rite of Spring, Sacred Grove, Spirit Self, Stoutstaff, Summer Rain, Tanglethorn, Winter’s Bite\n\n**Nurgle (k8):** Malignant Regrowth, Miasma of Pestilence, Plague Wind, Reveal the Inner Beauty, Spoil, Stench of Nurgle, Stream of Corruption, The Writhing Cloak\n\n**Slaanesh (k8):** Acquiescence, Beam of Slaanesh, Bedazzle, Fleshy Curse, Pavane of Slaanesh, Perfume of Slaanesh, Seduction Song, Whispers of Doom\n\n**Tzeentch (k8):** Bestow Mutator’s Blessing, Bolt of Change, Boon of Flight, Gift of Tzeentch, Nightmare of Reality, Pink Fire of Tzeentch, Treason of Tzeentch, Tzeentch’s Fire Storm\n\n**Guślarstwo (k6):** Goodwill, Mirkride, Nepenthe, Nostrum, Part the Branches, Protective Charm\n\n**Czarownictwo (k6):** Blight, Creeping Menace, Curse of Crippling Pain, Curse of Ill-Fortune, Haunting Horror, The Evil Eye\n\n**Demonologia (k4):** Destroy Lesser Daemon, Detect Daemon, Manifest Lesser Daemon, Octagram\n\n**Nekromancja (k4):** Raise Dead, Reanimate, Screaming Skull, Vanhel’s Call\n\n**Zwierzęta (k8):** Amber Talons, Beast Form, Beast Master, Beast Tongue, Flock of Doom, Hunter’s Hide, The Amber Spear, Wyssan’s Wildform\n\n**Śmierć (k8):** Caress of Laniph, Dying Words, Purple Pall of Shyish, Sanctify, Scythe of Shyish, Soul Vortex, Steal Life, Swift Passing\n\n**Ogień (k8):** Aqshy’s Aegis, Cauterise, Crown of Flame, Flaming Hearts, Firewall, Flaming Sword of Rhuin, Great Fires of U’Zhul, Purge\n\n**Niebiosa (k8):** Cerulean Shield, Comet of Casandora, Fate’s Fickle Fingers, Starcrossed, T’Essla’s Arc, The First Portent of Amul, The Second Portent of Amul, The Third Portent of Amul\n\n**Życie (k8):** Barkskin, Earthblood, Earthpool, Fat of the Land, Forest of Thorns, Lie of the Land, Lifebloom, Regenerate\n\n**Światło (k8):** Banishment, Blinding Light, Clarity of Thought, Daemonbane, Healing Light, Net of Amyntok, Pha’s Protection, Speed of Thought\n\n**Metal (k8):** Crucible of Chamon, Enchant Weapon, Feather of Lead, Fool’s Gold, Forge of Chamon, Glittering Robe, Mutable Metal, Transmutation of Chamon\n\n**Cienie (k8):** Choking Shadows, Doppelganger, Illusion, Mindslip, Mystifying Miasma, Shadowsteel, Shadowstep, Shroud of Invisibility",
+    "refs": [
+      { "src": "treasure", "page": 14 }
+    ],
+    "see": ["treas-losowe-artefakty"]
+  },
+  {
+    "id": "treas-lustra",
+    "title": "Wszechwidzące lustra (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+35 (45)", "Limit": "1 na miejsce", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Robione parami – każde pokazuje odbicie, które widziałoby drugie, co pozwala rozmawiać i widzieć się dwóm stronom; łączą się tylko ze swoim bliźniakiem. Od lusterka ręcznego (Obc. 0) po lustro do ziemi (Obc. 4). Zasięg nieograniczony na lądzie, ale łączność zrywa ponad 800 km wody. Nieudana próba opanowania – 25% szans na klątwę. Znalezione w domu albo w łupie – 95% szans, że to pojedyncze lustro bez bliźniaka (świetny zaczyn przygody).",
+    "refs": [
+      { "src": "treasure", "page": 15, "from": "ALL-SEEING MIRRORS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-amunicja",
+    "title": "Magiczna amunicja (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe", "amunicja", "broń zasięgowa"],
+    "places": [],
+    "groups": [],
+    "facts": { "Limit": "1 rodzaj strzał, bełtów albo pocisków", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Rodzaj (k100):** 01–05 elfia strzała (k5+1), 06–50 strzała (k10+2), 51–80 bełt (k10+2), 81–00 ołowiany pocisk do procy (k10). Z nieznanych Magistrom powodów bomb i prochu nie da się zaczarować.\n\nCała magiczna amunicja ma Cechę **Magiczny**. Strzały, bełty i pociski niszczą się po trafieniu; chybione można odzyskać (poza dziennym światłem Test Percepcji; pociski do procy – Wymagający (+0) za dnia, Bardzo Trudny (−30) w innych warunkach).\n\n**Zdolność (k100; bełty – kolumna strzał):**\n\n| Strzała | Elfia | Proca | Zdolność |\n|---|---|---|---|\n| 01–10 | – | 01–15 | Niecelność |\n| 11–25 | 01–20 | 16–30 | Celność |\n| 26–35 | 21–30 | 31–40 | Zgubność |\n| 36–50 | 31–45 | 41–50 | Krwawienie |\n| 51–55 | 46–50 | – | Wybuch |\n| 56–60 | 51–55 | 51–55 | Zguba |\n| 61–65 | 56–60 | – | Kotwiczenie |\n| 66–80 | 61–75 | 56–70 | Moc |\n| 81–85 | 76–80 | 71–75 | Nagła Śmierć |\n| 86–90 | 81–90 | – | Teleportacja |\n| 91–95 | 91–95 | 76–90 | Prawdziwy Lot |\n| 96–00 | 96–00 | 91–00 | Jad |\n\n- **Niecelność** – udany atak trzeba odwrócić, jeśli wtedy chybi (MG nie zdradza przyczyny).\n- **Celność** – premia do US: k10 1–4 +5, 5–7 +10, 8–9 +20, 10 +30.\n- **Zgubność** – rodzaj stworzenia z tabeli gatunków; trafienie takiego zadaje dodatkowo Trafienie Krytyczne.\n- **Krwawienie** – trafienie daje Stan Krwawienie; dopóki strzały nie wyjmie się Wymagającym (+0) Testem Leczenia (jak przy Nadziewającej), ofiara dostaje kolejne Krwawienie co minutę. Strzała zbiera krew – nadaje się jako składnik zaklęć.\n- **Wybuch** – eksploduje tam, gdzie trafi (trafienie czy nie): Obrażenia jak bomba (PS+12), Zalety broni zostają, amunicji – jak bomby (Odłamkowa 5, Niebezpieczna, Druzgocząca).\n- **Zguba** – rodzaj z tabeli gatunków; trafiony Test Odporności albo ginie; przy sukcesie i tak k10 Obrażeń bez BWt i PP.\n- **Kotwiczenie** – wbija się w każdą nieorganiczną powierzchnię; utrzyma do 30 m liny i przeciętnie obciążoną istotę Rozmiaru Przeciętnego lub mniejszego (więcej – 50% szans). Działa k10 razy.\n- **Moc** – +1 Obrażenie.\n- **Nagła Śmierć** – zasada Nagłej Śmierci dla ofiary o BWt mniejszej niż twoja BS.\n- **Teleportacja** – wbija się w twarde powierzchnie; resztą Ruchu w tej Turze możesz przenieść siebie i dotykaną osobę do strzały.\n- **Prawdziwy Lot** – nieudany Test strzelania możesz odwrócić, jeśli da sukces.\n- **Jad** – Trudny (−10) Test Odporności albo +1 Stan Zatrucie.",
+    "refs": [
+      { "src": "treasure", "page": 15, "from": "AMMUNITION" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-amulety",
+    "title": "Magiczne amulety (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+20 (30)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Medalion, bransoleta, obroża, naszyjnik albo inny talizman czy biżuteria; trzeba go nosić, by opanować i używać.\n\n**k100:** 01–15 przeklęty, 16–25 z trzykroć błogosławionej miedzi, 26–30 Niezłomności, 31–35 Alluminasa, 36–40 obroża, 41–45 węglowy, 46–50 Wytrzymałości, 51–55 Odporności na Ogień, 56–60 żelazny, 61–65 jadeitowy, 66–70 Prawa, 71–75 obsydianowy, 76–80 opalowy, 81–85 Zachowania, 86–90 Ochrony, 91–95 ze sprawiedliwego srebra, 96–98 Czujności, 99–00 runiczny.\n\n- **Przeklęty** – klątwa (zob. przeklęte przedmioty) przy opanowaniu; rzuć ponownie po jego naturę (dwa „przeklęte” – brak dobrej mocy).\n- **Z trzykroć błogosławionej miedzi** – o 1 Ranę mniej od zwykłej broni, +20% do Testów Odporności na trucizny i narkotyki; w promieniu 1 m od trucizny zielenieje.\n- **Niezłomności** – Wt +10; nie da się go zdjąć, dopóki nie zginiesz albo nie stracisz kończyny.\n- **Medalion Alluminasa** (podobno martwego od wieków boga Prawa) – raz na sesję Akcją Darmową dotykasz nim głowy celu (lub swojej): symbol słońca rozbłyska, cel odzyskuje 1 Żywotność i może wykonać Trudny (−20) Test Odporności, by stracić Punkt Zepsucia.\n- **Obroża** – zachwycająca, Wyśmienita (3), SW 45. Opanowana daje +10 SW (dopóki nie spróbujesz jej zdjąć); nieopanowana od razu zaczyna dusić, a opanowana – przy próbie zdjęcia. Na początku Rundy +1 Stan Pochwycenie z Siłą równą jej SW i za każdy Stan BSW Ran (minus BWt, min. 1); przy 0 Żywotności każdy Stan to Rana Krytyczna. Zdjęcie: Zręczność (odpięcie), Siła (zerwanie), broń (przecięcie)… inni mogą pomagać (ryzykując więcej Stanów). Po usunięciu wszystkich Pochwyceń spada i czeka na kolejnego głupca. Wartość ok. 8000 ZK dla znawców, jubiler wyceni na 160 ZK.\n- **Węglowy** – tylko dla czarodziejów Kolegium Ognia: +1 PS i +1 Stan Podpalenie do każdego ognistego zaklęcia.\n- **Talizman Wytrzymałości** – +10 do Odporności.\n- **Odporności na Ogień** – miedź z ognistą emalią: Talent Odporny na (Ogień), także na efekty zaklęć i broni, którym normalnie nie można się oprzeć.\n- **Żelazny** – poziom Talentu Odporność na Magię (nie dla czarujących).\n- **Jadeitowy** – Cecha Regeneracja (bez odrastania kończyn i przeżycia śmiertelnych Krytyków).\n- **Prawa** – tylko dla postaci o dobrych motywacjach, bez mutacji i zaburzeń, z mniej niż BSW Punktów Zepsucia lub Grzechu: odporność na Strach i Grozę od istot Chaosu i stworzeń z Cechą Spaczenie, Mutacja albo Ożywieniec; +20 przeciw ich niefizycznym atakom.\n- **Obsydianowy** – dwa poziomy Odporności na Magię.\n- **Opalowy** – pierwsze trafienie wręcz lub dystansowe w sesji nie zadaje Obrażeń (poza Trafieniami Krytycznymi).\n- **Talizman Zachowania** – Cecha Ochrona (10) albo Ochrona +1.\n- **Talizman Ochrony** – +1 PP na wszystkich lokacjach; użyty do odbicia Trafienia Krytycznego traci moc na tydzień (albo dwie sesje).\n- **Ze sprawiedliwego srebra** – pełna odporność na efekty psychologiczne od stworzeń Chaosu, demonicznych, eterycznych i ożywieńców.\n- **Czujności** – działa we śnie: wrogie stworzenie w promieniu 12 m budzi cię natychmiast (nie można cię Zaskoczyć we śnie); nie ostrzega przed magią i strzałami spoza zasięgu ani przed złodziejem.\n- **Runiczny** – wyryte runy, bez SW (zob. runy).",
+    "refs": [
+      { "src": "treasure", "page": 16, "from": "AMULETS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-pancerze",
+    "title": "Magiczne pancerze i tarcze (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe", "pancerz"],
+    "places": [],
+    "groups": [],
+    "facts": { "Limit": "1 magiczny element na lokację; 1 tarcza", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**SW** = bazowa SW elementu + modyfikator liczby zaklęć + modyfikator wzmocnionej ochrony.\n\n**Element (k100, bazowa SW):** 01–10 czepiec kolczy 25, 11–15 hełm otwarty 30, 16–20 hełm płytowy 35, 21–30 skórzany napierśnik 20, 31–40 koszulka kolcza 25, 41–50 napierśnik 35, 51–60 kolczuga 30, 61–70 nogawice kolcze 25, 71–80 nagolenniki płytowe 35, 81–90 naręczaki 25, 91–95 tarcza 20, 96–00 pawęż 35. Przy uproszczonych pancerzach: 01–40 lekki 20, 41–70 średni 30, 71–90 płytowy 40, 91–95 tarcza 20, 96–00 pawęż 35.\n\n**Liczba zaklęć (k100):** 01–05 przeklęty* (+0), 06–80 jedno (+k10), 81–95 dwa (+2k10), 96–98 trzy (+3k10), 99–00 runiczny** (–). *Brak innych zdolności. **Zob. runy. Pierwsze zaklęcie zawsze to wzmocniona ochrona; kolejne – z tabeli zaklęć pancerza; działają tylko założone.\n\n**Wzmocniona ochrona (k100):** 01–25 gromril (+2k10 SW), 26–85 +1 PP (+k10), 86–98 +2 PP (+3k10), 99–00 +3 PP (+4k10). **Gromril** nie jest magiczny, ale tak twardy, że da się go obrabiać tylko magią: +1 PP, Wytrzymały (3), Wyśmienity (2), Poręczny. Inne magiczne pancerze mają zwykle Wytrzymały i Wyśmienity równe premii PP.\n\n**Zaklęcia pancerza (k100):** 01–15 przeklęty (nie zdejmiesz go bez zdjęcia klątwy), 16–20 Wrogość (Cecha Wrogość wobec gatunku z tabeli), 21–30 zmiana Cechy (losowa Cecha; k100: 01–15 −3k10, 16–65 +k10, 66–90 +2k10, 91–95 +4k10, 96–00 dwie zmiany), 31–34 zauroczony (pierwsze udane trafienie w sesji pochłonięte, nawet Krytyczne), 35–37 Przeznaczenie (Ochrona 9+ przeciw wszystkim atakom), 38–40 Niezgoda (raz na starcie Akcją: wróg, z którym walczysz, Trudny (−10) Test Opanowania albo tyle Oszołomień, ile PS), 41–45 Unikanie (+10 Unik), 46–47 Smok (Niewrażliwość (Ogień)), 48–50 Fortuna (Ochrona 7+ dla tej lokacji), 51–54 Hazardzista (Akcją Darmową wydajesz Punkt Szczęścia – Ochrona 6+ dla lokacji), 55–57 Lśniące Łuski (trafienia w lokację −1 PS), 58–60 Nienawiść (Cecha Nienawiść wobec gatunku), 61–64 Niewidzialność (do woli; wykryją cię inne zmysły albo Percepcja Magiczna z Testem Percepcji), 65–69 efekt lokacji (ręka – odbijasz niemagiczne pociski; korpus – Regeneracja; głowa – Punkt Determinacji odbija Krytyk w głowę; noga – odporność na zaklęcia i Stany ograniczające ruch poza Powaleniem, Utratą Przytomności i psychologią; tarcza – Zaleta Łamacz mieczy), 70–72 ochrona przed magicznymi pociskami w tę lokację, 73–75 Ochrona (połowa Obrażeń od jednego rodzaju ataków i odporność na jego efekty – tabela ochrony), 76–85 Ptolos (Unikiem lub tarczą bronisz się przed atakami dystansowymi na każdym zasięgu w linii wzroku, +10), 86–87 Ranald (udane trafienie w lokację trzeba przerzucić, drugi wynik obowiązuje), 88–91 posrebrzana stal (ataki istot z Cechą Magiczny −2 PS), 92–95 Tarcza Zaklęć (Odporność na Magię na poziomie BWt), 96–99 Czarodziejstwo (nie przeszkadza w czarowaniu; k100: 01–75 nic więcej, 76–80 odporność na losową Tradycję, 81–85 Energia – co sesję k10 PS do wydania przed rzutem na czar, 86–90 Wzmacniacz – +2 PS do udanego czaru, 91–95 Pochłanianie – udane rozproszenie wchłania PS równe PZ zaklęcia, 96–00 Magazyn – jak Klejnot Zaklęć), 00 **zbroja Chaosu**.\n\n**Zbroja Chaosu** zrasta się z ciałem (zdjęcie tylko zabójczą operacją), w tej lokacji nie nosisz innej, napełnia duszę złem: +k10 Punktów Zepsucia. **5 PP**, Obc. 0, +1 poziom Twardziela, bez kar do Skradania i Percepcji, czarowanie bez kar, dostosowuje się do mutacji i darów Chaosu – a każdy łowca czarownic albo świadomy agent Imperium będzie cię ścigał i zabije.\n\n**Tabela ochrony przed atakami (k100):** 01–05 usuwa Oślepienie; 06–10 zimno – połowa Obrażeń; 11–15 przymusy (zaklęcia, efekty, psychologia i Stany zmuszające do działania); 16–20 korozja ignorowana; 21–25 Zepsucie – nieudany Test możesz odwrócić, jeśli da sukces; 26–30 usuwa Ogłuszenie; 31–33 choroby i zakażenia – odporność; 34–37 usuwa Pochwycenie; 38–40 elektryczność i błyskawice – połowa; 41–45 ogień i magia ognia – połowa, nieudany Test usunięcia Stanu możesz odwrócić; 46–50 spojrzenie i petryfikacja – odporność; 51–55 iluzje – widzisz przez nie od razu; 56–60 obłęd – leczy dawne zaburzenia, nie dostajesz Zepsucia umysłu; 61–65 moce magiczne niebędące zaklęciami ani bronią – połowa Obrażeń, odporność na inne efekty; 66–70 magiczna broń – połowa; 71–75 zwykłe pociski – połowa; 76–80 broń naturalna (pazury, kły, rogi, pięści, ogon…) – połowa; 81–83 usuwa Zatrucie; 84–85 efekty psychologiczne ignorowane; 86–90 zaklęcia zadające Rany – połowa; 91–95 broń obuchowa (maczugi, młoty, tarcze, Ogłuszająca, Tępa) – połowa; 96–00 broń sieczna i kłująca – połowa.",
+    "refs": [
+      { "src": "treasure", "page": 17, "from": "ARMOUR & SHIELDS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "ai2-magiczny-pancerz-zasady"]
+  },
+  {
+    "id": "treas-buty",
+    "title": "Magiczne buty (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+40 (50)", "Limit": "1 para", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Opanowane dopasowują się do stóp.\n\n**k100:** 01–10 Bovvy, 11–20 Rozkazu, 21–35 Nieruchomego Przedmiotu, 36–50 Skakania, 51–55 Doskonałości, 56–65 Ciszy, 66–80 Szybkości, 81–90 Schowka, 91–95 Bezśladowe, 96–00 Wilka.\n\n- **Bovvy** (ucznia słynnego szewca Rathnugga) – za 1 Przewagę darmowe Tupnięcie: Broń Biała (Bijatyka), Zaleta Ogłuszająca, Obrażenia 2 × BS; bardzo głośne – −10 do Skradania.\n- **Rozkazu** – na ciebie nie działają; na kogoś innego ożywają: słuchają twoich słownych rozkazów, nie da się ich zdjąć bez twojej zgody i wykonują ostatni rozkaz („jeśli ktoś was ukradnie, zanieście go do jeziora”). MG może pozwolić wydać Punkt Przeznaczenia lub Bohatera, by je zrzucić. 50% szans, że właściciel jest w pobliżu.\n- **Nieruchomego Przedmiotu** (Obc. 2) – nie da się cię przewrócić, pochwycić ani pchnąć, ignorujesz Powalenie (nawet przy 0 Żywotności); Szybkość −1, Zw −20.\n- **Skakania** – skoki w metrach zamiast w stopach (nie wpływa na upadki).\n- **Doskonałości** – Wyśmienite (3), bez SW (nie trzeba opanowywać), najwygodniejsze buty w życiu – ale po kilku tygodniach rozwijasz niezdrowe przywiązanie (np. Obsesyjna Miłość (Buty) albo paranoja kradzieży); utrata lub uszkodzenie – k10 Punktów Zepsucia.\n- **Ciszy** – idąc normalnym tempem, nie zaalarmujesz nikogo, kto nie uważa; czujny strażnik – Bardzo Trudny (−30) Test Percepcji (przy biegu lub szarży – Trudny (−10)).\n- **Szybkości** – Szybkość +1.\n- **Schowka** – tajne kieszenie otwierane tylko przez ciebie, każda do sześcianu 60 cm albo jednego przedmiotu do 2 m (np. miecz dwuręczny), do 4 Obc. w bucie, bez obciążania.\n- **Bezśladowe** – nie zostawiają widocznych śladów nawet w kurzu i piasku; nie da się ich tropić wzrokiem.\n- **Wilka** – podbite futrem: śnieg i lód to zwykły teren, podwójny czas przed Testem na zimno, Przeciętny (+20) Test Odporności przeciw Stanom z ataków zimnem; w upale – połowa czasu przed skutkami gorąca. Ulubione przez sługi Ulryka.",
+    "refs": [
+      { "src": "treasure", "page": 19, "from": "BOOTS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-plaszcze",
+    "title": "Magiczne płaszcze (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+35 (45)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Działają tylko noszone.\n\n**k100:** 01–10 Odważnego, 11–15 Czarujący, 16–35 Wygody, 36–55 Sztyletów, 56–60 elfi, 61–85 Ochrony, 86–95 Cienia, 96–00 Duszący.\n\n- **Odważnego** – Cecha Niewrażliwość na Psychologię.\n- **Czarujący** – ozdobna peleryna (Wyśmienita 3) podkreślająca pozycję: poziom Talentów Atrakcyjny, Władcza Postura i Etykieta (Szlachta).\n- **Wygody** – +1 PS do Opanowania; znosi skrajne temperatury (pustynia, tundra).\n- **Sztyletów** – +20 do ataków bronią Bardzo krótką i Miotaną; te ataki mają Zaletę Przebijająca, nawet bez odpowiedniej Umiejętności.\n- **Elfi** – elf nie musi go opanowywać; liczysz się jak za średnią osłoną, +20 do Skradania.\n- **Ochrony** – ataki wręcz i dystansowe na ciebie −1 PS.\n- **Cienia** – nieudany Test Skradania możesz odwrócić, jeśli da sukces.\n- **Duszący** – klątwa od założenia, bez Testu opanowania: płaszcz atakuje – Przeciwstawny Test Intuicji/SW (bez Talentu Szósty Zmysł jesteś Zaskoczony). Wygrana: zrywasz go, tracąc PS Żywotności (bez BWt i PP); przegrana: tyle Stanów Pochwycenie, ile PS (min. 1), z Siłą równą jego SW – próbuje cię udusić. Wytrzymały (5).",
+    "refs": [
+      { "src": "treasure", "page": 19, "from": "CLOAKS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-pojemniki",
+    "title": "Magiczne pojemniki (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+25 (35)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Sprytni czarodzieje ulepszali wiele banalnych akcesoriów.\n\n**k100:** 01–10 Torba Znikania, 11–20 Torba Składania, 21–30 Torba Lekkości, 31–35 Torba z Middenheimu, 36–40 Torba Zapasów, 41–50 Piersiówka Pochłaniania, 51–60 Dziurawa Sakwa, 61–70 Sakiewka z Zębami, 71–75 Szczurzy Worek, 76–90 Bukłak Orzeźwienia, 91–95 Bukłak Wiwerny, 96–00 Wodnisty Bukłak.\n\n- **Torba Znikania** – wygląda i działa jak zwykła torba, ale gdy właściciel śpi, wszystko w niej znika z tego świata na zawsze.\n- **Torba Składania** – kieszeń w nieznanym wymiarze, mieści nieskończenie wiele; ale wszystko o Obc. 1+ lub dłuższe niż 30 cm zostaje wielokrotnie złożone – zwykle się łamie. Monety, widelce i rzeczy z natury składane (ubrania, papier) wychodzą w całości.\n- **Torba Lekkości** (plecak) – przedmioty w środku prawie nic nie ważą: limit k10+10 Obc., pełna waży 2 Obc.; żadne żywe stworzenie większe od Drobnego.\n- **Torba z Middenheimu** – jak Torba Lekkości, a do tego odporna na zwykły ogień i wodę (nie na zgniecenie) – idealna na pergaminy. Wymyślona w Middenheimie, kopiowana, w Imperium nierzadka.\n- **Torba Zapasów** – mała skórzana sakwa (Obc. 0); raz dziennie czarujący wyjmuje z niej składniki do jednego zaklęcia (trzeba użyć w minutę, inaczej się rozsypią).\n- **Piersiówka Pochłaniania** (wynalazek krasnoludzkiego piwowara) – mieści 10 pint alkoholu albo 1 pintę innego płynu; pijący z niej ma +20 do Mocnej Głowy.\n- **Dziurawa Sakwa** – pobłogosławiona przez samego Ranalda, dość powszechna: raz dziennie włóż coś do środka – +1 Punkt Szczęścia; przedmiot wypada po k10 minutach, choć sakwa nie ma widocznych dziur.\n- **Sakiewka z Zębami** – zamawiana przez bogatych kupców: każdy poza właścicielem, kto ją otworzy, zostaje ugryziony – 1 Rana (przez pancerz) i Stan Pochwycenie (Siła 60), potem co Rundę +1 Rana i +1 Pochwycenie, aż usunie wszystkie Pochwycenia, a sakiewka wrzeszczy „Złodziej! Złodziej!”. Skradzioną można próbować opanować raz dziennie – SW 75, co dzień z dala od właściciela −10. Podobno są też większe torby i worki z kłami, nawet z jadem.\n- **Szczurzy Worek** – niekończący się zapas szczurów z niewidzialnego portalu; rzucony szczur zadaje 1 Ranę przy udanym Teście US. Trzeba je karmić co dzień, inaczej głośno się zjadają. MG nagradza pomysłowość – a gdy worek stanie się zbyt wygodny, do miasta przyjeżdżają łowcy czarownic szukający właśnie jego.\n- **Bukłak Orzeźwienia** – dopóki trzyma go właściciel, każdy pijący traci 1 Stan Zmęczenie (raz dziennie na osobę).\n- **Bukłak Wiwerny** – pijący, cokolwiek wlano, dostaje 2 Stany Zatrucie.\n- **Wodnisty Bukłak** – wygląda na zrobiony ze skóry rozumnej istoty (człowieka, elfa, niziołka…) i subtelnie odpycha; każdy płyn zmienia się w kilka minut w chłodną, świeżą wodę. Przyglądający się może poczuć odrazę do właściciela.",
+    "refs": [
+      { "src": "treasure", "page": 20, "from": "CONTAINERS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-rekawice",
+    "title": "Magiczne rękawice (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+25 (35)", "Limit": "1 para", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Trzeba je opanować i nosić.\n\n**k100:** 01–15 Łucznicze, 16–25 Kobry, 26–45 Zwinności, 46–65 Ogrze, 66–75 z Kamieniem Mocy, 76–85 Pająka, 86–95 Dusiciela, 96–00 Uwiądu.\n\n- **Łucznicze** – nieudany Test strzału z łuku możesz odwrócić, jeśli da sukces.\n- **Kobry** – przy wygranym ataku Bronią Białą (Bijatyka) z palców wyrastają jadowe kły: cel dostaje tyle Stanów Zatrucie, ile twoja BZr. Nie możesz trzymać broni; nie działa na stworzenia o BWt wyższej niż twoja BS.\n- **Zwinności** – +10 Zr; Otwieranie Zamków, Zastawianie Pułapek i Zwinne Palce możesz dodać do każdej profesji; maksymalne poziomy Oburęczności i Szybkiego Przeładowania.\n- **Ogrze** – ze skóry i kolczugi (kolcze rękawice z Wadą Częściowy na rękach): Siła 50, ale Int 20 – zapominasz wspomnienia, zdrowy rozsądek i k5 Umiejętności lub Talentów (także zaklęć). Zdjąć je można tylko po ponownym opanowaniu, raz dziennie; każda porażka – k10+5 Obrażeń od bijących i miażdżących rękawic.\n- **Z Kamieniem Mocy** – jedna rękawica z Kamieniem Mocy (zob. klejnoty mocy); opanować może tylko czarujący tej samej Tradycji.\n- **Pająka** – Cecha Wspinacz.\n- **Dusiciela** – +20 do Broni Białej (Bijatyka) jako rozwinięcia; ale po każdym Teście Bijatyki (wygranym czy nie) musisz wygrać Przeciwstawny Test SW, inaczej za wszelką cenę dusisz tego przeciwnika na śmierć: zapasy, a po Pochwyceniu Przeciwstawny Test Siły zadający BS+PS Obrażeń; przy 0 Żywotności ofiara traci przytomność (dalej – duszenie wg podręcznika).\n- **Uwiądu** – piękne jedwabne koronkowe rękawiczki (Wyśmienite 2). Każda żywa materia organiczna, której dotkną, musi zdać Przeciętny (+20) Test Odporności albo zaczyna gnić: stworzenie dostaje automatyczne Trafienie Krytyczne w tę lokację, +10 do rzutu za każdy PS porażki. Dotknięcie wierzchem rękawicy własnej skóry – skutek na tobie.",
+    "refs": [
+      { "src": "treasure", "page": 20, "from": "GLOVES" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-rogi",
+    "title": "Magiczne rogi (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rzadsze od innych przedmiotów; zwykle wzmacniają drużynę albo wzywają pomoc. Wyglądają jak wypolerowane rogi myśliwskie. Efekt – raz dziennie; stałe premie działają zawsze.\n\n**k100 (SW):** 01–15 Wygnania (50), 16–35 Tchórza (25), 36–55 Pijacki (35), 56–70 Ogarów (45), 71–80 Polenty (40), 81–95 Męstwa (25), 96 róg jednorożca (85), 97–00 runiczny Róg Przerażenia.\n\n- **Wygnania** – z ludzkiej kości udowej okutej srebrem: zadęcie dodaje BSW do twoich Przewag na koniec Rundy, ale tylko na potrzeby Cechy Niestabilny (wrogów). Wygląd może wpływać na Ogd i ściągać łowców czarownic.\n- **Tchórza** – zadęcie daje Cechę Lękliwy wobec pierwszej rzeczy, którą zobaczysz.\n- **Pijacki** – +20 do Mocnej Głowy przy sobie; zadęty napełnia się ale smakującym i działającym jak Piwo Bugmana XXXXXX, napełnia się do woli przez k10 minut, a wylane wyparowuje po godzinie.\n- **Ogarów** – wzywa 3 psy bojowe (Rozmiar Przeciętny, Wyszkolony: Złamany, Aportowanie, Stróżujący, Magia, Bojowy), które przybywają na koniec Rundy i służą minutę albo do końca starcia, potem odbiegają.\n- **Polenty** – wynalazek tileańskiego zaklinacza, często kopiowany: wyrzuca jedzenie dla k10 istot Rozmiaru Przeciętnego (żółta papka albo miękkie bochenki, pożywne, starcza na dzień); Test SW decyduje o smaku i temperaturze. Raz na sesję.\n- **Męstwa** – sprzymierzeńcy w promieniu Ogd metrów dostają do wszystkich Testów walki wręcz i dystansowej premię równą twoim rozwinięciom Dowodzenia, na k10 Rund.\n- **Róg jednorożca** – zdobyty z magicznego zwierzęcia. Postać z Cechą Spaczenie, Demoniczny albo Ożywieniec lub związana z Potęgami Rujnacji (także Mroczna Tradycja) upuszcza go i dostaje +1 Podpalenie w dłoń. Inni: +10 SW, Talenty Czysta Dusza i Szósty Zmysł, nie da się cię oszukać ani zaczarować do zdrady (Szósty Zmysł ostrzega). Raz dziennie przy zadęciu: sprzymierzeńcy w promieniu BSW metrów leczą k10 Ran; albo istoty Chaosu w tym promieniu tracą k10 Ran; albo usuwasz z jednej istoty wszystkie Zatrucia albo jedną chorobę.\n- **Runiczny Róg Przerażenia** – co najmniej jedna runa, bez SW (zob. runy).",
+    "refs": [
+      { "src": "treasure", "page": 21, "from": "HORNS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-klejnoty",
+    "title": "Klejnoty mocy i Kamienie Mocy (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "3k10+40 (55)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zwykle samoodnawiający się magazyn energii.\n\n**k100:** 01–15 Klejnot Wglądu, 16–55 Klejnot Zaklęcia, 56–60 Klejnot-Grymuar, 61–70 Klejnot Tajemny, 71–00 Kamień Mocy.\n\n- **Klejnot Wglądu** – raz na sesję: k10 – nieparzysty: Test Opanowania na Zepsucie (pomniejsze); parzysty: Oszołomienie i k10 Obrażeń psychicznych (minus BWt). Po dojściu do siebie poznajesz użyteczną informację o przygodzie (skarb, zdolności następnego „szefa”, zdrajca…) – możesz prosić o konkret, ale decyduje MG.\n- **Klejnot Zaklęcia** – jedno zaklęcie, dla czarującego znającego jego Tradycję; raz dziennie, automatyczny sukces z PS równymi BSW; nie poruszają Wiatrów Magii.\n- **Klejnot-Grymuar** – jak wyżej, ale więcej zaklęć (k10: 1–4 dwa, 5–8 trzy, 9–10 cztery).\n- **Klejnot Tajemny** – k10 PS do jednego zaklęcia na sesję.\n- **Kamień Mocy** – Teclis i elfy, dzieląc się magią z Imperium, nauczyły też ich tworzenia; to długi i groźny proces, więc są rzadkie i robi się je raczej na fronty Imperium niż dla Kolegiów. Każdy jest związany z Wiatrem: raz na sesję obniża PZ zaklęcia tej Tradycji o 1 **albo** – niszcząc kamień – automatycznie rzuca zaklęcie bez ryzyka Manifestacji (PS = BSW).\n\n| k100 | Kolegium | Tradycja | Wiatr | Kamień |\n|---|---|---|---|---|\n| 01–13 | Bursztynowe | Zwierząt | Ghur | bursztyn upiorny |\n| 14–25 | Ametystowe | Śmierci | Shyish | kamień kresu |\n| 26–38 | Jasne | Ognia | Aqshy | ognisty rubin |\n| 39–50 | Niebiańskie | Niebios | Azyr | prawdziwy szafir |\n| 51–63 | Złote | Metalu | Chamon | złotokamień |\n| 64–75 | Szare | Cieni | Ulgu | kryształowa mgła |\n| 76–88 | Jadeitowe | Życia | Ghyran | vitaellum |\n| 89–00 | Świetliste | Światła | Hysh | kamień światła |\n\nElfy Ulthuanu tworzą kamienie doskonałe, dowolnej wielkości – ale ludzcy czarodzieje nie potrafią ich używać albo bardzo by się okaleczyli.",
+    "refs": [
+      { "src": "treasure", "page": 22, "from": "JEWELS OF POWER" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "wm-kamienie-mocy"]
+  },
+  {
+    "id": "treas-mikstury",
+    "title": "Magiczne mikstury – zasady i tabela (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "50 (tylko przy klątwach)", "Limit": "brak", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Magiczny płyn działa natychmiast po wypiciu (w walce – Akcja Darmowa); trzeba wypić całość. Mikstury rzadko są podpisane – picie to ryzyko. Percepcja Magiczna pozwala stwierdzić, że mikstura jest magiczna; dokładna identyfikacja wymaga Percepcji Magicznej i Testu Rzemiosła (Aptekarstwo). Testy identyfikacji MG wykonuje potajemnie – porażka nic nie mówi albo daje fałszywą (groźną) ocenę. Aptekarze i czarodzieje eksperymentują: część przepisów trzyma się w tajemnicy, część publikuje w Kolegiach – co daje młodym czarodziejom szacunek albo powszechne pośmiewisko.\n\n**k100:** 01–02 Odpowiadania, 03–04 Uwagi, 05–06 Piękności, 07–08 Odwagi, 09–10 Chaosu, 11–12 Uroku, 13–14 Bystrości, 15–16 Ukrycia, 17–18 Tchórzostwa, 19–20 Tańca, 21–22 Przebrania, 23–24 Niezgody, 25–26 Tępoty, 27–28 Orlich Oczu, 29–30 Empatii, 31–32 Ziania Ogniem, 33–34 Chodzenia po Ogniu, 35–36 Ognistej Wody, 37–38 Lotu, 39–40 Hartu, 41–42 Słuchu, 43–44 Odporności, 45–46 Niewidzialności, 47–48 Nietykalności, 49–50 Przywództwa, 51–52 Żywych, 53–54 Odrażającości, 55–56 Szczęścia, 57–58 Lojalności, 59–60 Sowich Oczu, 61–62 Czystości, 63–64 Odnowy, 65–66 Biegłości, 67–68 Złośliwości, 69–70 Siły, 71–72 Języków, 73–74 Oddychania pod Wodą, 75–76 Chodzenia po Wodzie, 77–90 bez efektu, 91–00 przeklęta.\n\n**Bez efektu** – magia wygasła lub się zepsuła; 25% szans na Galopującą Sraczkę.\n\n**Przeklęte mikstury** – często powstają przez pomyłkę, ale też celowo albo jako odstraszacz; wyglądają jak inne. Skutki ustala MG albo losuje wg przeklętych przedmiotów. Przy wyniku 99–00 rzuć jeszcze raz po dobry efekt obok klątwy.\n\nKażda mikstura ma osobny wpis.",
+    "refs": [
+      { "src": "treasure", "page": 22, "from": "POTIONS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "zw-eliksiry-masci-zasady"]
+  },
+  {
+    "id": "mikstura-treas-odpowiadania",
+    "title": "Mikstura Odpowiadania (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "01–02", "Czas": "1 godzina", "Składniki": "język smoka, jad żmii, świeża deszczówka, pawie pióro", "W źródle": "Potion of Answering", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Odpowiadasz prawdą na każde pytanie.",
+    "refs": [
+      { "src": "treasure", "page": 22 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-uwagi",
+    "title": "Mikstura Uwagi (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "03–04", "Czas": "2k10 minut", "Składniki": "oko i ucho zająca, sproszkowane szkło lustrzane, gałązka mięty, bukiet fiołków", "W źródle": "Potion of Attention", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Czujny na każdy szczegół: +20 do Intuicji, Percepcji, Skradania i Tropienia.",
+    "refs": [
+      { "src": "treasure", "page": 22 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-pieknosci",
+    "title": "Mikstura Piękności (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "05–06", "Czas": "1 godzina", "Składniki": "krew pegaza, równe ilości przypraw, miodu i płatków róż", "W źródle": "Potion of Beauty", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Pociągający urok działający jak iluzoryczne przebranie (zwiedzie kogoś, kto nie szuka tak pięknej osoby). Wydajesz się o pełny Poziom Statusu wyżej (np. Złoto zamiast Srebra); +20 Ogd wobec własnej rasy, +10 wobec innych.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-odwagi",
+    "title": "Mikstura Odwagi (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "07–08", "Czas": "1 godzina", "Składniki": "serce i oczy wilka, krew lwa, zmiażdżony ogórek, szklany pręt", "W źródle": "Potion of Bravery", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Opanowanie +20.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-chaosu",
+    "title": "Mikstura Chaosu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "09–10", "Czas": "k10 × 5 minut", "Składniki": "oczy dżabbersmoka, krew chimery, sierść zwierzoczłeka, palec ożywionego czarnoksiężnika Chaosu", "W źródle": "Potion of Chaos", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Pokrywasz się kilkoma nietrwałymi, iluzorycznymi mutacjami Chaosu – wywołują Strach (BSW) u istot twojego rozmiaru i mniejszych bez Niewrażliwości na Psychologię. Tak przekonujące, że musisz zdać Test Opanowania na Zepsucie (pomniejsze) albo dostajesz Punkt Zepsucia (ciało). Łowcy czarownic uważają posiadanie tej mikstury za dowód kultu Chaosu.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-uroku",
+    "title": "Mikstura Uroku (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "11–12", "Czas": "2 godziny", "Składniki": "jajo smoczego żółwia, ogony dwóch szczeniąt, krew kociaka", "W źródle": "Potion of Charm", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Budzisz sympatię i zaufanie: +20 do Charyzmy.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-bystrosci",
+    "title": "Mikstura Bystrości (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "13–14", "Czas": "1 godzina", "Składniki": "język smoka, tileańskie czerwone wino, mielone orzechy laskowe", "W źródle": "Potion of Cleverness", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Int +10.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-ukrycia",
+    "title": "Mikstura Ukrycia (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "15–16", "Czas": "1 godzina", "Składniki": "2 kameleopijawki, ogon królika", "W źródle": "Potion of Concealment", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "+20 do Skradania (jakbyś miał wszystkie specjalizacje).",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-tchorzostwa",
+    "title": "Mikstura Tchórzostwa (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "17–18", "Czas": "2k10 minut", "Składniki": "skrzydło jabberslythe’a, ośle ucho, krew myszy", "W źródle": "Potion of Cowardice", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Cecha Lękliwy (Wszystko), Opanowanie −20; MG interpretuje strach.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-tanca",
+    "title": "Mikstura Tańca (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "19–20", "Czas": "1 godzina", "Składniki": "krew pegaza, czerwona róża, 4 motyle, różowy jedwabny pantofelek", "W źródle": "Potion of Dancing", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zaczynasz rytmicznie wirować jak z woli Slaanesha – tańczysz, aż mikstura przestanie działać albo padniesz; nie możesz robić nic innego (rozmawiać tylko z partnerem w tańcu). Co 10 minut +1 Zmęczenie (po BWt+1 – Utrata Przytomności).",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-przebrania",
+    "title": "Mikstura Przebrania (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "21–22", "Czas": "1 godzina", "Składniki": "7 całych kameleopijawek, krzywe zwierciadło, mózg sobowtóra", "W źródle": "Potion of Disguise", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Skupiając się na czymś lub kimś podobnej wielkości, przybierasz jego wygląd. Uważny obserwator – Bardzo Trudny (−30) Test Percepcji; z Percepcją Magiczną – Wymagający (+0).",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-niezgody",
+    "title": "Mikstura Niezgody (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "23–24", "Czas": "1 godzina", "Składniki": "psia krew, cynowy pręt, oczy dwóch gatunków żywiących do siebie wrogość", "W źródle": "Potion of Dissent", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wrogość wobec pierwszej istoty, którą zobaczysz (warianty – wobec konkretnego gatunku lub grupy).",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-tepoty",
+    "title": "Mikstura Tępoty (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "25–26", "Czas": "1 godzina", "Składniki": "język dzika, woda z rowu", "W źródle": "Potion of Dullness", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Int spada do 11, Cecha Głupi.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-orlich-oczu",
+    "title": "Mikstura Orlich Oczu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "27–28", "Czas": "1 godzina", "Składniki": "oczy i krew orła, pręt z kości słoniowej", "W źródle": "Potion of Eagle-Eyes", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Widzisz wyraźnie drobne szczegóły do 5 km (po horyzont), przy dobrej widoczności i linii wzroku.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-empatii",
+    "title": "Mikstura Empatii (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "29–30", "Czas": "1 godzina", "Składniki": "krew gołębicy, serce pegaza", "W źródle": "Potion of Empathy", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rozpoznajesz emocje każdego członka twojej rasy, z którym utrzymasz kontakt wzrokowy; jeśli je ukrywa – Łatwy (+40) Test Intuicji.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-ziania-ogniem",
+    "title": "Mikstura Ziania Ogniem (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "31–32", "Czas": "natychmiast", "Składniki": "przełyk ognistego smoka, olej, siarka, kamień siarkowy", "W źródle": "Potion of Fire-Breathing", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Raz ziejesz ogniem – w ciągu BSW minut, inaczej obrażenia dostajesz sam. Jak Cecha Zionięcie +BSW (Ogień), bez wymogu Przewagi.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-chodzenia-po-ogniu",
+    "title": "Mikstura Chodzenia po Ogniu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "33–34", "Czas": "1 godzina", "Składniki": "serce smoka, worek siarki, 2 słoneczne robaki", "W źródle": "Potion of Fire-Walking", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Odporność na zwykły (niemagiczny) ogień: ignorujesz Podpalenie, chodzisz przez ogień, stoisz w ognisku. Ubranie i dobytek mogą spłonąć.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-ognistej-wody",
+    "title": "Mikstura Ognistej Wody (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "35–36", "Czas": "natychmiast", "Składniki": "serce jednorożca, przełyk hydry, siarka", "W źródle": "Potion of Fire-Water", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Oczyszczający płyn pali całe ciało: k10 Obrażeń bez BWt i PP, Trudny (−20) Test Odporności – sukces: odejmij BWt i PS (min. 1 Rana); porażka: dodaj PS i tracisz przytomność. Jeśli przeżyjesz, po długim odpoczynku czujesz się oczyszczony: tracisz tyle Punktów Zepsucia, ile BSW.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-lotu",
+    "title": "Mikstura Lotu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "37–38", "Czas": "SW minut", "Składniki": "kość skrzydła padlinożercy, krew gryfa, pióro olbrzymiego orła", "W źródle": "Potion of Flight", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Cecha Latanie o wartości równej Zw. Kto nigdy nie latał – Przeciętny (+20) Test Zw, by panować nad lotem, inaczej rzuca nim 3k10 m w losowym kierunku przed kolejną próbą; trzy porażki z rzędu albo Pech – upadek. Pułap = SW metrów.",
+    "refs": [
+      { "src": "treasure", "page": 23 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-hartu",
+    "title": "Mikstura Hartu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "39–40", "Czas": "3k10 minut", "Składniki": "mózg jaszczuroczłeka, oleista maść ziołowa", "W źródle": "Potion of Fortitude", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "+10 do Testów opartych na SW (np. Opanowanie).",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-sluchu",
+    "title": "Mikstura Słuchu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "41–42", "Czas": "1 godzina", "Składniki": "2 zające, pręt z kości słoniowej", "W źródle": "Potion of Hearing", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Talent Wyczulony Zmysł (Słuch) albo kolejny jego poziom.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-odpornosci",
+    "title": "Mikstura Odporności (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "43–44", "Czas": "2 godziny", "Składniki": "krowie mleko, ogon węża, płatki białej róży", "W źródle": "Potion of Immunity", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Pełna odporność na choroby i trucizny.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-niewidzialnosci",
+    "title": "Mikstura Niewidzialności (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "45–46", "Czas": "2k10 minut", "Składniki": "5 kameleopijawek, obsydianowy pręt z chryzoprazem", "W źródle": "Potion of Invisibility", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Niewidzialny dla zwykłych zmysłów; Percepcja Magiczna z Wymagającym (+0) Testem Percepcji pozwala zauważyć, że ktoś jest w pobliżu (bez dokładnego miejsca). Inne zmysły działają. Nie możesz czarować ani używać magicznych przedmiotów o efektach zaklęć – Wiatry zniosą miksturę.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-nietykalnosci",
+    "title": "Mikstura Nietykalności (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "47–48", "Czas": "2k10 minut", "Składniki": "krew i łuska smoka, krew trolla", "W źródle": "Potion of Invulnerability", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wt +20.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-przywodztwa",
+    "title": "Mikstura Przywództwa (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "49–50", "Czas": "2k10 minut", "Składniki": "krew żołnierza, serce lwa, kiść winogron, woda z fontanny świątyni Sigmara", "W źródle": "Potion of Leadership", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Dowodzenie +20, wyglądasz jak dawny bohater (Sigmar, Magnus Pobożny), Talent Inspirujący do BSW poziomów.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-zywych",
+    "title": "Mikstura Żywych (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "51–52", "Czas": "k10 × 5 minut", "Składniki": "proch mumii, palec zombie, deszczówka", "W źródle": "Potion of Living", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Odporność na wszystkie specjalne i magiczne Obrażenia od ożywieńców i demonów (zwykła broń działa).",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-odrazajacosci",
+    "title": "Mikstura Odrażającości (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "53–54", "Czas": "1 godzina", "Składniki": "ogon żmii, 6 ślimaków, krew harpii, pazur mantykory", "W źródle": "Potion of Loathesomeness", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Stajesz się odpychający lub szpetny: wszystkie Testy Ogd Bardzo Trudne (−30); jesteś nie do poznania – działa jak przebranie.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-szczescia",
+    "title": "Mikstura Szczęścia (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "55–56", "Czas": "1 godzina", "Składniki": "krew smoka, ogon czarnego kota, królicza łapka", "W źródle": "Potion of Luck", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Nieudany Test możesz odwrócić, jeśli da sukces.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-lojalnosci",
+    "title": "Mikstura Lojalności (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "57–58", "Czas": "k10 dni", "Składniki": "garść jagód, kropla krwi, krew konia", "W źródle": "Potion of Loyalty", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Stajesz się lojalny wobec osoby, z którą rozmawiasz, pijąc – słuchasz jej i prawie na pewno spełniasz polecenia. Gdy w grę wchodzi twoje życie: Przeciwstawny Test Charyzma/Opanowanie (twoje Opanowanie −30, jej Charyzma +20).",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-sowich-oczu",
+    "title": "Mikstura Sowich Oczu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "59–60", "Czas": "2 godziny", "Składniki": "oczy sowy, oko orła, krew kota", "W źródle": "Potion of Owl-Eyes", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Poziom Talentu Widzenie w Ciemności.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-czystosci",
+    "title": "Mikstura Czystości (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "61–62", "Czas": "natychmiast", "Składniki": "serce dziewicy, krew jednorożca", "W źródle": "Potion of Purity", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Tracisz przytomność na k10 godzin i pozbywasz się Punktu Zepsucia (bez wpływu na mutacje i zaburzenia).",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-odnowy",
+    "title": "Mikstura Odnowy (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "63–64", "Czas": "natychmiast", "Składniki": "sproszkowany róg jednorożca, krew trolla", "W źródle": "Potion of Restoration", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Natychmiast 2k10 Żywotności (do maksimum); znosi działanie innych mikstur, trucizn i magicznych urazów oraz stanów (np. klątw) i usuwa wszystkie Stany.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-bieglosci",
+    "title": "Mikstura Biegłości (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "65–66", "Czas": "1 sesja", "Składniki": "kosmyk włosów krasnoluda, but rzemieślnika, krew bobra, pióro białej sowy", "W źródle": "Potion of Skill", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "+40 do Rzemiosła, +20 do innych Testów opartych na Zr.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-zlosliwosci",
+    "title": "Mikstura Złośliwości (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "67–68", "Czas": "1 godzina", "Składniki": "serce goblina, kosmyk włosów krasnoluda, krew 2 kur, składnik reprezentujący cel", "W źródle": "Potion of Spite", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Nienawiść wobec pierwszej zobaczonej istoty albo gatunku reprezentowanego przez dodatkowy składnik (wg MG).",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-sily",
+    "title": "Mikstura Siły (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "69–70", "Czas": "1 godzina", "Składniki": "kości ręki olbrzyma, krew bagiennej ośmiornicy, kamienny pręt z kości nogi trolla", "W źródle": "Potion of Strength", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "S +20.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-jezykow",
+    "title": "Mikstura Języków (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "71–72", "Czas": "1 godzina", "Składniki": "płyn mózgowy fimirskiego dirach, marynowane orzechy włoskie, posiekane języki 7 mówiących stworzeń", "W źródle": "Potion of Tongues", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rozumiesz i używasz każdego języka i mowy.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-oddychania-pod-woda",
+    "title": "Mikstura Oddychania pod Wodą (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "73–74", "Czas": "1 godzina", "Składniki": "jajo smoczego żółwia, łosoś, 2 pinty morskiej wody, fiszbin", "W źródle": "Potion of Water-Breathing", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Oddychasz swobodnie w wodzie (i w próżni) i pływasz z normalną Szybkością.",
+    "refs": [
+      { "src": "treasure", "page": 24 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "mikstura-treas-chodzenia-po-wodzie",
+    "title": "Mikstura Chodzenia po Wodzie (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "mikstura",
+    "tags": ["skarby", "artefakty", "zasady domowe", "eliksiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "k100": "75–76", "Czas": "3k10 minut", "Składniki": "mięso bagiennej ośmiornicy, woda", "W źródle": "Potion of Water Walking", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Chodzisz po powierzchni wody jak po ziemi.",
+    "refs": [
+      { "src": "treasure", "page": 25 }
+    ],
+    "see": ["treas-mikstury"]
+  },
+  {
+    "id": "treas-pierscienie",
+    "title": "Magiczne pierścienie (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+30 (40)", "Limit": "1 na dłoń", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zwykle ze szczerego złota lub srebra, często z kamieniami i misternymi wzorami – żeby twórca mógł je odnaleźć po zgubieniu lub kradzieży. Nikt nie korzysta z więcej niż jednego pierścienia.\n\n**k100:** 01–10 przeklęty (11–15 brak w źródle), 16–20 Tajemny, 21–25 Zrozumienia, 26–30 Ognia Zagłady, 31–35 elfi, 36–40 Eteryczności, 41–45 Piórka, 46–50 Alarmu Pożarowego, 51–55 Hartu, 56–60 Wahania, 61–65 Niewidzialności, 66–70 Odporności na Magię, 71–72 ochrony przed atakami, 73–75 ochrony przed potworami, 76–80 Orzeźwienia, 81–85 rubinowy pierścień Rhuina, 86–90 Uderzenia, 91–95 Widoczności, 96–98 Ochrony, 99–00 runiczny.\n\n- **Przeklęty** – klątwa przy opanowaniu; rzuć ponownie po naturę (dwa przeklęte – brak mocy).\n- **Tajemny** – jak Klejnot Tajemny.\n- **Zrozumienia** – Talent Czytanie/Pisanie i biegłość w BInt Języków (bez Magicznego; wybiera lub losuje MG); nie daje śpiewu ani czarowania.\n- **Ognia Zagłady** – wykuwane przez Kolegium Ognia dla uczniów i czeladników na wojnę z Chaosem: żelazne obrączki z gwiazdą rubinów. Bez opanowania dla każdego z Talentem Magia Tajemna albo Magia Chaosu; raz dziennie atak Zionięcie +9 (Ogień), bez wymogu Przewagi.\n- **Elfi** – dawany przez elfiego czarodzieja wiernemu słudze po latach albo za bohaterski czyn: Talent Widzenie w Ciemności, I +5, +10 do Testów Ogd z elfami. Elf, który uzna, że pierścień trafił w złe ręce, zrobi wiele, by go odzyskać.\n- **Eteryczności** – opanowany daje Cechę Eteryczny (widać i słychać cię, ale jesteś bezcielesny). To klątwa – zdejmiesz go dopiero po jej usunięciu.\n- **Piórka** – spadając, zwalniasz: zamiast obrażeń od upadku 1 Obrażenie za metr (minus BWt), Przeciętny (+20) Test Zw obniża je o PS (porażka – podwyższa).\n- **Alarmu Pożarowego** – głośnym wyciem ostrzega o ogniu w promieniu BSW metrów (wyciszysz go tylko solidnie zakrywając). Przeklęty – nie da się zdjąć.\n- **Hartu** – SW +10 i dodatkowy Punkt Determinacji na sesję.\n- **Wahania** (przeklęty) – Determinacja −1, Inicjatywa w walce −10, tylko jeden atak na Turę (niezależnie od Talentów); Szczęście +1, Zr +10, Percepcja +20, Zw i Opanowanie −10.\n- **Niewidzialności** – Akcją Darmową stajesz się niewidzialny dla zwykłych zmysłów (Percepcja Magiczna + Wymagający (+0) Test Percepcji – ktoś jest w pobliżu); kończy się przy hałasie albo ataku. Przy aktywacji i co godzinę Łatwy (+40) Test Opanowania albo Punkt Zepsucia.\n- **Odporności na Magię** – Talent Odporność na Magię; nie możesz używać innych magicznych przedmiotów (także broni), Talentów Magia Tajemna, Błogosławieństwo, Inwokacja, Magia Prosta, Czarownica! ani Umiejętności Język (Magiczny) i Modlitwa.\n- **Ochrony przed atakami** – rodzaj z tabeli ochrony (w pancerzach): połowa Obrażeń (w górę) i +20 do powiązanych Testów.\n- **Ochrony przed potworami** – gatunek z tabeli gatunków: ich ataki zadają połowę Obrażeń, +20 przeciw ich zaklęciom i zdolnościom.\n- **Orzeźwienia** – raz na sesję leczy k10 celów po 1 Ranie albo ciebie o k10 Ran; usuwa tyle Zmęczeń, ile Ran wyleczył.\n- **Rubinowy pierścień Rhuina** – każdy może go opanować; zawiera zaklęcie Podmuch (Ogień): raz na sesję automatyczny sukces z PS = BSW, bez Manifestacji.\n- **Uderzenia** – Talenty Silny Cios, Morderczy Atak i Ogłuszenie (albo kolejne poziomy).\n- **Widoczności** – Cecha Widzenie w Mroku i +1 poziom Wyczulonego Zmysłu (Wzrok); w cieniu i ciemności świecisz łagodną poświatą – inni mają +20 do walki i Percepcji przeciw tobie. Przeklęty – nie zdejmiesz.\n- **Ochrony** – niewidzialna aura szczęścia: Cecha Ochrona (k10 albo wg MG).\n- **Runiczny** – runy, bez SW.",
+    "refs": [
+      { "src": "treasure", "page": 25, "from": "RINGS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-szaty",
+    "title": "Magiczne szaty (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+35 (45)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Od zżartych przez mole reliktów po aksamit podszyty szkarłatnym jedwabiem; dopasowują się do właściciela (od niziołka po krzepkiego człowieka). Niepalne, ale przed ogniem chroni tylko szata Odporności na Ogień. Działają noszone.\n\n**k100:** 01–15 przeklęta, 16–20 Wygody, 21–30 Odbijania, 31–35 Przebrania, 41–45 Eteryczności, 46–55 Odporności na Ogień, 56–65 Zniesienia Magii, 66–75 Wielu Oczu, 76–80 Mgły i Dymu, 81–90 Odporności na Trucizny, 91–95 Całunu, 96–00 Wytrzymałości (36–40 brak w źródle).\n\n- **Przeklęta** – klątwa przy opanowaniu; ponowny rzut po naturę.\n- **Wygody** – dopasowuje temperaturę: brak kar i Obrażeń od zimna i gorąca.\n- **Odbijania** – +2 PS do udanych Testów obrony przed atakami wręcz i dystansowymi.\n- **Przebrania** – +20 do Występów (Aktorstwo), dwa poziomy Talentu Naśladowca; nieudane Testy naśladowania i przebierania możesz odwrócić, jeśli dadzą sukces.\n- **Eteryczności** – raz dziennie znikasz z materialnego świata (widoczny albo nie – do woli): Cecha Eteryczny do BSW godzin; nie oddziałujesz fizycznie na świat i nie czarujesz.\n- **Odporności na Ogień** – Cecha Niewrażliwość (Ogień); przy każdym kontakcie z magicznym ogniem 5% szans na zniszczenie (+1 Podpalenie, jeśli ją nosisz).\n- **Zniesienia Magii** – maksymalny poziom Odporności na Magię, z niemożnością czarowania i Testów Modlitwy.\n- **Wielu Oczu** – setki, może tysiące oczu: nie można cię Zaskoczyć, +20 do Percepcji wzrokiem, Widzenie w Ciemności (40), widzisz niewidzialnych; oczy co chwilę zmieniają kierunek – Cecha Strach (0); łowcy czarownic będą bardzo podejrzliwi.\n- **Mgły i Dymu** – prosta szara szata: znikasz w cieniu do woli, jeśli jest trochę ciemności; widzi cię tylko Percepcja Magiczna (inne zmysły działają).\n- **Odporności na Trucizny** – maksymalny poziom Talentu Odporny na (Trucizny).\n- **Całunu** – raz dziennie przybierasz wygląd dowolnego ożywieńca na SW minut, z tymi samymi efektami psychologicznymi. Percepcja Magiczna wyczuwa, że coś nie tak; każdy może wykonać Wymagający (+0) Test Intuicji, jeśli zachowasz się niezgodnie z wyglądem.\n- **Wytrzymałości** – Wt +10; nie działa z pancerzem ani tarczą.",
+    "refs": [
+      { "src": "treasure", "page": 26, "from": "ROBES" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-rozdzki",
+    "title": "Magiczne różdżki i berła (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+40 (50)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Noszą je zwykle magowie; związane w nich czary pozwalają korzystać z mocy tylko rzucającym zaklęcia (nawet przy walce nimi wręcz). W razie potrzeby to broń improwizowana.\n\n**k100:** 01–10 przeklęta, 11–15 Uziemienia, 16–20 Zakazana, 21–25 Rozkazu, 26–30 Miażdżenia, 31–35 Oplątania, 36–40 rubinowa, 41–45 Mocy, 46–50 Osłabienia, 51–60 runiczna, 61–65 Berło Stabilności, 66–70 Różdżka Vereny, 71–75 Pochłaniania, 76–80 Korozji, 81–85 Strzałek, 86–90 jadeitowa, 91–95 gagatowa, 96–00 onyksowa.\n\n- **Przeklęta** – klątwa przy opanowaniu; drugi rzut po naturę (np. 07 i 64 – przeklęte Berło Stabilności; dwa przeklęte – brak mocy).\n- **Uziemienia** – raz na sesję przerzut wyniku w tabeli Manifestacji (wiąże drugi).\n- **Zakazana** – w starciu Akcją Darmową zyskujesz k10 PS, jakbyś je Splótł, ale tracisz tyle Ran (odejmij tylko BWt). Musisz uwolnić energię zaklęciem w następnej Akcji, inaczej Pomniejsza Manifestacja.\n- **Rozkazu** – raz na sesję Akcją Darmową: cel wykonuje Przeciwstawny Test SW (przeciw wyższej SW twojej i różdżki, z pomocą +10); przegrany jest sparaliżowany i jest bezbronnym celem (WFRP s. 162) – nie rusza się, nie mówi, nic nie robi przez BSW minut (źródło podaje też „PS minut”).\n- **Miażdżenia** – broń ręczna z cechami Druzgocząca i Ogłuszająca.\n- **Oplątania** – raz na sesję Akcją wybierasz widzialny cel w zasięgu SW metrów: dostaje tyle Stanów Pochwycenia, ile twój BSW.\n- **Rubinowa** – raz dziennie, Akcją Darmową, podmuch płomieni jak Cecha Zionięcie +k10 (Ogień; rzut przy każdym użyciu), bez wymogu Przewagi.\n- **Mocy** – jak Klejnot Zaklęć: drewniana różdżka ze złotem i gagatem, przechowuje do trzech zaklęć związanych rytuałem Splatania (rzucasz zaklęcie na różdżkę). Akcją Darmową wyzwalasz zaklęcie z zasadą Niepowstrzymanej Siły, bez ryzyka Manifestacji; energia się zużywa. Aktywuje ją tylko mag, który rozpozna jej naturę i ją opanuje. SW 60 albo obecnego właściciela – wyższa.\n- **Osłabienia** – okuta żelazem, w dawnych złowrogich runach; aktywują ją tylko rzucające czary istoty Chaosu i ich wyznawcy. Raz na sesję obszar o promieniu BSW w zasięgu wzroku: każdy w nim dostaje tyle Stanów Zmęczenia, ile twój BSW.\n- **Runiczna** – runy, bez SW (Magiczne runy).\n- **Berło Stabilności** – raz na sesję dodajesz BSW PS do wszystkich prób rozproszenia do końca starcia.\n- **Różdżka Vereny** – machnięcie (Akcja) ujawnia prawdę: przy iluzji, ukryciu, kamuflażu, sekretach czy kłamstwie wykonujesz Prosty Łatwy (+40) Test właściwej Umiejętności (Percepcja, Intuicja, Opanowanie…). Ujawnia tylko fałsz, bez szczegółów i motywów; świadkowie mogą być podejrzliwi wobec właściciela.\n- **Pochłaniania** – +10 do Testów rozpraszania; rozproszone zaklęcie oddaje różdżce swój PZ (Magia Prosta nic), bez limitu liczby zaklęć. PZ zamieniasz na PS do własnych zaklęć. Pojemność o świcie: k10+10 PZ; przekroczenie – różdżka wybucha jak zaklęcie Wybuch o Obrażeniach równych uwolnionemu PZ.\n- **Korozji** – raz na sesję cel w zasięgu 8 metrów: jego niemagiczne metalowe pancerze i broń rdzewieją i obracają się w pył (nie pancerz naturalny); przedmioty Wytrzymałe tracą tylko poziom wytrzymałości.\n- **Strzałek** – raz na sesję Akcją: zaklęcie Strzałka z BSW 5, bez rzutu i Manifestacji; lokacja trafienia z rzutu, jedności = PS.\n- **Jadeitowa** – podwaja Zasięg i Cel zaklęć (nie dotyczy „Ty” i „Dotyk”).\n- **Gagatowa** – przy rzucaniu Test SW: sukces – PZ zaklęcia −k10, Trafienie Krytyczne – −10; porażka bez efektu; Pech – natychmiastowa Większa Manifestacja.\n- **Onyksowa** – magazyn k10 PS (rzut na początku sesji) do rozdzielenia na zaklęcia; odnawia się w kolejnej sesji.",
+    "refs": [
+      { "src": "treasure", "page": 27, "from": "RODS & WANDS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-zwoje",
+    "title": "Magiczne zwoje (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Limit": "brak", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zwoje zawierają zaklęcia lub efekty podobne do zaklęć, spisane inaczej niż w grimuarach i chronione przed Manifestacją. Każdy piśmienny znający Język (Magiczny) może rzucić z nich zaklęcie bez ryzyka Manifestacji; gdy potrzebne są PS – rzuć k10. Po rzuceniu zwój rozsypuje się w pył. Zwój zawiera tylko instrukcję uwolnienia zgromadzonej energii (w lingua praestantia), nie pełny opis – nie da się z niego nauczyć zaklęcia ani go przepisać.\n\n**k100:** 01–10 przeklęty, 11–15 Rozproszenia, 16–20 Odbicia, 21–25 Wysysania, 26–30 Mocy, 31–35 Zdjęcia Klątwy, 36–40 Osłony, 41–00 zwój z zaklęciem.\n\n- **Przeklęty** – wygląda jak inny zwój (losowy), więc unika wykrycia; użycie daje efekt z przeklętych przedmiotów.\n- **Rozproszenia** – zamiast próby rozproszenia czytasz zwój: zaklęcie przeciwnika zostaje automatycznie rozproszone (nie działa na zaklęcie z Niepowstrzymaną Siłą).\n- **Odbicia** – zamiast rozproszenia: zaklęcie wraca do rzucającego, który nie może uniknąć skutków.\n- **Wysysania** – zamiast rozproszenia: zaklęcie działa normalnie, potem zyskujesz energię jak przy Splataniu, równą jego PS; musisz rzucić zaklęcie w następnej Akcji, inaczej Większa Manifestacja.\n- **Mocy** – przy rzucaniu: udany Test liczy się jako Trafienie Krytyczne, nieudany – jako Pech.\n- **Zdjęcia Klątwy** – automatycznie usuwa klątwę z istoty.\n- **Osłony** – zamiast rozproszenia: zaklęcie działa, ale wszystkie cele dostają dwa poziomy Talentu Odporność na Magię do końca Rundy.\n- **Zwój z zaklęciem** – zwykle jedno zaklęcie; ok. 10% ma 1–5 zaklęć z tej samej Tradycji (losowe albo wg MG). Każde znika po rzuceniu, zwój rozpada się po ostatnim.",
+    "refs": [
+      { "src": "treasure", "page": 28, "from": "SCROLLS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-ksiegi",
+    "title": "Magiczne księgi (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Limit": "brak", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Większość magicznych ksiąg leży w archiwach Kolegiów albo w prywatnych bibliotekach ekscentrycznych czarodziejów; najczęściej spotykasz czyjś grimuar.\n\n**k100:** 01–05 przeklęta, 06–10 Księga Ashura, 11–65 grimuar, 66–70 Liber Fanatica, 71–75 Realms of Chaos, 76–80 Realms of Sorcery, 81–85 Księga Zepsucia, 86–90 Księga Wglądu, 91–95 Księga Wiedzy, 96–00 Księga Zbawienia.\n\n- **Przeklęta** – dopasowuje język i temat do czytelnika; kilka minut lektury – klątwa (przeklęte przedmioty).\n- **Księga Ashura** – trzymana w dłoni daje +1 PS do udanych Testów rzucania i rozpraszania.\n- **Grimuar** – zaklęcia jednej Tradycji i Magii Prostej w odpowiednim Języku (Magicznym); BSW właściciela + k5 zaklęć (losowo albo wg MG). Mag tej samej Tradycji może go zatrzymać (mistrz lub inny czarodziej może uznać dwa grimuary za podejrzane) albo przepisywać zaklęcia Testem Języka (Magicznego): Łatwy (+40) Magia Prosta, Przeciętny (+20) zaklęcia tajemne, Wymagający (+0) zaklęcia Tradycji; albo nauczyć się ich normalnie za PD. 15% szans, że właściciel rzucił klątwę, zaklęcie Alarm lub zastawił pułapkę (wg MG).\n- **Liber Fanatica** – drobiazgowe, absurdalnie dokładne studium jednego tematu: Przedsięwzięcie albo 2–4 godziny dziennie przez tydzień – dodajesz Wiedzę (dowolną) do każdej profesji i +5 w wybranej Wiedzy.\n- **Realms of Chaos** – w lingua praestantia (bez Języka (Magicznego) wygląda jak zwykła księga). Wyczerpujące studium natury Chaosu, jego form, istot, mutacji i Tradycji. Po lekturze (2–4 godziny dziennie przez 2 tygodnie albo 2 Przedsięwzięcia) darmowy poziom Talentu Magia Tajemna (Demonologia) albo Magia Chaosu (Tradycja – wg MG, losowo albo ta, która cię kusi). Dalsza lektura nic nie daje.\n- **Realms of Sorcery** – w lingua praestantia. Studium sztuk tajemnych; czytelnika przyciąga jedna Tradycja (może być własna). Udany Test Języka (Magicznego) po miesiącu nauki (2–4 godziny dziennie) albo 2 Przedsięwzięciach – darmowy dodatkowy Talent Magia Tajemna (Tradycja), np. Nekromancja dla czarodzieja Ognia; Tradycję wybiera (lub losuje) MG.\n- **Księga Zepsucia** – przerażająca wiedza w krzykliwej oprawie. Rzut oka – Test na Zepsucie (pomniejsze) Wymagającym (+0) Testem Opanowania; godzina lektury lub więcej – Zepsucie (poważne), ale dodajesz Wiedzę (Chaos) do każdej profesji (+5 od razu). Ponowna lektura – 1 Punkt Zepsucia bez korzyści.\n- **Księga Wglądu** – miesiąc nauki (2–4 godziny dziennie) albo 2 Przedsięwzięcia: +k10 do SW. Ponowna lektura nic nie daje.\n- **Księga Wiedzy** – jak wyżej, +k10 do Int.\n- **Księga Zbawienia** – godzina lektury: odzyskujesz 1 Ranę i tracisz 1 Stan, a do końca przygody (lub przez dwie sesje, wg MG) działa na ciebie jedno Błogosławieństwo. **k100:** 01–05 Bitwy, 06–10 Oddechu, 11–15 Charyzmy, 16–20 Sumienia, 21–25 Odwagi, 26–30 Finezji, 31–35 Szczęścia, 36–40 Wdzięku, 41–45 Wytrzymałości, 46–50 Uzdrawiania, 51–55 Łowów, 56–60 Siły, 61–65 Ochrony, 66–70 Zdrowia, 71–75 Prawości, 76–80 Dzikości, 81–85 Nieustępliwości, 86–90 Mądrości, 91–95 Sprytu, 96–00 rzuć dwa razy. Ponowna lektura nic nie daje.\n\nTytuły Realms of Chaos i Realms of Sorcery to nawiązania do dawnych dodatków – zostawione w oryginale.",
+    "refs": [
+      { "src": "treasure", "page": 28, "from": "TOMES" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "wm-ksiegi-zaklec"]
+  },
+  {
+    "id": "treas-drobiazgi",
+    "title": "Magiczne drobiazgi i talizmany (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "2k10+30 (40)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Dowolny noszony lub niesiony przedmiot – żeton w sakiewce, wisior, pas, kapelusz, kamień, nasiono pradawnego drzewa, maska. Losowy wygląd: tabela Dzieł Sztuki z części o skarbach.\n\n**k100:** 01–05 Talizman Klątwy, 06–10 Korona Władzy, 11–15 Klejnot Zguby Smoków, 16–20 elfi talizman, 21–25 Naszyjnik Wroga Ptaków, 26–30 Okulary Spojrzenia Wstecz, 31–35 Lśniący Wisior, 36–40 Żelazna Ikona, 41–45 Soczewka Wykrywania, 46–50 Kamień Szczęścia, 51–55 Szczęśliwy Pens, 56–60 Talizman Panny, 61–65 Obsydianowy Magnes, 66–70 onyksowa figurka pantery, 71–75 Wisior Skubacza Gołębi, 76–80 Odłamek Ranalda, 81–85 Nasiono Odrodzenia, 86–90 Talizman Czaszki, 91–95 Przerażająca Maska IIII!, 96–00 Kapelusz Czarodzieja.\n\n- **Talizman Klątwy** – klątwa przy opanowaniu; drugi rzut po naturę (dwa przeklęte – brak mocy).\n- **Korona Władzy** – +20 do Opanowania i Dowodzenia.\n- **Klejnot Zguby Smoków** – Cecha Niewrażliwość (Ogień).\n- **Elfi talizman** – wygląda jak żołądź; w naturalnym świetle widać elfie pismo. U elfów popularny składnik zaklęć: przy zaklęciu Tradycji Życia działa jak zwykły składnik i podwaja efekty Tradycji.\n- **Naszyjnik Wroga Ptaków** i **Wisior Skubacza Gołębi** (w źródle ten sam opis) – +20 do obrony przed atakami wręcz istot z Cechą Latanie; ponadto wyczuwasz zagrożenie i możesz przeciwstawić się każdemu atakowi dystansowemu w zasięgu wzroku.\n- **Okulary Spojrzenia Wstecz** – doskonale pamiętasz zeszły tydzień; MG podsuwa, co należało zrobić inaczej.\n- **Lśniący Wisior** – sojusznicy w promieniu BSW metrów: +20 do Dowodzenia i Testów psychologii.\n- **Żelazna Ikona** – Cecha Ochrona 8+ przeciw machinom wojennym i oblężniczym oraz broni prochowej, inżynieryjnej i wybuchowej.\n- **Soczewka Wykrywania** – wielka lupa na długiej rączce z kości słoniowej; nie powiększa, lecz pozwala widzieć przez wszystkie iluzje.\n- **Kamień Szczęścia** – raz na sesję odwracasz nieudany Test Walki Wręcz.\n- **Szczęśliwy Pens** – mosiężna moneta: +1 Punkt Szczęścia na sesję; wrogom MG daje Punkt Przeznaczenia na komplikacje. Po kilku dziwnych zdarzeniach Test Intuicji może zdradzić magię monety. Nie wymaga opanowania.\n- **Talizman Panny** – noszony na szyi zapobiega poczęciu; robi je Kolegium Jadeitowe (spirala życia). Potępiany w Starym Świecie – wiele wiedźm i guślarzy spłonęło za ich wyrób.\n- **Obsydianowy Magnes** – poziom Talentu Odporność na Magię.\n- **Onyksowa figurka pantery** – podpis „Jenneviere” na podstawie (Bretonia). Głaskana mruczy; trzymana dłużej (wg MG) znika w purpurowym dymie, a pojawia się żywa pantera. Wszyscy dostają Stan Zaskoczenia, pantera drapie cię, miauczy gniewnie i ucieka terroryzować okolicę. Dotknięcie figurki jej nie odwołuje.\n- **Odłamek Ranalda** – przyjaciele i wrogowie w promieniu 3 metrów odwracają udane Testy obrony; na początku sesji k10: parzyste – +1 Punkt Szczęścia, nieparzyste – tracisz wszystkie Punkty Szczęścia na tę sesję.\n- **Nasiono Odrodzenia** – żołądź w talizmanie: za Punkt Bohatera aktywujesz Cechę Regeneracja.\n- **Talizman Czaszki** – popularny u żołnierzy Imperium (dusza mieszka w głowie); kapłani Morra zaklinają niektóre. k10: 1–5 placebo: +1 PS do udanych Testów Strachu; 6–7 +1 PS do Testów Strachu i Grozy; 8–9 +5 do Walki Wręcz i Strzelania; 10 +10 do Walki Wręcz, Strzelania i Testów Strachu/Grozy.\n- **Przerażająca Maska IIII!** – opanowana przeklina: nie zdejmiesz jej; Cecha Groza 2.\n- **Kapelusz Czarodzieja** – martwy dla nierzucających czarów. Opanowany nie da się zdjąć i przeklina Cechą Głupi. Na początku sesji losujesz Tradycję: przez sesję rzucasz dowolne jej zaklęcia do woli – jeśli każą ci sojusznicy albo zdasz Test Int z opisu Cechy.",
+    "refs": [
+      { "src": "treasure", "page": 29, "from": "TRINKETS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-bron",
+    "title": "Magiczna broń – losowanie (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Limit": "2 magiczne bronie przy sobie", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Limit: 2 magiczne bronie przy sobie. Magiczna broń ma własną wolę – trzeba ją opanować (SW z tabeli zdolności). Przy porażce trzeba ją natychmiast odłożyć; noszenie lub używanie nieopanowanej broni to +10% dziennie szans na klątwę (przeklęte przedmioty), a MG może ją dodatkowo obrócić przeciw tobie.\n\n**Rodzaj broni** (każdy z wyjątkiem prochowej, inżynieryjnej i wybuchowej; najczęściej miecze, buzdygany, topory, włócznie, łuki), k100, potem k10:\n- 01–50 **podstawowa**: 1–2 topór, 3–4 sztylet, 5 buzdygan, 6 krótki miecz, 7–0 miecz;\n- 51–55 **kawaleryjska**: 1–4 młot kawaleryjski, 5–0 kopia;\n- 56–60 **szermiercza**: 1–5 floret, 6–0 rapier;\n- 61–65 **korbacz**: 1–5 korbacz, 6–0 korbacz bojowy;\n- 66–70 **parująca**: 1–6 lewak, 7–0 łamacz mieczy;\n- 71–75 **drzewcowa**: 1–2 halabarda, 3–4 pika, 5–6 kosa, 7–9 włócznia, 0 kij;\n- 76–80 **dwuręczna**: 1–2 półtorak, 3–5 wielki topór, 6–8 młot bojowy, 9–0 miecz dwuręczny;\n- 81–85 **łuk**: 1 elfi łuk, 2–3 długi łuk, 4–7 łuk, 8–0 krótki łuk;\n- 86–90 **kusza**: 1–6 kusza, 7–8 kusza pistoletowa, 9–0 ciężka kusza;\n- 91–95 **proca**: 1–6 proca, 7–0 proca drzewcowa;\n- 96–00 **miotana**: 1–2 strzałka, 3 oszczep, 4 włócznia, 5–6 toporek do rzucania, 7 młotek do rzucania, 8–0 nóż do rzucania.\n\n**Cechy i wady** – najpierw kolumna cech; wynik „rzuć na wadę” – kolumna wad. Wytrzymały i Wyśmienity kumulują się, inne powtórzenia przepadają.\n\n| k100 | Cecha | Wada |\n|---|---|---|\n| 01–20 | rzuć na wadę | brak |\n| 21–30 | Wytrzymały (1) | brak |\n| 31–35 | Wytrzymały (2) | Zawodny |\n| 36–38 | Wytrzymały (3) | Zawodny |\n| 39–40 | Wytrzymały (4) | Zawodny |\n| 41–60 | Wyśmienity (1) | Brzydki |\n| 61–70 | Wyśmienity (2) | Brzydki |\n| 71–75 | Wyśmienity (3) | Brzydki |\n| 76–85 | Poręczny | Nieporęczny |\n| 86–95 | Praktyczny | Tandetny |\n| 96–99 | rzuć dwa razy | rzuć dwa razy |\n| 00 | rzuć trzy razy | rzuć trzy razy |\n\n**Zdolności ogólne** każdej magicznej broni: aura widoczna dla Percepcji Magicznej; Cecha Magiczny (rani istoty odporne na zwykłe ataki); w obszarze działania rozprasza zaklęcia i efekty typu Aura, Kopuła lub Strefa (o ile opis nie mówi inaczej).\n\n**Liczba zdolności specjalnych** (k100 – liczba – SW): 01–25 0 – 1k10+20 (25); 26–65 1 – 2k10+35 (45); 66–75 2 – 3k10+45 (60); 76–79 3 – 3k10+60 (75); 80 4 – 4k10+65 (85); 81–90 broń posrebrzana*; 91–98 broń runiczna*; 99 broń Chaosu* (SW 45–85); 00 broń demoniczna* (SW demona). *Mają własne właściwości i nie losują zdolności; broń Chaosu, demoniczna i posrebrzana dostają wylosowane cechy, runiczna losuje je w części o runach.\n\nZdolności – osobny wpis.",
+    "refs": [
+      { "src": "treasure", "page": 30, "from": "WEAPONS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-bron-zdolnosci", "treas-bron-posrebrzana", "treas-bron-chaosu", "treas-bron-demoniczna"]
+  },
+  {
+    "id": "treas-bron-zdolnosci",
+    "title": "Zdolności specjalne magicznej broni (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rzuć k100 na każdą zdolność (kolumna wręcz albo dystans). Powtórzona zdolność może się kumulować albo MG rzuca ponownie; przerzuć zdolność bez sensu dla danej broni.\n\n| Zdolność | Wręcz | Dystans | Działanie |\n|---|---|---|---|\n| **Przeklęta** (Cursed Weapon) | 01–10 | 01–10 | Broń przeklęta: po opanowaniu nie pozbędziesz się jej – zawsze jakoś wraca (przeklęte przedmioty). |\n| **Antybohaterska** (Anti-Heroes) | 11 | — | Za każdego wroga związanego z tobą walką w twojej Turze +1 BS i +1 poziom Talentu Wściekły Atak. |\n| **Zguba (rodzaj)** (Bane Weapon) | 12–15 | 11–15 | Zawsze co najmniej 3 Przewagi przeciw jednemu rodzajowi przeciwników (tabela gatunków). |\n| **Bitwy** (Battle) | 16 | — | Raz na sesję, jeśli pierwszy atak trafi – dodatkowy atak wręcz w ten sam lub inny cel. |\n| **Berserkerska** (Berserker) | 17 | — | Talent Szał Bojowy. |\n| **Kąsająca** (Biting) | 18 | 16–30 | Cecha broni Precyzyjna – nawet bez odpowiedniej Umiejętności. |\n| **Krwawiąca** (Bleeding) | 19–20 | 31–35 | Każde trafienie: +1 Stan Krwawienia. |\n| **Rozlewu Krwi** (Bloodshed) | 21 | — | Raz na sesję broń wręcz uruchamia na jedną Turę zasadę Śmiertelnego Ciosu. |\n| **Oddech Manna** (Breath of Manann) | 22–23 | — | Właściciel oddycha bez powietrza – nie dusi się w próżni ani pod wodą. |\n| **Budząca Strach** (Cause Fear) | 24–25 | — | Trzymający broń wywołuje Strach u przeciwników, którym zagraża lub na których szarżuje; wartość = jego Przewaga. |\n| **Budząca Grozę** (Cause Terror) | 26 | — | Jak wyżej, ale Groza o wartości równej Przewadze. |\n| **Zmiana Cechy** (Characteristic Change) | 27–36 | 36–45 | Modyfikator działa, gdy dzierżysz broń. Cecha z tabeli losowych Cech (01–20 – WW albo US zależnie od broni). k100: 01–15 −10, 16–70 +5, 71–85 +10, 86–95 +15, 96–00 dwie zmiany. |\n| **Degeneracji** (Degeneration) | 37 | — | Każda żywa istota zraniona bronią na koniec każdej Rundy wykonuje Test Wt lub Odporności, inaczej traci 1 Ranę – aż zostanie wyleczona choć o 1 Ranę. |\n| **Dalekosiężna** (Distance) | — | 46–55 | Podwojone wszystkie Zasięgi broni dystansowej. |\n| **Wysysająca** (Drain) | 38–42 | — | Każda rana wysysa k10 punktów jednej Cechy ofiary (tabela losowych Cech) i daje je tobie do końca starcia; ofiara odzyskuje je po długim odpoczynku. Cecha spadająca do 0 – Utrata Przytomności do tygodnia odpoczynku. |\n| **Wyczerpania** (Enervation) | 43–44 | 56–60 | Udane trafienie: +1 Stan Zmęczenia; Trafienie Krytyczne: PS+1 Zmęczeń. |\n| **Ognioodporności** (Fire Resistance) | 45 | — | Cecha Niewrażliwość (Ogień). |\n| **Płonąca** (Flaming) | 46 | — | Na rozkaz staje w płomieniach: każde trafienie +1 Podpalenie; amunicja broni dystansowej zapala się. |\n| **Mrożąca** (Freezing) | 47 | — | Udane trafienie: +1 Stan Oszołomienia za każde BWt zadanych Ran. |\n| **Siły Olbrzyma** (Giant Strength) | 48 | — | Ataki tą bronią: +3 do BS przy liczeniu Obrażeń. |\n| **Tłumiąca Magię** (Magic Damper) | 49 | — | Przytłacza inne zaklęcia: nie możesz używać innych magicznych przedmiotów ani rzucać czarów czy inwokacji. |\n| **Niszczycielka Magii** (Magical Destruction) | 50 | — | Stworzona do niszczenia magicznych przedmiotów: każde udane trafienie (także w Teście Przeciwstawnym) z parzystym wynikiem roztrzaskuje inną magiczną broń lub przedmiot. Dwie takie bronie przy zetknięciu wybuchają jak bomba. |\n| **Mocy** (Might) | 51–70 | 61–75 | Modyfikator Obrażeń, k100: 01 −3 i utrata wszystkich cech; 02–05 −2; 06–10 −1; 11–80 +1; 81–90 +2; 91–95 +3; 96–98 +4 (w źródle „99–98”); 99–00 +4 i cecha Nadziewająca. |\n| **Potężnego Uderzenia** (Mighty Strike) | 71 | 76–80 | Raz na sesję, po udanym trafieniu, Obrażenia z BS 10. |\n| **Obsydianowa** (Obsidian) | 72 | — | Trafienia ignorują Punkty Pancerza, także naturalnego (np. smocze łuski). |\n| **Siły Ogra** (Ogre Strength) | 73 | — | Ataki: +1 do BS przy liczeniu Obrażeń. |\n| **Zatruta** (Poison) | 74 | — | Trafienie: +1 Stan Zatrucia. |\n| **Ochronna** (Protection) | 75 | — | Na wpół ożywiona broń sama paruje ataki: +2 PS w przeciwstawnych Testach Walki Wręcz. |\n| **Relikwia** (Relic) | 76 | — | Udany atak zawsze trafia, bez względu na wynik przeciwnika; Obrażenia liczysz z różnicy PS (np. ty +1, cel +4 – Obrażenia z −3 PS). |\n| **Odpędzająca Demony** (Repel Daemon) | 77 | — | Istoty z Cechą Demoniczny w zasięgu wzroku broni dostają tyle Stanów Paniki, ile Przewagi ma dzierżący. |\n| **Odpędzająca Ożywieńców** (Repel Undead) | 78 | — | Jak wyżej dla istot z Cechą Ożywieniec. |\n| **Szukająca** (Seeking) | — | 81–95 | +10 US do trafienia. |\n| **Cienia** (Shadow) | 79 | — | Częściowo z wijącego się, bezcielesnego cienia: udane trafienie ignoruje PP. |\n| **Wyjąca** (Shrieking) | 80 | — | Strach 0 u wszystkich wrogów twojego rozmiaru i mniejszych, chyba że są Niewrażliwi na Psychologię. |\n| **Złota Pieczęć Sigmara** (Sigmar’s Golden Sigil) | 81–85 | 96–00 | Maksymalny poziom Talentu Bitewny Refleks. |\n| **Pochłaniająca Zaklęcia** (Spell Absorption) | 86 | — | Wrogie i przyjazne zaklęcia rzucone na dzierżącego wsiąkają w broń (bez skutków); energia daje premię do Obrażeń w następnej Akcji równą PS rzutu. Jedno zaklęcie na Rundę. |\n| **Złodziejka Zaklęć** (Spellthieving) | 87 | — | Trafiony czarodziej (lub inny rzucający) nie może czarować do końca starcia. |\n| **Zwady** (Strife) | 88 | — | Raz na starcie, jeśli pierwszy atak trafi – dodatkowy atak w ten sam lub inny cel. |\n| **Trafiająca** (Striking) | 89–97 | — | +10 WW do trafienia. |\n| **Szybkiego Zabijania** (Swift Slaying) | 98 | — | Cecha broni Szybka – nawet bez odpowiedniej Umiejętności Walki Wręcz. |\n| **Udręki** (Torment) | 99 | — | Trafiony cel dostaje Cechę Głupi do końca starcia. |\n| **Zguba Wojowników** (Warrior Bane) | 00 | — | Trafiona istota jest otumaniona: w następnej Turze tylko jeden atak (bez Śmiertelnego Ciosu i dodatkowych ataków z Cech i Talentów). |",
+    "refs": [
+      { "src": "treasure", "page": 31, "from": "Special Abilities" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-bron"]
+  },
+  {
+    "id": "treas-bron-posrebrzana",
+    "title": "Broń posrebrzana (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Do posrebrzenia nadaje się wszystko z ostrzem lub szpicem, buzdygany i młoty, włócznie i kopie, strzały i bełty (inne wyniki przerzuć). Broń posrebrzana nie jest ściśle magiczna i nie ma właściwości magicznej broni, ale srebro z natury szkodzi istotom magicznym: Cecha Magiczny, a trafienie zadaje +BSW Obrażeń istotom z Cechami Demoniczny, Eteryczny, Likantrop lub Ożywieniec.\n\nPosrebrzanie wymaga co najmniej sztabki srebra na broń albo 5 strzał; kosztuje ok. pięciokrotność ceny bazowej i wytrzymuje przygodę (2–3 sesje), potem srebro się ściera. Broń z litego srebra nie traci skuteczności, ale srebro to marny metal na broń: ta sama cena, cechy Tandetny i Zawodny.",
+    "refs": [
+      { "src": "treasure", "page": 32, "from": "Silvered Weapons" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-bron"]
+  },
+  {
+    "id": "treas-kostury",
+    "title": "Kostury czarodziejów (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Limit: 1. Czarodzieje z Kolegiów zwykle noszą kostury – nie są konieczne do czarowania, ale oznaczają status; niektóre są zaklęte. Losowy kostur ma losową Tradycję. Nie ma woli – używa go każdy mag.\n\n**k100:** 01–25 bez zdolności, cecha Niełamliwa; 26–30 Wysychania Eteru; 31–40 Splatania; 41–55 Energii; 56–60 Pochłaniania Zaklęć; 61–75 Złodziej Zaklęć; 76–00 Uderzenia.\n\n- **Wysychania Eteru** – po trafieniu Przeciwstawny Test SW; wygrana na zawsze odbiera celowi Język (Magiczny) i Splatanie (chyba że zawrze pakt z groźną mocą).\n- **Splatania** – +1 PS do udanych Testów Splatania.\n- **Energii** – raz na sesję +1 PS do Testu Języka (Magicznego).\n- **Pochłaniania Zaklęć** – zaklęcie rzucone na ciebie wsiąka w kostur; w następnej Akcji premia do Obrażeń równa PZ zaklęcia. Jedno naraz.\n- **Złodziej Zaklęć** – trafiony rzucający nie czaruje do końca starcia.\n- **Uderzenia** – +1 PS do udanych Testów Walki Wręcz kosturem.",
+    "refs": [
+      { "src": "treasure", "page": 33, "from": "WIZARD STAFFS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  },
+  {
+    "id": "treas-bron-chaosu",
+    "title": "Broń Chaosu (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "1k10+35 do 4k10+65", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wyznawcy i demony Chaosu używają dwóch rodzajów broni niedostępnych nawet największym śmiertelnym czempionom: broni Chaosu i broni demonicznej. Wszystkie mają cechę Wytrzymały (5), zwykle zadziorny kształt i mnóstwo czaszek. Bronie Chaosu to nagrody Mrocznych Bogów za „wielkie” czyny; bronie demoniczne dzierżą tylko najpotężniejsi czempioni.\n\n**Broń Chaosu** – zawsze broń ręczna, z mocami jak inne magiczne bronie i własnymi właściwościami:\n- istota lub wyznawca Chaosu używa jej bez opanowania;\n- aura widoczna dla Percepcji Magicznej; Cecha Magiczny; rozprasza Aury, Kopuły i Strefy w obszarze;\n- jej efektów nie osłabia Cecha Ochrona ani podobne zaklęcia.\n\nLiczba zdolności (k100 – liczba – SW): 01–25 0 – 1k10+35 (40); 26–65 1 – 2k10+45 (55); 66–90 2 – 2k10+55 (65); 91–95 3 – 3k10+60 (75); 96–00 4 – 4k10+65 (85). Zdolności z tabeli magicznej broni.",
+    "refs": [
+      { "src": "treasure", "page": 33, "from": "WEAPONS OF CHAOS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-bron", "treas-bron-zdolnosci", "treas-bron-demoniczna"]
+  },
+  {
+    "id": "treas-bron-demoniczna",
+    "title": "Broń demoniczna (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "SW": "SW związanego demona", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wykute w sercu Pustkowi Chaosu, gdzie Pustka i Pustkowia się przenikają – najstraszniejsze ze wszystkich artefaktów. W każdym pokrytym runami ostrzu na wieczność uwięziono demona; broń zbiera dusze na chwałę swego pana.\n\n**Właściwości stałe:**\n- istota lub wyznawca Chaosu używa jej bez opanowania;\n- aura demoniczna widoczna dla Percepcji Magicznej; Cecha Magiczny; rozprasza Aury, Kopuły i Strefy; Ochrona jej nie osłabia;\n- minimalna Przewaga równa BWW związanego demona, kumulowana z inną (limit Przewagi jej nie dotyczy);\n- dzierżący może użyć SW demona w dowolnym Teście – za każdym razem Test Odporności, porażka: Punkt Zepsucia (ciało);\n- udany atak zadający Rany równe maksymalnym Żywotności celu lub większe – Przeciwstawny Test SW z demonem; porażka: natychmiastowa śmierć;\n- **Skradziona Siła** – ofiara zabita bronią traci S: jedna trzecia dla boga Chaosu, jedna trzecia dla demona (na dzień), jedna trzecia dla dzierżącego (+S na dzień). Gdy premia osiągnie trzykrotność normalnej S – Utrata Przytomności do długiego odpoczynku.\n\n**Tworzenie:** broń robiona dla konkretnego użytkownika. Dwa rzuty w tabeli cech broni; rodzaj k10: 1–8 broń ręczna (zwykle miecz), 9 broń dwuręczna (półtorak, miecz dwuręczny), 10 dowolna broń wręcz. Demon, k100: 01–40 pomniejszy, 41–66 większy, 67–87 Książę Demonów (bóg losowo), 88–00 losowy demon dowolnego typu i boga. SW broni = SW demona.\n\n**Właściwości indywidualne:** dzierżący ma dostęp do Umiejętności i Talentów demona oraz jego zasad specjalnych (bez mutacji i Niestabilności) – np. demonetka daje Aurę Slaanesha; Cecha Rzucanie Czarów przechodzi na dzierżącego. MG ma swobodę – BG prawie nigdy nie powinni takich broni dostawać.\n\n**Nasycenie i szał zabijania:** broń wchłania dziennie do SW punktów S; potem jest nasycona i traci korzyści do końca dnia. Po wchłonięciu połowy SW wpada w szał: gdy wróg jest w zasięgu szarży – Test Opanowania; porażka: co Rundę atakujesz najbliższą żywą istotę, aż nie widać wrogów, potem sojuszników – aż broń się nasyci albo nikt nie zostanie żywy. Trzy Rundy bez zabójstwa – broń obraca się przeciw właścicielowi: Zmęczenia równe BSW demona minus BWt (min. 1), usuwane długim odpoczynkiem.\n\n**Uwolnienie demona:** gdy dzierżący zginie z bronią w ręku, na jego prośbę albo na wezwanie boga. Inny podnoszący broń za życia właściciela może opanować demona normalnie. Gdy właściciel rażąco zawiedzie swego boga, demon Przeciwstawnym Testem SW wychodzi i rozszarpuje go. Uwolniony pojawia się do 6 metrów od broni (broń w tym czasie uśpiona); ma Cechę Niestabilny, ale zamiast do Domeny Chaosu wraca do broni. Jeśli uwolnienie nie wynikło z nieudolności, walczy z wrogami dzierżącego przez BSW+k10 Rund; potem zaczyna smakować wolność – trzeba go ponownie opanować (z premią co najmniej Przeciętny (+20), zależnie od relacji).",
+    "refs": [
+      { "src": "treasure", "page": 33, "from": "DAEMON WEAPONS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-bron", "treas-bron-chaosu"]
+  },
+  {
+    "id": "treas-runy",
+    "title": "Magiczne runy – zasady i losowanie (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe", "runy"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Runy wyryte na broni, talizmanach i pancerzach nadają moc. Wytwarza się je inaczej niż inne magiczne przedmioty: przedmiot runiczny nie ma SW i nie wymaga opanowania (choć kilka run chroni przed kradzieżą).\n\n**Historia.** Wiedza runiczna od tysiącleci należy do krasnoludów – to oni ją wymyślili i najlepiej nią władają. Tysiąc lat temu czarodziej Dortmund Klauser wykradł krasnoludom strzeżoną wiedzę, ale rozumiał ją słabo; ludzie do dziś nie dorównali czystości krasnoludzkich run, a tak zwane runy Klausera nie zmieniły się od tysiąclecia. Krasnoludy uważają to za zniewagę: nękają ludzi używających przedmiotów runicznych, a twórców przedmiotów z runami Klausera ścigają i często zabijają na miejscu, niszcząc ich księgi i wyroby. Najczęściej porywają złodziei run do najbliższej twierdzy na sąd – szlachta i kupcy trafiają do lochu na czas nieokreślony, pospólstwo czeka „cywilizowana” egzekucja.\n\n**Rozpoznawanie.** Runy Klausera rozpozna postać z Wiedzą (Magia) albo Talentem Rozpoznanie Artefaktu; runy krasnoludzkie – tylko z Wiedzą (Runy). Percepcja Magiczna mówi jedynie, że runa jest magiczna.\n\n**Aktywne runy** jarzą się słabym złotobłękitnym światłem. Runa wygaszona użyciem przygasa (nadal widoczna) do następnego świtu – opisy wskazują, które gasną.\n\n**Losowa runa** (k100 – liczba run): 01–45 1 runa Klausera; 46–55 2; 56–58 3; 59 4; 60 5 run Klausera; 61–80 1 runa krasnoludzka; 81–88 2; 89–90 3; 91–93 1 mistrzowska; 94–95 1 mistrzowska + 1 krasnoludzka; 96 1 mistrzowska + 2 krasnoludzkie; 97–98 2 mistrzowskie; 99 2 mistrzowskie + 1 krasnoludzka; 100 3 mistrzowskie. Runy Klausera tylko na broni i pancerzu (przerzuć niepasujące); do 5 run, ta sama może się powtarzać. Runy krasnoludzkie – najwyżej 3 i bez powtórzeń.\n\n**Cechy przedmiotu runicznego** (zastępują zwykłe losowanie; talizmany zwykle po prostu Wyśmienity (2)). Modyfikator: 1 runa Klausera −20, 2 −10, 3 brak, 4–5 +10; 1 runa krasnoludzka brak, 2 +10, 3 +15; 1+ mistrzowska +20 (maks.). Dublet daje wynik z kości bez modyfikatora; kolejne rzuty bez modyfikatora.\n- poniżej 01 – dwie wady: Brzydki, Tandetny, Zawodny, Nieporęczny;\n- 01–10 brak; 11–30 Wytrzymały (1) albo gromril (pancerz); 31–40 Wytrzymały (2); 41–43 Wytrzymały (3); 44 Wytrzymały (4); 45 Wytrzymały (5); 46–55 Wyśmienity (1); 56–60 Wyśmienity (2); 61 Wyśmienity (3); 62–69 Poręczny; 70–77 Praktyczny; 78+ rzuć dwa razy i połącz.\n\n**Runy pancerza** – Klausera (k100): 01–25 Pancerza, 26–50 Ochrony, 51–75 Odnowienia, 76–00 Chyżości. Krasnoludzkie: 01–05 Bitwy, 06–15 Klątw, 16–20 Trwogi, 21–30 Hartu, 31–40 Żelaza, 41–50 Oporu, 51–60 Osłony, 61–70 Niezłomnych, 71–90 Kamienia, 91–00 Ostrzeżenia. Mistrzowskie: 01–20 Diamentu, 21–35 Gromrilu, 36–45 Grotha Jednookiego, 46–60 Niedoli, 61–75 Stali, 76–90 Stromniego Rudobrodego, 91–00 Valai.\n\n**Runy talizmanów** (amulety, rogi, pierścienie, różdżki; np. Runiczny Róg Trwogi ma Runę Mistrzowską Trwogi i inne wylosowane; powtórzenia przerzuć). Krasnoludzkie: 01–05 Bitwy, 06–15 Klątw, 16–20 Losu, 21–25 Trwogi, 26–35 Pieca, 36–45 Szczęścia, 46–60 Odnowy, 61–65 Łamania Zaklęć, 66–70 Pożerania Zaklęć, 71–80 Niezłomnych, 81–90 Ochrony, 91–00 Ostrzeżenia. Mistrzowskie: 01–15 Równowagi, 16–35 Niedoli, 36–50 Spętania Zaklęć, 51–75 Złośliwości, 76–90 Wyzwania, 91–00 Valai.\n\n**Runy broni** – Klausera: 01–20 Cięcia i Miażdżenia, 21–30 Lotu (tylko broń miotana), 31–45 Ochrony, 46–60 Odnowienia, 61–70 Powrotu (broń miotana), 71–80 Zaklęcia, 81–98 Chyżości, 99–00 Śmierci (k100: 01–80 mniejsza, 81–99 pomniejsza, 00 wielka). Krasnoludzkie: 01–05 Celności (pociski/amunicja), 06–10 Płomienia (tylko amunicja), 11–15 Rozłupywania (wręcz), 16–25 Klątw, 26–30 Ognia (wręcz), 31–35 Furii (wręcz), 36–45 Urazy (wręcz), 46–50 Kadrinu, 51–55 Potęgi, 56–65 Parowania (wręcz), 66–70 Rażenia (wręcz), 71–80 Szybkości, 81–90 Uderzenia (wręcz), 91–00 Ostrzeżenia. Mistrzowskie: 01–10 Alarica Szalonego, 11–15 Wygnania (wręcz), 16–25 Łamania (wręcz), 26–30 Zabijania Demonów (wręcz), 31–35 Zabijania Smoków (wręcz), 36–45 Lotu (tylko broń miotana), 46–55 Niedoli, 56–65 Skalfa Czarnomłota (wręcz), 66–75 Nadziewania (kusza), 76–85 Snorriego Szyszaka (wręcz), 86–95 Pośpiechu, 96–00 Valai. Przerzuć runy niepasujące do broni.\n\nNazwy run krasnoludzkich i mistrzowskich przyjęto za oficjalnym polskim przekładem run z podręcznika krasnoludów tam, gdzie runa o tej nazwie istnieje; działanie jest wersją tego dodatku i różni się od oficjalnego. Runy, których w oficjalnych podręcznikach nie ma, przełożono samodzielnie (nazwa angielska w nawiasie).",
+    "refs": [
+      { "src": "treasure", "page": 34, "from": "MAGIC RUNES" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-runy-klausera", "treas-runy-krasnoludzkie", "treas-runy-mistrzowskie", "dpg-runy-zasady"]
+  },
+  {
+    "id": "treas-runy-klausera",
+    "title": "Runy Klausera (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe", "runy"],
+    "places": [],
+    "groups": [],
+    "facts": { "Gdzie": "tylko broń i pancerz", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Runom Klausera brak stabilności i rezonansu krasnoludzkich oryginałów, a ludzcy kowale przez wieki ich nie ulepszyli. Nie trzymają się zasad krasnoludów (z niewiedzy albo uporu): ta sama runa może być wyryta kilka razy, ale efekty się nie sumują, chyba że opis mówi inaczej.\n\n**Niestabilność:** runy aktywowane (nie stałe) mogą zawieść i wywołać Manifestację. Za każdą runę na przedmiocie +10% szans na porażkę aktywacji; runa przygasa niezależnie od wyniku. Porażka – magia nie działa, energia ulatuje bez szkody; porażka z dubletem (Pech) – tabela Pomniejszej Manifestacji (WFRP s. 234). Przy aktywacji Runy Śmierci każdy dublet to Większa Manifestacja.\n\n- **Runa Pancerza** (Armour Rune) – +1 PP w tej lokacji; kumuluje się; nie gaśnie.\n- **Runa Cięcia i Miażdżenia** (Cutting and Smashing) – +2 PS do udanego Testu Walki Wręcz; jeśli dzięki niej zadasz ranę, której inaczej by nie było – gaśnie do końca dnia.\n- **Runa Lotu** (Flight) – tylko broń miotana; zawsze trafia, lokacja z k100, jedności = PS do Obrażeń. Po użyciu gaśnie do świtu.\n- **Wielka Runa Śmierci** (Greater Death) – podobno może ją wyryć tylko bóg: każda trafiona istota ginie. Nie gaśnie.\n- **Pomniejsza Runa Śmierci** (Lesser Death) – istota jednego gatunku (tabela gatunków) trafiona bronią ginie, jeśli nie zda Wymagającego (+0) Testu Odporności. Nie gaśnie.\n- **Mniejsza Runa Śmierci** (Minor Death) – po udanym trafieniu cel ginie, jeśli nie zda Przeciętnego (+20) Testu Odporności. Gaśnie po użyciu.\n- **Runa Ochrony** (Protection) – poziom Talentu Odporność na Magię, gdy dzierżysz lub nosisz przedmiot; nie kumuluje się; nie gaśnie.\n- **Runa Odnowienia** (Renewal) – ponownie zasila przygasłą runę na tym samym przedmiocie, sama gaśnie do końca dnia. Wymaga co najmniej jednej gasnącej runy.\n- **Runa Powrotu** (Return) – tylko broń miotana; wraca do ręki do końca Rundy. Gaśnie do świtu.\n- **Runa Chyżości** (Swiftness) – +5 do I i Zw; kumuluje się; nie gaśnie.\n- **Runa Zaklęcia** (Spell Rune) – bez względu na profesję i Umiejętności aktywujesz zapisane zaklęcie, rzucane automatycznie bez Manifestacji (PS – k10). Gaśnie do świtu. Zaklęcie wg MG albo losowo (zaklęcia w magicznych przedmiotach).",
+    "refs": [
+      { "src": "treasure", "page": 36, "from": "KLAUSER’S RUNES" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-runy"]
+  },
+  {
+    "id": "treas-runy-krasnoludzkie",
+    "title": "Runy krasnoludzkie (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe", "runy"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Krasnoludzcy kowale run wkładają w nie ogrom wysiłku i wiedzy – wycinanie i ożywianie runy przypomina akt religijny. Takie przedmioty są pożądane przez znawców, nie w ostatniej kolejności przez krasnoludy, które zawzięcie odbierają je nie-krasnoludom.\n\n- **Runa Celności** (Accuracy) – na broni dystansowej +10 US, na amunicji +20 US; nie na broni prochowej, inżynieryjnej ani wybuchowej.\n- **Runa Bitwy** (Battle) – pancerz, tarcza, talizman: raz odbijasz Trafienie Krytyczne, potem runa nieaktywna do świtu.\n- **Runa Płomienia** (Burning) – amunicja (nie prochowa ani wybuchowa): pocisk zapala się przed celem (trafienie bez zmian), trafiony dostaje Podpalenie. Strzały i bełty spłoną; włócznie i kamienie przetrwają, runa nieaktywna do świtu.\n- **Runa Rozłupywania** (Cleaving) – +1 Obrażenie po odjęciu BWt i PP (min. 2 Rany). Nie gaśnie.\n- **Runa Klątw** (Curses) – na dowolnym przedmiocie: kto nie jest prawowitym właścicielem wskazanym przy wycinaniu, zostaje przeklęty (tabela przeklętych przedmiotów), ale – inaczej niż przy innych klątwach – może od razu porzucić przedmiot. Nie gaśnie.\n- **Runa Losu** (Fate) – za pierwszym razem w sesji, gdy spadniesz do 0 Żywotności, otrząsasz się i odzyskujesz 1 Ranę; znika każdy Stan, który wtedy masz. Gaśnie do końca sesji.\n- **Runa Trwogi** (Fear) – pancerz, talizman, tarcza: aktywowana daje przerażający wygląd na scenę lub starcie (albo BSW minut). Kto nie widział przemiany – Groza 1; pozostali poza wtajemniczonymi sojusznikami – Strach 1. Gaśnie do świtu.\n- **Runa Ognia** (Fire) – broń na rozkaz płonie (światło jak pochodnia) do odwołania: każde trafienie +1 Podpalenie (nie dotyczy rzeczy, które się nie zapalą, np. mokrych). Nie gaśnie.\n- **Runa Hartu** (Fortitude) – poziom Talentu Twardziel (do maksimum). Nie gaśnie.\n- **Runa Pieca** (Furnace) – Cecha Niewrażliwość (Ogień). Nie gaśnie.\n- **Runa Furii** (Fury) – poziom Talentu Wściekły Atak (do maksimum). Nie gaśnie.\n- **Runa Urazy** (Grudges) – na początku walki, zanim broń zakosztuje krwi, wskazujesz Akcją Darmową jeden cel: do końca starcia odwracasz nieudane Testy Walki Wręcz tą bronią przeciw niemu. Nie gaśnie.\n- **Runa Żelaza** (Iron) – ataki w tę lokację −1 Obrażenie (także Rany z tabeli Trafień Krytycznych, nawet do 0), również przeciw efektom ignorującym pancerz. Nie gaśnie.\n- **Runa Kadrinu** (Kadrin) – nieudany Test ataku wręcz lub dystansowego możesz odwrócić, jeśli da sukces. Gaśnie do świtu.\n- **Runa Szczęścia** (Luck) – poziom Talentu Szczęście (do maksimum). Nie gaśnie.\n- **Runa Potęgi** (Might) – gdy Wt celu jest wyższa od twojej, podwajasz BS do Obrażeń. Nie gaśnie.\n- **Runa Parowania** (Parrying) – +1 PS do Testu Walki Wręcz w obronie; możesz też całkowicie zneutralizować jeden atak – wtedy runa traci moc do świtu.\n- **Runa Oporu** (Resistance) – gdy lokację trafi atak lub efekt ignorujący BWt albo PP, Test Odporności z karą −5 za każdą Ranę do stracenia; sukces – nie tracisz Ran. Nie gaśnie.\n- **Runa Odnowy** (Restoration) – talizman przyłożony do czoła rannej istoty przywraca BWt Ran; krasnoludowi usuwa też wszystkie Stany. Gaśnie do następnego dnia.\n- **Runa Osłony** (Shielding) – niemagiczne pociski trafiające tę lokację liczą Obrażenia tylko z PS ataku. Nie gaśnie.\n- **Runa Rażenia** (Smiting) – wygrany Test Walki Wręcz: +k10 Obrażeń (także do Ran z Trafień Krytycznych). Nie gaśnie.\n- **Runa Szybkości** (Speed) – +1 Szybkość; na początku Tury Test I jako Akcja Darmowa daje +1 Przewagi. Nie gaśnie.\n- **Runa Łamania Zaklęć** (Spellbreaking) – w dowolnej chwili Akcją Darmową rozpraszasz rzucane zaklęcie lub trwały efekt (nie rytuał), bez rzutu; nie działa na przyzwane istoty. Gaśnie do końca sesji.\n- **Runa Pożerania Zaklęć** (Spelleating) – jak wyżej, a rzucający nie może ponowić zaklęcia przez PZ+k10 godzin. Gaśnie do końca sesji.\n- **Runa Niezłomnych** (Stalwart) – pancerz, talizman, tarcza: +10 do Dowodzenia i +20 do Opanowania w Testach psychologii. Nie gaśnie.\n- **Runa Kamienia** (Stone) – +1 PP. Nie gaśnie.\n- **Runa Uderzenia** (Striking) – +10 do Testów Walki Wręcz przy ataku tą bronią. Nie gaśnie.\n- **Runa Ochrony** (Warding) – Cecha Ochrona istoty +2; pancerz może mieć kilka takich run. Nie gaśnie.\n- **Runa Ostrzeżenia** (Warning) – prawie na każdym przedmiocie: nigdy nie zostaniesz Zaskoczony w walce i masz za darmo maksymalny poziom Talentu Szósty Zmysł. Nie gaśnie.\n\nNazwy run krasnoludzkich i mistrzowskich przyjęto za oficjalnym polskim przekładem run z podręcznika krasnoludów tam, gdzie runa o tej nazwie istnieje; działanie jest wersją tego dodatku i różni się od oficjalnego. Runy, których w oficjalnych podręcznikach nie ma, przełożono samodzielnie (nazwa angielska w nawiasie).",
+    "refs": [
+      { "src": "treasure", "page": 37, "from": "DWARVEN RUNES" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-runy", "dpg-runy-zasady"]
+  },
+  {
+    "id": "treas-runy-mistrzowskie",
+    "title": "Runy mistrzowskie (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe", "runy"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Bardzo rzadkie – wycinać i ożywiać je mogą tylko najpotężniejsi kowale run. Działają na tych samych zasadach co zwykłe runy krasnoludzkie.\n\n- **Runa Mistrzowska Diamentu** (Adamant) – Wt +10. Nie gaśnie.\n- **Alarica Szalonego** – udane ataki ignorują wszystkie PP. Nie gaśnie.\n- **Równowagi** (Balance) – Ruchem albo Akcją wskazujesz rzucającego w zasięgu SW metrów: do końca starcia (lub minuty) Testy Splatania i Języka (Magicznego) celu trudniejsze o stopień (np. z Wymagającego na Trudny). Gaśnie po użyciu.\n- **Wygnania** (Banishment) – ożywieniec (cielesny lub eteryczny) zraniony bronią ginie, jeśli nie zda Bardzo Trudnego (−30) Testu Wt. Nie gaśnie.\n- **Łamania** (Breaking) – gdy skutecznie bronisz się przed magiczną bronią w walce wręcz, niszczysz ją, jeśli wygrasz Przeciwstawny Test S. Nie gaśnie.\n- **Zabijania Demonów** (Daemon Slaying) – zraniony demon ginie, jeśli nie zda Bardzo Trudnego (−30) Testu Wt. Nie gaśnie.\n- **Trwogi** (Dismay) – na rogu bojowym: wrogowie w zasięgu SW metrów zdają Test Opanowania albo dostają Stan Oszołomienia. Gaśnie do świtu.\n- **Zabijania Smoków** (Dragon Slaying) – zraniony smok ginie, jeśli nie zda Bardzo Trudnego (−30) Testu Wt. Nie gaśnie.\n- **Lotu** (Flight) – tylko jednoręczny młot lub buzdygan: można nim rzucać jak ze Strzelaniem (Rzucane), +30 US, zasięg 24 metry; wraca do ręki na koniec Tury. Nie gaśnie.\n- **Gromrilu** – +2 PP. Nie gaśnie.\n- **Grotha Jednookiego** – zwykle na sztandarze, ale też na dużej, widocznej w walce powierzchni (tarcza, napierśnik): ty i sojusznicy w zasięgu SW metrów możecie odwracać rzuty we wszystkich Testach psychologii. Nie gaśnie.\n- **Niedoli** (Misfortune) – chroni przedmioty przed kradzieżą: działa, gdy przedmiot ma ktoś inny niż wskazany przez kowala właściciel. Pech uderza w sesji tyle razy, ile posiadacz ma Punktów Szczęścia – zwykle jako automatyczna porażka Testu, który powinien się udać (szczegóły wg MG). Krasnoludzcy kowale ją rozpoznają, czasem nawet wskażą właściciela. Nie da się jej usunąć.\n- **Skalfa Czarnomłota** – broń ma cechę Druzgocząca i +3 do Obrażeń. Nie gaśnie.\n- **Nadziewania** (Skewering) – tylko miotacz bełtów lub kusza: +20 US. Nie gaśnie.\n- **Snorriego Szyszaka** – +30 do Walki Wręcz przy ataku tą bronią. Nie gaśnie.\n- **Spętania Zaklęć** (Spellbinding) – rzucający w zasięgu SW metrów mają −2 PS do Testów Splatania i Języka (Magicznego). Nie gaśnie.\n- **Złośliwości** (Spite) – talizman: ataki na ciebie −2 Obrażenia, także efekty ignorujące pancerz. Nie gaśnie.\n- **Stali** (Steel) – gdy atak trafia tę lokację i liczą się PP, przeciwnik liczy PS do Obrażeń jako najniższą z: PS Testu, PS z szybkiego rzutu albo jedności. Nie gaśnie.\n- **Stromniego Rudobrodego** – zwykle na sztandarze lub dużej powierzchni: ty i sojusznicy w zasięgu SW metrów zadajecie +1 Ranę (także minimalną). Nie gaśnie.\n- **Pośpiechu** (Swiftness) – broń w ręku na początku walki: +30 do Inicjatywy w walce. Nie gaśnie.\n- **Wyzwania** (Taunting) – tylko amulety, pasy, hełmy i pierścienie: prowokujesz wrogów w zasięgu BSW metrów. Wróg, który nie zda Wymagającego (+0) Testu Opanowania o mniej niż 3 PS, szarżuje na ciebie bez względu na okoliczności i skupia się na tobie do końca starcia; porażka o 3 PS lub więcej – Stan Paniki. Nie gaśnie.\n- **Valai** – bardzo stara, podobno wymyślona u zarania czasu przez boginię Valayę: każde zaklęcie obszarowe rzucone w promieniu BSW metrów od ciebie automatycznie zawodzi, a z 50% szans Pomniejsza Manifestacja uderza w rzucającego. Nie gaśnie.\n\nNazwy run krasnoludzkich i mistrzowskich przyjęto za oficjalnym polskim przekładem run z podręcznika krasnoludów tam, gdzie runa o tej nazwie istnieje; działanie jest wersją tego dodatku i różni się od oficjalnego. Runy, których w oficjalnych podręcznikach nie ma, przełożono samodzielnie (nazwa angielska w nawiasie).",
+    "refs": [
+      { "src": "treasure", "page": 38, "from": "MASTER RUNES" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-runy", "dpg-runy-zasady"]
+  },
+  {
+    "id": "treas-przeklete",
+    "title": "Przeklęte przedmioty – zasady (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "wm-przeklete-przedmioty",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przeklęte przedmioty to artefakty, których wyrób poszedł źle albo które celowo wypaczono w niecnym celu. Mogą mieć tylko klątwę albo klątwę obok innych zdolności.\n\n**Wyzwalanie:** o ile opis nie mówi inaczej – przy wypiciu mikstury albo próbie opanowania przedmiotu. Przedmiot niewymagający opanowania wyzwala klątwę przy pierwszym użyciu mocy albo po nocy spędzonej z nim (wg MG). Przeklętego przedmiotu nie da się łatwo porzucić (poza klątwami natychmiastowymi) – gdziekolwiek pójdziesz, jakoś się pojawia (jak – decyduje MG).\n\n**Zdejmowanie:** każdą klątwę przedmiotu (i jej skutki) może rozproszyć postać z Talentem Zdjęcie Klątwy; klątwy z zaklęć rozprasza się zwykłym sposobem. PZ zdjęcia klątwy = 2 × BSW przedmiotu. Pech albo Zdumiewająca Porażka – rozpraszający sam dostaje klątwę. Alternatywnie lekarstwo w świątyni Shallyi za k10 szylingów × BSW przedmiotu (dostępność: Ograniczona lub Rzadka).\n\n**Tabele:** klątwy pomniejsze (z czasem trwania) i poważne (trwałe do zdjęcia). Domyślnie rzuć na tabelę pomniejszych; wynik „poważna klątwa” – rzut na tabelę poważnych. Graczom nie zdradza się czasu trwania. Efekty i czasy to wskazówki – zbyt karzącą klątwę przerzuć albo złagodź. Przedmiot może mieć kilka klątw (wbudowaną i za nieudane opanowanie).\n\n**Utrata Cech:** losowa Cecha z tabeli losowych Cech. Spadek S, Wt i SW zmienia Żywotność; spadek Int i SW czasowo zmniejsza liczbę zapamiętanych zaklęć (wracają po zdjęciu klątwy). Int 10 lub mniej – Cecha Głupi.",
+    "refs": [
+      { "src": "treasure", "page": 39, "from": "CURSED ITEMS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-klatwy-pomniejsze", "treas-klatwy-powazne", "talent-treas-zdjecie-klatwy", "wm-przeklete-przedmioty"]
+  },
+  {
+    "id": "treas-klatwy-pomniejsze",
+    "title": "Tabela klątw pomniejszych (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| k100 | Czas | Klątwa |\n|---|---|---|\n| 01–30 | k10 sesji | **Skaza** – brodawki, czyraki, hemoroidy, wzdęcia, wysypka albo łysina; MG może dać −5 do Ogd lub Zr. |\n| 31–32 | k10 sesji | **Wrogość zwierząt** – zwierzęta w promieniu 12 metrów mają Cechę Wrogość (ty). |\n| 33–34 | k10 sesji | **Pech** – tracisz wszystkie Punkty Szczęścia. |\n| 35–36 | natychmiast | **Bankructwo** – wszystkie twoje pieniądze (także w banku i skrytkach) okazują się fałszywe. |\n| 37–38 | jak zaklęcie | **Paraliżujący ból** – efekt zaklęcia Klątwa porażającego bólu (WFRP s. 255), lokacja losowa. |\n| 39–40 | k10 sesji | **Tańczące światełka** – wokół głowy tańczą iskrzące drobinki; ludzie uznają cię za skażonego Chaosem i napadną albo wypędzą z miasta. |\n| 41–42 | do wyzdrowienia | **Najgłębszy sen** – śpiączka; leczenie nie pomaga. O każdym świcie Bardzo Trudny (−30) Test Odporności, by się obudzić. |\n| 43–44 | k10 sesji | **Delikatny** – nie możesz używać Punktów Bohatera. |\n| 45–46 | natychmiast | **Chory** – łapiesz losową chorobę (WFRP s. 186). |\n| 47–48 | k10 sesji | **Osłabienie** – musisz odwracać Testy oparte na S i Wt, jeśli dadzą porażkę. |\n| 49–50 | k10 sesji | **Gaszenie** – zwykłe płomienie w promieniu BSW metrów gasną. |\n| 51–52 | k10 sesji | **Zimno albo gorąco** – zawsze ci niewygodnie; stały Stan Zmęczenia. |\n| 53–54 | k10 sesji | **Głód** – jeśli nie zjesz co najmniej sześciu posiłków dziennie, za każdy pominięty Stan Zmęczenia. |\n| 55–56 | k10 sesji | **Zapominam** – pamiętasz dawne czasy, ale świeże wydarzenia wymagają Testu Int. |\n| 57–58 | k10 sesji | **Niezdecydowany** – tracisz wszystkie Punkty Determinacji do końca klątwy. |\n| 59–60 | k10 sesji | **Zazdrość** – przedmiot nie chce, byś używał czegoś innego: przy użyciu rywala (np. innej broni) odwracasz rzut, jeśli da porażkę. Dotyczy też pancerza i noszonych rzeczy – nie zdejmiesz ich nawet do czyszczenia czy naprawy. |\n| 61–62 | k10 sesji | **L’amour** – co tydzień zakochujesz się beznadziejnie w nowej losowej osobie lub istocie i poświęcasz czas na zaloty. |\n| 63–64 | natychmiast | **Mniejsze bankructwo** – wszystkie twoje monety (także w banku i skrytkach) zmieniają się w mosiężne pensy. |\n| 65–66 | k10 sesji | **Utrata węchu**. |\n| 67–68 | k10 sesji | **Bezsenność** – nikt w promieniu SW metrów od ciebie nie może porządnie odpocząć ani spać. |\n| 69–70 | k10 sesji | **Pomniejsza utrata Cechy** – losowa Cecha procentowa −10. |\n| 71–72 | natychmiast | **Nagi i przerażony** – ubranie i pancerz kurczą się i pękają; wszystko, co nosisz, ulega zniszczeniu. |\n| 73–74 | k10 sesji | **Neutralizacja płynów** – mikstury, trucizny, napary i eliksiry w promieniu BSW metrów zmieniają się w wodę. |\n| 75–76 | k10 sesji | **Szkodnik roślin** – twój dotyk zadaje k10 Obrażeń roślinom. |\n| 77–78 | k10 sesji | **Podatność na trucizny** – Testy Odporności przeciw truciznom odwracasz, jeśli dadzą porażkę. |\n| 79–80 | k10 sesji | **Rozbiegane oczy** – kupcy mają +20 do Targowania z tobą i zawsze zaczynają od ceny wyższej o 20%. |\n| 81–82 | natychmiast | **Zepsucie zapasów** – jedzenie, zioła, płyny i składniki zaklęć psują się (25% szans na Galopującą Sraczkę po spożyciu). |\n| 83–84 | k10 sesji | **Smród** – kwaśny odór czuć z 6 metrów; −10 do Testów Ogd, gdy liczy się zapach. |\n| 85–86 | k10 sesji | **Słabość** – udane Testy Odporności i Opanowania odwracasz, jeśli dadzą porażkę. |\n| 87–88 | k10 sesji | **Przybranie na wadze** – przez noc +k5 × 10 funtów; skutki o stopień cięższej budowy ciała. |\n| 89–90 | k10 sesji | **Utrata wagi** – przez noc −k5 × 10 funtów; skutki o stopień lżejszej budowy ciała. |\n| 91–00 | — | **Poważna klątwa** – rzut na tabelę poważnych klątw. |",
+    "refs": [
+      { "src": "treasure", "page": 40, "from": "MINOR CURSES TABLE" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-przeklete", "treas-klatwy-powazne"]
+  },
+  {
+    "id": "treas-klatwy-powazne",
+    "title": "Tabela klątw poważnych (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "tabela",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Trwałe, dopóki ktoś ich nie zdejmie.\n\n| k100 | Klątwa |\n|---|---|\n| 01–50 | **Trwała pomniejsza klątwa** – rzut na tabelę pomniejszych, ale trwa do zdjęcia (przerzuć wyniki natychmiastowe). |\n| 51–52 | **Magnes na strzały** – pociski lecące w promieniu BSW metrów kierują się w ciebie, +40 do trafienia. |\n| 53–54 | **Ślepota** – k10 Stanów Oślepienia. |\n| 55–56 | **Krwawa ofiara** – przed aktywacją zdolności Akcją Darmową upuszczasz sobie krwi, tracąc 1 Ranę. |\n| 57–58 | **Skażenie** – na początku każdej sesji Test Odporności albo Punkt Zepsucia. |\n| 59–60 | **Głuchota** – k10 Stanów Ogłuszenia. |\n| 61–62 | **Więzienie demona** – w artefakcie uwięziony jest demon. Raz na sesję (lub częściej) 5% szans, że uwolni go coś, co zrobi postać lub drużyna; przegrany Przeciwstawny Test SW – demon wściekle cię atakuje. |\n| 63–64 | **Bez przeznaczenia** – nie możesz używać Punktów Przeznaczenia, dopóki klątwa nie zostanie zdjęta. |\n| 65–66 | **Kamienna dłoń** – jedna dłoń zamienia się w kamień: traktuj jak amputowaną (WFRP s. 180). Po zdjęciu klątwy za każdy tydzień klątwy trwałe −1 Zr przy użyciu tej ręki (kumulatywnie). |\n| 67–68 | **Nieistotny** – jakbyś ledwie istniał: udany Test Ogd lub Dowodzenia odwracasz, jeśli da porażkę; wszystkie poziomy Talentu Niegodny Uwagi. MG zachęca do odgrywania (z wyczuciem). |\n| 69–70 | **Muszę… zabić** – raz na sesję Test Opanowania albo przemożna potrzeba zabicia kogoś… czegokolwiek… teraz (moment wybiera MG). Mija po zabiciu czegoś i poczuciu krwi na dłoniach albo po długim śnie; reakcja i skutki – twoja sprawa. |\n| 71–72 | **Poważna utrata Cechy** – jedna Cecha spada do 10 (z powiązanymi Umiejętnościami). |\n| 73–74 | **Atak psychiczny** – raz na sesję (moment wg MG) k10 Obrażeń, odejmij tylko BWt (min. 1 Rana); do tego Test Opanowania albo psychiczne Trafienie Krytyczne w Głowę, którego pancerz nie zatrzyma (wynik 00 to nadal śmierć – opisz jako implozję albo eksplozję). |\n| 75–76 | **Losowa utrata Cechy** – na początku sesji losowa Cecha −20 na tę sesję (S, Wt, SW zmniejszają też maksymalną Żywotność). |\n| 77–78 | **Odwrócenie rzutu** – atakujący cię mogą odwrócić nieudany Test, jeśli da sukces. |\n| 79–80 | **Zamknij gębę!** – usta zarastają: nie mówisz, nie modlisz się, nie czarujesz. Ludzie mogą przed tobą uciekać. |\n| 81–82 | **Płochliwy** – przestraszony magią lub głośnym hałasem zdajesz Test Opanowania albo dostajesz 1+PS Stanów Paniki. |\n| 83–84 | **Wrogość gatunku** – istoty jednego rodzaju zawsze mają Cechę Wrogość (ty). |\n| 85–86 | **Groza** – miażdżąca dusza groza przed czymś (wg MG albo gracza – albo przed pierwszym, co zobaczysz po wypiciu); zasady Grozy (WFRP s. 191). |\n| 87–88 | **Bogowie patrzą** – śledzą twoje kroki: podwójne Punkty Grzechu i Zepsucia. Templariusze, łowcy czarownic, kultyści, kapłani i inni motywowani religią mają Cechę Wrogość (ty). |\n| 89–90 | **Głód krwi** – po tygodniu rozwijasz Cechę Wampiryczny (WFRP s. 343); szczegóły MG ustala z graczem. |\n| 91–92 | **Usychanie** – rośliny w promieniu BSW metrów więdną i obumierają, gdy się zbliżasz – to niepokoi większość ludzi. |\n| 93–94 | **Przemiana** – zmieniasz się w nieszkodliwe stworzenie (żaba, ropucha, ślimak, wąż, szczur, czarny kot), zachowując Int. Śmierć w tej postaci jest ostateczna – zwierzątko nie ma Przeznaczenia, Szczęścia, Bohatera ani Determinacji. |\n| 95–96 | **Świszczący** – przy oddychaniu świszczesz lub piszczysz: Ogd −10, Skradanie −20 (nie zaskoczysz nikogo). |\n| 97–98 | **Gdzie się podziałeś?** – nie masz odbicia; kto to zauważy, może uznać cię za wampira. |\n| 99–00 | **Blokada pisarska** – książki, księgi, zwoje i grimuary w promieniu BSW metrów tracą wszelkie pismo – zostaje bezwartościowy pergamin. |",
+    "refs": [
+      { "src": "treasure", "page": 41, "from": "MAJOR CURSES TABLE" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "treas-przeklete", "treas-klatwy-pomniejsze"]
+  },
+  {
+    "id": "talent-treas-zdjecie-klatwy",
+    "title": "Zdjęcie Klątwy (talent, Skarby i Artefakty)",
+    "category": "talenty",
+    "kind": "talent",
+    "topic": "talent-grim-zdjecie-klatwy",
+    "tags": ["talenty", "magia", "zasady domowe", "artefakty"],
+    "places": [],
+    "groups": [],
+    "facts": { "Maks.": "bieżący poziom profesji magicznej lub kapłańskiej (1–4)", "Testy": "Język (Magiczny) lub Modlitwa przy rozpraszaniu klątwy", "W źródle": "Remove Curse", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Postać, która wykupiła Talent Magia Tajemna, Magia Chaosu, Dzika Magia, Czarownica! albo Inwokacja, może odtąd w dowolnej chwili (pozostając w odpowiedniej profesji) wykupić Zdjęcie Klątwy. Opanowałeś sztukę niweczenia działających klątw: jeśli nie zdasz Testu rozpraszania przy zdejmowaniu klątwy, możesz odwrócić rzut, jeśli da sukces – także w Rozszerzonych Testach rozpraszania. Naraz zdejmujesz tylko jedną klątwę.\n\nTen sam talent autor podaje w Nieoficjalnym Grimuarze i Bestiariuszu 2.0.",
+    "refs": [
+      { "src": "treasure", "page": 39, "from": "Remove Curse" }
+    ],
+    "see": ["treas-przeklete", "talent-best2-zdjecie-klatwy"]
+  },
+  {
+    "id": "treas-przyklady",
+    "title": "Przykładowe magiczne przedmioty (Skarby i Artefakty)",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["skarby", "artefakty", "zasady domowe"],
+    "places": [],
+    "groups": [],
+    "facts": { "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Autor pokazuje procedurę na prawdziwych losowaniach (trzy z czterech pierwszych przedmiotów okazały się przeklęte – „magia jest niebezpieczna!”):\n\n- **Przeklęty Amulet Alluminasa** – tabela przedmiotów 17 (amulet); cecha Poręczny nie pasuje, przerzut: rzuć dwa razy – Wyśmienity (1) i Wytrzymały (2); zdolność 4 – przeklęty, dodatkowa 33 – Alluminas; klątwa pomniejsza 2 – Skaza na 7 sesji. *Historia:* przed wiekami czarodzieje i kapłani wspólnie tworzyli te amulety oczyszczające w służbie martwego dziś boga Prawa, Alluminasa; magia stała się niestabilna i lekko kazi właścicieli.\n- **Przeklęta kolczuga** – pancerz, Wyśmienity (1), kolczuga, klątwa bez innych mocy: Pomniejsza utrata Cechy (Ogd −10). Autor uznał, że klątwa znikająca po 5 sesjach nie ma sensu, i zrobił z niej „umiarkowaną” – trwałą do zdjęcia. *Historia:* kolczuga ze złotą frędzlą należała do zamożnego kapłana wojownika Sigmara zabitego przez Większego Demona Khorne’a; nigdy nie była zaklęta, ale demoniczne zepsucie przesiąkło w nią i budzi niepokój u patrzących.\n- **Zwój Wysysania** – tabela 68 (zwój), bez cech, typ 25. *Historia:* od powstania Kolegiów magisterzy stworzyli mnóstwo zwojów, w większości trzymanych pod kluczem na wojny Imperium; wiele zaginęło lub skradziono je i trafiły do poszukiwaczy przygód.\n- **Mikstura Głodu i Tańca** – mikstura, wynik 100 (przeklęta z dodatkową mocą): Taniec; klątwa: Głód na 3 sesje. Slaaneshycka mikstura: godzina tańca ze Zmęczeniem, potem dziwny, wszechogarniający głód. *Historia:* Stary Świat pełen jest mikstur, zwykle bez działania; Slaanesh z przyjemnością podsunąłby ją mieszkańcom Imperium.\n- **Idealne buty** – buty, Wytrzymały (1), typ 52 – Doskonałości: wyglądają tak wspaniale, że nie chcesz ich oddać ani pobrudzić, a ich utrata kosztuje k10 Punktów Zepsucia – czyli znów klątwa.\n- **Pika Królewskiej Postawy** – broń 78, drzewcowa, k10=4 – pika; Wyśmienity (3); jedna zdolność, Mocy z wynikiem 10: −1 Obrażenie. *Historia:* kowal stawiał formę ponad funkcję, a czarodziej był równie płytki – brak siły nadrabia czystym splendorem.\n- **Runiczna kopia miażdżenia** – broń, kawaleryjska, k10=6 – kopia; cecha 6 – wada 9 – brak; liczba zdolności 95 – broń runiczna, więc wcześniejsze cechy przepadają. Tabela run 25 – jedna runa Klausera; cechy 31−20 = 11 – Wytrzymały (1); runa 23 (Lotu, tylko miotana) – przerzut 11 – Cięcia i Miażdżenia. *Historia:* kopie z runami Klausera czekają w cesarskim arsenale na wojnę; uczeni sądzą, że mogą ich być setki lub tysiące, gotowe na kolejną inwazję Chaosu.",
+    "refs": [
+      { "src": "treasure", "page": 42, "from": "SAMPLE MAGIC ITEMS" }
+    ],
+    "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
+  }
+]

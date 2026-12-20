@@ -8,6 +8,11 @@ _Brak._
 
 ## Tematy z kilkoma wariantami
 
+### ai2-magiczne-artefakty
+
+- [Oficjalne] **Magiczne przedmioty – zdobywanie, koszt i czas (Archiwa Imperium II)** – Archiwa Imperium, Tom II, s. 51 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 52 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 53 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 53 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Magiczne przedmioty – identyfikacja, opanowanie, limity, niszczenie (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 7 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`); Unofficial Treasure & Artefacts 1.0, s. 8 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
+
 ### ai2-tworzenie-artefaktu
 
 - [Oficjalne] **Tworzenie magicznego artefaktu – rezultat końcowy i Wytwórstwo** – Archiwa Imperium, Tom II, s. 54 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
@@ -55,6 +60,12 @@ _Brak._
 
 - [Podręcznik główny] **Pegazy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 323 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Królewski Pegaz (Supplement)** – Supplement, s. 44 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### talent-grim-zdjecie-klatwy
+
+- [Fanowskie] **Zdjęcie Klątwy (talent, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 3 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
+- [Fanowskie] **Zdjęcie Klątwy (talent, Nieoficjalny Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 7 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Zdjęcie Klątwy (talent, Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 39 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
 
 ### cecha-stworzenia-zioniecie
 
@@ -2132,3 +2143,8 @@ _Brak._
 
 - [Podręcznik główny] **Pomoc w Teście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 155 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Windhammer – współpraca i pomoc w Teście** – Windhammer Tests 1.0, s. 4 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
+
+### wm-przeklete-przedmioty
+
+- [Modyfikacje podstawki] **Przeklęte przedmioty i Wada Przeklęty** – Wiatry Magii, s. 170 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 170 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Przeklęte przedmioty – zasady (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 39 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
