@@ -1,0 +1,188 @@
+[
+  {
+    "id": "lf9-gazetteer",
+    "title": "Imperialny gazetteer handlowy – obszary handlowe i dostępność towarów (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "dostępność", "ceny", "miasta"],
+    "places": ["imperium"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed.", "Wymaga": "artykułu „Trade and Smuggling in the Reikland” z Liber Fanatica VIII (plik w źródłach jest uszkodzony)" },
+    "summary": "Gazetteer dla kupców – zastępuje spis osad z artykułu o handlu i przemycie w Reiklandzie (*Liber Fanatica VIII*), rozszerzony na całe Imperium i Marienburg (pominięto osady, które tylko wegetują i nie mają czym handlować). Karty towarów z oryginału opisują obszar **Reikland 1 (centralny)**; w innych obszarach dostępność bywa inna – za każdy stopień rzadszy zamożność osady (dla ceny) rośnie o 1, za każdy stopień częstszy maleje o 1. *Przykład:* mąka w Reiklandzie 1 jest powszechna (P), w Ostlandzie egzotyczna (E) – różnica 3, więc w Wurzen (zamożność 2) kosztuje jak w osadzie o zamożności 5. Ceny wychodzące poza skalę 1–5 podano w uwagach przy osadach.\n\n**Kolumna „Towary”:** *handel* – można kupić wszystkie towary; bez *handlu* – tylko wymienione; towary po *handlu* są zawsze dostępne (choćby kosztem innych); (S) – pierwsza dobrana karta tego towaru jest zawsze droższej odmiany. Marienburg należy do obszaru Reikland 2 ze względu na ogromny wpływ na Reikland i Imperium. **Twierdza** ma rozmiar miasteczka, ale można w niej tylko sprzedawać (rozmiar wyznacza, ile można sprzedać).\n\n**Dostępność towarów wg obszaru** (A – obfita, P – powszechna, C – zwykła, R – rzadka, E – egzotyczna):\n\n| Obszar | Alkohol | Sukno | Barwniki | Egzotyki | Ryby | Mąka | Zboże | Skóry surowe | Skóra | Lux. żywność | Lux. materiały | Metale | Olej | Perfumy | Ceramika | Sól | Słodkości | Drewno |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Averland | P | C | R | C | C | C | C | C | P | C | R | C | R | R | P | C | C | C |\n| Hochland | C | C | R | R | C | R | C | C | C | C | R | C | R | R | C | C | R | A |\n| Middenland 1 | P | P | R | R | C | R | C | C | R | C | R | P | R | R | C | C | R | A |\n| Middenland 2 | C | C | R | C | P | R | C | C | C | P | R | C | R | R | C | C | C | P |\n| Middenland 3 | A | C | R | R | P | P | P | R | C | A | R | P | R | C | C | C | R | C |\n| Kraina Zgromadzenia | A | R | E | P | P | P | P | C | C | A | E | C | R | R | C | R | P | C |\n| Nordland | C | P | E | R | P | R | C | C | R | C | R | C | C | R | R | P | E | A |\n| Ostermark | P | P | E | E | C | E | R | C | C | R | R | P | R | R | R | C | E | A |\n| Ostland | P | C | E | E | C | E | R | C | R | C | C | P | C | R | R | C | E | P |\n| **Reikland 1** | A | C | R | R | P | P | P | R | C | A | R | P | R | C | C | P | R | C |\n| Reikland 2 | A | P | R | C | A | C | P | R | C | A | R | C | C | P | C | C | C | R |\n| Reikland 3 | A | C | R | R | P | C | P | C | C | A | R | C | R | R | C | R | R | C |\n| Stirland 1 | P | C | R | C | P | C | C | C | P | C | R | C | R | R | C | C | C | P |\n| Stirland 2 | C | R | E | C | P | C | P | C | C | P | E | C | R | R | C | R | C | C |\n| Talabekland 1 | C | C | R | R | P | R | C | C | C | P | R | C | R | C | C | C | R | A |\n| Talabekland 2 | C | C | R | C | C | C | C | C | P | P | R | C | R | R | C | C | C | C |\n| Wissenland 1 | P | P | R | C | C | C | C | C | C | C | R | P | R | C | C | R | R | C |\n| Wissenland 2 | R | C | C | C | C | C | C | P | C | C | C | C | R | P | C | R | C | R |",
+    "refs": [
+      { "src": "lf9", "page": 5, "from": "Imperial Gazetteer" },
+      { "src": "lf9", "page": 6, "from": "Abundant availability" }
+    ],
+    "see": ["lf9-gazetteer-reikland", "lf3-osady-cechy"]
+  },
+  {
+    "id": "lf9-gazetteer-averland",
+    "title": "Gazetteer handlowy Imperium: Averland (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["averland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Averland**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Averheim** | miasto | 4 | handel, zboże, skóra(S), ceramika(S) | luksusowa żywność (8 s) |\n| Friedenhof | wieś | 2 | zboże, skóra |  |\n| Ruhgadorf | wieś | 2 | zboże, skóra |  |\n| **Agbeiten** | miasteczko | 2 | zboże, sukno |  |\n| Ensdorf | wieś | 2 | zboże |  |\n| **Bernloch** | miasteczko | 2 | zboże |  |\n| **Bieswang** | miasteczko | 2 | zboże |  |\n| Hirshhugel | wieś | 2 | zboże |  |\n| **Colmfähre** | miasteczko | 2 | zboże, sukno |  |\n| **Grenzstadt** | miasto | 3 | zboże, skóra |  |\n| Buch | wieś | 2 | zboże |  |\n| **Heideck** | miasteczko | 2 | zboże, skóra |  |\n| **Hocheleben** | miasteczko | 3 | handel, futra, metale |  |\n| **Lengenfeld** | miasteczko | 3 | zboże, ryby, skóra |  |\n| Mantel | wieś | 2 | zboże |  |\n| **Longingbruck** | miasteczko | 4 | alkohol, zboże | luksusowa żywność (8 s) |\n| Tandern | wieś | 2 | zboże |  |\n| **Pfunzig** | miasto | 3 | handel, zboże, skóra |  |\n| Essling | wieś | 2 | zboże |  |\n| Zell | wieś | 2 | zboże |  |\n| **Streissen** | miasto | 3 | handel, alkohol, zboże |  |\n| Dachbach | wieś | 2 | zboże |  |\n| Pilsach | wieś | 2 | alkohol, zboże |  |\n| **Wuppertal** | miasto | 3 | handel, zboże, drewno(S) |  |\n| Muhlfeld | wieś | 2 | alkohol, zboże |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-hochland",
+    "title": "Gazetteer handlowy Imperium: Hochland (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["hochland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Hochland**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Hergig** | miasto | 3 | handel, zboże, drewno |  |\n| Dunastigfurt | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Muden | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Stockae | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Vodf | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Bergendorf | wieś | 2 | zboże |  |\n| Ahresdorf | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| **Breder** | miasteczko | 3 | metale |  |\n| Esk | wieś | 3 | metale, drewno |  |\n| Gruyden | wieś | 2 | zboże |  |\n| Koerin | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| **Krudenwald** | miasto | 3 | drewno(S) |  |\n| Selmigerholz | wieś | 2 | drewno(S) | drewno (1 s per 2 j.t.) |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 8, "from": "Gruyden" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-middenland",
+    "title": "Gazetteer handlowy Imperium: Middenland (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["middenland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Middenland 1**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Middenheim** | wielkie miasto | 5 | handel | alkohol (17 s), ryby (13 s) |\n| Arenburg | wieś | 2 | drewno, zboże | drewno (1 s per 2 j.t.) |\n| **Elsterweld** | miasteczko | 2 | zboże, drewno | drewno (1 s per 2 j.t.) |\n| Grevenweld | wieś | 2 | zboże |  |\n| Holzbeck | wieś | 1 | drewno | drewno (1 s per 3 j.t.) |\n| Immelscheld | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Jagerhausen | wieś | 2 | zboże, drewno | drewno (1 s per 2 j.t.) |\n| Lindenheim | wieś | 3 | metale(S) |  |\n| **Norderingen** | miasteczko | 2 | drewno | drewno (1 s per 2 j.t.) |\n| **Schoninghagen** | miasteczko | 3 | handel, drewno |  |\n| **Brass Keep** | twierdza | 4 | mąka | (10 s), luksusowa żywność (8 s) |\n| **Delberz** | miasto | 3 | handel, alkohol, drewno |  |\n| Mittelmund | wieś | 2 | zboże |  |\n| Schwarzmarkt | wieś | 2 | zboże |  |\n| Turmgever | wieś | 1 | drewno | drewno (1 s per 3 j.t.) |\n| **Grimminhagen** | miasto | 2 | drewno | (S) drewno (1 s per 2 j.t.) |\n| Fintel | wieś | 1 | drewno | drewno (1 s per 3 j.t.) |\n| Rosche | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| **Untergard** | miasteczko | 3 | handel, zboże, drewno |  |\n| Grubentreich | wieś | 3 | zboże, sukno |  |\n| Kammendun | wieś | 1 | ryby, metale |  |\n| Leichlinberg | wieś | 2 | zboże |  |\n| **Middenstag** | twierdza | 4 | mąka | (10 s), luksusowa żywność (8 s) |\n| Pritzstock | wieś | 4 | alkohol, zboże | zob. kartę lokacji |\n| Hupstedt | wieś | 2 | drewno, zboże | drewno (1 s per 2 j.t.) |\n| Uder | wieś | 2 | ryby, zboże |  |\n| Schoppendorf | wieś | 3 | drewno, zboże |  |\n| Langwiese | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Sokh | wieś | 2 | drewno, zboże | drewno (1 s per 2 j.t.) |\n\n**Middenland 2 (nad Talabekiem)**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Ahlenhof** | miasto | 3 | handel, drewno, zboże, skóra |  |\n| Bad Hohne | wieś | 2 | zboże |  |\n| Leer | wieś | 2 | zboże, luksusowa żywność, drewno |  |\n| Suderberg | wieś | 2 | zboże, skóra |  |\n\n**Middenland 3 (nad Reikiem)**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Carroburg** | wielkie miasto | 4 | handel, ceramika(S) | lepsza ceramika to w istocie szkło |\n| Anseldorf | wieś | 1 | zboże |  |\n| Barenfahre | wieś | 2 | ryby |  |\n| Dunkelbild | wieś | 2 | drewno |  |\n| Punzen | wieś | 1 | zboże |  |\n| Scheinfeld | miasteczko | 3 | handel, zboże, ryby |  |\n| Weidemarkt | wieś | 2 | alkohol, zboże, ryby |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 8, "from": "MIDDENHEIM" },
+      { "src": "lf9", "page": 9, "from": "AHLENHOF" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-kraina-zgromadzenia",
+    "title": "Gazetteer handlowy Imperium: Kraina Zgromadzenia (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["kraina-zgromadzenia"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Kraina Zgromadzenia**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Eicheschatten** | miasto | 3 | handel, alkohol, mąka, zboże |  |\n| Birnbaum | wieś | 2 | mąka, zboże, luksusowa żywność |  |\n| **Dreiflussen** | miasteczko | 2 | alkohol, mąka, zboże, ryby |  |\n| **Einsamholz** | miasteczko | 2 | mąka, zboże, luksusowa żywność |  |\n| Fällenblatt | wieś | 2 | mąka, zboże |  |\n| Gipfel | wieś | 3 | mąka, zboże, egzotyki |  |\n| Grünhügel | wieś | 2 | mąka, zboże, skóra |  |\n| Heukern | wieś | 2 | mąka, zboże |  |\n| **Sauerapfel** | miasteczko | 2 | alkohol, mąka, zboże, skóra |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 9, "from": "EICHESCHATTEN" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-nordland",
+    "title": "Gazetteer handlowy Imperium: Nordland (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["nordland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Nordland**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Salzenmund** | miasto | 4 | handel, drewno | alkohol (17 s), mąka (10 s) |\n| **Beeckerhoven** | miasteczko | 3 | handel, drewno |  |\n| **Grafenrich** | miasteczko | 2 | handel, drewno | drewno (1 s per 2 j.t.) |\n| **Oldenlitz** | miasteczko | 3 | zboże, metale(S) |  |\n| **Dietershafen** | miasto | 3 | ryby |  |\n| **Frote** | miasteczko | 2 | drewno, metale | drewno (1 s per 2 j.t.) |\n| **Hargendorf** | miasteczko | 2 | ryby, sukno, sól |  |\n| Ueblingen | wieś | 2 | zboże |  |\n| Luftberg | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| **Neue Emskrank** | miasteczko | 3 | handel, drewno, ryby |  |\n| Heiligdorf | wieś | 1 | zboże, ryby |  |\n| **Norden** | miasto | 3 | handel, ryby, luksusowe materiały |  |\n| Beelen | wieś | 2 | zboże, sukno |  |\n| Gelting | wieś | 1 | sukno | sukno (1 s) |\n| Kreideklippe | wieś | 2 | ryby |  |\n| Schoten | wieś | 1 | zboże |  |\n| Wilhemskoog | wieś | 2 | ryby, sól |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 9, "from": "SALZENMUND" },
+      { "src": "lf9", "page": 10, "from": "Ueblingen" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-ostermark",
+    "title": "Gazetteer handlowy Imperium: Ostermark (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["ostermark"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Ostermark**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Bechafen** | miasto | 4 | handel, alkohol(S), mąka | (11 s),zboże (4 s) |\n| Dorna | wieś | 2 | zboże, drewno | drewno (1 s per 2 j.t.) |\n| Münkenhof | wieś | 2 | zboże, ryby |  |\n| Reitwein | wieś | 1 | zboże |  |\n| Bissendorf | wieś | 2 | zboże, drewno | drewno (1 s per 2 j.t.) |\n| **Eisental** | miasteczko | 3 | zboże, sukno | mąka (10 s), luksusowa żywność (8 s) |\n| Mielau | wieś | 2 | zboże |  |\n| Essen | wieś | 2 | zboże |  |\n| Fortenhaf | wieś | 2 | zboże, drewno | drewno (1 s per 2 j.t.) |\n| Gerdouen | wieś | 2 | zboże |  |\n| Heffengen | wieś | 2 | zboże, luksusowa żywność |  |\n| **Nagenhof** | miasteczko | 3 | zboże, sukno | mąka (10 s), luksusowa żywność (8 s) |\n| Buckow | wieś | 2 | zboże |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 10, "from": "BECHAFEN" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-ostland",
+    "title": "Gazetteer handlowy Imperium: Ostland (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["ostland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Ostland**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Wolfenburg** | miasto | 4 | handel, metale(S), drewno | mąka (11 s), zboże (4 s) |\n| Felde | wieś | 2 | drewno |  |\n| **Grünackeren** | miasteczko | 2 | zboże, drewno |  |\n| Melbeck | wieś | 1 | drewno | drewno (1 s per 2 j.t.) |\n| Ristedt | wieś | 2 | zboże |  |\n| **Wendorf** | miasteczko | 2 | zboże, drewno |  |\n| **Bohsenfels** | twierdza | 3 | mąka | (10 s) |\n| Boven | wieś | 2 | drewno |  |\n| Birkewiese | wieś | 2 | zboże |  |\n| **Castle Lenkster** | twierdza | 3 | mąka | (10 s) |\n| **Ferlangen** | miasto | 3 | handel, drewno | mąka (10 s) |\n| Dunkelpfad | wieś | 2 | drewno |  |\n| Hamelhund | wieś | 2 | drewno |  |\n| Kurst | wieś | 2 | zboże |  |\n| Levudaldorf | wieś | 2 | sukno |  |\n| **Lubrecht** | miasteczko | 3 | zboże, drewno | mąka (10 s) |\n| Öbelstein | wieś | 2 | zboże, drewno |  |\n| **Salkalten** | miasto | 2 | ryby, luksusowe materiały, sól |  |\n| Verborgenbucht | wieś | 1 | ryby |  |\n| Smallhof | wieś | 2 | zboże, drewno |  |\n| **Vandengart** | miasteczko | 3 | zboże, drewno | mąka (10 s) |\n| **Grenzburg** | twierdza | 3 | mąka | (10 s) |\n| **Wurzen** | miasteczko | 2 | handel, skóra, luksusowa żywność, drewno |  |\n| Caenger | wieś | 1 | zboże |  |\n| Dorog | wieś | 2 | skóra, luksusowa żywność |  |\n| Zundap | wieś | 2 | zboże, drewno |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 10, "from": "WOLFENBURG" },
+      { "src": "lf9", "page": 11, "from": "Dunkelpfad" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-reikland",
+    "title": "Gazetteer handlowy Imperium: Reikland i Marienburg (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["reikland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Reikland 1 (centralny)**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Eilhart** | miasto | 3 | alkohol, zboże, mąka |  |\n| **Helmgart** | miasto | 3 | handel, metale |  |\n| **Bögenhafen** | miasto | 3 | handel, alkohol, drewno |  |\n| Ardlich | wieś | 2 | zboże, mąka |  |\n| Finsterbad | wieś | 3 | alkohol, ryby, zboże, mąka |  |\n| Grubevon | wieś | 2 | zboże, mąka |  |\n| Herzhald | wieś | 2 | drewno |  |\n| **Weissbruck** | miasteczko | 2 | handel |  |\n| **Delfgruber** | miasteczko | 4 | Coal, metale |  |\n| **Altdorf** | wielkie miasto | 5 | handel | zob. kartę lokacji |\n| Autler | wieś | 2 | ryby, drewno |  |\n| Braunwurt | wieś | 1 | sukno |  |\n| Bundesmarkt | wieś | 1 | zboże, mąka |  |\n| Dorchen | wieś | 2 | zboże, mąka |  |\n| Frederheim | wieś | 1 | zboże, mąka |  |\n| Geldrecht | wieś | 1 | ryby, drewno |  |\n| Gluckshalt | wieś | 2 | zboże, mąka |  |\n| Grossbad | wieś | 2 | zboże, mąka |  |\n| Hartsklein | wieś | 1 | ceramika |  |\n| Heiligen | wieś | 2 | zboże, mąka |  |\n| Hochloff | wieś | 2 | zboże, mąka |  |\n| Rottefach | wieś | 2 | alkohol, ryby, zboże, mąka |  |\n| Schlafebild | wieś | 1 | alkohol, zboże, mąka |  |\n| **Walfen** | miasteczko | 2 | ryby, zboże, mąka |  |\n| **Ubersreik** | miasto | 4 | handel, Coal, metale |  |\n| Buchedorf | wieś | 2 | ryby, zboże, mąka |  |\n| Flussberg | wieś | 2 | ryby, zboże, mąka |  |\n| Geissbach | wieś | 2 | zboże, mąka |  |\n| **Hugeldal** | miasteczko | 3 | metale |  |\n| Messingen | wieś | 3 | zboże, mąka, metale |  |\n| **Stromdorf** | miasteczko | 2 | alkohol, ryby, skóra | zob. kartę lokacji |\n| Wurfel | wieś | 2 | zboże, mąka |  |\n| **Auerswald** | miasto | 3 | handel, metale |  |\n| Dresschler | wieś | 2 | ryby, zboże, mąka |  |\n| **Hahnbrandt** | miasteczko | 3 | Coal, metale |  |\n| Koch | wieś | 2 | zboże, mąka, metale |  |\n| Sprinthof | wieś | 2 | zboże, mąka, luksusowa żywność |  |\n| Steche | wieś | 2 | ryby, zboże, mąka |  |\n| **Grunburg** | miasto | 2 | handel |  |\n| Hornlach | wieś | 2 | ryby, drewno |  |\n| Kleindorf | wieś | 1 | ryby, zboże, mąka |  |\n| Silberwurt | wieś | 2 | zboże, mąka |  |\n| Worlitz | wieś | 2 | zboże, mąka |  |\n\n**Reikland 2 (delta, z Marienburgiem)**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Marienburg** | wielkie miasto | 5 | handel | mąka (10), metale (11), drewno (3) |\n| **Schilderheim** | miasto | 3 | handel, ryby, zboże, mąka |  |\n| **Holthusen** | miasto | 3 | alkohol, sukno, zboże, mąka |  |\n| Rottfurt | wieś | 1 | sukno | sukno (1 s) |\n\n**Reikland 3 (południowy)**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Dunkelburg** | miasto | 2 | ryby, zboże, mąka |  |\n| Ruhfurt | wieś | 2 | zboże, mąka |  |\n| Schattental | wieś | 2 | zboże, mąka |  |\n| **Diesdorf** | miasteczko | 2 | zboże, mąka |  |\n| **Stimmigen** | miasto | 3 | handel, zboże, mąka |  |\n| **Kemperbad** | miasto | 4 | handel, alkohol(S) |  |\n| Berghof | wieś | 2 | zboże, mąka |  |\n| Brandenburg | wieś | 3 | alkohol(S), ryby |  |\n| Jungbach | wieś | 3 | alkohol(S) |  |\n| Ostwald | wieś | 3 | alkohol(S) |  |\n| Stockhausen | wieś | 3 | alkohol(S) |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 11, "from": "EILHART" },
+      { "src": "lf9", "page": 12, "from": "WALFEN" },
+      { "src": "lf9", "page": 13, "from": "Ostwald" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-stirland",
+    "title": "Gazetteer handlowy Imperium: Stirland i Sylwania (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["stirland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Stirland 1**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Wurtbad** | miasto | 4 | handel, zboże, Wine | luksusowa żywność (8 s) |\n| Biberhof | wieś | 2 | zboże, drewno |  |\n| Oberwil | wieś | 2 | zboże, ryby |  |\n| Tarshof | wieś | 2 | zboże, sukno |  |\n| Blutdorf | wieś | 2 | zboże |  |\n| Kirchham | wieś | 2 | sukno |  |\n| **Flensburg** | miasteczko | 3 | zboże, sukno |  |\n| Lochen | wieś | 2 | zboże |  |\n| **Franzen** | miasteczko | 2 | ryby, zboże |  |\n| Chrobok | wieś | 2 | zboże |  |\n| **Halstedt** | miasteczko | 2 | skóra, zboże |  |\n| Tenneck | wieś | 2 | zboże |  |\n| Marburg | wieś | 2 | zboże, luksusowa żywność |  |\n| **Nachthafen** | miasteczko | 2 | sukno |  |\n| **Sigmaringen** | miasteczko | 3 | sukno, zboże |  |\n| Hardenburg | wieś | 2 | sukno, zboże |  |\n| **Wördern** | miasteczko | 3 | sukno, zboże |  |\n| Nussbach | wieś | 2 | zboże |  |\n\n**Stirland 2 (Sylwania)**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| Drakenhof | wieś | 2 | zboże |  |\n| **Leicheburg** | miasteczko | 2 | sukno |  |\n| Swartzhafen | wieś | 2 | zboże, skóra |  |\n| **Schramleben** | miasteczko | 3 | handel, alkohol, skóra |  |\n| Falkenhausen | wieś | 2 | zboże |  |\n| Pappenheim | wieś | 2 | zboże |  |\n| **Siegfriedhof** | miasteczko | 2 | zboże |  |\n| **Waldenhof** | miasto | 2 | handel, zboże | zob. kartę lokacji |\n| Egling | wieś | 1 | zboże |  |\n| Mikalsdorf | wieś | 1 | zboże |  |\n| Thyrnau | wieś | 1 | zboże |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 13, "from": "WURTBAD" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-talabekland",
+    "title": "Gazetteer handlowy Imperium: Talabekland (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["talabekland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Talabekland 1**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Küsel** | miasto | 4 | handel, zboże, ryby | alkohol (17 s), mąka (10 s) |\n| Dreetz | wieś | 2 | zboże |  |\n| Lohrafurt | wieś | 2 | zboże, luksusowa żywność |  |\n| **Bek** | miasteczko | 3 | ryby, zboże |  |\n| Freital | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Viernau | wieś | 2 | ryby |  |\n| Garndorf | wieś | 2 | ryby, zboże |  |\n| Torpin | wieś | 2 | zboże |  |\n| Radische | wieś | 2 | zboże |  |\n| **Hermsdorf** | miasteczko | 2 | zboże, drewno | drewno (1 s per 2 j.t.) |\n| Ossino | wieś | 1 | ryby, zboże | ryby (2 s) |\n| Gostahof | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Rangenhof | wieś | 2 | ryby, zboże |  |\n| Zutzen | wieś | 2 | sukno, zboże |  |\n| **Ravenstein** | miasteczko | 3 | ryby, zboże, drewno |  |\n| Klepzig | wieś | 2 | zboże |  |\n| Unterbaum | wieś | 1 | zboże |  |\n| **Volgen** | miasto | 3 | ryby, zboże |  |\n| Esselfurt | wieś | 2 | ryby, zboże |  |\n| Priestlicheim | wieś | 2 | zboże |  |\n| Sudenheim | wieś | 2 | zboże |  |\n| Welleborn | wieś | 2 | zboże |  |\n| Missen | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Zurin | wieś | 2 | ryby, zboże |  |\n| **Talabheim** | wielkie miasto | 4 | handel, zboże, alkohol | (17 s), mąka (10 s) |\n| **Talagaad** | miasteczko | 3 | handel, ryby, zboże, drewno |  |\n| Bachra | wieś | 2 | zboże |  |\n| Bad Dankerode | wieś | 2 | zboże |  |\n| Grossreiche | wieś | 2 | zboże |  |\n| Harferfahre | wieś | 2 | zboże, ryby |  |\n| Hernhausen | wieś | 2 | zboże |  |\n| Klarfeld | wieś | 2 | zboże |  |\n| Kutzleben | wieś | 2 | drewno | drewno (1 s per 2 j.t.) |\n| Sprotau | wieś | 2 | zboże, ryby |  |\n| Vateresche | wieś | 2 | zboże |  |\n| Waldfahrte | wieś | 2 | zboże, drewno | drewno (1 s per 2 j.t.) |\n\n**Talabekland 2 (południowy)**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Krugenheim** | miasto | 4 | handel, zboże, ryby | alkohol (17 s) |\n| Hazelhof | wieś | 2 | zboże, skóra |  |\n| Lieske | wieś | 2 | drewno, luksusowa żywność |  |\n| Kiel | wieś | 2 | zboże |  |\n| **Gersdorf** | miasteczko | 3 | handel, ryby, drewno |  |\n| Dohna | wieś | 2 | zboże |  |\n| Sabritz | wieś | 2 | zboże |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 14, "from": "KÜSEL" },
+      { "src": "lf9", "page": 15, "from": "KRUGENHEIM" }
+    ],
+    "see": ["lf9-gazetteer"]
+  },
+  {
+    "id": "lf9-gazetteer-wissenland",
+    "title": "Gazetteer handlowy Imperium: Wissenland i Solland (LF IX)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["handel", "miasta", "ceny", "dostępność"],
+    "places": ["wissenland"],
+    "facts": { "Autor": "Ralph Seller", "Edycja": "3 ed. – do konwersji na 4 ed. (zasady handlu z LF VIII)" },
+    "summary": "Osady handlowe (pogrubione – większe ośrodki, w źródle WIELKIMI literami, pod nimi okoliczne wsie). Kolumny: rozmiar, zamożność (1–5), co można kupić (*handel* = wszystkie towary; (S) – pierwsza dobrana karta towaru zawsze droższego rodzaju), uwagi (ceny poza skalą zamożności).\n\n**Wissenland 1**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Nuln** | wielkie miasto | 5 | handel, alkohol, metale | alkohol (17 s), ryby (13 s) |\n| Ambosstein | wieś | 3 | handel | zboże |\n| Arschel | wieś | 2 | zboże |  |\n| Bibersdorf | wieś | 2 | zboże, ryby |  |\n| Brandstadt | wieś | 2 | zboże |  |\n| Braundorf | wieś | 2 | zboże, ryby |  |\n| Eschedorf | wieś | 2 | zboże, ryby |  |\n| Furtzhausen | wieś | 3 | handel, zboże |  |\n| Königsdorf | wieś | 2 | zboże, drewno |  |\n| Kotzenheim | wieś | 3 | handel, zboże, ryby |  |\n| Krauthof | wieś | 2 | zboże |  |\n| Mattersheim | wieś | 2 | zboże, ryby |  |\n| Segeldorf | wieś | 2 | zboże |  |\n| Winkelhausen | wieś | 2 | zboże |  |\n| Wurstheim | wieś | 2 | zboże |  |\n| **Grissenwald** | miasto | 3 | handel |  |\n| **Wissenburg** | miasto | 4 | handel, metale | luksusowa żywność (8 s) |\n| Dotternbach | wieś | 3 | sukno, skóra |  |\n| Rohrhausen | wieś | 2 | zboże, alkohol |  |\n| Weningen | wieś | 2 | zboże |  |\n\n**Wissenland 2 (Solland)**\n\n| Osada | Rozmiar | Zamożność | Towary | Uwagi |\n|---|---|---|---|---|\n| **Pfeildorf** | miasto | 3 | handel, sukno, ryby | alkohol (17 s) |\n| Bernau | wieś | 3 | sukno, zboże |  |\n| Durbheim | wieś | 2 | zboże |  |\n| Elzach | wieś | 2 | ryby |  |\n| Scharmbeck | wieś | 3 | metale, skóra |  |\n| **Tierhügel** | miasteczko | 3 | Coal, metale | alkohol (17 s) |\n| Sonnefurt | wieś | 2 | zboże, sukno |  |\n| Steingart | wieś | 2 | zboże |  |\n| **Wusterburg** | miasteczko | 3 | handel, zboże | alkohol (17 s) |\n| Eigenhof | wieś | 2 | zboże |  |\n| Rötenbach | wieś | 2 | zboże |  |\n| **Geschburg** | miasteczko | 3 | handel, zboże, skóra | alkohol (17 s) |\n| Althausen | wieś | 3 | alkohol, sukno |  |\n| Fluorn | wieś | 2 | zboże |  |\n| **Kreutzhofen** | miasteczko | 4 | handel, zboże | alkohol (19 s) |\n| Weilerburg | wieś | 2 | zboże |  |\n| KroppenlEben | wieś | 3 | handel, futra |  |\n| **Meissen** | miasteczko | 4 | handel, zboże, metale(S) | alkohol (19 s) |\n| Heisenburg | wieś | 3 | alkohol, zboże |  |",
+    "refs": [
+      { "src": "lf9", "page": 7, "from": "The Trade Areas" },
+      { "src": "lf9", "page": 15, "from": "NULN" },
+      { "src": "lf9", "page": 16, "from": "PFEILDORF" }
+    ],
+    "see": ["lf9-gazetteer"]
+  }
+]

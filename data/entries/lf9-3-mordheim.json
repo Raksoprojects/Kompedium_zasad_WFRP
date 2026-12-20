@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lf9-mordheim",
+    "title": "Mordheim – przygody w Mieście Przeklętych (LF IX)",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["ruiny", "spaczeń", "historia", "kampania", "legendy", "porady mg"],
+    "places": ["mordheim", "altdorf"],
+    "facts": { "Autor": "Jason Rapai", "Czas akcji": "1999–2000 KI (Bezkrólewie)", "Edycja": "3 ed. – lore uniwersalne" },
+    "summary": "**Kometa.** Pierwszego dnia roku 1999 KI nad ostermarckim Mordheim pojawiła się dwuogonowa kometa. Pierwsza zobaczyła ją jasnowidząca z kultu Sióstr Sigmara – znak potwierdzał przepowiednię Macadamnusa z Greill, spisaną ponad 500 lat wcześniej (*Kantyki Macadamnusa*, werset CXXXI: „Gdy Morr opłakuje klejnot / pochłonięty krystalicznym ogniem, / gdy korona leży nieobjęta / na tronie spornym, / On zstąpi z niebios / zbiegły, uwolniony, / jako Pan Cieni / do domu mordu”). Imperium nie miało wówczas Imperatora – o koronę spierali się elektorzy Reiklandu, Middenlandu i Sylvanii oraz Pani Magritta z Marienburga – więc rozczarowani chaosem politycznym i zepsuciem ciągnęli do Mordheim. Zabawa przerodziła się w coraz bardziej rozpustną hulankę, a wśród tłumów niepostrzeżenie krążyły demony. U szczytu rozpusty Młot Sigmara – kometa, która miała zwiastować powtórne przyjście Ojca Ludzi – runął na miasto, obrócił je w ruinę i zabił wszystkich mieszkańców; wstrząs spękał tynki i zawalił zaniedbane budynki nawet w odległym o tygodnie drogi Altdorfie. Jedni uznali to za boski sąd nad nieczystymi, którzy świętowali fałszywe powtórne przyjście Sigmara.\n\n**Spaczeń (*wyrdstone*).** Odłamki komety – lśniące zielonoczarne kamienie podobne do obsydianu, promieniujące surową mocą Chaosu. Plotki mówiły, że zmieniają ołów w złoto, leczą najcięższe choroby, a nawet wskrzeszają zmarłych; dowodów brak. Elektorzy widzieli w nich klucz do poparcia, władzy i bogactwa potrzebnych do korony, inne istoty – do znacznie mroczniejszych obrzędów. O kamień walczą w Mordheim wszystkie wielkie siły Starego Świata.\n\n**Zielony Ollivard Wspaniały** (opowiadanie wprowadzające). Dwa miesiące po zagładzie Mordheim do Geldrecht, małego targowiska na skraju Altdorfu, przybywa wędrowna trupa. W ostatnim akcie zgarbiony, zakapturzony Ollivard prosi o mosiężny pens, odłupuje drzazgę z zielonoczarnego kamienia wielkości głowy, owija ją z monetą rzemieniem i pod zielonym blaskiem zamienia pensa w złotą koronę. Tłum szaleje z chciwości, scena okazuje się pusta – bez zaplecza, bez wozu. Nazajutrz chłopak, który oddał pensa, leży martwy na polu po jarmarku, z prawą dłonią zdeformowaną i pokrytą zielonkawymi krostami; łowcy czarownic palą ciało.\n\n**Mordheim w RPG.** Gra bitewna Games Workshop (jak *Necromunda* i *Gorka-Morka*) osadzona w czasie bez Imperatora, gdy całe Imperium pogrążyło się w chaosie – epoka, która „krzyczy o grę fabularną”. Możliwe kampanie: przygoda i bitewny zgiełk; intryga polityczna (BG próbują wynieść patrona na tron); mutanci ukrywający się w ruinach przed stosami łowców czarownic albo łowcy czarownic chcący oczyścić miasto z zepsucia, nekromantów i kultów. W jednej wyprawie BG mogą natknąć się na rytuał Chaosu, pokrzyżować plany bandy z wrogiego miasta, gonić skaveńskich biegaczy nocy, przerąbać się przez hordę zombie – i zdążyć do domu na kolację… jeśli przeżyją. Ruiny trudno ciągle opisywać na nowo, więc od czasu do czasu BG powinni trafiać na coś ciekawszego i groźniejszego – przypadkowe spotkania, wędrujące potwory i czające się zagrożenia nie potrzebują innego powodu niż „bo tak”. Artykuł ma zachęcić do dodania do przygód więcej „mrocznego i niebezpiecznego”.",
+    "refs": [
+      { "src": "lf9", "page": 27, "from": "The year 2000 of the Imperial Calendar" },
+      { "src": "lf9", "page": 28, "from": "A hunched man, introduced as Green Ollivard" },
+      { "src": "lf9", "page": 29, "from": "It was on the first day of the year" },
+      { "src": "lf9", "page": 30, "from": "They Beheld the Hammer Fall" },
+      { "src": "lf9", "page": 31, "from": "They Seek to Gain Great Power" }
+    ],
+    "see": ["lf9-mordheim-eksploracja", "lf9-zegar-zaglady", "lf9-miecz-krolow", "magia-spaczen-uzywanie"]
+  },
+  {
+    "id": "lf9-mordheim-eksploracja",
+    "title": "Eksploracja Mordheim – losowe lokacje i karty miejsc (LF IX)",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["eksploracja", "ruiny", "tabele losowe", "skarby", "zepsucie", "prowadzenie gry", "porady mg"],
+    "places": ["mordheim"],
+    "facts": { "Autor": "Jason Rapai", "Edycja": "3 ed. – do konwersji na 4 ed." },
+    "summary": "Wędrując po Mordheim, drużyna stale wystawia się na zepsucie, brnie przez rumowiska i od czasu do czasu znajduje coś ciekawego, a może opłacalnego. MG wybiera lokacje z **tabeli eksploracji** albo losuje je zasadami poniżej.\n\n**Losowa eksploracja.** Na początku każdej wyprawy drużyna wybiera jednego BG, który wykonuje test **Folkloru** albo **Spostrzegawczości**, by ustalić rangę znalezionego miejsca. Trudność zależy od pory: rano Prosty (1 k. trudności), po południu Przeciętny (2), wieczorem Trudny (3), w środku nocy Zniechęcający (4). Każdy pomagający BG dodaje 1 kość szczęścia, kolejną – za stosowną specjalizację. Pulę mogą zmienić *Mapa Mordheim* i inne przedmioty; MG może też dorzucać kości pecha za zepsucie członków drużyny.\n\n**Wynik testu:** 1 sukces – ranga 1; 2 – ranga 1 lub 2; 3 – do rangi 3; 4 – do rangi 4; 5 – do rangi 5. Każde 2 korzyści dają +1 sukces (do trzech razy), każde 2 pechy −1 sukces (do dwóch razy). Po ustaleniu rangi MG wybiera lub losuje miejsce z tabeli i odczytuje opis.\n\n**Tabela eksploracji:**\n- **Ranga 1:** studnia, sklep, trup, maruder, przewrócony wóz, zrujnowane chałupy;\n- **Ranga 2:** karczma, kuźnia, więźniowie, łuczarz, hala targowa, spłata przysługi;\n- **Ranga 3:** rusznikarz, kapliczka, kamienica, płatnerz, cmentarz, katakumby;\n- **Ranga 4:** dom lichwiarza, pracownia alchemika, jubiler, dom kupca, strzaskany budynek, wejście do katakumb;\n- **Ranga 5:** Krater (*The Pit*), ukryty skarb, krasnoludzka kuźnia, wyrżnięta banda, arena, willa szlachcica.\n\n**Karty miejsc** (3 ed.) są w Mordheim obowiązkowe – w mieście i poza nim; pomagają graczom zrozumieć otoczenie, a MG budować nastrój. Uliczna bójka może łączyć płonący budynek, wejście do szerokich kanałów, kruszejące ruiny i złowrogą mgłę o zmierzchu. W Przystani Sigmara (*Sigmar Haven*) karczma, targowisko i kapliczka Sigmara; karta *wiejskiej osady* oddaje podejrzliwość wobec kogoś, kto nie jest jawnym wyznawcą Sigmara. Po zmroku zepsucie bije z każdego kamienia – kartą *przeklętych ruin* można oddać ten przypływ (albo stosować ją zawsze po przekroczeniu murów); *opuszczony cmentarz* dobrze oddaje narastającą grozę nocą. Używaj ich dużo.\n\n**W 4 ed.:** test Folkloru/Spostrzegawczości → Wiedza (Lokalna) lub Percepcja; pora dnia jako modyfikator (+20/0/−10/−20), pomoc według zasad pomocy, 1 PS ≈ 1 ranga; źródła zepsucia „pomniejsze/umiarkowane/poważne” → Pomniejsze/Umiarkowane/Poważne narażenie na Zepsucie.",
+    "refs": [
+      { "src": "lf9", "page": 31, "from": "Random Exploration" },
+      { "src": "lf9", "page": 32, "from": "Exploration Skill Check" },
+      { "src": "lf9", "page": 33, "from": "Exploration Chart" }
+    ],
+    "see": ["lf9-mordheim", "lf9-mordheim-lokacje-1", "lf9-mordheim-lokacje-2", "lf9-mordheim-lokacje-3", "lf9-mordheim-lokacje-4", "lf9-mordheim-lokacje-5"]
+  },
+  {
+    "id": "lf9-mordheim-lokacje-1",
+    "title": "Mordheim – lokacje rangi 1 (LF IX)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["eksploracja", "ruiny", "skarby", "zepsucie", "choroby"],
+    "places": ["mordheim"],
+    "facts": { "Edycja": "3 ed. – do konwersji na 4 ed.", "Oznaczenia": "S – sukces, K – korzyść, P – pech, GCh – gwiazda Chaosu, KS – kometa Sigmara" },
+    "summary": "- **Studnia** – niegdyś ozdobne, zadaszone na rzeźbionych słupach; ta leży w gruzach, pewnie skażona spaczeniem. Jeden BG może zejść: Przeciętna (2) Spostrzegawczość z 2 kośćmi pecha (słabe światło) – sukces: odłamek spaczenia. 2P lub GCh w którymkolwiek teście: pomniejsze (2) źródło zepsucia. Łatwy (1) test Odporności, inaczej połyka skażoną wodę i łapie chorobę z cechą *brud* lub *spożycie* (jeśli już ją ma – kolejny objaw).\n- **Sklep** – splądrowany sklep Gildii Kupców. Przeciętna (2) Spostrzegawczość (każdy pomagający +1 kość szczęścia). Każdy S: przedmiot obfity/powszechny/pospolity z grup obozowe/przetrwanie, narzędzia ręczne, oświetlenie, narzędzia rzemieślnicze; 2K: rzadki z tych grup; KS: *amulet szczęścia*; 2P: upadek, 1 zmęczenia; GCh: gwóźdź lub belka – 1 rana (+1 punkt wyzwania dla MG, jeśli nie wydał go na tę eksplorację).\n- **Trup** – jeszcze ciepłe zwłoki. Banalna (0) Spostrzegawczość z kością szczęścia: S – 50 mosiężnych; 2S – broń ręczna, sztylet, skórznia lub brygantyna; 3S – długi łuk, krótki łuk, kusza lub kolczuga i 10 srebrnych; K – 5 s; 2K – 10 s. Potem Łatwy (1) test Odporności, inaczej choroba z cechą *kontakt* (lub nowy objaw); S – brak choroby; 2P – trup skażony, pomniejsze (2) źródło zepsucia; GCh – to samo, a z 2P – umiarkowane (3).\n- **Maruder** – człowiek, który przeżył w mieście, tracąc wszystko, łącznie z rozumem. Przesłuchany daje kość szczęścia do eksploracji obszaru, który zna, i pozwala zignorować 1 kość pecha za teren.\n- **Przewrócony wóz** – kryty powóz szlachecki blokuje zrujnowaną bramę, konie zniknęły. Łatwa (1) Spostrzegawczość: S – sakiewka 15 s; 2S – *Mapa Mordheim*; 2K – zdobiony miecz i sztylet wart trzykrotność ceny (nie są wyborne, tylko ozdobne); 2P – w wozie zmutowane zwłoki, pomniejsze (2) źródło zepsucia.\n- **Zrujnowane chałupy** – pochylone nad ulicą. Każdy przeszukujący rzuca 2 kości szczęścia: każdy S – przedmiot obfity z dowolnej grupy, każda K – powszechny lub pospolity.",
+    "refs": [
+      { "src": "lf9", "page": 33, "from": "Location Descriptions" },
+      { "src": "lf9", "page": 34, "from": "Corpse" }
+    ],
+    "see": ["lf9-mordheim-eksploracja"]
+  },
+  {
+    "id": "lf9-mordheim-lokacje-2",
+    "title": "Mordheim – lokacje rangi 2 (LF IX)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["eksploracja", "ruiny", "skarby", "zepsucie", "alkohol"],
+    "places": ["mordheim"],
+    "facts": { "Edycja": "3 ed. – do konwersji na 4 ed.", "Oznaczenia": "S – sukces, K – korzyść, P – pech, GCh – gwiazda Chaosu, KS – kometa Sigmara" },
+    "summary": "- **Karczma** – został tylko skrzypiący szyld, ale kamienne fundamenty, może i piwnica, są całe. Każdy chętny rzuca kość szczęścia: każdy sukces – zapieczętowana beczka piwa lub wina (15 s); przy 2K – baryłka *Piwa Bugmana*. Cały trunek poza Bugmanem kipi zepsuciem: pijący testuje Odporność o trudności równej połowie wypitych kufli (w górę), porażka – pomniejsze (2) źródło zepsucia.\n- **Kuźnia** – węgiel, żużel, przewrócone kowadło. Przeciętna (2) Spostrzegawczość (+kość szczęścia za pomocnika): S – broń ręczna, włócznia lub narzędzia kowalskie za 20 s; 2S – dodatkowo korbacz, broń dwuręczna, kopia, halabarda lub broń ręczna i narzędzia za 30 s; K – metal za 5 s; 2K – za 15 s; 2P – zardzewiały metal: 1 rana i ryzyko choroby; GCh – upadek na miechy, każdy w kuźni: pomniejsze (2) źródło zepsucia.\n- **Więźniowie** – w zamkniętej piwnicy grupa elegancko ubranych ludzi, może przeznaczonych na ofiarę w Geheimnisnacht; błagają o wyprowadzenie z miasta. Nagroda: najwyżej 1–2 zk albo – lepiej – jeden z nich pochodzi z wpływowego rodu i staje się użytecznym sojusznikiem.\n- **Łuczarz** – przeoczony domek między splądrowanymi ruinami, pełen cisowych drążków i wiklinowych prętów. Przeciętna (2) Spostrzegawczość: S – krótki lub długi łuk; 2S – dodatkowo długi łuk lub kusza; 3S – dodatkowo wyborny krótki łuk, długi łuk lub kusza; każda K – 12 strzał lub 6 bełtów; 2P – ukłucie zardzewiałym grotem, ryzyko choroby; GCh – odłamek spaczenia, który przebija but: 1 rana i umiarkowane (3) źródło zepsucia.\n- **Hala targowa** – podniesiona hala z rozbitym piętrem, skorupy, garnki – resztki ostatniego dnia targowego przed kometą. Trudna (3) Spostrzegawczość: S – przedmioty obfite lub powszechne za 20 s; 2S – dodatkowo za 40 s (do pospolitych); 3S – dodatkowo za 1 zk (do rzadkich); 2K – jeden przedmiot wyborny; 2P – wdychanie skażonego pyłu: pomniejsze (2) źródło zepsucia; GCh – zawalenie dachu, huk niesie się po mieście („chodźcie, zjedzcie mnie”): napięcie drużyny +2, każdy w hali – pomniejsze (2) źródło zepsucia.\n- **Spłata przysługi** – przy wejściu do jednego z prowizorycznych miasteczek wokół Mordheim BG odnajduje stary znajomy. Poproś gracza o imię przyjaciela z przeszłości postaci (bez wyjaśniania po co); ten lub jego wysłannik spłaca dług monetą lub wybornym przedmiotem do 3 zk, z listem z podziękowaniem i życzeniami szczęścia w Mieście Przeklętych.",
+    "refs": [
+      { "src": "lf9", "page": 35, "from": "Tavern" },
+      { "src": "lf9", "page": 36, "from": "Market Hall" }
+    ],
+    "see": ["lf9-mordheim-eksploracja"]
+  },
+  {
+    "id": "lf9-mordheim-lokacje-3",
+    "title": "Mordheim – lokacje rangi 3 (LF IX)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["eksploracja", "ruiny", "skarby", "zepsucie", "broń prochowa", "stres"],
+    "places": ["mordheim"],
+    "facts": { "Edycja": "3 ed. – do konwersji na 4 ed.", "Oznaczenia": "S – sukces, K – korzyść, P – pech, GCh – gwiazda Chaosu, KS – kometa Sigmara" },
+    "summary": "- **Rusznikarz** – zrujnowany krasnoludzki warsztat, może zostały cięższe kasy. Trudna (3) Spostrzegawczość; pomagający i specjalizacja w broni prochowej dają po kości szczęścia. S – narzędzia rusznikarskie za 25 s; 3S – sprawny garłacz, rusznica lub pistolet; 2K – śrut i nienaruszona baryłka prochu (1 zk, na 100 strzałów); GCh – BG odpala naładowaną rusznicę (atak na niego, broń ulega zniszczeniu); 2 GCh – iskra detonuje wszystkie baryłki prochu (także znalezione): atak jak z garłacza w każdego w środku.\n- **Kapliczka** – zbezczeszczona tak, że nie wiadomo, któremu bogu służyła; ściany pokryte herezjami, resztki złoceń. Można ją obedrzeć na 75 s (metale, kamienie, przedmioty kultu), ale każdy BG testuje Przeciętną (2) Dyscyplinę albo dostaje 1 stres +1 za każdy pech. Albo uratować relikwie i oddać władzom świątynnym: 20 s nagrody i 2 kości szczęścia raz w ciągu następnego tygodnia do testu przeciw chorobie, wyleczenia obłędu lub ran.\n- **Kamienica** – trzypiętrowy dom czynszowy, prawie cały, wejście zawalone, ale pochyla się tak, że można przejść z poddasza naprzeciwko. Każdy wchodzący: Przeciętna (2) Koordynacja (liny i pomoc dozwolone). S – przechodzi; GCh – 1 rana i pomniejsze (2) źródło zepsucia; porażka – upadek: rzut 4 kośćmi pecha, rana za każdy wynik, krytyczna, jeśli pechów więcej niż Wytrzymałość. W środku Przeciętna (2) Spostrzegawczość: S – kosztowności za 20 s; 2S – 50 s; 3S – 1 zk; KS – klejnot za 50 s; GCh – budynek, którym przyszli, zawala się, BG są uwięzieni (napięcie +1, testy ucieczki).\n- **Płatnerz** – zardzewiały napierśnik na drągu, zniszczona kuźnia, sadza. Trudna (3) Spostrzegawczość: S – pancerze lub tarcze do 10 s; 2S – do 50 s; 3S – do 1 zk; 2K – jeden pancerz lub tarcza wyborne albo wartość ×5; 3K – jeden z **ithilmaru** albo wartość ×10; 2P – zadrapanie złomem, 1 rana, może się zaognić; GCh – łoskot złomu: napięcie +1, karty zasadzek kosztują 1 wyzwanie mniej.\n- **Cmentarz** – ukryty przy bocznej uliczce, zarośnięty, krypty rozbite przez hieny. Można ograbić groby (50 s) albo je zapieczętować – zyskując tylko świadomość słusznego czynu (i może odzyskując 1 stres).\n- **Katakumby** – szczelina w bruku prowadzi do tuneli łączących ten sektor z innym (wybór MG). Bezpieczniejsza droga między nimi: dodatkowa kość szczęścia do testów eksploracji w obu sektorach.",
+    "refs": [
+      { "src": "lf9", "page": 36, "from": "Gunsmith" },
+      { "src": "lf9", "page": 37, "from": "Shrine" },
+      { "src": "lf9", "page": 38, "from": "Graveyard" }
+    ],
+    "see": ["lf9-mordheim-eksploracja"]
+  },
+  {
+    "id": "lf9-mordheim-lokacje-4",
+    "title": "Mordheim – lokacje rangi 4 (LF IX)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["eksploracja", "ruiny", "skarby", "zepsucie", "alchemia", "szaleństwo"],
+    "places": ["mordheim"],
+    "facts": { "Edycja": "3 ed. – do konwersji na 4 ed.", "Oznaczenia": "S – sukces, K – korzyść, P – pech, GCh – gwiazda Chaosu, KS – kometa Sigmara" },
+    "summary": "- **Dom lichwiarza** – okazała rezydencja ocalała cudem, herb zatarty, drzwi wyrąbane toporami. Trudna (3) Spostrzegawczość z 2 kośćmi pecha (bałagan): S – solidny sejf; 2P – każdy: pomniejsze (2) źródło zepsucia. Sejf: Trudny (3) test Łotrostwa (z narzędziami): S – 1 zk i 50 s; 2P – narzędzia uszkodzone do naprawy.\n- **Pracownia alchemika** – schody do krypty pod zawalonym domem, symbole na podłodze, astrologiczne znaki na ścianach. Trudna (3) Spostrzegawczość z 2 kośćmi pecha (ciemność): S – narzędzia alchemiczne za 75 s; 2S – dodatkowo przybory naukowe i pisarskie za 75 s; 3S – dodatkowo jeden przedmiot wyborny z tych grup; każde 2K – mikstura lecznicza; 2 GCh – przewrócona karafka: karta *Złego Rzucenia* działa na każdego BG. **Specjalnie:** w pracowni każde zepsucie zyskane przez BG rośnie o 1.\n- **Jubiler** – dawno splądrowany. Trudna (3) Spostrzegawczość z 2 kośćmi pecha: S – ametyst za 50 s; 2S – dodatkowo naszyjnik za 75 s; 3S – dodatkowo rubin za 1 zk; każde 2K – kryształy kwarcu za 25 s; 2P – potknięcie: 1 zmęczenia i 1 rana; 2 GCh – chciwość: każdy testuje Prostą Dyscyplinę, kto ma najmniej sukcesów i najwięcej pechów – chwilowy obłęd z cechą *zagadka* lub *przemoc*.\n- **Dom kupca** – solidny dom na nabrzeżu, w sklepionej piwnicy już tylko wielkie szczury, drewniane schody. Trudna (3) Spostrzegawczość: S – nieskażone towary handlowe za 50 s; 2S – za 75 s; 2K – sakiewka 25 s; KS – symbol Zakonu Wolnych Kupców (zamiana karty drużyny na kartę *Wolnych Kupców*); 2P (w tekście powtórzone 2K) – upadek ze schodów: 1 rana i Łatwa (1) Odporność albo choroba z cechą *brud*; 2 GCh – ugryzienie szczura: Przeciętna (2) Odporność albo choroba z cechą *brud*, plus pomniejsze (2) źródło zepsucia.\n- **Strzaskany budynek** – prawie unicestwiony przez kometę, niebezpieczny, ale nietknięte miejsca to najlepsze złoża spaczenia. Trudna (3) Spostrzegawczość z 2 kośćmi pecha: S/2S/3S – 1/2/3 odłamki spaczenia; 2P – 1 zmęczenia i 1 stres; GCh – chciwość bierze górę: pomniejsze (2) źródło zepsucia; 2 GCh – BG nie może się oprzeć i całuje odłamek: umiarkowane (3) źródło zepsucia.\n- **Wejście do katakumb** – pilnie strzeżona tajemnica poszukiwaczy; tunele biegną przez ten sektor i skracają poszukiwania o godziny: kość szczęścia do testów eksploracji w tym sektorze.",
+    "refs": [
+      { "src": "lf9", "page": 38, "from": "Moneylender" },
+      { "src": "lf9", "page": 39, "from": "Jewelsmith" },
+      { "src": "lf9", "page": 40, "from": "Entrance to the Catacombs" }
+    ],
+    "see": ["lf9-mordheim-eksploracja"]
+  },
+  {
+    "id": "lf9-mordheim-lokacje-5",
+    "title": "Mordheim – lokacje rangi 5 (LF IX)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["eksploracja", "ruiny", "skarby", "zepsucie", "strach", "arena", "narkotyki"],
+    "places": ["mordheim"],
+    "facts": { "Edycja": "3 ed. – do konwersji na 4 ed.", "Oznaczenia": "S – sukces, K – korzyść, P – pech, GCh – gwiazda Chaosu, KS – kometa Sigmara" },
+    "summary": "- **Krater** (*The Pit*) – ogromny lej po upadku komety, z którego wciąż wznosi się czarna chmura; wszędzie świeci spaczeń. To domena Władcy Cieni, pana Opętanych – nikt nie jest tu mile widziany. Każdy szukający testuje Strach 4; kto wyrzuci 2 GCh, zostaje przyciągnięty do Krateru i pożarty przez jego strażników. Kto zda, robi Prostą (1) Spostrzegawczość – odłamek za każdy sukces. Potem każdy: poważne (4) źródło zepsucia.\n- **Ukryty skarb** – skrzynia z żelaznymi okuciami, zamek z herbem wymarłego rodu. Trudne (3) Łotrostwo (z narzędziami). Zawartość według MG, np.: 1–3 odłamki spaczenia; monety, klejnoty lub biżuteria za 3–15 zk; święty artefakt (*Signs of Faith*); wyborny pancerz; elfi płaszcz; artefakt magiczny (wyjątkowo rzadko).\n- **Krasnoludzka kuźnia** – przysadzista kamienna kuźnia z runami. Trudna (3) Spostrzegawczość z 3 kośćmi pecha (gruz); krasnolud szukający lub pomagający dodaje kość szczęścia. S – topór, młot lub wielki topór; 2S – dodatkowo krasnoludzka kolczuga; 3S – zamiast niej łuskowa; 2K – znaleziona broń jest z **gromrilu**; 3K – pancerz jest krasnoludzkiej roboty; 2P – każdy dostaje 1 stres (runy zdają się grozić urazą każdemu, kto zbezcześci to miejsce); GCh – napięcie +1, poszukiwania przeciągają się.\n- **Wyrżnięta banda** – rozszarpani poszukiwacze jak BG. Ostatnia posługa daje kość szczęścia przy następnym kontakcie z władzami świątynnymi. Łup wystarczy na wyposażenie 3–7 najemników (część zniszczona), np.: monety i klejnoty za 50–300 s; kilka lekkich pancerzy (pochłanianie do 2) lub tarcz; ciężki pancerz (3+); kilka sztyletów; *Mapa Mordheim*; broń dla całej drużyny; 1–2 przedmioty specjalne lub fabularne.\n- **Arena** – Mordheim słynęło z walk pojedynkowiczów i gladiatorów. Zniechęcająca (4) Spostrzegawczość: S – broń i pancerze kiepskiej jakości (więcej, niż da się unieść); 2S + KS – dodatkowo *podręcznik ćwiczeń* (Umiejętność Walki i Taktyka).\n- **Willa szlachcica** – tylko połowa dachu runęła, splądrowana, ale w takich domach chowa się kosztowności. Zniechęcająca (4) Spostrzegawczość: S – monety za 1–5 zk; 2S – 3 dawki **Karmazynowego Cienia**; dalsza część opisu urywa się w PDF.",
+    "refs": [
+      { "src": "lf9", "page": 40, "from": "The Pit" },
+      { "src": "lf9", "page": 41, "from": "Slaughtered Warband" }
+    ],
+    "see": ["lf9-mordheim-eksploracja", "lf9-uzaleznienie"]
+  },
+  {
+    "id": "lf9-uzaleznienie",
+    "title": "Uzależnienie – zasady (LF IX, 3 ed.)",
+    "category": "stany",
+    "kind": "zasada",
+    "tags": ["narkotyki", "używki", "odporność", "zasada opcjonalna"],
+    "facts": { "Edycja": "3 ed. – do konwersji na 4 ed.", "Przykład": "Karmazynowy Cień" },
+    "summary": "Niektóre substancje, jak **Karmazynowy Cień**, silnie uzależniają.\n\n**Uzależnienie.** Gdy minie działanie każdej dawki, postać testuje **Odporność** (Wt) o trudności równej liczbie dawek przyjętych w *okresie* substancji – porażka: uzależnienie.\n\n**Nałóg.** Uzależniony nie testuje już uzależnienia, ale musi przyjmować dawkę codziennie, inaczej grożą mu *objawy odstawienia*. Codziennie testuje Odporność o trudności równej *dotkliwości* substancji minus liczba okresów, które minęły od ostatniej dawki; porażka – objawy odstawienia.\n\n**W 4 ed.:** test Odporności z modyfikatorem −10 za każdy stopień trudności; zob. zasady używek i nałogów z podstawki.",
+    "refs": [
+      { "src": "lf9", "page": 32, "from": "Addiction Rules" }
+    ],
+    "see": ["lf9-mordheim-lokacje-5"]
+  },
+  {
+    "id": "lf9-zegar-zaglady",
+    "title": "Clock of Doom (Zegar zagłady) – przygoda w Mordheim (LF IX)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "ruiny", "kultyści", "demony", "kapłani"],
+    "places": ["mordheim"],
+    "facts": { "Autor": "Captain Cutlass", "Czas akcji": "ok. 2000 KI", "Edycja": "bez mechaniki" },
+    "summary": "**Zarys:** BG mają pojmać zbiegłą kapłankę, która uciekła do Mordheim. Po niebezpiecznej podróży znajdują ją, ale nic nie jest takie, jak się wydawało – czeka ich trudna decyzja.\n\n**Akt 1: Zaginiona księga.** **Liza Zauber**, kapłanka wybranego przez MG zakonu, wyruszyła z oddziałem reiklandzkich żołnierzy szukać spaczenia do badań. Słuch po nich zaginął; przełożeni boją się, że uległa Mrocznym Potęgom – a co ważniejsze, zabrała cenną dla zakonu księgę. BG mają ustalić jej los. Ostatnio widziano ją przy **Wieży Zegarowej**, groźnie blisko Krateru.\n\n**Akt 2: Koniec bliski!** BG wchodzą przez Wschodnią Bramę i idą obok **Rezydencji Czarodziejów** – dzikiej magii i zepsucia tu najwięcej. Złośliwe duchy mamią ich wizjami i szeptami, a jednocześnie atakują ulubione potwory MG. Gdy wszystko wydaje się stracone, z pomocą przychodzi banda **najemników z Marienburga** – to dobry moment na przeciwników zbyt silnych dla BG. Najemnicy wiedzą, gdzie jest kapłanka.\n\n**Akt 3: Siostry w opałach.** Liza nie zdradziła – po zasadzce hordy kultystów Chaosu musiała połączyć siły z **Siostrami Sigmara**. Z oddziału przeżyło 10%; wszyscy są oblężeni w wieży. BG (może z najemnikami) przekradają się lub przebijają do środka. Żadna z kobiet nie zostawi rannych, a z nimi nie da się uciec. Wyjścia są dwa: porwać kapłankę (albo przynajmniej ukraść księgę), zyskując dożywotnią wrogość Sióstr, albo odpuścić i uciekać bez niej. Im dłużej BG zostają, tym trudniej uciec – aż stanie się to niemożliwe.\n\n**Komplikacje:** Siostry ulegają złym duchom i zepsuciu; Liza jest skażona i potajemnie chce wpuścić kultystów; paranoja i wrogość wszystkich stron skupiona wokół księgi.\n\n**Inne zastosowania:** zmień miejsce (Przełęcz Czarnego Ognia, zamek Drachenfels). Przygoda dzieje się ok. 2000 KI, zanim Mordheim zrównano z ziemią; w innej epoce wymaga zwykłych sztuczek z podróżą w czasie (rytuały, wypadki z nieznanymi artefaktami, wyładowania węzłów linii mocy).",
+    "refs": [
+      { "src": "lf9", "page": 42, "from": "Clock of Doom" },
+      { "src": "lf9", "page": 43, "from": "Alternate Uses" }
+    ],
+    "see": ["lf9-mordheim", "lf9-miecz-krolow"]
+  },
+  {
+    "id": "lf9-miecz-krolow",
+    "title": "Sword of Kings (Miecz królów) – przygoda w Mordheim (LF IX)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "ruiny", "nieumarli", "intryga", "skrytobójcy"],
+    "places": ["mordheim", "ksiestwa-graniczne"],
+    "facts": { "Autor": "Captain Cutlass", "Czas akcji": "ok. 2000 KI", "Edycja": "bez mechaniki" },
+    "summary": "**Zarys:** wysłannik jednego z dziedziców zmarłego króla prosi BG o odzyskanie miecza przodka, który pomoże jego panu objąć tron. Miecz leży w Mordheim, chętnych jest więcej, a jego właściciel nie odda go łatwo.\n\n**Akt 1: Król umarł…** W nieznanym królestwie Księstw Granicznych zmarł król; trzej synowie (trojaczki) roszczą sobie tron. Rządzić będzie ten, kto dzierży miecz **Adelberta Strangkalte**, założyciela rodu, który zginął w Mordheim przy Ogrodach Pamięci Steinhardta. Sługa jednego z książąt przychodzi z sakwą złota i niewielkim zbrojnym oddziałem. W trakcie spotkania skrytobójca atakuje potencjalnego patrona; po jego pokonaniu BG dowiadują się o trzech synach.\n\n**Akt 2: Królestwo za miecz.** Poszukiwania zaczynają się na długo przed Mordheim – w bibliotekach i u historyków, przy ciągłych przeszkodach ze strony rywali. Adelbert był gorliwym wyznawcą Morra i dzielnym pogromcą nieumarłych; 50 lat temu zginął podczas nieszczęsnej wyprawy do Mordheim z ręki potężnego upiora. BG powinni wygrać wyścig o wiedzę i dotrzeć do miasta z wrogami na karku.\n\n**Akt 3: Niech żyje król!** Ogród, skażony Chaosem, wita ich olbrzymimi, zmutowanymi roślinami i nieumarłymi – rywale muszą połączyć siły. Przy grobie Adelberta jeszcze więcej nieumarłych: zabiwszy upiora, Adelbert został przez niego przeklęty i sam stał się nieumarłym przywódcą; uwolni go dopiero ocalenie stu lub więcej istnień. Sprytni BG mogą przekonać go, by ogłosił jednego z braci królem – zapobiegając wojnie domowej, zdejmie klątwę. Inaczej trzeba pokonać nieumarłych i jak najszybciej wrócić do Księstw Granicznych, unikając agentów wroga.\n\n**Komplikacje:** agenci rywali nie cofną się przed niczym – przekupstwo, szantaż, wymuszenia, porwania, zabójstwa; więcej ludzi i złota po ich stronie; dobra okazja na sytuację z zakładnikami.\n\n**Inne zastosowania:** przygoda dzieje się ok. 2000 KI, ale nieumarli mogą spoczywać w ruinach w każdej epoce.",
+    "refs": [
+      { "src": "lf9", "page": 43, "from": "Sword of Kings" },
+      { "src": "lf9", "page": 44, "from": "Possible Complications" }
+    ],
+    "see": ["lf9-mordheim", "lf9-zegar-zaglady"]
+  }
+]

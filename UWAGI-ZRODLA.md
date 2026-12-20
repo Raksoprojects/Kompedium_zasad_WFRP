@@ -650,3 +650,18 @@ Te same nazwy poprawiono w danych Generatora BN (`professions.json`, `talents.js
 - s. 58–71 (*Revenant*): data oblężenia Krwawej Twierdzy raz 1943, raz 1946; w kalendarium wpis „1707” stoi po „2310”.
 - s. 73–96: 44 gotowe postacie 3 ed. są wyłącznie grafikami kart – w Kompendium tylko lista imion i profesji, statystyki do przepisania przy konwersji.
 - Mechanika 3 ed. (karty akcji, kości wyzwania i fortuny, stres, zmęczenie) oznaczona „do konwersji na 4 ed.”.
+
+## Liber Fanatica IX, cz. 1 (lf9, fanowski, EN, 3 ed.)
+
+- Gazetteer handlowy (s. 7–16) zastępuje spis osad z LF VIII i korzysta z jego zasad handlu. Plik LF VIII w `Sources/4ed/Liber Fanatica/liber.fanaticaVIII.pdf` jest ucięty (dokładnie 1 048 576 bajtów) i się nie otwiera, więc tych zasad nie da się dziś opracować.
+- Ramka *The Wayward Son* powtarza się w warstwie tekstowej na kilku stronach (s. 8, 14, 45, 48). Pełny tekst ramy jest na s. 45–48.
+- Symbole kości 3 ed. nie mają glifów ani w warstwie tekstowej, ani na renderze (puste kwadraty). Znaczenie odczytano z kontekstu: S – sukces, K – korzyść, P – pech, GCh – gwiazda Chaosu, KS – kometa Sigmara. Ta sama litera oznacza kość szczęścia (pomoc) i kość pecha (gruz, ciemność); przyjęto znaczenie wynikające z opisu.
+- s. 39 (Dom kupca): wynik upadku ze schodów ma oznaczenie „DD” (2 korzyści). To zapewne pomyłka, powinno być „EE” (2 pechy).
+- s. 35 (Kuźnia): pomocnicy mają dodawać kość „do przeszukania karczmy” – błąd kopiowania z opisu Karczmy.
+- s. 41: opis Willi szlachcica urywa się po „3 dawki Karmazynowego Cienia (zob.”.
+- s. 27–28: „Atldorf” zamiast Altdorf, „Morheim” zamiast Mordheim.
+- s. 49: tytuł „Teufelkreutz”, w tekście „Teufelkreuz”. Minstrel gra na lutni, ale w wyznaniu mówi o „umiejętnościach gry na flecie”.
+- s. 57/59/60: kupiec raz „Karlberg”, raz „Karlsberg”, raz „Karlsbeg”.
+- s. 73: Linie Ratchetta są tu podupadłą firmą z siedzibą w Weissbruck. W 4 ed. (Altdorf) to jedna z najstarszych i szanowanych linii. Opis z LF IX dotyczy innej epoki i ujęto go we wpisie fanowskim jako wariant.
+- *Carnival of Darkness* (wspominany na s. 21 i 76) nie występuje w cz. 1.
+- Mechanika 3 ed. (karty miejsc, napięcie drużyny, Nemezis, licznik postawy, liczniki śledztwa i licznik „H”) jest oznaczona „do konwersji na 4 ed.”.
