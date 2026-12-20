@@ -33,11 +33,46 @@ _Brak._
 - [Modyfikacje podstawki] **Maszyny oblężnicze – tabela i obsługa** – Pod Bronią, s. 122 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 123 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 124 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 125 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Oficjalne] **Machiny wojenne i fortyfikacje** – Archiwa Imperium, Tom II, s. 88 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 89 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 89 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 89 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
 
+### ai2-ogr-rasa
+
+- [Oficjalne] **Ogr jako Bohater Gracza** – Archiwa Imperium, Tom II, s. 15 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 16 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 18 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 20 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 21 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 22 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Ogr jako postać gracza (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 2 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`); Ogre Kingdom (Ratter), s. 3 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`); Ogre Kingdom (Ratter), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
+
 ### postac-rasa-losowanie
 
 - [Podręcznik główny] **Wybór rasy – Tabela losowania Rasy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 24–25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Losowanie rasy z ogrami (Archiwa Imperium II)** – Archiwa Imperium, Tom II, s. 18 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
 - [Oficjalne] **Losowanie rasy z gnomami (Ciężkie Dnie i Niespokojne Noce)** – Ciężkie Dnie i Niespokojne Noce, s. 87 (`Sources/4ed/WFRP 4ed Ciezkie Dnie i Niespokojne Noce.pdf`)
+
+### ai2-ogr-profesje
+
+- [Oficjalne] **Profesje ogrów (tabela losowa)** – Archiwa Imperium, Tom II, s. 18 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 19 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 25 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Profesje ogrów – tabela losowa (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 3 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
+
+### ai2-ogr-rozmiar
+
+- [Oficjalne] **Rozmiar ma znaczenie – ogr w walce** – Archiwa Imperium, Tom II, s. 28 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Postacie Rozmiaru Duży – zasady opcjonalne i balans (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 6 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`); Ogre Kingdom (Ratter), s. 6 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
+
+### profesja-ludojad
+
+- [Oficjalne] **Ludojad** – Archiwa Imperium, Tom II, s. 35 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Ludojad (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 9 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
+
+### profesja-ogrzy-rzeznik
+
+- [Oficjalne] **Ogrzy Rzeźnik** – Archiwa Imperium, Tom II, s. 37 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Rzeźnik (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 16 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
+
+### ai2-tradycja-wielkiej-paszczy
+
+- [Oficjalne] **Tradycja Wielkiej Paszczy (Gastromancja)** – Archiwa Imperium, Tom II, s. 32 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 33 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Tradycja Wielkiej Paszczy – zasady (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 17 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
+
+### ai2-nosoroznik
+
+- [Oficjalne] **Nosorożnik** – Archiwa Imperium, Tom II, s. 34 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Nosorożnik (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 19 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
 
 ### wm-pietna-aqshy
 

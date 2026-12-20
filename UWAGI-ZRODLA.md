@@ -565,3 +565,14 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 9 | Piętna Wiedźmy | Gwiazdka przy „Emaciated” bez objaśnienia. | Uwaga we wpisie. |
 | 10 | Wiedźma (Hag Witch) | Brak schematu Cech i klasy profesji. | Uwaga we wpisie. |
 | 4–15 | Zaklęcia i cuda | Część ma odpowiedniki w Nacjach Ludzkości z innymi liczbami. | Warianty (topic). |
+
+## Ogre Kingdom V1.02 (ogre, fanowski, EN – Big Boss, Ratter)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 3 | Tabela profesji | Tekst tabeli rozbity (liczby w osobnych liniach); „Huffer” to profesja spoza podręcznika. | Odtworzono kolejność zakresów; nazwa z uwagą. |
+| 3 | Tytuły startowe | Wiersz 5 tabeli tytułów ma „–*”: tytuł związany z profesją. | Zapisano z objaśnieniem. |
+| 19 | Władca Brzuchów | „Bite +11” wśród Umiejętności (to Cecha). | Zapisano z uwagą. |
+| 20 | Ludojad (BN) | „Haggle 45” wśród Talentów. | Zapisano z uwagą. |
+| 20 | Awatar Ognistej Gęby | „Savvy” (Talent) wśród Cech stworzenia. | Zapisano jako Błyskotliwość. |
+| 2–18 | Rasa, profesje Ludojad i Rzeźnik, Tradycja Wielkiej Paszczy, nosorożnik | Oficjalne odpowiedniki w Archiwach Imperium II z innymi liczbami i nazwami zaklęć. | Warianty (topic); nazwy z Archiwów. |

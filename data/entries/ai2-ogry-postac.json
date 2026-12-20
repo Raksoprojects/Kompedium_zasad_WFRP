@@ -4,6 +4,7 @@
     "title": "Ogr jako Bohater Gracza",
     "category": "postac",
     "kind": "rasa",
+    "topic": "ai2-ogr-rasa",
     "tags": ["ogry", "tworzenie postaci", "rasy"],
     "groups": ["ogry"],
     "facts": { "Szybkość": "6", "Punkty Przeznaczenia": "0", "Punkty Bohatera": "3", "Dodatkowe punkty": "1", "Żywotność": "(BS + 2×BWt + BSW) × 2", "Wiek": "5k10+15 (żyją ok. 120 lat)", "Wzrost": "4k10+235 cm" },
@@ -36,6 +37,7 @@
     "title": "Profesje ogrów (tabela losowa)",
     "category": "profesje",
     "kind": "tabela",
+    "topic": "ai2-ogr-profesje",
     "tags": ["ogry", "profesje", "tworzenie postaci"],
     "groups": ["ogry"],
     "summary": "| k100 | Profesja | Klasa |\n|---|---|---|\n| 01 | Ogrzy Rzeźnik | Uczeni |\n| 02 | Rzemieślnik | Mieszczanie |\n| 03–04 | Żebrak | Mieszczanie |\n| 05–06 | Szczurołap | Mieszczanie |\n| 07–12 | Strażnik | Mieszczanie |\n| 13 | Służący | Dworzanie |\n| 14 | Zarządca | Pospólstwo |\n| 15–21 | Łowca | Pospólstwo |\n| 22–23 | Górnik | Pospólstwo |\n| 24–26 | Pasterz Nosorożników | Pospólstwo |\n| 27–29 | Łowca Nagród | Wędrowcy |\n| 30–32 | Kuglarz | Wędrowcy |\n| 33–39 | Domokrążca | Wędrowcy |\n| 40 | Żeglarz | Wodniacy |\n| 41–43 | Doker | Wodniacy |\n| 44–47 | Hiena Cmentarna | Łotrzy |\n| 48–56 | Banita | Łotrzy |\n| 57–61 | Rekieter | Łotrzy |\n| 62–68 | Ochroniarz | Wojownicy |\n| 69–79 | Gladiator | Wojownicy |\n| 80–84 | Oprych | Wojownicy |\n| 85–91 | Ludojad | Wojownicy |\n| 92–100 | Żołnierz | Wojownicy |\n\nKsiążka opisuje, jak ogr wykonuje każdą z nich (zarządca – trudno go przegonić spod drzwi, ale oszustwa podatkowe częste; żebrak – ulica pełna „darmowego jedzenia”; szczurołap zjada szczury; żeglarz szuka drugiej Wielkiej Paszczy – morskiego wiru; ochroniarz nie mieści się w lokalach) oraz awanse do wyższych Profesji (skrytobójca, bosman, szampierz sądowy, oficer, legenda areny, kapitan statku, łowca czarownic…).",
@@ -146,6 +148,7 @@
     "title": "Rozmiar ma znaczenie – ogr w walce",
     "category": "walka",
     "kind": "zasada",
+    "topic": "ai2-ogr-rozmiar",
     "tags": ["ogry", "rozmiar", "walka"],
     "summary": "Skrót zasad Rozmiaru (PG s. 340) dla Dużego ogra:\n- **Obrażenia:** broń ogra wobec Średnich – Zaleta **Przebijająca** (Obrażenia wg kości jedności albo PS); wobec Małych dodatkowo **Druzgocząca** i Obrażenia **×2**.\n- **Śmiertelny cios:** po udanym trafieniu mniejszego wroga ogr może wejść na jego miejsce i zaatakować innego – do BWW razy, każdego celu raz; cel nie musi zginąć.\n- **Obrona przed ogrem:** Średni **−2 PS**, Mali **−4 PS** do Testów Walki Wręcz w obronie (nie dotyczy Uniku itp.).\n- **Strach:** wrogi ogr budzi Strach u Średnich, Grozę u Małych.\n- Ogr nie musi wykonywać Odwrotu od mniejszych; za 1 Przewagę może zaatakować mniejszego Bijatyką za +BS+0.\n- Średni i Mali mają **+10** do trafienia ogra wręcz i z dystansu.",
     "refs": [

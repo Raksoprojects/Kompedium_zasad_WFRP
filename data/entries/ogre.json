@@ -1,0 +1,1079 @@
+[
+  {
+    "id": "ogre-wstep",
+    "title": "Ogre Kingdom – Królestwa Ogrów (Ratter)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Fanowski dodatek Rat Catchers Guild (Big Boss, współpraca DatOrkBoss, EverXChosen, Seraphicus): ogry jako grywalna rasa, nowe profesje, talenty, wyposażenie, zasady głodu i gotowania, religia Wielkiej Paszczy, Tradycja Wielkiej Paszczy i bestiariusz Mrocznych Krain. Oficjalne zasady ogrów podają Archiwa Imperium II – wpisy tego dodatku są ich wariantami.\n\n**Królestwa Ogrów** – suwerenna domena ogrów na zboczach i w dolinach Gór Żałobnych; choć plemiona wędrują po całym świecie, każdy ogr uważa je za ojczyznę. Rządzą nimi Tyrani, którzy walczą ze sobą, grabią i wymuszają haracze dla siebie i wiecznie głodnego boga – Wielkiej Paszczy. Ogry jako zbóje, bandyci i najemnicy biją silnych i słabych dla złota, łupów i mięsa; potężne bestie gór uważają nie za zagrożenie, lecz za wyzwanie – i obiad. To ogry zgniotły Podniebnych Tytanów górnych szczytów; niegdyś miały królestwo na Wielkich Stepach i walczyły z Wielkim Cesarstwem Kataju, aż Wielka Paszcza ukarała je i wywołała Wielką Wędrówkę.\n\nJeden ogr pokona tuzin ludzi, tuzin ogrów zje pół wioski, a armia uderza jak lawina, prowadząc ze sobą jaskiniowe stwory i włochate kłaste potwory. Ogry walczą obuchem – maczugami, młotami i własnym cielskiem; jedno uderzenie wierzchem dłoni łamie koniowi grzbiet. W miastach Imperium ogr to codzienny widok: służą w armiach i jako najemna siła; Cech Majstrów (niziołki-budowlańcy) ma monopol na ogrów w budownictwie. Ogry i niziołki z jakiegoś powodu świetnie się dogadują – niziołki zatrudniają ogrzych ochroniarzy, a bandy najemników wożą niziołkowych kucharzy.",
+    "refs": [
+      { "src": "ogre", "page": 1 }
+    ],
+    "see": ["ai2-ogr-rasa", "stwor-ogry"]
+  },
+  {
+    "id": "ogre-rasa",
+    "title": "Ogr jako postać gracza (Ogre Kingdom)",
+    "category": "postac",
+    "kind": "rasa",
+    "topic": "ai2-ogr-rasa",
+    "tags": ["ogry", "rasy", "tworzenie postaci", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Rozmiar": "Duży", "Szybkość": "6", "Przeznaczenie": "0", "Bohater": "3", "Dodatkowe punkty": "1", "Żywotność": "(BS + 2×BWt + BSW) × 2", "Wzrost": "9’4” + 3k10” (ok. 2,85 m + 3k10 × 2,5 cm)", "Wiek": "20 + 2k10", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Pierwsze, co każdy zauważa: rozmiar – dorosły ogr jest niemal dwa razy wyższy od człowieka i kilka razy szerszy. Ma dwie miny: posępne zastraszanie i złowrogi uśmiech (gorszy). Cuchnie zgniłym mięsem, a płaskie, zachodzące na siebie zęby przegryzają korę drakwaldzkiego dębu jak skórkę kurczaka. Brzuch to rzecz najważniejsza – społecznie, duchowo i fizycznie: duży brzuch oznacza bogactwo i siłę. Narządy leżą niżej niż u człowieka, chronione splotem mięśni; ogr strawi niemal wszystko, a brzuch osłania okrągłym **nabrzusznikiem** (zwykle z herbem plemienia), przypiętym pasem z narzędziami do jedzenia. Pod tłuszczem kryją się płaty mięśni; skóra jak garbowana, płuca jak tułów człowieka – ogry znoszą mróz i drobne rany, więc pancerz poza nabrzusznikiem noszą tylko najbogatsi. Często łyse, ale niemal zawsze brodate; tatuują się lub malują barwami wojennymi (trudno odróżnić od resztek obiadu).\n\n| Cecha | Rzut |\n|---|---|\n| WW | 2k10+20 |\n| US | 2k10+10 |\n| S | 2k10+35 |\n| Wt | 2k10+35 |\n| I | 2k10+10 |\n| Zw | 2k10+10 |\n| Zr | 2k10+10 |\n| Int | 2k10+10 |\n| SW | 2k10+20 |\n| Ogd | 2k10+10 |\n\n**Umiejętności:** Mocna Głowa, Opanowanie, Odporność, Hazard, Zastraszanie, Język (dowolna), Język (Grumbarth), Język (Mootlandzki), Wiedza (Ogry), Broń Biała (Podstawowa), Broń Biała (Bijatyka), Rzemiosło (Gotowanie)\n\n**Talenty:** Wyczulony Zmysł (Węch lub Smak), Widzenie w Ciemności, Odporny na (Mutacje) lub Odporność Psychiczna, Niezwykle Odporny lub Bardzo Silny, Cecha Plemienia (dowolna – zob. Legendarne plemiona)\n\n**Cechy stworzenia:** Ugryzienie, Rozmiar (Duży). **Opcjonalne:** Wrogość (Szczapowaci), Żarłoczny, Uprzedzenie (Szczapowaci).\n\n**Nabrzusznik.** Wszystkie ogry poza Rzeźnikami zaczynają z nabrzusznikiem – chroni najświętsze organy, by można było więcej jeść ku czci Wielkiej Paszczy. Wypatroszenie to dla ogra los gorszy od śmierci.\n\n**Mutacje:** 1–80 ciało, 81–100 umysł.\n\n**Imiona** – np. Greasus, Skrag, Rogurg, Bragh, Ghark, Dargol, Murgog, Vargak, Duzgrut, Kugrok; tytuły: Bebeszarz, Rzeźnik, Łamacz Olbrzymów, Szukacz Paszczy, Wyważacz Bram, Wyciskacz Goblinów; plemiona: Żelazne Młoty, Krwawe Gardła, Mięsne Pięści, Deptacze Skał, Stalowe Kadłuby, Czarne Skóry, Mroźne Zęby. Imię z dwóch członów (k10 każdy): 1 Bra/agh, 2 Duz/erk, 3 Garg/gat, 4 Kuz/grut, 5 Murg/olg, 6 Nog/ragh, 7 Rog/rok, 8 Tar/tagh, 9 Varg/thorg, 10 Zeg/urg; tytuł startowy (k10): 1 Wielki-, 2 -Łamikość, 3 -Pożeracz, 4 -Góra, 5 związany z profesją, 6 -Łamanoga, 7 -Rozbijaczaszka, 8 -Biesiadnik, 9 -Zbir, 10 -Zjadacz Trolli.\n\n**Kolor oczu** (2k10, kolory „kulinarne”): 2 krew tętnicza, 3 surowy kurczak, 4 krosta zombie, 5–7 przypalona wołowina, 8–11 spalona kość, 12–14 niedopieczony mózg, 15–17 szpik, 18 pożółkły ząb, 19 mięso wampira, 20 sczerniała wieprzowina.\n\n**Kolor włosów** (2k10): 2 piana, 3 averlandzka biel, 4 jasne piwo, 5–7 dobra whisky, 8–11 czerwień bordeleau, 12–14 brąz Bugmana, 15–17 estalijskie porto, 18 mocny stout, 19 ciemny porter, 20 czarny absynt.\n\n**Ambicje krótkoterminowe** – np. zjeść rodziców; ślubować zjedzenie zabójcy poległego towarzysza; zbudować kapliczkę Wielkiej Paszczy i złożyć świeże mięso. **Długoterminowe** – własna kompania Ludojadów; pożarcie istoty Rozmiaru Olbrzymi lub Monstrualny; wielka, egzotyczna ofiara dla Wielkiej Paszczy w Mrocznych Krainach; przejęcie plemienia przez zjedzenie Tyrana.",
+    "refs": [
+      { "src": "ogre", "page": 2, "from": "Ogre Skills, Talents and Attributes" },
+      { "src": "ogre", "page": 3, "from": "Adding Detail" },
+      { "src": "ogre", "page": 4, "from": "Short-term Ogre Ambitions" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela", "ogre-plemiona", "ai2-ogr-rasa"]
+  },
+  {
+    "id": "ogre-profesje-tabela",
+    "title": "Profesje ogrów – tabela losowa (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "tabela",
+    "topic": "ai2-ogr-profesje",
+    "tags": ["ogry", "profesje", "tworzenie postaci", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| k100 | Profesja |\n|---|---|\n| 1 | Aptekarz |\n| 2 | Ognisty Brzuch |\n| 3–5 | Rzemieślnik |\n| 6–7 | Kupiec |\n| 8–12 | Szczurołap |\n| 13–15 | Strażnik |\n| 16 | Zwadźca |\n| 17 | Sługa |\n| 18 | Namiestnik |\n| 19–20 | Poborca |\n| 21–25 | Ogrzy Łowca |\n| 26–27 | Górnik |\n| 28 | Zwiadowca |\n| 29–35 | Chłop |\n| 36–40 | Ludojad |\n| 41–45 | Łowca Nagród |\n| 46–48 | Woźnica |\n| 49 | Strażnik Dróg |\n| 50 | Przewoźnik |\n| 51–53 | Przemytnik Spaczenia (Huffer) |\n| 54–56 | Strażnik Rzeczny |\n| 57–60 | Marynarz |\n| 61 | Przemytnik |\n| 62–67 | Doker |\n| 68–72 | Pirat Rzeczny |\n| 73 | Rajfur |\n| 74 | Hiena Cmentarna |\n| 75–77 | Banita |\n| 78 | Rekieter |\n| 79 | Żelazny Brzuch |\n| 80–90 | Miażdżyciel |\n| 91–93 | Ołowiopluj |\n| 94 | Ochroniarz |\n| 95 | Jeździec Kłów Żałoby |\n| 96 | Gladiator |\n| 97 | Oprych |\n| 98–99 | Żołnierz |\n| 100 | Ogrzy Rzeźnik |\n\nNowe profesje tego dodatku mają osobne wpisy. „Huffer” to fanowska profesja z innego dodatku.",
+    "refs": [
+      { "src": "ogre", "page": 3, "from": "Ogre Careers" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "ogre-plemiona",
+    "title": "Cecha Plemienia – legendarne plemiona ogrów (Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["ogry", "talenty", "rody", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "1", "W źródle": "Ogre Tribe Trait", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Talent rasowy ogra „Cecha Plemienia (dowolna)” – pochodzisz z legendarnego plemienia i dostajesz wskazany Talent.\n\n**Złotozębni** (Goldtooth Tribe) – Talent: **Majętny**. Najbogatsze i najpotężniejsze plemię świata, prowadzone przez Nadtyrana Greasusa Złotozębnego; najwięcej Żelaznych Brzuchów w zbrojach wysadzanych klejnotami i szlachetnymi metalami.\n\n**Gromobrzuchy** (Thunderguts Tribe) – Talent: **Groźny**. Największe wymuszacze: zajmują całe miasta, wsie, a nawet twierdze orków dla okupu – i często po zapłacie i tak równają je z ziemią.\n\n**Skrzyżowane Maczugi** (Crossed Clubs) – Talent: **Urodzony Wojownik**. Najbardziej wojownicze, wystawiają najwięcej Ludojadów; słyną z dziwacznego ekwipunku z całego świata (arabskie turbany, maczugi z Badlandów, hełmy z czaszek jaszczurów).\n\n**Synowie Góry** (The Sons of the Mountain) – Talent: **Sokole Oko**. Najlepsi myśliwi – polują na najgroźniejsze i największe bestie.\n\n**Mistrzowie Uczty** (Feastmaster Tribe) – Talent: **Etykieta (Niziołki)**. Najlepiej odżywieni, jedzą najlepiej po Złotozębnych; mają wielu niziołkowych kucharzy – z przymusu, bo boją się „trafić do koryta”.\n\n**Skalne Czaszki** (Rock Skulls) – Talent: **Mocne Plecy**. Najtwardsi: urządzają zawody w bodzeniu głazów i rozłupywaniu skał głową. Znani z tępoty.\n\n**Krwiożłopy** (Blood Guzzlers) – Talent: **Odporny na (Trucizny)**. Słynni łowcy i zjadacze olbrzymich pająków z Doliny Pajęczyn – tak nawykli do jadu ofiar, że się na niego uodpornili.\n\n**Żelaznoskórzy** (Ironskin Tribe) – Talent: **Berserkerska Szarża**. Najzacieklejsi: czarne żelazne nabrzuszniki i szarże uchodzące za niepowstrzymane. Chwytają w bitwie jak najwięcej niewolników na sprzedaż krasnoludom Chaosu z Zharr Naggrund.\n\n**Lazarghowie** (The Lazarghs) – Talent: **Wytrwały**. Jedno z najstarszych i najstraszniejszych plemion, potomkowie pierwszego proroka Paszczy; żyją na smaganych wichrem, skażonych spaczeniem pustkowiach południowych Ziem Pradawnych Olbrzymów – są powykręcani i zdeformowani.\n\n**Zjadacze Gór** (Mountaineaters Tribe) – Talent: **Żelazny Żołądek**. Plemię Bauldiga Zjadacza Gór, słynne z jedzenia skał w imię charyzmatycznego wodza; najchętniej jedzą rasy podziemne – krasnoludy, skaveny, zielonoskórych.\n\n**Gryzoocy** (Eyebiter Tribe) – Talent: **Szybkobiegacz**. Najsłynniejsi rabusie szlaków kości słoniowej, srebra i przypraw: błyskawicznie napadają karawany między Starym Światem a Katajem i Indem i znikają, zanim nadciągną straże czy inne plemiona.",
+    "refs": [
+      { "src": "ogre", "page": 4, "from": "Ogre Legendary Tribe Traits" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "bron-ogre-tasak-rzeznika",
+    "title": "Tasak rzeźnika (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Cena": "4 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+5", "Zalety i Wady": "Przebijająca, Rąbiąca", "W źródle": "Butcher’s Cleaver", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+5**; Przebijająca, Rąbiąca. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Butcher’s Cleaver" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-ugryzienie",
+    "title": "Ugryzienie (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "–", "Obc.": "0", "Dostępność": "–", "Długość/Zasięg": "Osobista", "Obrażenia": "+BS+4", "Zalety i Wady": "–", "W źródle": "Bite", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+4**; –. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Bite" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-zelazna-piesc",
+    "title": "Żelazna pięść (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "3 ZK 8 s", "Obc.": "0", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Krótka", "Obrażenia": "+BS+4", "Zalety i Wady": "Parująca, Tarcza 1", "W źródle": "Ironfist", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+4**; Parująca, Tarcza 1. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Ironfist" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-cep-jatki",
+    "title": "Cep jatki (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Biała – Korbacz", "Cena": "3 ZK", "Obc.": "2", "Dostępność": "Rzadka", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+5", "Zalety i Wady": "Dekoncentrująca, Ogłuszająca, Plącząca", "W źródle": "Gore Flail", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+5**; Dekoncentrująca, Ogłuszająca, Plącząca. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Gore Flail" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-hak-na-bebechy",
+    "title": "Hak na bebechy (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Biała – Drzewcowa", "Cena": "5 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Bardzo długa", "Obrażenia": "+BS+4", "Zalety i Wady": "Przebijająca, Plącząca", "W źródle": "Gut Hook", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+4**; Przebijająca, Plącząca. Dwuręczny. Wywołuje Strach 3 u innych ogrów. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Gut Hook" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-glewia-na-ludzi",
+    "title": "Glewia na ludzi (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Biała – Drzewcowa", "Cena": "4 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość/Zasięg": "Bardzo długa", "Obrażenia": "+BS+5", "Zalety i Wady": "Parująca, Rąbiąca", "W źródle": "Man Glaive", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+5**; Parująca, Rąbiąca. Dwuręczna. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Man Glaive" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-maczuga-ludojada",
+    "title": "Maczuga Ludojada (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Biała – Dwuręczna", "Cena": "3 ZK", "Obc.": "2", "Dostępność": "Rzadka", "Długość/Zasięg": "Długa", "Obrażenia": "+BS+6", "Zalety i Wady": "Druzgocząca, Ogłuszająca, Ciężka", "W źródle": "Maneater Club", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+6**; Druzgocząca, Ogłuszająca, Ciężka. Dwuręczna. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Maneater Club" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-ogrzy-pistolet",
+    "title": "Ogrzy pistolet (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa", "Cena": "4 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość/Zasięg": "zasięg 50", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczna, Przeładowanie 3", "W źródle": "Ogre Pistol", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+9**; Niebezpieczna, Przeładowanie 3. Przerobiona rusznica. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Ogre Pistol" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-dzialo-harpunowe",
+    "title": "Działo harpunowe (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Zasięgowa – Kusza", "Cena": "14 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg 100", "Obrażenia": "+10", "Zalety i Wady": "Przebijająca, Przeładowanie 4", "W źródle": "Harpoon Gun", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+10**; Przebijająca, Przeładowanie 4. Dwuręczne. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Harpoon Gun" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-dzialo-olowiopluja",
+    "title": "Działo Ołowiopluja (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Zasięgowa – Inżynieryjna", "Cena": "200 ZK", "Obc.": "10", "Dostępność": "Egzotyczna", "Długość/Zasięg": "zasięg 50", "Obrażenia": "+10", "Zalety i Wady": "Odłamkowa 2, Przebijająca, Niebezpieczna, Przeładowanie 4", "W źródle": "Leadbelcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+10**; Odłamkowa 2, Przebijająca, Niebezpieczna, Przeładowanie 4. Dwuręczne. Może strzelać improwizowanym śrutem i prochem. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Leadbelcher" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "bron-ogre-lancuchowa-pulapka",
+    "title": "Łańcuchowa pułapka (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Zasięgowa – Oplątująca", "Cena": "5 s 6 p", "Obc.": "2", "Dostępność": "Powszechna", "Długość/Zasięg": "zasięg 6", "Obrażenia": "+BS+3", "Zalety i Wady": "Unieruchamiająca, Plącząca", "W źródle": "Chaintrap", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+3**; Unieruchamiająca, Plącząca. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Chaintrap" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "amunicja-ogre-harpun",
+    "title": "Harpun (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Amunicja", "Cena": "3 s", "Obc.": "1", "Dostępność": "Ograniczona", "Długość/Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "Nadziewająca, Przekłuwająca", "W źródle": "Harpoon", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **–**; Nadziewająca, Przekłuwająca. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Harpoon" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "amunicja-ogre-kula-armatnia",
+    "title": "Kula armatnia (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Kategoria": "Amunicja", "Cena": "1 ZK", "Obc.": "2", "Dostępność": "Ograniczona", "Długość/Zasięg": "jak broń", "Obrażenia": "+5", "Zalety i Wady": "Odłamkowa 2, Druzgocząca, Ogłuszająca", "W źródle": "Cannon Ball", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+5**; Odłamkowa 2, Druzgocząca, Ogłuszająca. Zaleta Ogłuszająca działa normalnie, ale zamiast Testu S liczy się Test US użytkownika. Broń Rozmiaru Duży – zob. zasady wyposażenia ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Cannon Ball" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "pancerz-ogre-nabrzusznik",
+    "title": "Ogrzy nabrzusznik (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Cena": "5 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Kara": "–", "Lokacja": "korpus", "PP": "3", "Zalety i Wady": "Wytrzymały, Wrażliwe punkty", "W źródle": "Ogre Gut-plate", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (korpus); Wytrzymały, Wrażliwe punkty. Wszystkie ogry poza Rzeźnikami muszą go nosić – inaczej spotykają je drwiny i zaczepki innych ogrów.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Gut-plate" }
+    ],
+    "see": ["ogre-wstep", "ogre-wyposazenie-zasady", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "ogre-wyposazenie-zasady",
+    "title": "Wyposażenie i Obciążenie ogrów (Ogre Kingdom)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["ogry", "obciążenie", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obciążenie działa jak w podręczniku (s. 293), z wyjątkami dla ogrów:\n- broń i sprzęt Rozmiaru Duży kosztują podwójnie (zakup, utrzymanie, naprawa);\n- ogrzy sprzęt ma dla istot Średnich podwójne Obc. i daje im −30 do WW lub US oraz −30 Zw; Mali nie mogą go używać;\n- przedmioty mniejsze niż ogrze ogr nosi za połowę Obc. – czyli może nieść dwa razy więcej niż niziołki, ludzie, krasnoludy i elfy (np. 400 monet albo dwie zwykłe bronie ręczne = 1 Obc.; nieparzyste w górę – miecz dwuręczny czy wielki topór ważą 2);\n- broń biała Rozmiaru Średni w łapie ogra ma Długość o stopień krótszą i −20 WW; broni zasięgowej Średniej ogr nie użyje (za duże palce), ale rusznikarz może ją przerobić (np. rusznica → ogrzy pistolet); pancerze Średnie i mniejsze są bezużyteczne.\n\n**Dostosowanie wyposażenia.** Część wyposażenia z podręcznika nie pasuje do ogrów (konie wierzchowe, przybory do charakteryzacji itp.) – zmień je lub pomiń, podobnie powiązane Umiejętności (np. Jeździectwo (Konie)). Ogry jeżdżą na wielkich bestiach – zamiast koni np. demigryf albo stwory z bestiariusza tego dodatku.",
+    "refs": [
+      { "src": "ogre", "page": 5, "from": "Ogre Trapping and Encumbrance Rules" }
+    ],
+    "see": ["ogre-wstep", "ai2-ogr-wyposazenie"]
+  },
+  {
+    "id": "ogre-rozmiar-duzy",
+    "title": "Postacie Rozmiaru Duży – zasady opcjonalne i balans (Ogre Kingdom)",
+    "category": "postac",
+    "kind": "zasada",
+    "topic": "ai2-ogr-rozmiar",
+    "tags": ["ogry", "rozmiar", "walka", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "WFRP jest elastyczne – MG może zmienić profesje, talenty i rzuty. Opcje łagodzące przewagę BG Rozmiaru Duży (pełne zasady Rozmiaru – podręcznik s. 341):\n- Żywotność (BS + 2×BWt) × 2, bez BSW;\n- bez Zalety Przebijająca za bycie o stopień większym od Średnich;\n- bez zasady Śmiertelnego Ciosu przy trafieniu celów Średnich;\n- istoty Średnie nie dostają automatycznie Strachu;\n- BG musi normalnie się wycofywać z walki wręcz z istotami Średnimi.\n\n**Zalety, które warto zachować:** przewaga w przeciwstawnych Testach S (i podobnych) z mniejszymi; premie do części Testów S (np. +20 zamiast Wymagającego) i Zastraszania – bandyta prędzej ucieknie przed ogrem niż przed krasnoludem; −2 PS dla przeciwników broniących się Walką Wręcz za każdy stopień Rozmiaru różnicy; Tupnięcie przeciw mniejszym i Cecha Ugryzienie.\n\n**Wady:** mniejszy przeciwnik ma +10 WW do trafienia; strzelający do dużego celu mają +20; surowsze kary do Skradania (ale skradanie nadal możliwe – wg MG); wozy, gospody, drzwi, sklepy i jaskinie dla mniejszych ras bywają za ciasne (kary np. do Powożenia).\n\n**Kultura i Status.** Status działa jak w podręczniku (s. 49–50), ale u ogrów „siła daje prawo”: najgrubszy jest najważniejszy. Ogr o wyższym BWt ma wobec chudszego ogra Status wyższy o Poziom i nie można mu się sprzeciwić; przy równym BWt porównaj Wt, przy równej – są równi. Nie dotyczy innych ras.",
+    "refs": [
+      { "src": "ogre", "page": 6, "from": "Size Large Optional Rules" },
+      { "src": "ogre", "page": 6, "from": "Ogre Culture & Status" }
+    ],
+    "see": ["ogre-wstep", "ai2-ogr-rozmiar"]
+  },
+  {
+    "id": "ogre-glod-i-kuchnia",
+    "title": "Ogrzy głód, jedzenie i gotowanie (Ogre Kingdom)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["ogry", "jedzenie", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Głód.** Każdy dzień bez jedzenia: Trudny (−10) Test Odporności. Pierwsza porażka: S i Wt −10 i Cecha Żarłoczny. Kolejne: pozostałe Cechy −10 i 2k10+BWt Obrażeń bez PP. Po ponad 3 dniach bez jedzenia ogr dostaje Szał Bojowy i próbuje zabić i zjeść najbliższą widoczną istotę – także sojusznika. Dziennie musi zjeść co najmniej tyle, ile waży: czterokrotność swojego Obc. (bez Talentów i wyposażenia). Każda dodatkowa porcja równa jego wadze zaspokaja głód na kolejny dzień.\n\n**Obc. jedzenia:** beczka piwa 2; zakupy/dzień 1; posiłek w gospodzie 1; racje na dzień 1. **Istoty wg Rozmiaru:** Drobny 1, Mały 2, Niewielki 5, Średni 10, Duży 20, Olbrzymi 40, Monstrualny 80.\n\n**Ogrze racje** – ogrze odpowiedniki jedzenia z podręcznika sprzedają tylko ogry (podwójna cena, niejadalne dla innych ras); jedna porcja zaspokaja dzienny głód.\n\n**Jadalne istoty.** Ogr zje każdą istotę – Porządku, Zniszczenia i Chaosu, od szkieletów, zombie i wampirów po demony zarazy Nurgla – bez kar i chorób, niezależnie od Cech stworzenia. Zjedzenie istoty z Cechą Spaczenie: Test Odporności (modyfikator wg MG) albo tyle Punktów Zepsucia, ile wynosi Wartość. Nie chroni przed truciznami i chorobami, ale zjedzenie zatrutej lub chorej istoty nie szkodzi.\n\n**Gotowanie.** Ogry to najsłynniejsi (i najstraszniejsi) kucharze świata: gulasz z krasnoluda z ziemniakami, szaszłyki z zielonoskórych, kluski z niziołków. Każdy PS w Teście Rzemiosła (Gotowanie) zwiększa Obc. (sytość) posiłku – np. 3 PS: zupa z orczej skóry syci na 13 Obc. zamiast 10.\n\n**Przepisy.** Spisany przepis (Czytanie/Pisanie – własne lub cudze) daje premię do Rzemiosła (Gotowanie) i prestiż; przepisy można kupić z książek kucharskich, a Wiedza (Przepisy) pozwala rozpoznać cudzy przepis po składnikach. Przepis ma: nazwę, składniki (mięso dowolnej istoty i ilość), przyprawy, przybory (kocioł, ruszt, garnki) i czas. Im więcej szczegółów, tym większa premia – np. zupa z orczej skóry z arabskimi przyprawami, świeżymi ziołami i językami zwierzoludzi: +40.\n\n**Przedsięwzięcie.** Między przygodami każdy ogr musi poświęcić jedno Przedsięwzięcie na zaspokojenie głodu; ogry urządzają konkursy jedzenia i gotowania (Przeciwstawne Testy Odporności przy jedzeniu i Rzemiosła (Gotowanie)) – wygrana to satysfakcja i może trochę pieniędzy z zakładów.\n\n**Ulubiona Przekąska** (psychologia każdego ogra): wybierz gatunek, którego najbardziej łakniesz (np. zwierzoludzie, zielonoskórzy, niziołki, skaveni) – jesteś odporny na jego Zastraszanie i Strach i atakujesz go jako pierwszego, aż padnie.",
+    "refs": [
+      { "src": "ogre", "page": 6, "from": "Ogre Hunger" },
+      { "src": "ogre", "page": 7, "from": "Food Encumbrance Scale" },
+      { "src": "ogre", "page": 7, "from": "Favorite Snack" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "kult-ogre-wielka-paszcza",
+    "title": "Wielka Paszcza – bóg ogrów (Ogre Kingdom)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["ogry", "religia", "kulty", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Siedziba": "brak", "Przywódca": "Skrag Rzeźnik", "Zakony": "brak", "Święta": "Wielka Uczta", "Księgi": "brak", "Symbol": "krąg postrzępionych zębów", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wielka Paszcza, pożerający bóg, to uosobienie nieskończonego głodu ogrów. Ma wiele mil szerokości; powstała, gdy Kataj przed tysiącami lat ściągnął kometę czystego spaczenia, by wybić sąsiadów-ogrów – zginęła większość ogrów, ale zrodziła się istota przekształcona ich lękami i żądzą władzy: nieskończone rzędy zębów, ciało od krańca do krańca świata i wszechogarniający głód. Przedstawiana jako krąg postrzępionych zębów ciągnących się w ciemność; leży na południowy wschód od Ziem Pradawnych Olbrzymów, za Górami Żałobnymi.\n\n**Wyznawcy.** Czczą ją wszystkie ogry; nawet te, które przyjęły obcych bogów, nieświadomie traktują ich jak zastępców Paszczy – nawet wyznawcy Mrocznych Bogów. Celem każdego ogra jest stać się jak najgrubszym i najpotężniejszym. Kult nie ma zakonów – są sadystyczni kapłani-Rzeźnicy, najczęściej wędrowni, kucharze i czarodzieje plemion. Nie noszą nabrzuszników (zaufanie do Paszczy), lecz zakrwawione fartuchy z przerażającymi przyborami.\n\n**Miejsca święte.** Świątynie i kapliczki w każdym plemieniu, placówce i wielu jaskiniach Gór Żałobnych: wielkie doły otoczone malowanymi kamieniami i amuletami, wypełnione mięsem i kośćmi zwierząt, potworów i ludzi. Najbliżej władzy nad Rzeźnikami i Mistrzami Rzezi jest Skrag Rzeźnik – Paszcza, Która Chodzi; jego imię budzi grozę nawet w Tyranach.\n\n**Pokuty:** brak – Paszcza żąda tylko, by jeść i tyć.\n\n**Nakazy:** jedz, pożeraj i tyj; jedz jak najbardziej niechlujnie; nigdy nie zostawiaj niedokończonego posiłku; zwycięzca pojedynku musi zjeść przeciwnika.\n\n**Opinie** (Golgfag Ludojad i inni): Reiklandczycy – „kościści, ale jest ich dużo i dobrze płacą”; krasnoludy – „twarde jak skały, smaczne, ale nie warte zachodu”; niziołki – „przepyszne – a jak ich nie jesz, to najlepsi kucharze”; wysokie elfy (Greasus Złotozębny) – „żylaste, z wyrafinowanym posmakiem; dobre do interesów, a jak nie zapłacą – wyborny deser”; leśne elfy – „najgorsza robota w życiu… nigdy więcej Athel Loren”; gnomy – „co to, na Paszczę, jest gnom?”.",
+    "refs": [
+      { "src": "ogre", "page": 8, "from": "Ogre Religion" }
+    ],
+    "see": ["ogre-wstep", "ai2-tradycja-wielkiej-paszczy", "profesja-ogre-rzeznik"]
+  },
+  {
+    "id": "talent-ogre-krew-boga-ognia",
+    "title": "Krew Boga Ognia (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Blood of the Fire God", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Krew Ognistej Gęby płynie w tobie jak rzeka magmy! Pełna odporność na Obrażenia od niemagicznego ognia (także zionięcia potworów); ignorujesz Stany Podpalenia. Kto lub co cię dotknie, zdaje Test Atletyki albo dostaje 1 Stan Podpalenia. Ale ataki wodą lub zimnem zadają ci podwójne Obrażenia, a kary w ulewie i śniegu są podwójne.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Blood of the Fire God" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "talent-ogre-juz-to-przerabialem",
+    "title": "Już to Przerabiałem (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "2", "Testy": "–", "W źródle": "Been There, Done That", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Szybko przyswajasz nowe style walki. Raz na sesję, gdy nie zdasz Testu przy Szkoleniu nowego Talentu bojowego spoza profesji (podręcznik s. 200), możesz odwrócić wynik, jeśli da sukces. Kara przy Szkoleniu Talentu spoza profesji to tylko −10 zamiast −20; z dwoma poziomami – bez kary.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Been There, Done That" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "talent-ogre-zeliwny-brzuch",
+    "title": "Żeliwny Brzuch (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "BWt", "Testy": "–", "W źródle": "Cast-iron Stomach", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ciało stwardniało w nieprzebitą warstwę mięśni, kości i tłuszczu: +1 PP na korpusie za poziom; na 3. poziomie korpus ma Zaletę Nieprzebijalny. Tych PP nie można uszkodzić. Działa tylko bez pancerza na korpusie.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Cast-iron Stomach" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "talent-ogre-nadzwyczajna-tusza",
+    "title": "Nadzwyczajna Tusza (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Extreme Girth", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Jesteś szczytem ogrzej siły i potęgi! Cecha Duży: +10 S i Wt, −5 Zw (to nie Rozwinięcia). Jesteś jednak większym celem – strzelający do ciebie mają +30 zamiast +20.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Extreme Girth" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "talent-ogre-zelazny-zoladek",
+    "title": "Żelazny Żołądek (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Iron Gut", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Możesz jeść dosłownie wszystko – kamień, metal, drewno, ziemię – po zdanym Wymagającym (+0) Teście Odporności, do dwukrotności swojego Obc. dziennie. Ugryzienie zyskuje Zaletę Rąbiąca. Taki „posiłek” nie zaspokaja głodu – wartość odżywcza jest marna.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Iron Gut" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "talent-ogre-ogien-w-butelce",
+    "title": "Ogień w Butelce (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "1", "Testy": "Mocna Głowa", "W źródle": "Fire in a Bottle", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ogr jest tak groźny jak to, co zje – i wypije! Akcją wypijasz całą ogrzą butelkę gorzały (Wymagający (+0) Test Mocnej Głowy) i wyrzygujesz ją jako płomienny oddech: od razu atak Zionięciem, jakbyś wydał 2 Przewagi na Cechę Zionięcie (podręcznik s. 338). Ogień; Obrażenia BWt + PS z Testu Mocnej Głowy.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Fire in a Bottle" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "talent-ogre-chaps-paszczy",
+    "title": "Chaps Paszczy (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "BS", "Testy": "Broń Biała (Bijatyka) przy Ugryzieniu", "W źródle": "Maw Chomp", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Szczęki jak u największych bestii Starego Świata: Ugryzienie +1 Obrażenie za poziom. Na 3. poziomie Trafienie Krytyczne Ugryzieniem leczy BS Ran.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Maw Chomp" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "talent-ogre-czysty-tluszcz",
+    "title": "Czysty Tłuszcz (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Pure Fat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Niezrównana tolerancja na najgorsze jady, toksyny i mikstury wrogów: odporność na wszystkie trucizny.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Pure Fat" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "talent-ogre-obronca-kurdupli",
+    "title": "Obrońca Kurdupli (talent, Ogre Kingdom)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Maks.": "BOgd", "Testy": "Ogłada wobec niziołków", "W źródle": "Stickin’ Up for the Little Guys", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Jesteś prawdziwym przyjacielem kurdupli: gdy niziołkowi sojusznicy są w promieniu BI metrów, masz +1 PS do Testów walki i Rzemiosła (Gotowanie) za każdego niziołka w zasięgu.",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Stickin’ Up for the Little Guys" }
+    ],
+    "see": ["ogre-wstep", "ogre-rasa"]
+  },
+  {
+    "id": "profesja-ogre-ludojad",
+    "title": "Ludojad (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-ludojad",
+    "tags": ["profesje", "ogry", "zasady domowe", "najemnicy"],
+    "places": [],
+    "groups": ["wojownicy", "ogry"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "ogr", "Ścieżka": "Najemnik (Srebro 1) → Ludojad (Srebro 3) → Weteran Ludojadów (Złoto 1) → Kapitan Ludojadów (Złoto 2)", "Schemat Cech": "WW, S, Zw – poziom 1; I – poziom 2; US – poziom 3; Ogd – poziom 4", "W źródle": "Ogre Maneater", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Weterani wielu kampanii w dalekich krainach – najemnicy bez równych, którzy przez dziesięciolecia zbierali blizny, bajdy, bogactwa, egzotyczny ekwipunek i umiejętności, zanim wrócili do Królestw Ogrów. Liczy się zapłata, nie wróg (choć czasem w kontrakcie są polegli wrogowie do zjedzenia). Przejmują kultury krain, w których walczą: Ludojad w Imperium nosi bryczesy, ostentacyjne pióro i pęk wielkich pistoletów; u wampirów – sztuczne kły; w dżunglach Południowych Krain – przepaskę, nabrzusznik i barwy wojenne. Działają w małych, zgranych grupach; łączy ich tylko rozdęte poczucie własnej wartości i łatwość miażdżenia słabszych. W domu nudzą plemię barwnymi opowieściami wojennymi (niektóre nawet prawdziwe); Tyrani chętnie ich zatrudniają do kluczowych ataków. Uparci – wolą walczyć do końca, bo uciekinierom się nie płaci.\n\n**1. Najemnik** (Mercenary) – Srebro 1\n- **Cechy:** WW, S, Zw\n- **Umiejętności:** Atletyka, Opanowanie, Odporność, Leczenie, Zastraszanie, Wiedza (Imperium), Broń Biała (dowolna), Nawigacja\n- **Talenty:** Żyłka Handlowa, Żelazna Szczęka, Obieżyświat, Urodzony Wojownik\n- **Wyposażenie:** kontrakt, broń ręczna, 3k10 s\n\n**2. Ludojad** (Maneater) – Srebro 3\n- **Cechy:** I\n- **Umiejętności:** Mocna Głowa, Hazard, Targowanie, Język (Mowa Bitewna), Broń Zasięgowa (dowolna), Rzemiosło (Piwowar lub Gotowanie)\n- **Talenty:** Hulaka, Dwie Bronie, Nieustępliwy, Obrońca Kurdupli\n- **Wyposażenie:** egzotyczne ubranie, fantazyjny kapelusz, 2k10 ZK\n\n**3. Weteran Ludojadów** (Maneater Veteran) – Złoto 1\n- **Cechy:** US\n- **Umiejętności:** Występy (Gawędziarstwo), Wycena, Plotkowanie, Język (dowolna)\n- **Talenty:** Oburęczność, Już to Przerabiałem, Ogień w Butelce, Strzelec Wyborowy\n- **Wyposażenie:** osobisty niziołkowy kucharz, dobra broń zasięgowa (dowolna), 10 butelek mocnego alkoholu, 10k10 ZK\n\n**4. Kapitan Ludojadów** (Maneater Captain) – Złoto 2\n- **Cechy:** Ogd\n- **Umiejętności:** Dowodzenie, Broń Biała (dowolna)\n- **Talenty:** Mistrz Walki, Nieustraszony (dowolna), Krzepki, Majętny\n- **Wyposażenie:** egzotyczna broń (dowolna), dobry nabrzusznik, mały oddział Ludojadów, 10k100 ZK\n\nFanowski wariant oficjalnego Ludojada z Archiwów Imperium II.",
+    "refs": [
+      { "src": "ogre", "page": 9, "from": "Ogre Maneater" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela", "profesja-ludojad"]
+  },
+  {
+    "id": "profesja-ogre-zelazny-brzuch",
+    "title": "Żelazny Brzuch (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "zasady domowe", "wojsko"],
+    "places": [],
+    "groups": ["wojownicy", "ogry"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "ogr", "Ścieżka": "Brzuszek (Srebro 1) → Żelazny Brzuch (Złoto 1) → Czempion Żelaznych Brzuchów (Złoto 2) → Władca Brzuchów (Złoto 3)", "Schemat Cech": "WW, S, SW – poziom 1; Zr – poziom 2; Wt – poziom 3; I – poziom 4", "W źródle": "Irongut", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ogry o najwyższym statusie w plemieniu, z najlepszą bronią i zbroją – twarda jak skała elita Tyrana. Walczą ogromną bronią dwuręczną (wielkie bułaty, głazy przykute do pni, gigantyczne maczugi), noszą okazałe nabrzuszniki i ciężkie płyty z różnych podbojów. Nie są wyraźnie silniejsi od innych, ale wybiera ich sam Tyran – bywa, że oddział to jego rodzina albo kompani od kufla; w bogatych plemionach Żelazne Brzuchy stanowią większość. Szarży Żelaznych Brzuchów prawie nic nie zatrzyma; ocalałych z jej impetu dobijają broń i okute stopy. Mówi się „to już sprawa Żelaznych Brzuchów”, gdy jest źle. Przekonani o własnej wyższości, która bierze się z konkursów jedzenia: zardzewiałe gwoździe, żwir, okute koła wozów, łańcuchy i zbroje – stąd legenda „Kiedy Bolgut się pochorował”. W bitwie nad Rzeką Magmy szarża Żelaznych Brzuchów przełamała hordę skavenów i dała ucztę z pieczonych w lawie szczuroludzi.\n\n**1. Brzuszek** (Gutling) – Srebro 1\n- **Cechy:** WW, S, SW\n- **Umiejętności:** Atletyka, Opanowanie, Unik, Odporność, Zastraszanie, Język (Mowa Bitewna), Broń Biała (Dwuręczna), Muzyka (Bęben)\n- **Talenty:** Musztra, Żelazny Żołądek, Tragarz, Niezwykle Odporny\n- **Wyposażenie:** puklerz, kolczuga\n\n**2. Żelazny Brzuch** (Irongut) – Złoto 1\n- **Cechy:** Zr\n- **Umiejętności:** Mocna Głowa, Hazard, Wiedza (Metalurgia), Broń Biała (Podstawowa), Percepcja, Rzemiosło (Kowalstwo)\n- **Talenty:** Wtargnięcie z Włamaniem, Berserkerska Szarża, Zimna Krew, Urodzony Wojownik\n- **Wyposażenie:** zbroja płytowa i hełm, tarcza\n\n**3. Czempion Żelaznych Brzuchów** (Irongut Champion) – Złoto 2\n- **Cechy:** Wt\n- **Umiejętności:** Plotkowanie, Leczenie, Sztuka Przetrwania, Kuglarstwo (Walka)\n- **Talenty:** Wściekły Atak, Mistrz Rzemiosła (Kowalstwo), Krzepki, Silny Cios\n- **Wyposażenie:** dobra broń biała (dowolna)\n\n**4. Władca Brzuchów** (Gutlord) – Złoto 3\n- **Cechy:** I\n- **Umiejętności:** Dowodzenie, Wiedza (Wojskowość)\n- **Talenty:** Cios Mierzony, Wytwórca (Kowalstwo), Nieugięty, Wódz\n- **Wyposażenie:** dobre narzędzia kowalskie, oddział Żelaznych Brzuchów",
+    "refs": [
+      { "src": "ogre", "page": 10, "from": "Irongut" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela"]
+  },
+  {
+    "id": "profesja-ogre-miazdzyciel",
+    "title": "Miażdżyciel (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "zasady domowe", "wojsko"],
+    "places": [],
+    "groups": ["wojownicy", "ogry"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "ogr", "Ścieżka": "Ogrzy Byk (Brąz 3) → Ogrzy Miażdżyciel (Srebro 4) → Ogrzy Osiłek (Złoto 2) → Ogrzy Tyran (Złoto 7)", "Schemat Cech": "WW, Wt, SW – poziom 1; S – poziom 2; I – poziom 3; Ogd – poziom 4", "W źródle": "Crusher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Byki to wszyscy dorośli ogrzy wojownicy plemienia – niemyta masa mięśni i tłuszczu, która w dużej liczbie płaszczy krajobraz, miasta i wsie. Proste stworzenia: wiedzą, czego chcą (władzy, szacunku, bogactwa, a przede wszystkim mięsa) i biorą to siłą; mają mentalność oprycha, którą powstrzyma tylko większa siła. **Osiłki** (Bruisers) to egzekutorzy i podwodzowie Tyrana: w zamian za pięści mają przywileje, w tym prawo do sprania każdego ogra, który nie trzyma linii, je za mało niechlujnie albo za dużo bawi się gnoblarami. Kto pokona Osiłka w bójce, zajmuje jego miejsce. Osiłek ustępuje rozmiarem i siłą tylko Tyranowi, często jest jego krewnym. **Tyrani** to bezwzględni władcy królestw plemiennych – najwięksi i najsilniejsi, zdolni powalić olbrzyma czy rozbić gołymi pięściami ufortyfikowaną bramę.\n\n**1. Ogrzy Byk** (Ogre Bull) – Brąz 3\n- **Cechy:** WW, Wt, SW\n- **Umiejętności:** Przekupstwo, Mocna Głowa, Hazard, Zastraszanie, Wiedza (Okolica), Broń Biała (Bijatyka), Broń Biała (Podstawowa), Kuglarstwo (Walka)\n- **Talenty:** Cios Poniżej Pasa, Żelazna Wola, Bardzo Silny, Urodzony Wojownik\n- **Wyposażenie:** znaki plemienia, k10 ogrzych racji\n\n**2. Ogrzy Miażdżyciel** (Ogre Crusher) – Srebro 4\n- **Cechy:** S\n- **Umiejętności:** Wspinaczka, Opanowanie, Język (Mowa Bitewna), Broń Biała (Dwuręczna), Nawigacja, Rzemiosło (dowolna)\n- **Talenty:** Berserkerska Szarża, Nieubłagany, Chaps Paszczy, Nieustępliwy\n- **Wyposażenie:** osobisty gnoblar lub niziołek, broń biała (dowolna)\n\n**3. Ogrzy Osiłek** (Ogre Bruiser) – Złoto 2\n- **Cechy:** I\n- **Umiejętności:** Odporność, Wiedza (Wojskowość), Broń Biała (Drzewcowa), Percepcja\n- **Talenty:** Szał Bojowy, Straszny, Wściekły Atak, Groźny\n- **Wyposażenie:** dobry nabrzusznik, broń biała (dowolna)\n\n**4. Ogrzy Tyran** (Ogre Tyrant) – Złoto 7\n- **Cechy:** Ogd\n- **Umiejętności:** Intuicja, Dowodzenie\n- **Talenty:** Władcza Postura, Nadzwyczajna Tusza, Twardziel, Wódz\n- **Wyposażenie:** nabrzusznik najwyższej jakości, duży oddział gnoblarskich niewolników, oddział Byków, mały oddział Osiłków, własne plemię, dobra broń biała (dowolna)",
+    "refs": [
+      { "src": "ogre", "page": 11, "from": "Crusher" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela"]
+  },
+  {
+    "id": "profesja-ogre-olowiopluj",
+    "title": "Ołowiopluj (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "zasady domowe", "broń prochowa"],
+    "places": [],
+    "groups": ["wojownicy", "ogry"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "ogr", "Ścieżka": "Dymopluj (Brąz 4) → Ołowiopluj (Srebro 2) → Hukopluj (Srebro 4) → Gromopięść (Złoto 1)", "Schemat Cech": "US, I, SW – poziom 1; Zr – poziom 2; Zw – poziom 3; Ogd – poziom 4", "W źródle": "Leadbelcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ciężka artyleria Królestw Ogrów – nazwa oznacza zarówno broń, jak i oddział. Ogry długo obrywały ogniem artylerii i nauczyły się ją podziwiać: duża, głośna, miażdżąca. Odlewać dział nie umieją, więc przez lata nosiły jak rusznice lufy zerwane z lawet na pobojowiskach (legendy plemienia Luźnego Zęba i armii Nuln czy Żelaznych Deptaczy pod Karak Unfirth). Dopiero handel z krasnoludami Chaosu dał lufy kute specjalnie dla nich. Ołowiopluje są nieliczni, brudni i obsesyjnie kochają zniszczenie i huk; ich twarze są opalone, w bliznach po prochu, z przepaskami i blachami przybitymi do twarzy – a nowicjusz bez okaleczeń jest wyśmiewany. Ładują lufy szuflami prochu, śrutem, gwoździami, ostrzami, czasem kulą armatnią albo głazem; lonty noszą przeciągnięte przez skórę głowy albo w zębach.\n\n**1. Dymopluj** (Smokebelcher) – Brąz 4\n- **Cechy:** US, I, SW\n- **Umiejętności:** Atletyka, Unik, Leczenie, Język (Mowa Bitewna), Wiedza (Prochowa), Broń Biała (Podstawowa), Muzyka (Bęben), Broń Zasięgowa (Prochowa)\n- **Talenty:** Pierwsza Pomoc, Artylerzysta, Tragarz, Dobrze Przygotowany\n- **Wyposażenie:** menażka, ogrzy pistolet (rusznica), k10 bandaży\n\n**2. Ołowiopluj** (Leadbelcher) – Srebro 2\n- **Cechy:** Zr\n- **Umiejętności:** Opanowanie, Odporność, Występy (Gawędziarstwo), Wiedza (Zbrojownictwo), Broń Zasięgowa (Materiały Wybuchowe), Rzemiosło (Rusznikarstwo)\n- **Talenty:** Błyskawiczny Strzał, Szybkobiegacz, Żelazny Żołądek, Strzelec Wyborowy\n- **Wyposażenie:** przepisy na bomby, blizny na twarzy, narzędzia rusznikarskie\n\n**3. Hukopluj** (Boombelcher) – Srebro 4\n- **Cechy:** Zw\n- **Umiejętności:** Zastraszanie, Nawigacja, Percepcja, Broń Zasięgowa (Inżynieryjna)\n- **Talenty:** Celny Strzał, Wytwórca (Materiały Wybuchowe), Mistrz Rzemiosła (Rusznikarstwo), Szybkie Przeładowanie\n- **Wyposażenie:** działo Ołowiopluja, blizny po odłamkach, 3 kule armatnie\n\n**4. Gromopięść** (Thunderfist) – Złoto 1\n- **Cechy:** Ogd\n- **Umiejętności:** Powożenie, Wycena\n- **Talenty:** Mistrz Rzemiosła (Materiały Wybuchowe), Snajper, Morderczy Atak, Strzał Przebijający\n- **Wyposażenie:** oddział Ołowioplujów",
+    "refs": [
+      { "src": "ogre", "page": 12, "from": "Leadbelcher" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela"]
+  },
+  {
+    "id": "profesja-ogre-jezdziec-klow-zaloby",
+    "title": "Jeździec Kłów Żałoby (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "zasady domowe", "jeździectwo", "wierzchowce"],
+    "places": [],
+    "groups": ["wojownicy", "ogry"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "ogr", "Ścieżka": "Poskramiacz (Brąz 3) → Jeździec Kłów Żałoby (Srebro 2) → Miażdżyciel na Kle Żałoby (Srebro 5) → Jeździec Nosorożnika (Złoto 2)", "Schemat Cech": "S, I, Zw – poziom 1; WW – poziom 2; SW – poziom 3; Ogd – poziom 4", "W źródle": "Mournfang Cavalry", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Najcięższa jazda świata – siła uderzeniowa, która szarżą kosi całe formacje. Ogry szanują kły żałoby (mournfangi) za to, że gryzą i tną nawet z martwym mózgiem; przez stulecia każda próba ich ujarzmienia kończyła się śmiercią lub kalectwem, więc złapanie własnego stało się obrzędem dorosłości. Młody ogr z własnym wierzchowcem zbije fortunę jako najemnik – co wiosnę grupki śmiałków z górnych stoków sprzedają usługi. **Jeźdźcy nosorożników** są rzadsi: nosorożniki są ogromne, uparte i niedowidzą. Aspirant poluje na młodego nosorożnika podczas krwawego starcia o przywództwo w stadzie, atakuje go, gdy ten walczy w agonii, a potem nie schodzi z siodła i steruje maczugą, aż ogłuszony zwierzak przywyknie do jeźdźca.\n\n**1. Poskramiacz** (Tamer) – Brąz 3\n- **Cechy:** S, I, Zw\n- **Umiejętności:** Atletyka, Opieka nad Zwierzętami, Urok Zwierząt, Odporność, Leczenie, Wiedza (Bestie), Broń Biała (Kawaleryjska), Jeździectwo (Kły Żałoby)\n- **Talenty:** Z Bata, Szybki Refleks, Tragarz, Urodzony Wojownik\n- **Wyposażenie:** skórzana kurta, kolczuga (koszula), kieł żałoby\n\n**2. Jeździec Kłów Żałoby** (Mournfang Cavalryman) – Srebro 2\n- **Cechy:** WW\n- **Umiejętności:** Tresura (Kły Żałoby), Opanowanie, Unik, Język (Mowa Bitewna), Zastraszanie, Broń Biała (dowolna)\n- **Talenty:** Przyjaciel Bestii, Groźny, Obieżyświat, Silny Cios\n- **Wyposażenie:** kropierz z siodłem i uprzężą, broń biała (dowolna), zbroja płytowa i hełm z pióropuszem\n\n**3. Miażdżyciel na Kle Żałoby** (Mournfang Crusher) – Srebro 5\n- **Cechy:** SW\n- **Umiejętności:** Charyzma, Mocna Głowa, Dowodzenie, Wiedza (Wojskowość)\n- **Talenty:** Nieustraszony (dowolna), Waleczne Serce, Niewzruszony, Wódz\n- **Wyposażenie:** mały oddział jazdy na kłach żałoby\n\n**4. Jeździec Nosorożnika** (Rhinox Cavalryman) – Złoto 2\n- **Cechy:** Ogd\n- **Umiejętności:** Wiedza (Potwory), Jeździectwo (Nosorożnik)\n- **Talenty:** Żelazna Wola, Rozbrojenie, Krzepki, Morderczy Atak\n- **Wyposażenie:** kropierz nosorożnika, nosorożnik z siodłem i uprzężą",
+    "refs": [
+      { "src": "ogre", "page": 13, "from": "Mournfang Cavalry" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela"]
+  },
+  {
+    "id": "profesja-ogre-ogrzy-lowca",
+    "title": "Ogrzy Łowca (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "zasady domowe", "łowiectwo", "dzicz"],
+    "places": [],
+    "groups": ["wedrowcy", "ogry"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "ogr", "Ścieżka": "Zbieracz (Brąz 2) → Ogrzy Łowca (Brąz 4) → Pogromca Bestii (Brąz 5) → Jeździec Bestii (Srebro 2)", "Schemat Cech": "US, S, SW – poziom 1; Zw – poziom 2; WW – poziom 3; Int – poziom 4", "W źródle": "Hunter", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Samotni wędrowcy, odszczepieńcy albo wygnańcy z plemienia; ci, co przeżyją, stają się niezależnymi wojownikami i przebiegłymi tropicielami bestii – łatwo z łowcy stać się zwierzyną. Chronią się przed mrozem warstwami skór, noszą cały arsenał broni, pułapek i noży do skórowania; zabijają bestie w biegu i z dystansu. Wspinają się na szczyty za rannym mamutem czy nosorożnikiem. Wracają na święta z wielkimi zdobyczami i opowieściami – są mile widziani, po czym znów odchodzą w góry. Ozdabiają się kłami, pazurami i czaszkami bestii zabitych i zjedzonych w pojedynkę, na brzuchu – czaszka wielkiej bestii. Na cześć pierwszego Łowcy, Jhareda Czerwonego, trzymają szablokły do tropienia. Muszą szybko nauczyć się unikać lodowego oddechu mroźnego smoka i trafiać włócznią kła żałoby.\n\n**1. Zbieracz** (Gatherer) – Brąz 2\n- **Cechy:** US, S, SW\n- **Umiejętności:** Opanowanie, Unik, Odporność, Leczenie, Wiedza (Bestie), Broń Biała (Drzewcowa), Broń Zasięgowa (Miotana), Tropienie\n- **Talenty:** Twardziel, Włóczykij, Tragarz, Doświadczony Wędrowiec (dowolna)\n- **Wyposażenie:** kościane amulety, 5 włóczni do rzucania, k10 ogrzych racji\n\n**2. Ogrzy Łowca** (Ogre Hunter) – Brąz 4\n- **Cechy:** Zw\n- **Umiejętności:** Opieka nad Zwierzętami, Atletyka, Wiedza (Potwory), Sztuka Przetrwania, Broń Zasięgowa (Kusze), Skradanie (Wieś)\n- **Talenty:** Celny Strzał, Szybkobiegacz, Sokole Oko, Wstrzemięźliwy\n- **Wyposażenie:** naszyjnik z kości, broń dwuręczna\n\n**3. Pogromca Bestii** (Beast Slayer) – Brąz 5\n- **Cechy:** WW\n- **Umiejętności:** Zastraszanie, Intuicja, Percepcja, Sekretne Znaki (Myśliwi)\n- **Talenty:** Prosto Między Oczy, Nieustraszony (Potwory), Nieugięty, Zabójca\n- **Wyposażenie:** płaszcz ze skóry, kościany pióropusz, trofeum z potwora, oswojony szablokieł\n\n**4. Jeździec Bestii** (Beast Rider) – Srebro 2\n- **Cechy:** Int\n- **Umiejętności:** Wiedza (Mroczne Krainy), Jeździectwo (Kamieniorożec lub Gromokieł)\n- **Talenty:** Żelazna Szczęka, Urodzony w Siodle, Krzepki, Snajper\n- **Wyposażenie:** kamieniorożec lub gromokieł z siodłem i uprzężą",
+    "refs": [
+      { "src": "ogre", "page": 14, "from": "Hunter" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela"]
+  },
+  {
+    "id": "profesja-ogre-ognisty-brzuch",
+    "title": "Ognisty Brzuch (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "ogry", "zasady domowe", "magia", "kapłani"],
+    "places": [],
+    "groups": ["uczeni", "ogry"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "ogr", "Ścieżka": "Ognisty Bebech (Brąz 3) → Ognisty Brzuch (Srebro 5) → Arcykapłan Ognistych Brzuchów (Złoto 1) → Awatar Ognistej Gęby (Złoto 2)", "Schemat Cech": "WW, Wt, SW – poziom 1; Int – poziom 2; Ogd – poziom 3; I – poziom 4", "W źródle": "Firebelly", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ryczący, płonący kapłani Ognistej Gęby – największego wulkanu Gór Żałobnych, czczonego obok Wielkiej Paszczy. Gadatliwi, skorzy do śmiechu i gniewu, chętnie przyjmowani w każdym plemieniu. Kandydaci przechodzą Próbę Płomienia: zjadają kocioł curry z ognistych ropuch i diabelskiej papryki, połykają w całości ognistego żuka wielkości konia pociągowego, a na koniec spuszczani na łańcuchach do krateru zaczerpują czaszką lawy i wypijają ją jednym haustem – przeżywają tylko pobłogosławieni. Nowi kapłani pojawiają się kilka razy na dekadę, zwykle przy wielkich erupcjach – to znak do wojny z krainami słabych. Odporni na ogień, zieją płomieniem i rzucają ogniste zaklęcia; krwawią magmą, a przy każdym wybuchu wzdęć otacza ich wieniec płomieni.\n\n**1. Ognisty Bebech** (Firegut) – Brąz 3\n- **Cechy:** WW, Wt, SW\n- **Umiejętności:** Splatanie Magii (Aqshy), Odporność, Język (Magiczny), Wiedza (Teologia), Broń Biała (Bijatyka), Broń Biała (Drzewcowa), Sztuka Przetrwania, Muzyka (Bęben)\n- **Talenty:** Berserkerska Szarża, Ruchliwe Dłonie, Czysty Tłuszcz, Obieżyświat\n- **Wyposażenie:** tatuaże Ognistej Gęby, kij\n\n**2. Ognisty Brzuch** (Firebelly) – Srebro 5\n- **Cechy:** Int\n- **Umiejętności:** Opanowanie, Plotkowanie, Nawigacja, Kuglarstwo (Taniec Plemienny), Rzemiosło (Amulety), Rzemiosło (Gotowanie)\n- **Talenty:** Zmysł Magii, Magia Tajemna (Ogień), Etykieta (Ogry), Percepcja Magiczna\n- **Wyposażenie:** kocioł, maska Ognistego Brzucha\n\n**3. Arcykapłan Ognistych Brzuchów** (Firebelly High Priest) – Złoto 1\n- **Cechy:** Ogd\n- **Umiejętności:** Wiedza (dowolna), Percepcja, Kuglarstwo (Zianie Ogniem), Modlitwa\n- **Talenty:** Cios Poniżej Pasa, Wykrywanie Magii, Błyskotliwość, Odporność Psychiczna\n- **Wyposażenie:** chata Ognistego Brzucha, aspirant\n\n**4. Awatar Ognistej Gęby** (Avatar of the Fire Mouth) – Złoto 2\n- **Cechy:** I\n- **Umiejętności:** Zastraszanie, Intuicja\n- **Talenty:** Krew Boga Ognia, Straszny, Precyzyjne Inkantowanie, Mag Bitewny\n- **Wyposażenie:** magiczny nabrzusznik, relikwia",
+    "refs": [
+      { "src": "ogre", "page": 15, "from": "Firebelly" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela"]
+  },
+  {
+    "id": "profesja-ogre-rzeznik",
+    "title": "Rzeźnik (Ogre Kingdom)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-ogrzy-rzeznik",
+    "tags": ["profesje", "ogry", "zasady domowe", "magia", "kapłani"],
+    "places": [],
+    "groups": ["uczeni", "ogry"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "ogr", "Ścieżka": "Nowicjusz (Brąz 3) → Rzeźnik (Złoto 1) → Arcykapłan Rzeźników (Złoto 2) → Mistrz Rzezi (Złoto 3)", "Schemat Cech": "WW, Zr, SW – poziom 1; Int – poziom 2; I – poziom 3; Wt – poziom 4", "W źródle": "Butcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ustępują władzą tylko Tyranom: duchowi i magiczni przedstawiciele plemienia i boga, a zarazem pierwsi kucharze. Przez rytualne przyrządzanie i jedzenie mięsa przekuwają część wiecznego głodu Paszczy w magię – wzmacniają mięśnie i skórę towarzyszy, łamią wrogom kości, otwierają pod nimi ziemię. W obozie lepiej nie podchodzić – palce i całe kończyny bywają „dodatkowymi składnikami”. Grubsi i brudniejsi od innych, obwieszeni mięsem, hakami, tasakami i tłuczkami (czasem wbitymi w skórę); jedyni, którzy nie noszą nabrzusznika. Dziecko z odpowiednimi znakami Rzeźnik naznacza ugryzieniem w brzuch i tuczy; nauka obejmuje jedzenie zgniłego mięsa i trucizn, mielenie kości i wiedzę, które części zjeść dla jakiej magii. Niektórzy skłaniają się ku magii bestii, niebios (wizje ognistej komety) albo śmierci.\n\n**1. Nowicjusz** (Novitiate) – Brąz 3\n- **Cechy:** WW, Zr, SW\n- **Umiejętności:** Splatanie Magii (dowolny Wiatr), Opanowanie, Język (Magiczny), Wiedza (Wielka Paszcza), Broń Biała (Podstawowa), Broń Biała (Bijatyka), Modlitwa, Rzemiosło (Gotowanie)\n- **Talenty:** Żeliwny Brzuch, Chaps Paszczy, Magia Prosta, Czysty Tłuszcz\n- **Wyposażenie:** fartuch, hak rzeźnicki (broń ręczna)\n\n**2. Rzeźnik** (Butcher) – Złoto 1\n- **Cechy:** Int\n- **Umiejętności:** Mocna Głowa, Odporność, Zastraszanie, Wiedza (Anatomia), Sztuka Przetrwania, Broń Biała (Drzewcowa)\n- **Talenty:** Zmysł Magii, Magia Tajemna (Bestii, Śmierci, Wielkiej Paszczy lub Niebios), Dwie Bronie, Percepcja Magiczna\n- **Wyposażenie:** tasak rzeźnika, kocioł, przybory kuchenne\n\n**3. Arcykapłan Rzeźników** (Butcher High Priest) – Złoto 2\n- **Cechy:** I\n- **Umiejętności:** Intuicja, Język (Mootlandzki), Wiedza (Przepisy), Percepcja\n- **Talenty:** Wytwórca (Gotowanie), Straszny, Mistrz Rzemiosła (Gotowanie), Morderczy Atak\n- **Wyposażenie:** uczeń Rzeźnika, przybory kuchenne najwyższej jakości\n\n**4. Mistrz Rzezi** (Slaughtermaster) – Złoto 3\n- **Cechy:** Wt\n- **Umiejętności:** Dowodzenie, Wiedza (Wojskowość)\n- **Talenty:** Biczownik, Precyzyjne Inkantowanie, Wykrywanie Magii, Błyskotliwość\n- **Wyposażenie:** ogromny kocioł, relikwia\n\nFanowski wariant oficjalnego Ogrzego Rzeźnika z Archiwów Imperium II.",
+    "refs": [
+      { "src": "ogre", "page": 16, "from": "Butcher" }
+    ],
+    "see": ["ogre-wstep", "ogre-profesje-tabela", "profesja-ogrzy-rzeznik"]
+  },
+  {
+    "id": "ogre-tradycja-wielkiej-paszczy",
+    "title": "Tradycja Wielkiej Paszczy – zasady (Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "ai2-tradycja-wielkiej-paszczy",
+    "tags": ["magia", "tradycje magii", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Znana uczonym Starego Świata jako „szamańskie wiktuały”, gastromancja, taumatofagia, korpomancja albo po prostu magia bebechów – zupełnie inna niż sztuki tajemne ludzi. Rzeźnicy pożerają części ofiar, a te działają jak fetysze przewodzące surową moc Wielkiej Paszczy – stąd wyglądają jak chodzące spiżarnie. To bardziej cud niż nauka tajemna: zamiast splatać Wiatry, Rzeźnik wzywa moc boga przez ognisko.\n\n**Wiedza Tradycji:** przed rzuceniem możesz poświęcić kilka składników – każdy dodatkowy daje +10 do następnego Testu Splatania lub rzucania. Po każdym udanym rzuceniu Rzeźnik odzyskuje BWt Ran. Rzeźnik nie może nosić nabrzusznika – inaczej −3 PS do Splatania i Języka (Magicznego), a inni Rzeźnicy uznają go za heretyka.\n\n**Składniki:** mięso, kości i ciało – skóra, kości, narządy, tłuszcz i kończyny zwierząt lub potworów, zjadane przy rzucaniu.\n\nZaklęcia: Kościochrup, Bykożerca, Zębokrusz, Mózgożer, Wnętrzności Trolla, Paszcza, Uczta Poległych, Wysysanie Rdzenia. Oficjalną wersję podają Archiwa Imperium II.",
+    "refs": [
+      { "src": "ogre", "page": 17, "from": "Lore of the Great Maw" }
+    ],
+    "see": ["ogre-wstep", "ai2-tradycja-wielkiej-paszczy", "profesja-ogre-rzeznik"]
+  },
+  {
+    "id": "zaklecie-ogre-kosciochrup",
+    "title": "Kościochrup (zaklęcie – Wielka Paszcza, Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "8", "Zasięg": "SW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Bonecrusher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rzeźnik wsypuje do paszczy garść żeber, czaszek i kości udowych i chrupie je, przeklinając wrogów – ich kości łamią się z trzaskiem. Pocisk magiczny o Obrażeniach +8. Jeśli cel straci Rany, Wymagający (+0) Test Odporności albo Złamanie (pomniejsze) w trafionej lokacji; porażka o 6 PS lub więcej – Złamanie (poważne). Za każde +3 PS możesz podnieść Trudność Testu o stopień (maks. −30).\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
+    "refs": [
+      { "src": "ogre", "page": 17, "from": "Bonecrusher" }
+    ],
+    "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
+  },
+  {
+    "id": "zaklecie-ogre-bykozerca",
+    "title": "Bykożerca (zaklęcie – Wielka Paszcza, Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "7", "Zasięg": "Ty", "Cel": "obszar (BWt metrów)", "Czas": "BWt Rund", "W źródle": "Bullgorger", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rzeźnik łapczywie pożera serce byka nosorożnika lub kła żałoby i promieniuje surową żywotnością tak godnej ofiary. Sojusznicy w zasięgu: S +5 i +1 poziom Talentu Silny Cios; +5 S za każde +3 PS.\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
+    "refs": [
+      { "src": "ogre", "page": 17, "from": "Bullgorger" }
+    ],
+    "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
+  },
+  {
+    "id": "zaklecie-ogre-zebokrusz",
+    "title": "Zębokrusz (zaklęcie – Wielka Paszcza, Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "7", "Zasięg": "Ty", "Cel": "obszar (BWt metrów)", "Czas": "BWt Rund", "W źródle": "Toothcracker", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rzeźnik zjada bryłę granitu łamiącą zęby i przekazuje braciom wytrzymałość skały i gór. Sojusznicy w zasięgu: Wt +5 i +1 poziom Talentu Krzepki; +5 Wt za każde +3 PS.",
+    "refs": [
+      { "src": "ogre", "page": 17, "from": "Toothcracker" }
+    ],
+    "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
+  },
+  {
+    "id": "zaklecie-ogre-mozgozer",
+    "title": "Mózgożer (zaklęcie – Wielka Paszcza, Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "6", "Zasięg": "Ty", "Cel": "specjalny", "Czas": "BS Rund", "W źródle": "Braingobbler", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rzeźnik zdejmuje z haka uciętą głowę, przegryza czaszkę i pożera szary przysmak, rzucając najgorsze koszmary ofiary w umysły wrogów. Zyskuje Cechę Groza 1; Wartość +1 za każde +2 PS.\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
+    "refs": [
+      { "src": "ogre", "page": 17, "from": "Braingobbler" }
+    ],
+    "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
+  },
+  {
+    "id": "zaklecie-ogre-wnetrznosci-trolla",
+    "title": "Wnętrzności Trolla (zaklęcie – Wielka Paszcza, Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "10", "Zasięg": "SW metrów", "Cel": "specjalny", "Czas": "BWt Rund", "W źródle": "Trollguts", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przełknięcie toksycznych, odrażających trzewi trolla nie jest łatwe, ale przenosi nadprzyrodzoną regenerację bestii: rany ogrów zrastają się na oczach osłupiałych wrogów. Ty albo sojusznik zyskuje Cechę Regeneracja; za każde +3 PS kolejny sojusznik.\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
+    "refs": [
+      { "src": "ogre", "page": 17, "from": "Trollguts" }
+    ],
+    "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
+  },
+  {
+    "id": "zaklecie-ogre-paszcza",
+    "title": "Paszcza (zaklęcie – Wielka Paszcza, Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "14", "Zasięg": "SW metrów", "Cel": "obszar (BWt metrów)", "Czas": "BWt Rund", "W źródle": "The Maw", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Pożerając większą część dużej bestii, Rzeźnik przyzywa samą Wielką Paszczę: ziemia rozwiera się pod wrogami w bezdenną jamę z zębami, kłapiącą w oczekiwaniu na posiłek. Pocisk magiczny – wszyscy w obszarze: Obrażenia +12 ignorujące pancerz; kto straci Rany, zdaje Trudny (−10) Test Atletyki albo dostaje 3 Stany Krwawienia. Kto zaczyna Turę w Paszczy, jest Powalony, dopóki nie wyjdzie z obszaru albo zaklęcie się nie skończy. Na koniec wróg najbliżej środka zdaje Trudny (−20) Test Atletyki albo zostaje wciągnięty i natychmiast pożarty (tylko Rozmiar Duży lub mniejszy).\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
+    "refs": [
+      { "src": "ogre", "page": 17, "from": "The Maw" }
+    ],
+    "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
+  },
+  {
+    "id": "zaklecie-ogre-uczta-poleglych",
+    "title": "Uczta Poległych (zaklęcie – Wielka Paszcza, Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "6", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW Rund", "W źródle": "Feast of the Fallen", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rzeźnik smaruje tasak mieszaniną własnej krwi i krwi wroga, by jedna karmiła drugą. Tasak zyskuje Zalety Druzgocząca i Magiczna.\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
+    "refs": [
+      { "src": "ogre", "page": 17, "from": "Feast of the Fallen" }
+    ],
+    "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
+  },
+  {
+    "id": "zaklecie-ogre-wysysanie-rdzenia",
+    "title": "Wysysanie Rdzenia (zaklęcie – Wielka Paszcza, Ogre Kingdom)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "ogry", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry", "magowie"],
+    "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "8", "Zasięg": "Ty", "Cel": "obszar (Wt metrów)", "Czas": "BWt Rund", "W źródle": "Spinemarrow", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rzeźnik unosi zakrwawiony kręgosłup i wysysa krew i szpik, wzmacniając towarzyszy: +1 poziom Talentu Nieustraszony (Wszystko).",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Spinemarrow" }
+    ],
+    "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
+  },
+  {
+    "id": "stworzenie-ogre-gnoblar",
+    "title": "Gnoblar (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Gnoblar", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | 25 | 30 | 30 | 20 | 35 | 30 | 15 | 15 | 20 | 10 |\n\n**Cechy:** Zakażony, Widzenie w Ciemności, Broń +7\n\n**Opcjonalne:** Mieszkaniec Lasu, Choroba, Strzelanie +5 (25), Mały (Rozmiar), Rój",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Gnoblar" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-kamienioroziec",
+    "title": "Kamieniorożec (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Stonehorn", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 60 | -- | 65 | 65 | 30 | 25 | -- | 10 | 30 | -- | 84 |\n\n**Cechy:** Pancerz 5, Wojowniczy, Zwierzęcy, Duży, Nie do Zdarcia, Rogi +10, Żarłoczny, Widzenie w Ciemności, Długi Krok, Rozmiar (Olbrzymi), Terytorialny, Broń +10\n\n**Opcjonalne:** Czempion, Choroba, Elita, Szał Bojowy, Twardziel, Zakażony, Staje Dęba, Twardy, Wyszkolony (Magia, Wierzchowiec, Bojowy)",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Stonehorn" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-gromokiel",
+    "title": "Gromokieł (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Thundertusk", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | 45 | 60 | 60 | 25 | 25 | -- | 10 | 25 | -- | 76 |\n\n**Cechy:** Pancerz 3, Zwierzęcy, Duży, Zionięcie +12 (Zimno), Rogi (kły) +8, Widzenie w Ciemności, Rozmiar (Olbrzymi), Długi Krok, Wyszkolony (Ujeżdżony, Wierzchowiec, Bojowy), Broń +9\n\n**Opcjonalne:** Wojowniczy, Czempion, Choroba, Elita, Szał Bojowy, Twardziel, Staje Dęba, Terytorialny, Wyszkolony (Pociągowy, Wierzchowiec, Bojowy)",
+    "refs": [
+      { "src": "ogre", "page": 18, "from": "Thundertusk" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-kiel-zaloby",
+    "title": "Kieł Żałoby (mournfang) (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Mournfang", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 40 | -- | 45 | 40 | 40 | 35 | -- | 15 | 20 | -- | 28 |\n\n**Cechy:** Pancerz 1, Zwierzęcy, Duży, Ugryzienie +8, Furia, Rogi (kły) +8, Widzenie w Ciemności, Płochliwy, Rozmiar (Duży), Długi Krok, Broń +8\n\n**Opcjonalne:** Wojowniczy, Czempion, Sprytny, Choroba, Elita, Szybki, Szał Bojowy, Twardziel, Zakażony, Staje Dęba, Terytorialny, Tropiciel, Wyszkolony (Ujeżdżony, Stróżujący, Wierzchowiec, Bojowy)",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Mournfang" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-nosoroznik",
+    "title": "Nosorożnik (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "topic": "ai2-nosoroznik",
+    "tags": ["ogry", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Rhinox", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | -- | 55 | 65 | 20 | 25 | -- | 5 | 30 | -- | 40 |\n\n**Cechy:** Pancerz 4, Wojowniczy, Zwierzęcy, Duży, Rogi +10, Widzenie w Ciemności, Rozmiar (Duży), Broń +10\n\n**Opcjonalne:** Czempion, Elita, Szał Bojowy, Twardziel, Staje Dęba, Terytorialny, Twardy, Wyszkolony (Pociągowy, Magia, Wierzchowiec, Bojowy)",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Rhinox" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz", "ai2-nosoroznik"]
+  },
+  {
+    "id": "stworzenie-ogre-szablokiel",
+    "title": "Szablokieł (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Sabertusk", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 55 | -- | 40 | 45 | 55 | 50 | -- | 15 | 10 | -- | 26 |\n\n**Cechy:** Mieszkaniec Lasu, Zwierzęcy, Ugryzienie +8, Szał Bojowy, Rogi (kły) +8, Widzenie w Ciemności, Płochliwy, Rozmiar (Duży), Długi Krok, Terytorialny, Tropiciel, Broń +8\n\n**Opcjonalne:** Choroba, Zakażony, Wyszkolony (Ujeżdżony, Aportowanie, Stróżujący, Magia, Bojowy)",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Sabertusk" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-yhetee",
+    "title": "Yhetee (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Yhetee", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 45 | 40 | 55 | 45 | 40 | 35 | -- | 15 | 40 | -- | 34 |\n\n**Cechy:** Pancerz 2, Wojowniczy, Zionięcie +10 (Zimno), Dekoncentrujący, Strach 3, Furia, Magiczny, Widzenie w Ciemności, Rozmiar (Duży), Długi Krok, Terytorialny, Broń +9\n\n**Opcjonalne:** Siłacz, Czempion, Choroba, Elita, Szał Bojowy, Twardziel, Zakażony",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Yhetee" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-gorger",
+    "title": "Gorger (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Gorger", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | -- | 60 | 55 | 30 | 60 | -- | 10 | 35 | -- | 38 |\n\n**Cechy:** Pancerz 1, Wojowniczy, Zwierzęcy, Ugryzienie +10, Skoczny, Widzenie w Mroku, Choroba, Szał Bojowy, Rozmiar (Duży), Skryty, Terytorialny, Tropiciel, Wspinacz, Broń +10\n\n**Opcjonalne:** Nie do Zdarcia, Duży, Czempion, Twardziel, Zakażony",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Gorger" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-ogr",
+    "title": "Ogr (podstawowy) (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "W źródle": "Ogre", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 30 | 20 | 45 | 45 | 10 | 25 | 20 | 20 | 30 | 20 | 30 |\n\n**Cechy:** Pancerz 1, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +8\n\n**Opcjonalne:** Wojowniczy, Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Ogre" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz", "stwor-ogry"]
+  },
+  {
+    "id": "stworzenie-ogre-ogrzy-byk",
+    "title": "Ogrzy Byk (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Brąz 3", "W źródle": "Ogre Bull", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 40 | 20 | 50 | 55 | 10 | 25 | 20 | 20 | 35 | 20 | 36 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Cios Poniżej Pasa, Żelazna Wola, Odporność Psychiczna, Niezwykle Odporny, Bardzo Silny, Urodzony Wojownik\n\n**Umiejętności:** Przekupstwo 30, Mocna Głowa 60, Hazard 25, Zastraszanie 55, Broń Biała (Bijatyka) 50, Broń Biała (Podstawowa) 50, Kuglarstwo (Walka) 35\n\n**Cechy:** Pancerz 3 (półpłyty), Ugryzienie +9, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +9 (topór lub miecz)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Czempion, Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Ogre Bull" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-ogrzy-osilek",
+    "title": "Ogrzy Osiłek (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 2", "W źródle": "Ogre Bruiser", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 50 | 20 | 60 | 60 | 35 | 25 | 20 | 20 | 45 | 20 | 44 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Berserkerska Szarża 3, Cios Poniżej Pasa 2, Żelazna Wola 3, Groźny 3, Nieustępliwy 2, Odporność Psychiczna 2, Niezwykle Odporny, Bardzo Silny, Urodzony Wojownik\n\n**Umiejętności:** Przekupstwo 35, Wspinaczka 75, Mocna Głowa 75, Opanowanie 60, Odporność 75, Hazard 30, Zastraszanie 75, Język (Mowa Bitewna) 35, Wiedza (Wojskowość) 35, Broń Biała (Bijatyka) 65, Broń Biała (Podstawowa) 65, Broń Biała (Drzewcowa) 65, Broń Biała (Dwuręczna) 65, Sztuka Przetrwania 35, Percepcja 50\n\n**Cechy:** Pancerz 4 (półpłyty i skóry), Ugryzienie +10, Szał Bojowy, Furia, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +10 (halabarda)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Czempion, Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Ogre Bruiser" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-ogrzy-tyran",
+    "title": "Ogrzy Tyran (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 7", "W źródle": "Ogre Tyrant", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 60 | 20 | 80 | 80 | 40 | 25 | 20 | 20 | 65 | 50 | 66 |\n\n**Talenty:** Wyczulony Zmysł (Węch) 3, Berserkerska Szarża 5, Władcza Postura 3, Cios Poniżej Pasa 2, Wściekły Atak 2, Żelazna Wola 5, Groźny 5, Nieustępliwy 2, Odporność Psychiczna 3, Niezwykle Odporny, Bardzo Silny, Wódz 3, Urodzony Wojownik\n\n**Umiejętności:** Przekupstwo 70, Wspinaczka 100, Mocna Głowa 100, Opanowanie 90, Odporność 100, Hazard 40, Zastraszanie 100, Intuicja 60, Język (Mowa Bitewna) 40, Dowodzenie 70, Wiedza (Wojskowość) 40, Broń Biała (Bijatyka) 90, Broń Biała (Podstawowa) 90, Broń Biała (Drzewcowa) 90, Broń Biała (Dwuręczna) 90, Sztuka Przetrwania 40, Percepcja 60\n\n**Cechy:** Pancerz 5 (półpłyty i kolczuga), Duży, Ugryzienie +12, Czempion, Szał Bojowy, Furia, Twardziel, Żarłoczny, Przywódca, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +14 (wielki topór)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Elita, Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Ogre Tyrant" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-zelazny-brzuch",
+    "title": "Żelazny Brzuch (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Irongut", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | 20 | 60 | 50 | 10 | 25 | 30 | 20 | 45 | 20 | 40 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Berserkerska Szarża 2, Wtargnięcie z Włamaniem 2, Zimna Krew, Musztra 2, Odporność Psychiczna, Tragarz, Niezwykle Odporny, Bardzo Silny, Urodzony Wojownik\n\n**Umiejętności:** Atletyka 35, Opanowanie 60, Unik 35, Odporność 60, Zastraszanie 70, Język (Mowa Bitewna), Broń Biała (Podstawowa) 60, Broń Biała (Dwuręczna) 60, Rzemiosło (Kowalstwo) 40\n\n**Cechy:** Pancerz 5 (płyty i kolczuga), Ugryzienie +10, Czempion, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +11 (półtorak)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Zakażony, Tropiciel, Broń +12 (wielki topór)",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Irongut" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-wladca-brzuchow",
+    "title": "Władca Brzuchów (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 3", "W źródle": "Gutlord", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | 20 | 70 | 70 | 30 | 25 | 40 | 20 | 55 | 20 | 52 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Berserkerska Szarża 3, Wtargnięcie z Włamaniem 5, Cios Mierzony 2, Zimna Krew, Musztra, Wściekły Atak 2, Nieugięty 3, Krzepki 3, Silny Cios 3, Odporność Psychiczna 3, Niezwykle Odporny, Bardzo Silny, Wódz 3, Urodzony Wojownik\n\n**Umiejętności:** Opanowanie 85, Ugryzienie (Cecha – w źródle wśród Umiejętności) +11, Unik 45, Odporność 85, Leczenie 40, Zastraszanie 85, Broń Biała (Podstawowa) 70, Broń Biała (Dwuręczna) 75\n\n**Cechy:** Pancerz 5 (płyty i kolczuga), Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +15 (miecz dwuręczny)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Czempion, Elita, Zakażony, Tropiciel, Broń +16 (wielki topór)",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Gutlord" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-olowiopluj",
+    "title": "Ołowiopluj (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Srebro 2", "W źródle": "Leadbelcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 30 | 35 | 45 | 45 | 20 | 35 | 20 | 20 | 40 | 20 | 32 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Błyskawiczny Strzał, Pierwsza Pomoc, Szybkobiegacz, Artylerzysta 2, Strzelec Wyborowy, Odporność Psychiczna, Niezwykle Odporny\n\n**Umiejętności:** Atletyka 45, Opanowanie 50, Unik 45, Odporność 55, Leczenie 30, Broń Biała (Podstawowa) 40, Broń Zasięgowa (Prochowa) 55\n\n**Cechy:** Pancerz 3, Ugryzienie +8, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Strzelanie +10 (50), Rozmiar (Duży), Broń +8 (miecz)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Leadbelcher" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-gromopiesc",
+    "title": "Gromopięść (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Thunderfist", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 30 | 45 | 45 | 45 | 30 | 45 | 40 | 20 | 50 | 40 | 34 |\n\n**Talenty:** Celny Strzał 2, Wyczulony Zmysł (Węch), Błyskawiczny Strzał, Pierwsza Pomoc 3, Szybkobiegacz, Artylerzysta 4, Strzelec Wyborowy, Szybkie Przeładowanie 2, Snajper 2, Morderczy Atak 3, Odporność Psychiczna 2, Strzał Przebijający, Niezwykle Odporny\n\n**Umiejętności:** Atletyka 65, Opanowanie 70, Unik 65, Odporność 60, Leczenie 40, Zastraszanie 55, Broń Biała (Podstawowa) 50, Broń Zasięgowa (Prochowa) 65, Broń Zasięgowa (Inżynieryjna) 65, Broń Zasięgowa (Materiały Wybuchowe) 55\n\n**Cechy:** Pancerz 3, Ugryzienie +8, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Strzelanie +15 (50), Rozmiar (Duży), Broń +8 (miecz)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Thunderfist" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-ludojad",
+    "title": "Ludojad (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Srebro 3", "W źródle": "Maneater", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | 30 | 60 | 45 | 10 | 25 | 20 | 20 | 30 | 30 | 34 |\n\n**Talenty:** Wyczulony Zmysł (Smak), Żyłka Handlowa, Dwie Bronie, Szał Bojowy, Targowanie 45, Żelazna Szczęka, Nieustępliwy, Odporność Psychiczna, Bardzo Silny, Urodzony Wojownik\n\n**Umiejętności:** Atletyka 40, Mocna Głowa 60, Opanowanie 40, Odporność 55, Hazard 35, Targowanie 40, Leczenie 35, Zastraszanie 65, Wiedza (Imperium) 30. Melee (Any) 55, Broń Zasięgowa (Prochowa) 40\n\n**Cechy:** Pancerz 3 (półpłyty), Ugryzienie +10, Żarłoczny, Uprzedzenie (Sknery), Widzenie w Ciemności, Rozmiar (Duży), Broń +10 (miecz)\n\n**Opcjonalne:** Wrogość (Sknery), Wojowniczy, Czempion, Zakażony, Tropiciel\n\n*W źródle „Haggle 45” omyłkowo wśród Talentów.*",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Maneater" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-kapitan-ludojadow",
+    "title": "Kapitan Ludojadów (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 2", "W źródle": "Maneater Captain", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | 40 | 70 | 65 | 30 | 25 | 20 | 20 | 30 | 40 | 44 |\n\n**Talenty:** Wyczulony Zmysł (Smak), Oburęczność 2, Bitewna Furia 2, Mistrz Walki 2, Żyłka Handlowa 3, Dwie Bronie 2, Nieustraszony (dowolna), Szał Bojowy, Targowanie 65, Żelazna Szczęka 3, Nieustępliwy 2, Krzepki 2, Odporność Psychiczna 2, Bardzo Silny, Urodzony Wojownik, Majętny 3\n\n**Umiejętności:** Atletyka 45, Mocna Głowa 85, Opanowanie 50, Odporność 80, Hazard 45, Plotkowanie 50, Targowanie 60, Leczenie 45, Zastraszanie 90, Dowodzenie 60, Wiedza (Imperium) 40. Melee (Basic) 75, Broń Biała (Dwuręczna) 75, Broń Zasięgowa (Prochowa) 60\n\n**Cechy:** Pancerz 4 (półpłyty i skóry), Ugryzienie +10, Czempion, Żarłoczny, Widzenie w Ciemności, Rozmiar (Duży), Broń +11 (miecz)\n\n**Opcjonalne:** Wojowniczy, Elita, Zakażony, Przywódca, Uprzedzenie (Sknery), Strzelanie (Wartość) (zasięg), Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Maneater Captain" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-ogrzy-rzeznik",
+    "title": "Ogrzy Rzeźnik (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Ogre Butcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 40 | 20 | 55 | 50 | 10 | 25 | 20 | 30 | 45 | 20 | 38 |\n\n**Talenty:** Wyczulony Zmysł (Węch i Smak), Zmysł Magii, Magia Tajemna (Bestii, Śmierci, Wielkiej Paszczy lub Niebios), Dwie Bronie, Magia Prosta, Percepcja Magiczna, Odporność Psychiczna 2, Niezwykle Odporny\n\n**Umiejętności:** Splatanie Magii (dowolny Wiatr), Opanowanie 40, Odporność, Zastraszanie, Język (Magiczny), Broń Biała (Podstawowa) 55, Broń Biała (Bijatyka) 50, Modlitwa\n\n**Cechy:** Pancerz 2, Ugryzienie +11, Żarłoczny, Niewrażliwość (Trucizny), Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +10\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Przebiegły, Nienawiść (Szczapowaci), Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Ogre Butcher" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-mistrz-rzezi",
+    "title": "Mistrz Rzezi (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 3", "W źródle": "Slaughtermaster", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 50 | 20 | 60 | 70 | 10 | 25 | 20 | 45 | 60 | 20 | 52 |\n\n**Talenty:** Wyczulony Zmysł (Węch i Smak) 3, Zmysł Magii 3, Magia Tajemna (Bestii, Śmierci, Wielkiej Paszczy lub Niebios), Dwie Bronie 2, Precyzyjne Inkantowanie 3, Wykrywanie Magii, Magia Prosta, Błyskotliwość, Percepcja Magiczna, Morderczy Atak 3, Odporność Psychiczna 3, Niezwykle Odporny\n\n**Umiejętności:** Splatanie Magii (dowolny Wiatr) 80, Opanowanie 80, Odporność 95, Zastraszanie 80, Intuicja 40, Język (Magiczny) 75, Dowodzenie 50, Broń Biała (Podstawowa) 75, Broń Biała (Bijatyka) 65, Percepcja 60, Modlitwa 50\n\n**Cechy:** Pancerz 4, Ugryzienie +13, Strach 3, Żarłoczny, Niewrażliwość (Trucizny), Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +11\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Czempion, Przebiegły, Nienawiść (Szczapowaci), Zakażony, Przywódca, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Slaughtermaster" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-ognisty-brzuch",
+    "title": "Ognisty Brzuch (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Srebro 5", "W źródle": "Firebelly", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 40 | 20 | 45 | 60 | 10 | 25 | 20 | 30 | 40 | 20 | 40 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Zmysł Magii, Magia Tajemna (Ogień), Berserkerska Szarża, Ruchliwe Dłonie 2, Percepcja Magiczna, Odporność Psychiczna 2, Niezwykle Odporny\n\n**Umiejętności:** Splatanie Magii (Aqshy) 50, Opanowanie 55, Odporność 70, Język (Magiczny) 45, Broń Biała (Bijatyka) 55, Broń Biała (Drzewcowa) 50\n\n**Cechy:** Pancerz 3, Ugryzienie +9, Zionięcie +5 (Ogień), Żarłoczny, Niewrażliwość (Trucizny), Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +9\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Przebiegły, Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Firebelly" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-ogre-awatar-ognistej-gemby",
+    "title": "Awatar Ognistej Gęby (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ogry", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Status": "Złoto 2", "W źródle": "Avatar of the Fire Mouth", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 50 | 20 | 45 | 70 | 30 | 25 | 20 | 45 | 60 | 40 | 48 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Zmysł Magii 2, Magia Tajemna (Ogień), Berserkerska Szarża 2, Cios Poniżej Pasa 3, Ruchliwe Dłonie 3, Precyzyjne Inkantowanie 3, Wykrywanie Magii, Percepcja Magiczna, Odporność Psychiczna 3, Niezwykle Odporny, Mag Bitewny\n\n**Umiejętności:** Splatanie Magii (Aqshy) 80, Opanowanie 80, Odporność 85, Zastraszanie 60, Intuicja 50, Język (Magiczny) 75, Broń Biała (Bijatyka) 70, Broń Biała (Drzewcowa) 70, Percepcja 50\n\n**Cechy:** Pancerz 3, Ugryzienie +9, Zionięcie +7 (Ogień), Strach 3, Żarłoczny, Niewrażliwość (Ogień i Trucizny), Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Błyskotliwość, Rozmiar (Duży), Broń +9\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Przebiegły, Zakażony, Tropiciel",
+    "refs": [
+      { "src": "ogre", "page": 20, "from": "Avatar of the Fire Mouth" }
+    ],
+    "see": ["ogre-wstep", "ogre-bestiariusz"]
+  },
+  {
+    "id": "ogre-bestiariusz",
+    "title": "Bestiariusz ogrów i Mrocznych Krain (Ogre Kingdom)",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["ogry", "potwory", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["ogry"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Stwory Mrocznych Krain (gnoblar, kamieniorożec, gromokieł, kieł żałoby, nosorożnik, szablokieł, yhetee, gorger) i przykładowi ogrzy BN-i.\n\n**Tworzenie ogrzych BN-ów:** weź profil ogra z bestiariusza (albo wylosuj) i przeprowadź go przez profesje: za każdy ukończony poziom profesji +5 do odpowiednich Umiejętności i Cech oraz co najmniej 1 Talent z poziomu (wyższe poziomy – kilka poziomów Talentów). Potem wypisz Cechy stworzenia i wyposażenie z bieżącego i niższych poziomów. Przykłady – osobne wpisy.\n\nCzęść tych stworów opisuje też (fanowski) bestiariusz Gór Żałobnych z Journey to Karak-Rorkar.",
+    "refs": [
+      { "src": "ogre", "page": 19, "from": "Ogre Bestiary" }
+    ],
+    "see": ["ogre-wstep", "stwor-ogry", "karak-rorkar-bestiariusz-gor-zalobnych", "karak-rorkar-bestiariusz-gor-zalobnych-2"]
+  }
+]
