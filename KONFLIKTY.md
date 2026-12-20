@@ -81,6 +81,27 @@ _Brak._
 
 - [Podręcznik główny] **Krasnoludy (Dawi)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25–26 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Pochodzenie Krasnoludów – Umiejętności i Talenty rasowe wg twierdzy** – Krasnoludy – Podręcznik Gracza, s. 48 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 49 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 50 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Odmiany krasnoludów: z Karaku, szare, norskie, imperialne (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 2 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
+
+### dpg-dlugobrodzi
+
+- [Oficjalne] **Długobrodzi – starsi krasnoludzcy Bohaterowie** – Krasnoludy – Podręcznik Gracza, s. 50 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Długobrodzi i dziedzictwo – tabele wieku, PD i pamiątek (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 5 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
+
+### profesja-dpg-mlotodzierzca
+
+- [Oficjalne] **Młotodzierżca** – Krasnoludy – Podręcznik Gracza, s. 68 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 69 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Młotodzierżca (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 8 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
+
+### profesja-dpg-zelazolamacz
+
+- [Oficjalne] **Żelazołamacz** – Krasnoludy – Podręcznik Gracza, s. 70 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 71 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Żelazołamacz (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 7 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
+
+### profesja-dpg-zwiadowca-karaku
+
+- [Oficjalne] **Zwiadowca Karaku** – Krasnoludy – Podręcznik Gracza, s. 72 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 73 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Leśny Zwiadowca (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 9 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
 
 ### profesja-dpg-runotworca
 
@@ -337,6 +358,11 @@ _Brak._
 - [Modyfikacje podstawki] **Rozrzucająca** – Pod Bronią, s. 89 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Oficjalne] **Rozrzut (Krasnoludy PG) = Rozrzucająca z Pod Bronią** – Krasnoludy – Podręcznik Gracza, s. 92 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 - [Fanowskie] **Rozpryskowy (X) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 7 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### profesja-supp-lamacz-tarcz
+
+- [Fanowskie] **Łamacz Tarcz (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 10 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
+- [Fanowskie] **Łamacz Tarcz (Supplement)** – Supplement, s. 38 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 
 ### przewaga
 

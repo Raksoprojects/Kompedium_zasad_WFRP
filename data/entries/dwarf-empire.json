@@ -1,0 +1,744 @@
+[
+  {
+    "id": "dwemp-wstep",
+    "title": "The Dwarf Empire – krasnoludzkie imperium (Ratter)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Fanowski dodatek z magazynu *The Ratter* (Rat Catchers Guild) autorstwa Big Bossa: nowe profesje tylko dla krasnoludów, odmiany krasnoludów (szarzy, norscy, imperialni), Legendarne Rody, krasnoludzkie wyposażenie, zasady Długobrodych i dziedzictwa oraz bestiariusz.\n\n**Krasnoludy (Dawi)** – jedna z najstarszych i najdumniejszych ras; ich imperium sięgało od Norski po południowe dżungle, a sercem Karaz Ankor zawsze były Góry Krańca Świata. Krzepcy, znakomici rzemieślnicy i wojownicy, ponad wszystko cenią lojalność wobec swoich i tych, wobec których mają dług. Najlepsi górnicy i kopacze świata; ich wyroby przewyższają elfie i są warte setki razy więcej niż ludzkie błyskotki.\n\n**Thorgrim Pamiętliwy** – obecny Wielki Król w Karaz-a-Karak: wojowniczy jak dawni królowie, mądry, strzeże Dammaz Kron – Wielkiej Księgi Uraz – i myśli o przywróceniu ludowi dawnej chwały.\n\n**Wojna.** Każde Królestwo Górskie to zmilitaryzowana twierdza. Krasnoludy nie mają stałej armii zawodowej – w razie wojny rody wystawiają milicje (wojownicy, kusznicy, muszkieterowie) pod wodzą thana, które łączą się w zastęp. Mistrzowie walki w ciasnych tunelach; brak im szybkości, magii i liczebności (brak jazdy – zamiast niej żyrokoptery; brak magów – zamiast nich kowale run). Duża armia krasnoludów to kilkaset wojowników, więc każda strata to cios dla przetrwania rasy. W obronie zajmują najwęższe miejsce: ściana tarcz z przodu, machiny i strzelcy z tyłu – wojna na wyniszczenie.\n\n**Technika.** Pierwsi odkryli moc pary i prochu; ograniczają ich tylko surowe tradycje starszyzny. Imperium ludzi, pod okiem krasnoludów, szybko je dogania.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 1 }
+    ],
+    "see": ["rasa-krasnoludy"]
+  },
+  {
+    "id": "dwemp-odmiany-krasnoludow",
+    "title": "Odmiany krasnoludów: z Karaku, szare, norskie, imperialne (The Dwarf Empire)",
+    "category": "postac",
+    "kind": "zasada",
+    "topic": "rasa-krasnoludy",
+    "tags": ["krasnoludy", "rasy", "tworzenie postaci", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zamiast standardowych Umiejętności i Talentów rasowych krasnoluda z podręcznika gracz może wybrać jedną z odmian.\n\n**Krasnolud z Karaku** – zwykły krasnolud z wielkich karaków, domu najliczniejszych i najpotężniejszych rodów (jak w podręczniku).\n- **Umiejętności:** Mocna Głowa, Opanowanie, Odporność, Występy (Gawędziarstwo), Wycena, Zastraszanie, Język (Khazalid), Wiedza (Krasnoludy), Wiedza (Geologia), Wiedza (Metalurgia), Broń Biała (Podstawowa), Rzemiosło (dowolne)\n- **Talenty:** Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Nieustępliwy, Nieugięty lub Odporność Psychiczna, Tragarz lub Legendarny Ród (dowolny)\n\n**Szary krasnolud** – osadnicy, którzy stracili domy w Górach Krańca Świata i ułożyli sobie życie w łagodniejszych Szarych Górach.\n- **Umiejętności:** jak krasnolud z Karaku\n- **Talenty:** Wytwórca (dowolny) lub Poliglota, Odporność na Magię, Widzenie w Ciemności, Zręczny lub Czytanie/Pisanie, Szósty Zmysł lub Tragarz\n\n**Norski krasnolud** – dziwaczna grupa, która niegdyś władała dużą częścią gór Norski; ich główne królestwo, Kraka Drak, leży na zachód od Norski.\n- **Umiejętności:** Mocna Głowa, Opanowanie, Odporność, Zastraszanie, Język (Khazalid), Język (Norski), Wiedza (Chaos), Wiedza (Krasnoludy), Wiedza (Norska), Broń Biała (Podstawowa), Broń Biała (Dwuręczna), Rzemiosło (dowolne)\n- **Talenty:** Odporność na Magię, Widzenie w Ciemności, Czysta Dusza lub Czytanie/Pisanie, Odporny na (Mutacje) lub Krzepki, Waleczne Serce lub Tragarz\n\n**Imperialny krasnolud** – krasnoludy, które osiadły w Imperium i drogo sprzedają swoje usługi dziedzicom Sigmara, największego przyjaciela krasnoludów.\n- **Umiejętności:** Mocna Głowa, Charyzma, Opanowanie, Występy (Gawędziarstwo), Wycena, Targowanie, Język (Bretoński, Estalijski lub Tileański), Język (Khazalid), Wiedza (Krasnoludy lub Imperium), Wiedza (Okolica), Broń Biała (Podstawowa), Rzemiosło (dowolne)\n- **Talenty:** Odporność na Magię, Widzenie w Ciemności, Czytanie/Pisanie lub Tragarz, dwa losowe Talenty",
+    "refs": [
+      { "src": "dwarf-empire", "page": 2, "from": "Foreign Dwarfs and Legendary Clans" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-legendarne-rody", "rasa-krasnoludy"]
+  },
+  {
+    "id": "dwemp-legendarne-rody",
+    "title": "Legendarny Ród (talent, The Dwarf Empire)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["krasnoludy", "talenty", "rody", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Maks.": "1", "Dostęp": "krasnolud z Karaku zamiast Talentu Tragarz", "W źródle": "Legendary Clan", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Krasnolud z Karaku może zamiast Talentu Tragarz wybrać Legendarny Ród (dowolny) – pochodzi z jednego ze słynnych rodów i dostaje wskazany Talent.\n\n**Ród Gunnissona (Syn Wojny)** (Clan Gunnisson) – Talent: **Nienawiść (Zielonoskórzy)**. Czarnobrodzi i zawzięci, wywodzą się od wojownika Gunna, syna Morgrima, syna samego Grimnira – królewska linia króla Gunna, pierwszego pana Góry Srebrnej Włóczni. Po upadku twierdzy na rzecz orków ocaleni podzielili się na trzy grupy: jedna osiadła w Karaz-a-Karak i walczy dla króla Thorgrima, druga zginęła w nieudanej próbie odbicia twierdzy, trzecia – zaprawieni weterani – nigdy nie osiada na dłużej niż kilka pokoleń i przemierza Góry Krańca Świata jako łowcy orków. Wszyscy noszą symbol srebrnej góry.\n\n**Ród Łamaczy Kamienia** (Stonebreakers Clan) – Talent: **Wytwórca (Materiały Wybuchowe) lub Doświadczony Wędrowiec (Skalny)**. Znaczny ród w Zhufbarze i okolicy, słynny z górników i kamieniarzy (grobowce przodków i zdobione łuki Zhufbaru). Symbol: skrzyżowane kilofy, często z biało-granatowymi barwami Zhufbaru, któremu służą od założenia. W zastępach Zhufbaru są ich oddziały górników i wojowników; odległe kopalnie wspierają żyrokoptery z Zhufbaru.\n\n**Ród Brązowobrodych** (Bronzebeards Clan) – Talent: **Artylerzysta**. Rorek Brązowobrody wyprowadził część rodu (wówczas Kamiennobrodych) spod Cragmere i uznano ich za wyrzutków. Po latach tułaczki dotarli w Szare Góry i przysięgli wierność rodowi Żelaznego Kilofa, władcom Karak Norn. Najlepsi ludwisarze na zachód od Zhufbaru.\n\n**Ród Helheinów** (Clan Helhein) – Talent: **Twardziel**. Długa i smutna historia. Jeden z „rodów smoczego grzbietu”: porywczy założyciel Toruk Helhein poróżnił się w Złotym Wieku z Wielkim Królem Gorimem Żelaznym Młotem i po krótkiej, krwawej waśni opuścił Góry Krańca Świata. Helheinowie założyli kopalnie Ekrund i wygrali wiele bitew, m.in. w Przełęczy Czarnego Ognia. Po upadku Ekrund ocaleni osiedli w Karak Ośmiu Szczytów; po śmierci króla Lunna większość wędruje w Góry Żałoby. Podobno pech jest ich stałym towarzyszem.\n\n**Ród Ulleka (Ullekssonowie)** (Clan Ullek) – Talent: **Urodzony Wojownik**. Błękit i biel kojarzone z Karaz-a-Karak, gdzie osiedli. Ullek Czerwony Topór był thanem pierwszego Wielkiego Króla, Snorriego Białobrodego; jego potomkowie wiernie wspierają Thorgrima Pamiętliwego. Ich okrzyk bojowy słychać od młodości świata.\n\n**Ród Barruka (Złote Tarcze)** (Clan Barruk) – Talent: **Tarczownik**. Po upadku Karak Drazh założyli małą twierdzę na północ od Karag Dron. Długo biedni, wzbogacili się na żyłach znakomitego złota – co ściągnęło ogry i zielonoskórych, ale za ścianą run wyrytych w złocie nikt ich nie złamał. Gdy kopalnię wyczerpano, wyruszyli szukać nowych bogactw; walczą u boku wielu twierdz, by zatrzeć opinię „nowobogackich”.\n\n**Ród Smoczobrodych** (Clan Drakebeard) – Talent: **Nieustraszony (dowolny)**. Najsłynniejszy ród Karak Kadrin: z niego pochodzi Ungrim Żelazna Pięść, król Karak Kadrin. Po śmierci jedynego syna Garagrima Ungrim nie ma bezpośredniego dziedzica, więc thanowie rodu prowadzą zastępy po chwałę, by zwrócić uwagę króla. Symbol: wijący się smok z pieczęcią Grimnira; tarcze w głębokiej czerwieni Karak Kadrin.\n\n**Ród Yinlinssona** (Yinlinsson Clan) – Talent: **Hulaka**. Yinlin był mistrzem piwowarskim – jego piwa i ale były tak orzeźwiające, że pobłogosławiła je sama Valaya. Od tamtej pory ród warzy dla Karaz-a-Karak; dowożenie towaru do placówek wymaga dobrze uzbrojonych zastępów. Symbol: stylizowana beczka lub kufel z runą Valai.\n\n**Norgrimlingowie** (The Norgrimlings) – Talent: **Nienawiść (Skaveni)**. Ród górników z Karak Ośmiu Szczytów, który przez dekady nie widywał słońca. Na niższych poziomach najbardziej ucierpiał podczas najazdu skavenów; okrucieństwa szczuroludzi to saga opowiadana młodym wojownikom. Rozproszeni po wielu twierdzach, dziś często zbierają się pod sztandarem króla Belegara.\n\n**Ród Krzywobrewych** (Cragbrow Clan) – Talent: **Wilk Morski lub Wodniak**. Gałąź Gildii Inżynierów, współzałożyciele Barak Varr; ich wynalazcy zbudowali pierwsze statki parowe – pancerniki i łodzie podwodne. Ekscentryczni, lubią grog i soczyste przekleństwa, w herbie mają motywy żeglarskie. Blisko związani z Zhufbarem; inne krasnoludy uważają ich za podejrzanych, bo pływają i latają.\n\n**Ród Angrunda** (Clan Angrund) – Talent: **Wytrwały**. Ród króla Belegara, który od dziesięcioleci trwa w Karak Ośmiu Szczytów, odpierając spiski, zasadzki, superbronie i pułapki. Trzykrotnie ratowały go odsiecze (ostatnią prowadził sam Thorgrim). Belegar przysiągł odbić twierdzę i krok po kroku poszerza przyczółek – oblężenie trwa bez końca.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 2, "from": "Clan Gunnisson" },
+      { "src": "dwarf-empire", "page": 3, "from": "Clan Ullek" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-odmiany-krasnoludow"]
+  },
+  {
+    "id": "pancerz-dwemp-gromrilowy-napiersnik",
+    "title": "Gromrilowy napierśnik (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "krasnoludy", "gromril", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Grupa": "gromril", "Cena": "500 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Kara": "–", "Lokacja": "korpus", "PP": "3", "Zalety i Wady": "Nieprzebijalny, Wyśmienity, Niełamliwa, Wrażliwe punkty", "W źródle": "Gromril Breastplate", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (korpus); Nieprzebijalny, Wyśmienity, Niełamliwa, Wrażliwe punkty. Kara: –.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Breastplate" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "pancerz-dwemp-gromrilowy-helm",
+    "title": "Gromrilowy hełm (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "krasnoludy", "gromril", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Grupa": "gromril", "Cena": "100 ZK", "Obc.": "2", "Dostępność": "Egzotyczna", "Kara": "−20 Percepcja", "Lokacja": "głowa", "PP": "3", "Zalety i Wady": "Nieprzebijalny, Wyśmienity, Niełamliwa, Wrażliwe punkty", "W źródle": "Gromril Helm", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (głowa); Nieprzebijalny, Wyśmienity, Niełamliwa, Wrażliwe punkty. Kara: −20 Percepcja.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Helm" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "pancerz-dwemp-gromrilowe-naramienniki",
+    "title": "Gromrilowe naramienniki (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "krasnoludy", "gromril", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Grupa": "gromril", "Cena": "400 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Kara": "–", "Lokacja": "ręce", "PP": "3", "Zalety i Wady": "Nieprzebijalny, Wyśmienity, Niełamliwa, Wrażliwe punkty", "W źródle": "Gromril Bracers", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (ręce); Nieprzebijalny, Wyśmienity, Niełamliwa, Wrażliwe punkty. Kara: –.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Bracers" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "pancerz-dwemp-gromrilowe-nagolenniki",
+    "title": "Gromrilowe nagolenniki (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "krasnoludy", "gromril", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Grupa": "gromril", "Cena": "500 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Kara": "−10 Skradanie", "Lokacja": "nogi", "PP": "3", "Zalety i Wady": "Nieprzebijalny, Wyśmienity, Niełamliwa, Wrażliwe punkty", "W źródle": "Gromril Leggings", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (nogi); Nieprzebijalny, Wyśmienity, Niełamliwa, Wrażliwe punkty. Kara: −10 Skradanie.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Leggings" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-gromrilowy-topor-bojowy",
+    "title": "Gromrilowy topór bojowy (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Chwyt": "jednoręczna", "Cena": "50 ZK", "Obc.": "2", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+5", "Zalety i Wady": "Wyśmienity, Rąbiąca, Niełamliwa", "W źródle": "Gromril Battle Axe", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+5**; Wyśmienity, Rąbiąca, Niełamliwa.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Battle Axe" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-gromrilowa-tarcza",
+    "title": "Gromrilowa tarcza (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Chwyt": "jednoręczna", "Cena": "100 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Bardzo krótka", "Obrażenia": "+BS+3", "Zalety i Wady": "Tarcza 3, Parująca, Wyśmienity, Niełamliwa", "W źródle": "Gromril Shield", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+3**; Tarcza 3, Parująca, Wyśmienity, Niełamliwa.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Shield" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-gromrilowy-mlot-bojowy",
+    "title": "Gromrilowy młot bojowy (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Chwyt": "jednoręczna", "Cena": "50 ZK", "Obc.": "2", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+5", "Zalety i Wady": "Wyśmienity, Ogłuszająca, Niełamliwa", "W źródle": "Gromril Warhammer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+5**; Wyśmienity, Ogłuszająca, Niełamliwa.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Warhammer" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-kilof-bojowy",
+    "title": "Kilof bojowy (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Chwyt": "jednoręczna", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Nadziewająca", "W źródle": "War Pick", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+4**; Nadziewająca.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "War Pick" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-gromrilowy-wielki-topor",
+    "title": "Gromrilowy wielki topór (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Biała – Dwuręczna", "Chwyt": "dwuręczna", "Cena": "150 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Długa", "Obrażenia": "+BS+8", "Zalety i Wady": "Przebijająca, Wyśmienity, Rąbiąca, Druzgocząca, Ciężka, Niełamliwa", "W źródle": "Gromril Great Axe", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+8**; Przebijająca, Wyśmienity, Rąbiąca, Druzgocząca, Ciężka, Niełamliwa.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Great Axe" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-gromrilowy-dwureczny-mlot-bojowy",
+    "title": "Gromrilowy dwuręczny młot bojowy (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Biała – Dwuręczna", "Chwyt": "dwuręczna", "Cena": "150 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+8", "Zalety i Wady": "Przebijająca, Wyśmienity, Ogłuszająca, Niełamliwa", "W źródle": "Gromril Warhammer (2H)", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+8**; Przebijająca, Wyśmienity, Ogłuszająca, Niełamliwa.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Gromril Warhammer" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-dwureczny-kilof-bojowy",
+    "title": "Dwuręczny kilof bojowy (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Biała – Dwuręczna", "Chwyt": "dwuręczna", "Cena": "6 ZK", "Obc.": "3", "Dostępność": "Ograniczona", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+6", "Zalety i Wady": "Przebijająca, Nadziewająca, Ciężka", "W źródle": "War Pick (2H)", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+6**; Przebijająca, Nadziewająca, Ciężka.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "War Pick" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-grabiarz-uraz",
+    "title": "Grabiarz Uraz (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa", "Chwyt": "dwuręczna", "Cena": "10 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Długość/Zasięg": "zasięg 20", "Obrażenia": "+8", "Zalety i Wady": "Niebezpieczna, Odłamkowa 3, Przeładowanie 10, Wielostrzał 8", "W źródle": "Grudge-Raker", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+8**; Niebezpieczna, Odłamkowa 3, Przeładowanie 10, Wielostrzał 8.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Grudge-Raker" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-mistrzowska-rusznica",
+    "title": "Mistrzowska rusznica (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa", "Chwyt": "dwuręczna", "Cena": "50 ZK", "Obc.": "2", "Dostępność": "Egzotyczna", "Długość/Zasięg": "zasięg 60", "Obrażenia": "+9", "Zalety i Wady": "Wytrzymały, Wyśmienity, Precyzyjna, Przeładowanie 3", "W źródle": "Masterwork Handgun", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+9**; Wytrzymały, Wyśmienity, Precyzyjna, Przeładowanie 3.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Masterwork Handgun" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-mistrzowski-pistolet",
+    "title": "Mistrzowski pistolet (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa", "Chwyt": "jednoręczna", "Cena": "100 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Długość/Zasięg": "zasięg 20", "Obrażenia": "+8", "Zalety i Wady": "Niebezpieczna, Pistolet, Precyzyjna, Przeładowanie 1, Wielostrzał 6", "W źródle": "Masterwork Pistol", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+8**; Niebezpieczna, Pistolet, Precyzyjna, Przeładowanie 1, Wielostrzał 6.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Masterwork Pistol" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-pistolet-smoczego-ognia",
+    "title": "Pistolet smoczego ognia (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Zasięgowa – Inżynieryjna", "Chwyt": "jednoręczna", "Cena": "25 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Długość/Zasięg": "zasięg 10", "Obrażenia": "+8", "Zalety i Wady": "Przebijająca, Niebezpieczna, Pistolet, specjalna*", "W źródle": "Drakefire Pistol", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+8**; Przebijająca, Niebezpieczna, Pistolet, specjalna*. *Przy każdym Trafieniu Krytycznym bronie smoczego ognia nakładają też Stan Podpalenia; mają też korzyści Zalety Prochowa.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Drakefire Pistol" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-smoczy-miotacz",
+    "title": "Smoczy miotacz (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Zasięgowa – Inżynieryjna", "Chwyt": "dwuręczna", "Cena": "50 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Długość/Zasięg": "zasięg 30", "Obrażenia": "+10", "Zalety i Wady": "Odłamkowa 1, Przebijająca, Niebezpieczna, specjalna*", "W źródle": "Drakegun", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+10**; Odłamkowa 1, Przebijająca, Niebezpieczna, specjalna*. *Przy każdym Trafieniu Krytycznym bronie smoczego ognia nakładają też Stan Podpalenia; mają też korzyści Zalety Prochowa.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Drakegun" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "bron-dwemp-bomba-zarowa",
+    "title": "Bomba żarowa (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Zasięgowa – Materiały Wybuchowe", "Chwyt": "jednoręczna", "Cena": "3 ZK", "Obc.": "0", "Dostępność": "Egzotyczna", "Długość/Zasięg": "zasięg BS", "Obrażenia": "+14", "Zalety i Wady": "Odłamkowa 3, Niebezpieczna, Druzgocząca, Przekłuwająca", "W źródle": "Cinderblast Bomb", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+14**; Odłamkowa 3, Niebezpieczna, Druzgocząca, Przekłuwająca.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Cinderblast Bomb" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "amunicja-dwemp-paliwo-smocze-12",
+    "title": "Paliwo smocze (12) (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Amunicja", "Chwyt": "–", "Cena": "4 s", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "jak broń", "Obrażenia": "–", "Zalety i Wady": "–", "W źródle": "Drake Fuel", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **–**; –.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Drake Fuel" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "amunicja-dwemp-torpeda-trollobojcza",
+    "title": "Torpeda trollobójcza (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Kategoria": "Amunicja", "Chwyt": "–", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Długość/Zasięg": "jak broń", "Obrażenia": "+2", "Zalety i Wady": "Odłamkowa 5, Druzgocząca, Zapalająca (Incendiary)", "W źródle": "Trollhammer Torpedo", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+2**; Odłamkowa 5, Druzgocząca, Zapalająca (Incendiary). Nieporęczny pocisk zakładany na wylot smoczego miotacza, by powalać wielkie bestie.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Trollhammer Torpedo" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-runiczna-zaleta"]
+  },
+  {
+    "id": "dwemp-runiczna-zaleta",
+    "title": "Zaleta Runiczny (The Dwarf Empire)",
+    "category": "wyposazenie",
+    "kind": "cecha-przedmiotu",
+    "tags": ["runy", "krasnoludy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "W źródle": "Runic Quality", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Broń i pancerz z runami są praktycznie niezniszczalne – nie tępią się, nie pękają i nie rdzewieją; najsłynniejsze przetrwały tysiące lat bitew bez rysy. Przedmiot z trwałą runą jest z natury magiczny: broń tnie duchy i dziurawi demony, a pancerz opiera się topieniu i przekształcaniu metalu przez czarodziejów Chamonu. **Runiczna broń i pancerz liczą się jako Magiczne i mają Zaletę Niełamliwa.** Przedmioty runiczne może wykuć tylko kowal run z przedmiotów najwyższej jakości albo z gromrilu. Więcej o runach – *The Ratter* tom 2 nr 2, s. 8–14.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 4, "from": "Runic Quality" }
+    ],
+    "see": ["dwemp-wstep", "dpg-runy-zasady"]
+  },
+  {
+    "id": "dwemp-dlugobrodzi",
+    "title": "Długobrodzi i dziedzictwo – tabele wieku, PD i pamiątek (The Dwarf Empire)",
+    "category": "postac",
+    "kind": "zasada",
+    "topic": "dpg-dlugobrodzi",
+    "tags": ["krasnoludy", "tworzenie postaci", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Długobrodzi to najstarsi i najbardziej zaprawieni wojownicy armii krasnoludów – szanowani doradcy i dowódcy. Długobrodym uznaje się krasnoluda w wieku 500 lat albo z brodą sięgającą ziemi. Narzekają, że dzisiejsze gobliny są mniejsze i słabsze niż dawniej i nic nie jest tak dobrze zrobione jak za ich czasów – a młodzi nie śmią się spierać. W oblężeniu tworzą własny oddział ciężkiej piechoty w najlepszych zbrojach rodu; ich obecność trzyma armię razem.\n\n**Zasada.** Długobrody to alternatywny punkt startowy krasnoluda – więcej PD na start, niezależnie od profesji. Rzuć k10 w tabeli wieku i wylicz wiek. 200–500 lat: rzut k100 w tabeli pamiątek (bez tabeli premii PD). Ponad 500 lat: Długobrody – dwa rzuty w tabeli pamiątek i rzut w tabeli premii PD. Młodszy: brak premii.\n\n**Wiek (k10):** 1–3 15+10k100; 4–5 25+10k100; 6 35+10k100; 7 45+10k100; 8 55+10k100; 9 75+10k100; 10 100+10k100 lat.\n\n**Premia PD (k10):** 1 1k10×10 PD, +1 Punkt Bohatera; 2 2k10×10, +1; 3 3k10×10, +1; 4 1k10×20, +1; 5 2k10×20, +1; 6 1k10×30, +1; 7 1k10×40, +2; 8 1k10×50, +2; 9 2k10×50, +2; 10 1k100×10, +3 Punkty Bohatera.\n\n**Status Długobrodego.** Wobec młodszych krasnoludów Status Długobrodego jest o jeden Poziom wyższy i w społeczności krasnoludów nie można mu się sprzeciwić. Przy Statusie Złotym – w obecności krasnoludów jego Stopień Złota jest podwojony. Nie dotyczy innych ras (elfów, niziołków, ludzi). Krasnoludki mogą być Długobrodymi – liczy się długość włosów.\n\n**Pamiątki (k100):** 1–5 kufel kuty przez krasnoludy; 6–10 rzeźbiona fajka z tytoniem; 11–15 ozdoby do brody; 16–17 wielki topór lub młot bojowy; 18–21 rzeźbiony róg do picia; 22–25 naszyjnik Grimnira, Grungniego lub Valai; 26–30 narzędzia rzemieślnicze (dowolne); 31–32 kusza lub rusznica; 33–35 komplet kolczugi i rogaty hełm; 36–40 dobre ubranie i kapelusz; 41–45 krasnoludzkie żelazne pióro i dobry przybornik do pisania; 46–50 komplet ksiąg w khazalidzie o sztuce, aptekarstwie, piwowarstwie, inżynierii lub historii; 51–55 dobre narzędzia rzemieślnicze; 56–57 beczka Bugman’s XXXXXX Ale; 58–60 dobra kolczuga i rogaty hełm; 61–65 dobre ozdoby do brody; 66–70 rodowy sygnet i talizman; 71–75 platynowy grzebień do brody z klejnotami; 76–77 wielki topór lub młot bojowy najwyższej jakości; 78–80 dobry komplet zbroi płytowej; 81–85 kusza lub rusznica najwyższej jakości; 86–90 narzędzia rzemieślnicze najwyższej jakości; 91–92 rodzinny warsztat (dowolne rzemiosło); 93–95 ozdoby do brody najwyższej jakości; 96 złoty naszyjnik z klejnotami dla Grimnira, Grungniego lub Valai (150 ZK); 97 gromrilowy wielki topór lub młot bojowy; 98 gromrilowa kusza lub rusznica; 99 element gromrilowej zbroi (dowolny); 100 broń runiczna (dowolna).\n\nOficjalne zasady Długobrodych podaje Podręcznik Gracza Krasnoludów (inne liczby).",
+    "refs": [
+      { "src": "dwarf-empire", "page": 5, "from": "Dwarf Longbeard" }
+    ],
+    "see": ["dwemp-wstep", "dpg-dlugobrodzi"]
+  },
+  {
+    "id": "profesja-dwemp-than",
+    "title": "Than (The Dwarf Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "krasnoludy", "zasady domowe", "szlachta"],
+    "places": [],
+    "groups": ["dworzanie", "krasnoludy"],
+    "facts": { "Klasa": "Dworzanie", "Rasy": "krasnolud", "Ścieżka": "Krasnoludzki Potomek (Złoto 1) → Krasnoludzki Szlachcic (Złoto 3) → Than (Złoto 5) → Krasnoludzki Lord (Złoto 7)", "Schemat Cech": "WW, S, I – poziom 1; Ogd – poziom 2; Int – poziom 3; SW – poziom 4", "W źródle": "Thane", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przywódcy zastępów krasnoludów to lordowie i thanowie – najpotężniejsi wojownicy armii, z najlepszą bronią i zbroją z rodowego skarbca. Ponurzy przywódcy ponurego ludu: na ich barkach spoczywa ciężar odziedziczonych uraz, które muszą pomścić – także te sprzed wieków (nierozliczona dawna krzywda to obraza przodków). Słuchają rad starszyzny, kowali run i inżynierów; zanim broda urośnie im dość długo, by dowodzić, muszą opanować taktykę i manewr. Than może zostać lordem tylko z królewską krwią; gdy król umiera, lord może objąć sukcesję albo ogłosić nowe królestwo, gdy ród odbije dawną lub założy nową twierdzę. Wszyscy przysięgają wierność twierdzy, a ta Wielkiemu Królowi w Karaz-a-Karak – w praktyce to współpraca, nie ślepe posłuszeństwo. Niektórych lordów niosą do bitwy tarczownicy (zwyczaj południowych twierdz, kontynuowany przez króla Alrika Ranulfssona z Karak Hirn), inni walczą na Kamieniach Przysięgi z runami opisującymi honor rodu.\n\n*„Wyzywam cię, Magnusie, synu Megnina, syna Murbada! Zbierz armie, jeśli zdołasz, bo twoja głowa należy do mnie, tak jak twój dziad sto lat temu odebrał rękę mojemu ojcu!”* – Thrundil Beczkobrody, wyrównując stary dług\n\n**1. Krasnoludzki Potomek** (Dwarf Scion) – Złoto 1\n- **Cechy:** WW, S, I\n- **Umiejętności:** Mocna Głowa, Hazard, Zastraszanie, Język (dowolna), Dowodzenie, Wiedza (Krasnoludy), Wiedza (Heraldyka), Broń Biała (Podstawowa)\n- **Talenty:** Hulaka, Etykieta (Szlachta), Błękitna Krew, Czytanie/Pisanie\n- **Wyposażenie:** strój dworski, dobre ozdoby do brody, 3k10 ZK\n\n**2. Krasnoludzki Szlachcic** (Dwarf Noble) – Złoto 3\n- **Cechy:** Ogd\n- **Umiejętności:** Charyzma, Plotkowanie, Występy (Przemowy), Targowanie, Wiedza (Imperium), Broń Biała (Dwuręczna)\n- **Talenty:** Żelazna Wola, Mówca, Tarczownik, Charyzmatyczny\n- **Wyposażenie:** broń najwyższej jakości (dowolna), duża tarcza, dobry strój dworski, 250 ZK, 4 krasnoludzkich ochroniarzy\n\n**3. Than** (Thane) – Złoto 5\n- **Cechy:** Int\n- **Umiejętności:** Opanowanie, Język (Mowa Bitewna), Intuicja, Wiedza (Polityka)\n- **Talenty:** Straszny, Wściekły Atak, Inspirujący, Odwrócenie Szans\n- **Wyposażenie:** rodowa Księga Uraz, gromrilowa zbroja i skrzydlaty hełm, broń runiczna (dowolna), sygnet, oddział krasnoludzkich wojowników, 500 ZK, 4 Młotodzierżców\n\n**4. Krasnoludzki Lord** (Dwarf Lord) – Złoto 7\n- **Cechy:** SW\n- **Umiejętności:** Odporność, Wiedza (Wojskowość)\n- **Talenty:** Władcza Postura, Waleczne Serce, Silny Cios, Wódz\n- **Wyposażenie:** strój dworski i ozdoby do brody najwyższej jakości, prawo do krasnoludzkiej twierdzy, duży oddział wojowników, 1500 ZK, rodowe pamiątki warte 10k100 ZK, 4 Wiecznych Strażników",
+    "refs": [
+      { "src": "dwarf-empire", "page": 6, "from": "Thane" }
+    ],
+    "see": ["dwemp-wstep"]
+  },
+  {
+    "id": "profesja-dwemp-zelazolamacz",
+    "title": "Żelazołamacz (The Dwarf Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-dpg-zelazolamacz",
+    "tags": ["profesje", "krasnoludy", "zasady domowe", "wojsko", "podziemia", "gromril"],
+    "places": [],
+    "groups": ["wojownicy", "krasnoludy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "krasnolud", "Ścieżka": "Tarczonosiciel (Srebro 3) → Żelazołamacz (Złoto 1) → Smok Żelaza (Złoto 2) → Żelaznobrody (Złoto 3)", "Schemat Cech": "WW, S, SW – poziom 1; Wt – poziom 2; US – poziom 3; Ogd – poziom 4", "W źródle": "Ironbreaker", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Najciężej opancerzeni wojownicy krasnoludów, elita elit w pełnych gromrilowych zbrojach. Strzegą głębokich, porzuconych tuneli twierdz przed nocnymi goblinami, skavenami, trollami i gorszymi okropnościami – w ciemnościach, gdzie zasadzki i obwały są codziennością. Przysięgają trwać, nawet gdy nie ma przy nich króla, lorda ani thana: za nimi brodacze, skarbce i grobowce przodków, przed nimi tylko pożerająca wszystko ciemność. Walczą w zwartym szyku w wąskich tunelach jak fala rozbijająca się o skałę. Każdym oddziałem dowodzi weteran – Żelaznobrody – który zna podziemia jak własną kieszeń i wywołuje szyki („żelazna skrzynia”, „stalowy czworobok”). Na każdą bitwę w słońcu przypada tuzin w głębinach; niektórzy noszą bomby żarowe.\n\n*„Na dole, w kopalniach, robota bywa niebezpieczna. (…) Od stóp do głów w najlepszym gromrilu – trzeba odważnego goblina, trolla czy szczuroczłeka, żeby stanął przed Żelazołamaczem i nie zwiał.”* – Durgrim Rudogrzywy, Młotodzierżca\n\n**1. Tarczonosiciel** (Shieldbearer) – Srebro 3\n- **Cechy:** WW, S, SW\n- **Umiejętności:** Mocna Głowa, Opanowanie, Unik, Odporność, Hazard, Leczenie, Wiedza (Zielonoskórzy), Broń Biała (Podstawowa)\n- **Talenty:** Musztra, Mocne Plecy, Waleczne Serce, Urodzony Wojownik\n- **Wyposażenie:** puklerz, kolczuga, rogaty hełm, skórzana kurta\n\n**2. Żelazołamacz** (Ironbreaker) – Złoto 1\n- **Cechy:** Wt\n- **Umiejętności:** Wycena, Zastraszanie, Język (Mowa Bitewna), Wiedza (Skaveni), Broń Biała (Parująca), Sztuka Przetrwania\n- **Talenty:** Walka w Ciasnocie, Twardziel, Tarczownik, Niezwykle Odporny\n- **Wyposażenie:** gromrilowa zbroja i hełm, gromrilowa broń biała (dowolna), gromrilowa tarcza\n\n**3. Smok Żelaza** (Irondrake) – Złoto 2\n- **Cechy:** US\n- **Umiejętności:** Występy (Gawędziarstwo), Percepcja, Broń Zasięgowa (Inżynieryjna), Broń Zasięgowa (Materiały Wybuchowe)\n- **Talenty:** Nieustraszony (Zielonoskórzy), Nieubłagany, Szybkie Przeładowanie, Krzepki\n- **Wyposażenie:** zbroja z Runą Pieca, smoczy miotacz lub pistolet smoczego ognia z 10 porcjami paliwa, 3 bomby żarowe\n\n**4. Żelaznobrody** (Ironbeard) – Złoto 3\n- **Cechy:** Ogd\n- **Umiejętności:** Dowodzenie, Wiedza (Wojskowość)\n- **Talenty:** Nieustraszony (Skaveni), Żelazna Szczęka, Bardzo Silny, Wódz\n- **Wyposażenie:** runiczny topór bojowy lub młot bojowy i tarcza\n\nFanowski wariant oficjalnego Żelazołamacza z Podręcznika Gracza Krasnoludów.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 7, "from": "Ironbreaker" }
+    ],
+    "see": ["dwemp-wstep", "profesja-dpg-zelazolamacz"]
+  },
+  {
+    "id": "profesja-dwemp-mlotodzierzca",
+    "title": "Młotodzierżca (The Dwarf Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-dpg-mlotodzierzca",
+    "tags": ["profesje", "krasnoludy", "zasady domowe", "wojsko", "ochrona"],
+    "places": [],
+    "groups": ["wojownicy", "krasnoludy"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "krasnolud", "Ścieżka": "Krasnoludzki Wartownik (Srebro 3) → Młotodzierżca (Złoto 1) → Strażnik Karaku (Złoto 2) → Wieczny Strażnik (Złoto 3)", "Schemat Cech": "WW, S, Zw – poziom 1; I – poziom 2; SW – poziom 3; Int – poziom 4", "W źródle": "Hammerer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Osobista straż króla krasnoludów, wybrana przez niego samego spośród różnych oddziałów, a nawet rodów – wojownicy o wielkiej sile, umiejętnościach, lojalności i odwadze. Uderzeniowy oddział łamiący szyki wroga jak młot kruszący łupek, a także straż przyboczna thana lub lorda: dla przysięgi wobec pana Młotodzierżca odda życie, byle nie zhańbić się porażką. Pan z kolei musi ich uzbroić i przypieczętować przysięgę – symbolem są ciężkie, doskonale wyważone wielkie młoty, często z gromrilu. Król otoczony Młotodzierżcami to twierdza w sercu zastępu. Mają wysoki status; strzegą sal tronowych i bram, a oddziały nazywa się od tego, czego strzegą (Straż Bramy Szczytu w Karak Norn, Straż Smoczobrodych przy thanie Ullu Młotorękim w Karak Kadrin).\n\n*„Ciężką pracą, umiejętnościami i ćwiczeniem, jak powie każdy dobry wojownik. Nie ma skrótów – są tylko szybkie śmierci.”* – Durgrim Rudogrzywy o tym, jak zostać Młotodzierżcą\n\n**1. Krasnoludzki Wartownik** (Dwarf Sentinel) – Srebro 3\n- **Cechy:** WW, S, Zw\n- **Umiejętności:** Mocna Głowa, Odporność, Występy (Gawędziarstwo), Hazard, Plotkowanie, Intuicja, Broń Biała (Podstawowa), Percepcja\n- **Talenty:** Wtargnięcie z Włamaniem, Etykieta (Szlachta), Nieugięty, Ogłuszenie\n- **Wyposażenie:** kolczuga (koszula), skórzany kaftan\n\n**2. Młotodzierżca** (Hammerer) – Złoto 1\n- **Cechy:** I\n- **Umiejętności:** Atletyka, Opanowanie, Unik, Zastraszanie, Język (Mowa Bitewna), Broń Biała (Dwuręczna)\n- **Talenty:** Berserkerska Szarża, Sprężynka, Odwrócenie Szans, Silny Cios\n- **Wyposażenie:** gromrilowy młot bojowy, dobra kolczuga i hełm\n\n**3. Strażnik Karaku** (Karak Guardian) – Złoto 2\n- **Cechy:** SW\n- **Umiejętności:** Wycena, Leczenie, Język (dowolna), Wiedza (Etykieta)\n- **Talenty:** Bitewny Refleks, Pierwsza Pomoc, Atak Wyprzedzający, Waleczne Serce\n- **Wyposażenie:** runiczny gromrilowy młot bojowy\n\n**4. Wieczny Strażnik** (Everguard) – Złoto 3\n- **Cechy:** Int\n- **Umiejętności:** Dowodzenie, Wiedza (Wojskowość)\n- **Talenty:** Mistrz Walki, Wściekły Atak, Żelazna Wola, Krzepki\n- **Wyposażenie:** gromrilowa zbroja i hełm\n\nFanowski wariant oficjalnego Młotodzierżcy z Podręcznika Gracza Krasnoludów.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 8, "from": "Hammerer" }
+    ],
+    "see": ["dwemp-wstep", "profesja-dpg-mlotodzierzca"]
+  },
+  {
+    "id": "profesja-dwemp-lesny-zwiadowca",
+    "title": "Leśny Zwiadowca (The Dwarf Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-dpg-zwiadowca-karaku",
+    "tags": ["profesje", "krasnoludy", "zasady domowe", "zwiad", "dzicz"],
+    "places": [],
+    "groups": ["wedrowcy", "krasnoludy"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "krasnolud", "Ścieżka": "Krasnoludzki Traper (Brąz 3) → Leśny Zwiadowca (Srebro 1) → Weteran Zwiadowców (Srebro 2) → Stary Celnooki (Srebro 4)", "Schemat Cech": "S, Wt, Zw – poziom 1; US – poziom 2; I – poziom 3; Int – poziom 4", "W źródle": "Forest Ranger", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Oczy i uszy krasnoludzkich osad: patrolują daleko od twierdzy, tygodniami w dziczy, śledząc wrogów i tropiąc groźne bestie. Badają ukryte doliny, przebijają się przez zawalone odcinki Podziemnego Traktu i szukają nowych przejść. Samotne potwory i małe bandy goblinów zabijają sami, o większych siłach sygnalizują placówkom. Mimo zasług nie cieszą się szacunkiem – uważa się ich za wyrzutków albo za dziwaków „zbyt długo oddychających świeżym powietrzem”. To łowcy z zasadzki: wywołują lawiny, zwodzą wrogów nad urwiska, prowadzą ich w burze lodowe, toczą beczki prochu na obozy, zatruwają wodę, napuszczają mantykory i wiwerny. Chodzące arsenały – kusze, toporki do rzucania, topory i wielkie topory. Najsłynniejsi są Zwiadowcy Bugmana.\n\n*„Coś dziwnego jest w krasnoludzie, który lubi cały dzień siedzieć na powierzchni. (…) Całe to słońce i powietrze szkodzą zdrowiu, wiecie.”* – Durgrim Rudogrzywy, Młotodzierżca\n\n**1. Krasnoludzki Traper** (Dwarf Trapper) – Brąz 3\n- **Cechy:** S, Wt, Zw\n- **Umiejętności:** Wspinaczka, Unik, Odporność, Język (Mowa Bitewna), Broń Biała (Podstawowa), Broń Zasięgowa (Kusze), Sztuka Przetrwania, Skradanie (Wieś)\n- **Talenty:** Celny Strzał, Wyczucie Kierunku, Włóczykij, Dobrze Przygotowany\n- **Wyposażenie:** kusza, menażka, 10 bełtów\n\n**2. Leśny Zwiadowca** (Forest Ranger) – Srebro 1\n- **Cechy:** US\n- **Umiejętności:** Opanowanie, Leczenie, Wiedza (Zielonoskórzy), Percepcja, Broń Zasięgowa (Prochowa lub Miotana), Zastawianie Pułapek\n- **Talenty:** Błyskawiczny Strzał, Strzelec Wyborowy, Wyborny Wspinacz, Doświadczony Wędrowiec (Skalny lub Leśny)\n- **Wyposażenie:** potrzask na niedźwiedzie, skórznia z kapturem, mapa, lina, 5 toporków do rzucania lub Grabiarz Uraz\n\n**3. Weteran Zwiadowców** (Ranger Veteran) – Srebro 2\n- **Cechy:** I\n- **Umiejętności:** Broń Biała (Dwuręczna), Nawigacja, Tropienie, Rzemiosło (Piwowar)\n- **Talenty:** Prosto Między Oczy, Szybkie Przeładowanie, Snajper, Traper\n- **Wyposażenie:** plecak, posłanie, kocioł piwowarski i namiot, hełm\n\n**4. Stary Celnooki** (‘Ol Deadeye) – Srebro 4\n- **Cechy:** Int\n- **Umiejętności:** Wiedza (Potwory), Sekretne Znaki (Myśliwi)\n- **Talenty:** Nieustraszony (dowolna), Mocne Plecy, Strzał Przebijający, Wytrwały\n- **Wyposażenie:** kusza najwyższej jakości, oddział zwiadowców\n\nFanowski odpowiednik oficjalnego Zwiadowcy Karaku z Podręcznika Gracza Krasnoludów.",
+    "refs": [
+      { "src": "dwarf-empire", "page": 9, "from": "Forest Ranger" }
+    ],
+    "see": ["dwemp-wstep", "profesja-dpg-zwiadowca-karaku"]
+  },
+  {
+    "id": "profesja-dwemp-lamacz-tarcz",
+    "title": "Łamacz Tarcz (The Dwarf Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-supp-lamacz-tarcz",
+    "tags": ["profesje", "krasnoludy", "zasady domowe", "wojsko", "podziemia"],
+    "places": [],
+    "groups": ["wojownicy", "krasnoludy", "ludzie"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "krasnolud, człowiek", "Ścieżka": "Łamacz Kamienia (Srebro 2) → Łamacz Tarcz (Srebro 3) → Łamacz Run (Srebro 4) → Stara Gwardia (Złoto 2)", "Schemat Cech": "WW, Wt, SW – poziom 1; Zw – poziom 2; I – poziom 3; Ogd – poziom 4", "W źródle": "Shieldbreaker", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Życie honoru i krwi, poświęcenia i obowiązku wobec rodu. Co rano recytują przysięgi wierności, litanię imion przodków i chwały rodu, kończąc ślubem przelania krwi wrogów; potem godzinami dbają o broń i zbroję, a resztę dnia patrolują tunele, polując na gobliny, orki i skaveny, ćwiczą – i piją. Pierwszy i ostatni obowiązek to ród: żadna władza, pan ani bóg nie stoi ponad przysięgą. Drugi – walka z wrogami krasnoludów, gdziekolwiek są. Zdarzają się Łamacze Tarcz innych ras, zwykle ludzie z sąsiedztwa twierdz, zaproszeni po wspólnej walce; muszą bez przerwy dowodzić odwagi i wytrzymałości. Pierwsza próba nie-krasnoluda: zostaje zabrany głęboko pod ziemię bez światła i jedzenia i musi sam wrócić na powierzchnię – dla krasnoluda łatwe, dla słabszych ras bywa śmiertelne.\n\n*„Topory w gotowości. Tarcze w górę. Przyłóżcie się, chłopcy. Dziś tędy nie przejdą.”* – anonimowy Łamacz Tarcz\n\n**1. Łamacz Kamienia** (Stonebreaker) – Srebro 2\n- **Cechy:** WW, Wt, SW\n- **Umiejętności:** Atletyka, Wspinaczka, Opanowanie, Unik, Odporność, Język (Mowa Bitewna), Broń Biała (Podstawowa), Skradanie (Podziemia)\n- **Talenty:** Wyczulony Zmysł (Słuch), Zimna Krew, Mocne Plecy, Urodzony Wojownik\n- **Wyposażenie:** skórzana kurta i nogawice, tarcza, kotwiczka, 10 metrów liny, bukłak\n\n**2. Łamacz Tarcz** (Shieldbreaker) – Srebro 3\n- **Cechy:** Zw\n- **Umiejętności:** Mocna Głowa, Hazard, Plotkowanie, Broń Biała (Parująca), Broń Zasięgowa (Kusze), Sztuka Przetrwania\n- **Talenty:** Musztra, Tarczownik, Silny Cios, Szczur Tunelowy\n- **Wyposażenie:** kolczuga i rogaty hełm, kusza z 10 bełtami, róg do picia\n\n**3. Łamacz Run** (Runebreaker) – Srebro 4\n- **Cechy:** I\n- **Umiejętności:** Leczenie, Intuicja, Broń Biała (Korbacz lub Dwuręczna), Percepcja\n- **Talenty:** Zmysł Bitewny, Walka w Ciasnocie, Morderczy Atak, Niewzruszony\n- **Wyposażenie:** broń biała (dowolna), fajka i tytoń\n\n**4. Stara Gwardia** (Old Guard) – Złoto 2\n- **Cechy:** Ogd\n- **Umiejętności:** Wiedza (Wojskowość), Nawigacja\n- **Talenty:** Mistrz Walki, Wyczucie Kierunku, Nieustępliwy, Waleczne Serce\n- **Wyposażenie:** dobre ozdoby do brody, dobra tarcza\n\nInna wersja Łamacza Tarcz niż w dodatku Supplement (wariant).",
+    "refs": [
+      { "src": "dwarf-empire", "page": 10, "from": "Shieldbreaker" }
+    ],
+    "see": ["dwemp-wstep", "profesja-supp-lamacz-tarcz"]
+  },
+  {
+    "id": "stworzenie-dwemp-zabojca",
+    "title": "Zabójca (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Brąz 2", "W źródle": "Slayer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 50 | 30 | 40 | 50 | 30 | 20 | 40 | 30 | 60 | 20 | 24 |\n\n**Talenty:** Dwie Bronie 2, Nieustraszony (Wszystko), Nieubłagany 2, Groźny 2, Odwrócenie Szans, Zabójca\n\n**Umiejętności:** Mocna Głowa 60, Opanowanie 70, Unik 30, Odporność 60, Wycena 40, Hazard 40, Leczenie 40, Zastraszanie 50, Język (Mowa Bitewna) 40, Wiedza (Olbrzymy) 40, Wiedza (Trolle) 40, Broń Biała (Podstawowa) 60, Broń Biała (Dwuręczna) 60, Sztuka Przetrwania 40\n\n**Cechy:** Szał Bojowy, Twardziel, Nienawiść (Zielonoskórzy), Odporność na Magię 4, Widzenie w Ciemności, Uprzedzenie (Elfy), Broń +8 (topór)\n\n**Opcjonalne:** Nie do Zdarcia, Furia, Twardy, Broń +8 (dwa topory), Broń +10 (wielki topór)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 11, "from": "Slayer—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-zabojca-smokow",
+    "title": "Zabójca Smoków (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Brąz 2", "W źródle": "Dragon Slayer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 60 | 30 | 45 | 55 | 30 | 35 | 40 | 30 | 65 | 20 | 30 |\n\n**Talenty:** Oburęczność 2, Dwie Bronie 3, Nieustraszony (Wszystko) 3, Wściekły Atak 2, Twardziel 2, Nieubłagany 3, Groźny 3, Nieustępliwy 2, Odwrócenie Szans 2, Krzepki 3, Zabójca\n\n**Umiejętności:** Mocna Głowa 70, Opanowanie 80, Unik 50, Odporność 70, Występy (Gawędziarstwo) 35, Wycena 45, Hazard 45, Leczenie 45, Zastraszanie 65, Język (Mowa Bitewna) 45, Wiedza (Smoki) 45, Wiedza (Olbrzymy) 45, Wiedza (Trolle) 45, Broń Biała (Podstawowa) 80, Broń Biała (Dwuręczna) 80, Sztuka Przetrwania 45, Percepcja 45, Broń Zasięgowa (Miotana) 45\n\n**Cechy:** Szał Bojowy, Nienawiść (Zielonoskórzy), Odporność na Magię 6, Widzenie w Ciemności, Uprzedzenie (Elfy), Strzelanie +7 (toporki do rzucania, 8), Broń +8 (dwa topory), Broń +10 (wielki topór)\n\n**Opcjonalne:** Czempion, Nie do Zdarcia, Szybki, Strach 3, Furia, Nie Czuje Bólu, Twardy, Broń +10 (młot bojowy)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 11, "from": "Dragon Slayer—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-zabojca-demonow",
+    "title": "Zabójca Demonów (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Brąz 2", "W źródle": "Daemon Slayer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 70 | 30 | 55 | 70 | 50 | 40 | 40 | 30 | 80 | 20 | 48 |\n\n**Talenty:** Oburęczność 2, Mistrz Walki 3, Dwie Bronie 4, Nieustraszony (Wszystko) 5, Wściekły Atak 4, Twardziel 3, Nieubłagany 5, Groźny 5, Nieustępliwy 3, Nieugięty 3, Odwrócenie Szans 5, Krzepki 7, Zabójca, Silny Cios 5, Bardzo Silny\n\n**Umiejętności:** Mocna Głowa 100, Opanowanie 110, Unik 60, Odporność 100, Występy (Gawędziarstwo) 50, Wycena 50, Hazard 50, Leczenie 50, Zastraszanie 65, Język (Mowa Bitewna) 50, Wiedza (Chaos) 50, Wiedza (Smoki) 50, Wiedza (Olbrzymy) 50, Wiedza (Trolle) 50, Broń Biała (Podstawowa) 100, Broń Biała (Dwuręczna) 100, Sztuka Przetrwania 50, Percepcja 70, Broń Zasięgowa (Miotana) 60\n\n**Cechy:** Czempion, Nie do Zdarcia, Strach 5, Szał Bojowy, Nienawiść (Zielonoskórzy), Odporność na Magię 10, Widzenie w Ciemności, Nie Czuje Bólu, Uprzedzenie (Elfy), Strzelanie +8 (toporki do rzucania, 10), Twardy, Broń +14 (dwa topory), Broń +16 (wielki topór)\n\n**Opcjonalne:** Szybki, Furia, Broń +15 (runiczny topór), Broń +18 (runiczny wielki topór), Broń +18 (runiczny młot bojowy)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 11, "from": "Daemon Slayer—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-wojownik",
+    "title": "Krasnoludzki wojownik (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Srebro 3", "W źródle": "Dwarf Warrior", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 55 | 40 | 30 | 50 | 30 | 20 | 40 | 30 | 60 | 20 | 19 |\n\n**Talenty:** Szuler Kościany, Musztra, Etykieta (Żołnierze), Nieugięty, Tarczownik, Mocne Plecy 2, Urodzony Wojownik\n\n**Umiejętności:** Atletyka 30, Wspinaczka 40, Mocna Głowa 60, Opanowanie 70, Unik 40, Odporność 60, Hazard 40, Język (Mowa Bitewna) 40, Broń Biała (Podstawowa) 65, Broń Biała (Parująca) 65, Muzyka (Bęben) 50\n\n**Cechy:** Pancerz 4 (półpłyty i kolczuga), Nienawiść (Zielonoskórzy), Odporność na Magię 4, Widzenie w Ciemności, Uprzedzenie (Elfy), Broń +7 (topór i tarcza)\n\n**Opcjonalne:** Rój, Twardy, Broń +7 (młot i tarcza)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 11, "from": "Dwarf Warrior—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-kusznik",
+    "title": "Kusznik (Quarreller) (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Srebro 3", "W źródle": "Quarreller", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 50 | 45 | 30 | 50 | 30 | 20 | 40 | 30 | 60 | 20 | 19 |\n\n**Talenty:** Celny Strzał, Szuler Kościany, Musztra, Etykieta (Żołnierze), Strzelec Wyborowy, Szybkie Przeładowanie 2, Mocne Plecy, Strzał Przebijający\n\n**Umiejętności:** Atletyka 30, Wspinaczka 40, Mocna Głowa 60, Opanowanie 70, Unik 40, Odporność 60, Hazard 40, Język (Mowa Bitewna) 40, Broń Biała (Podstawowa) 55, Muzyka (Bęben) 50, Broń Zasięgowa (Kusze) 60\n\n**Cechy:** Pancerz 2 (kolczuga), Nienawiść (Zielonoskórzy), Odporność na Magię 2, Widzenie w Ciemności, Uprzedzenie (Elfy), Strzelanie +10 (ciężka kusza, 100), Broń +5 (sztylet)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 11, "from": "Quarreller—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-muszkieter",
+    "title": "Muszkieter (Thunderer) (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Srebro 3", "W źródle": "Thunderer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 50 | 45 | 30 | 50 | 30 | 20 | 40 | 30 | 60 | 20 | 19 |\n\n**Talenty:** Szuler Kościany, Musztra, Etykieta (Żołnierze), Artylerzysta 2, Strzelec Wyborowy, Szybkie Przeładowanie, Mocne Plecy\n\n**Umiejętności:** Atletyka 30, Wspinaczka 40, Mocna Głowa 60, Opanowanie 70, Unik 40, Odporność 60, Hazard 40, Język (Mowa Bitewna) 40, Broń Biała (Podstawowa) 55, Muzyka (Bęben) 50, Broń Zasięgowa (Prochowa) 60\n\n**Cechy:** Pancerz 2 (kolczuga), Nienawiść (Zielonoskórzy), Odporność na Magię 2, Widzenie w Ciemności, Uprzedzenie (Elfy), Strzelanie +10 (rusznica, 50), Broń +5 (sztylet)\n\n**Opcjonalne:** Strzelanie +8 (garłacz, 20)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 11, "from": "Thunderer—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-gornik",
+    "title": "Krasnoludzki górnik (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Brąz 5", "W źródle": "Dwarf Miner", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 50 | 30 | 50 | 50 | 30 | 20 | 40 | 30 | 60 | 20 | 21 |\n\n**Talenty:** Cios Mierzony 2, Wytwórca (Materiały Wybuchowe), Włóczykij, Doświadczony Wędrowiec (Skalny), Silny Cios 2, Mocne Plecy 2, Wytrwały, Szczur Tunelowy, Bardzo Silny\n\n**Umiejętności:** Wspinaczka 60, Mocna Głowa 60, Opanowanie, Odporność, Wycena 40, Intuicja 40, Wiedza (Okolica) 40, Broń Biała (Podstawowa) 60, Broń Biała (Dwuręczna) 60, Sztuka Przetrwania 40, Percepcja 40, Sekretne Znaki (Górnik) 40, Pływanie 60, Rzemiosło (Materiały Wybuchowe) 50\n\n**Cechy:** Pancerz 2 (kolczuga), Nienawiść (Zielonoskórzy), Odporność na Magię 2, Widzenie w Ciemności, Uprzedzenie (Elfy), Broń +12 (kilof)\n\n**Opcjonalne:** Furia, Strzelanie +12 (bomba, 5), Rój, Twardy",
+    "refs": [
+      { "src": "dwarf-empire", "page": 12, "from": "Dwarf Miner—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-dlugobrody",
+    "title": "Długobrody (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Dwarf Longbeard", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 60 | 50 | 50 | 60 | 50 | 20 | 40 | 40 | 70 | 40 | 29 |\n\n**Talenty:** Zmysł Bitewny 3, Szuler Kościany 3, Musztra 3, Walka w Ciasnocie 3, Etykieta (Żołnierze) 3, Inspirujący, Szybkie Przeładowanie 3, Tarczownik 3, Mocne Plecy 4, Waleczne Serce 3, Niewzruszony 3, Wódz 3, Urodzony Wojownik\n\n**Umiejętności:** Atletyka 40, Wspinaczka 60, Mocna Głowa 80, Opanowanie 90, Unik 40, Odporność 80, Występy (Gawędziarstwo) 70, Hazard 50, Leczenie 50, Intuicja 70, Język (Mowa Bitewna) 60, Dowodzenie 60, Wiedza (Wojskowość) 70, Broń Biała (Podstawowa) 80, Broń Biała (Dwuręczna) 80, Percepcja 70, Muzyka (Bęben) 60, Broń Zasięgowa (Prochowa lub Kusze) 70\n\n**Cechy:** Pancerz 4 (półpłyty i kolczuga), Twardziel, Nienawiść (Zielonoskórzy), Odporność na Magię 8, Widzenie w Ciemności, Uprzedzenie (Elfy), Broń +9 (topór i tarcza), Broń +11 (wielki topór lub młot bojowy)\n\n**Opcjonalne:** Czempion, Przebiegły, Strzelanie +10 (rusznica, 50), Strzelanie +9 (ciężka kusza, 100), Twardy, Broń +9 (runiczny topór i tarcza), Broń +11 (runiczny wielki topór lub młot bojowy)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 12, "from": "Dwarf Longbeard—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-zwiadowca",
+    "title": "Krasnoludzki zwiadowca (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Srebro 1", "W źródle": "Dwarf Ranger", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 45 | 40 | 50 | 30 | 30 | 40 | 30 | 50 | 20 | 19 |\n\n**Talenty:** Celny Strzał 3, Błyskawiczny Strzał, Szybkobiegacz, Strzelec Wyborowy, Wyczucie Kierunku, Włóczykij, Szósty Zmysł, Dobrze Przygotowany 2\n\n**Umiejętności:** Opanowanie 70, Unik 40, Odporność 50, Leczenie 40, Język (Mowa Bitewna) 40, Wiedza (Zielonoskórzy) 40, Broń Biała (Podstawowa) 50, Nawigacja 50, Sztuka Przetrwania 40, Percepcja 50, Broń Zasięgowa (Kusze) 65, Zastawianie Pułapek 50, Skradanie (Wieś) 40, Broń Zasięgowa (Prochowa lub Miotana) 65\n\n**Cechy:** Pancerz 3 (skóry i kolczuga), Nienawiść (Zielonoskórzy), Odporność na Magię 4, Widzenie w Ciemności, Uprzedzenie (Elfy), Strzelanie +12 (ciężka kusza, 100), Skryty, Tropiciel, Broń +7 (topór)\n\n**Opcjonalne:** Widzenie w Mroku, Szybki, Furia, Strzelanie +11 (garłacz, 20), Strzelanie +13 (rusznica, 50), Strzelanie +9 (toporki do rzucania, 6)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 12, "from": "Dwarf Ranger—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-stary-celnooki",
+    "title": "Stary Celnooki (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Srebro 3", "W źródle": "‘Ol Deadeye", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 55 | 50 | 60 | 50 | 40 | 40 | 50 | 50 | 20 | 22 |\n\n**Talenty:** Celny Strzał 5, Prosto Między Oczy, Błyskawiczny Strzał, Nieustraszony (Zielonoskórzy), Szybkobiegacz, Strzelec Wyborowy, Wyczucie Kierunku 3, Szybkie Przeładowanie 5, Włóczykij 4, Szósty Zmysł 3, Snajper 3, Mocne Plecy 3, Strzał Przebijający 3, Wytrwały, Traper 3, Dobrze Przygotowany 3\n\n**Umiejętności:** Wspinaczka 70, Opanowanie 70, Unik 60, Odporność 80, Leczenie 70, Język (Mowa Bitewna) 70, Wiedza (Zielonoskórzy) 70, Wiedza (Potwory) 70, Broń Biała (Podstawowa) 60, Broń Biała (Dwuręczna) 60, Nawigacja 70, Sztuka Przetrwania 70, Percepcja 70, Broń Zasięgowa (Kusze) 75, Zastawianie Pułapek 60, Skradanie (Wieś) 60, Broń Zasięgowa (Prochowa lub Miotana) 75, Sekretne Znaki (Myśliwi) 70, Tropienie 70, Rzemiosło (Piwowar) 60\n\n**Cechy:** Mieszkaniec Lasu, Pancerz 3 (skóry i kolczuga), Szybki, Nienawiść (Zielonoskórzy), Odporność na Magię 6, Widzenie w Ciemności, Uprzedzenie (Elfy), Strzelanie +14 (ciężka kusza, 100), Tropiciel, Broń +9 (topór)\n\n**Opcjonalne:** Przebiegły, Furia, Strzelanie +13 (garłacz, 20), Strzelanie +14 (rusznica, 50), Strzelanie +11 (toporki do rzucania, 10)",
+    "refs": [
+      { "src": "dwarf-empire", "page": 9, "from": "‘Ol Deadeye—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-mlotodzierzca",
+    "title": "Młotodzierżca (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Hammerers", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 70 | 50 | 40 | 40 | 40 | 30 | 40 | 30 | 70 | 20 | 19 |\n\n**Talenty:** Berserkerska Szarża 2, Wtargnięcie z Włamaniem 3, Etykieta (Szlachta), Sprężynka, Nieugięty 3, Odwrócenie Szans 2, Silny Cios 3, Ogłuszenie 2\n\n**Umiejętności:** Atletyka 40, Mocna Głowa 50, Opanowanie 80, Unik 40, Odporność 50, Występy (Gawędziarstwo) 30, Hazard 40, Plotkowanie 30, Zastraszanie 50, Intuicja 50, Język (Mowa Bitewna) 40, Broń Biała (Podstawowa) 80, Broń Biała (Dwuręczna) 80, Percepcja 50\n\n**Cechy:** Pancerz 5 (gromril), Elita, Nienawiść (Zielonoskórzy), Odporność na Magię 4, Widzenie w Ciemności, Uprzedzenie (Elfy), Broń +15 (gromrilowy młot bojowy)\n\n**Opcjonalne:** Czempion, Furia, Twardziel, Twardy",
+    "refs": [
+      { "src": "dwarf-empire", "page": 12, "from": "Hammerers—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-wieczny-straznik",
+    "title": "Wieczny Strażnik (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 3", "W źródle": "Everguard", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 80 | 50 | 50 | 40 | 50 | 40 | 40 | 50 | 90 | 20 | 22 |\n\n**Talenty:** Berserkerska Szarża 3, Wtargnięcie z Włamaniem 5, Mistrz Walki 3, Bitewny Refleks 3, Etykieta (Szlachta) 2, Pierwsza Pomoc 3, Wściekły Atak 3, Żelazna Wola 3, Sprężynka, Nieugięty 5, Atak Wyprzedzający 3, Odwrócenie Szans 3, Krzepki 3, Waleczne Serce 2, Silny Cios 5, Ogłuszenie 3\n\n**Umiejętności:** Atletyka 60, Mocna Głowa 60, Opanowanie 110, Unik 60, Odporność 60, Występy (Gawędziarstwo) 40, Wycena 70, Hazard 70, Plotkowanie 40, Leczenie 70, Zastraszanie 70, Intuicja 70, Język (dowolna) 70, Język (Mowa Bitewna) 70, Dowodzenie 40, Wiedza (Etykieta) 70, Wiedza (Wojskowość) 70, Broń Biała (Podstawowa) 100, Broń Biała (Dwuręczna) 100, Percepcja 70\n\n**Cechy:** Pancerz 6 (runiczny gromril), Elita, Nienawiść (Zielonoskórzy), Odporność na Magię 8, Widzenie w Ciemności, Uprzedzenie (Elfy), Broń +16 (runiczny młot bojowy)\n\n**Opcjonalne:** Czempion, Furia, Twardziel, Twardy",
+    "refs": [
+      { "src": "dwarf-empire", "page": 8, "from": "Everguard—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-zelazolamacz",
+    "title": "Żelazołamacz (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Ironbreaker", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 75 | 50 | 40 | 55 | 30 | 20 | 40 | 30 | 80 | 20 | 27 |\n\n**Talenty:** Musztra 3, Walka w Ciasnocie, Tarczownik 3, Mocne Plecy 3, Waleczne Serce, Niezwykle Odporny, Urodzony Wojownik\n\n**Umiejętności:** Mocna Głowa 65, Opanowanie 90, Unik 30, Odporność 65, Hazard 40, Wycena 40, Leczenie 40, Zastraszanie 50, Język (Mowa Bitewna) 40, Wiedza (Zielonoskórzy) 40, Wiedza (Skaveni) 40, Broń Biała (Podstawowa) 85, Broń Biała (Parująca) 85, Sztuka Przetrwania 40\n\n**Cechy:** Pancerz 5 (gromril), Elita, Twardziel, Nienawiść (Zielonoskórzy), Odporność na Magię 6, Widzenie w Ciemności, Uprzedzenie (Elfy), Broń +9 (gromrilowy topór i tarcza)\n\n**Opcjonalne:** Furia, Twardy",
+    "refs": [
+      { "src": "dwarf-empire", "page": 7, "from": "Ironbreaker—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-smok-zelaza",
+    "title": "Smok Żelaza (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 2", "W źródle": "Irondrake", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 70 | 60 | 40 | 55 | 30 | 20 | 40 | 30 | 80 | 20 | 27 |\n\n**Talenty:** Musztra 2, Walka w Ciasnocie, Nieustraszony (Wszystko), Szybkie Przeładowanie 3, Krzepki 3, Tarczownik, Mocne Plecy 3, Waleczne Serce 2, Wytrwały 2, Niezwykle Odporny\n\n**Umiejętności:** Wspinaczka 50, Mocna Głowa 65, Opanowanie 90, Odporność 65, Występy (Gawędziarstwo) 30, Hazard 40, Plotkowanie 30, Zastraszanie 50, Język (Mowa Bitewna) 40, Wiedza (Zielonoskórzy lub Skaveni) 40, Wiedza (Podziemne Tunele) 40, Broń Biała (Podstawowa) 75, Nawigacja 40, Broń Zasięgowa (Inżynieryjna) 80, Broń Zasięgowa (Materiały Wybuchowe) 80, Zastawianie Pułapek 50\n\n**Cechy:** Pancerz 5 (gromril), Elita, Twardziel, Nienawiść (Zielonoskórzy), Niewrażliwość (Ogień), Odporność na Magię 6, Widzenie w Ciemności, Uprzedzenie (Elfy), Strzelanie +10 (smoczy miotacz, 30), Broń +8 (topór)\n\n**Opcjonalne:** Furia, Strzelanie +12 (bomba, 4), Strzelanie +8 (pistolet smoczego ognia, 10), Twardy, Broń +7 (duża tarcza)\n\n*Źródło podaje dwa różne profile Smoka Żelaza – drugi zapewne miał być Żelazołamaczem wyższego poziomu.*",
+    "refs": [
+      { "src": "dwarf-empire", "page": 7, "from": "Irondrake—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-smok-zelaza-2",
+    "title": "Smok Żelaza (wariant 2) (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 2", "W źródle": "Irondrake", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 80 | 65 | 45 | 60 | 30 | 20 | 40 | 30 | 85 | 20 | 30 |\n\n**Talenty:** Musztra 3, Walka w Ciasnocie 2, Nieustraszony (Zielonoskórzy), Nieubłagany 2, Szybkie Przeładowanie 2, Krzepki, Tarczownik 3, Mocne Plecy 3, Waleczne Serce 2, Niezwykle Odporny, Urodzony Wojownik\n\n**Umiejętności:** Mocna Głowa 75, Opanowanie 100, Unik 35, Odporność 75, Hazard 45, Występy (Gawędziarstwo) 35, Wycena 45, Leczenie 45, Zastraszanie 60, Język (Mowa Bitewna) 45, Wiedza (Zielonoskórzy) 45, Wiedza (Skaveni) 45, Broń Biała (Podstawowa) 95, Broń Biała (Parująca) 95, Sztuka Przetrwania 45, Percepcja 45, Broń Zasięgowa (Inżynieryjna) 80, Broń Zasięgowa (Materiały Wybuchowe) 80\n\n**Cechy:** Pancerz 5 (gromril), Elita, Twardziel, Nienawiść (Zielonoskórzy), Niewrażliwość (Ogień), Odporność na Magię 6, Widzenie w Ciemności, Uprzedzenie (Elfy), Strzelanie +10 (smoczy miotacz, 30), Broń +9 (topór)\n\n**Opcjonalne:** Furia, Strzelanie +12 (bomba, 4), Strzelanie +8 (pistolet smoczego ognia, 10), Twardy, Broń +7 (duża tarcza)\n\n*Źródło podaje dwa różne profile Smoka Żelaza – drugi zapewne miał być Żelazołamaczem wyższego poziomu.*",
+    "refs": [
+      { "src": "dwarf-empire", "page": 7, "from": "Irondrake—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-zelaznobrody",
+    "title": "Żelaznobrody (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 3", "W źródle": "Ironbeard", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 85 | 70 | 55 | 65 | 30 | 20 | 40 | 30 | 100 | 50 | 33 |\n\n**Talenty:** Musztra 5, Walka w Ciasnocie 3, Nieustraszony (Zielonoskórzy) 3, Nieustraszony (Skaveni) 3, Żelazna Szczęka 5, Krzepki 3, Tarczownik 5, Mocne Plecy 5, Waleczne Serce 3, Wytrwały 5, Niezwykle Odporny, Bardzo Silny, Urodzony Wojownik, Wódz 5\n\n**Umiejętności:** Mocna Głowa 85, Opanowanie 120, Unik 40, Odporność 85, Hazard 50, Występy (Gawędziarstwo) 70, Wycena 50, Leczenie 50, Zastraszanie 75, Język (Mowa Bitewna) 50, Dowodzenie 70, Wiedza (Zielonoskórzy) 50, Wiedza (Skaveni) 50, Wiedza (Wojskowość) 50, Broń Biała (Podstawowa) 105, Broń Biała (Parująca) 105, Sztuka Przetrwania 50, Percepcja 50, Broń Zasięgowa (Inżynieryjna) 90, Broń Zasięgowa (Materiały Wybuchowe) 90\n\n**Cechy:** Pancerz 6 (runiczny gromril), Elita, Twardziel, Nienawiść (Zielonoskórzy), Przywódca, Odporność na Magię 10, Widzenie w Ciemności, Uprzedzenie (Elfy), Strzelanie +8 (pistolet smoczego ognia, 10), Broń +10 (runiczny topór i tarcza)\n\n**Opcjonalne:** Furia, Twardy",
+    "refs": [
+      { "src": "dwarf-empire", "page": 7, "from": "Ironbeard—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-mistrz-inzynier",
+    "title": "Krasnoludzki mistrz inżynier (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 2", "W źródle": "Dwarf Master Engineer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 40 | 55 | 30 | 60 | 50 | 20 | 60 | 50 | 70 | 20 | 22 |\n\n**Talenty:** Talent Artystyczny, Wytwórca (Inżynieria) 6, Etykieta (Gildii) 3, Etykieta (Uczeni) 3, Artylerzysta 5, Strzelec Wyborowy, Mistrz Rzemiosła (Inżynieryjna) 6, Wyczucie Kierunku, Szybkie Przeładowanie 3, Czytanie/Pisanie, Znawca (Inżynieryjna) 3, Snajper 4, Geniusz Arytmetyczny 3, Złota Rączka 6, Niewzruszony 3\n\n**Umiejętności:** Mocna Głowa 80, Opanowanie 90, Powożenie 40, Unik 40, Odporność 80, Język (Klasyczny) 80, Język (Gildii) 80, Język (Tileański) 80, Dowodzenie 40, Wiedza (Zbrojownictwo) 80, Wiedza (Inżynieria) 80, Nawigacja 70, Percepcja 70, Broń Zasięgowa (Prochowa) 95, Broń Zasięgowa (Inżynieryjna) 95, Badania Naukowe 70, Jeździectwo (Koń) 50, Sekretne Znaki (Gildii) 70, Rzemiosło (Inżynieria) 100\n\n**Cechy:** Strzelanie +9 (pistolet wielostrzałowy, 10), Strzelanie +10 (karabin wielostrzałowy, 30), Broń +5 (klucz)\n\n**Opcjonalne:** Sprytny, Przywódca",
+    "refs": [
+      { "src": "dwarf-empire", "page": 13, "from": "Dwarf Master Engineer—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-than",
+    "title": "Than (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 5", "W źródle": "Thane", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 55 | 30 | 45 | 40 | 55 | 20 | 40 | 55 | 70 | 60 | 19 |\n\n**Talenty:** Hulaka 3, Etykieta (Szlachta) 3, Wściekły Atak 2, Inspirujący 5, Żelazna Wola 3, Błękitna Krew, Mówca 5, Czytanie/Pisanie, Nieustępliwy, Nieugięty 3, Odwrócenie Szans, Tarczownik 3, Charyzmatyczny\n\n**Umiejętności:** Charyzma 75, Mocna Głowa 55, Opanowanie 85, Hazard 70, Występy (Przemowy) 75, Plotkowanie 75, Targowanie 75, Zastraszanie 60, Intuicja 70, Język (Mowa Bitewna) 70, Dowodzenie 75, Wiedza (Krasnoludy) 75, Wiedza (Imperium) 70, Wiedza (Heraldyka) 70, Wiedza (Polityka) 75, Broń Biała (Podstawowa) 70, Broń Biała (Dwuręczna) 70\n\n**Cechy:** Pancerz 6 (runiczny gromril), Czempion, Przebiegły, Strach 3, Nienawiść (Zielonoskórzy), Nienawiść (Skaveni), Przywódca, Odporność na Magię 6, Widzenie w Ciemności, Uprzedzenie (Elfy), Broń +9 (runiczny topór i tarcza), Broń +12 (runiczny młot bojowy)\n\n**Opcjonalne:** Sprytny, Furia, Twardziel, Twardy",
+    "refs": [
+      { "src": "dwarf-empire", "page": 6, "from": "Thane—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-dwemp-lord",
+    "title": "Krasnoludzki lord (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Status": "Złoto 7", "W źródle": "Dwarf Lord", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 80 | 50 | 50 | 50 | 60 | 20 | 40 | 60 | 100 | 60 | 25 |\n\n**Talenty:** Hulaka 3, Władcza Postura 6, Etykieta (Szlachta) 6, Wściekły Atak 2, Porywająca Gorliwość 6, Inspirujący 6, Żelazna Wola 5, Błękitna Krew, Mówca 6, Czytanie/Pisanie, Nieustępliwy 2, Nieugięty 5, Odwrócenie Szans 3, Waleczne Serce 5, Tarczownik 5, Silny Cios 5, Charyzmatyczny, Wódz 6\n\n**Umiejętności:** Charyzma 80, Mocna Głowa 80, Opanowanie 120, Odporność 80, Występy (Przemowy) 80, Hazard 80, Plotkowanie 80, Targowanie 80, Zastraszanie 70, Intuicja 80, Język (Mowa Bitewna) 80, Dowodzenie 80, Wiedza (Krasnoludy) 100, Wiedza (Imperium) 80, Wiedza (Heraldyka) 80, Wiedza (Polityka) 100, Wiedza (Wojskowość) 90, Broń Biała (Podstawowa) 110, Broń Biała (Dwuręczna) 110\n\n**Cechy:** Pancerz 6 (runiczny gromril), Czempion, Przebiegły, Elita, Strach 5, Nienawiść (Zielonoskórzy), Nienawiść (Skaveni), Przywódca, Odporność na Magię 10, Widzenie w Ciemności, Uprzedzenie (Elfy), Twardy, Broń +15 (runiczny topór i tarcza), Broń +18 (runiczny młot bojowy)\n\n**Opcjonalne:** Sprytny, Furia, Twardziel",
+    "refs": [
+      { "src": "dwarf-empire", "page": 6, "from": "Dwarf Lord—" }
+    ],
+    "see": ["dwemp-wstep", "dwemp-bestiariusz"]
+  },
+  {
+    "id": "dwemp-bestiariusz",
+    "title": "Bestiariusz krasnoludów (The Dwarf Empire)",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["krasnoludy", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["krasnoludy"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Profile krasnoludów do użycia jako BN-i: zabójcy (trolli, smoków, demonów), wojownicy, kusznicy, muszkieterowie, górnicy, Długobrodzi, zwiadowcy, Młotodzierżcy, Wieczna Straż, Żelazołamacze, Smoki Żelaza, Żelaznobrodzi, mistrz inżynier, than i lord. Każdy profil ma osobny wpis.\n\n*„Walczymy, by chronić krewnych, by bronić rodów, ale przede wszystkim – by zachować honor. Nie zapominajcie o mękach, które znieśliśmy: za każdą krzywdę wyrządzoną przodkom wrogowie zapłacą krwią. Jesteśmy synami Grungniego; osobno jesteśmy skałami, razem – mocą góry.”* – król Alrik podczas obrony Karak Hirn",
+    "refs": [
+      { "src": "dwarf-empire", "page": 11, "from": "Dwarfs Bestiary" }
+    ],
+    "see": ["dwemp-wstep"]
+  }
+]

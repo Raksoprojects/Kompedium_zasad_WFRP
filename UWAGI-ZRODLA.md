@@ -541,3 +541,14 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 39 | Talent Remove Curse | Ten sam talent autor podaje w Nieoficjalnym Grimuarze i Bestiariuszu 2.0. | Wpis jako wariant (topic). |
 | 39 | Leczenie klątwy | Dostępność „Scarce or Rare”. | Zapisano jako Ograniczona lub Rzadka. |
 | 10–12 | Przedmioty znane z imienia | Dostępność „Scarce” przy kilku przedmiotach. | Zapisano jako Ograniczona. |
+
+## The Dwarf Empire (dwarf-empire, fanowski, EN – Big Boss, Ratter)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 2 | Norski krasnolud | „Resistance (Muation)”. | Zapisano jako Odporny na (Mutacje). |
+| 4 | Broń smoczego ognia | „Balckpowder Quality”. | Zapisano jako Zaleta Prochowa. |
+| 12 | Wieczny Strażnik | „Etiquette (Nobles2,” – brak nawiasu. | Zapisano jako Etykieta (Szlachta) 2. |
+| 13 | Smok Żelaza | Dwa różne profile pod tą samą nazwą; drugi wygląda na Żelazołamacza wyższego poziomu. | Oba zapisane, drugi jako wariant z uwagą. |
+| 7–10 | Profesje | Hammerer, Ironbreaker i Forest Ranger mają oficjalne odpowiedniki w Podręczniku Gracza Krasnoludów; Shieldbreaker występuje też w dodatku Supplement. | Wpisy jako warianty (topic). |
+| 5 | Długobrodzi | Inne zasady niż oficjalne Długobrodych z Podręcznika Gracza Krasnoludów. | Wariant (topic). |
