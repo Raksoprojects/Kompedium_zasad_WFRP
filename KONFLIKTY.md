@@ -44,6 +44,8 @@ _Brak._
 - [Modyfikacje podstawki] **Tajemne piętna Aqshy** – Wiatry Magii, s. 130 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Fanowskie] **Tajemne piętna – zdobywanie i częstotliwość (Arcane Marks)** – Arcane Marks, s. 1 (`Sources/4ed/Arcane-marks.pdf`)
 - [Fanowskie] **Tajemne piętna Aqshy – tabela k100 (Arcane Marks)** – Arcane Marks, s. 2–4 (`Sources/4ed/Arcane-marks.pdf`)
+- [Fanowskie] **Piętna Lodowej Wiedźmy (Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 9 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Piętna Wiedźmy (Hag) (Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 9 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
 
 ### cecha-stworzenia-niestabilny
 
@@ -543,6 +545,144 @@ _Brak._
 - [Oficjalne] **Krok Między Światami (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 89 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
 - [Fanowskie] **Krok Między Światami (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 
+### rasa-ludzie
+
+- [Podręcznik główny] **Ludzie (Reiklandczycy)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Gospodarzy i Ungolowie – ludzie Kislevu (Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 3 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Nacje Ludzkości – umiejętności i talenty rasowe ludzi według nacji (Albion, Arabia, Bretonia, Kataj, Estalia, Ind, Kislev, Nippon, Norska, Południowe Krainy, Strigańczycy, Tilea, Westerland)** – Nacje Ludzkości PL, s. 1–3 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Prowincje Imperium – umiejętności i talenty rasowe ludzi według prowincji (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 3–4 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Człowiek z Tilei – rasa (Supplement)** – Supplement, s. 2 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### nacje-domena-lodu
+
+- [Fanowskie] **Tradycja Lodu – zasady (Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Domena Lodu – magia Lodowych Wiedźm Kislevu (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 44–47 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### zaklecie-nacje-zamiec
+
+- [Fanowskie] **Zamieć (zaklęcie – Tradycja Lodu, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Zamieć (zaklęcie – Domena Lodu, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### zaklecie-nacje-lodowaty-glos
+
+- [Fanowskie] **Lodowaty Głos (zaklęcie – Tradycja Lodu, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Lodowaty Głos (zaklęcie – Domena Lodu, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### zaklecie-nacje-krysztalowy-plaszcz
+
+- [Fanowskie] **Kryształowy Płaszcz (zaklęcie – Tradycja Lodu, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Kryształowy Płaszcz (zaklęcie – Domena Lodu, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### zaklecie-nacje-postac-frostfienda
+
+- [Fanowskie] **Postać Frostfienda (zaklęcie – Tradycja Lodu, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Postać Frostfienda (zaklęcie – Domena Lodu, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### zaklecie-nacje-jastrzebie-miski
+
+- [Fanowskie] **Jastrzębie Miski (zaklęcie – Tradycja Lodu, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 5 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Jastrzębie Miski (zaklęcie – Domena Lodu, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 46 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### zaklecie-nacje-wezwanie-shoiki
+
+- [Fanowskie] **Wezwanie Shoiki (zaklęcie – Tradycja Lodu, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 5 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Wezwanie Shoiki (zaklęcie – Domena Lodu, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 46 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### zaklecie-nacje-sciana-lodu
+
+- [Fanowskie] **Ściana Lodu (zaklęcie – Tradycja Lodu, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 5 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Ściana Lodu (zaklęcie – Domena Lodu, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 46 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-ojciec-niedzwiedz
+
+- [Fanowskie] **Ojciec Niedźwiedź (cud – Ursun, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 11 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Ojciec Niedźwiedź (cud – Ursun, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-warczaca-furia
+
+- [Fanowskie] **Warcząca Furia (cud – Ursun, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 11 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Warcząca Furia (cud – Ursun, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-skora-lodowego-niedzwiedzia
+
+- [Fanowskie] **Skóra Lodowego Niedźwiedzia (cud – Ursun, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 11 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Skóra Lodowego Niedźwiedzia (cud – Ursun, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-nieugiety-ursun
+
+- [Fanowskie] **Nieugięty Ursun (cud – Ursun, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 11 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Nieugięty Ursun (cud – Ursun, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-niedzwiedzia-sila
+
+- [Fanowskie] **Niedźwiedzia Siła (cud – Ursun, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 11 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Niedźwiedzia Siła (cud – Ursun, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-zimowy-sen
+
+- [Fanowskie] **Zimowy Sen (cud – Ursun, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 11 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Zimowy Sen (cud – Ursun, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-blask
+
+- [Fanowskie] **Blask (cud – Dazh, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 12 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Blask (cud – Dazh, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-dazh-szheg
+
+- [Fanowskie] **Dazh Szheg! (cud – Dazh, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 12 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Dazh Szheg! (cud – Dazh, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-taniec-alari
+
+- [Fanowskie] **Taniec Alari (cud – Dazh, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 12 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Taniec Alari (cud – Dazh, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-rozbudzenie-wegli
+
+- [Fanowskie] **Rozbudzenie Węgli (cud – Dazh, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 12 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Rozbudzenie Węgli (cud – Dazh, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-swiety-gosc
+
+- [Fanowskie] **Święty Gość (cud – Dazh, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 12 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Święty Gość (cud – Dazh, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-wieniec-plomieni
+
+- [Fanowskie] **Wieniec Płomieni (cud – Dazh, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 12 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Wieniec Płomieni (cud – Dazh, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-wezwanie-tora
+
+- [Fanowskie] **Wezwanie Tora (cud – Tor, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 14 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Wezwanie Tora (cud – Tor, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-rozciecie-nieba
+
+- [Fanowskie] **Rozcięcie Nieba (cud – Tor, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 14 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Rozcięcie Nieba (cud – Tor, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-do-tor
+
+- [Fanowskie] **Do Tor! (cud – Tor, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 14 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Do Tor! (cud – Tor, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-nadciagajaca-burza
+
+- [Fanowskie] **Nadciągająca Burza (cud – Tor, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 14 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Nadciągająca Burza (cud – Tor, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-grom-wojny
+
+- [Fanowskie] **Grom Wojny (cud – Tor, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 14 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Grom Wojny (cud – Tor, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### cud-nacje-furia-tora
+
+- [Fanowskie] **Furia Tora (cud – Tor, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 14 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
+- [Fanowskie] **Furia Tora (cud – Tor, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
 ### testy-automatyczne
 
 - [Homebrew [dom]] **HR-004 Rzut 96–00 zawsze porażką** – Pomoc gracza A4, s. 1 (`Sources/4ed/Pomoce/Pomoc_gracza_A4.pdf`)
@@ -827,13 +967,6 @@ _Brak._
 
 - [Podręcznik główny] **Poddanie się Zepsuciu i mutacja** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 183 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Zasady mutacji (Podręcznik Mutanta) – nabywanie, rasa, nasilenie, prawdopodobieństwo, poziomy, limity, Pomiot Chaosu** – Podręcznik Mutanta PL, s. 8–10 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
-
-### rasa-ludzie
-
-- [Podręcznik główny] **Ludzie (Reiklandczycy)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Nacje Ludzkości – umiejętności i talenty rasowe ludzi według nacji (Albion, Arabia, Bretonia, Kataj, Estalia, Ind, Kislev, Nippon, Norska, Południowe Krainy, Strigańczycy, Tilea, Westerland)** – Nacje Ludzkości PL, s. 1–3 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
-- [Fanowskie] **Prowincje Imperium – umiejętności i talenty rasowe ludzi według prowincji (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 3–4 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
-- [Fanowskie] **Człowiek z Tilei – rasa (Supplement)** – Supplement, s. 2 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 
 ### walka-pech
 

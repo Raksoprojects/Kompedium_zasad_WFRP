@@ -552,3 +552,16 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 13 | Smok Żelaza | Dwa różne profile pod tą samą nazwą; drugi wygląda na Żelazołamacza wyższego poziomu. | Oba zapisane, drugi jako wariant z uwagą. |
 | 7–10 | Profesje | Hammerer, Ironbreaker i Forest Ranger mają oficjalne odpowiedniki w Podręczniku Gracza Krasnoludów; Shieldbreaker występuje też w dodatku Supplement. | Wpisy jako warianty (topic). |
 | 5 | Długobrodzi | Inne zasady niż oficjalne Długobrodych z Podręcznika Gracza Krasnoludów. | Wariant (topic). |
+
+## Kin of the Bear God – Kislev (kislev, fanowski, EN – Joshua Veselinovic, Ratter 7)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 3 | Gospodarzy | „Language (Language Reiskpeil)”. | Zapisano jako Język (Reikspiel). |
+| 4 | Postać Frostfienda | Profil frostfienda zniekształcony („30-”, „(??)”, liczba 42 bez przypisania). | Zapisano z uwagą. |
+| 6 | Klątwa Wiedźmy | Odsyła do „Table 8–4: The Hag’s Curse”, której w dodatku nie ma (pozostałość z 2 ed.). | Uwaga we wpisie. |
+| 7, 15 | Opór wobec Chaosu, Płaszcz Burzy | Odwołania do „Magic Characteristic” – w 4 ed. nie ma takiej Cechy. | Uwaga we wpisie (proponowane BSW). |
+| 7 | Nawiedzenia | Odsyła do „curse (page 113)” – strona spoza dodatku. | Pominięto odsyłacz. |
+| 9 | Piętna Wiedźmy | Gwiazdka przy „Emaciated” bez objaśnienia. | Uwaga we wpisie. |
+| 10 | Wiedźma (Hag Witch) | Brak schematu Cech i klasy profesji. | Uwaga we wpisie. |
+| 4–15 | Zaklęcia i cuda | Część ma odpowiedniki w Nacjach Ludzkości z innymi liczbami. | Warianty (topic). |
