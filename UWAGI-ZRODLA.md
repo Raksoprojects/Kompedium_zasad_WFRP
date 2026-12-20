@@ -469,3 +469,14 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 1–7 | Tekst | Liczne literówki („zmiejsza”, „rostawienia”, „oderzająć rękowa”, „Kuszez”, „wartkości”, „Przkłuwająca”) i „SL” zamiast PS. | Poprawiono w streszczeniach. |
 | 3 (zas.) | Lina z kotwiczką | Stan „Unieruchomienie” – w podręczniku Pochwycenie. | Poprawiono. |
 | 1 (panc.) | Wierzchna / Wierzchni | Nagłówek Zalety „Wierzchna”, w tabelach „Wierzchni”. | Zapisano obie formy. |
+
+## LAWhammer Careers – Careers and Paths v3.3, Noble, Jade Wizard (law-careers, law-noble, law-jade, fanowskie, EN)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 81, 118–119 | Schematy Cech | Rangi oznaczone ikonami; w tekście puste kolumny znikają. | Odczytano z renderu strony. |
+| 81, 118–119 | Umiejętności i Talenty kluczowe | Oznaczone tylko kolorem (czerwień). | Odczytano z renderu; w wpisach pogrubione. |
+| 81, 118–119 | Talenty | Nazwy angielskie LAWhammera. | Przełożono na nazwy z polskiego przekładu Talentów LAWhammera i podręcznika. Bez pewnego odpowiednika: Suave, Saint – zostawiono po angielsku. Aristocrat = Błękitna Krew (wersja LAW), Wind Mastery = Mistrzostwo Nad Splataniem, Terrestrial = Znajomość Terenu – wg opisu. |
+| 81, 118–119 | Wyjścia (exits) | Kariery LAWhammera spoza opracowanych dokumentów. | Zostawiono nazwy angielskie. |
+| 1–12 | Careers and Paths | Plik obejmuje tylko zasady (s. 1–12), bez list karier. | Opracowano zasady. |
+| 7 | Prerequisites | Literówka „Carer Trappings”. | Pominięto. |

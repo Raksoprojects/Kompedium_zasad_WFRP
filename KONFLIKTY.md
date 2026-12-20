@@ -562,6 +562,7 @@ _Brak._
 
 - [Homebrew [dom]] **HR-021/024 Zarabianie w kampanii** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Zarabianie w trakcie gry** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 51–52 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **LAWhammer – Zarabianie i zarobki** – LAWhammer – Careers and Paths v3.3, s. 11–12 (`Sources/4ed/Lawhammer/LAWhammer - Careers and Paths - v3.3 (p1-12).pdf`)
 
 ### status-utrzymanie
 
@@ -644,6 +645,31 @@ _Brak._
 - [Fanowskie] **Trafienia Krytyczne: Proce – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 70 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 71 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
 - [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 78 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 79 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
 - [Fanowskie] **Trafienia Krytyczne: Bez Broni – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 86 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 87 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
+
+### profesje-rozwoj
+
+- [Podręcznik główny] **Rozwój w Profesji – Cechy, Umiejętności, Talenty** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 47–48 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **LAWhammer – ścieżki karier, rangi, podścieżki i dodatki** – LAWhammer – Careers and Paths v3.3, s. 1 (`Sources/4ed/Lawhammer/LAWhammer - Careers and Paths - v3.3 (p1-12).pdf`)
+
+### postac-rozwoj
+
+- [Podręcznik główny] **Rozwój – koszty PD** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 43 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **LAWhammer – rozwinięcia Cech, Umiejętności i Talentów (koszty PD)** – LAWhammer – Careers and Paths v3.3, s. 2–5 (`Sources/4ed/Lawhammer/LAWhammer - Careers and Paths - v3.3 (p1-12).pdf`)
+
+### status-poziomy
+
+- [Podręcznik główny] **Status – Poziomy (Brąz, Srebro, Złoto) i Pozycja** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 49–50 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **LAWhammer – Status: Klasa i Pozycja, przybieranie Statusu, incognito, premie i kary** – LAWhammer – Careers and Paths v3.3, s. 10–12 (`Sources/4ed/Lawhammer/LAWhammer - Careers and Paths - v3.3 (p1-12).pdf`)
+
+### profesja-szlachcic
+
+- [Podręcznik główny] **Szlachcic** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 74 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szlachcic – ścieżka kariery (LAWhammer)** – LAWhammer Careers 6 – Noble, s. 1 (`Sources/4ed/Lawhammer/LAWhammer Careers 6 - Noble.pdf`)
+
+### profesja-czarodziej
+
+- [Podręcznik główny] **Czarodziej** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 54 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Jadeitowy Czarodziej – ścieżka kariery (LAWhammer)** – LAWhammer Careers 5 – Jade Wizard, s. 1 (`Sources/4ed/Lawhammer/LAWhammer Careers 5 - Jade Wizard.pdf`)
 
 ### magia-percepcja
 

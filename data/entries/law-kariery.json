@@ -1,0 +1,198 @@
+[
+  {
+    "id": "law-kariery-sciezki",
+    "title": "LAWhammer – ścieżki karier, rangi, podścieżki i dodatki",
+    "category": "profesje",
+    "kind": "zasada",
+    "topic": "profesje-rozwoj",
+    "tags": ["profesje", "rozwój postaci", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Wersja": "LAWhammer Careers 3.3" },
+    "summary": "Kariera to zajęcie postaci. Każda należy do **ścieżki kariery**, która grupuje pokrewne kariery, daje rozwinięcia i wyznacza Status.\n\n**Rangi kariery (1–6):**\n\n| Ranga | Nazwa | Kto |\n|---|---|---|\n| 1 | Podstawowa | adept ścieżki |\n| 2 | Główna | wyszkolony – większość nigdy nie idzie dalej |\n| 3 | Mistrzowska | trener, mistrz, weteran |\n| 4 | Bohaterska | znany przywódca lub weteran |\n| 5 | Lordowska | rzadki luminarz |\n| 6 | Unikalna | wyjątkowa – ma ją niewiele ścieżek |\n\nNowa postać zaczyna zawsze w karierze rangi 1.\n\n- **Ścieżka główna** – do sześciu kolejnych karier (zwykle pięć, rangi 1–5), np. Doradca: Pomocnik → Doradca → Radca → Kanclerz → Wielki Kanclerz.\n- **Podścieżki** – pokrewne kariery od wyższych rang (np. Szpieg ma 12 karier: ścieżkę główną i 4 podścieżki).\n- **Dodatki** (add-ons) – nie są karierami; dopisuje się je do karier z danym słowem kluczowym (np. dodatek Kultysty do karier ze słowem „Cultist”).\n\nKażda ścieżka ma **4 słowa kluczowe** (np. Szpieg: Citizen, Courtier, Rogue, Urban) – obniżają koszt zmiany kariery.",
+    "refs": [
+      { "src": "law-careers", "page": 1, "from": "CAREER PATHS" }
+    ],
+    "see": ["law-rozwiniecia", "law-zmiana-kariery", "profesje-rozwoj"]
+  },
+  {
+    "id": "law-rozwiniecia",
+    "title": "LAWhammer – rozwinięcia Cech, Umiejętności i Talentów (koszty PD)",
+    "category": "postac",
+    "kind": "zasada",
+    "topic": "postac-rozwoj",
+    "tags": ["rozwój postaci", "doświadczenie", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rozwinięcia kupuje się za PD **między sesjami**.\n\n**Cechy.** Każda ścieżka ma schemat rozwoju Cech: symbol przy Cesze mówi, od której rangi można ją rozwijać (rozwijasz wszystkie Cechy oznaczone twoją rangą i niższymi). +1 do Cechy za rozwinięcie, bez górnej granicy.\n\n**Umiejętności.** Schemat obejmuje Umiejętności obecnej kariery, karier ukończonych w tej ścieżce, pominiętych niższych rang (przy przeskoczeniu rangi) i dodane przez Talenty. Specjalizacja „dowolna” to „miejsce” – wybrana raz (np. Skradanie (Miasto)) nie służy innej specjalizacji aż do zmiany kariery.\n\n| Rozwinięcia | Cecha (PD) | Umiejętność (PD) |\n|---|---|---|\n| 1–5 | 25 | 10 |\n| 6–10 | 30 | 15 |\n| 11–15 | 40 | 20 |\n| 16–20 | 50 | 30 |\n| 21–25 | 70 | 40 |\n| 26–30 | 90 | 60 |\n| 31–35 | 120 | 80 |\n| 36–40 | 150 | 110 |\n| 41–45 | 190 | 140 |\n| 46–50 | 230 | 180 |\n| 51–55 | 280 | 220 |\n| 56–60 | 330 | 270 |\n| 61–65 | 390 | 320 |\n| 66–70 | 450 | 380 |\n| 71+ | 520 | 440 |\n\n**Talenty.** Każda kariera ma 4 Talenty; możesz też rozwijać każdy Talent, który już masz. Pierwsze wykupienie **100 PD**, kolejne **100 PD + 100 PD za każde dotychczasowe** (200, 300…). Ten sam Talent z inną specjalizacją liczy się jako osobny. Specjalizacja „dowolna” zajmuje miejsce do zmiany kariery.\n\n**Dodatek Kultysty** (do karier ze słowem „Cultist”):\n\n| Ranga | Dodatek | Status | Talenty |\n|---|---|---|---|\n| 1 | Natchniony Kultysta | +1 | Błogosławieństwo (Tradycja), Święte Wizje |\n| 2 | Święty Kultysta | +1 | Niezłomna Wiara, Inwokacja (Tradycja) |\n| 3 | Czczony Kultysta | +1 | Wybawca, Rytuał |\n| 4 | Błogosławiony Kultysta | +2 | Skupienie, Objawienie (Tradycja) |\n| 5 | Błogosławiony Święty | +2 | Filar Wiary, *Saint* |",
+    "refs": [
+      { "src": "law-careers", "page": 2, "pageEnd": 5, "from": "CHARACTERISTIC ADVANCES" }
+    ],
+    "see": ["law-kariery-sciezki", "law-rozwiniecia-pozaprofesyjne", "talenty-law-zasady", "postac-rozwoj"]
+  },
+  {
+    "id": "law-rozwiniecia-pozaprofesyjne",
+    "title": "LAWhammer – rozwinięcia spoza kariery: szkolenie, praktyka, przedsięwzięcia",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["rozwój postaci", "doświadczenie", "pomiędzy przygodami", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Szkolenie** – Cechy i Umiejętności spoza schematu. Wymaga czasu, nauczyciela i zgody MG; daje jedno rozwinięcie. Dopłata: **+100 PD** (Cecha), **+50 PD** (Umiejętność).\n\n- **Czas:** Umiejętność Podstawowa – co najmniej 1 dzień na liczbę rozwinięć po szkoleniu (z 5 na 6 – 6 dni); Cecha i Umiejętność Zaawansowana – co najmniej **tydzień** na liczbę rozwinięć (6 tygodni).\n- **Nauczyciel:** uczy do (swoje rozwinięcia − 10) i musi mieć tyle rozwinięć Dowodzenia, ile rozwinięć uczy.\n- **Zgoda MG** – zależna od stylu kampanii.\n\n**Praktyka** – Umiejętność spoza schematu **udanie użyta w sesji** (zaznacz ją): w przerwie po tej sesji możesz kupić 1 rozwinięcie z dopłatą **+50 PD** (np. Wspinaczka z 6 na 7: 15 + 50 = 65 PD). Niewykorzystana okazja przepada.\n\n**Przedsięwzięcia** – specjalne działania między sesjami (rozdział o przestoju).",
+    "refs": [
+      { "src": "law-careers", "page": 6, "from": "NON-CAREER ADVANCES" }
+    ],
+    "see": ["law-rozwiniecia"]
+  },
+  {
+    "id": "law-zmiana-kariery",
+    "title": "LAWhammer – zmiana kariery: wymagania, koszt, ukończenie kariery, słowa kluczowe",
+    "category": "profesje",
+    "kind": "zasada",
+    "tags": ["profesje", "rozwój postaci", "doświadczenie", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Koszt": "200 PD, −100 za ukończoną karierę, −25 za każde wspólne słowo kluczowe" },
+    "summary": "Zmiana kariery warto opisać fabularnie (absolutorium, świadectwo…).\n\n**Wymagania:** całe **wyposażenie** nowej kariery, **nauczyciel** (mistrz, praktyka albo szkolenie – ustalasz z MG) i **zgoda MG**.\n\n**Sposoby:**\n\n- w obrębie ścieżki (następna ranga albo najniższa ranga podścieżki) – MG zwykle się zgadza;\n- do **kariery podstawowej** (ranga 1) dowolnej ścieżki dostępnej dla rasy;\n- do **wyjścia** (exit) – kariery z innej ścieżki wymienionej przy ukończonej karierze;\n- **przeskok rang** – rzadki, wymaga mocnego uzasadnienia (np. wyjęty spod prawa po trzech miesiącach walki w puszczy – od razu Zahartowany Banita zamiast Zbiega);\n- **oferta MG** – zwykle z darmowym wyposażeniem, szkoleniem i zniżką PD.\n\nMożna też zostać w karierze na zawsze – tak zbudowano wielu BN-ów w kampanii LAWhammer.\n\n**Koszt:** **200 PD**, zwykle między sesjami.\n\n- **Ukończona kariera: −100 PD.** Wymaga: 3 Cech ze schematu na ≥ 5 × ranga rozwinięć; 8 Umiejętności ze schematu na ≥ 5 × ranga, w tym wszystkich **czerwonych** (kluczowych); 1 Talentu ze schematu wykupionego ≥ ranga razy oraz każdego **czerwonego** Talentu co najmniej raz. Liczą się też rozwinięcia sprzed wejścia w karierę. Opcja „albo” liczy się jako jedno miejsce.\n- **Słowa kluczowe: −25 PD za każde wspólne** (maks. −100). W obrębie tej samej ścieżki po ukończeniu kariery wszystkie słowa uznaje się za wspólne.\n\nUkończona kariera + 4 wspólne słowa = zmiana za **0 PD**.",
+    "refs": [
+      { "src": "law-careers", "page": 7, "pageEnd": 10, "from": "CAREER ADVANCES" }
+    ],
+    "see": ["law-kariery-sciezki", "law-rozwiniecia", "profesje-rozwoj"]
+  },
+  {
+    "id": "law-status",
+    "title": "LAWhammer – Status: Klasa i Pozycja, przybieranie Statusu, incognito, premie i kary",
+    "category": "status",
+    "kind": "zasada",
+    "topic": "status-poziomy",
+    "tags": ["społeczne", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Klasa:** Złoto (władcy i ich doradcy, protektorzy), Srebro (zamożni mieszczanie, rzemieślnicy, kupcy, usługodawcy), Brąz (najubożsi, przestępcy, wyrzutki). **Pozycja** 1–5 w obrębie Klasy (np. Brąz 3). Status wyznacza kariera; dodatki mogą go zwiększać.\n\n- **Przybieranie Statusu:** z odpowiednim wyposażeniem możesz przybrać Status obecnej albo dowolnej ukończonej kariery – chyba że ktoś zna twój prawdziwy Status.\n- **Incognito:** w ogólnym stroju danej Klasy liczysz się jako Brąz 0, Srebro 0 albo Złoto 0.\n- **Zmiana Statusu:** kariera, Talenty, wyposażenie albo decyzja MG (sława, uprzedzenia).\n\n**Użycie Statusu** – zwykle odgrywanie; niżsi łamiący zasady są surowo karani, a wyżsi bez ochrony przyciągają niechcianą uwagę.\n\n- **Premia** (gdy Status pomaga): **+1 do +4 Sukcesy**, **Przewaga** albo Test **Łatwy**.\n- **Kara** (gdy przeszkadza): Trudność wyższa o **1–4 stopnie**.",
+    "refs": [
+      { "src": "law-careers", "page": 10, "pageEnd": 12, "from": "STATUS" }
+    ],
+    "see": ["law-zarabianie", "status-poziomy", "status-efekty"]
+  },
+  {
+    "id": "law-zarabianie",
+    "title": "LAWhammer – Zarabianie i zarobki",
+    "category": "status",
+    "kind": "zasada",
+    "topic": "status-zarabianie",
+    "tags": ["ekonomia", "pomiędzy przygodami", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)" },
+    "summary": "Za zgodą MG tydzień pracy w obecnej karierze. Wybierz jedną **Umiejętność kluczową** (czerwoną) i – mając wyposażenie kariery – wykonaj Test (MG modyfikuje Trudność). Wybrana Umiejętność mówi, czym się zajmowałeś.\n\n| Wynik | Zarobek |\n|---|---|\n| Krytyczny („Bonanza!”) | podwójne zarobki |\n| Sukces („Dobry tydzień”) | pełne zarobki |\n| Porażka („Ciężkie czasy”) | połowa |\n| Pech („Bieda”) | nic |\n\n**Zarobki** (to, co zostaje po opłaceniu czynszu, jedzenia, picia i utrzymania sprzętu):\n\n| Klasa | Zarobek |\n|---|---|\n| Złoto | 1 ZK za punkt Pozycji + 1 ZK za każdy Sukces |\n| Srebro | k10 s za punkt Pozycji + k10 s za każdy Sukces |\n| Brąz | 2k10 p za punkt Pozycji + 2k10 p za każdy Sukces |\n\n*Przykład:* Agitator (Brąz 3), Sztuka (Pisarstwo) 53, rzut 23 – 2 Sukcesy: 5 × 2k10 p.\n\n**Pełne zarobki:** chcąc liczyć wydatki osobno, **potrój** zarobek.",
+    "refs": [
+      { "src": "law-careers", "page": 11, "pageEnd": 12, "from": "EARNING MONEY WITH STATUS" }
+    ],
+    "see": ["law-status", "status-zarabianie", "kmg-hr-021-024-zarobki"]
+  },
+  {
+    "id": "law-kariera-szlachcic",
+    "title": "Szlachcic – ścieżka kariery (LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-szlachcic",
+    "tags": ["profesje", "dwór i intryga", "zasady domowe"],
+    "groups": ["dworzanie"],
+    "facts": { "Rasy": "krasnolud, elf, gnom, człowiek", "Słowa kluczowe": "Bureaucrat, Courtier, Leader, Magnate", "Ścieżka": "Potomek (Złoto 1) → Szlachcic (Złoto 3) → Lennik (Złoto 5) → Władca (Złoto 7) → Monarcha (Złoto 15)", "Schemat Cech": "Zr, Zw, Ogd – ranga 1; Int – 2; I – 3; SW – 4; Wt – 5", "Język źródła": "angielski (przekład własny)", "Edycja": "LAWhammer – wymaga zasad karier LAWhammer" },
+    "summary": "*Twój ród rządzi nędznym motłochem – masz prawo do władzy bez pytań i bez litości.*\n\nUmiejętności i Talenty kluczowe (czerwone w źródle) – **pogrubione**.\n\n**1. Potomek** (Scion) – Złoto 1 – *pomniejsi, niedoświadczeni członkowie szlachty*\n- **Umiejętności:** **Charyzma**, Język (Dowolny), **Wiedza (Heraldyka)** albo Wiedza (Lokalna), Wiedza (Historia) albo **Wiedza (Polityka)**, Broń Biała (Dowolna), Występy (Taniec), Muzyka (Dowolna), Broń Zasięgowa (Dowolna), Jeździectwo (Konie), Rzemiosło (Szycie) albo Rzemiosło (Pielęgnacja)\n- **Talenty:** Etykieta (Szlachta), Szczęście, Mówca, Czytanie/Pisanie\n- **Wyposażenie:** 2k10 ZK, dworski strój, patent szlachecki, osobisty służący\n\n**2. Szlachcic** (Noble) – Złoto 3 – *uznani szlachcice o znacznych wpływach*\n- **Umiejętności:** Oswajanie, Zastraszanie, Intuicja, **Dowodzenie**, **Wiedza (Lokalna)**, Percepcja\n- **Talenty:** Błękitna Krew (Aristocrat), Atrakcyjny, Z Bata, Majętny\n- **Wyposażenie:** 3 służących, rodowa pamiątka, koń wierzchowy\n- **Wyjścia:** Counsellor (Advisor 3), Courtesan (Bawd 3), Diplomat (Envoy 3), High Roller (Gambler 4), Hunter, Ship’s Officer (Mariner 4), Officer (Soldier 4), Reeve (Bailiff 4), Watch Captain (Watchman 4)\n\n**3. Lennik** (Liege) – Złoto 5 – *władcy lenn i dziedzice ważnych prowincji*\n- **Umiejętności:** **Opanowanie**, Wiedza (Prawo), Wiedza (Lokalna), Przesłuchiwanie\n- **Talenty:** Obojętny (Poddani), Krasomówstwo, Groźny, Znawca (Lokalna)\n- **Wyposażenie:** lenno, dwór i służba\n- **Wyjścia:** Chancellor (Advisor 4), Magistrate (Bailiff 5), Marshall (Soldier 5), Judge (Lawyer 4)\n\n**4. Władca** (Potentate) – Złoto 7 – *władcy prowincji i królewscy dziedzice*\n- **Umiejętności:** Wiedza (Sztuka Wojenna), Jeździectwo (Dowolne)\n- **Talenty:** Władcza Postura, Inspirujący, Żelazna Wola, Wódz\n- **Wyposażenie:** zamek i służba, prowincja\n- **Wyjścia:** Admiral (Mariner 5), High Chancellor (Advisor 5), Rector (Scholar 5), Law Lord (Lawyer 5)\n\n**5. Monarcha** (Monarch) – Złoto 15 – *królewscy władcy suwerennych państw*\n- **Umiejętności:** Odporność\n- **Talenty:** Straszny, Obojętny (Cudzoziemcy), *Suave*, Niepokojący\n- **Wyposażenie:** królewski strój, gwardia królewska, pałac i służba, pieczęć królestwa, suwerenne królestwo, sala tronowa\n\n*Cytaty:* „Nie tylko rządzą – biorą: złoto, ziemię, życie, cokolwiek zechcą. Różnica między szlachcicem a bandytą to urodzenie” (lord magister Niemund, Szary Czarodziej). „Litość to luksus nisko urodzonych” (Zenechar z rodu Trott, książę Tahme).",
+    "refs": [
+      { "src": "law-noble", "page": 1, "from": "NOBLE CORE PATH" }
+    ],
+    "see": ["law-kariera-dworzanin", "law-kariery-sciezki", "profesja-szlachcic"]
+  },
+  {
+    "id": "law-kariera-dworzanin",
+    "title": "Dworzanin – podścieżka Szlachcica (LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "dwór i intryga", "zasady domowe"],
+    "groups": ["dworzanie"],
+    "facts": { "Słowa kluczowe": "Courtier, Leader, Magnate, Orator", "Ścieżka": "Dworzanin (Złoto 4) → Wysoki Dworzanin (Złoto 6)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**3. Dworzanin** (Courtier) – Złoto 4 – *bywalcy dworu miejscowego władcy*\n- **Umiejętności:** Przekupstwo, **Plotkowanie**, Występy (Sprośności), Sekretne Znaki (Dworskie)\n- **Talenty:** Gadanina, Hulaka, Gładkie Słówka, Intrygant\n- **Wyposażenie:** 5 dworskich strojów, 2 osobistych służących, 100 ZK\n- **Wyjścia:** Chancellor (Advisor 4), Concubine (Bawd 4), Consul (Envoy 4), Duellist\n\n**4. Wysoki Dworzanin** (High Courtier) – Złoto 6 – *dworzanie królujący na dworach królewskich*\n- **Umiejętności:** Sztuka (Dowolna) (Compose), Wiedza (Tajemnice Dworu)\n- **Talenty:** Łapówkarz, Wyrachowany, Żyłka Handlowa, Empatyczny\n- **Wyposażenie:** cięty dowcip, 10 dworskich strojów, 5 osobistych służących, 1000 ZK\n- **Wyjścia:** Admiral (Mariner 5), Ambassador (Envoy 5), High Chancellor (Advisor 5), Law Lord (Lawyer 5)",
+    "refs": [
+      { "src": "law-noble", "page": 1, "from": "COURTIER SUBPATH" }
+    ],
+    "see": ["law-kariera-szlachcic"]
+  },
+  {
+    "id": "law-kariera-jadeitowy-czarodziej",
+    "title": "Jadeitowy Czarodziej – ścieżka kariery (LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-czarodziej",
+    "tags": ["profesje", "czarowanie", "kolegia magii", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Rasy": "człowiek", "Słowa kluczowe": "Adept, Occultist, Ranger, Rural", "Ścieżka": "Jadeitowy Uczeń (Brąz 2) → Jadeitowy Czarodziej (Srebro 1) → Jadeitowy Magister (Srebro 3) → Jadeitowy Wysoki Magister (Złoto 2) → Jadeitowa Matrona (Złoto 3)", "Schemat Cech": "Wt, Zr, Ogd – ranga 1; WW – 2; Zw – 3; Int – 4; SW – 5", "Język źródła": "angielski (przekład własny)", "Edycja": "LAWhammer – wymaga zasad karier i Talentów LAWhammer" },
+    "summary": "*Kultywujesz tradycje starsze niż Imperium – opiekujesz się przyrodą i liniami mocy, które ją przecinają.*\n\nUmiejętności i Talenty kluczowe (czerwone w źródle) – **pogrubione**.\n\n**1. Jadeitowy Uczeń** (Jade Apprentice) – Brąz 2 – *nowo przyjęty do Zakonu Jadeitu*\n- **Umiejętności:** **Splatanie Magii (Ghyran)**, Charyzma, Odporność, **Język (Magiczny)**, Wiedza (Magia) albo Wiedza (Zioła), Broń Biała (Podstawowa) albo (Bijatyka) albo (Drzewcowa), **Sztuka Przetrwania**, Występy (Sprośności) albo Występy (Taniec), Sekretne Znaki (Strażników Dróg), Zastawianie Pułapek\n- **Talenty:** Zmysł Magii (Ghyran), **Magia Prosta (Życie)**, **Czytanie/Pisanie**, Wytrwały\n- **Wyposażenie:** grymuar (sztuczki Życia), znak inicjacji, kostur, szata (Jadeitowy Uczeń), sierp, iskra magii\n\n**2. Jadeitowy Czarodziej** (Jade Wizard) – Srebro 1 – *absolwent Zakonu Jadeitu*\n- **Umiejętności:** Plotkowanie, **Leczenie**, Intuicja, Język (Bitewny), Wiedza (Lokalna), **Rzemiosło (Zielarz)**\n- **Talenty:** **Magia Żywiołów (Życie)**, Towarzyski, Zestrojenie z Magią, Mistrz Splatania (Ghyran)\n- **Wyposażenie:** licencja magiczna, znak oddechu, szata (Jadeitowy Czarodziej), srebrny sierp, składniki (wszystkie zaklęcia), narzędzia (zielarz)\n- **Wyjścia:** Herbalist\n\n**3. Jadeitowy Magister** (Jade Magister) – Srebro 3 – *może przyjmować uczniów*\n- **Umiejętności:** Występy (Gawędziarstwo), Język (Starożytny), **Dowodzenie**, Jeździectwo (Konie)\n- **Talenty:** Atrakcyjny, Twardziel, Nieubłagany, Silne Splatanie (Ghyran)\n- **Wyposażenie:** złoty sierp, jadeitowy uczeń, znak magisterium, szata (Jadeitowy Magister)\n\n**4. Jadeitowy Wysoki Magister** (Jade High Magister) – Złoto 2 – *luminarz Zakonu*\n- **Umiejętności:** Badania Naukowe, Wiedza (Starożytność)\n- **Talenty:** **Rytuał (Życie)**, Percepcja Magiczna, Szósty Zmysł, Nauczyciel (Dowolny)\n- **Wyposażenie:** biologiczne dziecko, ogród (jadeitowy), złoty sierp (dobrej jakości), magiczny przedmiot, znak mądrości, magiczny kostur, szata dobrej jakości\n- **Wyjścia:** Counsellor (Advisor 3)\n\n**5. Jadeitowa Matrona** (Jade Matriarch) – Złoto 3 – *przywódczyni Zakonu*\n- **Umiejętności:** Wiedza (Dowolna)\n- **Talenty:** Żelazna Szczęka, Mistrz Rozpraszania, Niezwykle Odporny, Mistrzostwo Nad Splataniem (Ghyran)\n- **Wyposażenie:** Zakon Jadeitu, znak transcendencji, Sierp Aedy, Kostur Daina, Talizman Torrigah, Łzy Luthy\n\n**Lore (cytaty):** Wielkie Rody Kolegium – Arburgowie, Ellenbaumowie, Grunfeldowie, Kuzorrowie, Saegerowie, Sumarsteinowie, Ullmanowie i Wintarowie – wywodzą się z dawnego kultu Matki; osiem rodów przystąpiło do Kolegiów po Wielkiej Wojnie z Chaosem, pięć innych nie przystąpiło i jest ściganych. Dziś rody mają już tylko jedną trzecią Zakonu; rosną nowe linie (Danlingowie, Mieschersowie, Wesslinghowie, Jovanovicowie, Vogtowie). Ostatnie zgromadzenie Wielkich Rodów odbyło się w 2302 KI.",
+    "refs": [
+      { "src": "law-jade", "page": 1, "from": "JADE WIZARD CORE PATH" }
+    ],
+    "see": ["law-kariera-jadeitowy-wedrowny-uczen", "law-kariera-straznik-linii-mocy", "law-kariera-zielony-straznik", "law-kariera-jadeitowy-mag-bitewny", "law-kariera-wieszcz-por-roku", "profesja-czarodziej"]
+  },
+  {
+    "id": "law-kariera-jadeitowy-wedrowny-uczen",
+    "title": "Wędrowny Jadeitowy Uczeń – podścieżka (LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "czarowanie", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Słowa kluczowe": "Occultist, Ranger, Rover, Rural", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**2. Wędrowny Jadeitowy Uczeń** (Journeying Jade Apprentice) – Brąz 4 – *uczniowie wędrujący po świętych miejscach i uczący się od Zakonu*\n- **Umiejętności:** Atletyka, Oswajanie, Unik, **Nawigacja**, Percepcja, **Skradanie (Wieś)**\n- **Talenty:** Posłuch u Zwierząt, Hulaka, Obieżyświat, Doświadczony Wędrowiec (Lasy)\n- **Wyposażenie:** brązowy sierp, grymuar (tajemny), znak wyzwolenia, kostur czarodzieja\n- **Wyjścia:** Scout",
+    "refs": [
+      { "src": "law-jade", "page": 1, "from": "JOURNEYING JADE APPRENTICE SUBPATH" }
+    ],
+    "see": ["law-kariera-jadeitowy-czarodziej"]
+  },
+  {
+    "id": "law-kariera-straznik-linii-mocy",
+    "title": "Strażnik Linii Mocy – podścieżka Jadeitowego Czarodzieja (LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "czarowanie", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Słowa kluczowe": "Adept, Cultist, Occultist, Ranger", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**3. Strażnik Linii Mocy** (Ley Guardian) – Srebro 2 – *patrolują przepływy ghyranu przez krainę*\n- **Umiejętności:** Wiedza (Starożytność), **Wiedza (Linie Mocy)**, Sekretne Znaki (Druidzi), Skradanie (Dowolne), Pływanie\n- **Talenty:** Bardzo Szybki, Nieubłagany, Wykrywanie Magii, Cichy Krok (Lasy)\n- **Wyposażenie:** różdżki różdżkarskie, znak smoka\n- **Wyjścia:** Cartographer, Ranger\n\n**4. Strażnik Gaju** (Grove Guardian) – Srebro 5 – *obrońcy „gajów”, kluczowych węzłów linii mocy*\n- **Umiejętności:** Modlitwa, Rzemiosło (Ogrodnik)\n- **Talenty:** Błogosławieństwo (Druid), Oświecony (Druid), Zrodzony z Kniei, Czysta Dusza\n- **Wyposażenie:** znak gaju, święty gaj, sierp (święty)\n- **Wyjścia:** Druid",
+    "refs": [
+      { "src": "law-jade", "page": 2, "from": "LEY GUARDIAN SUBPATH" }
+    ],
+    "see": ["law-kariera-jadeitowy-czarodziej"]
+  },
+  {
+    "id": "law-kariera-zielony-straznik",
+    "title": "Zielony Strażnik – podścieżka Jadeitowego Czarodzieja (LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "czarowanie", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Słowa kluczowe": "Adept, Occultist, Rover, Rural", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**3. Zielony Strażnik** (Greenward) – Srebro 5 – *agrologiczni strażnicy plonów Imperium*\n- **Umiejętności:** Wspinaczka, Powożenie, Język (Lokalny), **Wiedza (Botanika)**\n- **Talenty:** Wyczucie Kierunku, Odporny na (Zepsucie), Krzepki, Doświadczony Wędrowiec (Dowolny)\n- **Wyposażenie:** znak urodzaju, chowaniec, kostur (uprawy)\n- **Wyjścia:** Counsellor (Advisor 3), Pedlar, Seasoned Villager (Villager 3)\n\n**4. Wysoki Uprawiacz** (High Tilther) – Złoto 2 – *Zielony Strażnik całej Wielkiej Prowincji*\n- **Umiejętności:** Opieka nad Zwierzętami, Wiedza (Geologia)\n- **Talenty:** Nadrzewny, Odporny na (Dowolne), Pochłaniacz Mocy, Znajomość Terenu\n- **Wyposażenie:** amulet (zieleń), kostur ziemi, znak uprawy\n- **Wyjścia:** Village Speaker (Villager 4)",
+    "refs": [
+      { "src": "law-jade", "page": 2, "from": "GREENWARD SUBPATH" }
+    ],
+    "see": ["law-kariera-jadeitowy-czarodziej"]
+  },
+  {
+    "id": "law-kariera-jadeitowy-mag-bitewny",
+    "title": "Jadeitowy Magister Bitewny – podścieżka (LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "czarowanie", "walka", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Słowa kluczowe": "Medic, Military, Occultist, Warrior", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**4. Jadeitowy Magister Bitewny** (Jade Battle Magister) – Złoto 1 – *najpotężniejsi czarodzieje Zakonu Jadeitu*\n- **Umiejętności:** Broń Biała (Dowolna), Jeździectwo (Dowolne)\n- **Talenty:** **Magia Bitewna (Życie)**, Uzdrawiający Dotyk, Silny Cios, Mag Bitewny\n- **Wyposażenie:** grymuar (bitewny), magiczne przedmioty, znak Aedy, iskra magisterium bitewnego\n- **Wyjścia:** Officer (Soldier 4), Veteran (Soldier 3)",
+    "refs": [
+      { "src": "law-jade", "page": 2, "from": "JADE BATTLE MAGISTER SUBPATH" }
+    ],
+    "see": ["law-kariera-jadeitowy-czarodziej"]
+  },
+  {
+    "id": "law-kariera-wieszcz-por-roku",
+    "title": "Wieszcz Pór Roku – podścieżka Jadeitowego Czarodzieja (LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "czarowanie", "pogoda", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Słowa kluczowe": "Academic, Adept, Occultist, Ranger", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**3. Wieszcz Pór Roku** (Seasonseer) – Srebro 4 – *przewiduje pogodę i pory roku*\n- **Umiejętności:** Opanowanie, Targowanie, Wiedza (Omeny), **Wiedza (Pogoda)**\n- **Talenty:** Wróżbiarstwo, Empatyczny, Przewidywanie, Znawca Pogody\n- **Wyposażenie:** znak kręgu, szyszka\n\n**4. Raithdray** – Srebro 5 – *czarodziej związany bezpośrednio z porami roku*\n- **Umiejętności:** Zastraszanie, Rzemiosło (Artefakty)\n- **Talenty:** Rozpoznanie Artefaktu, Wieszczenie, Przeznaczony, **Sezonowy**\n- **Wyposażenie:** znak raith, kostur raith",
+    "refs": [
+      { "src": "law-jade", "page": 2, "from": "SEASONSEER" }
+    ],
+    "see": ["law-kariera-jadeitowy-czarodziej"]
+  }
+]
