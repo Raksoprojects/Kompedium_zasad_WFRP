@@ -480,3 +480,13 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 81, 118–119 | Wyjścia (exits) | Kariery LAWhammera spoza opracowanych dokumentów. | Zostawiono nazwy angielskie. |
 | 1–12 | Careers and Paths | Plik obejmuje tylko zasady (s. 1–12), bez list karier. | Opracowano zasady. |
 | 7 | Prerequisites | Literówka „Carer Trappings”. | Pominięto. |
+
+## Book of Imperial Names (imperial-names, fanowski, EN)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 1–2 | Całość | Dokument z czasów 2 ed. (Dave Graffam, 2006; odsyła do Old World Armoury i Liber Fanatica III), choć w sources.json opisany jako 4 ed. | W wpisach zaznaczono 2 ed.; poza jakością wykonania brak mechaniki. |
+| 5 | Zajęcia (k1000) | Dwa wiersze sklejone przez łamanie kolumny: „Debt Collector 241242 Decorator”, „Protagonist 732733 Protestor”. | Rozdzielono. |
+| 20 | Nazwiska (k1000) | Zakres „851–1000” rozbity na dwie linie. | Scalono. |
+| 8–9, 26–29 | Reikspiel | Autor celowo pominął umlauty i ß; niektóre słowa niemieckie z błędami (np. „sechs (zeks)”, „steigbugel (iron)”, „geld (gold)”). | Zapisano jak w źródle. |
+| 1–30 | Tabele opisowe | Po angielsku. | Przełożono; imiona, nazwiska i słowa w Reikspielu bez zmian. |
