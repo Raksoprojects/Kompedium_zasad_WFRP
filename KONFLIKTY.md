@@ -98,6 +98,16 @@ _Brak._
 - [Podręcznik główny] **Pegazy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 323 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Królewski Pegaz (Supplement)** – Supplement, s. 44 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 
+### stwor-klanbracia
+
+- [Podręcznik główny] **Klanbracia (skaveni)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 337 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Klanbrat (The Great Under-Empire)** – Under Empire (Ratter), s. 32 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### stwor-szturmoszczury
+
+- [Podręcznik główny] **Szturmoszczury (skaveni)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 337 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Szturmoszczur (The Great Under-Empire)** – Under Empire (Ratter), s. 32 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
 ### talent-grim-zdjecie-klatwy
 
 - [Fanowskie] **Zdjęcie Klątwy (talent, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 3 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
@@ -408,6 +418,11 @@ _Brak._
 - [Podręcznik główny] **Przewaga (podstawka)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 164 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Oficjalne] **Przewaga w walce na dużą skalę – Przewaga Grupowa (Ekran MG, opcja)** – Ekran Mistrza Gry – broszura, s. 7 (`Sources/4ed/Ekran Mistrza Gry Broszura.pdf`)
 
+### cecha-broni-ekranfan-spaczokuta
+
+- [Fanowskie] **Spaczokuta (Ekran MG fan)** – Ekran MG (fanowski) PL, s. 2 (`Sources/4ed/Fanowskie dodatki/Ekran_MG_WFRP4_PL-2.pdf`)
+- [Fanowskie] **Zalety Spaczokuta, Toksyczna i Dymna (The Great Under-Empire)** – Under Empire (Ratter), s. 32 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`); Under Empire (Ratter), s. 32 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`); Under Empire (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
 ### zaklecie-zioniecie
 
 - [Podręcznik główny] **Zionięcie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 244 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -468,6 +483,101 @@ _Brak._
 - [Modyfikacje podstawki] **Zwodniczy wygląd** – Wiatry Magii, s. 113 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Fanowskie] **Zwodniczy wygląd (Tradycja Cieni – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 18 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
 
+### zaklecie-grim-upiorny-plomien
+
+- [Fanowskie] **Upiorny płomień (Zaklęcia Proste (Spaczenie) – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Upiorny Płomień (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 29 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-znak-rogatego-szczura
+
+- [Fanowskie] **Znak Rogatego Szczura (Zaklęcia Proste (Spaczenie) – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Znak Rogatego Szczura (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-szczurzy-niewolnik
+
+- [Fanowskie] **Szczurzy niewolnik (Zaklęcia Proste (Spaczenie) – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Szczurzy Niewolnik (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-nosiciel
+
+- [Fanowskie] **Nosiciel (Zaklęcia Proste (Spaczenie) – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Nosiciel (zaklęcie – Tradycja Zarazy, The Great Under-Empire)** – Under Empire (Ratter), s. 28 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-udreka
+
+- [Fanowskie] **Udręka (Zaklęcia Proste (Spaczenie) – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Udręka (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-unoszenie-spaczenia
+
+- [Fanowskie] **Unoszenie (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Unoszenie (zaklęcie – Tradycja Skrytości, The Great Under-Empire)** – Under Empire (Ratter), s. 28 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-oskorowujaca-zguba
+
+- [Fanowskie] **Oskórowująca zguba (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Oskórowująca Zguba (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 29 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-futro-zabojcy
+
+- [Fanowskie] **Futro zabójcy (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Futro Zabójcy (zaklęcie – Tradycja Skrytości, The Great Under-Empire)** – Under Empire (Ratter), s. 28 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-morowy-oddech
+
+- [Fanowskie] **Morowy oddech (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Morowy Oddech (zaklęcie – Tradycja Zarazy, The Great Under-Empire)** – Under Empire (Ratter), s. 27 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-zgnilizna-spaczenia
+
+- [Fanowskie] **Zgnilizna (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Zgnilizna (zaklęcie – Tradycja Zarazy, The Great Under-Empire)** – Under Empire (Ratter), s. 27 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-smigly-skok
+
+- [Fanowskie] **Śmigły skok (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Śmigły Skok (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-chyze-lapy
+
+- [Fanowskie] **Chyże łapy (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Chyże Łapy (zaklęcie – Tradycja Skrytości, The Great Under-Empire)** – Under Empire (Ratter), s. 29 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-smierc-bez-sladu
+
+- [Fanowskie] **Śmierć bez śladu (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Śmierć bez Śladu (zaklęcie – Tradycja Skrytości, The Great Under-Empire)** – Under Empire (Ratter), s. 29 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-zaslona-much
+
+- [Fanowskie] **Zasłona much (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 44–45 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Zasłona Much (zaklęcie – Tradycja Zarazy, The Great Under-Empire)** – Under Empire (Ratter), s. 28 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-szczurza-fala
+
+- [Fanowskie] **Szczurza fala (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Szczurza Fala (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-blyskawica-spaczenia
+
+- [Fanowskie] **Błyskawica Spaczenia (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Błyskawica Spaczenia (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-gwiazdy-spaczenia
+
+- [Fanowskie] **Gwiazdy Spaczenia (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Gwiazdy Spaczenia (zaklęcie – Tradycja Skrytości, The Great Under-Empire)** – Under Empire (Ratter), s. 29 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-wir-spaczenia
+
+- [Fanowskie] **Wir Spaczenia (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Burza Spaczenia (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)** – Under Empire (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zaklecie-grim-placzace-rany
+
+- [Fanowskie] **Płaczące rany (Tradycja Spaczenia – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 45 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Płacząca Rana (zaklęcie – Tradycja Zarazy, The Great Under-Empire)** – Under Empire (Ratter), s. 28 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
 ### zaklecie-iwr-gork-to-naprawi
 
 - [Oficjalne] **Gork to naprawi** – Imperium w Ruinie, s. 140 (`Sources/4ed/Imperium_w_Ruinie.pdf`)
@@ -487,6 +597,11 @@ _Brak._
 
 - [Modyfikacje podstawki] **Przemiana Kadona** – Wiatry Magii, s. 148–149 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Fanowskie] **Przemiana Kadona (rytuał, Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 59–60 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### grim-tradycja-spaczenia
+
+- [Fanowskie] **Tradycja Spaczenia – lista zaklęć (Nieoficjalny Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. undefined (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Tradycja Spaczenia – zasady (The Great Under-Empire)** – Under Empire (Ratter), s. 29 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
 
 ### magia-ksiegi-pociski-dotyk
 
@@ -529,6 +644,11 @@ _Brak._
 - [Modyfikacje podstawki] **Tabela Większych Manifestacji (Wiatry Magii)** – Wiatry Magii, s. 25 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Podręcznik główny] **Tabela Większych Manifestacji** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 235 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Większe Manifestacje – wynik 00 prowadzi do Katastrofalnych (wariant z Nieoficjalnego Grimuaru)** – Grimuar (Unofficial Grimoire) PL, s. 6 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### grim-magia-skavenow
+
+- [Fanowskie] **Magia Skavenów (Nieoficjalny Grimuar) – profile czarnoksiężników, talent Piskoczar, Cecha Rzucanie Czarów (Spaczenie), jedna Tradycja** – Grimuar (Unofficial Grimoire) PL, s. 41 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Magia skavenów – zasady ogólne (The Great Under-Empire)** – Under Empire (Ratter), s. 26 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
 
 ### hpg-wysoka-magia
 
@@ -2342,3 +2462,13 @@ _Brak._
 
 - [Modyfikacje podstawki] **Przeklęte przedmioty i Wada Przeklęty** – Wiatry Magii, s. 170 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 170 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Fanowskie] **Przeklęte przedmioty – zasady (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 39 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
+
+### zw-szczurogr-lamignat
+
+- [Oficjalne] **Szczurogr łamignat** – Imperialny Zwierzyniec, s. 41 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Szczurogr łamignat (The Great Under-Empire)** – Under Empire (Ratter), s. 34 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zw-szczurowilk
+
+- [Oficjalne] **Szczurowilk** – Imperialny Zwierzyniec, s. 41 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Szczurowilk (The Great Under-Empire)** – Under Empire (Ratter), s. 35 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)

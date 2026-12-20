@@ -1,0 +1,1912 @@
+[
+  {
+    "id": "under-wstep",
+    "title": "The Great Under-Empire – Imperium Podziemi skavenów (Ratter)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Fanowski dodatek Rat Catchers Guild (Big Boss; współpraca DatOrkBoss, EverXChosen, Seraphicus, Seseta, Skellettor), inspirowany armybookiem 7 ed. i *Children of the Horned Rat* (2 ed.): skaveni jako grywalna rasa, klany, kultura i religia, 13 profesji, talenty, kształtowanie ciał, technomancja, Tradycje Zarazy, Skrytości i Spaczenia, broń i pancerze oraz bestiariusz. Oficjalnie skavenów opisują m.in. podręcznik (bestiariusz) i Rogaty Szczur.\n\n**Skaveni** – szczuroludzie, Dzieci Rogatego Szczura – zamieszkują międzykontynentalne podziemne Imperium Podziemi z sercem w Skavenblight. Okrutni, zdradzieccy i niezliczeni; wierzą, że świat jest im przeznaczony jako Rasie Panów. Rządzi Rada Trzynastu (Władcy Rozkładu): dwunastu najpotężniejszych wodzów – czterech Wielkich Klanów i siedmiu pomniejszych – a trzynaste miejsce należy do Rogatego Szczura. Żadna rasa nie jest tak podzielona: nie znają litości ani współpracy, tylko przetrwanie silnych i przebiegłych – ale łączy ich cel: podbój powierzchni i Wielkie Wywyższenie. Pojedynczy skaven to marny wojownik i tchórz; ich siłą jest liczba. Bez wiecznych waśni klanów Wywyższenie nastąpiłoby tysiąclecia temu.",
+    "refs": [
+      { "src": "under-empire", "page": 1 }
+    ],
+    "see": ["rs-skaveny", "bestiariusz-skaveni"]
+  },
+  {
+    "id": "under-skaven-rasa",
+    "title": "Skaven jako postać gracza (The Great Under-Empire)",
+    "category": "postac",
+    "kind": "rasa",
+    "tags": ["skaveni", "rasy", "tworzenie postaci", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Szybkość": "5", "Wiek": "k10 lat (najstarsi 20–30)", "Wzrost": "4’4” + 2k10” (ok. 1,3 m + 2k10 × 2,5 cm)", "Żywotność": "BS + 2×BWt + BSW", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Skaven ma 1,2–1,5 m wzrostu, przygarbioną sylwetkę i gęste, ciepłe futro natłuszczone wydzieliną, dzięki której jest prawie wodoodporny i dobrze pływa; wydzielina to też feromony – skaveński nos rozpoznaje strach, wzburzenie czy stres. Gruba skóra pełna blizn (głównie od innych skavenów), odporność na choroby, lekki i giętki szkielet, silne tylne łapy (biegnie dwa razy szybciej niż człowiek) – ale słabszy fizycznie od zdrowego człowieka. Szybka przemiana materii: je pięć razy dziennie, łącznie swoją wagę, więc bywa wychudzony i zjada wszystko, często pobratymców. Doskonały słuch i węch, słaby wzrok w dzień, świetny w ciemności.\n\n**Skaveni brunatni i czarni**\n- **Umiejętności:** Atletyka, Odporność, Hazard, Zastraszanie, Język (Queekish), Wiedza (Klan), Broń Biała (Podstawowa), Sztuka Przetrwania, Percepcja, Sekretne Znaki (Skaveni), Zwinne Palce, Skradanie (Podziemia)\n- **Talenty:** Wyczulony Zmysł (Słuch), Chodu! lub Silne Nogi, Widzenie w Ciemności, Cecha Klanu (dowolna)\n\n**Skaveni biali i szarzy**\n- **Umiejętności:** Splatanie Magii (Dhar), Odporność, Zastraszanie, Język (Magiczny), Język (Queekish), Dowodzenie, Wiedza (Dhar lub Magia), Wiedza (Skaveni), Wiedza (Spaczeń), Broń Biała (dowolna), Percepcja, Skradanie (Podziemia)\n- **Talenty:** Wyczulony Zmysł (Słuch), Zmysł Magii lub Zimna Krew, Widzenie w Ciemności, Magia Prosta lub Szczęście, Silne Nogi\n\n**Cechy stworzenia:** Ugryzienie, Nienawiść (Krasnoludy), Atak Ogonem. **Opcjonalne:** Wrogość i Nienawiść (elfy, zielonoskórzy, ludzie, ogry lub skaveni), Zakażony, Uprzedzenie (nie-skaveni).\n\n| Cecha | Brunatne futro (01–75) | Czarne futro (76–95) | Białe/szare futro (96–00) |\n|---|---|---|---|\n| WW | 2k10+20 | 2k10+20 | 2k10+20 |\n| US | 2k10+20 | 2k10+20 | 2k10+20 |\n| S | 2k10+20 | 2k10+20 | 2k10+20 |\n| Wt | 2k10+20 | 2k10+30 | 2k10+20 |\n| I | 2k10+30 | 2k10+30 | 2k10+30 |\n| Zw | 2k10+25 | 2k10+25 | 2k10+25 |\n| Zr | 2k10+20 | 2k10+20 | 2k10+20 |\n| Int | 2k10+20 | 2k10+20 | 2k10+30 |\n| SW | 2k10+10 | 2k10+20 | 2k10+20 |\n| Ogd | 2k10+10 | 2k10+10 | 2k10+20 |\n| Przeznaczenie | 0 | 0 | 1 |\n| Bohater | 0 | 1 | 0 |\n| Dodatkowe punkty | 2 | 2 | 3 |\n\n**Mutacje:** 1–50 ciało, 51–100 umysł.\n\n**Imiona:** Crin, Khenq, Munch, Skaaxqrank, Sqrutkrek, Tcheecth, Thrut, Vuch, Zilk, Zreshthralk; tytuły (zwykle przesadzone lub zmyślone): Popiołotłuk, Kościorozpruwacz, Szponopalec, Śmiertelny Oddech, Pogromca Krasnoludów, Zielonogniot, Łowca Głów, Chodzący w Cieniu, Łowca Niewolników, Rozpruwacz Gardeł.\n\n**Kolor oczu** (2k10): 2 krwistoczerwony, 3 żółtaczka, 4 zgniły brąz, 5–7 zwęglona czerń, 8–11 kościana biel, 12–14 jaskrawa zieleń spaczenia, 15–17 posępny błękit, 18 zieleń zgniłego zęba, 19 cielisty róż, 20 morski toksycznych oparów.\n\n**Ambicje krótkoterminowe** – np. zabić rywala do awansu; zdobyć następną działkę pyłu spaczeniowego; przeżyć następną bitwę. **Długoterminowe** – zostać wodzem, gdy stanowisko przełożonego „przypadkiem” się zwolni; znaleźć wielką żyłę spaczenia dla klanu… albo dla siebie; podbić krasnoludzką twierdzę i założyć nowe podmiasto.",
+    "refs": [
+      { "src": "under-empire", "page": 3, "from": "Skaven Skills, Talents and Attributes" },
+      { "src": "under-empire", "page": 5, "from": "Adding Detail" }
+    ],
+    "see": ["under-wstep", "under-klany", "under-profesje-tabela", "rs-skaveny"]
+  },
+  {
+    "id": "under-profesje-tabela",
+    "title": "Profesje skavenów – tabela losowa (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "tabela",
+    "tags": ["skaveni", "profesje", "tworzenie postaci", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Profesja | Brunatny | Czarny | Biały/szary |\n|---|---|---|---|\n| Aptekarz | 1 | – | 1–5 |\n| Szary Prorok | – | – | 6–20 |\n| Poganiacz | 2 | 1 | 21–22 |\n| Medyk | 3 | – | 23–25 |\n| Uczony | 4 | – | 26–28 |\n| Czarownik Eshin | 5 | 2 | 29–30 |\n| Inżynier Spaczenia | 6 | 3 | 31–35 |\n| Rzemieślnik | 7 | 4 | – |\n| Żebrak | 8–10 | – | – |\n| Śledczy | 11–12 | – | – |\n| Kupiec | 13 | 5 | 36–40 |\n| Łapacz Ludzi | 14–18 | 6–10 | 41 |\n| Strażnik | 19–20 | 11–13 | – |\n| Doradca | – | 14–15 | 42 |\n| Zwadźca | – | 16–20 | 43 |\n| Poseł | – | 21 | 44 |\n| Sługa | 21–22 | 22 | – |\n| Szpieg | 23–24 | 23–24 | – |\n| Namiestnik | – | 25 | 45 |\n| Poborca | 25 | 26 | 46 |\n| Zielarz | 26 | – | 47 |\n| Myśliwy | 27–30 | 27–30 | – |\n| Górnik | 31–33 | 31–33 | – |\n| Zwiadowca | 34–35 | 34–35 | 48 |\n| Szczur Niewolnik | 36–45 | – | – |\n| Łowca Nagród | 46 | 36–40 | 49 |\n| Kuglarz | 47 | – | – |\n| Szczur Strzelec | 48–50 | 41–50 | 50–52 |\n| Posłaniec | 51–54 | 51 | – |\n| Domokrążca | 55 | – | – |\n| Miotacz Trującego Wichru | 56–60 | 52 | – |\n| Przewoźnik | 61 | 53 | – |\n| Przemytnik Spaczenia (Huffer) | 62 | 54 | – |\n| Strażnik Rzeczny | 63 | 55 | – |\n| Szturmowy Marynarz | – | 56–60 | 53–60 |\n| Marynarz | 64–65 | 61 | – |\n| Przemytnik | 66 | 62 | – |\n| Doker | 67–70 | 63–64 | – |\n| Pirat Rzeczny | 71–72 | 65 | – |\n| Rajfur | 73 | – | – |\n| Szarlatan | 74 | 66 | – |\n| Paser | 75 | 67 | 61–63 |\n| Hiena Cmentarna | 76 | 68 | – |\n| Biegacz Ścieków | 77–81 | 69–75 | – |\n| Banita | 82–83 | 76 | – |\n| Rekieter | 84 | 77–78 | 64–70 |\n| Złodziej | 85 | 79 | 71–73 |\n| Klanbrat | 86–95 | – | – |\n| Ochroniarz | 96 | 80–85 | 74–75 |\n| Gladiator | 97 | 87 | – |\n| Oprych | 98–99 | 88 | 76–80 |\n| Szturmoszczur | – | 89–99 | 81–99 |\n| Mnich Zarazy | 100 | 100 | 100 |\n\nU czarnych skavenów brak wyniku 86 (luka w źródle).",
+    "refs": [
+      { "src": "under-empire", "page": 3, "from": "Skaven Careers" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa"]
+  },
+  {
+    "id": "under-klany",
+    "title": "Cecha Klanu – Wielkie Klany i Klany Wodzów skavenów (The Great Under-Empire)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["skaveni", "talenty", "rody", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Maks.": "1", "W źródle": "Skaven Clan Trait", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Talent rasowy skavena „Cecha Klanu (dowolna)” – postać pochodzi z jednego z klanów i dostaje wskazane Talenty (każdy przecinek to osobny Talent, „lub” – wybór).\n\n**Klan Eshin** (Wielki Klan) – skrytość, mord, trucizny i skrytobójstwo, sztuki wyniesione z Dalekiego Wschodu; najbardziej tajemniczy, z oczami i uszami w całym Imperium Podziemi i w miastach powierzchni; za odpowiednią cenę kradną informacje, sabotują i zabijają. Dzielnica: Jaskinie Nieustępliwego Cienia w Skavenblight. Talenty: **Szybki Refleks lub Czujny, Włóczykij lub Szczur Tunelowy**.\n\n**Klan Moulder** (Wielki Klan) – hodowla, mutowanie i chirurgiczne tworzenie bestii wojennych – jeden z najbogatszych klanów; twierdza Piekielna Jama na Północnych Pustkowiach, z hodowlanymi dołami, kuźniami skóry i laboratoriami ciał. Talenty: **Zimna Krew lub Błyskotliwość, Nieustraszony (Mutanci) lub Odporność Psychiczna**.\n\n**Klan Pestilens** (Wielki Klan) – choroby i zarazy; najbardziej się go boją wrogowie i sojusznicy; wywołał obie wielkie wojny domowe skavenów i omal nie obalił Rady Trzynastu; przywódca: Arcypanzarazy Nurglich VII. Talenty: **Żelazna Wola lub Odporny na (Choroby), Bardzo Silny lub Niezwykle Odporny**.\n\n**Klan Skryre** (Wielki Klan) – szczury-majsterkowicze z Kuźni Spaczenia pod Skavenblight: trujący wicher, miotacz spaczognia, muszkiet spaczeniowy; największy arsenał Imperium Podziemi; zarabiają na „wynajmie” machin; przywódca Lord-Czarnoksiężnik Morskittar, dwunaste miejsce w Radzie. Talenty: **Wytwórca (dowolny) lub Żyłka Handlowa, Strzelec Wyborowy lub Zręczny**.\n\n**Klan Carrion** (Klan Wodzów) – najlepsi padlinożercy: bez stałej siedziby, od pobojowiska do pobojowiska, z łupami na plecach; zbieranina broni i pancerzy; cenne rzeczy (olbrzymie szczury, broń Skryre) malują jaskrawo, by je łatwo znaleźć; „znalezione nie kradzione”. Talenty: **Obieżyświat, Dobrze Przygotowany**.\n\n**Klan Ferrik** (Klan Wodzów) – tyrański wódz w stalowej masce (dziwnie zmienia rozmiar, głos i kolor futra) wydarł kuźnie Karak Varn; największy dostawca żelaza i stali, pakt z Skryre; tysiące niewolników, szturmoszczury w jasnej stali. Talenty: **Mocne Plecy, Tragarz lub Wytrwały**.\n\n**Klan Grutnik** (Klan Wodzów) – bogate złoża spaczenia pod górską kryjówką; wyłączne dostawy dla Moulder i Skryre; spaczeń nawet w broni, lakierowanych pancerzach, talizmanach, sztucznych oczach i zębach; piętno z odłamka spaczenia, które zawsze żarzy się na zielono. Talenty: **Odporny na (Mutacje), Krzepki**.\n\n**Klan Mordkin** (Klan Wodzów) – walczył z nieumarłymi Nagasha i ostatni opuścił Szczyt Kaleki; za Czarnej Zarazy w Radzie Trzynastu; wojna z nekromantą Van Halem o spaczeń w Sylwanii; zdobią się kośćmi wrogów i malują na biało jak szkielety – obsesja śmierci. Talenty: **Zimna Krew lub Groźny, Nieustraszony (Nieumarli) lub Nienawiść (Nieumarli)**.\n\n**Klan Mors** (Klan Wodzów) – rządzony przez bezwzględnego Lorda Gnawdwella, bliski potęgą Wielkim Klanom; niezwykle zjednoczony i lojalny wobec przywódców (czary? narkotyki?). Talenty: **Zimna Krew lub Urodzony Wojownik, Nieustraszony (Krasnoludy lub Zielonoskórzy) lub Nieugięty**.\n\n**Klan Rictus** (Klan Wodzów) – pobiera myto za wejście do Mrocznych Krain (i podwójne za wyjście); niewolnicy z nocnych goblinów; liczne czarnofutre szturmoszczury; białe sztandary z czarnymi lub ciemnoczerwonymi znakami, bez własnej runy. Talenty: **Nieustępliwy, Bardzo Silny lub Urodzony Wojownik**.\n\n**Klan Scruten** (Klan Wodzów) – tajna armia Panaproroka Kritislika na Przeklętych Bagnach, z norami pod Marienburgiem; łachmany w bieli i szarości z jaskrawymi szmatami z miasta; podejrzanie bogaty, z wieloma Szarymi Prorokami. Talenty: **Szczęście, Błyskotliwość lub Charyzmatyczny**.\n\n**Klan Skab** (Klan Wodzów) – sojusz z Królami Grobowców (1941 KI); najlepsi wojownicy i hodowcy czarnych skavenów; w 2499 KI z kanałów Nuln niemal zdobył miasto pod Szarym Prorokiem Thanquolem, ale przegrał z mieszkańcami i Gotrekiem i Felixem; ukrywa się pod Nuln. Talenty: **Groźny, Niezwykle Odporny lub Urodzony Wojownik**.\n\n**Klan Skarr** (Klan Wodzów) – górnicy wyszukujący żyły spaczenia dla Skryre i Moulder (podobno napuszcza jeden klan na drugi); słaby militarnie – większość sądzi, że zostanie wchłonięty. Talenty: **Zręczny lub Charyzmatyczny, Mocne Plecy lub Wytrwały**.\n\n**Klan Skaul** (Klan Wodzów) – hedoniści i narkomani nadużywający narkotyków ze spaczeniem; w ostatnich dekadach urodziło się u nich kilku Szarych Proroków. Talenty: **Nos do Kłopotów, Odporny na (Alkohol i Narkotyki)**.\n\n**Klan Skurvy** (Klan Wodzów) – parszywi rzezimieszkowie bez oczu i kończyn; największa flota skavenów w wygryzionym porcie-jaskini Kręgoport; piractwo i ciągłe uzupełnianie załóg niewolnikami. Talenty: **Szybki Refleks lub Zręczny, Wilk Morski lub Świetny Pływak**.\n\n**Klan Sleekit** (Klan Wodzów) – trzecia flota skavenów na podziemnych rzekach i morzach; przewoźnicy i nawigatorzy znający mroczne tajemnice podziemnego świata. Talenty: **Wyczucie Kierunku lub Pilot Rzeczny, Błyskotliwość lub Czujny**.\n\n**Klan Verms** (Klan Wodzów) – dawniej w Radzie (Blight Tenscratch, Robaczy Pan) dzięki handlowi robaczym olejem do lamp i tępieniu pcheł; egzotyczne bestie (olbrzymie skorpiony, pająki); siedziba Ul spalona za Czarnej Zarazy, a klan skazany na wybicie. Talenty: **Niegodny Uwagi, Odporny na (Trucizny)**.\n\n**Klan Volkn** (Klan Wodzów) – Wódz Stopionych, Moltskin Searflesh, wynajmuje klan każdemu; piętnowani przy narodzinach, futro farbują na czerwono; ostrza z obsydianu spod wulkanicznych nor, runy żarzące się na czerwono; wielu piromanów i miotaczy spaczognia. Talenty: **Twardziel lub Odporny na (Gorąco), Strzelec Wyborowy lub Urodzony Wojownik**.",
+    "refs": [
+      { "src": "under-empire", "page": 5, "from": "Skaven Legendary Clan Traits" },
+      { "src": "under-empire", "page": 6, "from": "The Warlord Clans" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa", "rs-skaveny"]
+  },
+  {
+    "id": "under-spolecznosc",
+    "title": "Skaveńskie społeczeństwo: waluta spaczenia, Status, samice (The Great Under-Empire)",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["skaveni", "handel", "zepsucie", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Gospodarka.** Najsilniejszy bierze, co chce: wódz wybiera łupy pierwszy, potem wojownicy; jedzenie dzieli się nieco równiej. Najpotężniejsi mają najlepszą broń, jedzenie, własną norę i prawo do miotu. Klany wymieniają broń i niewolników, a walutą jest **spaczeń** (kamień czarownic). Bogaty skaven może prowadzić sklep – zwykle należący do Moulder lub Skryre – w bezwzględnej konkurencji (zamachy na rywali); zamożni kupcy noszą brzuchy na znak bogactwa.\n\n**Przelicznik:** ceny i dostępność jak w podręczniku (s. 290–309). Grudki spaczenia = pensy, bryłki spaczenia = szylingi, żetony spaczenia = korony; 12 grudek = 1 bryłka, 20 bryłek = 1 żeton (240 grudek). Żetony to dyski, pierścienie, kliny lub kostki (wg klanu); czarujący skaveni zużywają je jak spaczeń (podręcznik s. 238). Nie-skaven, który ich dotknie: Trudny (−20) Test Odporności albo 3 Punkty Zepsucia; dla nie-skavenów jako składnik zaklęć wymagają dodatkowego Trudnego (−20) Testu Odporności – inaczej natychmiastowa mutacja. Inne waluty są dla skavenów bezwartościowe, ale gromadzą je, by przekupywać ludzi i ogry – półświatek, najemników, polityków, a nawet „robiące interesy” rody szlacheckie.\n\n**Zepsucie.** Skaveni podlegają zepsuciu jak inni (podręcznik s. 182–185), ale są bardziej odporni: surowy spaczeń zmutuje ich od dotyku, jednak nie dostają Skażających Wpływów od innych skavenów ani rafinowanego spaczenia i mają +20 do Testów Odporności lub Opanowania (wg MG) przy kontakcie lub jedzeniu nierafinowanego spaczenia.\n\n**Status.** Jak w podręczniku (s. 49–50), ale „siła daje prawo”. Wyjątek: biali i szarzy skaveni, pobłogosławieni przez Rogatego Szczura (rogaci zostają Szarymi Prorokami) – ich Status wobec brunatnych i czarnych jest o Poziom wyższy i nie można im się sprzeciwić (nie dotyczy innych ras).\n\n**Samice.** Rzadko kto poza skavenami je widział: podporządkowane, stale odurzone narkotykami i spaczeniem rozpłodowe „towary” sprzedawane między klanami (cenniejsze te, które rodzą czarne, białe lub szare młode). Nieliczne zbiegły – zagubione, wzięte za samców, uciekłe z dołów rozpłodowych lub omyłkowo wcielone do klanbraci; żyją pod miastami Starego Świata, oszukując i sprzedając usługi… aż przyjdą łowcy nagród.",
+    "refs": [
+      { "src": "under-empire", "page": 4, "from": "Skaven Currency" },
+      { "src": "under-empire", "page": 8, "from": "Skaven Culture & Status" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa"]
+  },
+  {
+    "id": "kult-under-rogaty-szczur",
+    "title": "Rogaty Szczur – religia skavenów (The Great Under-Empire)",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["skaveni", "religia", "kulty", "chaos", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Siedziba": "Skavenblight", "Przywódca": "Panaprorok Kritislik, Pan Szarych Proroków", "Zakony": "Zakon Szarych Proroków, Kapłaństwo Wielkiego Rogatego Szczura", "Święta": "Księga Rogatego Szczura, Liber Bubonicus, Liturgus Infectus (w źródle jako święta)", "Symbole": "łeb Rogatego Szczura, Przeklęty Trójkąt, Krzyż Trzech Belek", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Wyznawcy.** Wszyscy skaveni czczą Rogatego Szczura i nikt nie wątpi w jego istnienie – z lęku, bo jego głód nie odróżnia jego dzieci od mieszkańców powierzchni. Pobożny skaven przez cały dzień mamrocze modlitwy – okruchy nienawiści, zazdrości i złośliwości. Codzienne są krwawe ofiary (niewolnik, skaven, ktokolwiek – liczy się sama ofiara; młode najcenniejsze); w czasie wojny lub po porażce – tysiące dziennie, bo Szarzy Prorocy głoszą, że niezadowolony Rogaty Szczur nie da zwycięstwa. Każdy skaven ma przynajmniej raz dziennie być na nabożeństwie (nikt nie liczy obecności, ale nieobecnych oskarża się o herezję, zdradę i ateizm). Możni wodzowie najmują Szarych Proroków jako duchownych domowych.\n\n**Miejsca święte.** Od prostych kapliczek po monumentalne kościoły z dzwonnicami – prawie nietykalne i zwykle największe budowle osady. Serce wiary to katedra-dzwonnica w Skavenblight, strzeżona przez albinosów Gwardii Rady: gnijące kaplice, plugawe ołtarze, a na szczycie krętych schodów dzwon, który bije przy każdym zwycięstwie skavenów.\n\n**Pokuty:** zniszczyć twierdzę zielonoskórych lub krasnoludów, zdemaskować urzędnika oszczędzającego na kulcie, budować lub odbudowywać świątynie; częste chłosty.\n\n**Nakazy:** codziennie modlić się na wspólnym nabożeństwie; nigdy nie uderzyć Szarego Proroka, by Rogaty Szczur nie zauważył zuchwalstwa.\n\n**Opinie:** o Reiklandczykach – „człeko-rzeczy nie znać nas-my… udawać, że nas nie ma, a wiedzieć, że żyjemy pod nimi” (Skunter Wielkimózg); „więcej mięsa do spiżarni” (Bro’kut, Moulder); o krasnoludach – „Bronzehammer umrze-zginie… moja Kula Zagłady!” (Ikit Szpon, Skryre); „Klan Mors musi wyglądać na silny!” (Lord Gnawdwell).",
+    "refs": [
+      { "src": "under-empire", "page": 8, "from": "Skaven Religion" },
+      { "src": "under-empire", "page": 9, "from": "Holy Sites" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa", "rs-skaveny"]
+  },
+  {
+    "id": "talent-under-sztuka-cichej-smierci",
+    "title": "Sztuka Cichej Śmierci (talent, The Great Under-Empire)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Maks.": "BWW", "Testy": "Broń Biała (Bijatyka)", "W źródle": "Art of Silent Death", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Opanowałeś zabójczą sztukę walki wręcz z Kataju i Nipponu. Ataki bez broni tracą Wadę Tępa; możesz próbować chwytu ogonem, by unieruchomić przeciwnika, uwalniając ręce i znosząc premię do trafienia cię w zapasach. Z Talentem Walka Ogonem przeciwstawny Test S w zapasach ogonem wykonujesz Akcją Darmową zamiast Akcji. Pozostałe zasady chwytu – podręcznik s. 163.",
+    "refs": [
+      { "src": "under-empire", "page": 23, "from": "Art of Silent Death" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa"]
+  },
+  {
+    "id": "talent-under-mistrz-bata",
+    "title": "Mistrz Bata (talent, The Great Under-Empire)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Maks.": "BSW", "Testy": "Urok Zwierząt i Jeździectwo wobec zmutowanych istot", "W źródle": "Master of the Lash", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Jesteś ekspertem w kierowaniu zmutowanymi potworami klanu. Jeśli masz Jeździectwo, możesz kazać zmutowanemu wierzchowcowi wykonać Akcję, nie tylko Ruch, bez Testu Jeździectwa.",
+    "refs": [
+      { "src": "under-empire", "page": 23, "from": "Master of the Lash" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa"]
+  },
+  {
+    "id": "talent-under-walka-ogonem",
+    "title": "Walka Ogonem (talent, The Great Under-Empire)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Maks.": "3", "Testy": "–", "W źródle": "Tail Fighting", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Atak Ogonem wykonujesz Akcją Darmową zamiast wydawać 1 Przewagę na darmowy atak. Ogonem możesz władać jednoręczną bronią Podstawową, Szermierczą, Korbaczem lub Parującą bez Wad Ciężka i Powolna, o Obc. do 1 (Test odpowiedniej Broni Białej). Ataki i obrona ogonem mają −20, zmniejszane o 10 za każdy kolejny poziom.",
+    "refs": [
+      { "src": "under-empire", "page": 23, "from": "Tail Fighting" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa"]
+  },
+  {
+    "id": "talent-under-technomanta",
+    "title": "Technomanta (talent, The Great Under-Empire)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Maks.": "BInt", "Testy": "odpowiednie Rozszerzone Testy Rzemiosła dotyczące spaczenia", "W źródle": "Technomancer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Znasz sekret techniki napędzanej spaczeniem: możesz Rzemiosłem (Inżynieria) tworzyć technikę ze spaczenia i przedmioty z Zaletą Spaczokuta. Każdy poziom obniża wynik w tabeli Awarii o 5 (0 lub mniej – nic się nie dzieje). Z Talentem Magia Chaosu (Spaczenie) możesz nosić pancerz bez kar do rzucania i Splatania.",
+    "refs": [
+      { "src": "under-empire", "page": 23, "from": "Technomancer" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa"]
+  },
+  {
+    "id": "talent-under-biegacz-po-scianach",
+    "title": "Biegacz po Ścianach (talent, The Great Under-Empire)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Maks.": "BZw", "Testy": "Atletyka przy bieganiu po ścianach", "W źródle": "Wall Runner", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Tajne sztuki Kataju i Nipponu klanu Eshin pozwalają biegać po pionowych powierzchniach, a nawet sufitach: po udanym Wymagającym (+0) Teście Atletyki przebiegasz pełną Szybkość (+1 metr za PS) w dowolnym kierunku jak po ziemi. Skoki i upadki – normalnie (podręcznik s. 166).",
+    "refs": [
+      { "src": "under-empire", "page": 23, "from": "Wall Runner" }
+    ],
+    "see": ["under-wstep", "under-skaven-rasa"]
+  },
+  {
+    "id": "profesja-under-szturmoszczur",
+    "title": "Szturmoszczur (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "wojsko"],
+    "places": [],
+    "groups": ["wojownicy", "skaveni"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "skaven", "Ścieżka": "Czarne/Białe/Szare Futro (Srebro 1) → Szturmoszczur (Srebro 3) → Kieł-wódz (Złoto 1) → Wódz Wojenny (Złoto 4)", "Schemat Cech": "WW, S, SW – poziom 1; Wt – poziom 2; I – poziom 3; Ogd – poziom 4", "W źródle": "Stormvermin", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Elitarni wojownicy armii skavenów – najwięksi, najsilniejsi i najbardziej zaprawieni, zwykle czarnofutrzy, w najlepszych pancerzach klanu i z halabardami; straż przyboczna wodzów i Szarych Proroków.\n\n**1. Czarne/Białe/Szare Futro** (Black/White/Grey Fur) – Srebro 1\n- **Cechy:** WW, S, SW\n- **Umiejętności:** Atletyka, Wspinaczka, Opanowanie, Unik, Odporność, Język (Mowa Bitewna), Broń Biała (Podstawowa), Broń Biała (Bijatyka)\n- **Talenty:** Żelazna Szczęka, Silny Cios, Mocne Plecy, Urodzony Wojownik\n- **Wyposażenie:** sztylet, skórzany napierśnik, mundur w barwach klanu\n\n**2. Szturmoszczur** (Stormvermin) – Srebro 3\n- **Cechy:** Wt\n- **Umiejętności:** Mocna Głowa, Hazard, Zastraszanie, Broń Biała (Drzewcowa), Nawigacja, Sztuka Przetrwania\n- **Talenty:** Musztra, Żelazna Wola, Groźny, Tarczownik\n- **Wyposażenie:** halabarda lub tarcza, zbroja płytowa i hełm\n\n**3. Kieł-wódz** (Fangleader) – Złoto 1\n- **Cechy:** I\n- **Umiejętności:** Leczenie, Intuicja, Dowodzenie, Percepcja\n- **Talenty:** Zmysł Bitewny, Walka w Ciasnocie, Niewzruszony, Wódz\n- **Wyposażenie:** prawo do rozpłodu, symbol rangi, oddział szturmoszczurów\n\n**4. Wódz Wojenny** (War Chieftain) – Złoto 4\n- **Cechy:** Ogd\n- **Umiejętności:** Wiedza (Wojskowość), Jeździectwo (Olbrzymi Szczur lub Szczurogr)\n- **Talenty:** Władcza Postura, Straszny, Inspirujący, Waleczne Serce\n- **Wyposażenie:** duży oddział szturmoszczurów, mapa, rozkazy, dobry symbol rangi, spaczeniowa zbroja i hełm, spaczeniowy miecz",
+    "refs": [
+      { "src": "under-empire", "page": 10, "from": "Stormvermin Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "stwor-szturmoszczury"]
+  },
+  {
+    "id": "profesja-under-szczur-strzelec",
+    "title": "Szczur Strzelec (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "broń prochowa"],
+    "places": [],
+    "groups": ["wedrowcy", "skaveni"],
+    "facts": { "Klasa": "Wędrowcy", "Rasy": "skaven", "Ścieżka": "Prochowy Nędznik (Brąz 0) → Szczur Strzelec (Brąz 2) → Strzelec Drużyny Szczurów (Srebro 2) → Dowódca Spaczostrzelców (Złoto 1)", "Schemat Cech": "I, Zw, Zr – poziom 1; US – poziom 2; SW – poziom 3; Wt – poziom 4", "W źródle": "Gunrat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Strzelcy i obsługa broni Skryre – muszkietów spaczeniowych, szybkostrzałów i miotaczy spaczognia; zaczynają jako nędzni noszowi amunicji i zbiorników, by – jeśli przeżyją – sami prowadzić drużyny ogniowe.\n\n**1. Prochowy Nędznik** (Powder Wretch) – Brąz 0\n- **Cechy:** I, Zw, Zr\n- **Umiejętności:** Atletyka, Wspinaczka, Unik, Odporność, Hazard, Plotkowanie, Język (Mowa Bitewna), Percepcja\n- **Talenty:** Twardziel, Nos do Kłopotów, Naciągacz, Zejście z Linii\n- **Wyposażenie:** podarty mundur, skrzynka amunicji i pawęż do muszkietu albo korba szybkostrzału albo zbiornik miotacza spaczognia\n\n**2. Szczur Strzelec** (Gunrat) – Brąz 2\n- **Cechy:** US\n- **Umiejętności:** Przekupstwo, Targowanie, Zastraszanie, Intuicja, Broń Zasięgowa (Prochowa), Zwinne Palce\n- **Talenty:** Zmysł Bitewny, Artylerzysta, Strzelec Wyborowy, Szybkie Przeładowanie\n- **Wyposażenie:** pistolet spaczeniowy, 10 spaczokul z prochem\n\n**3. Strzelec Drużyny Szczurów** (Rat-team Gunner) – Srebro 2\n- **Cechy:** SW\n- **Umiejętności:** Opanowanie, Dowodzenie, Broń Zasięgowa (Materiały Wybuchowe lub Inżynieryjna), Rzemiosło (Rusznikarstwo)\n- **Talenty:** Błyskawiczny Strzał, Snajper, Tragarz, Niewzruszony\n- **Wyposażenie:** osobisty prochowy nędznik z amunicją i narzędziami, muszkiet spaczeniowy albo szybkostrzał albo miotacz spaczognia\n\n**4. Dowódca Spaczostrzelców** (Warplock Commander) – Złoto 1\n- **Cechy:** Wt\n- **Umiejętności:** Wiedza (Inżynieryjna), Rzemiosło (Materiały Wybuchowe lub Inżynieryjna)\n- **Talenty:** Celny Strzał, Mocne Plecy, Strzał Przebijający, Wytrwały\n- **Wyposażenie:** klanbrat-służący, załoga osobistych niewolników, radość służby Radzie Trzynastu",
+    "refs": [
+      { "src": "under-empire", "page": 11, "from": "Gunrat Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "rs-bron-spaczeniowa"]
+  },
+  {
+    "id": "profesja-under-biegacz-sciekow",
+    "title": "Biegacz Ścieków (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "skrytobójstwo", "skradanie"],
+    "places": [],
+    "groups": ["lotry", "skaveni"],
+    "facts": { "Klasa": "Łotry", "Rasy": "skaven", "Ścieżka": "Nocny Biegacz (Brąz 2) → Biegacz Ścieków (Brąz 5) → Biegacz Śmierci (Srebro 3) → Skrytobójca (Złoto 1)", "Schemat Cech": "WW, US, Zw – poziom 1; Zr – poziom 2; I – poziom 3; S – poziom 4", "W źródle": "Gutter Runner", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zwiadowcy, sabotażyści i skrytobójcy klanu Eshin – czarno odziani, bezszelestni zabójcy, którzy przemykają kanałami i dachami, wbijając nóż w plecy wroga, zanim ten ich zobaczy.\n\n**1. Nocny Biegacz** (Night Runner) – Brąz 2\n- **Cechy:** WW, US, Zw\n- **Umiejętności:** Atletyka, Opanowanie, Unik, Broń Biała (Podstawowa), Broń Biała (Bijatyka), Broń Zasięgowa (Miotana), Zwinne Palce, Skradanie (wszystkie)\n- **Talenty:** Sztuka Cichej Śmierci, Bardzo Szybki, Włóczykij, Morderczy Atak\n- **Wyposażenie:** skórzana kurta, skórzana czapka, proca albo 10 noży do rzucania\n\n**2. Biegacz Ścieków** (Gutter Runner) – Brąz 5\n- **Cechy:** Zr\n- **Umiejętności:** Wspinaczka, Otwieranie Zamków, Broń Zasięgowa (Proca), Zastawianie Pułapek, Tropienie, Rzemiosło (Truciciel)\n- **Talenty:** Dwie Bronie, Wyborny Wspinacz, Zejście z Linii, Szczur Tunelowy\n- **Wyposażenie:** kotwiczka, puginał albo szczurze pazury, 10 metrów liny, 10 gwiazdek do rzucania\n\n**3. Biegacz Śmierci** (Death Runner) – Srebro 3\n- **Cechy:** I\n- **Umiejętności:** Wiedza (Anatomia), Percepcja, Kuglarstwo (Akrobatyka), Broń Zasięgowa (Materiały Wybuchowe)\n- **Talenty:** Ulicznik, Cios Mierzony, Odwrócenie Szans, Walka Ogonem\n- **Wyposażenie:** 3 dawki Sercobójcy, 3 bomby dymne\n\n**4. Skrytobójca** (Assassin) – Złoto 1\n- **Cechy:** S\n- **Umiejętności:** Intuicja, Broń Biała (Parująca)\n- **Talenty:** Oburęczność, Nieustraszony (Strażnicy), Cień, Biegacz po Ścianach\n- **Wyposażenie:** dmuchawka, maska i strój do skradania, sieć, spaczeniowy pazur",
+    "refs": [
+      { "src": "under-empire", "page": 12, "from": "Gutter Runner Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "bn-rs-fleer-szarpzabij"]
+  },
+  {
+    "id": "profesja-under-czarownik-eshin",
+    "title": "Czarownik Eshin (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "magia", "skrytobójstwo"],
+    "places": [],
+    "groups": ["uczeni", "skaveni"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "skaven", "Ścieżka": "Uczeń Czarownika (Złoto 1) → Czarownik (Srebro 3) → Cicha Śmierć (Złoto 1) → Mistrz Ciemności (Złoto 2)", "Schemat Cech": "WW, US, Zw – poziom 1; Int – poziom 2; I – poziom 3; S – poziom 4", "W źródle": "Sorcerer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Czarownicy klanu Eshin, władający Tradycją Skrytości wyniesioną z Kataju: wzmacniają skrytobójców, przenoszą się przez cienie i znikają bez śladu. Źródło podaje dla nich ten sam schemat Cech co dla Biegacza Ścieków.\n\n**1. Uczeń Czarownika** (Sorcerer Apprentice) – Złoto 1\n- **Cechy:** WW, US, Zw\n- **Umiejętności:** Splatanie Magii (Dhar), Unik, Intuicja, Język (Magiczny), Broń Biała (Bijatyka), Sztuka Przetrwania, Percepcja, Skradanie (wszystkie)\n- **Talenty:** Magia Prosta, Czytanie/Pisanie, Percepcja Magiczna, Zejście z Linii\n- **Wyposażenie:** grimuar, broń ręczna, maska\n\n**2. Czarownik** (Sorcerer) – Srebro 3\n- **Cechy:** Int\n- **Umiejętności:** Opanowanie, Leczenie, Wiedza (Okolica), Broń Biała (Podstawowa), Broń Zasięgowa (Miotana), Zwinne Palce\n- **Talenty:** Magia Chaosu (Skrytość), Ruchliwe Dłonie, Włóczykij, Cień\n- **Wyposażenie:** płaszcz, worek, 10 gwiazdek do rzucania\n\n**3. Cicha Śmierć** (Silent Death) – Złoto 1\n- **Cechy:** I\n- **Umiejętności:** Język (dowolna), Wiedza (Magia), Badania Naukowe, Zastawianie Pułapek\n- **Talenty:** Zmysł Magii, Dwie Bronie, Odporność Psychiczna, Szczur Tunelowy\n- **Wyposażenie:** magiczna broń, uczeń czarownika, 3 bomby dymne\n\n**4. Mistrz Ciemności** (Master of Darkness) – Złoto 2\n- **Cechy:** S\n- **Umiejętności:** Wiedza (dowolna), Otwieranie Zamków\n- **Talenty:** Ulicznik, Oburęczność, Bitewny Refleks, Wykrywanie Magii\n- **Wyposażenie:** skrytobójca-ochroniarz, dojo, siatka szpiegów i informatorów\n\nPoziom 1 ma Status Złoto 1, a poziom 2 – Srebro 3 (tak w źródle).",
+    "refs": [
+      { "src": "under-empire", "page": 13, "from": "Sorcerer Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "under-tradycja-skrytosci"]
+  },
+  {
+    "id": "profesja-under-szary-prorok",
+    "title": "Szary Prorok (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "magia", "kapłani"],
+    "places": [],
+    "groups": ["uczeni", "skaveni"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "skaven", "Ścieżka": "Uczeń Szarego Proroka (Złoto 1) → Szary Prorok (Złoto 3) → Pan Szarych Proroków (Złoto 7) → Głos Rogatego (Złoto 10)", "Schemat Cech": "Wt, Int, SW – poziom 1; I – poziom 2; Ogd – poziom 3; Zw – poziom 4", "W źródle": "Grey Seer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rogaci prorocy Rogatego Szczura – najwyżsi kapłani i najpotężniejsi czarownicy skavenów, władający Tradycją Spaczenia; im starszy i potężniejszy, tym dłuższe rogi. Stoją ponad klanami i wodzami.\n\n**1. Uczeń Szarego Proroka** (Grey Seer Apprentice) – Złoto 1\n- **Cechy:** Wt, Int, SW\n- **Umiejętności:** Splatanie Magii (Dhar), Unik, Intuicja, Język (Magiczny), Wiedza (Magia), Broń Biała (Podstawowa lub Drzewcowa), Percepcja, Sekretne Znaki (Skaveni)\n- **Talenty:** Magia Prosta, Czytanie/Pisanie, Percepcja Magiczna, Odporność Psychiczna\n- **Wyposażenie:** worek pyłu spaczeniowego, grimuar, rogi, broń ręczna lub kij\n\n**2. Szary Prorok** (Grey Seer) – Złoto 3\n- **Cechy:** I\n- **Umiejętności:** Charyzma, Opanowanie, Wycena, Zastraszanie, Wiedza (Dhar), Wiedza (Spaczeń)\n- **Talenty:** Magia Chaosu (Spaczenie), Rozpoznanie Artefaktu, Ruchliwe Dłonie, Szósty Zmysł\n- **Wyposażenie:** pióropusz z czaszki szczura, szaty proroka, k10 żetonów spaczenia\n\n**3. Pan Szarych Proroków** (Grey Seer Lord) – Złoto 7\n- **Cechy:** Ogd\n- **Umiejętności:** Plotkowanie, Dowodzenie, Wiedza (Polityka lub Wojskowość), Badania Naukowe\n- **Talenty:** Magia Chaosu (Zaraza lub Skrytość), Precyzyjne Inkantowanie, Wykrywanie Magii, Przesycenie Magią\n- **Wyposażenie:** krąg szarych uczniów, 13k10 żetonów spaczenia\n\n**4. Głos Rogatego** (Horned One’s Voice) – Złoto 10\n- **Cechy:** Zw\n- **Umiejętności:** Język (dowolna), Wiedza (Teologia)\n- **Talenty:** Władcza Postura, Straszny, Żelazna Wola, Mag Bitewny\n- **Wyposażenie:** Wyjący Dzwon, warsztat, 500 żetonów spaczenia\n\nPrzesycenie Magią – Talent z dodatku Enemy in Shadows Companion (s. 78).",
+    "refs": [
+      { "src": "under-empire", "page": 14, "from": "Grey Seer Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "under-tradycja-spaczenia", "grim-magia-skavenow"]
+  },
+  {
+    "id": "profesja-under-inzynier-spaczenia",
+    "title": "Inżynier Spaczenia (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "magia", "rzemiosło", "broń prochowa"],
+    "places": [],
+    "groups": ["uczeni", "skaveni"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "skaven", "Ścieżka": "Uczeń Inżyniera (Srebro 1) → Inżynier Spaczenia (Srebro 5) → Mistrz Inżynier Spaczenia (Złoto 2) → Naczelny Inżynier Spaczenia (Złoto 5)", "Schemat Cech": "US, Zr, SW – poziom 1; Int – poziom 2; Zw – poziom 3; I – poziom 4", "W źródle": "Warlock Engineer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Czarnoksiężnicy-inżynierowie klanu Skryre: konstruują broń i machiny ze spaczenia i ciskają spaczeniowe błyskawice, rywalizując potęgą z Szarymi Prorokami.\n\n**1. Uczeń Inżyniera** (Warlock Apprentice) – Srebro 1\n- **Cechy:** US, Zr, SW\n- **Umiejętności:** Unik, Wycena, Intuicja, Wiedza (Inżynieryjna), Percepcja, Broń Zasięgowa (Prochowa), Badania Naukowe, Rzemiosło (Inżynieria)\n- **Talenty:** Artylerzysta, Strzelec Wyborowy, Czytanie/Pisanie, Złota Rączka\n- **Wyposażenie:** księga (inżynieria), pistolet spaczeniowy\n\n**2. Inżynier Spaczenia** (Warlock Engineer) – Srebro 5\n- **Cechy:** Int\n- **Umiejętności:** Splatanie Magii (Dhar), Opanowanie, Język (dowolna), Język (Magiczny), Broń Biała (Drzewcowa), Broń Zasięgowa (Inżynieryjna)\n- **Talenty:** Magia Chaosu (Spaczenie), Wytwórca (Inżynieria), Strzał Przebijający, Technomanta\n- **Wyposażenie:** gogle, skórzana kurta, narzędzia, spaczeniowa glewia\n\n**3. Mistrz Inżynier Spaczenia** (Warlock Master Engineer) – Złoto 2\n- **Cechy:** Zw\n- **Umiejętności:** Powożenie, Dowodzenie, Wiedza (Spaczeń), Rzemiosło (Rusznikarstwo lub Kowalstwo)\n- **Talenty:** Zmysł Magii, Wykrywanie Magii, Mistrz Rzemiosła (Inżynieria), Strzał w Dziesiątkę\n- **Wyposażenie:** dobra broń zasięgowa (dowolna), uczeń, spaczeniowa zbroja i hełm, warsztat, 200 żetonów spaczenia\n\n**4. Naczelny Inżynier Spaczenia** (Warlock Chief Engineer) – Złoto 5\n- **Cechy:** I\n- **Umiejętności:** Charyzma, Targowanie\n- **Talenty:** Władcza Postura, Arcydzieło, Znawca (Inżynieryjna), Majętny\n- **Wyposażenie:** broń zasięgowa najwyższej jakości (dowolna), plany Koła Zagłady, urządzenie ze spaczenia",
+    "refs": [
+      { "src": "under-empire", "page": 15, "from": "Warlock Engineer Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "under-technomancja", "bn-rs-maliss-czlekozdzieracz"]
+  },
+  {
+    "id": "profesja-under-mnich-zarazy",
+    "title": "Mnich Zarazy (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "kapłani", "choroby"],
+    "places": [],
+    "groups": ["uczeni", "skaveni"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "skaven", "Ścieżka": "Zgniły Zelota (Brąz 2) → Mnich Zarazy (Srebro 1) → Diakon Zarazy (Srebro 5) → Kapłan Zarazy (Złoto 3)", "Schemat Cech": "WW, S, Wt – poziom 1; SW – poziom 2; Int – poziom 3; Ogd – poziom 4", "W źródle": "Plague Monk", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Fanatyczni wyznawcy Rogatego Szczura w aspekcie Niosącego Zarazę z klanu Pestilens: obsypani wrzodami, w brudnych szatach, rzucają się do walki z kadzielnicami zarazy i głoszą kazania z Liber Bubonicus.\n\n**1. Zgniły Zelota** (Putrid Zealot) – Brąz 2\n- **Cechy:** WW, S, Wt\n- **Umiejętności:** Unik, Odporność, Zastraszanie, Intuicja, Wiedza (Choroby), Wiedza (Skaveni), Broń Biała (Podstawowa), Sztuka Przetrwania\n- **Talenty:** Berserkerska Szarża, Biczownik, Czytanie/Pisanie, Odporny na (Choroby)\n- **Wyposażenie:** bandaże, księga (choroby), brudne szaty\n\n**2. Mnich Zarazy** (Plague Monk) – Srebro 1\n- **Cechy:** SW\n- **Umiejętności:** Atletyka, Opanowanie, Wiedza (Teologia), Broń Biała (Korbacz), Kuglarstwo (Kazanie), Sekretne Znaki (Skaveni)\n- **Talenty:** Dwie Bronie, Nieustraszony (Heretycy), Twardziel, Nieustępliwy\n- **Wyposażenie:** księga (Liber Bubonicus), symbol religijny, sączące się wrzody i wyłażące futro\n\n**3. Diakon Zarazy** (Plague Deacon) – Srebro 5\n- **Cechy:** Int\n- **Umiejętności:** Splatanie Magii (Dhar), Charyzma, Występy (Przemowy), Język (Magiczny)\n- **Talenty:** Magia Chaosu (Zaraza), Wykrywanie Magii, Mówca, Morderczy Atak\n- **Wyposażenie:** kadzielnica zarazy, gnijące zęby i skórzasta skóra\n\n**4. Kapłan Zarazy** (Plague Priest) – Złoto 3\n- **Cechy:** Ogd\n- **Umiejętności:** Leczenie, Dowodzenie\n- **Talenty:** Zmysł Magii, Bitewna Furia, Straszny, Porywająca Gorliwość\n- **Wyposażenie:** wyznawcy Wielkiego Rogatego Szczura (zeloci, mnisi i diakoni zarazy), relikwia",
+    "refs": [
+      { "src": "under-empire", "page": 16, "from": "Plague Monk Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "under-tradycja-zarazy"]
+  },
+  {
+    "id": "profesja-under-klanbrat",
+    "title": "Klanbrat (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "wojsko"],
+    "places": [],
+    "groups": ["wojownicy", "skaveni"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "skaven", "Ścieżka": "Poborowy (Brąz 0) → Klanbrat (Brąz 1) → Szponowład (Srebro 2) → Wódz Klanu (Złoto 1)", "Schemat Cech": "WW, US, Zw – poziom 1; Zr – poziom 2; I – poziom 3; S – poziom 4", "W źródle": "Clanrat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Szeregowi wojownicy klanów – bezimienna, niezliczona masa, z której składa się większość armii skavenów; walczą w tłumie, bo samotnie uciekają.\n\n**1. Poborowy** (Conscript) – Brąz 0\n- **Cechy:** WW, US, Zw\n- **Umiejętności:** Atletyka, Wspinaczka, Opanowanie, Unik, Odporność, Język (Mowa Bitewna), Broń Biała (Podstawowa lub Drzewcowa), Broń Biała (Bijatyka)\n- **Talenty:** Rozproszenie Uwagi, Cios Poniżej Pasa, Walka w Ciasnocie, Szczur Tunelowy\n- **Wyposażenie:** podarty mundur w barwach klanu\n\n**2. Klanbrat** (Clanrat) – Brąz 1\n- **Cechy:** Zr\n- **Umiejętności:** Mocna Głowa, Hazard, Język (Mowa Bitewna), Sztuka Przetrwania, Broń Zasięgowa (Proca), Zwinne Palce\n- **Talenty:** Zmysł Bitewny, Sprężynka, Obieżyświat, Morderczy Atak\n- **Wyposażenie:** skórzany kaftan, tarcza lub proca\n\n**3. Szponowład** (Clawleader) – Srebro 2\n- **Cechy:** I\n- **Umiejętności:** Leczenie, Intuicja, Dowodzenie, Percepcja\n- **Talenty:** Intrygant, Silny Cios, Walka Ogonem, Wódz\n- **Wyposażenie:** sztandar klanu, kolczuga, oddział klanbraci\n\n**4. Wódz Klanu** (Clan Chieftain) – Złoto 1\n- **Cechy:** S\n- **Umiejętności:** Wiedza (Wojskowość), Nawigacja\n- **Talenty:** Krasomówstwo, Groźny, Mówca, Pomocny\n- **Wyposażenie:** dobra broń (dowolna), kilka dużych oddziałów klanbraci, podlegli szponowładcy",
+    "refs": [
+      { "src": "under-empire", "page": 17, "from": "Clanrat Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "stwor-klanbracia"]
+  },
+  {
+    "id": "profesja-under-szczur-niewolnik",
+    "title": "Szczur Niewolnik (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "niewolnictwo"],
+    "places": [],
+    "groups": ["pospolstwo", "skaveni"],
+    "facts": { "Klasa": "Pospólstwo", "Rasy": "skaven", "Ścieżka": "Nędznik (Brąz 0) → Niewolnik Skavenów (Brąz 0) → Procarz Skavenów (Brąz 0) → Łapowład (Brąz 1)", "Schemat Cech": "S, Wt, Zr – poziom 1; Zw – poziom 2; I – poziom 3; US – poziom 4", "W źródle": "Slaverat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Najniżsi z najniższych – niewolnicy skavenów, rzucani do najgorszej roboty i na pierwszą linię jako mięso armatnie; przeżywają sprytem, płaszczeniem się i zdradą współtowarzyszy.\n\n**1. Nędznik** (Wretch) – Brąz 0\n- **Cechy:** S, Wt, Zr\n- **Umiejętności:** Atletyka, Wspinaczka, Mocna Głowa, Unik, Odporność, Percepcja, Kuglarstwo (Płaszczenie się), Skradanie (Podziemia)\n- **Talenty:** Niegodny Uwagi, Chodu!, Wstrzemięźliwy, Szczur Tunelowy\n- **Wyposażenie:** brudne łachmany, łańcuchy, które cię pętają, cierpienie\n\n**2. Niewolnik Skavenów** (Skavenslave) – Brąz 0\n- **Cechy:** Zw\n- **Umiejętności:** Hazard, Plotkowanie, Zastraszanie, Intuicja, Broń Biała (Podstawowa lub Drzewcowa), Zwinne Palce\n- **Talenty:** Przestępca, Etykieta (Niewolnicy), Odporny na (Choroby), Mocne Plecy\n- **Wyposażenie:** postrzępiony koc, nieustanne upokorzenia, kosa (prowizoryczny nóż)\n\n**3. Procarz Skavenów** (Skavenslinger) – Brąz 0\n- **Cechy:** I\n- **Umiejętności:** Charyzma, Występy (Aktorstwo), Broń Zasięgowa (Proca), Skradanie (Miasto)\n- **Talenty:** Rozproszenie Uwagi, Naciągacz, Tragarz, Wytrwały\n- **Wyposażenie:** brudna kryjówka, kiepska proca lub włócznia, znieczulica wobec innych niewolników\n\n**4. Łapowład** (Pawleader) – Brąz 1\n- **Cechy:** US\n- **Umiejętności:** Przekupstwo, Targowanie\n- **Talenty:** Gadanina, Błyskawiczny Strzał, Intrygant, Szybkobiegacz\n- **Wyposażenie:** poczucie dumy i osiągnięcia, nieco większa szansa przeżycia\n\nWariant Niewolnika Skavenów z dodatku Supplement ma inną ścieżkę.",
+    "refs": [
+      { "src": "under-empire", "page": 18, "from": "Slaverat Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "profesja-supp-niewolnik-skavenow"]
+  },
+  {
+    "id": "profesja-under-szturmowy-marynarz",
+    "title": "Szturmowy Marynarz (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "żeglarstwo", "wojsko"],
+    "places": [],
+    "groups": ["wodniacy", "skaveni"],
+    "facts": { "Klasa": "Wodniacy", "Rasy": "skaven", "Ścieżka": "Morski Szczur (Srebro 1) → Szturmowy Marynarz (Srebro 3) → Szponokapitan (Złoto 1) → Pan Mórz (Złoto 4)", "Schemat Cech": "WW, S, SW – poziom 1; Wt – poziom 2; Zw – poziom 3; Ogd – poziom 4", "W źródle": "Stormmarine", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Elitarna piechota morska klanowych flot (Skurvy, Sleekit) – walczy w skafandrach nurkowych i maskach oddechowych, abordażuje statki z łodzi podwodnych i okrętów wojennych skavenów.\n\n**1. Morski Szczur** (Searat) – Srebro 1\n- **Cechy:** WW, S, SW\n- **Umiejętności:** Atletyka, Wspinaczka, Opanowanie, Unik, Odporność, Język (Mowa Bitewna), Broń Biała (Podstawowa), Pływanie\n- **Talenty:** Silny Cios, Mocne Plecy, Świetny Pływak, Urodzony Wojownik\n- **Wyposażenie:** sztylet, skórzany napierśnik, mundur w barwach klanu\n\n**2. Szturmowy Marynarz** (Stormmarine) – Srebro 3\n- **Cechy:** Wt\n- **Umiejętności:** Mocna Głowa, Występy (Śpiew), Hazard, Zastraszanie, Broń Biała (Drzewcowa), Nawigacja\n- **Talenty:** Musztra, Dwie Bronie, Żelazna Wola, Bardzo Silny\n- **Wyposażenie:** maska oddechowa, skafander nurkowy, kotwiczka (10 metrów), kolczuga, włócznia\n\n**3. Szponokapitan** (Clawcaptain) – Złoto 1\n- **Cechy:** Zw\n- **Umiejętności:** Dowodzenie, Broń Biała (Parująca), Percepcja, Żeglarstwo\n- **Talenty:** Nieustraszony (Marynarze), Pilot, Odwrócenie Szans, Wilk Morski\n- **Wyposażenie:** własna kajuta, symbol rangi, łódź podwodna lub okręt wojenny, oddział szturmowych marynarzy\n\n**4. Pan Mórz** (Sealord) – Złoto 4\n- **Cechy:** Ogd\n- **Umiejętności:** Wiedza (Wojskowość), Nawigacja\n- **Talenty:** Inspirujący, Groźny, Wyczucie Kierunku, Wódz\n- **Wyposażenie:** skafander najwyższej jakości, duży oddział szturmowych marynarzy, mapa, rozkazy, dobry symbol rangi, sekstant, manifesty okrętów",
+    "refs": [
+      { "src": "under-empire", "page": 19, "from": "Stormmarine Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela"]
+  },
+  {
+    "id": "profesja-under-lapacz-ludzi",
+    "title": "Łapacz Ludzi (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "niewolnictwo", "łowiectwo"],
+    "places": [],
+    "groups": ["mieszczanie", "skaveni"],
+    "facts": { "Klasa": "Mieszczanie", "Rasy": "skaven", "Ścieżka": "Łowca Niewolników (Brąz 3) → Łapacz Ludzi (Srebro 1) → Łowca Ludzi (Srebro 2) → Łowca Krasnoludów (Srebro 3)", "Schemat Cech": "WW, US, SW – poziom 1; Wt – poziom 2; I – poziom 3; S – poziom 4", "W źródle": "Man-Catcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Łowcy niewolników i „surowców” dla klanów – porywają ludzi, krasnoludy i inne istoty z powierzchni chwytakami na drągach i sieciami, by sprzedać je na pracę, ofiarę albo do laboratoriów Moulder.\n\n**1. Łowca Niewolników** (Slavehunter) – Brąz 3\n- **Cechy:** WW, US, SW\n- **Umiejętności:** Atletyka, Urok Zwierząt, Mocna Głowa, Odporność, Targowanie, Broń Biała (Podstawowa), Broń Zasięgowa (Proca), Skradanie (Podziemia lub Miasto)\n- **Talenty:** Żyłka Handlowa, Odporny na (Choroby), Silny Cios, Ogłuszenie\n- **Wyposażenie:** proca z amunicją, worek\n\n**2. Łapacz Ludzi** (Man Catcher) – Srebro 1\n- **Cechy:** Wt\n- **Umiejętności:** Plotkowanie, Targowanie, Wiedza (Tortury), Broń Biała (Bijatyka), Percepcja, Zastawianie Pułapek\n- **Talenty:** Walka w Ciasnocie, Nieustraszony (Ludzie), Walka Ogonem, Niezwykle Odporny\n- **Wyposażenie:** latarnia i olej, kajdany, chwytak na rzeczy\n\n**3. Łowca Ludzi** (Manhunter) – Srebro 2\n- **Cechy:** I\n- **Umiejętności:** Wspinaczka, Opanowanie, Unik, Broń Zasięgowa (Prochowa lub Kusze)\n- **Talenty:** Celny Strzał, Twardziel, Waleczne Serce, Szczur Tunelowy\n- **Wyposażenie:** bicz z kolcami, broń ręczna, skórzana kurta\n\n**4. Łowca Krasnoludów** (Dwarfhunter) – Srebro 3\n- **Cechy:** S\n- **Umiejętności:** Przekupstwo, Tropienie\n- **Talenty:** Nieustraszony (Krasnoludy), Groźny, Krzepki, Odporność Psychiczna\n- **Wyposażenie:** siatka nieświadomych ludzkich informatorów, drąg na krasnoludzkie brody, worek złotych koron (50 ZK)",
+    "refs": [
+      { "src": "under-empire", "page": 20, "from": "Man-Catcher Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela"]
+  },
+  {
+    "id": "profesja-under-miotacz-trujacego-wichru",
+    "title": "Miotacz Trującego Wichru (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "trucizny"],
+    "places": [],
+    "groups": ["wojownicy", "skaveni"],
+    "facts": { "Klasa": "Wojownicy", "Rasy": "skaven", "Ścieżka": "Toksyczny Akolita (Srebro 1) → Miotacz Trującego Wichru (Srebro 3) → Moździerz Kul Śmierci (Srebro 5) → Mistrz Mgły Grozy (Złoto 1)", "Schemat Cech": "Wt, Zr, Int – poziom 1; US – poziom 2; S – poziom 3; I – poziom 4", "W źródle": "Poisoned-Wind Globadier", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Szaleni alchemicy-grenadierzy klanu Skryre: w maskach gazowych i kombinezonach ciskają szklane kule pełne trującego wichru, a najbardziej doświadczeni obsługują moździerze kul śmierci.\n\n**1. Toksyczny Akolita** (Toxic Acolyte) – Srebro 1\n- **Cechy:** Wt, Zr, Int\n- **Umiejętności:** Przekupstwo, Odporność, Wycena, Wiedza (Trucizny), Broń Biała (Podstawowa), Percepcja, Rzemiosło (Szklarz), Rzemiosło (Truciciel)\n- **Talenty:** Wytwórca (Truciciel), Strzelec Wyborowy, Czytanie/Pisanie, Tragarz\n- **Wyposażenie:** receptura trującego wichru, narzędzia rzemieślnicze\n\n**2. Miotacz Trującego Wichru** (Poisoned-Wind Globadier) – Srebro 3\n- **Cechy:** US\n- **Umiejętności:** Atletyka, Opanowanie, Zastraszanie, Język (Mowa Bitewna), Broń Zasięgowa (Materiały Wybuchowe), Zastawianie Pułapek\n- **Talenty:** Wyczulony Zmysł (Węch), Żelazna Wola, Odporny na (Trucizny), Mocne Plecy\n- **Wyposażenie:** kombinezon ochronny, maska gazowa, 10 kul trującego wichru\n\n**3. Moździerz Kul Śmierci** (Death-Globe Mortar) – Srebro 5\n- **Cechy:** S\n- **Umiejętności:** Mocna Głowa, Intuicja, Broń Zasięgowa (Inżynieryjna), Badania Naukowe\n- **Talenty:** Mól Książkowy, Mistrz Rzemiosła (Truciciel), Szybkie Przeładowanie, Znawca (Trucizny)\n- **Wyposażenie:** receptura kuli śmierci, moździerz\n\n**4. Mistrz Mgły Grozy** (Terror Fog Master) – Złoto 1\n- **Cechy:** I\n- **Umiejętności:** Wiedza (Nauka), Sekretne Znaki (Inżynierowie Skryre)\n- **Talenty:** Szczęście, Wytrwały, Traper, Wódz\n- **Wyposażenie:** duży oddział miotaczy albo mały oddział moździerzy, pracownia truciciela, spaczeniowa zbroja",
+    "refs": [
+      { "src": "under-empire", "page": 21, "from": "Poisoned-Wind Globadier Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "rs-bron-spaczeniowa"]
+  },
+  {
+    "id": "profesja-under-poganiacz",
+    "title": "Poganiacz (The Great Under-Empire)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "skaveni", "zasady domowe", "zwierzęta", "mutacje"],
+    "places": [],
+    "groups": ["uczeni", "skaveni"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "skaven", "Ścieżka": "Nadzorca Niewolników (Brąz 5) → Poganiacz (Srebro 2) → Kształtownik (Złoto 1) → Mistrz Mutacji (Złoto 3)", "Schemat Cech": "US, Wt, SW – poziom 1; Zw – poziom 2; Zr – poziom 3; Int – poziom 4", "W źródle": "Packmaster", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Treserzy klanu Moulder, którzy biczem i kolcami pędzą do boju olbrzymie szczury, szczurogry i gorsze potworności – a najlepsi sami je tworzą w dołach hodowlanych Piekielnej Jamy.\n\n**1. Nadzorca Niewolników** (Slaver) – Brąz 5\n- **Cechy:** US, Wt, SW\n- **Umiejętności:** Unik, Targowanie, Zastraszanie, Wiedza (Skaveni), Broń Biała (Podstawowa), Sztuka Przetrwania, Percepcja, Broń Zasięgowa (Oplątująca)\n- **Talenty:** Przyjaciel Bestii, Groźny, Ogłuszenie, Szczur Tunelowy\n- **Wyposażenie:** bicz z kolcami, broń ręczna\n\n**2. Poganiacz** (Packmaster) – Srebro 2\n- **Cechy:** Zw\n- **Umiejętności:** Opieka nad Zwierzętami, Urok Zwierząt, Opanowanie, Odporność, Wiedza (Potwory), Broń Biała (Drzewcowa)\n- **Talenty:** Wyczulony Zmysł (Słuch lub Wzrok), Z Bata, Żyłka Handlowa, Intrygant\n- **Wyposażenie:** skórzana kurta i czapka, kajdany, chwytak na rzeczy\n\n**3. Kształtownik** (Moulder) – Złoto 1\n- **Cechy:** Zr\n- **Umiejętności:** Leczenie, Wiedza (Mutacje), Badania Naukowe, Rzemiosło (Kształtowanie Ciał)\n- **Talenty:** Nieustraszony (Mutanci), Straszny, Czytanie/Pisanie, Chirurgia\n- **Wyposażenie:** kolczuga (koszula), podlegli poganiacze, narzędzia (kształtowanie ciał), warsztat\n\n**4. Mistrz Mutacji** (Master Mutator) – Złoto 3\n- **Cechy:** Int\n- **Umiejętności:** Tresura (Olbrzymi Szczur lub Szczurogr), Jeździectwo (Olbrzymi Szczur lub Szczurogr)\n- **Talenty:** Mól Książkowy, Arcydzieło, Mistrz Bata, Mistrz Rzemiosła (Kształtowanie Ciał)\n- **Wyposażenie:** bicz najwyższej jakości, kolczuga i hełm, dobra broń ręczna lub drzewcowa, szczurogr-ochroniarz albo 3 oswojone olbrzymie szczury, 150 żetonów spaczenia",
+    "refs": [
+      { "src": "under-empire", "page": 22, "from": "Packmaster Advance Scheme" }
+    ],
+    "see": ["under-wstep", "under-profesje-tabela", "under-ksztaltowanie-cial"]
+  },
+  {
+    "id": "under-ksztaltowanie-cial",
+    "title": "Kształtowanie Ciał – ulepszanie, chirurgia mózgu, tworzenie stworów (The Great Under-Empire)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["skaveni", "mutacje", "rzemiosło", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Technika klanu Moulder, którą tworzy się zmutowane stwory – od olbrzymich szczurów i szczurogrów po Plugawca z Piekielnej Jamy.\n\n**Wymagania:** Talent Chirurgia, Rozwinięcia w Rzemiośle (Kształtowanie Ciał), spory zapas spaczenia i obiektów doświadczalnych. Zużyte żetony spaczenia przepadają bez względu na wynik.\n\n**Ulepszanie.** Obiekt przebywa w pobliżu spaczenia BWt godzin (zużywa BWt żetonów), potem Przeciętny (+20) Test Odporności; za podwójną liczbę żetonów możesz wymusić Test, a za kolejne BWt żetonów – podnosić Trudność o stopień (maks. −30). Sukces obiektu: opiera się, materiały przepadają. Porażka: obiekt jest gotów do „ulepszenia”; Pech – k10 mutacji fizycznych (więcej niż BWt – śmierć). Następnie Przeciwstawny Test Rzemiosła (Kształtowanie Ciał)/Odporności; prób może być BWt, kolejna zabija obiekt. Sukces: rzut k100:\n- 01–10 **Większy, silniejszy, lepszy** – Cechy Duży i Przebiegły;\n- 11–30 **Pewne ulepszenia** (brak opisu w źródle);\n- 31–40 **Mocne nogi** – Szybki albo Długi Krok;\n- 41–50 **Wadliwy** – Duży, Siłacz i Twardy, ale US, Zr, I i Int −3k10;\n- 51–70 **Nieoczekiwany wynik** – losowa Cecha +2k10, inna −2k10 (k10: 1 WW, 2 US, 3 S, 4 Wt, 5 I, 6 Zw, 7 Zr, 8 Int, 9 SW, 10 Ogd);\n- 71–80 **Szaleństwo** – wybrana mutacja umysłowa;\n- 81–90 **Mutacja** – wybrana mutacja fizyczna;\n- 91–100 **Furia bestii** – mutacja umysłowa Bezbożny Gniew i Talent Nienawiść (dowolna).\nObiekt może mieć tyle ulepszeń, ile BWt; Cechy stworzenia się nie kumulują (powtórzony wynik – zwrot 1 żetonu, bez zmian). Zamiast tabeli: za każde +4 PS przewagi +k10 do wybranej Cechy i −k10 innej.\n\n**Chirurgia mózgu.** Jak ulepszanie plus Trudny (−20) Test Leczenia na żywym obiekcie (porażka: obiekt traci Rany równe jedności nieudanego rzutu, bez BWt). Sukces: wydobywasz wspomnienia i doświadczenia, a po drugim Trudnym (−20) Teście Leczenia na innym obiekcie przenosisz 1+PS Talentów lub poziomów Talentów. Pierwszy obiekt umiera.\n\n**Tworzenie stworów.** Przedsięwzięcie Rzemieślnicze (Rzemiosło (Kształtowanie Ciał)) z warsztatem, personelem, obiektami i częściami (szczury na olbrzymie szczury, ogry na szczurogry itp.). Można tworzyć stwory z bestiariusza skavenów albo własne pomysły (np. psy z łbami szczurów, szczurogr ze skrzydłami wiwerny – wg MG). Wymagane PS (i tyle samo żetonów spaczenia) wg Rozmiaru: Drobny 1+BWt, Mały 2+BWt, Niewielki 5+BWt, Średni 10+BWt, Duży 20+BWt, Olbrzymi 40+BWt, Monstrualny 80+BWt. Każda opcjonalna Cecha stworzenia +5 PS; łącznie najwyżej BWt Cech. Nowe Cechy spoza listy można dodać, przeszczepiając części dawcy tego samego Rozmiaru w dobrym stanie (bez złamań; najlepiej schwytanego żywcem) – Trudne (−20) Testy Leczenia na stworze i dawcy.",
+    "refs": [
+      { "src": "under-empire", "page": 23, "from": "Fleshmoulding" },
+      { "src": "under-empire", "page": 24, "from": "Creature Creation" }
+    ],
+    "see": ["under-wstep", "profesja-under-poganiacz"]
+  },
+  {
+    "id": "under-technomancja",
+    "title": "Technomancja – urządzenia ze spaczenia i tabela Awarii (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["skaveni", "rzemiosło", "inżynieria", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Proces, którym skaveni tworzą niszczycielską broń i technikę napędzaną spaczeniem – od szybkostrzałów i muszkietów po plecaki odrzutowe i mechaniczne kończyny. Urządzenia są eksperymentalne i niestabilne, wybuchają w najgorszych chwilach, a samo trzymanie ich jest groźne: nie-skaven Trudny (−10) Test Odporności albo umiarkowana ekspozycja na Skażający Wpływ (podręcznik s. 182–183).\n\n**Wymagania:** Talent Technomanta, Rozwinięcia w Rzemiośle (Inżynieria), spaczeń, warsztat i materiały. Zużyte żetony przepadają.\n\n**Projekt.** Najpierw zdecyduj, co urządzenie ma robić – każda funkcja podnosi wymagane PS.\n\n**Awarie.** Pech w Teście związanym z urządzeniem – rzut w tabeli Awarii. Każdy nieudany Test Rzemiosła przy budowie dodaje trwałą szansę Pecha: po pierwszym porażka z 1 na jedności to Pech, po drugiej z 1–2 itd.; awarie też mogą ją zwiększać (te da się naprawić). Powyżej 10 urządzenie jest bezużyteczne.\n\n| k100 | Awaria |\n|---|---|\n| 01–10 | **Co to za zapach?** Działa, ale coś się tli: szansa Pecha +1. |\n| 11–20 | **Gorąco tu?** Działa, ale się zapala: Wymagający (+0) Test Zw albo ty też płoniesz (k10 Podpaleń). Ugaszone w k10 Rund – szansa Pecha +1, inaczej zniszczone. |\n| 21–30 | **Gdzie to szło?** Działa, ale wypluwa ważną część: szansa Pecha +2. |\n| 31–50 | **Zdrada!** Nie działa w tej Rundzie. |\n| 51–60 | **Na Rogatego, co TO było!?** Nie działa, wydaje okropny dźwięk i zużywa podwójnie żetonów. |\n| 61–70 | **Głupia maszyna!** Nie działa, straszny łoskot – coś ważnego pęka: szansa Pecha +1. |\n| 71–80 | **Ał!** Słaby wybuch: w promieniu 1 metra k10+8 Obrażeń ignorujących pancerz, urządzenie zniszczone. |\n| 81–90 | **Wybuch!** Promień 4 metrów: k10+12 Obrażeń ignorujących pancerz dla wszystkich, urządzenie zniszczone. |\n| 91–100 | **Potężny wybuch!** Mały krater: promień 8 metrów, k10+16 Obrażeń ignorujących pancerz, urządzenie zniszczone. |\n\n**Budowa i aktywacja.** Przedsięwzięcie Rzemieślnicze z Testami Rzemiosła (Inżynieria); każdy Test kosztuje 1 żeton, a łączna liczba PS = suma kosztów funkcji (w żetonach). Każda funkcja podnosi koszt aktywacji o 1 żeton; włączone urządzenie działa 6 Rund, przedłużane Akcją o PS Rund (Wymagający (+0) Test Rzemiosła (Inżynieria) albo Trudny (−20) Test Int; Pech – awaria). Protezy i urządzenia bierne (np. udostępniające Umiejętności i Talenty) nie wymagają aktywacji, ale są modyfikacjami ciała – skaven może mieć ich najwyżej BWt. Broń też nie wymaga aktywacji. Obc.: 0 + 1 za funkcję (broń – Obc. bazowe +1 za każdą dodatkową funkcję).\n\n**Kategorie i Trudność Testu** (przy kilku kategoriach – najtrudniejsza; od trzech – o stopień trudniej za każdą, maks. Niemożliwy (−50)):\n- **Cecha – Trudny (−20):** proteza (zasady cudu inżynierii, podręcznik s. 308; Pech w Teście z jej użyciem – awaria), koszt 20 żetonów; albo wzmocnienie (aktywowane Akcją Darmową): +10 – 10, +20 – 20, +30 – 30 żetonów (nie są to Rozwinięcia), np. rama ramienia +10 S, inhalator pyłu spaczeniowego +10 SW.\n- **Umiejętność – Wymagający (+0):** nadanie Umiejętności do rozwijania w każdej profesji (modyfikacja ciała; tylko Wspinaczka, Odporność, Zastraszanie, Język, Dowodzenie, Broń Biała, Nawigacja, Percepcja, Otwieranie Zamków, Broń Zasięgowa, Skradanie, Pływanie, Rzemiosło): podstawowa 10, zaawansowana lub grupowa 20; premia aktywowana Akcją Darmową: +10 – 5, +20 – 10, +30 – 15.\n- **Talent – Bardzo Trudny (−30):** stały Talent (modyfikacja ciała) – 25; aktywowany poziom 1/2/3 – 10/20/30 (np. igły z narkotykami dające Szał Bojowy, hełm dający Szósty Zmysł).\n- **Spaczenie – Trudny (−20):** obniżenie PZ zaklęcia o 1/2/3 – 40/50/60, zwiększenie Obrażeń zaklęcia o +1/+2/+3 – 25/35/45 (np. rękawica z wyładowaniami do Błyskawicy Spaczenia); aktywacja Akcją Darmową i dodatkowe żetony równe początkowemu PZ rzucanego zaklęcia.\n- **Broń – Wymagający (+0):** ulepszenie broni dystansowej ze Spaczokutą: +1/+2/+3 Obrażeń – 10/20/30, zasięg +10 metrów – 5.\n\n**Inne:** pudełka-piszczałki do łączności na odległość, plecak odrzutowy na spaczogień (Latanie), sprężynowe buty (Skoczny) – ustal z MG zasięg, działanie i trudność.",
+    "refs": [
+      { "src": "under-empire", "page": 24, "from": "Technomancy" },
+      { "src": "under-empire", "page": 25, "from": "Malfunction Table" },
+      { "src": "under-empire", "page": 26, "from": "Weapon—Challenging (+0)" }
+    ],
+    "see": ["under-wstep", "talent-under-technomanta", "profesja-under-inzynier-spaczenia"]
+  },
+  {
+    "id": "under-magia-skavenow",
+    "title": "Magia skavenów – zasady ogólne (The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "grim-magia-skavenow",
+    "tags": ["magia", "skaveni", "tradycje magii", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Postać z Talentem Magia Chaosu (Zaraza, Skrytość lub Spaczenie) wybiera dowolne połączenie zaklęć tajemnych, tajemnych zaklęć Chaosu i zaklęć własnej Tradycji. Tradycje skavenów czerpią z Dhar (zasady z Enemy in Shadows Companion, s. 78). Wynik **13** w Teście Splatania lub Języka (Magicznego) przy zaklęciu Tradycji skavenów to poważny Skażający Wpływ i Większa Manifestacja – plus skutek właściwy Tradycji („taka jest wola Rogatego Szczura”).\n\nTradycje: Zarazy (klan Pestilens), Skrytości (klan Eshin), Spaczenia (Szarzy Prorocy i inżynierowie Skryre). Inną wersję magii skavenów (jedna Tradycja Spaczenia) podaje Nieoficjalny Grimuar – zaklęcia o tych samych angielskich nazwach połączono jako warianty.",
+    "refs": [
+      { "src": "under-empire", "page": 26, "from": "Skaven Lore of Magics" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy", "under-tradycja-skrytosci", "under-tradycja-spaczenia", "grim-magia-skavenow"]
+  },
+  {
+    "id": "under-tradycja-zarazy",
+    "title": "Tradycja Zarazy – zasady (The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magia", "skaveni", "tradycje magii", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "W źródle": "Lore of Plague", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Plugawa magia kapłanów zarazy klanu Pestilens, owoc pokoleń izolacji w Lustrii: choroby i rozkład, siejące śmierć wśród wrogów – także innych skavenów. Każdy, kto ulegnie jej czarom, wywyższa Rogatego Szczura jako Niosącego Zarazę; nadużyta albo gdy Rogaty Szczur uzna rzucającego za niegodnego – szybko zabija.\n\n**Wiedza Tradycji:** żywy cel zaklęcia zadającego Obrażenia dostaje Niedomaganie (podręcznik s. 189) na 10 minut minus BWt (min. 1 minuta); kolejne zaklęcia nie dokładają objawów, dopóki pierwsze nie minie. Wynik 13: rzucający dostaje 13 minus BWt Stanów Zatrucia.\n\n**Składniki:** zakażone, chore ciało istot rozumnych, kadzidło ze spaczenia, symbole Rogatego Szczura, martwe pchły, zardzewiałe narzędzia chirurgiczne, brudne pazury, zgniłe jedzenie.",
+    "refs": [
+      { "src": "under-empire", "page": 26, "from": "Lore of Plague" }
+    ],
+    "see": ["under-wstep", "under-magia-skavenow"]
+  },
+  {
+    "id": "under-tradycja-skrytosci",
+    "title": "Tradycja Skrytości – zasady (The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magia", "skaveni", "tradycje magii", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "W źródle": "Lore of Stealth", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wypaczone odbicie magii Wielkiego Kataju, sekret czarowników klanu Eshin: wzmacnia skrytość, szybkość i zabójczość oddziałów klanu; mało kto widział ją w działaniu i przeżył.\n\n**Wiedza Tradycji:** zaklęcia można wymamrotać skrycie. Cel zaklęcia zadającego Obrażenia (o ile krwawi) dostaje +1 Krwawienie – najwyżej jedno takie naraz. Wynik 13: rzucający jest Powalony na k10 godzin i nie może tego zdjąć.\n\n**Składniki:** wszystko, co ukrywa i zwodzi – łuski kameleona, klej, płaszcze, słoje popiołu, pióra, maski; narzędzia zabójców – noże, gwiazdki, groty i strzałki z runami Rogatego Szczura.",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Lore of Stealth" }
+    ],
+    "see": ["under-wstep", "under-magia-skavenow"]
+  },
+  {
+    "id": "under-tradycja-spaczenia",
+    "title": "Tradycja Spaczenia – zasady (The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "grim-tradycja-spaczenia",
+    "tags": ["magia", "skaveni", "tradycje magii", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "W źródle": "Lore of Warp", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Domena Szarych Proroków – najstarsza i najczęstsza Tradycja skavenów: surowa energia spaczenia siejąca zniszczenie i zamęt. Panowie Proroków, mistrzowie tej Tradycji, są najwyższymi przywódcami duchowymi; im starszy prorok, tym dłuższe rogi.\n\n**Wiedza Tradycji:** cel nie-skaven zdaje Wymagający (+0) Test Odporności albo dostaje Punkt Zepsucia. Wynik 13: dwa rzuty w tabeli Większej Manifestacji, wybierz wyższy.\n\n**Składniki:** szczurze futra, skóry i kości z krwawymi runami Przeklętego Trójkąta, odchody, krew, mocz; u starszych – symbole Rogatego Szczura i dużo spaczenia; u inżynierów – miedziane druty i garście mosiężnych pensów z znakiem Rogatego Szczura.",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Lore of Warp" }
+    ],
+    "see": ["under-wstep", "under-magia-skavenow", "grim-tradycja-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-plaszcz-zarazy",
+    "title": "Płaszcz Zarazy (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "3", "Zasięg": "Dotyk", "Cel": "specjalny", "Czas": "BSW dni", "W źródle": "Mantle of Contagion", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Skażasz koc, płaszcz lub ubranie zjadliwą Szczurzą Gorączką (podręcznik s. 187). Kto dotyka lub nosi przedmiot przez minutę lub dłużej, zdaje Trudny (−10) Test Odporności albo się zaraża; porażka o 6 PS lub więcej – bez okresu wylęgania.",
+    "refs": [
+      { "src": "under-empire", "page": 27, "from": "Mantle of Contagion" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy"]
+  },
+  {
+    "id": "zaklecie-under-pizmo-grozy",
+    "title": "Piżmo Grozy (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "10", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BWt Rund", "W źródle": "Musk of Terror", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przyzywasz chmurę demonicznego piżma, przed którą wszyscy kulą się ze strachu: Cecha Groza 1 (skaveni mają −10 do Testów psychologii przeciw niej); +1 do Wartości za każde +3 PS.",
+    "refs": [
+      { "src": "under-empire", "page": 27, "from": "Musk of Terror" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy"]
+  },
+  {
+    "id": "zaklecie-under-morowy-oddech",
+    "title": "Morowy Oddech (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-morowy-oddech",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "8", "Zasięg": "BSW metrów", "Cel": "obszar (BWt metrów)", "Czas": "natychmiast", "W źródle": "Pestilent Breath", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wydychasz morową, trującą chmurę: pocisk magiczny o Obrażeniach +4, ignoruje pancerz, +1 Stan Zatrucia. Cele w obszarze zdają Trudny (−10) Test Odporności albo ich BWt jest ignorowany. Jesteś odporny na własny oddech.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 27, "from": "Pestilent Breath" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-morowy-oddech"]
+  },
+  {
+    "id": "zaklecie-under-zaraza",
+    "title": "Zaraza (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "13", "Zasięg": "SW metrów", "Cel": "1", "Czas": "specjalny", "W źródle": "Plague", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zarażasz cel Czarną Zarazą (podręcznik s. 186): Wymagający (+0) Test Odporności albo natychmiastowe skutki; przy sukcesie choroba działa po okresie wylęgania k10 minut. Kto pierwszy raz zbliży się na 3 metry do zarażonego, zdaje taki sam Test albo się zaraża (sukces – odporność na to zaklęcie na 24 godziny); wtórnie zarażeni przechodzą normalne wylęganie i zarażają już tylko zwykłymi drogami (kichanie, kaszel, dotyk).",
+    "refs": [
+      { "src": "under-empire", "page": 27, "from": "Plague" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy"]
+  },
+  {
+    "id": "zaklecie-under-trujaca-krosta",
+    "title": "Trująca Krosta (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "6", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BWt Rund", "W źródle": "Poisonous Pustual", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Na kończynie wyrasta pulsująca, sącząca się krosta. Akcją Darmową możesz ją naciąć i pokryć broń wydzieliną, tracąc k10 Ran (bez BWt). Broń, która zada co najmniej 1 Ranę, zadaje dodatkowo BWt Ran; trafiony zdaje Trudny (−20) Test Odporności albo dostaje +1 Zatrucie.",
+    "refs": [
+      { "src": "under-empire", "page": 27, "from": "Poisonous Pustual" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy"]
+  },
+  {
+    "id": "zaklecie-under-zgnilizna",
+    "title": "Zgnilizna (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-zgnilizna-spaczenia",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "10", "Zasięg": "SW metrów", "Cel": "obszar (Wt metrów)", "Czas": "natychmiast", "W źródle": "Putrefy", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Z gestem i przekleństwem sprawiasz, że całe jedzenie w obszarze natychmiast gnije i staje się niejadalne. Kto je zje, zapada na Galopującą Sraczkę (podręcznik s. 187).\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 27, "from": "Putrefy" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-zgnilizna-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-toksyczny-deszcz",
+    "title": "Toksyczny Deszcz (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "12", "Zasięg": "SW metrów", "Cel": "obszar (Wt metrów)", "Czas": "BSW Rund", "W źródle": "Toxic Rain", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przyzywasz trującą chmurę dryfującą kilkanaście metrów nad ziemią; od następnej Rundy pada z niej zabójczy deszcz. Wszyscy w obszarze: Wymagający (+0) Test Odporności albo zapadają w pełen koszmarów sen (Utrata Przytomności); na koniec każdej Rundy Trudny (−10) Test Odporności albo +1 Zatrucie. Nieprzytomni co Rundę Trudny (−20) Test Percepcji, by się obudzić (inni mogą ich zbudzić normalnie); obudzeni dostają +1 Zmęczenie. Jesteś odporny.",
+    "refs": [
+      { "src": "under-empire", "page": 27, "from": "Toxic Rain" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy"]
+  },
+  {
+    "id": "zaklecie-under-nosiciel",
+    "title": "Nosiciel (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-nosiciel",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "2", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "Wt godzin", "W źródle": "Vector", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Drobna klątwa na tych, którzy myślą, że oprą się chorobom Rogatego Szczura: Wymagający (+0) Test Wt albo −20 do wszystkich Testów opierania się chorobom.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Vector" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-nosiciel"]
+  },
+  {
+    "id": "zaklecie-under-zaslona-much",
+    "title": "Zasłona Much (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-zaslona-much",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "9", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BWt Rund", "W źródle": "Veil of Flies", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przekleństwem i machaniem ramion przyzywasz chmarę meszek i gryzących much, która towarzyszy ci i kąsa wrogów: Cecha Dekoncentrujący, a strzelający do ciebie mają −20.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Veil of Flies" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-zaslona-much"]
+  },
+  {
+    "id": "zaklecie-under-placzaca-rana",
+    "title": "Płacząca Rana (zaklęcie – Tradycja Zarazy, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-placzace-rany",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Zarazy", "PZ": "6", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Wt minut", "W źródle": "Weeping Wound", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Rany wrogów paskudnie się jątrzą: gdy zadasz w walce wręcz Trafienie Krytyczne, przeciwnik automatycznie dostaje Ropiejącą Ranę i zdaje Wymagający (+0) Test Odporności, albo od razu cierpi jej skutki (bez wylęgania).\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Weeping Wound" }
+    ],
+    "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-placzace-rany"]
+  },
+  {
+    "id": "zaklecie-under-czarny-wir",
+    "title": "Czarny Wir (zaklęcie – Tradycja Skrytości, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Skrytości", "PZ": "10", "Zasięg": "SW metrów", "Cel": "obszar (BSW metrów)", "Czas": "BSW Rund", "W źródle": "Black Whirlwind", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przyzywasz cuchnący wir dymu i piekącego popiołu. Cele w obszarze: Trudny (−10) Test Odporności albo +2 Oślepienia, dopóki są w wirze; po wyjściu (lub końcu zaklęcia) Trudny (−10) Test I, inaczej Oślepienia zostają i działają normalnie. Na koniec Rundy cele w wirze otrzymują Obrażenia +2, ignorujące pancerz niemetalowy. Akcją Darmową przesuwasz wir o BSW metrów.",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Black Whirlwind" }
+    ],
+    "see": ["under-wstep", "under-tradycja-skrytosci"]
+  },
+  {
+    "id": "zaklecie-under-unoszenie",
+    "title": "Unoszenie (zaklęcie – Tradycja Skrytości, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-unoszenie-spaczenia",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Skrytości", "PZ": "3", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BInt minut", "W źródle": "Buoyant Passage", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Stajesz się lekki jak balsa: przechodzisz po wodzie, ściekach czy oleju jak po twardym gruncie.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Buoyant Passage" }
+    ],
+    "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-unoszenie-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-skok-smierci",
+    "title": "Skok Śmierci (zaklęcie – Tradycja Skrytości, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Skrytości", "PZ": "10", "Zasięg": "SW metrów", "Cel": "Ty", "Czas": "natychmiast", "W źródle": "Deathleap", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Tworzysz cienisty portal Dhar: bezgłośnie, w kłębie smolistego dymu teleportujesz się na odległość do SW metrów. Wrogowie związani z tobą przy zniknięciu lub pojawieniu się są Zaskoczeni. Jeśli po pojawieniu jesteś związany walką – jeden darmowy atak (+1 za każde +3 PS; Zaskoczenie znika po pierwszym).",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Deathleap" }
+    ],
+    "see": ["under-wstep", "under-tradycja-skrytosci"]
+  },
+  {
+    "id": "zaklecie-under-futro-zabojcy",
+    "title": "Futro Zabójcy (zaklęcie – Tradycja Skrytości, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-futro-zabojcy",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Skrytości", "PZ": "8", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BInt minut", "W źródle": "Pelt of the Assassin", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Futro zmienia barwę, dopasowując się do otoczenia: +40 do Skradania w jednym wybranym środowisku (wieś, podziemia, miasto) – tym, które najlepiej pasuje do Skradania. Nie można rzucić w metalowym pancerzu; założenie go kończy zaklęcie.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Pelt of the Assassin" }
+    ],
+    "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-futro-zabojcy"]
+  },
+  {
+    "id": "zaklecie-under-lepkie-lapy",
+    "title": "Lepkie Łapy (zaklęcie – Tradycja Skrytości, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Skrytości", "PZ": "6", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BInt minut", "W źródle": "Sticky Paws", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Pełzasz po ścianach i sufitach szybko i zwinnie jak po ziemi: Cecha Wspinacz.",
+    "refs": [
+      { "src": "under-empire", "page": 28, "from": "Sticky Paws" }
+    ],
+    "see": ["under-wstep", "under-tradycja-skrytosci"]
+  },
+  {
+    "id": "zaklecie-under-chyze-lapy",
+    "title": "Chyże Łapy (zaklęcie – Tradycja Skrytości, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-chyze-lapy",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Skrytości", "PZ": "7", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW Rund", "W źródle": "Swiftscamper", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Nogi nasycają się mroczną energią spaczenia: Szybkość +1 i Zw +10; za każde +2 PS kolejne +1 Szybkości.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Swiftscamper" }
+    ],
+    "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-chyze-lapy"]
+  },
+  {
+    "id": "zaklecie-under-smierc-bez-sladu",
+    "title": "Śmierć bez Śladu (zaklęcie – Tradycja Skrytości, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-smierc-bez-sladu",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Skrytości", "PZ": "11", "Zasięg": "SW metrów", "Cel": "BInt sojuszników", "Czas": "BInt godzin", "W źródle": "Traceless Demise", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ciała i ubrania istot zabitych przez objętych zaklęciem rozpływają się w cuchnący czarny szlam. Pancerze, broń i trwałe przedmioty (biżuteria, protezy, monety) zostają. Na wsi szlam wsiąka w ziemię w k10 minut, nie zostawiając śladu.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Traceless Demise" }
+    ],
+    "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-smierc-bez-sladu"]
+  },
+  {
+    "id": "zaklecie-under-gwiazdy-spaczenia",
+    "title": "Gwiazdy Spaczenia (zaklęcie – Tradycja Skrytości, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-gwiazdy-spaczenia",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Skrytości", "PZ": "13", "Zasięg": "SW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Warp Stars", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wyczarowujesz BInt zatrutych gwiazdek ze spaczenia: pociski magiczne o Obrażeniach +2 każdy, ignorujące pancerz. Trafiony dostaje +1 Zmęczenie i zdaje Trudny (−20) Test Odporności albo jego BWt jest ignorowany. Za każde +2 PS Obrażenia gwiazdek +1.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Warp Stars" }
+    ],
+    "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-gwiazdy-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-pancerz-ciemnosci",
+    "title": "Pancerz Ciemności (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "5", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BInt minut", "W źródle": "Armor of Darkness", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Cienie wokół ciebie twardnieją: +1 PP na wszystkich lokacjach i +20 do Skradania w słabym świetle. Nie działa w pancerzu (założenie go kończy zaklęcie).",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Armor of Darkness" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-trzaskajaca-zguba",
+    "title": "Trzaskająca Zguba (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "6", "Zasięg": "SW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Crackling Doom", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Ciskasz w cel trzaskający łuk zielonej energii: Obrażenia +6; trafiony wygrywa Przeciwstawny Test Splatania/Odporności albo dostaje +1 Oszołomienie.",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Crackling Doom" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-szal-smierci",
+    "title": "Szał Śmierci (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "10", "Zasięg": "SW metrów", "Cel": "1", "Czas": "BSW Rund", "W źródle": "Death Frenzy", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Napełniasz cel wściekłym głodem – Czarnym Głodem: piana na pysku, oczy toczące się szaleńczo. Cel zyskuje Szał Bojowy i Cechę Czempion. Nie-skaven zdaje Trudny (−20) Test Opanowania albo atakuje najbliższą żywą istotę, przyjaciela czy wroga.",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Death Frenzy" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-przychylnosc",
+    "title": "Przychylność (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "4", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Favor", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Małostkowa złośliwość wobec lepszych od ciebie: cel zdaje Trudny (−10) Test I albo traci 1 Przewagę (za każde +2 PS kolejną). Przewagę odebraną skavenom dostajesz ty.",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Favor" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-oskorowujaca-zguba",
+    "title": "Oskórowująca Zguba (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-oskorowujaca-zguba",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "13", "Zasięg": "Int metrów", "Cel": "1", "Czas": "BInt Rund", "W źródle": "Flensing Ruin", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Zielone wstęgi spaczenia zdzierają ciało z kości: na koniec każdej Rundy cel otrzymuje +BSW Obrażeń, ignorujących BWt i pancerz; za każde +4 PS kolejne +BSW.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Flensing Ruin" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-oskorowujaca-zguba"]
+  },
+  {
+    "id": "zaklecie-under-upiorny-plomien",
+    "title": "Upiorny Płomień (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-upiorny-plomien",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "2", "Zasięg": "SW metrów", "Cel": "specjalny", "Czas": "BInt godzin", "W źródle": "Ghostly Flame", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Wyczarowujesz kulkę jarzącej się zielonej energii, ociekającą lepkim płynem. Daje światło jak pochodnia; w razie potrzeby możesz nią rzucić jako pociskiem magicznym o Obrażeniach BSW i zasięgu BSW metrów.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 29, "from": "Ghostly Flame" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-upiorny-plomien"]
+  },
+  {
+    "id": "zaklecie-under-znak-rogatego-szczura",
+    "title": "Znak Rogatego Szczura (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-znak-rogatego-szczura",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "2", "Zasięg": "Dotyk", "Cel": "1", "Czas": "BSW dni", "W źródle": "Mark of the Horned Rat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Dotykasz cel skażającym wpływem Rogatego Szczura – w miejscu dotyku pojawia się otwarty, sączący się wrzód: Wymagający (+0) Test SW albo znak zostaje. Nie-skaven ze znakiem zdaje Trudny (−10) Test Opanowania albo pomniejszy Skażający Wpływ. Naznaczeni mają −10 do Testów Ogd. Szarzy Prorocy znaczą tak posłańców.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 30, "from": "Mark of the Horned Rat" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-znak-rogatego-szczura"]
+  },
+  {
+    "id": "zaklecie-under-smigly-skok",
+    "title": "Śmigły Skok (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-smigly-skok",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "10", "Zasięg": "SW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Skitterleap", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Cienisty portal Dhar: ze świstem powietrza i kłębem siarkowego dymu teleportujesz siebie albo sojusznika (Rozmiar Średni lub mniejszy) na odległość do SW metrów. Wrogowie związani z tobą lub sojusznikiem przy zniknięciu lub pojawieniu się są Zaskoczeni.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 30, "from": "Skitterleap" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-smigly-skok"]
+  },
+  {
+    "id": "zaklecie-under-szczurzy-niewolnik",
+    "title": "Szczurzy Niewolnik (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-szczurzy-niewolnik",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "2", "Zasięg": "SW metrów", "Cel": "specjalny", "Czas": "BInt godzin", "W źródle": "Thrall Rat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przyzywasz zwykłego szczura, który ci służy: rozumiecie się i musi wykonać każde polecenie, nawet zabójcze – chwyta drobne przedmioty, przegryza sznury itp. Ma ograniczony rozum; złożone polecenia go przerastają.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 30, "from": "Thrall Rat" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-szczurzy-niewolnik"]
+  },
+  {
+    "id": "zaklecie-under-szczurza-fala",
+    "title": "Szczurza Fala (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-szczurza-fala",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "7", "Zasięg": "BInt metrów", "Cel": "specjalny", "Czas": "BSW minut", "W źródle": "Vermintide", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przyzywasz masę żarłocznych szczurów: grupa olbrzymich szczurów (podręcznik s. 315) z Cechami Rój i Rozmiar (Średni) atakuje pierwszego wskazanego wroga, a potem kolejnych najbliższych – już poza twoją kontrolą. Za każde +4 PS dodatkowy rój. Gdy brak celów, rój się rozprasza i wraca, gdy zwiążesz się z nowym wrogiem (formuje się do końca pierwszej Rundy starcia).\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 30, "from": "Vermintide" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-szczurza-fala"]
+  },
+  {
+    "id": "zaklecie-under-blyskawica-spaczenia",
+    "title": "Błyskawica Spaczenia (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-blyskawica-spaczenia",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "8", "Zasięg": "Int metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Warp Lightning", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Posyłasz w przeciwnika potężny, skwierczący piorun spaczenia: pocisk magiczny o Obrażeniach +8, ignorujący pancerz metalowy; inne cele w promieniu 2 metrów otrzymują trafienie o Obrażeniach +2.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 30, "from": "Warp Lightning" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-blyskawica-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-burza-spaczenia",
+    "title": "Burza Spaczenia (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-wir-spaczenia",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "12", "Zasięg": "Int metrów", "Cel": "obszar (Int metrów)", "Czas": "BSW Rund", "W źródle": "Warp Storm", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przyzywasz niszczycielską burzę piorunów spaczenia – może pojawić się wszędzie, nawet pod ziemią. Na koniec każdej Rundy cele w obszarze otrzymują Obrażenia +5 ignorujące pancerz metalowy i zdają Wymagający (+0) Test Odporności albo dostają +1 Oszołomienie. Za każde +3 PS wybrany cel dostaje dwa pioruny zamiast jednego.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 30, "from": "Warp Storm" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-wir-spaczenia"]
+  },
+  {
+    "id": "zaklecie-under-udreka",
+    "title": "Udręka (zaklęcie – Tradycja Spaczenia, The Great Under-Empire)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-udreka",
+    "tags": ["zaklęcia", "czarowanie", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni", "magowie"],
+    "facts": { "Tradycja": "Spaczenia", "PZ": "5", "Zasięg": "BInt metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Wrack", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Przeszywasz cel palącym bólem, który wywołuje gwałtowne skurcze: Przeciętny (+20) Test Wt albo +1 Oszołomienie; za każde +2 PS kolejne.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
+    "refs": [
+      { "src": "under-empire", "page": 30, "from": "Wrack" }
+    ],
+    "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-udreka"]
+  },
+  {
+    "id": "bron-under-kilof-bojowy",
+    "title": "Kilof bojowy (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Cena": "1 ZK 10 s", "Obc.": "1", "Dostępność": "Powszechna", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Nadziewająca", "W źródle": "Warpick", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+4**; Nadziewająca.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warpick" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-spaczeniowy-miecz",
+    "title": "Spaczeniowy miecz (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Podstawowa", "Cena": "15 żetonów", "Obc.": "1", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+5", "Zalety i Wady": "Spaczokuta", "W źródle": "Warp-sword", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+5**; Spaczokuta.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warp-sword" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-ugryzienie-skaven",
+    "title": "Ugryzienie (skaven) (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "–", "Obc.": "0", "Dostępność": "–", "Długość/Zasięg": "Osobista", "Obrażenia": "+BS+2", "Zalety i Wady": "–", "W źródle": "Bite", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+2**; –.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Bite" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-puginal-piesciowy",
+    "title": "Puginał pięściowy (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "16 s", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "Bardzo krótka", "Obrażenia": "+BS+2", "Zalety i Wady": "Szybka", "W źródle": "Punch Dagger", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+2**; Szybka.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Punch Dagger" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-szczurze-pazury",
+    "title": "Szczurze pazury (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "2 żetony", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "Osobista", "Obrażenia": "+BS+2", "Zalety i Wady": "Rąbiąca", "W źródle": "Rat Claws", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+2**; Rąbiąca. Metalowa płytka przywiązana rzemieniem do łapy, z 3–5 pazurami: +10 do Wspinaczki.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Rat Claws" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-ogon",
+    "title": "Ogon (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "–", "Obc.": "0", "Dostępność": "–", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+0", "Zalety i Wady": "–", "W źródle": "Tail", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+0**; –.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Tail" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-ostrze-na-ogon",
+    "title": "Ostrze na ogon (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "1 żeton", "Obc.": "1", "Dostępność": "Powszechna", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+3", "Zalety i Wady": "–", "W źródle": "Tail Blade", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+3**; –. Broń ogonowa. *Broń ogonowa przypina się do ogona i zastępuje Obrażenia i Zalety Ataku Ogonem; to co innego niż władanie ogonem jednoręczną bronią i nie można łączyć obu.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Tail Blade" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-cep-na-ogon",
+    "title": "Cep na ogon (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "2 żetony", "Obc.": "2", "Dostępność": "Rzadka", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+3", "Zalety i Wady": "Dekoncentrująca, Plącząca", "W źródle": "Tail Flail", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+3**; Dekoncentrująca, Plącząca. Broń ogonowa. *Broń ogonowa przypina się do ogona i zastępuje Obrażenia i Zalety Ataku Ogonem; to co innego niż władanie ogonem jednoręczną bronią i nie można łączyć obu.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Tail Flail" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-buzdygan-na-ogon",
+    "title": "Buzdygan na ogon (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "3 żetony", "Obc.": "2", "Dostępność": "Rzadka", "Długość/Zasięg": "Średnia", "Obrażenia": "+BS+3", "Zalety i Wady": "Ogłuszająca", "W źródle": "Tail Mace", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+3**; Ogłuszająca. Broń ogonowa. *Broń ogonowa przypina się do ogona i zastępuje Obrażenia i Zalety Ataku Ogonem; to co innego niż władanie ogonem jednoręczną bronią i nie można łączyć obu.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Tail Mace" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-wlocznia-na-ogon",
+    "title": "Włócznia na ogon (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "1 żeton", "Obc.": "1", "Dostępność": "Ograniczona", "Długość/Zasięg": "Długa", "Obrażenia": "+BS+2", "Zalety i Wady": "Nadziewająca", "W źródle": "Tail Spear", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+2**; Nadziewająca. Broń ogonowa. *Broń ogonowa przypina się do ogona i zastępuje Obrażenia i Zalety Ataku Ogonem; to co innego niż władanie ogonem jednoręczną bronią i nie można łączyć obu.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Tail Spear" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-spaczeniowy-pazur",
+    "title": "Spaczeniowy pazur (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Bijatyka", "Cena": "10 żetonów", "Obc.": "1", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Bardzo krótka", "Obrażenia": "+BS+3", "Zalety i Wady": "Nadziewająca, Spaczokuta", "W źródle": "Warp-claw", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+3**; Nadziewająca, Spaczokuta.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warp-claw" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-kadzielnica-zarazy",
+    "title": "Kadzielnica zarazy (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Korbacz", "Cena": "10 żetonów", "Obc.": "3", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Długa", "Obrażenia": "+BS+6", "Zalety i Wady": "Dekoncentrująca, Druzgocząca, Ciężka, Spaczokuta, Plącząca", "W źródle": "Plague Censer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+6**; Dekoncentrująca, Druzgocząca, Ciężka, Spaczokuta, Plącząca. Dwuręczna.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Plague Censer" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-chwytak-na-rzeczy",
+    "title": "Chwytak na rzeczy (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Drzewcowa", "Cena": "2 żetony", "Obc.": "2", "Dostępność": "Ograniczona", "Długość/Zasięg": "Bardzo długa", "Obrażenia": "+BS+1", "Zalety i Wady": "Unieruchamiająca", "W źródle": "Things-catcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+1**; Unieruchamiająca. Dwuręczny.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Things-catcher" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-spaczeniowa-glewia",
+    "title": "Spaczeniowa glewia (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Biała – Drzewcowa", "Cena": "15 żetonów", "Obc.": "3", "Dostępność": "Egzotyczna", "Długość/Zasięg": "Długa", "Obrażenia": "+BS+6", "Zalety i Wady": "Parująca, Rąbiąca, Spaczokuta", "W źródle": "Warp-glaive", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+6**; Parująca, Rąbiąca, Spaczokuta. Dwuręczna.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warp-glaive" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-muszkiet-spaczeniowy",
+    "title": "Muszkiet spaczeniowy (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa", "Cena": "15 żetonów", "Obc.": "3", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg 150", "Obrażenia": "+9", "Zalety i Wady": "Prochowa, Precyzyjna, Przeładowanie 4, Spaczokuta", "W źródle": "Warplock Jezail", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+9**; Prochowa, Precyzyjna, Przeładowanie 4, Spaczokuta. Dwuręczny.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warplock Jezail" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni", "rs-bron-spaczeniowa"]
+  },
+  {
+    "id": "bron-under-pistolet-spaczeniowy",
+    "title": "Pistolet spaczeniowy (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Prochowa", "Cena": "8 żetonów", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg 20", "Obrażenia": "+8", "Zalety i Wady": "Prochowa, Pistolet, Przeładowanie 1, Spaczokuta", "W źródle": "Warplock Pistol", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+8**; Prochowa, Pistolet, Przeładowanie 1, Spaczokuta.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warplock Pistol" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-mozdzierz-trujacego-wichru",
+    "title": "Moździerz trującego wichru (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Inżynieryjna", "Cena": "20 żetonów", "Obc.": "4", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg 100", "Obrażenia": "specjalne", "Zalety i Wady": "Niebezpieczna, Przeładowanie 2", "W źródle": "Poison Mortar", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **specjalne**; Niebezpieczna, Przeładowanie 2. Dwuręczny; obsługa dwóch skavenów (strzelec i prochowy nędznik).",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Poison Mortar" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-szybkostrzal",
+    "title": "Szybkostrzał (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Inżynieryjna", "Cena": "12 żetonów", "Obc.": "4", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg 30", "Obrażenia": "+8", "Zalety i Wady": "Prochowa, Przeładowanie 10, Wielostrzał 10, Spaczokuta", "W źródle": "Ratling Gun", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+8**; Prochowa, Przeładowanie 10, Wielostrzał 10, Spaczokuta. Dwuręczny; obsługa dwóch skavenów.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Ratling Gun" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni", "rs-bron-spaczeniowa"]
+  },
+  {
+    "id": "bron-under-miotacz-spaczognia",
+    "title": "Miotacz spaczognia (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Inżynieryjna", "Cena": "13 żetonów", "Obc.": "4", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg 20", "Obrażenia": "specjalne", "Zalety i Wady": "Odłamkowa 5, Przeładowanie 8, Wielostrzał 4, Spaczokuta", "W źródle": "Warpfire Thrower", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **specjalne**; Odłamkowa 5, Przeładowanie 8, Wielostrzał 4, Spaczokuta. Dwuręczny; obsługa dwóch skavenów.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warpfire Thrower" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni", "rs-bron-spaczeniowa"]
+  },
+  {
+    "id": "bron-under-bicz-z-kolcami",
+    "title": "Bicz z kolcami (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Oplątująca", "Cena": "10 s", "Obc.": "1", "Dostępność": "Ograniczona", "Długość/Zasięg": "zasięg 6", "Obrażenia": "+BS+3", "Zalety i Wady": "Dekoncentrująca, Unieruchamiająca", "W źródle": "Barbed Whip", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+3**; Dekoncentrująca, Unieruchamiająca.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Barbed Whip" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-kula-wichru-smierci",
+    "title": "Kula wichru śmierci (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Materiały Wybuchowe", "Cena": "5 żetonów", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg BS×2", "Obrażenia": "specjalne", "Zalety i Wady": "Odłamkowa 5, Niebezpieczna, Toksyczna", "W źródle": "Death Wind Globe", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **specjalne**; Odłamkowa 5, Niebezpieczna, Toksyczna.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Death Wind Globe" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-kula-trujacego-wichru",
+    "title": "Kula trującego wichru (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Materiały Wybuchowe", "Cena": "1 żeton", "Obc.": "0", "Dostępność": "Ograniczona", "Długość/Zasięg": "zasięg BS×2", "Obrażenia": "specjalne", "Zalety i Wady": "Odłamkowa 5, Niebezpieczna, Toksyczna", "W źródle": "Poisoned Wind Globe", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **specjalne**; Odłamkowa 5, Niebezpieczna, Toksyczna.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Poisoned Wind Globe" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni", "rs-bron-spaczeniowa"]
+  },
+  {
+    "id": "bron-under-bomba-dymna",
+    "title": "Bomba dymna (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Materiały Wybuchowe", "Cena": "1 żeton", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg BS", "Obrażenia": "specjalne", "Zalety i Wady": "Odłamkowa 4, Dymna", "W źródle": "Smoke Bomb", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **specjalne**; Odłamkowa 4, Dymna.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Smoke Bomb" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-dmuchawka",
+    "title": "Dmuchawka (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Proca", "Cena": "2 żetony", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg 30", "Obrażenia": "+6", "Zalety i Wady": "Precyzyjna", "W źródle": "Blowgun", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+6**; Precyzyjna.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Blowgun" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "bron-under-gwiazdka-do-rzucania",
+    "title": "Gwiazdka do rzucania (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Zasięgowa – Miotana", "Cena": "8 s", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "zasięg BS×3", "Obrażenia": "+BS+2", "Zalety i Wady": "–", "W źródle": "Throwing Star", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+BS+2**; –.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Throwing Star" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "amunicja-under-strzalki-do-dmuchawki-12",
+    "title": "Strzałki do dmuchawki (12) (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Amunicja", "Cena": "2 s", "Obc.": "0", "Dostępność": "Ograniczona", "Długość/Zasięg": "jak broń", "Obrażenia": "jak broń", "Zalety i Wady": "Nadziewająca", "W źródle": "Blowgun Darts", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **jak broń**; Nadziewająca.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Blowgun Darts" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "amunicja-under-pocisk-trujacego-wichru",
+    "title": "Pocisk trującego wichru (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Amunicja", "Cena": "1 żeton", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "jak broń", "Obrażenia": "specjalne", "Zalety i Wady": "Odłamkowa 3, Niebezpieczna, Toksyczna", "W źródle": "Poison Wind Round", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **specjalne**; Odłamkowa 3, Niebezpieczna, Toksyczna.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Poison Wind Round" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "amunicja-under-spaczokule-z-prochem",
+    "title": "Spaczokule z prochem (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Amunicja", "Cena": "1 s", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "jak broń", "Obrażenia": "+1", "Zalety i Wady": "Nadziewająca, Spaczokuta", "W źródle": "Warp-rounds and Powder", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **+1**; Nadziewająca, Spaczokuta.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warp-rounds and Powder" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "amunicja-under-paliwo-spaczognia-12",
+    "title": "Paliwo spaczognia (12) (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Kategoria": "Amunicja", "Cena": "1 żeton", "Obc.": "0", "Dostępność": "Rzadka", "Długość/Zasięg": "jak broń", "Obrażenia": "specjalne", "Zalety i Wady": "Zapalająca, Spaczokuta", "W źródle": "Warpfire Fuel", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Obrażenia **specjalne**; Zapalająca, Spaczokuta. Zapalająca: każdy objęty cel dostaje 1+PS Podpaleń.",
+    "refs": [
+      { "src": "under-empire", "page": 31, "from": "Warpfire Fuel" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "pancerz-under-spaczeniowy-napiersnik",
+    "title": "Spaczeniowy napierśnik (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Grupa": "płytowy ze spaczenia", "Cena": "20 żetonów", "Obc.": "3", "Dostępność": "Egzotyczna", "Kara": "–", "Lokacja": "korpus", "PP": "3", "Zalety i Wady": "Nieprzebijalny, Spaczokuta, Wrażliwe punkty", "W źródle": "Warp-plate Cuirass", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (korpus); Nieprzebijalny, Spaczokuta, Wrażliwe punkty. Kara: –.",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Warp-plate Cuirass" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "pancerz-under-spaczeniowy-helm-otwarty",
+    "title": "Spaczeniowy hełm otwarty (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Grupa": "płytowy ze spaczenia", "Cena": "4 żetony", "Obc.": "1", "Dostępność": "Egzotyczna", "Kara": "−10 Percepcja", "Lokacja": "głowa", "PP": "3", "Zalety i Wady": "Częściowy, Spaczokuta", "W źródle": "Warp-plate Open Helm", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (głowa); Częściowy, Spaczokuta. Kara: −10 Percepcja.",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Warp-plate Open Helm" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "pancerz-under-spaczeniowe-naramienniki",
+    "title": "Spaczeniowe naramienniki (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Grupa": "płytowy ze spaczenia", "Cena": "16 żetonów", "Obc.": "3", "Dostępność": "Egzotyczna", "Kara": "–", "Lokacja": "ręce", "PP": "3", "Zalety i Wady": "Nieprzebijalny, Spaczokuta, Wrażliwe punkty", "W źródle": "Warp-plate Bracers", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (ręce); Nieprzebijalny, Spaczokuta, Wrażliwe punkty. Kara: –.",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Warp-plate Bracers" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "pancerz-under-spaczeniowe-nagolenniki",
+    "title": "Spaczeniowe nagolenniki (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Grupa": "płytowy ze spaczenia", "Cena": "20 żetonów", "Obc.": "3", "Dostępność": "Egzotyczna", "Kara": "−20 Skradanie", "Lokacja": "nogi", "PP": "3", "Zalety i Wady": "Nieprzebijalny, Spaczokuta, Wrażliwe punkty", "W źródle": "Warp-plate Leggings", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (nogi); Nieprzebijalny, Spaczokuta, Wrażliwe punkty. Kara: −20 Skradanie.",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Warp-plate Leggings" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "pancerz-under-spaczeniowy-helm-zamkniety",
+    "title": "Spaczeniowy hełm zamknięty (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Grupa": "płytowy ze spaczenia", "Cena": "8 żetonów", "Obc.": "2", "Dostępność": "Egzotyczna", "Kara": "−20 Percepcja", "Lokacja": "głowa", "PP": "3", "Zalety i Wady": "Nieprzebijalny, Spaczokuta, Wrażliwe punkty", "W źródle": "Warp-plate Closed Helm", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**PP 3** (głowa); Nieprzebijalny, Spaczokuta, Wrażliwe punkty. Kara: −20 Percepcja.",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Warp-plate Closed Helm" }
+    ],
+    "see": ["under-wstep", "under-zalety-broni"]
+  },
+  {
+    "id": "under-zalety-broni",
+    "title": "Zalety Spaczokuta, Toksyczna i Dymna (The Great Under-Empire)",
+    "category": "wyposazenie",
+    "kind": "cecha-broni",
+    "topic": "cecha-broni-ekranfan-spaczokuta",
+    "tags": ["broń", "skaveni", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "**Spaczokuta (Warp-forged)** – broń i pancerze z rafinowanego spaczenia, wykuwane tylko przez inżynierów Skryre.\n- Broń: Magiczna, Zalety Przebijająca i Przekłuwająca oraz nieusuwalna Wada Niebezpieczna. Nie-skaven, który straci co najmniej 1 Ranę od takiej broni, zdaje Wymagający (+0) Test Odporności albo pomniejszy Skażający Wpływ.\n- Pancerz: Magiczny, otacza noszącego złą aurą: gdy przeciwnik trafi wręcz w lokację chronioną takim pancerzem, fala spaczenia rani wszystkich związanych z noszącym – k10 + BWt Ran (minus BWt celu, bez pancerza, min. 1); nie-skaven tracący Rany – Test jak wyżej.\n- Gdy stan broni białej lub pancerza spadnie do 0, niestabilny materiał eksploduje: 13 Ran plus pełne Obrażenia (PP pancerza albo Obrażenia broni) w trafioną lokację, minus BWt (min. 1); przedmiot ulega zniszczeniu. Broń dystansowa przy Pechu – tabela Awarii (technomancja).\n\n**Toksyczna** – kule trującego wichru osłabiają i zabijają gazem: każdy w promieniu zdaje Wymagający (+0) Test Odporności albo dostaje 1+PS Zatruć. Kule śmierci: Bardzo Trudny (−30) Test i +1 Krwawienie (ofiary kaszlą krwią). Gęsty trujący dym utrzymuje się 6 Rund; kto jest w nim na koniec Tury, ponawia Test. Coś łatwopalnego w gazie wywołuje reakcję – wszystko w obszarze dostaje +1 Podpalenie.\n\n**Dymna** – bomby dymne oślepiają i zaskakują: każdy w promieniu jest Zaskoczony i dostaje 1+PS Oślepień.",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Warp-forged Item Quality" },
+      { "src": "under-empire", "page": 32, "from": "Toxic" },
+      { "src": "under-empire", "page": 31, "from": "Smoke" }
+    ],
+    "see": ["under-wstep", "cecha-broni-ekranfan-spaczokuta", "under-technomancja"]
+  },
+  {
+    "id": "stworzenie-under-klanbrat",
+    "title": "Klanbrat (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "topic": "stwor-klanbracia",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Brąz 1", "W źródle": "Clanrat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 40 | 30 | 40 | 40 | 45 | 30 | 30 | 20 | 20 | 13 |\n\n**Talenty:** Rozproszenie Uwagi, Walka w Ciasnocie, Szczur Tunelowy, Zmysł Bitewny, Morderczy Atak\n\n**Umiejętności:** Atletyka 55, Opanowanie 30, Unik 50, Odporność 45, Broń Biała (Bijatyka) 45, Broń Biała (Podstawowa lub Drzewcowa) 45, Broń Zasięgowa (Proca) 45\n\n**Cechy:** Pancerz 1, Ugryzienie +5, Zakażony, Widzenie w Ciemności, Strzelanie +6 (60), Atak Ogonem +3, Broń +7\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Clanrat" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz", "stwor-klanbracia"]
+  },
+  {
+    "id": "stworzenie-under-szponowlad",
+    "title": "Szponowład (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Srebro 2", "W źródle": "Clawleader", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 45 | 45 | 30 | 45 | 55 | 50 | 30 | 30 | 20 | 20 | 13 |\n\n**Talenty:** Rozproszenie Uwagi, Walka w Ciasnocie, Szczur Tunelowy, Zmysł Bitewny, Morderczy Atak 2, Silny Cios, Wódz\n\n**Umiejętności:** Atletyka 65, Opanowanie 35, Unik 65, Odporność 60, Leczenie 45, Intuicja 65, Dowodzenie 35, Broń Biała (Bijatyka) 55, Broń Biała (Podstawowa lub Drzewcowa) 60, Percepcja 70, Broń Zasięgowa (Proca) 60\n\n**Cechy:** Pancerz 3, Ugryzienie +5, Czempion, Zakażony, Widzenie w Ciemności, Strzelanie +6 (60), Atak Ogonem +3, Broń +8\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Clawleader" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-wodz-klanu",
+    "title": "Wódz klanu (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Clan Chieftain", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 50 | 30 | 50 | 60 | 55 | 30 | 30 | 20 | 40 | 15 |\n\n**Talenty:** Rozproszenie Uwagi 3, Walka w Ciasnocie 2, Szczur Tunelowy, Zmysł Bitewny 3, Groźny 2, Morderczy Atak 3, Silny Cios 3, Wódz 2\n\n**Umiejętności:** Atletyka 75, Opanowanie 45, Unik 80, Odporność 70, Leczenie 50, Intuicja 75, Dowodzenie 60, Broń Biała (Bijatyka) 70, Broń Biała (Podstawowa lub Drzewcowa) 75, Percepcja 80, Broń Zasięgowa (Proca) 70\n\n**Cechy:** Pancerz 4, Ugryzienie +5, Czempion, Zakażony, Widzenie w Ciemności, Strzelanie +6 (60), Atak Ogonem +9, Broń +10\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Elita, Twardziel, Przywódca, Mutacja, Płochliwy, Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Clan Chieftain" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-szturmoszczur",
+    "title": "Szturmoszczur (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "topic": "stwor-szturmoszczury",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Srebro 3", "W źródle": "Stormvermin", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 45 | 30 | 40 | 50 | 40 | 35 | 30 | 30 | 40 | 20 | 18 |\n\n**Talenty:** Musztra, Żelazna Szczęka, Żelazna Wola, Groźny, Tarczownik, Silny Cios, Mocne Plecy, Urodzony Wojownik\n\n**Umiejętności:** Atletyka 45, Wspinaczka 50, Opanowanie 50, Unik 45, Odporność 60, Zastraszanie 50, Broń Biała (Podstawowa) 55, Broń Biała (Bijatyka) 55, Broń Biała (Drzewcowa) 55\n\n**Cechy:** Pancerz 4, Ugryzienie +6, Zakażony, Widzenie w Ciemności, Atak Ogonem +4, Broń +9\n\n**Opcjonalne:** Siłacz, Czempion, Choroba (Szczurza Gorączka), Mutacja, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "Stormvermin" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz", "stwor-szturmoszczury"]
+  },
+  {
+    "id": "stworzenie-under-kiel-wodz",
+    "title": "Kieł-wódz (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Fangleader", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 30 | 45 | 55 | 55 | 35 | 30 | 30 | 45 | 20 | 18 |\n\n**Talenty:** Zmysł Bitewny, Musztra 2, Walka w Ciasnocie, Żelazna Szczęka 2, Żelazna Wola 2, Groźny 2, Tarczownik 2, Silny Cios 2, Mocne Plecy 2, Niewzruszony, Urodzony Wojownik, Wódz\n\n**Umiejętności:** Atletyka 50, Wspinaczka 60, Opanowanie 60, Unik 50, Odporność 70, Leczenie 45, Zastraszanie 60, Intuicja 70, Dowodzenie 35, Broń Biała (Podstawowa) 65, Broń Biała (Bijatyka) 60, Broń Biała (Drzewcowa) 65, Percepcja 70\n\n**Cechy:** Pancerz 4, Ugryzienie +6, Czempion, Zakażony, Widzenie w Ciemności, Atak Ogonem +4, Broń +10\n\n**Opcjonalne:** Siłacz, Choroba (Szczurza Gorączka), Twardziel, Mutacja, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "Fangleader" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-wodz-wojenny",
+    "title": "Wódz wojenny (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 4", "W źródle": "War Chieftain", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 55 | 30 | 50 | 60 | 60 | 35 | 30 | 30 | 50 | 40 | 22 |\n\n**Talenty:** Zmysł Bitewny 2, Władcza Postura, Musztra 3, Walka w Ciasnocie 3, Inspirujący 3, Żelazna Szczęka 3, Żelazna Wola 3, Groźny 3, Tarczownik 3, Silny Cios 4, Waleczne Serce 2, Mocne Plecy 2, Niewzruszony 2, Urodzony Wojownik, Wódz 3\n\n**Umiejętności:** Atletyka 55, Wspinaczka 70, Opanowanie 70, Unik 55, Odporność 80, Leczenie 50, Zastraszanie 70, Intuicja 80, Dowodzenie 60, Broń Biała (Podstawowa) 75, Broń Biała (Bijatyka) 70, Broń Biała (Drzewcowa) 75, Percepcja 80\n\n**Cechy:** Pancerz 5, Ugryzienie +7, Czempion, Strach 3, Zakażony, Widzenie w Ciemności, Atak Ogonem +11, Broń +13\n\n**Opcjonalne:** Siłacz, Choroba (Szczurza Gorączka), Twardziel, Przywódca, Mutacja, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "War Chieftain" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-herszt",
+    "title": "Herszt (Warlord) (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 7", "W źródle": "Warlord", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 75 | 50 | 50 | 60 | 60 | 35 | 30 | 30 | 80 | 50 | 49 |\n\n**Talenty:** Zmysł Bitewny 6, Władcza Postura 5, Musztra 5, Walka w Ciasnocie 3, Inspirujący 5, Żelazna Szczęka 5, Żelazna Wola 5, Groźny 5, Tarczownik 5, Silny Cios 5, Waleczne Serce 3, Mocne Plecy 5, Niewzruszony 5, Urodzony Wojownik, Wódz 5\n\n**Umiejętności:** Atletyka 65, Wspinaczka 80, Opanowanie 100, Unik 65, Odporność 90, Leczenie 60, Zastraszanie 80, Intuicja 90, Dowodzenie 80, Broń Biała (Podstawowa) 105, Broń Biała (Bijatyka) 100, Broń Biała (Drzewcowa) 105, Percepcja 90\n\n**Cechy:** Pancerz 5, Ugryzienie +7, Czempion, Elita, Strach 5, Twardziel 3, Zakażony, Przywódca, Widzenie w Ciemności, Atak Ogonem +11, Broń +13\n\n**Opcjonalne:** Siłacz, Choroba (Szczurza Gorączka), Mutacja, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "Warlord" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-strzelec-druzyny-szczurow",
+    "title": "Strzelec drużyny szczurów (szybkostrzał, miotacz spaczognia, muszkiet spaczeniowy) (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Srebro 2", "W źródle": "Rat-team Gunner", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 50 | 30 | 30 | 55 | 50 | 30 | 30 | 35 | 20 | 13 |\n\n**Talenty:** Zmysł Bitewny 2, Błyskawiczny Strzał, Artylerzysta 2, Strzelec Wyborowy, Szybkie Przeładowanie 2, Snajper, Zejście z Linii 2, Niewzruszony\n\n**Umiejętności:** Atletyka 65, Wspinaczka 45, Opanowanie 50, Unik 65, Odporność 45, Zastraszanie 45, Intuicja 70, Percepcja 70, Broń Zasięgowa (Prochowa) 65, Broń Zasięgowa (Materiały Wybuchowe lub Inżynieryjna) 65\n\n**Cechy:** Pancerz 3, Ugryzienie +5, Zakażony, Widzenie w Ciemności, Strzelanie +9 (szybkostrzał, 30) lub Strzelanie (miotacz spaczognia, 20) lub Strzelanie +10 (muszkiet spaczeniowy, 150)\n\n**Opcjonalne:** Elita, Twardziel, Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "Rat-team Gunner" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-biegacz-sciekow",
+    "title": "Biegacz Ścieków (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Brąz 5", "W źródle": "Gutter Runner", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 40 | 40 | 30 | 30 | 40 | 55 | 40 | 30 | 20 | 20 | 11 |\n\n**Talenty:** Dwie Bronie, Bardzo Szybki, Włóczykij, Wyborny Wspinacz, Zejście z Linii, Morderczy Atak, Szczur Tunelowy\n\n**Umiejętności:** Atletyka 55, Wspinaczka 40, Opanowanie 30, Unik 50, Odporność 40, Broń Biała (Bijatyka) 50, Broń Biała (Podstawowa) 50, Otwieranie Zamków 50, Broń Zasięgowa (Proca) 50, Broń Zasięgowa (Miotana) 50, Zastawianie Pułapek 50, Zwinne Palce 50, Skradanie (wszystkie) 65, Tropienie 50\n\n**Cechy:** Pancerz 2, Ugryzienie +5, Zakażony, Widzenie w Ciemności, Strzelanie (proca) +6 (60), Atak Ogonem +3, Strzelanie (gwiazdka) +5 (9), Broń +7\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "Gutter Runner" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-skrytobojca-eshin",
+    "title": "Skrytobójca Eshin (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 1", "W źródle": "Assassin", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 50 | 50 | 50 | 30 | 60 | 65 | 60 | 30 | 20 | 20 | 13 |\n\n**Talenty:** Ulicznik 3, Oburęczność 2, Cios Mierzony 5, Dwie Bronie 3, Nieustraszony (Strażnicy) 2, Bardzo Szybki, Odwrócenie Szans 2, Włóczykij 3, Wyborny Wspinacz 3, Cień 3, Zejście z Linii 3, Morderczy Atak 3, Szczur Tunelowy 3\n\n**Umiejętności:** Atletyka 85, Wspinaczka 70, Opanowanie 40, Unik 85, Odporność 50, Intuicja 80, Broń Biała (Bijatyka) 70, Broń Biała (Podstawowa) 80, Broń Biała (Parująca) 70, Percepcja 80, Kuglarstwo (Akrobatyka) 85, Otwieranie Zamków 80, Broń Zasięgowa (Materiały Wybuchowe) 70, Broń Zasięgowa (Proca) 70, Broń Zasięgowa (Miotana) 80, Zastawianie Pułapek 80, Zwinne Palce 80, Skradanie (wszystkie) 85, Tropienie 80\n\n**Cechy:** Pancerz 2, Ugryzienie +7, Czempion, Widzenie w Mroku, Choroba (Szczurza Gorączka), Zakażony, Atak Ogonem +8, Strzelanie +6 (proca, 60), Strzelanie +7 (gwiazdka, 15), Skryty, Tropiciel, Jad (Trudny), Broń +7\n\n**Opcjonalne:** Przebiegły, Elita, Szybki, Twardziel",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "Assassin" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-szary-prorok",
+    "title": "Szary Prorok (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 3", "W źródle": "Grey Seer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 30 | 30 | 40 | 50 | 35 | 30 | 50 | 45 | 30 | 15 |\n\n**Talenty:** Zmysł Magii 2, Zimna Krew, Ruchliwe Dłonie 2, Czytanie/Pisanie, Percepcja Magiczna, Szósty Zmysł, Odporność Psychiczna\n\n**Umiejętności:** Splatanie Magii (Dhar) 55, Charyzma 40, Opanowanie 55, Unik 45, Zastraszanie 40, Intuicja 60, Język (Magiczny) 65, Wiedza (Dhar) 60, Wiedza (Magia) 60, Wiedza (Spaczeń) 60, Broń Biała (Podstawowa lub Drzewcowa) 40, Percepcja 60, Sekretne Znaki (Skaveni) 60\n\n**Cechy:** Zakażony, Widzenie w Ciemności, Rzucanie Czarów (Prosta, Spaczenie), Atak Ogonem +3, Broń +7\n\n**Opcjonalne:** Sprytny, Przebiegły, Choroba (Szczurza Gorączka), Mutacja, Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "Grey Seer" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-glos-rogatego",
+    "title": "Głos Rogatego (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 10", "W źródle": "Horned One’s Voice", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 30 | 30 | 50 | 70 | 55 | 30 | 80 | 65 | 60 | 19 |\n\n**Talenty:** Zmysł Magii 4, Władcza Postura 3, Zimna Krew, Ruchliwe Dłonie 3, Precyzyjne Inkantowanie 4, Żelazna Wola 3, Wykrywanie Magii, Czytanie/Pisanie, Percepcja Magiczna, Szósty Zmysł 3, Odporność Psychiczna 3, Przesycenie Magią, Mag Bitewny\n\n**Umiejętności:** Splatanie Magii (Dhar) 95, Charyzma 80, Opanowanie 85, Unik 75, Zastraszanie 50, Intuicja 80, Język (Magiczny) 110, Dowodzenie 80, Wiedza (Dhar) 100, Wiedza (Magia) 100, Wiedza (Spaczeń) 100, Broń Biała (Podstawowa lub Drzewcowa) 50, Percepcja 90, Sekretne Znaki (Skaveni) 100\n\n**Cechy:** Sprytny, Strach 3, Zakażony, Przywódca, Widzenie w Ciemności, Rzucanie Czarów (Prosta, Spaczenie), Atak Ogonem +3, Broń +7\n\n**Opcjonalne:** Przebiegły, Choroba (Szczurza Gorączka), Twardziel, Mutacja, Rzucanie Czarów (Zaraza, Skrytość), Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "Horned One’s Voice" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-inzynier-spaczenia",
+    "title": "Inżynier Spaczenia (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Srebro 5", "W źródle": "Warlock Engineer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 45 | 30 | 30 | 40 | 35 | 45 | 50 | 40 | 30 | 13 |\n\n**Talenty:** Artylerzysta 2, Strzelec Wyborowy, Czytanie/Pisanie, Strzał Przebijający 2\n\n**Umiejętności:** Splatanie Magii (Dhar) 50, Opanowanie 50, Unik 45, Intuicja 50, Język (Magiczny) 60, Wiedza (Inżynieryjna) 60, Broń Biała (Drzewcowa) 40, Zręczny (Talent – w źródle wśród Umiejętności), Percepcja 50, Broń Zasięgowa (Prochowa) 55, Broń Zasięgowa (Inżynieryjna) 55, Rzemiosło (Inżynieria) 55",
+    "refs": [
+      { "src": "under-empire", "page": 33, "from": "Warlock Engineer" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-naczelny-inzynier-spaczenia",
+    "title": "Naczelny Inżynier Spaczenia (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 5", "W źródle": "Warlock Chief Engineer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 55 | 30 | 30 | 70 | 55 | 55 | 70 | 60 | 40 | 15 |\n\n**Talenty:** Zmysł Magii 5, Władcza Postura 3, Artylerzysta 4, Strzelec Wyborowy, Zręczny, Czytanie/Pisanie, Strzał Przebijający 4, Wykrywanie Magii, Mistrz Rzemiosła (Inżynieria) 5, Znawca (Inżynieryjna) 3, Strzał w Dziesiątkę 3\n\n**Umiejętności:** Splatanie Magii (Dhar) 80, Charyzma 60, Opanowanie 80, Unik 75, Powożenie 75, Intuicja 90, Język (Magiczny) 90, Dowodzenie 60, Wiedza (Inżynieryjna) 90, Wiedza (Spaczeń) 90, Broń Biała (Drzewcowa) 50, Percepcja 90, Broń Zasięgowa (Prochowa) 75, Broń Zasięgowa (Inżynieryjna) 75, Rzemiosło (Inżynieria) 75, Rzemiosło (Rusznikarstwo lub Kowalstwo) 75\n\n**Cechy:** Pancerz 4, Sprytny, Zakażony, Przywódca, Widzenie w Ciemności, Rzucanie Czarów (Spaczenie), Atak Ogonem +6, Broń +7\n\n**Opcjonalne:** Przebiegły, Choroba (Szczurza Gorączka), Elita, Mutacja, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Warlock Chief Engineer" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-mnich-zarazy",
+    "title": "Mnich Zarazy (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Srebro 1", "W źródle": "Plague Monk", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 30 | 40 | 50 | 40 | 35 | 30 | 30 | 40 | 20 | 23 |\n\n**Talenty:** Berserkerska Szarża, Dwie Bronie, Nieustraszony (Heretycy), Biczownik, Czytanie/Pisanie, Nieustępliwy\n\n**Umiejętności:** Atletyka 45, Opanowanie 50, Unik 45, Odporność 60, Zastraszanie 50, Intuicja 50, Broń Biała (Podstawowa) 55, Broń Biała (Korbacz) 55\n\n**Cechy:** Pancerz 1, Ugryzienie +6, Nosiciel Zarazy (Szczurza Gorączka), Dekoncentrujący, Szał Bojowy, Twardziel, Zakażony, Widzenie w Ciemności, Atak Ogonem +4, Broń +9\n\n**Opcjonalne:** Nie do Zdarcia, Czempion, Mutacja, Nie Czuje Bólu, Płochliwy, Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Plague Monk" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-kaplan-zarazy",
+    "title": "Kapłan Zarazy (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Złoto 3", "W źródle": "Plague Priest", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 30 | 50 | 60 | 40 | 35 | 30 | 50 | 60 | 50 | 40 |\n\n**Talenty:** Zmysł Magii 3, Bitewna Furia 3, Berserkerska Szarża 3, Dwie Bronie 3, Nieustraszony (Heretycy) 3, Biczownik 3, Wykrywanie Magii, Czytanie/Pisanie, Nieustępliwy 3, Morderczy Atak 3\n\n**Umiejętności:** Atletyka 55, Splatanie Magii (Dhar) 80, Opanowanie 80, Unik 55, Odporność 90, Leczenie 70, Zastraszanie 70, Intuicja 50, Język (Magiczny) 70, Dowodzenie 70, Broń Biała (Podstawowa) 80, Broń Biała (Korbacz) 80\n\n**Cechy:** Pancerz 2, Ugryzienie +7, Nosiciel Zarazy (Szczurza Gorączka), Czempion, Kwasowa Krew, Dekoncentrujący, Strach 3, Szał Bojowy, Twardziel 3, Zakażony, Przywódca, Widzenie w Ciemności, Atak Ogonem +5, Broń +10\n\n**Opcjonalne:** Nie do Zdarcia, Elita, Mutacja, Nie Czuje Bólu, Płochliwy, Rzucanie Czarów (Zaraza), Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Plague Priest" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-niewolnik-skavenow",
+    "title": "Niewolnik Skavenów (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Brąz 0", "W źródle": "Skavenslave", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 30 | 35 | 35 | 40 | 40 | 35 | 30 | 20 | 20 | 11 |\n\n**Talenty:** Chodu! 3, Szczur Tunelowy\n\n**Umiejętności:** Atletyka 45, Wspinaczka 40, Unik 45, Odporność 40, Intuicja 50, Broń Biała (Podstawowa lub Drzewcowa) 35, Percepcja 45, Skradanie (Podziemia) 45\n\n**Cechy:** Ugryzienie +5, Choroba (Szczurza Gorączka), Zakażony, Widzenie w Ciemności, Płochliwy, Atak Ogonem +3, Broń +5\n\n**Opcjonalne:** Mutacja, Skryty, Rój",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Skavenslave" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-miotacz-trujacego-wichru",
+    "title": "Miotacz Trującego Wichru (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Srebro 3", "W źródle": "Poisoned-Wind Globadier", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 45 | 40 | 40 | 40 | 35 | 40 | 40 | 30 | 20 | 15 |\n\n**Talenty:** Wyczulony Zmysł (Węch) 2, Żelazna Wola 2, Strzelec Wyborowy, Czytanie/Pisanie, Odporny na (Trucizny) 3, Mocne Plecy 2\n\n**Umiejętności:** Atletyka 45, Opanowanie 40, Odporność 50, Zastraszanie 40, Broń Biała (Podstawowa) 40, Percepcja 50, Broń Zasięgowa (Materiały Wybuchowe) 55, Zastawianie Pułapek 50\n\n**Cechy:** Pancerz 2, Niewrażliwość (Trucizny), Zakażony, Widzenie w Ciemności, Strzelanie (kula trującego wichru, 8), Atak Ogonem +4, Broń +6\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Płochliwy, Skryty, Tropiciel",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Poisoned-Wind Globadier" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-poganiacz",
+    "title": "Poganiacz (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przeciwnicy", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Status": "Srebro 2", "W źródle": "Packmaster", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 40 | 30 | 40 | 40 | 45 | 30 | 30 | 30 | 20 | 11 |\n\n**Talenty:** Wyczulony Zmysł (Wzrok), Przyjaciel Bestii, Z Bata, Groźny 2, Ogłuszenie 3, Szczur Tunelowy 2\n\n**Umiejętności:** Opieka nad Zwierzętami 40, Urok Zwierząt 40, Opanowanie 40, Unik 55, Odporność 50, Targowanie 30, Zastraszanie 40, Broń Biała (Podstawowa) 45, Broń Biała (Drzewcowa) 50, Percepcja 50, Broń Zasięgowa (Oplątująca) 50\n\n**Cechy:** Pancerz 2, Ugryzienie +5, Zakażony, Widzenie w Ciemności, Strzelanie +5 (bicz, 6), Atak Ogonem +3, Broń +7\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel, Broń (chwytak na rzeczy)",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Packmaster" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-szczurogr-lamignat",
+    "title": "Szczurogr łamignat (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "topic": "zw-szczurogr-lamignat",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Bonebreaker Rat Ogre", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 65 | 30 | 75 | 65 | 35 | 30 | 25 | 10 | 45 | 25 | 52 |\n\n**Cechy:** Pancerz 4, Duży, Ugryzienie +11, Siłacz, Czempion, Elita, Twardziel, Zakażony, Magiczny, Widzenie w Ciemności, Nie Czuje Bólu, Rozmiar (Duży), Głupi, Wyszkolony (Ujeżdżony, Stróżujący, Wierzchowiec, Bojowy), Broń +13\n\n**Opcjonalne:** Wojowniczy, Spaczenie (Umiarkowane), Widzenie w Mroku, Choroba (Szczurza Gorączka), Szał Bojowy, Furia, Zarobaczony, Mutacja, Atak Ogonem +10, Tropiciel\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Bonebreaker Rat Ogre" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz", "zw-szczurogr-lamignat"]
+  },
+  {
+    "id": "stworzenie-under-plugawiec-z-piekielnej-jamy",
+    "title": "Plugawiec z Piekielnej Jamy (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Hell Pit Abomination", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | -- | 60 | 65 | 10 | 35 | -- | -- | -- | -- | 96 |\n\n**Cechy:** Pancerz 3, Ugryzienie +10, Nosiciel Zarazy (Szczurza Gorączka), Zionięcie (Trucizny), Konstrukt, Spaczenie (Poważne), Nie do Zdarcia, Dekoncentrujący, Mutacja, Staje Dęba, Regeneracja, Rozmiar (Olbrzymi), Atak Ogonem +9, Groza 3\n\n**Opcjonalne:** Twardziel, Rogi +9\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Hell Pit Abomination" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-chimeroszczur",
+    "title": "Chimeroszczur (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Chimacrat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | -- | 50 | 55 | 15 | 35 | -- | 15 | 25 | -- | 68 |\n\n**Cechy:** Pancerz 3, Zwierzęcy, Zionięcie +10 (Kwas, Trucizna), Dusiciel, Widzenie w Ciemności, Regeneracja, Rozmiar (Olbrzymi), Skryty, Długi Krok, Tropiciel, Wymiot, Broń +9\n\n**Opcjonalne:** Wojowniczy, Wyszkolony (Pociągowy, Bojowy), Jad\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Chimacrat" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-burzobies",
+    "title": "Burzobies (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Stormfiend", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 55 | 55 | 75 | 65 | 35 | 30 | 25 | 25 | 60 | 10 | 56 |\n\n**Cechy:** Pancerz 5, Czempion, Twardziel, Zakażony, Magiczny, Widzenie w Ciemności, Nie Czuje Bólu, Strzelanie +10 (30), Rozmiar (Duży), Broń +12\n\n**Opcjonalne:** Spaczenie (Umiarkowane), Zionięcie (Ogień), Widzenie w Mroku, Choroba (Szczurza Gorączka), Elita, Furia, Zarobaczony, Mutacja, Strzelanie +10 (ogień lub trucizna, 30), Atak Ogonem +11, Tropiciel, Wyszkolony (Bojowy), Broń +12 (korozja, ogień, elektryczność, trucizna)\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 34, "from": "Stormfiend" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-szczurowilk",
+    "title": "Szczurowilk (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "topic": "zw-szczurowilk",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Rat-Wolf", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | -- | 40 | 35 | 35 | 40 | -- | 10 | 10 | -- | 11 |\n\n**Cechy:** Pancerz 1, Zwierzęcy, Zakażony, Widzenie w Ciemności, Płochliwy, Długi Krok, Tropiciel, Broń +6\n\n**Opcjonalne:** Szał Bojowy, Mutacja, Rozmiar (Duży), Terytorialny\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 35, "from": "Rat-Wolf" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz", "zw-szczurowilk"]
+  },
+  {
+    "id": "stworzenie-under-tunelowy-pedziwiatr",
+    "title": "Tunelowy Pędziwiatr (zmutowany koń) (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Tunnel Rusher (Mutant Horse)", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 9 | 35 | -- | 50 | 40 | 15 | 50 | -- | 5 | 20 | 5 | 30 |\n\n**Cechy:** Pancerz 2, Zwierzęcy, Rozmiar (Duży), Płochliwy, Długi Krok, Broń +8\n\n**Opcjonalne:** Duży, Siłacz, Mutacja\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 35, "from": "Tunnel Rusher (Mutant Horse)" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-wladca-szczurow",
+    "title": "Władca Szczurów (Vermin Lord) (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Verminelord", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 90 | 90 | 110 | 110 | 100 | 100 | 40 | 100 | 70 | 50 | 80 |\n\n**Cechy:** Pancerz 4, Nosiciel Zarazy (Czarna Zaraza), Zionięcie +11 (Trucizny), Czempion, Kwasowa Krew, Spaczenie (Poważne), Demoniczny 8+, Widzenie w Mroku, Dekoncentrujący, Rogi +17, Zarobaczony, Regeneracja, Rozmiar (Duży), Rzucanie Czarów (Zaraza i Spaczenie), Groza 3, Niestabilny, Broń +15\n\nDemon Rogatego Szczura (w źródle „Verminelord”).\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 35, "from": "Verminelord" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-spaczeniowy-nietoperz",
+    "title": "Spaczeniowy nietoperz (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Warp Bat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 35 | -- | 35 | 30 | 45 | 50 | -- | 10 | 15 | -- | 10 |\n\n**Cechy:** Ugryzienie +6, Spaczenie (Pomniejsze), Latanie 80, Zakażony, Wampiryczny, Broń +6\n\n**Opcjonalne:** Mutacja, Rozmiar (Duży), Rój\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 35, "from": "Warp Bat" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "stworzenie-under-szlam-spaczenia",
+    "title": "Szlam spaczenia (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "W źródle": "Warpslime", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 35 | -- | 45 | 10 | 10 | 5 | -- | -- | -- | -- | 6 |\n\n**Cechy:** Absorpcja, Amorficzny, Nosiciel Zarazy (Czarna Zaraza), Kwasowa Krew, Spaczenie (Umiarkowane), Bezrozumny\n\n**Opcjonalne:** Rozmiar (Duży – Olbrzymi)\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
+    "refs": [
+      { "src": "under-empire", "page": 35, "from": "Warpslime" }
+    ],
+    "see": ["under-wstep", "under-bestiariusz"]
+  },
+  {
+    "id": "under-bestiariusz",
+    "title": "Bestiariusz skavenów (The Great Under-Empire)",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["skaveni", "przeciwnicy", "potwory", "zasady domowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
+    "summary": "Profile skavenów (klanbracia i ich dowódcy, szturmoszczury, herszt, strzelcy, Biegacze Ścieków i skrytobójcy, Szarzy Prorocy, inżynierowie, mnisi i kapłani zarazy, niewolnicy, miotacze trującego wichru, poganiacze) i potworów (szczurogr łamignat, Plugawiec z Piekielnej Jamy, chimeroszczur, burzobies, szczurowilk, tunelowy pędziwiatr, Władca Szczurów, spaczeniowy nietoperz, szlam spaczenia). Każdy ma osobny wpis. Oficjalne profile skavenów: podręcznik (bestiariusz), Rogaty Szczur, Imperialny Zwierzyniec.",
+    "refs": [
+      { "src": "under-empire", "page": 32, "from": "New Skaven Bestiary" }
+    ],
+    "see": ["under-wstep", "bestiariusz-skaveni", "rs-oddzialy-skavenow"]
+  }
+]

@@ -576,3 +576,24 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | 20 | Ludojad (BN) | „Haggle 45” wśród Talentów. | Zapisano z uwagą. |
 | 20 | Awatar Ognistej Gęby | „Savvy” (Talent) wśród Cech stworzenia. | Zapisano jako Błyskotliwość. |
 | 2–18 | Rasa, profesje Ludojad i Rzeźnik, Tradycja Wielkiej Paszczy, nosorożnik | Oficjalne odpowiedniki w Archiwach Imperium II z innymi liczbami i nazwami zaklęć. | Warianty (topic); nazwy z Archiwów. |
+
+## The Great Under-Empire (under-empire, fanowski, EN – Big Boss, Ratter)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 4 | Tabela profesji | U czarnych skavenów brak wyniku 86. | Uwaga we wpisie. |
+| 13 | Czarownik Eshin | Poziom 1 ma Status Złoto 1, poziom 2 Srebro 3; schemat Cech skopiowany z Biegacza Ścieków. | Zapisano jak w źródle z uwagą. |
+| 14, 33 | Szary Prorok | Talent „Suffused with Magic” z Enemy in Shadows Companion (s. 78). | Zapisano jako Przesycenie Magią z odsyłaczem. |
+| 15 | Inżynier Spaczenia | „Craftsmen (Engineer)”. | Zapisano jako Wytwórca (Inżynieria). |
+| 23 | Kształtowanie Ciał | Wynik 11–30 „Some Improvements” bez opisu. | Uwaga we wpisie. |
+| 27 | Trująca Krosta | „Poisonous Pustual”. | Poprawiono nazwę. |
+| 31 | Muszkiet spaczeniowy | „Jezail” w tabeli, „Jezzail” w tekście; „Warp=forged” przy kadzielnicy zarazy. | Poprawiono. |
+| 33–34 | Inżynierowie (BN) | „Nimble Fingered” wśród Umiejętności. | Zapisano z uwagą. |
+| 35 | Verminelord | Pisownia „Verminelord”. | Zapisano jako Władca Szczurów z uwagą. |
+| 26–30 | Zaklęcia | 20 zaklęć ma odpowiedniki w Tradycji Spaczenia Nieoficjalnego Grimuaru; Spaczokuta – w fanowskim Ekranie MG. | Warianty (topic), polskie nazwy z Grimuaru. |
+
+## Poprawka nazw (dwarf-empire, kislev, ogre)
+
+| Miejsce | Problem | Rozwiązanie |
+|---|---|---|
+| Talenty i piętna | „Fleet Footed” przetłumaczone jako Szybkobiegacz – oficjalnie to Bardzo Szybki (Szybkobiegacz = Sprinter). | Poprawiono we wszystkich trzech dodatkach. |
