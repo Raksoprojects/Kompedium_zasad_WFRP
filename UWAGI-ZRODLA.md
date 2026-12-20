@@ -597,3 +597,18 @@ Błędy, luki i niejasności znalezione w podręcznikach podczas opracowywania K
 | Miejsce | Problem | Rozwiązanie |
 |---|---|---|
 | Talenty i piętna | „Fleet Footed” przetłumaczone jako Szybkobiegacz – oficjalnie to Bardzo Szybki (Szybkobiegacz = Sprinter). | Poprawiono we wszystkich trzech dodatkach. |
+
+## Elven Civilizations (elven-civ, fanowski, EN – Big Boss, Seraphicus, Ratter)
+
+| Strona | Miejsce | Problem | Rozwiązanie |
+|---|---|---|---|
+| 4 | Tabela profesji leśnych elfów | Wynik 91 przypisany dwóm profesjom (Złodziej i Jeździec Polany). | Uwaga we wpisie. |
+| 3–4 | Avelorn | Pisownia „Averlorn” obok „Avelorn”. | Zapisano jako Avelorn. |
+| 16 | Opiekun Gaju | Brak przecinka: „Impassioned Zeal Magical Sense”. | Rozdzielono. |
+| 19 | Pan (Master) | Schemat Cech wymienia WW na poziomie 1 i 2. | Zapisano jak w źródle z uwagą. |
+| 26 | Siostra Ciernia | Status Brąz na wszystkich poziomach. | Zapisano jak w źródle. |
+| 31 | Jeździec Wiatru | Wyposażenie „Selection of 10 Asrai Arrows (Page, Warhawk Helmet” – urwane. | Zapisano bez urwanego fragmentu. |
+| 44–62 | Bestiariusze | Tekst w cache ma przemieszane kolumny; wartość Żyw. ucięta w tekście kolumnowym. | Pola z tekstu kolumnowego, liczby z cache. |
+| 44 | Wierzchowce latające | Szybkość 2 przy feniksach, orłach, roku i jastrzębiu. | Zapisano z uwagą. |
+| 5–36 | Profesje | Straż Morska, Wojownik Cienia i Mistrz Miecza mają oficjalne wersje w Podręczniku Gracza Wysokich Elfów; Tancerz Wojny, Śpiewak Zaklęć i Jeździec Jastrzębia – w fanowskim Wood Elves (2 ed.). | Warianty (topic). |
+| 37 | Błogosławieństwo Hekarti | Ten sam talent jest w LAWhammer Talents. | Wariant (topic). |

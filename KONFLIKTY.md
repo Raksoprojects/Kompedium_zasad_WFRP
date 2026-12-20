@@ -423,6 +423,57 @@ _Brak._
 - [Fanowskie] **Spaczokuta (Ekran MG fan)** – Ekran MG (fanowski) PL, s. 2 (`Sources/4ed/Fanowskie dodatki/Ekran_MG_WFRP4_PL-2.pdf`)
 - [Fanowskie] **Zalety Spaczokuta, Toksyczna i Dymna (The Great Under-Empire)** – Under Empire (Ratter), s. 32 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`); Under Empire (Ratter), s. 32 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`); Under Empire (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
 
+### rasa-wysokie-elfy
+
+- [Podręcznik główny] **Wysokie Elfy (Asurowie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 27–28 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Oficjalne] **Pochodzenie Wysokich Elfów – Umiejętności i Talenty rasowe wg królestwa** – Wysokie Elfy – Podręcznik Gracza, s. 54 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 55 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Wysokie elfy (Asurowie) – królestwa Ulthuanu (Elven Civilizations)** – Elven Civilizations (Ratter), s. 3 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### rasa-lesne-elfy
+
+- [Podręcznik główny] **Leśne Elfy (Asrai i Eonirowie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 28–30 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Leśne elfy (Asrai) – królestwa Athel Loren (Elven Civilizations)** – Elven Civilizations (Ratter), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### talent-law-blogoslawienstwo-hekarti
+
+- [Fanowskie] **Błogosławieństwo Hekarti (talent, Elven Civilizations)** – Elven Civilizations (Ratter), s. 37 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Błogosławieństwo Hekarti (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### kult-hpg-khaine
+
+- [Oficjalne] **Khaine, Krwaworęki (bóg elfów)** – Wysokie Elfy – Podręcznik Gracza, s. 95 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Kult Khaine’a – Pan Mordu (Elven Civilizations)** – Elven Civilizations (Ratter), s. 38 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`); Elven Civilizations (Ratter), s. 39 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### profesja-hpg-straz-morska
+
+- [Oficjalne] **Straż Morska (Wysokie Elfy)** – Wysokie Elfy – Podręcznik Gracza, s. 64 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 65 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Straż Morska Lothernu (Elven Civilizations)** – Elven Civilizations (Ratter), s. 22 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### profesja-hpg-wojownik-cienia
+
+- [Oficjalne] **Wojownik Cienia** – Wysokie Elfy – Podręcznik Gracza, s. 70 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 71 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Wojownik Cienia (Elven Civilizations)** – Elven Civilizations (Ratter), s. 24 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### profesja-we-spiewak-zaklec
+
+- [Fanowskie] **Śpiewak Zaklęć (Elven Civilizations)** – Elven Civilizations (Ratter), s. 28 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Śpiewak Zaklęć (profesja zaawansowana, 2 ed.)** – Wood Elves, s. 42 (`Sources/4ed/Wood_elves.pdf`)
+
+### profesja-hpg-mistrz-miecza
+
+- [Oficjalne] **Mistrz Miecza (z Hoetha)** – Wysokie Elfy – Podręcznik Gracza, s. 66 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 67 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Mistrz Miecza z Hoethu (Elven Civilizations)** – Elven Civilizations (Ratter), s. 29 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### profesja-we-tancerz-wojny
+
+- [Fanowskie] **Tancerz Wojny (Elven Civilizations)** – Elven Civilizations (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Tancerz Wojny (profesja zaawansowana, 2 ed.)** – Wood Elves, s. 44 (`Sources/4ed/Wood_elves.pdf`)
+
+### profesja-we-jezdziec-jastrzebia
+
+- [Fanowskie] **Jeździec Wojennego Jastrzębia (Elven Civilizations)** – Elven Civilizations (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Jeździec Wojennego Jastrzębia (profesja zaawansowana, 2 ed.)** – Wood Elves, s. 44 (`Sources/4ed/Wood_elves.pdf`)
+
 ### zaklecie-zioniecie
 
 - [Podręcznik główny] **Zionięcie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 244 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -654,11 +705,6 @@ _Brak._
 
 - [Oficjalne] **Wysoka Magia (Qhaysh) – pochodzenie, nauka, Biała Wieża, kult Ishy i Lileath** – Wysokie Elfy – Podręcznik Gracza, s. 76 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 77 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 78 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
 - [Fanowskie] **Wysoka Magia – atrybut Tradycji (Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
-
-### rasa-wysokie-elfy
-
-- [Podręcznik główny] **Wysokie Elfy (Asurowie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 27–28 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Oficjalne] **Pochodzenie Wysokich Elfów – Umiejętności i Talenty rasowe wg królestwa** – Wysokie Elfy – Podręcznik Gracza, s. 54 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 55 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
 
 ### zaklecie-hpg-apoteoza
 
