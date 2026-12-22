@@ -704,3 +704,7 @@ Te same nazwy poprawiono w danych Generatora BN (`professions.json`, `talents.js
 - **Pieszczota Laniph:** PZ 4 w WM (s. 123), PZ 7 w podstawce (s. 250).
 - **Wyssanie życia:** WM (s. 125) nie wspomina o ignorowaniu Bonusu z Wytrzymałości, podstawka (s. 250) tak.
 - **Leczące światło:** podstawka (s. 250) podaje „Bardzo Trudny (−20)”, WM (s. 63) „Bardzo Trudny (−30)”. Bardzo Trudny to −30, więc błąd jest w podstawce.
+
+## Grimuar: urwany opis zaklęcia Umocnienie
+
+W PDF (s. 9) opis kończy się na „Patrz Enemy in Shadows”, bez dalszego ciągu i numeru strony. Wpis `zaklecie-grim-umocnienie` wiernie to powtarza.

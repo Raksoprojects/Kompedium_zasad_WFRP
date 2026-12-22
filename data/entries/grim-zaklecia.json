@@ -273,7 +273,7 @@
     "tags": ["magia prosta", "zaklęcia"],
     "groups": ["magowie"],
     "facts": { "Tradycja": "Magia Prosta", "PZ": "0", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Premia z Siły Woli minut" },
-    "summary": "Zostajesz przepełniony zdolnością czytania wszystkiego (listów, ksiąg, zwojów itd.) znacznie szybciej niż zwykle, przyswajając przy tym tyle samo informacji. Zyskujesz Talent Szybkie czytanie, a każdy +1 PS daje ci dodatkowy poziom tego Talentu.",
+    "summary": "Zostajesz przepełniony zdolnością czytania wszystkiego (listów, ksiąg, zwojów itd.) znacznie szybciej niż zwykle, przyswajając przy tym tyle samo informacji. Zyskujesz Talent Szybkie czytanie, a każdy +1 PS daje ci dodatkowy poziom tego Talentu, aż do jego maksimum.",
     "refs": [
       { "src": "grimuar", "page": 9 }
     ],
@@ -969,7 +969,7 @@
     "tags": ["magia tajemna", "ulgu", "zaklęcia"],
     "groups": ["magowie"],
     "facts": { "Tradycja": "Tradycja Cieni", "PZ": "6", "Zasięg": "Siła Woli metrów", "Cel": "1", "Czas": "Premia z Siły Woli rund" },
-    "summary": "Splatasz Ulgu w delikatne nici, które twój cel nieświadomie w siebie wchłania. Jeśli cel nie zda Wymagającego (+0) Testu Opanowania, weź kość jedności i sprawdź wynik w tabeli. Taki efekt cel odczuwa przez Czas trwania zaklęcia. 1k10 Efekt Otumanienia 1-2 Zbaraniały: Cel nie chce ruszyć się z miejsca i otrzymuje stan Pochwycenie, który zostaje usunięty wraz z końcem zaklęcia. 3-4 Błądzenie: Cel odchodzi w losowo wybranym kierunku z prędkością Marszu.Istnieje 50% szans, że cel traci swoją Akcję i Darmowe Akcje. 5-6 Atak!: Cel atakuje najbliższe stworzenie, przyjaciela czy wroga. Jeśli w zasięgu możliwego ataku nie ma żadnego stworzenia, cel zajmuje dogodną pozycję na następną Turę. 7-9 Zmieszany: Cel otrzymuje stan Oszołomienie, który zostaje usunięty wraz z końcem zaklęcia. Pozycja Embrionalna: Cel zwija się w kłębek na ziemi i przez czas trwania zaklęcia staje się Bezbronnym Celem.",
+    "summary": "Splatasz Ulgu w delikatne nici, które twój cel nieświadomie w siebie wchłania. Jeśli cel nie zda Wymagającego (+0) Testu Opanowania, weź kość jedności i sprawdź wynik w tabeli. Taki efekt cel odczuwa przez Czas trwania zaklęcia. 1k10 Efekt Otumanienia\n\n- 1-2 Zbaraniały: Cel nie chce ruszyć się z miejsca i otrzymuje stan Pochwycenie, który zostaje usunięty wraz z końcem zaklęcia.\n- 3-4 Błądzenie: Cel odchodzi w losowo wybranym kierunku z prędkością Marszu. Istnieje 50% szans, że cel traci swoją Akcję i Darmowe Akcje.\n- 5-6 Atak!: Cel atakuje najbliższe stworzenie, przyjaciela czy wroga. Jeśli w zasięgu możliwego ataku nie ma żadnego stworzenia, cel zajmuje dogodną pozycję na następną Turę.\n- 7-9 Zmieszany: Cel otrzymuje stan Oszołomienie, który zostaje usunięty wraz z końcem zaklęcia.\n- 10 Pozycja Embrionalna: Cel zwija się w kłębek na ziemi i przez czas trwania zaklęcia staje się Bezbronnym Celem.",
     "refs": [
       { "src": "grimuar", "page": 17 }
     ],
@@ -2078,7 +2078,7 @@
     "tags": ["magia chaosu", "slaanesh", "zaklęcia"],
     "groups": ["kultysci-chaosu", "slaanesh"],
     "facts": { "Tradycja": "Tradycja Slaanesha", "PZ": "12", "Zasięg": "Siła Woli metrów", "Cel": "Specjalny", "Czas": "Specjalny" },
-    "summary": "Przywołujesz plugawe energie, które wystrzeliwują ku pojedynczemu żywemu stworzeniu, sprawiając, że mutuje ono w obrzydliwy sposób. Twojemu celowi przysługuje Ciężki (-20) Test Opanowania, by oprzeć się działaniu zaklęcia. Jeśli go nie zda, wyrastają na nim potworne narośla: zniekształcone usta, dłonie, oczy, nogi i inne kończyny. Liczy się to jako Poważny Wpływ Zepsucia. Na początku każdej Rundy po rzuceniu zaklęcia rzuć 1k10 i sprawdź w poniższej tabeli dalsze efekty: 1k10 Efekt Cielesnej Klątwy w Tej Rundzie 1-3 Narośla z tłuszczu, ścięgien i mięśni wystrzeliwują z ofiary na 2 metry w losowym kierunku. 4-6 Macka wystrzeliwuje na 1k10+2 metry w losowym kierunku. Dotyka wszystkich na swojej drodze. 7-9 W tej Rundzie nic się nie dzieje. Cel przestaje rosnąć, jeśli zda Ciężki (-20) Test Opanowania. Rosnący cel przemieszcza się o 2k10 metrów w losowym kierunku. Patrz tabela Rozrzutu (s. 163). Każdemu żywemu stworzeniu, które zetknie się z jedną z narośli lub macek, przysługuje Wymagający (+0) Test Uniku, by się wywinąć. Jeśli go nie zda, ofiara zostaje zaduszona mięsem i zyskuje +2 Stany Pochwycenie (o Sile równej Twojej Sile Woli). Dopóki jest unieruchomiona, nowa ofiara podlega zasadom Tonięcia i Duszenia się (WFRP4, s. 181). Za każdą Rundę, w której Twój pierwotny cel rośnie, zyskuje on jeden poziom Talentu Twardziel . Gdy osiągnie maksymalny poziom Talentu Twardziel, na koniec każdej kolejnej Rundy musi zdawać Przeciętny (+20) Test Odporności, inaczej doznaje śmiertelnego zawału serca. Skutki klątwy są trwałe, dopóki nie zostanie ona zdjęta. Dopóki działa na niego to zaklęcie, pierwotny cel liczy się jako Bezbronny Cel. Ofiara rośnie i rośnie, dopóki nie zda Testu Opanowania, nie zginie albo klątwa nie zostanie zdjęta przez kogoś z Talentem Zdjęcie Klątwy. W przeciwnym razie stworzenie skazane jest na krótkie życie w męce. Jeśli klątwa zostanie zdjęta, ofiara zyskuje 1 punkt Zepsucia Psychicznego z powodu przeżytej traumy i otrzymuje 1k10 Stanów Zmęczenie.",
+    "summary": "Przywołujesz plugawe energie, które wystrzeliwują ku pojedynczemu żywemu stworzeniu, sprawiając, że mutuje ono w obrzydliwy sposób. Twojemu celowi przysługuje Ciężki (-20) Test Opanowania, by oprzeć się działaniu zaklęcia. Jeśli go nie zda, wyrastają na nim potworne narośla: zniekształcone usta, dłonie, oczy, nogi i inne kończyny. Liczy się to jako Poważny Wpływ Zepsucia. Na początku każdej Rundy po rzuceniu zaklęcia rzuć 1k10 i sprawdź w poniższej tabeli dalsze efekty: 1k10 Efekt Cielesnej Klątwy w Tej Rundzie\n\n- 1-3 Narośla z tłuszczu, ścięgien i mięśni wystrzeliwują z ofiary na 2 metry w losowym kierunku.\n- 4-6 Macka wystrzeliwuje na 1k10+2 metry w losowym kierunku. Dotyka wszystkich na swojej drodze.\n- 7-9 W tej Rundzie nic się nie dzieje. Cel przestaje rosnąć, jeśli zda Ciężki (-20) Test Opanowania.\n- 10 Rosnący cel przemieszcza się o 2k10 metrów w losowym kierunku. Patrz tabela Rozrzutu (s. 163).\n\nKażdemu żywemu stworzeniu, które zetknie się z jedną z narośli lub macek, przysługuje Wymagający (+0) Test Uniku, by się wywinąć. Jeśli go nie zda, ofiara zostaje zaduszona mięsem i zyskuje +2 Stany Pochwycenie (o Sile równej Twojej Sile Woli). Dopóki jest unieruchomiona, nowa ofiara podlega zasadom Tonięcia i Duszenia się (WFRP4, s. 181). Za każdą Rundę, w której Twój pierwotny cel rośnie, zyskuje on jeden poziom Talentu Twardziel . Gdy osiągnie maksymalny poziom Talentu Twardziel, na koniec każdej kolejnej Rundy musi zdawać Przeciętny (+20) Test Odporności, inaczej doznaje śmiertelnego zawału serca. Skutki klątwy są trwałe, dopóki nie zostanie ona zdjęta. Dopóki działa na niego to zaklęcie, pierwotny cel liczy się jako Bezbronny Cel. Ofiara rośnie i rośnie, dopóki nie zda Testu Opanowania, nie zginie albo klątwa nie zostanie zdjęta przez kogoś z Talentem Zdjęcie Klątwy. W przeciwnym razie stworzenie skazane jest na krótkie życie w męce. Jeśli klątwa zostanie zdjęta, ofiara zyskuje 1 punkt Zepsucia Psychicznego z powodu przeżytej traumy i otrzymuje 1k10 Stanów Zmęczenie.",
     "refs": [
       { "src": "grimuar", "page": 34 }
     ],
@@ -2620,7 +2620,7 @@
     "tags": ["skaveni", "spaczeń", "zaklęcia"],
     "groups": ["skaveni"],
     "facts": { "Tradycja": "Tradycja Spaczenia", "PZ": "2", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Premia z Siły Woli minut" },
-    "summary": "Stajesz się tak lekki jak kawałek drewna balsa, dzięki czemu możesz stąpać po powierzchni cieczy — wody, ścieków czy oleju — jakby były stałym gruntem. Piszczenie Poziom Zaklęcia: 12 Zasięg: Ty Cel: Obszar (Siła Woli metrów) Czas: Premia z Siły Woli godzin Uwalniasz sieć obłędu ze Spaczenia, wypaczając umysły wszystkich w Obszarze. Wszystkie humanoidy niebędące Skavenami w zasięgu muszą zdać Wymagający (+0) Test Opanowania, inaczej stoczą się do poziomu bezmyślnej, szczuropodobnej hordy, instynktownie pomagającej wszystkim Skavenom, a Tobie w szczególności. Gromadzą się wokół Ciebie jako przyboczni, wykonują Twoje proste polecenia i atakują Twoich wrogów rękami oraz zębami. Cele tracą zdolność mowy i porozumiewają się gestami i szczurzym piskiem, od którego zaklęcie wzięło swoją nazwę. Gdy zaklęcie się kończy, cele rozpierzchają się i uciekają, wracając do normalnego stanu w ciągu 1k10 minut. Zyskują Stan Zmęczenie i muszą wykonać Test na Zepsucie (Poważne).",
+    "summary": "Stajesz się tak lekki jak kawałek drewna balsa, dzięki czemu możesz stąpać po powierzchni cieczy — wody, ścieków czy oleju — jakby były stałym gruntem.",
     "refs": [
       { "src": "grimuar", "page": 42 }
     ],
@@ -3364,7 +3364,7 @@
     "tags": ["zielonoskórzy", "zaklęcia"],
     "groups": ["zielonoskorzy"],
     "facts": { "Tradycja": "Tradycja Wielkiego Waaagh!", "PZ": "14", "Zasięg": "Siła Woli metrów", "Cel": "Obszar (Specjalny)", "Czas": "Premia z Siły Woli rund" },
-    "summary": "Wznosisz ramiona ku niebu i dziko gestykulujesz. Pojawia się wszechmocna zielona stopa Gorka i rozpoczyna niebezpieczny pochód tupania. Gdy stopa pojawia się po raz pierwszy, efekt jest dokładnie taki sam jak przy zaklęciu Chrupot. Obszar stopy ma 6 metrów długości i 4 metry szerokości, a rozmieszczasz go wedle uznania. Wszystkie cele otrzymują magiczny pocisk o Obrażeniach +12 i zyskują Stan Powalenie . Na początku każdej kolejnej Rundy, aż zaklęcie się skończy, rzuć na tabeli reakcji Gorka: 1k10 Stopa Gorka 1 Gork „potyka się”i depcze Ciebie! Gork „potyka się”i depcze Twoich zielonoskórych sojuszników! MG losowo ustala pierwszy cel. 3-6 Gorkowi się nudzi i odchodzi w losowym kierunku. Stopa porusza się tak, jakby należała do istoty tytanicznych rozmiarów. MG ustala wszelkie inne skutki (takie jak zmiażdżeni wieśniacy, roztratowane domy, przewrócona wieża itp.). Jeśli na drodze stopy znajdą się jakiekolwiek takie cele, istnieje 33% szans, że zostaną zniszczone przez rozszalałą stopę. 7-10 Gork depcze innego z Twoich wrogów, wybranego losowo.",
+    "summary": "Wznosisz ramiona ku niebu i dziko gestykulujesz. Pojawia się wszechmocna zielona stopa Gorka i rozpoczyna niebezpieczny pochód tupania. Gdy stopa pojawia się po raz pierwszy, efekt jest dokładnie taki sam jak przy zaklęciu Chrupot. Obszar stopy ma 6 metrów długości i 4 metry szerokości, a rozmieszczasz go wedle uznania. Wszystkie cele otrzymują magiczny pocisk o Obrażeniach +12 i zyskują Stan Powalenie . Na początku każdej kolejnej Rundy, aż zaklęcie się skończy, rzuć na tabeli reakcji Gorka: 1k10 Stopa Gorka\n\n- 1 Gork „potyka się” i depcze Ciebie!\n- 2 Gork „potyka się” i depcze Twoich zielonoskórych sojuszników! MG losowo ustala pierwszy cel.\n- 3-6 Gorkowi się nudzi i odchodzi w losowym kierunku. Stopa porusza się tak, jakby należała do istoty tytanicznych rozmiarów. MG ustala wszelkie inne skutki (takie jak zmiażdżeni wieśniacy, roztratowane domy, przewrócona wieża itp.). Jeśli na drodze stopy znajdą się jakiekolwiek takie cele, istnieje 33% szans, że zostaną zniszczone przez rozszalałą stopę.\n- 7-10 Gork depcze innego z Twoich wrogów, wybranego losowo.",
     "refs": [
       { "src": "grimuar", "page": 52 }
     ],
@@ -4073,5 +4073,20 @@
       { "src": "grimuar" }
     ],
     "see": ["grim-korekty-magii"]
+  },
+  {
+    "id": "zaklecie-grim-piszczenie",
+    "title": "Piszczenie (Tradycja Spaczenia – Grimuar)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-grim-piszczenie",
+    "tags": ["skaveni", "spaczeń", "zaklęcia"],
+    "groups": ["skaveni"],
+    "facts": { "Tradycja": "Tradycja Spaczenia", "PZ": "12", "Zasięg": "Ty", "Cel": "Obszar (Siła Woli metrów)", "Czas": "Premia z Siły Woli godzin" },
+    "summary": "Uwalniasz sieć obłędu ze Spaczenia, wypaczając umysły wszystkich w Obszarze. Wszystkie humanoidy niebędące Skavenami w zasięgu muszą zdać Wymagający (+0) Test Opanowania, inaczej stoczą się do poziomu bezmyślnej, szczuropodobnej hordy, instynktownie pomagającej wszystkim Skavenom, a Tobie w szczególności. Gromadzą się wokół Ciebie jako przyboczni, wykonują Twoje proste polecenia i atakują Twoich wrogów rękami oraz zębami. Cele tracą zdolność mowy i porozumiewają się gestami i szczurzym piskiem, od którego zaklęcie wzięło swoją nazwę. Gdy zaklęcie się kończy, cele rozpierzchają się i uciekają, wracając do normalnego stanu w ciągu 1k10 minut. Zyskują Stan Zmęczenie i muszą wykonać Test na Zepsucie (Poważne).",
+    "refs": [
+      { "src": "grimuar", "page": 42, "from": "Piszczenie" }
+    ],
+    "see": ["grim-tradycja-spaczenia"]
   }
 ]
