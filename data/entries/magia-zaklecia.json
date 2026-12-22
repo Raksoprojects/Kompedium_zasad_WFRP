@@ -873,7 +873,8 @@
     "facts": { "Tradycja": "Cieni", "PZ": "8", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Cel **niewidzialny**: bez Percepcji Magicznej – nie do wykrycia; z nią – Wymagający Test Percepcji, by wyczuć obecność (bez położenia). Przerywa głośny dźwięk lub atak.",
     "refs": [
-      { "src": "core", "page": 244, "pageEnd": 245, "from": "Całun niewidzialności PZ:", "to": "Dusiciel PZ:" }
+      { "src": "core", "page": 244, "pageEnd": 245, "from": "Całun niewidzialności PZ:", "to": "Dusiciel PZ:" },
+      { "src": "wm", "page": 110, "from": "Całun niewidzialności PZ:", "to": "Cienisty zagajnik PZ:" }
     ],
     "see": ["tradycja-cieni"]
   },
@@ -887,7 +888,8 @@
     "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Cienie duszą cel: **1 Zmęczenie**, nie mówi, zasady **Duszenia** (s. 181).",
     "refs": [
-      { "src": "core", "page": 245, "from": "Dusiciel PZ:", "to": "Sobowtór PZ:" }
+      { "src": "core", "page": 245, "from": "Dusiciel PZ:", "to": "Sobowtór PZ:" },
+      { "src": "wm", "page": 110, "from": "Dusiciel PZ:", "to": "Głębokie kieszenie PZ:" }
     ],
     "see": ["tradycja-cieni"]
   },
@@ -901,7 +903,8 @@
     "facts": { "Tradycja": "Cieni", "PZ": "10", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Inteligencji" },
     "summary": "Przybierasz wygląd **znanego humanoida**; z Percepcją Magiczną – Trudny (−10) Test Percepcji, by wyczuć fortel; prawdziwa forma widoczna tylko po rozproszeniu.",
     "refs": [
-      { "src": "core", "page": 245, "from": "Sobowtór PZ:", "to": "Iluzja PZ:" }
+      { "src": "core", "page": 245, "from": "Sobowtór PZ:", "to": "Iluzja PZ:" },
+      { "src": "wm", "page": 112, "from": "Sobowtór PZ:", "to": "Strefa zamętu PZ:" }
     ],
     "see": ["tradycja-cieni"]
   },
@@ -915,7 +918,8 @@
     "facts": { "Tradycja": "Cieni", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Inicjatywy)", "Czas": "Liczba minut równa Sile Woli" },
     "summary": "**Statyczna iluzja** w promieniu BI m; z Percepcją Magiczną – Trudny (−10) Test Percepcji; ruch iluzji – Akcja + Trudny (−20) Test Splatania.",
     "refs": [
-      { "src": "core", "page": 245, "from": "Iluzja PZ:", "to": "Krok przez cienie PZ:" }
+      { "src": "core", "page": 245, "from": "Iluzja PZ:", "to": "Krok przez cienie PZ:" },
+      { "src": "wm", "page": 111, "from": "Iluzja PZ:", "to": "Jama Tarnusa PZ:" }
     ],
     "see": ["tradycja-cieni"]
   },
@@ -929,7 +933,8 @@
     "facts": { "Tradycja": "Cieni", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Rzucający", "Czas": "Natychmiast" },
     "summary": "Teleport przez Eter do **SW metrów**; wrogowie Związani z tobą (teraz lub po pojawieniu się) – **Zaskoczeni**.",
     "refs": [
-      { "src": "core", "page": 245, "from": "Krok przez cienie PZ:", "to": "Luka w pamięci PZ:" }
+      { "src": "core", "page": 245, "from": "Krok przez cienie PZ:", "to": "Luka w pamięci PZ:" },
+      { "src": "wm", "page": 111, "from": "Krok przez cienie PZ:" }
     ],
     "see": ["tradycja-cieni"]
   },
@@ -943,7 +948,8 @@
     "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "1 metr", "Cel": "1", "Czas": "Liczba minut równa Sile Woli" },
     "summary": "Cel traci pamięć na czas zaklęcia; potem Przeciętny (+20) Test Int albo **utrata trwała** (do rozproszenia).",
     "refs": [
-      { "src": "core", "page": 245, "from": "Luka w pamięci PZ:", "to": "Rumak z cieni PZ:" }
+      { "src": "core", "page": 245, "from": "Luka w pamięci PZ:", "to": "Rumak z cieni PZ:" },
+      { "src": "wm", "page": 111, "from": "Luka w pamięci PZ:", "to": "Materia cienia PZ:" }
     ],
     "see": ["tradycja-cieni"]
   },
@@ -985,7 +991,8 @@
     "facts": { "Tradycja": "Metalu", "PZ": "9", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Specjalny", "Czas": "Liczba minut równa Sile Woli" },
     "summary": "Metalowy przedmiot: **+1 Zaleta lub −1 Wada** (+1 za 2 PS) na czas zaklęcia.",
     "refs": [
-      { "src": "core", "page": 246, "from": "Kuźnia Chamonu PZ:", "to": "Lśniąca szata PZ:" }
+      { "src": "core", "page": 246, "from": "Kuźnia Chamonu PZ:", "to": "Lśniąca szata PZ:" },
+      { "src": "wm", "page": 74, "from": "Kuźnia Chamonu PZ:", "to": "Lśniąca szata PZ:" }
     ],
     "see": ["tradycja-metalu"]
   },
@@ -999,7 +1006,8 @@
     "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Wytrzymałości" },
     "summary": "Cecha **Ochrona (9+)** przeciw atakom i czarom; każdy odparty atak poprawia ją o 1 (do 3+).",
     "refs": [
-      { "src": "core", "page": 246, "from": "Lśniąca szata PZ:", "to": "Pancerz z ołowiu PZ:" }
+      { "src": "core", "page": 246, "from": "Lśniąca szata PZ:", "to": "Pancerz z ołowiu PZ:" },
+      { "src": "wm", "page": 74, "from": "Lśniąca szata PZ:", "to": "Meteorytowy pancerz PZ:" }
     ],
     "see": ["tradycja-metalu"]
   },
@@ -1013,7 +1021,8 @@
     "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Wszyscy w promieniu BSW m: **Przeciążenie +2 stopnie** albo **ignorują Przeciążenie**.",
     "refs": [
-      { "src": "core", "page": 246, "from": "Pancerz z ołowiu PZ:", "to": "Przekształcenie metalu PZ:" }
+      { "src": "core", "page": 246, "from": "Pancerz z ołowiu PZ:", "to": "Przekształcenie metalu PZ:" },
+      { "src": "wm", "page": 75, "from": "Pancerz z ołowiu PZ:", "to": "Powielenie Levorga PZ:" }
     ],
     "see": ["tradycja-metalu"]
   },
@@ -1041,7 +1050,8 @@
     "facts": { "Tradycja": "Metalu", "PZ": "12", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Cele w promieniu BSW m: **magiczny pocisk +BSW** (ignoruje BWt), **Ogłuszenie, Oszołomienie, Oślepienie**, +1 PP, **Duszenie**; zmarły zostaje złotym posągiem.",
     "refs": [
-      { "src": "core", "page": 246, "from": "Transmutacja Chamonu PZ:", "to": "Tygiel Chamonu PZ:" }
+      { "src": "core", "page": 246, "from": "Transmutacja Chamonu PZ:", "to": "Tygiel Chamonu PZ:" },
+      { "src": "wm", "page": 76, "from": "Transmutacja Chamonu PZ:", "to": "Tygiel Chamonu PZ:" }
     ],
     "see": ["tradycja-metalu"]
   },
@@ -1055,7 +1065,8 @@
     "facts": { "Tradycja": "Metalu", "PZ": "7", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast" },
     "summary": "Niemagiczny metalowy przedmiot **topi się**: trzymany – wypada; noszony – magiczny pocisk **+BSW** (ignoruje BWt). Metal zachowuje wartość.",
     "refs": [
-      { "src": "core", "page": 246, "from": "Tygiel Chamonu PZ:", "to": "Umagicznienie broni PZ:" }
+      { "src": "core", "page": 246, "from": "Tygiel Chamonu PZ:", "to": "Umagicznienie broni PZ:" },
+      { "src": "wm", "page": 76, "from": "Tygiel Chamonu PZ:", "to": "Przekształcenie metalu PZ:" }
     ],
     "see": ["tradycja-metalu"]
   },
@@ -1069,7 +1080,8 @@
     "facts": { "Tradycja": "Metalu", "PZ": "6", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Broń: **Magiczna**, **Niełamliwa**, **+BSW Obrażeń**; +1 Zaleta lub −1 Wada za 3 PS.",
     "refs": [
-      { "src": "core", "page": 246, "pageEnd": 247, "from": "Umagicznienie broni PZ:", "to": "Złoto głupców PZ:" }
+      { "src": "core", "page": 246, "pageEnd": 247, "from": "Umagicznienie broni PZ:", "to": "Złoto głupców PZ:" },
+      { "src": "wm", "page": 77, "from": "Umagicznienie broni PZ:", "to": "Złota klatka PZ:" }
     ],
     "see": ["tradycja-metalu"]
   },
@@ -1083,7 +1095,8 @@
     "facts": { "Tradycja": "Metalu", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba minut równa Sile Woli" },
     "summary": "Metalowe części przedmiotu stają się **prawdziwym złotem** na czas zaklęcia (psuje broń, obciąża pancerz…).",
     "refs": [
-      { "src": "core", "page": 247, "from": "Złoto głupców PZ:", "to": "Tradycja Niebios" }
+      { "src": "core", "page": 247, "from": "Złoto głupców PZ:", "to": "Tradycja Niebios" },
+      { "src": "wm", "page": 77, "from": "Złoto głupców PZ:", "to": "Złoty dotyk PZ:" }
     ],
     "see": ["tradycja-metalu"]
   },
@@ -1097,7 +1110,8 @@
     "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast" },
     "summary": "**Magiczny pocisk +10** i **1 Oślepienie**.",
     "refs": [
-      { "src": "core", "page": 247, "from": "Błyskawica T’Essli PZ:", "to": "Kometa Kasandory PZ:" }
+      { "src": "core", "page": 247, "from": "Błyskawica T’Essli PZ:", "to": "Kometa Kasandory PZ:" },
+      { "src": "wm", "page": 98, "from": "Błyskawica T’Essli PZ:", "to": "Burza Shemtek PZ:" }
     ],
     "see": ["tradycja-niebios"]
   },
@@ -1111,7 +1125,8 @@
     "facts": { "Tradycja": "Niebios", "PZ": "10", "Zasięg": "Liczba metrów równa Inicjatywie", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Inicjatywy)", "Czas": "Specjalny" },
     "summary": "Wybierasz punkt; na koniec następnej Rundy Przeciętny (+20) Test Percepcji koryguje trafienie (±BI m za PS). **Magiczny pocisk +12** w promieniu BI m, **Powalenie** i **Podpalenie**.",
     "refs": [
-      { "src": "core", "page": 247, "from": "Kometa Kasandory PZ:", "to": "Łaska losu PZ:" }
+      { "src": "core", "page": 247, "from": "Kometa Kasandory PZ:", "to": "Łaska losu PZ:" },
+      { "src": "wm", "page": 99, "from": "Kometa Kasandory PZ:", "to": "Łaska losu PZ:" }
     ],
     "see": ["tradycja-niebios"]
   },
@@ -1125,7 +1140,8 @@
     "facts": { "Tradycja": "Niebios", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Inicjatywy)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Szczęście sojuszników w promieniu BI m trafia do **wspólnej puli** (kto pierwszy, ten lepszy); po zaklęciu rozdzielasz resztę.",
     "refs": [
-      { "src": "core", "page": 247, "pageEnd": 248, "from": "Łaska losu PZ:", "to": "Niebiańska tarcza PZ:" }
+      { "src": "core", "page": 247, "pageEnd": 248, "from": "Łaska losu PZ:", "to": "Niebiańska tarcza PZ:" },
+      { "src": "wm", "page": 99, "from": "Łaska losu PZ:", "to": "Mistral ze stratosfery PZ:" }
     ],
     "see": ["tradycja-niebios"]
   },
@@ -1139,7 +1155,8 @@
     "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "**PP = PS Testu** przeciw atakom wręcz na wszystkich lokacjach; atakujący metalową bronią – **BSW Obrażeń**.",
     "refs": [
-      { "src": "core", "page": 248, "from": "Niebiańska tarcza PZ:", "to": "Pod nieszczęśliwą gwiazdą PZ:" }
+      { "src": "core", "page": 248, "from": "Niebiańska tarcza PZ:", "to": "Pod nieszczęśliwą gwiazdą PZ:" },
+      { "src": "wm", "page": 100, "from": "Niebiańska tarcza PZ:" }
     ],
     "see": ["tradycja-niebios"]
   },
@@ -1153,7 +1170,8 @@
     "facts": { "Tradycja": "Niebios", "PZ": "7", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy" },
     "summary": "Wydajesz **swoje Szczęście**, by zmusić cel do **przerzutu** Testu.",
     "refs": [
-      { "src": "core", "page": 248, "from": "Pod nieszczęśliwą gwiazdą PZ:", "to": "Pierwsze proroctwo Amul PZ:" }
+      { "src": "core", "page": 248, "from": "Pod nieszczęśliwą gwiazdą PZ:", "to": "Pierwsze proroctwo Amul PZ:" },
+      { "src": "wm", "page": 100, "from": "Pod nieszczęśliwą gwiazdą PZ:", "to": "Projekcja astralna PZ:" }
     ],
     "see": ["tradycja-niebios"]
   },
@@ -1167,7 +1185,8 @@
     "facts": { "Tradycja": "Niebios", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy" },
     "summary": "**+1 Punkt Szczęścia** (+1 za 2 PS); niewykorzystane przepadają.",
     "refs": [
-      { "src": "core", "page": 248, "from": "Pierwsze proroctwo Amul PZ:", "to": "Drugie proroctwo Amul PZ:" }
+      { "src": "core", "page": 248, "from": "Pierwsze proroctwo Amul PZ:", "to": "Drugie proroctwo Amul PZ:" },
+      { "src": "wm", "page": 100, "from": "Pierwsze proroctwo Amul PZ:", "to": "Pod nieszczęśliwą gwiazdą PZ:" }
     ],
     "see": ["tradycja-niebios"]
   },
@@ -1181,7 +1200,8 @@
     "facts": { "Tradycja": "Niebios", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy" },
     "summary": "**+Szczęście = PS** Testu (+1 za 2 PS); niewykorzystane przepadają.",
     "refs": [
-      { "src": "core", "page": 248, "from": "Drugie proroctwo Amul PZ:", "to": "Trzecie proroctwo Amul PZ:" }
+      { "src": "core", "page": 248, "from": "Drugie proroctwo Amul PZ:", "to": "Trzecie proroctwo Amul PZ:" },
+      { "src": "wm", "page": 99, "from": "Drugie proroctwo Amul PZ:", "to": "Fantastyczna przezorność PZ:" }
     ],
     "see": ["tradycja-niebios"]
   },
@@ -1195,7 +1215,8 @@
     "facts": { "Tradycja": "Niebios", "PZ": "12", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Inicjatywy" },
     "summary": "**+1 Punkt Przeznaczenia** na czas zaklęcia.",
     "refs": [
-      { "src": "core", "page": 248, "from": "Trzecie proroctwo Amul PZ:", "to": "Tradycja Ognia" }
+      { "src": "core", "page": 248, "from": "Trzecie proroctwo Amul PZ:", "to": "Tradycja Ognia" },
+      { "src": "wm", "page": 101, "from": "Trzecie proroctwo Amul PZ:", "to": "Wróżba PZ:" }
     ],
     "see": ["tradycja-niebios"]
   },
@@ -1223,7 +1244,8 @@
     "facts": { "Tradycja": "Ognia", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "**Strach (1)** i 1 poziom Talentu **Wódz** (+1 do jednego z nich za 2 PS); **+10 do Rzucania i Splatania Aqshy**.",
     "refs": [
-      { "src": "core", "page": 248, "from": "Ognista korona PZ:", "to": "Oczyszczający płomień PZ:" }
+      { "src": "core", "page": 248, "from": "Ognista korona PZ:", "to": "Oczyszczający płomień PZ:" },
+      { "src": "wm", "page": 136, "from": "Ognista korona PZ:", "to": "Ognisty posmak PZ:" }
     ],
     "see": ["tradycja-ognia"]
   },
@@ -1237,7 +1259,8 @@
     "facts": { "Tradycja": "Ognia", "PZ": "10", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Obszar BSW m staje w ogniu: istoty **Podpalenie = PS**; **wypala spaczeń i przedmioty Chaosu** (podtrzymanie: Wymagający Test Splatania; mały kawałek ~10 − BSW Rund, większy ×2, artefakt – godziny).",
     "refs": [
-      { "src": "core", "page": 248, "from": "Oczyszczający płomień PZ:", "to": "Płomienna zasłona PZ:" }
+      { "src": "core", "page": 248, "from": "Oczyszczający płomień PZ:", "to": "Płomienna zasłona PZ:" },
+      { "src": "wm", "page": 135, "from": "Oczyszczający płomień PZ:", "to": "Gorejący miecz Rhuin PZ:" }
     ],
     "see": ["tradycja-ognia"]
   },
@@ -1251,7 +1274,8 @@
     "facts": { "Tradycja": "Ognia", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (specjalny)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "**Ściana ognia** BSW m × 1 m (+BSW m za 2 PS); przechodzący – **Podpalenie** i Obrażenia BSW (magiczny pocisk).",
     "refs": [
-      { "src": "core", "page": 248, "pageEnd": 249, "from": "Płomienna zasłona PZ:", "to": "Pożoga zagłady U’zhula PZ:" }
+      { "src": "core", "page": 248, "pageEnd": 249, "from": "Płomienna zasłona PZ:", "to": "Pożoga zagłady U’zhula PZ:" },
+      { "src": "wm", "page": 136, "from": "Płomienna zasłona PZ:" }
     ],
     "see": ["tradycja-ognia"]
   },
@@ -1279,7 +1303,8 @@
     "facts": { "Tradycja": "Ognia", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiast" },
     "summary": "Dotyk: leczy **1k10 Ran**, usuwa Krwawienie, rany się nie zakażają; cel spoza Ognia – Wymagający Test Opanowania (krzyk), **−6 PS** = Utrata Przytomności na 1k10 h i blizna na całe życie.",
     "refs": [
-      { "src": "core", "page": 249, "from": "Przypalenie PZ:", "to": "Tarcza Aqshy PZ:" }
+      { "src": "core", "page": 249, "from": "Przypalenie PZ:", "to": "Tarcza Aqshy PZ:" },
+      { "src": "wm", "page": 137, "from": "Przypalenie PZ:", "to": "Tarcza Aqshy PZ:" }
     ],
     "see": ["tradycja-ognia"]
   },
@@ -1307,7 +1332,8 @@
     "facts": { "Tradycja": "Ognia", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Sojusznicy w promieniu BSW m tracą **Panikę i Zmęczenie** i zyskują +1 poziom **Musztry, Nieustraszonego, Walecznego Serca**.",
     "refs": [
-      { "src": "core", "page": 249, "from": "Żar serc PZ:", "to": "Tradycja Śmierci" }
+      { "src": "core", "page": 249, "from": "Żar serc PZ:", "to": "Tradycja Śmierci" },
+      { "src": "wm", "page": 137, "from": "Żar serc PZ:", "to": "Prażący gorąc PZ:" }
     ],
     "see": ["tradycja-ognia"]
   },
@@ -1321,7 +1347,8 @@
     "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Natychmiast" },
     "summary": "Dotyk celu z **0 Żywotności i ≥2 Ranami Krytycznymi** = natychmiastowa śmierć; nie da się go ożywić jako nieumarłego.",
     "refs": [
-      { "src": "core", "page": 249, "from": "Dotyk śmierci PZ:", "to": "Kosa żniwiarza PZ:" }
+      { "src": "core", "page": 249, "from": "Dotyk śmierci PZ:", "to": "Kosa żniwiarza PZ:" },
+      { "src": "wm", "page": 122, "from": "Dotyk śmierci PZ:", "to": "Dziki krewniak Zandoxa PZ:" }
     ],
     "see": ["tradycja-smierci"]
   },
@@ -1363,7 +1390,8 @@
     "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Dotyk zwłok sprzed **≤ doby** – rozmawiasz z duszą; nie musi odpowiadać, ale **zmarli nie kłamią**.",
     "refs": [
-      { "src": "core", "page": 249, "pageEnd": 250, "from": "Ostatnie słowa PZ:", "to": "Pieszczota Laniph PZ:" }
+      { "src": "core", "page": 249, "pageEnd": 250, "from": "Ostatnie słowa PZ:", "to": "Pieszczota Laniph PZ:" },
+      { "src": "wm", "page": 123, "from": "Ostatnie słowa PZ:" }
     ],
     "see": ["tradycja-smierci"]
   },
@@ -1391,7 +1419,8 @@
     "facts": { "Tradycja": "Śmierci", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast" },
     "summary": "Cele w promieniu BSW m: **+1 Panika**; dla **Ożywieńców** – pocisk **+10 ignorujący BWt i PP**.",
     "refs": [
-      { "src": "core", "page": 250, "from": "Posłaniec śmierci PZ:", "to": "Purpurowy całun PZ:" }
+      { "src": "core", "page": 250, "from": "Posłaniec śmierci PZ:", "to": "Purpurowy całun PZ:" },
+      { "src": "wm", "page": 124, "from": "Posłaniec śmierci PZ:", "to": "Posmak śmierci PZ:" }
     ],
     "see": ["tradycja-smierci"]
   },
@@ -1405,7 +1434,8 @@
     "facts": { "Tradycja": "Śmierci", "PZ": "9", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "**PP = BSW** na wszystkich lokacjach i **Strach (1)** (+1 za 2 PS).",
     "refs": [
-      { "src": "core", "page": 250, "from": "Purpurowy całun PZ:", "to": "Wyssanie życia PZ:" }
+      { "src": "core", "page": 250, "from": "Purpurowy całun PZ:", "to": "Wyssanie życia PZ:" },
+      { "src": "wm", "page": 124, "from": "Purpurowy całun PZ:", "to": "Telepatia PZ:" }
     ],
     "see": ["tradycja-smierci"]
   },
@@ -1433,7 +1463,8 @@
     "facts": { "Tradycja": "Światła", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba minut równa Inteligencji" },
     "summary": "Cel **ignoruje ujemne modyfikatory myślenia** (Stany, mutacje umysłu, Psychologia…) przez Int minut.",
     "refs": [
-      { "src": "core", "page": 250, "from": "Jasność umysłu PZ:", "to": "Leczące światło PZ:" }
+      { "src": "core", "page": 250, "from": "Jasność umysłu PZ:", "to": "Leczące światło PZ:" },
+      { "src": "wm", "page": 62, "from": "Jasność umysłu PZ:", "to": "Kamienny atak PZ:" }
     ],
     "see": ["tradycja-swiatla"]
   },
@@ -1461,7 +1492,8 @@
     "facts": { "Tradycja": "Światła", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "**+20 do Inteligencji i Inicjatywy**.",
     "refs": [
-      { "src": "core", "page": 250, "from": "Natchnienie PZ:", "to": "Ochrona Phâ PZ:" }
+      { "src": "core", "page": 250, "from": "Natchnienie PZ:", "to": "Ochrona Phâ PZ:" },
+      { "src": "wm", "page": 63, "from": "Natchnienie PZ:", "to": "Natychmiastowy bibliotekarz Meissnera PZ:" }
     ],
     "see": ["tradycja-swiatla"]
   },
@@ -1475,7 +1507,8 @@
     "facts": { "Tradycja": "Światła", "PZ": "10", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Aura o promieniu BSW m: istoty **Demoniczne, Ożywieńcy, zmutowani** i z PZ > BWt+BSW **nie wejdą**; obecni w środku – **Panika**; nikt w środku **nie zdobywa PZ**.",
     "refs": [
-      { "src": "core", "page": 250, "from": "Ochrona Phâ PZ:", "to": "Rozbłysk PZ:" }
+      { "src": "core", "page": 250, "from": "Ochrona Phâ PZ:", "to": "Rozbłysk PZ:" },
+      { "src": "wm", "page": 63, "from": "Ochrona Phâ PZ:", "to": "Oczyszczające światło PZ:" }
     ],
     "see": ["tradycja-swiatla"]
   },
@@ -1489,7 +1522,8 @@
     "facts": { "Tradycja": "Światła", "PZ": "5", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Rzucający", "Czas": "Natychmiast" },
     "summary": "Patrzący na ciebie (poza magami Światła): **Oślepienie = PS** Testu.",
     "refs": [
-      { "src": "core", "page": 250, "pageEnd": 251, "from": "Rozbłysk PZ:", "to": "Sieć Amyntoka PZ:" }
+      { "src": "core", "page": 250, "pageEnd": 251, "from": "Rozbłysk PZ:", "to": "Sieć Amyntoka PZ:" },
+      { "src": "wm", "page": 64, "from": "Rozbłysk PZ:", "to": "Rozświetlenie gmachu PZ:" }
     ],
     "see": ["tradycja-swiatla"]
   },
@@ -1503,7 +1537,8 @@
     "facts": { "Tradycja": "Światła", "PZ": "8", "Zasięg": "Liczba metrów równa Bonusowi z Inteligencji", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Inteligencji celu" },
     "summary": "Cel: **+1 Oszołomienie** nieusuwalne do końca czaru (usuwa się Testem Int); Zwierzęta odporne.",
     "refs": [
-      { "src": "core", "page": 251, "from": "Sieć Amyntoka PZ:", "to": "Wypędzenie PZ:" }
+      { "src": "core", "page": 251, "from": "Sieć Amyntoka PZ:", "to": "Wypędzenie PZ:" },
+      { "src": "wm", "page": 64, "from": "Sieć Amyntoka PZ:", "to": "Oczy Volansa PZ:" }
     ],
     "see": ["tradycja-swiatla"]
   },
@@ -1517,7 +1552,8 @@
     "facts": { "Tradycja": "Światła", "PZ": "12", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Natychmiast" },
     "summary": "Krąg BSW m: **Demoniczni i Ożywieńcy** z Wt < twoja SW zyskują Cechę **Niestabilny**; jeśli już ją mają – Żywotność **0**.",
     "refs": [
-      { "src": "core", "page": 251, "from": "Wypędzenie PZ:", "to": "Zguba demonów PZ:" }
+      { "src": "core", "page": 251, "from": "Wypędzenie PZ:", "to": "Zguba demonów PZ:" },
+      { "src": "wm", "page": 65, "from": "Wypędzenie PZ:", "to": "Wzniesienie gmachu PZ:" }
     ],
     "see": ["tradycja-swiatla"]
   },
@@ -1531,7 +1567,8 @@
     "facts": { "Tradycja": "Światła", "PZ": "10", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast" },
     "summary": "Przeciwstawny Test vs SW celu – wygrana **unicestwia istotę Demoniczną**; patrzący (poza magami Światła) – Oślepienie = przewaga PS.",
     "refs": [
-      { "src": "core", "page": 251, "from": "Zguba demonów PZ:", "to": "Tradycja Zwierząt" }
+      { "src": "core", "page": 251, "from": "Zguba demonów PZ:", "to": "Tradycja Zwierząt" },
+      { "src": "wm", "page": 65, "from": "Zguba demonów PZ:", "to": "Szczelina PZ:" }
     ],
     "see": ["tradycja-swiatla"]
   },
@@ -1545,7 +1582,8 @@
     "facts": { "Tradycja": "Zwierząt", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Specjalny", "Czas": "Natychmiast" },
     "summary": "Włócznia w linii: **pocisk +12**, ignoruje PP skóry/futra, Rana = +1 Krwawienie; przebija kolejne cele z −1 Obrażeń, aż nie zrani.",
     "refs": [
-      { "src": "core", "page": 251, "from": "Bursztynowa włócznia PZ:", "to": "Dzika postać Wissana PZ:" }
+      { "src": "core", "page": 251, "from": "Bursztynowa włócznia PZ:", "to": "Dzika postać Wissana PZ:" },
+      { "src": "wm", "page": 146, "from": "Bursztynowa włócznia PZ:", "to": "Bursztynowy trans PZ:" }
     ],
     "see": ["tradycja-zwierzat"]
   },
@@ -1559,7 +1597,8 @@
     "facts": { "Tradycja": "Zwierząt", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Cechy: **Broń (BS+2), Duży, Mieszkaniec Lasu, Magiczny, Pancerz (2), Strach (1), Szał Bojowy, Ugryzienie (BS+1), Wojowniczy**; bez Języków i Wiedzy.",
     "refs": [
-      { "src": "core", "page": 251, "from": "Dzika postać Wissana PZ:", "to": "Głos pana PZ:" }
+      { "src": "core", "page": 251, "from": "Dzika postać Wissana PZ:", "to": "Głos pana PZ:" },
+      { "src": "wm", "page": 146, "from": "Dzika postać Wissana PZ:", "to": "Głos pana PZ:" }
     ],
     "see": ["tradycja-zwierzat"]
   },
@@ -1601,7 +1640,8 @@
     "facts": { "Tradycja": "Zwierząt", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "**+20 Wytrzymałości**, Cechy **Widzenie w Ciemności** i **Strach (1)**, Talent **Wyczulony Zmysł (Węch)**.",
     "refs": [
-      { "src": "core", "page": 252, "from": "Skóra łowcy PZ:", "to": "Szpony furii PZ:" }
+      { "src": "core", "page": 252, "from": "Skóra łowcy PZ:", "to": "Szpony furii PZ:" },
+      { "src": "wm", "page": 148, "from": "Skóra łowcy PZ:", "to": "Stojący wół PZ:" }
     ],
     "see": ["tradycja-zwierzat"]
   },
@@ -1615,7 +1655,8 @@
     "facts": { "Tradycja": "Zwierząt", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Bijatyka: ataki **Magiczne**, **+BSW Obrażeń**, każda Rana = **+1 Krwawienie**.",
     "refs": [
-      { "src": "core", "page": 252, "from": "Szpony furii PZ:", "to": "Uczta kruków PZ:" }
+      { "src": "core", "page": 252, "from": "Szpony furii PZ:", "to": "Uczta kruków PZ:" },
+      { "src": "wm", "page": 149, "from": "Szpony furii PZ:", "to": "Szybkie przejście PZ:" }
     ],
     "see": ["tradycja-zwierzat"]
   },
@@ -1629,7 +1670,8 @@
     "facts": { "Tradycja": "Zwierząt", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Stado ptaków w promieniu BSW m: **+7 Obrażeń** co Rundę wszystkim (poza magami Zwierząt) i **+1 Oślepienie**; przeniesienie – Przeciętny Test Oswajania.",
     "refs": [
-      { "src": "core", "page": 252, "from": "Uczta kruków PZ:", "to": "Zwierzęca postać PZ:" }
+      { "src": "core", "page": 252, "from": "Uczta kruków PZ:", "to": "Zwierzęca postać PZ:" },
+      { "src": "wm", "page": 149, "from": "Uczta kruków PZ:", "to": "Wij PZ:" }
     ],
     "see": ["tradycja-zwierzat"]
   },
@@ -1657,7 +1699,8 @@
     "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Stojąc boso: wszyscy dotykający ziemi w promieniu BSW m leczą **BSW Ran na początku każdej Rundy**.",
     "refs": [
-      { "src": "core", "page": 253, "from": "Krew ziemi PZ:", "to": "Pole cierniowe PZ:" }
+      { "src": "core", "page": 253, "from": "Krew ziemi PZ:", "to": "Pole cierniowe PZ:" },
+      { "src": "wm", "page": 87, "from": "Krew ziemi PZ:", "to": "Mieszkańcy podziemi PZ:" }
     ],
     "see": ["tradycja-zycia"]
   },
@@ -1671,7 +1714,8 @@
     "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Ciernie w promieniu BSW m: przejście – Trudny (−20) Test Zwinności (poza magami Życia); porażka = **+1 Krwawienie i +1 Pochwycenie** (S = twoja SW).",
     "refs": [
-      { "src": "core", "page": 253, "from": "Pole cierniowe PZ:", "to": "Rozkwitanie PZ:" }
+      { "src": "core", "page": 253, "from": "Pole cierniowe PZ:", "to": "Rozkwitanie PZ:" },
+      { "src": "wm", "page": 87, "from": "Pole cierniowe PZ:", "to": "Krew ziemi PZ:" }
     ],
     "see": ["tradycja-zycia"]
   },
@@ -1685,7 +1729,8 @@
     "facts": { "Tradycja": "Życia", "PZ": "8", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "Specjalny", "Czas": "Specjalny" },
     "summary": "Ożywia wymarłe: **rzeka płynie, studnia czysta, plony dojrzewają, chore zwierzęta zdrowieją**.",
     "refs": [
-      { "src": "core", "page": 253, "from": "Rozkwitanie PZ:", "to": "Regeneracja PZ:" }
+      { "src": "core", "page": 253, "from": "Rozkwitanie PZ:", "to": "Regeneracja PZ:" },
+      { "src": "wm", "page": 88, "from": "Rozkwitanie PZ:", "to": "Spiralne schody PZ:" }
     ],
     "see": ["tradycja-zycia"]
   },
@@ -1699,7 +1744,8 @@
     "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Cel zyskuje Cechę **Regeneracja**.",
     "refs": [
-      { "src": "core", "page": 253, "from": "Regeneracja PZ:", "to": "Skóra z kory PZ:" }
+      { "src": "core", "page": 253, "from": "Regeneracja PZ:", "to": "Skóra z kory PZ:" },
+      { "src": "wm", "page": 88, "from": "Regeneracja PZ:", "to": "Skóra z kory PZ:" }
     ],
     "see": ["tradycja-zycia"]
   },
@@ -1713,7 +1759,8 @@
     "facts": { "Tradycja": "Życia", "PZ": "3", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli" },
     "summary": "Cel: **BWt +2**, ale **−10 Zręczności i Zwinności**.",
     "refs": [
-      { "src": "core", "page": 253, "from": "Skóra z kory PZ:", "to": "Wrota ziemi PZ:" }
+      { "src": "core", "page": 253, "from": "Skóra z kory PZ:", "to": "Wrota ziemi PZ:" },
+      { "src": "wm", "page": 88, "from": "Skóra z kory PZ:", "to": "Rozkwitanie PZ:" }
     ],
     "see": ["tradycja-zycia"]
   },
@@ -1727,7 +1774,8 @@
     "facts": { "Tradycja": "Życia", "PZ": "8", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Natychmiast" },
     "summary": "Znikasz w ziemi i na początku następnej Rundy wyłaniasz się do **SW metrów** dalej (+SW m za 2 PS); związani tobą wrogowie – **Zaskoczeni**. Przez wodę tak, przez kamień nie.",
     "refs": [
-      { "src": "core", "page": 253, "from": "Wrota ziemi PZ:", "to": "Ziemia karmicielka PZ:" }
+      { "src": "core", "page": 253, "from": "Wrota ziemi PZ:", "to": "Ziemia karmicielka PZ:" },
+      { "src": "wm", "page": 88, "from": "Wrota ziemi PZ:", "to": "Regeneracja PZ:" }
     ],
     "see": ["tradycja-zycia"]
   },
@@ -1741,7 +1789,8 @@
     "facts": { "Tradycja": "Życia", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba dni równa Bonusowi z Siły Woli" },
     "summary": "Cel **nie musi jeść ani pić** przez BSW dni (wydzieliny zielone).",
     "refs": [
-      { "src": "core", "page": 253, "from": "Ziemia karmicielka PZ:", "to": "Ziemia przewodniczka PZ:" }
+      { "src": "core", "page": 253, "from": "Ziemia karmicielka PZ:", "to": "Ziemia przewodniczka PZ:" },
+      { "src": "wm", "page": 89, "from": "Ziemia karmicielka PZ:", "to": "Ziemia przewodniczka PZ:" }
     ],
     "see": ["tradycja-zycia"]
   },
