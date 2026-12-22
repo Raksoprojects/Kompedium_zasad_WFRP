@@ -37,7 +37,7 @@
       { "src": "core", "page": 25, "from": "Ludzie (Reiklandczycy)", "to": "Krasnoludy Krasnoludy albo" },
       { "src": "core", "page": 36, "from": "Ludzie Umiejętności:", "to": "Krasnoludy Umiejętności:" }
     ],
-    "see": ["postac-atrybuty"]
+    "see": ["postac-atrybuty", "nacje-ludzkosci", "nacje-prowincje-imperium"]
   },
   {
     "id": "rasa-krasnoludy",
@@ -54,7 +54,7 @@
       { "src": "core", "page": 25, "pageEnd": 26, "from": "Krasnoludy Krasnoludy albo", "to": "ZASADA OPCJONALNA: WROGOŚĆ" },
       { "src": "core", "page": 36, "from": "Krasnoludy Umiejętności:", "to": "Niziołki Umiejętności:" }
     ],
-    "see": ["rasa-krasnoludy-wrogosc"]
+    "see": ["rasa-krasnoludy-wrogosc", "dpg-pochodzenie-krasnoludow", "dwemp-odmiany-krasnoludow"]
   },
   {
     "id": "rasa-krasnoludy-wrogosc",
@@ -228,7 +228,8 @@
     "refs": [
       { "src": "core", "page": 40, "pageEnd": 41, "from": "Ambicje Ambicje są", "to": "7) DRUŻYNA" },
       { "src": "core", "page": 41, "pageEnd": 42, "from": "Ambicje drużyny Wszyscy", "to": "8) TCHNIJ ŻYCIE" }
-    ]
+    ],
+    "see": ["dpg-urazy-zasady"]
   },
   {
     "id": "postac-druzyna",

@@ -70,7 +70,8 @@
     "summary": "Przekonywanie: **Przeciwstawny Test Charyzmy/Opanowania**; wpływasz na **BOgd + PS** istot, od najniższej SW (życzliwi – Test Prosty).\n- **Walka:** jako obrona – przekonany napastnik nie atakuje w tej Rundzie, **+1 Przewagi**; powtarzasz co Rundę do porażki.\n- **Przemawianie:** tłum – BOgd + PS słuchaczy; wrogi tłum: Przeciwstawny vs średnia SW (~35); **−6 PS** = tłum zwraca się przeciw tobie.\n- **Żebranie:** **BOgd + PS miedziaków na godzinę**; −6 PS = straż, konflikt z żebrakami. Przyłapanie przez znajomych grozi utratą Statusu.",
     "refs": [
       { "src": "core", "page": 119, "pageEnd": 120, "from": "Charyzma (Ogd) podstawowa", "to": "Dowodzenie (Ogd) podstawowa" }
-    ]
+    ],
+    "see": ["pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-dowodzenie",
@@ -82,7 +83,8 @@
     "summary": "Kierowanie **BOgd + PS** istotami. Podwładni – Test Zwykły; brak hierarchii lub groźny rozkaz – Przeciwstawny vs Opanowanie.\n- **Walka:** sukces = **+10 do Testów Psychologii** podwładnych do końca następnej Rundy; możesz **przekazać Przewagę** słyszącym cię sojusznikom (1 + 1 za każdy PS).\n- Uwaga MG: rozkazy między postaciami graczy – ustalcie zasady przy stole.",
     "refs": [
       { "src": "core", "page": 120, "pageEnd": 121, "from": "Dowodzenie (Ogd) podstawowa", "to": "Hazard (Int) podstawowa" }
-    ]
+    ],
+    "see": ["pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-hazard",
@@ -106,7 +108,8 @@
     "summary": "Wyczuwanie nastrojów i szczerości; MG daje podpowiedź. Kłamiący może się przeciwstawić Opanowaniem lub Występami (Aktorstwo).\n- **Walka:** obserwacja = **+1 Przewagi** za udany Test, gromadzona do **BInt**, jeśli nikt ci nie przeszkadza.",
     "refs": [
       { "src": "core", "page": 121, "from": "Intuicja (I) podstawowa", "to": "Jeździectwo (Zw) podstawowa, grupa" }
-    ]
+    ],
+    "see": ["pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-jezdziectwo",
@@ -144,7 +147,8 @@
     "summary": "Sztuka jarmarczna; PS = jakość występu. **Walka:** za zgodą MG **Akrobatyka zamiast Uniku**; sztuczki mogą rozpraszać (Przewaga); Połykanie Ognia jako broń.",
     "refs": [
       { "src": "core", "page": 123, "from": "Kuglarstwo (Zw) zaawansowana, grupa", "to": "Leczenie (Int) zaawansowana" }
-    ]
+    ],
+    "see": ["pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-leczenie",
@@ -157,7 +161,7 @@
     "refs": [
       { "src": "core", "page": 123, "from": "Leczenie (Int) zaawansowana", "to": "Mocna Głowa (Wt) podstawowa" }
     ],
-    "see": ["urazy-leczenie-ran", "stany-krwawienie"]
+    "see": ["urazy-leczenie-ran", "stany-krwawienie", "pb-stan-krwawienie"]
   },
   {
     "id": "umiejetnosc-mocna-glowa",
@@ -181,7 +185,8 @@
     "summary": "Przywoływanie mocy boskiej (rozdz. 7). Za zgodą MG modlitwa o skupienie: **+1 Przewagi** za Rundę i udany Test, maks. **BOgd**. Wobec wrogów rozumiejących i bojących się twojej wiary – jak Zastraszanie.",
     "refs": [
       { "src": "core", "page": 124, "from": "Modlitwa (Ogd) zaawansowana", "to": "Muzyka (Zr) zaawansowana, grupa" }
-    ]
+    ],
+    "see": ["pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-muzyka",
@@ -254,7 +259,8 @@
     "summary": "Uspokajanie i podporządkowanie zwierząt: **BSW + PS** zwierząt; uległe – bez Testu Przeciwstawnego, inne opierają się SW. **Walka:** zwierzę nie atakuje w tej Rundzie, **+1 Przewagi**; powtarzasz do porażki.",
     "refs": [
       { "src": "core", "page": 125, "from": "Oswajanie (SW) podstawowa", "to": "Otwieranie Zamków (Zr) zaawansowana" }
-    ]
+    ],
+    "see": ["pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-otwieranie-zamkow",
@@ -378,7 +384,7 @@
     "refs": [
       { "src": "core", "page": 128, "from": "Splatanie Magii (SW) zaawansowana, grupa", "to": "Sztuka (Zr) podstawowa, grupa" }
     ],
-    "see": ["umiejetnosc-hpg-splatanie-magii-qhaysh"]
+    "see": ["umiejetnosc-hpg-splatanie-magii-qhaysh", "wm-splatanie"]
   },
   {
     "id": "umiejetnosc-sztuka",
@@ -402,7 +408,8 @@
     "summary": "Jedzenie, ogień, schronienie w dziczy. **Obóz:** Test (deszcz +0, burza −20) – sukces = jedzenie i schronienie na noc, +1 osoba za PS; porażka = Wymagający Test Odporności albo **Zmęczenie**; −6 PS = coś nieprzewidzianego (napaść?).\n- **Walka w dziczy:** jak Intuicja – **+1 Przewagi**, maks. **BInt**.\n\n**Opcjonalnie – zbieractwo (2 h, jeden wspólny Test):** zbieranie – 1 osoba + 1 za PS; polowanie/ryby (łuk, wędka, sieć) – 2 osoby + 2 za PS; sidła – jak polowanie; **Wiedza (Zioła)** – 1 porcja naparu + 1 za PS (dostępność +0/−10/−20/−30).",
     "refs": [
       { "src": "core", "page": 129, "from": "Sztuka Przetrwania (Int) podstawowa", "to": "Targowanie (Ogd) podstawowa" }
-    ]
+    ],
+    "see": ["pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-targowanie",
@@ -464,7 +471,7 @@
     "refs": [
       { "src": "core", "page": 130, "from": "Wiedza (Int) zaawansowana, grupa", "to": "Wioślarstwo (S) podstawowa" }
     ],
-    "see": ["umiejetnosc-dpg-wiedza-runy"]
+    "see": ["umiejetnosc-dpg-wiedza-runy", "pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-wioslarstwo",
@@ -550,7 +557,8 @@
     "summary": "Kradzież kieszonkowa, ukrywanie drobiazgów, sztuczki; **Przeciwstawny vs Percepcja**; +0 do +1 PS – ofiara nabiera podejrzeń. **Oszukiwanie w Hazardzie:** sukces przed kolejką = możesz **odwrócić kości** Testu Hazardu. W walce czasem +1 Przewagi.",
     "refs": [
       { "src": "core", "page": 131, "from": "Zwinne Palce (Zr) zaawansowana", "to": "Żeglarstwo (Zw) zaawansowana, grupa" }
-    ]
+    ],
+    "see": ["pb-akcje-walki", "kmg-hr-011"]
   },
   {
     "id": "umiejetnosc-zeglarstwo",

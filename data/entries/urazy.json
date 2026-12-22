@@ -21,7 +21,7 @@
       { "src": "core", "page": 172, "pageEnd": 173, "from": "Rany Krytyczne Rany Krytyczne zazwyczaj", "to": "Śmierć Jeśli postać" },
       { "src": "core", "page": 174, "pageEnd": 178 }
     ],
-    "see": ["urazy-zlamania", "urazy-zerwanie", "urazy-amputacje"]
+    "see": ["urazy-zlamania", "urazy-zerwanie", "urazy-amputacje", "pb-rany-krytyczne"]
   },
   {
     "id": "urazy-smierc",
@@ -32,7 +32,8 @@
     "summary": "- Postać **Nieprzytomna z Żywotnością 0**: jeśli liczba Ran Krytycznych **> BWt** → umiera na koniec Rundy (chyba że ktoś wyleczy ≥1 Ranę Krytyczną).\n- Nieprzytomnego każdy atakujący może dobić.\n- Niektóre wyniki Tabeli Ran Krytycznych to natychmiastowa śmierć – czas na **Punkt Przeznaczenia**.",
     "refs": [
       { "src": "core", "page": 173, "from": "Śmierć Jeśli postać", "to": "ZASADA OPCJONALNA: NAGŁA" }
-    ]
+    ],
+    "see": ["pb-smierc"]
   },
   {
     "id": "urazy-nagla-smierc",
@@ -44,7 +45,8 @@
     "summary": "Cel z większą liczbą Ran niż Żywotność **od razu ginie** albo traci przytomność (decyzja MG). Dla pomniejszych wrogów (zbójcy, kultyści, zwierzęta) – **nie dla BG ani ważnych BN**.",
     "refs": [
       { "src": "core", "page": 173, "from": "ZASADA OPCJONALNA: NAGŁA", "to": "ZASADY V" }
-    ]
+    ],
+    "see": ["kmg-hr-020", "pb-nagla-smierc"]
   },
   {
     "id": "urazy-zlamania",

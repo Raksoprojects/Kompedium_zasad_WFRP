@@ -8,7 +8,7 @@
     "refs": [
       { "src": "core", "page": 167, "from": "STANY Stany odzwierciedlają", "to": "Krwawienie Bohater krwawi" }
     ],
-    "see": ["przeznaczenie-determinacja"]
+    "see": ["przeznaczenie-determinacja", "walka-przewaga-grupowa"]
   },
   {
     "id": "stany-krwawienie",
@@ -45,7 +45,8 @@
     "summary": "- **Brak Akcji**; Ruch z **połową Szybkości**.\n- Może się bronić w Testach Przeciwstawnych, ale **nie Językiem (Magicznym)**.\n- **−10** do wszystkich Testów; atakujący wręcz **+1 Przewagi przed rzutem**.\n- **Koniec Rundy:** Wymagający (+0) Test **Odporności** – sukces −1 poziom, +1 za każdy PS.\n- Po usunięciu: **+1 Zmęczenie**, jeśli postać go nie miała.",
     "refs": [
       { "src": "core", "page": 168, "from": "Oszołomienie Postać potężnie", "to": "Oślepienie Czy to przez" }
-    ]
+    ],
+    "see": ["walka-przewaga-grupowa"]
   },
   {
     "id": "stany-oslepienie",
@@ -54,10 +55,11 @@
     "kind": "stan",
     "topic": "stan-oslepienie",
     "tags": ["walka", "stany", "ciemność"],
-    "summary": "**−10** do Testów opartych na wzroku; **wszyscy atakujący +10** do trafienia. Mija samo: **−1 poziom na koniec co drugiej Rundy**.",
+    "summary": "🏠 **Zasada domowa HR-025: premia +10 dla atakujących nie rośnie z liczbą poziomów Stanu.**\n\n**−10** do Testów opartych na wzroku; **wszyscy atakujący +10** do trafienia. Mija samo: **−1 poziom na koniec co drugiej Rundy**.",
     "refs": [
       { "src": "core", "page": 168, "from": "Oślepienie Czy to przez", "to": "Panika Przerażenie" }
-    ]
+    ],
+    "see": ["kmg-hr-025-oslepienie"]
   },
   {
     "id": "stany-panika",
@@ -94,7 +96,8 @@
     "summary": "Wysiłek trwający **więcej Rund niż BWt** → Test **Odporności**; porażka = **+1 Zmęczenie**. Każdy PS wydłuża czas do następnego Testu.",
     "refs": [
       { "src": "core", "page": 168, "from": "ZASADA OPCJONALNA: ZADYSZKA", "to": "Podpalenie Postać naprawdę" }
-    ]
+    ],
+    "see": ["kmg-hr-020"]
   },
   {
     "id": "stany-podpalenie",

@@ -28,12 +28,12 @@
     "category": "testy",
     "topic": "testy-automatyczne",
     "tags": ["automatyczny sukces", "poziomy sukcesu"],
-    "summary": "- **01–05** = zawsze sukces, **96–00** = zawsze porażka – niezależnie od wartości po modyfikatorach.\n- W Teście Ryzykownym: auto-sukces daje **co najmniej +1 PS** (lub więcej, jeśli wynika z rzutu); auto-porażka **co najwyżej −1 PS**.",
+    "summary": "🏠 **Zasada domowa HR-004: wynik 96–00 to zawsze porażka, co najmniej −1 PS.**\n\n- **01–05** = zawsze sukces, **96–00** = zawsze porażka – niezależnie od wartości po modyfikatorach.\n- W Teście Ryzykownym: auto-sukces daje **co najmniej +1 PS** (lub więcej, jeśli wynika z rzutu); auto-porażka **co najwyżej −1 PS**.",
     "refs": [
       { "src": "core", "page": 150, "from": "Automatyczne Sukcesy i Porażki", "to": "ZASADA OPCJONALNA: AUTOMATYCZNY" },
       { "src": "core", "page": 153, "from": "Jeśli uzyskasz automatyczny sukces", "to": "ZASADA OPCJONALNA: FUKS" }
     ],
-    "see": ["testy-auto-opcja"]
+    "see": ["testy-auto-opcja", "kmg-hr-004"]
   },
   {
     "id": "testy-auto-opcja",
@@ -87,7 +87,8 @@
     "summary": "Udany Test zyskuje **+1 PS za każde pełne 10% ponad 100%** w testowanej Cesze/Umiejętności. Np. Charyzma 115% → +1 PS przy sukcesie.",
     "refs": [
       { "src": "core", "page": 151, "from": "ZASADA OPCJONALNA: TESTY POWYŻEJ 100%" }
-    ]
+    ],
+    "see": ["kmg-hr-020"]
   },
   {
     "id": "testy-ryzykowne",
@@ -121,10 +122,11 @@
     "status": "opcjonalne",
     "topic": "testy-fuks-pech",
     "tags": ["zasada opcjonalna", "fuks", "pech", "dublet"],
-    "summary": "Przeniesienie zasady z walki na wszystkie Testy: **udany Test z dubletem = Fuks** (Zdumiewający Sukces), **nieudany z dubletem = Pech** (Zdumiewająca Porażka). Można stosować też w Testach Prostych.",
+    "summary": "🏠 **Zasada domowa HR-002: poza walką Fuks i Pech też działają – drugi rzut k100, kość jedności to dodatkowe +PS (Fuks) lub −PS (Pech).**\n\nPrzeniesienie zasady z walki na wszystkie Testy: **udany Test z dubletem = Fuks** (Zdumiewający Sukces), **nieudany z dubletem = Pech** (Zdumiewająca Porażka). Można stosować też w Testach Prostych.",
     "refs": [
       { "src": "core", "page": 153, "from": "ZASADA OPCJONALNA: FUKS I PECH", "to": "TESTY CECH" }
-    ]
+    ],
+    "see": ["kmg-hr-002"]
   },
   {
     "id": "testy-trudnosc",
@@ -132,10 +134,11 @@
     "category": "testy",
     "topic": "testy-trudnosc",
     "tags": ["trudność", "prowadzenie gry"],
-    "summary": "MG ustala Trudność **każdego** Testu (Prostego i Ryzykownego). Większe premie/kary niż w tabeli – rzadko.\n\n| Trudność | Modyfikator |\n|---|---|\n| Bardzo Łatwy | +60 |\n| Łatwy | +40 |\n| Przeciętny | +20 |\n| Wymagający | +0 |\n| Problematyczny | −10 |\n| Trudny | −20 |\n| Bardzo Trudny | −30 |",
+    "summary": "🏠 **Zasada domowa HR-005: modyfikatory sumują się, ale suma mieści się w przedziale od −60 do +60.**\n\nMG ustala Trudność **każdego** Testu (Prostego i Ryzykownego). Większe premie/kary niż w tabeli – rzadko.\n\n| Trudność | Modyfikator |\n|---|---|\n| Bardzo Łatwy | +60 |\n| Łatwy | +40 |\n| Przeciętny | +20 |\n| Wymagający | +0 |\n| Problematyczny | −10 |\n| Trudny | −20 |\n| Bardzo Trudny | −30 |",
     "refs": [
       { "src": "core", "page": 153, "from": "Trudność Testów Nie wszystkie", "to": "Testy Przeciwstawne Czasami" }
-    ]
+    ],
+    "see": ["kmg-hr-005"]
   },
   {
     "id": "testy-przeciwstawne",
@@ -189,6 +192,7 @@
     "summary": "Jeden rzut porównany z **dwiema** Umiejętnościami naraz: niżej od obu = pełny sukces; tylko jedna = sukces częściowy; żadna = porażka. Szybsze i uczciwsze niż dwa Testy z rzędu. Brak Umiejętności → używasz Cechy.",
     "refs": [
       { "src": "core", "page": 155, "from": "ZASADA OPCJONALNA: ŁĄCZENIE UMIEJĘTNOŚCI" }
-    ]
+    ],
+    "see": ["kmg-hr-020"]
   }
 ]

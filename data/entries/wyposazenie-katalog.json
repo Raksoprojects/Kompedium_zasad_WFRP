@@ -139,10 +139,11 @@
     "topic": "cecha-broni-prochowa",
     "tags": ["zalety", "walka dystansowa", "broń prochowa", "panika"],
     "facts": { "Rodzaj": "Zaleta broni" },
-    "summary": "Cel broni prochowej musi zdać **Przeciętny (+20) Test Opanowania** albo dostaje Stan **Panika** – nawet gdy strzał spudłuje. Każda broń Prochowa i Eksperymentalna ma Zalety **Prochowa** i **Przebijająca**.",
+    "summary": "🏠 **Zasada domowa HR-015: porażka daje Strach. Talent Niewzruszony działa tak samo – Test dopiero po zranieniu.**\n\nCel broni prochowej musi zdać **Przeciętny (+20) Test Opanowania** albo dostaje Stan **Panika** – nawet gdy strzał spudłuje. Każda broń Prochowa i Eksperymentalna ma Zalety **Prochowa** i **Przebijająca**.",
     "refs": [
       { "src": "core", "page": 298, "from": "Prochowa Huk", "to": "Przebijająca Aby" }
-    ]
+    ],
+    "see": ["pb-bron-prochowa", "kmg-hr-015"]
   },
   {
     "id": "cecha-broni-przebijajaca",
@@ -498,11 +499,11 @@
     "topic": "bron-sztylet",
     "tags": ["walka", "broń biała"],
     "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "16 s", "Obc.": "0", "Dostępność": "Powszechna", "Długość": "Bardzo krótka", "Obrażenia": "+BS+2", "Zalety i Wady": "–" },
-    "summary": "Obrażenia **+BS+2**.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.",
+    "summary": "🏠 **Zasada domowa HR-016: sztylet ma Zaletę Sztylet: +20 do Inicjatywy (przy HR-019: +2).**\n\nObrażenia **+BS+2**.\n\n„Broń ręczna” obejmuje miecze, szable, siekiery, młoty, maczugi, krótkie włócznie itd. – wspólne zasady.",
     "refs": [
       { "src": "core", "page": 294, "from": "Sztylet 16 s", "to": "Nóż 8 s" }
     ],
-    "see": []
+    "see": ["kmg-hr-016", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-noz",
@@ -516,7 +517,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Nóż 8 s", "to": "Tarcza (puklerz) 18 s" }
     ],
-    "see": ["cecha-broni-tepa"]
+    "see": ["cecha-broni-tepa", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-tarcza-puklerz",
@@ -530,7 +531,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Tarcza (puklerz) 18 s", "to": "Tarcza 2 ZK" }
     ],
-    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa"]
+    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-tarcza",
@@ -544,7 +545,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Tarcza 2 ZK", "to": "Tarcza (duża) 3 ZK" }
     ],
-    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa"]
+    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-tarcza-duza",
@@ -558,7 +559,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Tarcza (duża) 3 ZK", "to": "KAWALERYJSKA" }
     ],
-    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa"]
+    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-mlot-kawaleryjski",
@@ -600,7 +601,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Floret 5 ZK", "to": "Rapier 5 ZK" }
     ],
-    "see": ["cecha-broni-nadziewajaca", "cecha-broni-szybka", "cecha-broni-precyzyjna", "cecha-broni-tepa"]
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-szybka", "cecha-broni-precyzyjna", "cecha-broni-tepa", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-rapier",
@@ -614,7 +615,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Rapier 5 ZK", "to": "BIJATYKA" }
     ],
-    "see": ["cecha-broni-nadziewajaca", "cecha-broni-szybka"]
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-szybka", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-piesci-i-kopniaki",
@@ -656,7 +657,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Cep bojowy 10 s", "to": "Korbacz 2 ZK" }
     ],
-    "see": ["cecha-broni-dekoncentrujaca", "cecha-broni-nieprecyzyjna", "cecha-broni-placzaca"]
+    "see": ["cecha-broni-dekoncentrujaca", "cecha-broni-nieprecyzyjna", "cecha-broni-placzaca", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-korbacz",
@@ -666,11 +667,11 @@
     "topic": "bron-korbacz",
     "tags": ["walka", "broń biała"],
     "facts": { "Kategoria": "Biała – Korbacze", "Umiejętność": "Broń Biała (Korbacze)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Ograniczona", "Długość": "Średnia", "Obrażenia": "+BS+5", "Zalety i Wady": "Dekoncentrujący, Plączący" },
-    "summary": "Obrażenia **+BS+5**; Dekoncentrujący, Plączący.\n\nBez Umiejętności Broń Biała (Korbacze) broń zyskuje Wadę **Niebezpieczna**, a Zalety nie działają.",
+    "summary": "🏠 **Zasada domowa HR-014: Obrażenia +BS+4 (zamiast +BS+5).**\n\nObrażenia **+BS+5**; Dekoncentrujący, Plączący.\n\nBez Umiejętności Broń Biała (Korbacze) broń zyskuje Wadę **Niebezpieczna**, a Zalety nie działają.",
     "refs": [
       { "src": "core", "page": 294, "from": "Korbacz 2 ZK", "to": "(2R)Kiścień 3 ZK" }
     ],
-    "see": ["cecha-broni-dekoncentrujaca", "cecha-broni-placzaca"]
+    "see": ["cecha-broni-dekoncentrujaca", "cecha-broni-placzaca", "kmg-hr-014-korbacz", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-kiscien",
@@ -680,11 +681,11 @@
     "topic": "bron-kiscien",
     "tags": ["walka", "broń biała"],
     "facts": { "Kategoria": "Biała – Korbacze (dwuręczna)", "Umiejętność": "Broń Biała (Korbacze)", "Cena": "3 ZK", "Obc.": "2", "Dostępność": "Rzadka", "Długość": "Długa", "Obrażenia": "+BS+6", "Zalety i Wady": "Ciężki, Dekoncentrujący, Druzgoczący, Plączący" },
-    "summary": "Obrażenia **+BS+6**, **dwuręczna**; Ciężki, Dekoncentrujący, Druzgoczący, Plączący.\n\nBez Umiejętności Broń Biała (Korbacze) broń zyskuje Wadę **Niebezpieczna**, a Zalety nie działają.",
+    "summary": "🏠 **Zasada domowa HR-014: Obrażenia +BS+5 (zamiast +BS+6).**\n\nObrażenia **+BS+6**, **dwuręczna**; Ciężki, Dekoncentrujący, Druzgoczący, Plączący.\n\nBez Umiejętności Broń Biała (Korbacze) broń zyskuje Wadę **Niebezpieczna**, a Zalety nie działają.",
     "refs": [
       { "src": "core", "page": 294, "from": "Kiścień 3 ZK", "to": "PARUJĄCA" }
     ],
-    "see": ["cecha-broni-ciezka", "cecha-broni-dekoncentrujaca", "cecha-broni-druzgoczaca", "cecha-broni-placzaca"]
+    "see": ["cecha-broni-ciezka", "cecha-broni-dekoncentrujaca", "cecha-broni-druzgoczaca", "cecha-broni-placzaca", "kmg-hr-014-kiscien"]
   },
   {
     "id": "bron-lewak",
@@ -726,7 +727,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Halabarda 2 ZK", "to": "(2R)Włócznia 15 s" }
     ],
-    "see": ["cecha-broni-nadziewajaca", "cecha-broni-parujaca", "cecha-broni-rabiaca"]
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-parujaca", "cecha-broni-rabiaca", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-wlocznia",
@@ -740,7 +741,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Włócznia 15 s", "to": "(2R)Pika 18 s" }
     ],
-    "see": ["cecha-broni-nadziewajaca"]
+    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-pika",
@@ -754,7 +755,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Pika 18 s", "to": "(2R)Kostur 3 s" }
     ],
-    "see": ["cecha-broni-nadziewajaca"]
+    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-kostur",
@@ -768,7 +769,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Kostur 3 s", "to": "DWURĘCZNA" }
     ],
-    "see": ["cecha-broni-ogluszajaca", "cecha-broni-parujaca"]
+    "see": ["cecha-broni-ogluszajaca", "cecha-broni-parujaca", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-poltorak",
@@ -782,7 +783,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Półtorak 8 ZK", "to": "(2R)Wielki topór 4 ZK" }
     ],
-    "see": ["cecha-broni-parujaca", "cecha-broni-przebijajaca"]
+    "see": ["cecha-broni-parujaca", "cecha-broni-przebijajaca", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-wielki-topor",
@@ -796,7 +797,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Wielki topór 4 ZK", "to": "(2R)Nadziak 9 s" }
     ],
-    "see": ["cecha-broni-ciezka", "cecha-broni-druzgoczaca", "cecha-broni-rabiaca"]
+    "see": ["cecha-broni-ciezka", "cecha-broni-druzgoczaca", "cecha-broni-rabiaca", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-nadziak",
@@ -823,7 +824,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Młot bojowy 3 ZK", "to": "(2R)Miecz dwuręczny 10 ZK" }
     ],
-    "see": ["cecha-broni-ogluszajaca", "cecha-broni-powolna", "cecha-broni-przebijajaca"]
+    "see": ["cecha-broni-ogluszajaca", "cecha-broni-powolna", "cecha-broni-przebijajaca", "kmg-cennik-bron-biala"]
   },
   {
     "id": "bron-miecz-dwureczny",
@@ -851,7 +852,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Garłacz* 2 ZK", "to": "(2R)Muszkiet hochlandzki* 100 ZK" }
     ],
-    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-odlamkowa", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-odlamkowa", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-muszkiet-hochlandzki",
@@ -880,7 +881,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Rusznica* 4 ZK", "to": "Pistolet* 8 ZK" }
     ],
-    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-pistolet",
@@ -894,7 +895,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Pistolet* 8 ZK", "to": "ŁUKI" }
     ],
-    "see": ["cecha-broni-pistolet", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+    "see": ["cecha-broni-pistolet", "cecha-broni-przeladowanie", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-luk-elfi",
@@ -908,7 +909,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Łuk elfi 10 ZK", "to": "(2R)Łuk długi 5 ZK" }
     ],
-    "see": ["cecha-broni-przebijajaca", "cecha-broni-precyzyjna"]
+    "see": ["cecha-broni-przebijajaca", "cecha-broni-precyzyjna", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-luk-dlugi",
@@ -922,7 +923,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Łuk długi 5 ZK", "to": "(2R)Łuk 4 ZK" }
     ],
-    "see": ["cecha-broni-przebijajaca"]
+    "see": ["cecha-broni-przebijajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-luk",
@@ -936,7 +937,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Łuk 4 ZK", "to": "(2R)Krótki łuk 3 ZK" }
     ],
-    "see": []
+    "see": ["kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-krotki-luk",
@@ -950,7 +951,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Krótki łuk 3 ZK", "to": "KUSZE" }
     ],
-    "see": []
+    "see": ["kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-kusza-pistoletowa",
@@ -960,11 +961,11 @@
     "topic": "bron-kusza-pistoletowa",
     "tags": ["walka dystansowa", "broń zasięgowa"],
     "facts": { "Kategoria": "Zasięgowa – Kusze", "Umiejętność": "Broń Zasięgowa (Kusze)", "Cena": "6 ZK", "Obc.": "0", "Dostępność": "Ograniczona", "Zasięg": "10 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "1 / 5 / 10 / 20 / 30 m", "Obrażenia": "+7", "Zalety i Wady": "Pistolet" },
-    "summary": "Obrażenia **+7**; Pistolet.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "summary": "🏠 **Zasada domowa HR-014: Obrażenia +5 (zamiast +7).**\n\nObrażenia **+7**; Pistolet.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
     "refs": [
       { "src": "core", "page": 295, "from": "Kusza pistoletowa 6 ZK", "to": "(2R)Ciężka kusza 7 ZK" }
     ],
-    "see": ["cecha-broni-pistolet"]
+    "see": ["cecha-broni-pistolet", "kmg-hr-014-kusza-pistoletowa", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-ciezka-kusza",
@@ -978,7 +979,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Ciężka kusza 7 ZK", "to": "(2R)Kusza 5 ZK" }
     ],
-    "see": ["cecha-broni-przebijajaca", "cecha-broni-przeladowanie"]
+    "see": ["cecha-broni-przebijajaca", "cecha-broni-przeladowanie", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-kusza",
@@ -988,11 +989,11 @@
     "topic": "bron-kusza",
     "tags": ["walka dystansowa", "broń zasięgowa"],
     "facts": { "Kategoria": "Zasięgowa – Kusze (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Kusze)", "Cena": "5 ZK", "Obc.": "2", "Dostępność": "Powszechna", "Zasięg": "60 m", "Zakresy (bezp./bliski/średni/daleki/b. daleki)": "6 / 30 / 60 / 120 / 180 m", "Obrażenia": "+9", "Zalety i Wady": "Przeładowanie 1" },
-    "summary": "Obrażenia **+9**, **dwuręczna**; Przeładowanie 1.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
+    "summary": "🏠 **Zasada domowa HR-014: Obrażenia +8 (zamiast +9).**\n\nObrażenia **+9**, **dwuręczna**; Przeładowanie 1.\n\nBez Specjalizacji: Test samych **US** – Zalety nie działają, Wady tak.",
     "refs": [
       { "src": "core", "page": 295, "from": "Kusza 5 ZK", "to": "EKSPERYMENTALNA" }
     ],
-    "see": ["cecha-broni-przeladowanie"]
+    "see": ["cecha-broni-przeladowanie", "kmg-hr-014-kusza", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-rusznica-samopowtarzalna",
@@ -1006,7 +1007,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Rusznica samopowtarzalna* 10 ZK", "to": "Pistolet samopowtarzalny* 15 ZK" }
     ],
-    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-wielostrzal", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-wielostrzal", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-pistolet-samopowtarzalny",
@@ -1020,7 +1021,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Pistolet samopowtarzalny* 15 ZK", "to": "OPLĄTUJĄCA" }
     ],
-    "see": ["cecha-broni-niebezpieczna", "cecha-broni-pistolet", "cecha-broni-przeladowanie", "cecha-broni-wielostrzal", "cecha-broni-prochowa", "cecha-broni-przebijajaca"]
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-pistolet", "cecha-broni-przeladowanie", "cecha-broni-wielostrzal", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-arkan",
@@ -1046,7 +1047,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Bicz 5 s", "to": "MATERIAŁY WYBUCHOWE" }
     ],
-    "see": ["cecha-broni-unieruchamiajaca"]
+    "see": ["cecha-broni-unieruchamiajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-bomba",
@@ -1115,7 +1116,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Bolas 10 s", "to": "Strzałka 2 s" }
     ],
-    "see": ["cecha-broni-unieruchamiajaca"]
+    "see": ["cecha-broni-unieruchamiajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-strzalka",
@@ -1141,7 +1142,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Oszczep 10 s", "to": "Kamień darmo" }
     ],
-    "see": ["cecha-broni-nadziewajaca"]
+    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-kamien",
@@ -1167,7 +1168,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Topór do rzucania 1 ZK", "to": "Nóż do rzucania 18 s" }
     ],
-    "see": ["cecha-broni-rabiaca"]
+    "see": ["cecha-broni-rabiaca", "kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "bron-noz-do-rzucania",
@@ -1180,7 +1181,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Nóż do rzucania 18 s", "to": "* Każda Broń Prochowa" }
     ],
-    "see": []
+    "see": ["kmg-cennik-bron-zasiegowa"]
   },
   {
     "id": "amunicja-srut-i-proch",
@@ -1194,7 +1195,7 @@
     "refs": [
       { "src": "core", "page": 296, "from": "Śrut i proch (12) 3 s", "to": "Pocisk i proch (12) 3 s" }
     ],
-    "see": ["cecha-broni-odlamkowa"]
+    "see": ["cecha-broni-odlamkowa", "kmg-cennik-amunicja"]
   },
   {
     "id": "amunicja-pocisk-i-proch",
@@ -1208,7 +1209,7 @@
     "refs": [
       { "src": "core", "page": 296, "from": "Pocisk i proch (12) 3 s", "to": "Improwizowany śrut i proch (1) 3 p" }
     ],
-    "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca"]
+    "see": ["cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "kmg-cennik-amunicja"]
   },
   {
     "id": "amunicja-improwizowany-srut-i-proch",
@@ -1236,7 +1237,7 @@
     "refs": [
       { "src": "core", "page": 296, "from": "Strzała (12) 5 s", "to": "Strzała elfia (1) 6 s" }
     ],
-    "see": ["cecha-broni-nadziewajaca"]
+    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-amunicja"]
   },
   {
     "id": "amunicja-strzala-elfia",
@@ -1250,7 +1251,7 @@
     "refs": [
       { "src": "core", "page": 296, "from": "Strzała elfia (1) 6 s", "to": "KUSZE" }
     ],
-    "see": ["cecha-broni-celna", "cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca"]
+    "see": ["cecha-broni-celna", "cecha-broni-nadziewajaca", "cecha-broni-przekluwajaca", "kmg-cennik-amunicja"]
   },
   {
     "id": "amunicja-belt",
@@ -1264,7 +1265,7 @@
     "refs": [
       { "src": "core", "page": 296, "from": "Bełt (12) 5 s", "to": "PROCE" }
     ],
-    "see": ["cecha-broni-nadziewajaca"]
+    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-amunicja"]
   },
   {
     "id": "amunicja-pocisk-olowiany",
@@ -1278,7 +1279,7 @@
     "refs": [
       { "src": "core", "page": 296, "from": "Pocisk ołowiany (12) 4 p", "to": "Pocisk kamienny (12) 2 p" }
     ],
-    "see": ["cecha-broni-ogluszajaca"]
+    "see": ["cecha-broni-ogluszajaca", "kmg-cennik-amunicja"]
   },
   {
     "id": "amunicja-pocisk-kamienny",
@@ -1306,7 +1307,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Skórzana kurta 12 s", "to": "Skórzany kaftan 10 s" }
     ],
-    "see": []
+    "see": ["kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-skorzany-kaftan",
@@ -1319,7 +1320,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Skórzany kaftan 10 s", "to": "Skórzane nogawice 14 s" }
     ],
-    "see": []
+    "see": ["kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-skorzane-nogawice",
@@ -1333,7 +1334,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Skórzane nogawice 14 s", "to": "Skórzany hełm 8 s" }
     ],
-    "see": []
+    "see": ["kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-skorzany-helm",
@@ -1347,7 +1348,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Skórzany hełm 8 s", "to": "Kolet 18 s" }
     ],
-    "see": ["cecha-pancerza-czesciowy"]
+    "see": ["cecha-pancerza-czesciowy", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-kolet",
@@ -1361,7 +1362,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Kolet 18 s", "to": "Nogawice kolcze 2 ZK" }
     ],
-    "see": ["cecha-pancerza-wrazliwe-punkty"]
+    "see": ["cecha-pancerza-wrazliwe-punkty", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-nogawice-kolcze",
@@ -1375,7 +1376,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Nogawice kolcze 2 ZK", "to": "Kolczuga 3 ZK" }
     ],
-    "see": ["cecha-pancerza-gietki"]
+    "see": ["cecha-pancerza-gietki", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-kolczuga",
@@ -1389,7 +1390,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Kolczuga 3 ZK", "to": "Czepiec kolczy 1 ZK" }
     ],
-    "see": ["cecha-pancerza-gietki"]
+    "see": ["cecha-pancerza-gietki", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-czepiec-kolczy",
@@ -1403,7 +1404,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Czepiec kolczy 1 ZK", "to": "Kaftan kolczy 2 ZK" }
     ],
-    "see": ["cecha-pancerza-czesciowy", "cecha-pancerza-gietki"]
+    "see": ["cecha-pancerza-czesciowy", "cecha-pancerza-gietki", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-kaftan-kolczy",
@@ -1417,7 +1418,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Kaftan kolczy 2 ZK", "to": "Napierśnik 10 ZK" }
     ],
-    "see": ["cecha-pancerza-gietki"]
+    "see": ["cecha-pancerza-gietki", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-napiersnik",
@@ -1431,7 +1432,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Napierśnik 10 ZK", "to": "Hełm otwarty 2 ZK" }
     ],
-    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty"]
+    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-helm-otwarty",
@@ -1458,7 +1459,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Naramienniki 8 ZK", "to": "Nagolenniki płytowe 10 ZK" }
     ],
-    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty"]
+    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-nagolenniki-plytowe",
@@ -1471,7 +1472,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Nagolenniki płytowe 10 ZK", "to": "Hełm 3 ZK" }
     ],
-    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty"]
+    "see": ["cecha-pancerza-nieprzebijalny", "cecha-pancerza-wrazliwe-punkty", "kmg-cennik-pancerze"]
   },
   {
     "id": "pancerz-helm",
@@ -1497,7 +1498,7 @@
     "refs": [
       { "src": "core", "page": 302, "from": "Opończa: Chroni", "to": "Płaszcz: Chroni" }
     ],
-    "see": ["urazy-pogoda"]
+    "see": ["urazy-pogoda", "kmg-cennik-ubranie"]
   },
   {
     "id": "przedmiot-przeslawne-piwo-bugmana",
@@ -1523,7 +1524,8 @@
     "summary": "Próba uwolnienia: więzień otrzymuje **1 obrażenie** i musi zdać **Bardzo Trudny (−30) Test Siły**.",
     "refs": [
       { "src": "core", "page": 303, "from": "Kajdany: Jeżeli", "to": "Sidła na zwierzęta: Używane" }
-    ]
+    ],
+    "see": ["kmg-cennik-narzedzia"]
   },
   {
     "id": "przedmiot-soczewki-do-czytania",
@@ -1535,7 +1537,8 @@
     "summary": "**+20** do Testów Czytania/Pisania przy drobnym lub nieczytelnym tekście oraz do Testów **Percepcji** przy szukaniu szczegółów (sekretne drzwi, schowki).",
     "refs": [
       { "src": "core", "page": 303, "from": "Soczewki do czytania: Szklane", "to": "Wytrychy: Wybór" }
-    ]
+    ],
+    "see": ["kmg-cennik-narzedzia"]
   },
   {
     "id": "przedmiot-wytrychy",
@@ -1548,7 +1551,7 @@
     "refs": [
       { "src": "core", "page": 303, "from": "Wytrychy: Wybór", "to": "Przedmiot Cena Obc. Dostępność Bosak" }
     ],
-    "see": ["umiejetnosc-otwieranie-zamkow"]
+    "see": ["umiejetnosc-otwieranie-zamkow", "kmg-cennik-narzedzia"]
   },
   {
     "id": "przedmiot-zestaw-na-zatrucia",
@@ -1561,7 +1564,7 @@
     "refs": [
       { "src": "core", "page": 304, "from": "Zestaw na zatrucia: Zawiera", "to": "KSIĘGI I DOKUMENTY" }
     ],
-    "see": ["stany-zatrucie"]
+    "see": ["stany-zatrucie", "kmg-cennik-narzedzia"]
   },
   {
     "id": "przedmiot-zestaw-do-charakteryzacji",
@@ -1573,7 +1576,8 @@
     "summary": "Rekwizyty na **4 przebrania** (peruki, makijaż, wosk, sztuczna krew, protezy) – dla Umiejętności **Występy (Aktorstwo)**.",
     "refs": [
       { "src": "core", "page": 304, "from": "Zestaw do charakteryzacji: Zawiera", "to": "Zestaw do pisania: Zawiera" }
-    ]
+    ],
+    "see": ["kmg-cennik-narzedzia"]
   },
   {
     "id": "przedmiot-ksiega-magii",
@@ -1612,7 +1616,7 @@
     "refs": [
       { "src": "core", "page": 306, "from": "Czarny lotos: Ta", "to": "Dziwnokorzeń: Jeden" }
     ],
-    "see": ["stany-zatrucie"]
+    "see": ["stany-zatrucie", "kmg-cennik-ziola"]
   },
   {
     "id": "przedmiot-dziwnokorzen",
@@ -1665,7 +1669,7 @@
     "refs": [
       { "src": "core", "page": 307, "from": "Księżycowy kwiat: Ten", "to": "Pluja: Ten" }
     ],
-    "see": ["choroba-czarna-dzuma"]
+    "see": ["choroba-czarna-dzuma", "kmg-cennik-ziola"]
   },
   {
     "id": "przedmiot-pluja",
@@ -1689,7 +1693,8 @@
     "summary": "Uzależniający stymulant (siarka, rtęć). Przez **3 godziny**: **Szybkość +1**, **+10** do WW, S, Wt, Zw. Potem do końca dnia: **Szybkość −2**, **−20** do WW, S, Wt, Zw.",
     "refs": [
       { "src": "core", "page": 307, "from": "Rozkosz Ranalda: Ten", "to": "Sercobój: Łącząc" }
-    ]
+    ],
+    "see": ["kmg-cennik-ziola"]
   },
   {
     "id": "przedmiot-sercoboj",
@@ -1702,7 +1707,7 @@
     "refs": [
       { "src": "core", "page": 307, "from": "Sercobój: Łącząc", "to": "ZIOŁA I MIKSTURY" }
     ],
-    "see": ["stany-zatrucie"]
+    "see": ["stany-zatrucie", "kmg-cennik-ziola"]
   },
   {
     "id": "przedmiot-eliksir-zywotnosci",
@@ -1715,7 +1720,7 @@
     "refs": [
       { "src": "core", "page": 307, "from": "Eliksir żywotności: Wypicie", "to": "Fakstoryl: Nacieranie" }
     ],
-    "see": ["stany-zmeczenie"]
+    "see": ["stany-zmeczenie", "kmg-cennik-ziola"]
   },
   {
     "id": "przedmiot-fakstoryl",
@@ -1728,7 +1733,7 @@
     "refs": [
       { "src": "core", "page": 307, "from": "Fakstoryl: Nacieranie", "to": "Kataplazm leczniczy: Ten" }
     ],
-    "see": ["stany-krwawienie"]
+    "see": ["stany-krwawienie", "kmg-cennik-ziola"]
   },
   {
     "id": "przedmiot-kataplazm-leczniczy",
@@ -1754,7 +1759,7 @@
     "refs": [
       { "src": "core", "page": 307, "from": "Mikstura lecznicza: Jeśli", "to": "Nocny cień: Spożycie" }
     ],
-    "see": ["urazy-leczenie-ran"]
+    "see": ["urazy-leczenie-ran", "kmg-cennik-ziola"]
   },
   {
     "id": "przedmiot-nocny-cien",
@@ -1818,7 +1823,7 @@
     "refs": [
       { "src": "core", "page": 308, "from": "Cud inżynierii: Tylko", "to": "Drewniane zęby: Sztuczne" }
     ],
-    "see": ["urazy-amputacje"]
+    "see": ["urazy-amputacje", "kmg-cennik-protezy"]
   },
   {
     "id": "przedmiot-drewniane-zeby",
@@ -1831,7 +1836,7 @@
     "refs": [
       { "src": "core", "page": 308, "from": "Drewniane zęby: Sztuczne", "to": "Hak: Bohater" }
     ],
-    "see": ["urazy-amputacje"]
+    "see": ["urazy-amputacje", "kmg-cennik-protezy"]
   },
   {
     "id": "przedmiot-hak",
@@ -1844,7 +1849,7 @@
     "refs": [
       { "src": "core", "page": 308, "from": "Hak: Bohater", "to": "Opaska na oko: Opaski" }
     ],
-    "see": ["urazy-amputacje", "bron-sztylet"]
+    "see": ["urazy-amputacje", "bron-sztylet", "kmg-cennik-protezy"]
   },
   {
     "id": "przedmiot-opaska-na-oko",
@@ -1857,7 +1862,7 @@
     "refs": [
       { "src": "core", "page": 308, "from": "Opaska na oko: Opaski", "to": "Sztuczna noga: Sztuczna" }
     ],
-    "see": ["urazy-amputacje"]
+    "see": ["urazy-amputacje", "kmg-cennik-protezy"]
   },
   {
     "id": "przedmiot-sztuczna-noga",
@@ -1870,7 +1875,7 @@
     "refs": [
       { "src": "core", "page": 308, "from": "Sztuczna noga: Sztuczna", "to": "Sztuczne oko: Szczególnie" }
     ],
-    "see": ["urazy-amputacje"]
+    "see": ["urazy-amputacje", "kmg-cennik-protezy"]
   },
   {
     "id": "przedmiot-sztuczne-oko",
@@ -1883,7 +1888,7 @@
     "refs": [
       { "src": "core", "page": 308, "from": "Sztuczne oko: Szczególnie", "to": "Złoty nos: Chociaż" }
     ],
-    "see": ["urazy-amputacje"]
+    "see": ["urazy-amputacje", "kmg-cennik-protezy"]
   },
   {
     "id": "przedmiot-zloty-nos",
@@ -1896,7 +1901,7 @@
     "refs": [
       { "src": "core", "page": 308, "from": "Złoty nos: Chociaż", "to": "WYPOSAŻENIE RÓŻNE" }
     ],
-    "see": ["urazy-amputacje"]
+    "see": ["urazy-amputacje", "kmg-cennik-protezy"]
   },
   {
     "id": "przedmiot-bandaz",
@@ -1909,7 +1914,7 @@
     "refs": [
       { "src": "core", "page": 309, "from": "Bandaż: Udany", "to": "Instrument: Do tej" }
     ],
-    "see": ["stany-krwawienie"]
+    "see": ["stany-krwawienie", "pb-stan-krwawienie", "kmg-cennik-rozne"]
   },
   {
     "id": "przedmiot-instrument",
@@ -1921,7 +1926,8 @@
     "summary": "Cena i Obc. dla średniego (mandolina, trąbka, bęben). **Mały** (flet, tamburyno): pół ceny, Obc. 0. **Duży** (harfa, lutnia, duży bęben): podwójna cena, Obc. 2.",
     "refs": [
       { "src": "core", "page": 309, "from": "Instrument: Do tej", "to": "Kotwiczka: W połączeniu" }
-    ]
+    ],
+    "see": ["kmg-cennik-rozne"]
   },
   {
     "id": "przedmiot-kotwiczka",
@@ -1945,7 +1951,8 @@
     "summary": "Bezpieczna lampa górnicza (blask świecy) Davricha Stephanssona. Przy **gazie kopalnianym** rozbłyska jasno, a po **1k10 Rundach** w gazie **eksploduje**.",
     "refs": [
       { "src": "core", "page": 309, "from": "Lampa Davricha: Lampa", "to": "Lampa oliwna: Zawiera" }
-    ]
+    ],
+    "see": ["kmg-cennik-rozne"]
   },
   {
     "id": "przedmiot-lampa-oliwna",
@@ -1957,7 +1964,8 @@
     "summary": "Paliwo na **4 godziny** średniego płomienia albo **8 godzin** płomienia jak świeca.",
     "refs": [
       { "src": "core", "page": 309, "from": "Lampa oliwna: Zawiera", "to": "Lampa sztormowa: Przesłony" }
-    ]
+    ],
+    "see": ["kmg-cennik-rozne"]
   },
   {
     "id": "przedmiot-lampa-sztormowa",
@@ -1969,7 +1977,8 @@
     "summary": "Odporna na wiatr; przesłony skupiają światło w łuku 90° lub zaciemniają. Promień **20 m**, skupione – **30 m**.",
     "refs": [
       { "src": "core", "page": 309, "from": "Lampa sztormowa: Przesłony", "to": "Latarnia: Oświetla" }
-    ]
+    ],
+    "see": ["kmg-cennik-rozne"]
   },
   {
     "id": "przedmiot-latarnia",
@@ -1981,7 +1990,8 @@
     "summary": "Oświetla obszar w promieniu **20 m**. (Świeca: **10 m**; tuzin świec – 1 s.)",
     "refs": [
       { "src": "core", "page": 309, "from": "Latarnia: Oświetla", "to": "Namiot: Średniej" }
-    ]
+    ],
+    "see": ["kmg-cennik-rozne"]
   },
   {
     "id": "przedmiot-namiot",
@@ -1993,7 +2003,8 @@
     "summary": "Średni: **4 osoby** w ciasnocie. Mały: 2 osoby, pół ceny, Obc. 1. Duży: 8 osób, podwójna cena, Obc. 4.",
     "refs": [
       { "src": "core", "page": 309, "from": "Namiot: Średniej", "to": "Świeca: Oświetla" }
-    ]
+    ],
+    "see": ["kmg-cennik-rozne"]
   },
   {
     "id": "przedmiot-zwijane-poslanie",
@@ -2006,7 +2017,7 @@
     "refs": [
       { "src": "core", "page": 309, "from": "Zwijane posłanie: Testy", "to": "NAJMICI Jeśli" }
     ],
-    "see": ["urazy-pogoda"]
+    "see": ["urazy-pogoda", "kmg-cennik-rozne"]
   },
   {
     "id": "cennik-pakunki",
@@ -2030,7 +2041,8 @@
     "refs": [
       { "src": "core", "page": 302, "from": "UBRANIE I DODATKI", "to": "JEDZENIE, PICIE I NOCLEG" },
       { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
-    ]
+    ],
+    "see": ["kmg-cennik-ubranie"]
   },
   {
     "id": "cennik-jedzenie-nocleg",
@@ -2043,7 +2055,8 @@
       { "src": "core", "page": 302, "from": "JEDZENIE, PICIE I NOCLEG" },
       { "src": "core", "page": 303, "from": "Pokój w gospodzie", "to": "NARZĘDZIA I ZESTAWY" },
       { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
-    ]
+    ],
+    "see": ["kmg-cennik-jedzenie"]
   },
   {
     "id": "cennik-narzedzia",
@@ -2055,7 +2068,8 @@
     "refs": [
       { "src": "core", "page": 303, "from": "NARZĘDZIA I ZESTAWY" },
       { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
-    ]
+    ],
+    "see": ["kmg-cennik-narzedzia"]
   },
   {
     "id": "cennik-ksiegi",
@@ -2067,7 +2081,8 @@
     "refs": [
       { "src": "core", "page": 304, "from": "KSIĘGI I DOKUMENTY" },
       { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
-    ]
+    ],
+    "see": ["kmg-cennik-ksiegi"]
   },
   {
     "id": "cennik-zwierzeta-pojazdy",
@@ -2079,7 +2094,8 @@
     "refs": [
       { "src": "core", "page": 306, "from": "ZWIERZĘTA I POJAZDY", "to": "NARKOTYKI I TRUCIZNY" },
       { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
-    ]
+    ],
+    "see": ["kmg-cennik-zwierzeta"]
   },
   {
     "id": "cennik-narkotyki-ziola",
@@ -2092,7 +2108,8 @@
       { "src": "core", "page": 306, "from": "NARKOTYKI I TRUCIZNY", "to": "Czarny lotos: Ta" },
       { "src": "core", "page": 307, "from": "ZIOŁA I MIKSTURY", "to": "Eliksir żywotności: Wypicie" },
       { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
-    ]
+    ],
+    "see": ["kmg-cennik-ziola"]
   },
   {
     "id": "cennik-protezy",
@@ -2104,7 +2121,8 @@
     "refs": [
       { "src": "core", "page": 308, "from": "PROTEZY Utrata", "to": "Cud inżynierii: Tylko" },
       { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" }
-    ]
+    ],
+    "see": ["kmg-cennik-protezy"]
   },
   {
     "id": "cennik-rozne",
@@ -2117,6 +2135,7 @@
       { "src": "core", "page": 308, "from": "WYPOSAŻENIE RÓŻNE" },
       { "src": "core", "page": 305, "from": "Księga, sztuka: Sztuki", "to": "ZASADA OPCJONALNA: CZŁONKOWIE" },
       { "src": "core", "page": 309, "from": "Kotwiczka: W połączeniu", "to": "NAJMICI Jeśli" }
-    ]
+    ],
+    "see": ["kmg-cennik-rozne"]
   }
 ]

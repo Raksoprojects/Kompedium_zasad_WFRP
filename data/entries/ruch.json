@@ -19,7 +19,7 @@
     "refs": [
       { "src": "core", "page": 165, "from": "Szarża Jeśli twoja postać", "to": "Odwrót Jeśli postać" }
     ],
-    "see": ["walka-przewaga"]
+    "see": ["walka-przewaga", "pb-akcje-walki"]
   },
   {
     "id": "ruch-odwrot",
@@ -30,7 +30,7 @@
     "refs": [
       { "src": "core", "page": 165, "from": "Odwrót Jeśli postać", "to": "Ucieczka Jeśli postać" }
     ],
-    "see": ["ruch-ucieczka"]
+    "see": ["ruch-ucieczka", "walka-przewaga-grupowa"]
   },
   {
     "id": "ruch-ucieczka",
@@ -41,7 +41,7 @@
     "refs": [
       { "src": "core", "page": 165, "from": "Ucieczka Jeśli postać", "to": "Bieganie W trakcie" }
     ],
-    "see": ["stany-panika", "ruch-odwrot"]
+    "see": ["stany-panika", "ruch-odwrot", "walka-przewaga-grupowa"]
   },
   {
     "id": "ruch-bieganie",
@@ -51,7 +51,8 @@
     "summary": "Akcja + **Przeciętny (+20) Test Atletyki** po wykonaniu Ruchu → dodatkowo dystans **Biegu + PS** metrów (PS ujemne zmniejszają). Np. Szybkość 4, −2 PS → 16 − 2 = **14 m**.",
     "refs": [
       { "src": "core", "page": 165, "from": "Bieganie W trakcie", "to": "ZASADY V" }
-    ]
+    ],
+    "see": ["pb-akcje-walki"]
   },
   {
     "id": "ruch-wspinaczka",

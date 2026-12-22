@@ -9,7 +9,7 @@
       { "src": "core", "page": 156, "from": "WALKA Prędzej czy później", "to": "RZUĆ NA INICJATYWĘ!" },
       { "src": "core", "page": 156, "from": "RUNDY POZA WALKĄ", "to": "Zaskoczenie Wzięcie" }
     ],
-    "see": ["walka-inicjatywa-losowa", "walka-zaskoczenie", "walka-tura"]
+    "see": ["walka-inicjatywa-losowa", "walka-zaskoczenie", "walka-tura", "kmg-hr-019", "walka-przewaga-grupowa"]
   },
   {
     "id": "walka-inicjatywa-losowa",
@@ -32,7 +32,7 @@
     "refs": [
       { "src": "core", "page": 156, "pageEnd": 157, "from": "Zaskoczenie Wzięcie", "to": "Twoja Tura walki" }
     ],
-    "see": ["stany-zaskoczenie"]
+    "see": ["stany-zaskoczenie", "pb-przewaga-poczatkowa"]
   },
   {
     "id": "walka-tura",
@@ -43,7 +43,7 @@
     "refs": [
       { "src": "core", "page": 157, "pageEnd": 158, "from": "Twoja Tura walki", "to": "ZASADA OPCJONALNA: DEFENSYWA" }
     ],
-    "see": ["ruch-szybkosc", "ruch-szarza"]
+    "see": ["ruch-szybkosc", "ruch-szarza", "pb-akcje-walki"]
   },
   {
     "id": "walka-defensywa",
@@ -54,7 +54,8 @@
     "summary": "Akcja: wybierz Umiejętność do obrony (Unik, Broń Biała, Język Magiczny do rozpraszania czarów…) → **+20 do Testów obronnych tą Umiejętnością** do początku swojej następnej Tury.",
     "refs": [
       { "src": "core", "page": 158, "from": "ZASADA OPCJONALNA: DEFENSYWA", "to": "Atakowanie Jedną" }
-    ]
+    ],
+    "see": ["pb-akcje-walki"]
   },
   {
     "id": "walka-atak",
@@ -65,7 +66,7 @@
     "refs": [
       { "src": "core", "page": 158, "pageEnd": 159, "from": "Atakowanie Jedną", "to": "OBRONA PRZED ATAKIEM" }
     ],
-    "see": ["walka-fuks", "urazy-krytyczne", "walka-trudnosc"]
+    "see": ["walka-fuks", "urazy-krytyczne", "walka-trudnosc", "walka-przewaga-grupowa", "pb-zachowawcze-ciosy"]
   },
   {
     "id": "walka-obrona-zwiazanie",
@@ -87,7 +88,7 @@
     "refs": [
       { "src": "core", "page": 159, "pageEnd": 160, "from": "POZIOMY SUKCESU W WALCE", "to": "ZASADA OPCJONALNA: ŚMIERTELNY CIOS" }
     ],
-    "see": ["walka-pech", "urazy-krytyczne"]
+    "see": ["walka-pech", "urazy-krytyczne", "kmg-hr-002"]
   },
   {
     "id": "walka-smiertelny-cios",
@@ -111,7 +112,7 @@
     "refs": [
       { "src": "core", "page": 160, "from": "PECH W TESTACH", "to": "Walka dystansowa W przypadku" }
     ],
-    "see": ["walka-fuks", "urazy-zerwanie"]
+    "see": ["walka-fuks", "urazy-zerwanie", "kmg-hr-002"]
   },
   {
     "id": "walka-dystansowa",
@@ -131,11 +132,11 @@
     "kind": "tabela",
     "topic": "walka-trudnosc",
     "tags": ["walka", "walka dystansowa", "trudność", "pogoda", "ciemność", "rozmiar"],
-    "summary": "Taktyczna przewaga to raczej **Przewaga**, nie niższa Trudność.\n\n| Trudność | Przykłady |\n|---|---|\n| **+60** Bardzo Łatwy | strzał do Monstrualnego celu; do tłumu 13+ |\n| **+40** Łatwy | strzał w zasięgu bezpośrednim (<4 m, nie Związany); Wielki cel; atak przy przewadze 3:1; grupa 7–12 |\n| **+20** Przeciętny | Duży cel; bliski dystans (< ½ zasięgu); grupa 3–6; po Akcji **celowania**; atak od tyłu/flanki na Związanego; przewaga 2:1; cel **Powalony** (zwarcie) |\n| **+0** Wymagający | standardowy atak; cel wielkości człowieka |\n| **−10** Problematyczny | atakujący **Powalony**; błoto, ulewa, trudny teren; długi dystans (do 2× zasięgu); strzał po Ruchu; Mały cel; **miękka osłona** |\n| **−20** Trudny | **atak mierzony** w wybraną lokację; ciasnota z bronią dłuższą niż Średnia; mgła/dym/cień; sztorm, śnieżyca; **Unik** Powalonego lub na wierzchowcu; walka wręcz w ciemności; Niewielki cel; **słabsza ręka**; średnia osłona |\n| **−30** Bardzo Trudny | atak/unik w głębokim śniegu, wodzie; Drobny cel; bardzo daleki zasięg (do 3×); strzał w ciemności; **twarda osłona** |\n\n**Łączenie:** sumuj modyfikatory, ale **maks. −30 / +60**; premie i kary się znoszą (np. −30 śnieg + 20 Powalony = −10).",
+    "summary": "🏠 **Zasada domowa HR-008 i HR-009: zasięg bezpośredni +30, bliski +10, daleki −10, bardzo daleki −30 (premia za bezpośredni nie działa, gdy strzelec jest Związany Walką); w ciasnocie broń Średnia −10, dłuższa −20.**\n\nTaktyczna przewaga to raczej **Przewaga**, nie niższa Trudność.\n\n| Trudność | Przykłady |\n|---|---|\n| **+60** Bardzo Łatwy | strzał do Monstrualnego celu; do tłumu 13+ |\n| **+40** Łatwy | strzał w zasięgu bezpośrednim (<4 m, nie Związany); Wielki cel; atak przy przewadze 3:1; grupa 7–12 |\n| **+20** Przeciętny | Duży cel; bliski dystans (< ½ zasięgu); grupa 3–6; po Akcji **celowania**; atak od tyłu/flanki na Związanego; przewaga 2:1; cel **Powalony** (zwarcie) |\n| **+0** Wymagający | standardowy atak; cel wielkości człowieka |\n| **−10** Problematyczny | atakujący **Powalony**; błoto, ulewa, trudny teren; długi dystans (do 2× zasięgu); strzał po Ruchu; Mały cel; **miękka osłona** |\n| **−20** Trudny | **atak mierzony** w wybraną lokację; ciasnota z bronią dłuższą niż Średnia; mgła/dym/cień; sztorm, śnieżyca; **Unik** Powalonego lub na wierzchowcu; walka wręcz w ciemności; Niewielki cel; **słabsza ręka**; średnia osłona |\n| **−30** Bardzo Trudny | atak/unik w głębokim śniegu, wodzie; Drobny cel; bardzo daleki zasięg (do 3×); strzał w ciemności; **twarda osłona** |\n\n**Łączenie:** sumuj modyfikatory, ale **maks. −30 / +60**; premie i kary się znoszą (np. −30 śnieg + 20 Powalony = −10).",
     "refs": [
       { "src": "core", "page": 161, "pageEnd": 162, "from": "Trudność w Walce Testy", "to": "Przypadki wyjątkowe" }
     ],
-    "see": ["testy-trudnosc", "walka-rozmiar"]
+    "see": ["testy-trudnosc", "walka-rozmiar", "kmg-hr-008", "kmg-hr-009", "kmg-hr-005", "kmg-hr-010"]
   },
   {
     "id": "walka-bezbronni",
@@ -178,7 +179,8 @@
     "summary": "Strzał do wroga Związanego z sojusznikami: **−20** za celowanie w konkretny cel (albo premia jak za grupę, jeśli trafienie kogokolwiek ci nie przeszkadza). Porażka, która **bez kary byłaby trafieniem** → pocisk trafia innego walczącego (losuje MG).",
     "refs": [
       { "src": "core", "page": 162, "from": "ZASADA OPCJONALNA: STRZELANIE DO ZWIĄZANYCH", "to": "Rozmiar Rozmiar jest" }
-    ]
+    ],
+    "see": ["kmg-hr-020"]
   },
   {
     "id": "walka-rozmiar",
@@ -221,7 +223,7 @@
     "refs": [
       { "src": "core", "page": 163, "from": "Walka bez broni", "to": "ZASADA OPCJONALNA: ZAPASY" }
     ],
-    "see": ["walka-zapasy-umiejetnosci", "stany-pochwycenie"]
+    "see": ["walka-zapasy-umiejetnosci", "stany-pochwycenie", "walka-przewaga-grupowa"]
   },
   {
     "id": "walka-zapasy-umiejetnosci",
@@ -232,7 +234,8 @@
     "summary": "Za zgodą MG w Zapasach zamiast Siły: Język Magiczny (czar), Charyzma (przekonanie), Dowodzenie (rozkaz). Porażka → MG może dodać **+1 poziom Pochwycenia**.",
     "refs": [
       { "src": "core", "page": 163, "from": "ZASADA OPCJONALNA: ZAPASY A UMIEJĘTNOŚCI", "to": "Walka z wierzchowca" }
-    ]
+    ],
+    "see": ["kmg-hr-020"]
   },
   {
     "id": "walka-konna",
@@ -267,7 +270,7 @@
     "refs": [
       { "src": "pb", "page": 133, "pageEnd": 135, "from": "Przewaga odzwierciedla spryt", "to": "ZMIANY W TALENTACH" }
     ],
-    "see": ["walka-przewaga"]
+    "see": ["walka-przewaga", "kmg-hr-011", "kmg-przewaga-magia", "kmg-morale"]
   },
   {
     "id": "walka-przewaga-kampania",
@@ -291,6 +294,7 @@
     "summary": "Do wyboru: maks. Przewaga = **Bonus z Inicjatywy** albo **stały limit** (np. 2, 4 lub 10 – wygodne na k10). Dotyczy Przewagi z podstawki.",
     "refs": [
       { "src": "core", "page": 164, "from": "ZASADA OPCJONALNA: LIMITY PRZEWAGI", "to": "Uzyskanie Przewagi" }
-    ]
+    ],
+    "see": ["walka-przewaga-grupowa"]
   }
 ]

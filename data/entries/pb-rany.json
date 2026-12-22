@@ -5,15 +5,14 @@
     "category": "urazy",
     "kind": "zasada",
     "status": "opcjonalne",
-    "topic": "rany-krytyczne",
     "tags": ["rany i leczenie", "zdrowie", "rany krytyczne", "fuks", "miejsce trafienia"],
-    "summary": "Alternatywa dla s. 172–178 podstawki – jeśli MG i gracze ją wybiorą, **zastępuje** całość tamtych zasad. Upraszcza śledzenie ran i daje taktyczny wybór, gdzie celować i gdzie nosić cięższy pancerz.\n\n- **Rany:** 1 Obrażenie = 1 Rana, minus BWt i PP (10 Obrażeń, 1 PP, BWt 3 → 6 Ran).\n- **Trafienie Krytyczne** (Żywotność celu > 0): **dublet** w udanym Teście ataku (Broń Biała/Zasięgowa albo WW/US). **Nie odwracasz** rzutu – rzucasz k100 na Miejsce Trafienia, potem k100 w tabeli tej lokacji.\n- **Cel z Żywotnością 0:** każde trafienie zadające Rany = **automatyczna Rana Krytyczna**; do rzutu w tabeli **+10 za każdą Ranę** ponad potrzebne do zbicia Żywotności do 0 (albo za każdą zadaną, jeśli już miał 0).\n- **Dodatkowe Rany** z kolumny „Rany” zadajesz na końcu; **nie wywołują** kolejnych Krytyków. Jeden cios = najwyżej **jedna** Rana Krytyczna.\n- **Rany Powierzchowne** („P”): bez dodatkowych Ran i **nie liczą się** do limitu śmierci.\n\nTabele: Głowa, Ręce, Korpus, Nogi – osobne wpisy.",
+    "summary": "*Wersja alternatywna. W kampanii obowiązuje podstawka: Kompendium MG (strona tytułowa i s. 5) odsyła do tabel Ran Krytycznych i Nagłej śmierci z podręcznika głównego.*\n\nAlternatywa dla s. 172–178 podstawki – jeśli MG i gracze ją wybiorą, **zastępuje** całość tamtych zasad. Upraszcza śledzenie ran i daje taktyczny wybór, gdzie celować i gdzie nosić cięższy pancerz.\n\n- **Rany:** 1 Obrażenie = 1 Rana, minus BWt i PP (10 Obrażeń, 1 PP, BWt 3 → 6 Ran).\n- **Trafienie Krytyczne** (Żywotność celu > 0): **dublet** w udanym Teście ataku (Broń Biała/Zasięgowa albo WW/US). **Nie odwracasz** rzutu – rzucasz k100 na Miejsce Trafienia, potem k100 w tabeli tej lokacji.\n- **Cel z Żywotnością 0:** każde trafienie zadające Rany = **automatyczna Rana Krytyczna**; do rzutu w tabeli **+10 za każdą Ranę** ponad potrzebne do zbicia Żywotności do 0 (albo za każdą zadaną, jeśli już miał 0).\n- **Dodatkowe Rany** z kolumny „Rany” zadajesz na końcu; **nie wywołują** kolejnych Krytyków. Jeden cios = najwyżej **jedna** Rana Krytyczna.\n- **Rany Powierzchowne** („P”): bez dodatkowych Ran i **nie liczą się** do limitu śmierci.\n\nTabele: Głowa, Ręce, Korpus, Nogi – osobne wpisy.",
     "refs": [
       { "src": "pb", "page": 80, "from": "Poniżej opisano opcjonalne", "to": "AKTUALIZACJA STANU" },
       { "src": "pb", "page": 81, "from": "Nie odwracaj wyniku", "to": "Przykład: Hugo" },
       { "src": "pb", "page": 82, "from": "Rany Powierzchowne" }
     ],
-    "see": ["pb-krytyczne-glowa", "pb-krytyczne-rece", "pb-krytyczne-korpus", "pb-krytyczne-nogi", "pb-smierc", "pb-zachowawcze-ciosy", "urazy-krytyczne"]
+    "see": ["pb-krytyczne-glowa", "pb-krytyczne-rece", "pb-krytyczne-korpus", "pb-krytyczne-nogi", "pb-smierc", "pb-zachowawcze-ciosy", "urazy-krytyczne", "krytyki-zasady"]
   },
   {
     "id": "pb-smierc",
@@ -21,9 +20,8 @@
     "category": "urazy",
     "kind": "zasada",
     "status": "opcjonalne",
-    "topic": "smierc",
     "tags": ["rany i leczenie", "zdrowie", "śmierć", "rany krytyczne", "utrata przytomności"],
-    "summary": "Śmierć: wprost z wyniku Rany Krytycznej albo od nadmiaru ran.\n\nPostać z **Utratą Przytomności i Żywotnością 0**: jeśli liczba otrzymanych **Ran Krytycznych** (bez Powierzchownych) jest **większa niż BWt**, umiera **na koniec Rundy**, chyba że ktoś wyleczy co najmniej jedną Ranę Krytyczną.\n\nNieprzytomnego może też zabić każdy wróg z odpowiednią bronią, poświęcając **Akcję**.",
+    "summary": "*Wersja alternatywna. W kampanii obowiązuje podstawka: Kompendium MG (strona tytułowa i s. 5) odsyła do tabel Ran Krytycznych i Nagłej śmierci z podręcznika głównego.*\n\nŚmierć: wprost z wyniku Rany Krytycznej albo od nadmiaru ran.\n\nPostać z **Utratą Przytomności i Żywotnością 0**: jeśli liczba otrzymanych **Ran Krytycznych** (bez Powierzchownych) jest **większa niż BWt**, umiera **na koniec Rundy**, chyba że ktoś wyleczy co najmniej jedną Ranę Krytyczną.\n\nNieprzytomnego może też zabić każdy wróg z odpowiednią bronią, poświęcając **Akcję**.",
     "refs": [
       { "src": "pb", "page": 82, "from": "ŚMIERĆ Śmierć może", "to": "Rany Powierzchowne" }
     ],
@@ -35,9 +33,8 @@
     "category": "urazy",
     "kind": "zasada",
     "status": "opcjonalne",
-    "topic": "nagla-smierc",
     "tags": ["rany i leczenie", "śmierć", "zasada opcjonalna", "bn", "szybka walka"],
-    "summary": "Gdy Żywotność celu spadnie do **0**, MG może po prostu uznać go za **martwego lub nieprzytomnego**. Dla pomniejszych BN (bandyci, kultyści) – **nie** dla Bohaterów Graczy ani BN z Talentem **Szczęście**.",
+    "summary": "*Wersja alternatywna. W kampanii obowiązuje podstawka: Kompendium MG (strona tytułowa i s. 5) odsyła do tabel Ran Krytycznych i Nagłej śmierci z podręcznika głównego.*\n\nGdy Żywotność celu spadnie do **0**, MG może po prostu uznać go za **martwego lub nieprzytomnego**. Dla pomniejszych BN (bandyci, kultyści) – **nie** dla Bohaterów Graczy ani BN z Talentem **Szczęście**.",
     "refs": [
       { "src": "pb", "page": 82, "from": "ZASADA OPCJONALNA: NAGŁA ŚMIERĆ", "to": "ZACHOWAWCZE CIOSY" }
     ],
@@ -81,7 +78,7 @@
     "refs": [
       { "src": "pb", "page": 83, "from": "RANY KRYTYCZNE GŁOWY" }
     ],
-    "see": ["pb-rany-krytyczne", "urazy-zlamania", "urazy-amputacje"]
+    "see": ["pb-rany-krytyczne", "urazy-zlamania", "urazy-amputacje", "krytyki-strzaly-i-belty-glowa", "krytyki-kule-glowa", "krytyki-rany-miazdzone-glowa", "krytyki-rany-ciete-glowa", "krytyki-plomienie-i-energia-glowa", "krytyki-rany-klute-glowa", "krytyki-szrapnel-i-srut-glowa", "krytyki-proce-glowa", "krytyki-kly-i-pazury-glowa", "krytyki-bez-broni-glowa"]
   },
   {
     "id": "pb-krytyczne-rece",
@@ -95,7 +92,7 @@
     "refs": [
       { "src": "pb", "page": 84, "from": "RANY KRYTYCZNE RĄK" }
     ],
-    "see": ["pb-rany-krytyczne", "urazy-zerwanie", "urazy-amputacje"]
+    "see": ["pb-rany-krytyczne", "urazy-zerwanie", "urazy-amputacje", "krytyki-strzaly-i-belty-reka", "krytyki-kule-reka", "krytyki-rany-miazdzone-reka", "krytyki-rany-ciete-reka", "krytyki-plomienie-i-energia-reka", "krytyki-rany-klute-reka", "krytyki-szrapnel-i-srut-reka", "krytyki-proce-reka", "krytyki-kly-i-pazury-reka", "krytyki-bez-broni-reka"]
   },
   {
     "id": "pb-krytyczne-korpus",
@@ -109,7 +106,7 @@
     "refs": [
       { "src": "pb", "page": 85, "from": "RANY KRYTYCZNE KORPUSU" }
     ],
-    "see": ["pb-rany-krytyczne", "choroba-ropiejaca-rana", "choroba-zatrucie-krwi"]
+    "see": ["pb-rany-krytyczne", "choroba-ropiejaca-rana", "choroba-zatrucie-krwi", "krytyki-strzaly-i-belty-korpus", "krytyki-kule-korpus", "krytyki-rany-miazdzone-korpus", "krytyki-rany-ciete-korpus", "krytyki-plomienie-i-energia-korpus", "krytyki-rany-klute-korpus", "krytyki-szrapnel-i-srut-korpus", "krytyki-proce-korpus", "krytyki-kly-i-pazury-korpus", "krytyki-bez-broni-korpus"]
   },
   {
     "id": "pb-krytyczne-nogi",
@@ -123,6 +120,6 @@
     "refs": [
       { "src": "pb", "page": 86, "from": "RANY KRYTYCZNE NÓG" }
     ],
-    "see": ["pb-rany-krytyczne", "urazy-zerwanie", "urazy-zlamania", "urazy-amputacje"]
+    "see": ["pb-rany-krytyczne", "urazy-zerwanie", "urazy-zlamania", "urazy-amputacje", "krytyki-strzaly-i-belty-noga", "krytyki-kule-noga", "krytyki-rany-miazdzone-noga", "krytyki-rany-ciete-noga", "krytyki-plomienie-i-energia-noga", "krytyki-rany-klute-noga", "krytyki-szrapnel-i-srut-noga", "krytyki-proce-noga", "krytyki-kly-i-pazury-noga", "krytyki-bez-broni-noga"]
   }
 ]

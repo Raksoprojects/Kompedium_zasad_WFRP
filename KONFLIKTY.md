@@ -28,11 +28,6 @@ _Brak._
 - [Modyfikacje podstawki] **Zwoje zaklęć i rytuałów** – Wiatry Magii, s. 153 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 154 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Oficjalne] **Zwoje (Archiwa Imperium II)** – Archiwa Imperium, Tom II, s. 64 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 64 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 65 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
 
-### wm-umagiczniony-kostur
-
-- [Modyfikacje podstawki] **Umagiczniony kostur** – Wiatry Magii, s. 152 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Oficjalne] **Kostury (Archiwa Imperium II)** – Archiwa Imperium, Tom II, s. 65 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
-
 ### pb-maszyny-oblezicze
 
 - [Modyfikacje podstawki] **Maszyny oblężnicze – tabela i obsługa** – Pod Bronią, s. 122 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 123 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 124 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 125 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
@@ -87,16 +82,12 @@ _Brak._
 ### lf3-umiejetnosci-wiedza
 
 - [Fanowskie] **Umiejętności Wiedzy Akademickiej – poddziedziny, studia, nauczyciele (Podręcznik Akademika)** – Liber Fanatica IV – Podręcznik Akademika PL, s. 23 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`)
-- [Fanowskie] **Porozumiewanie się w obcych językach – macierz taksonomii, modyfikatory, rozumienie (Podręcznik Akademika)** – Liber Fanatica IV – Podręcznik Akademika PL, s. 36 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 37 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 38 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`)
 - [Fanowskie] **Stopnie sukcesu: Nauka, Wiedza, Wycena, Czytanie i pisanie, języki, Czytanie z warg (LF III)** – Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 24 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 25 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 26 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 28 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 31 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 33 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`); Liber Fanatica III – The Game Master’s Guide (Kampanie i porady MG), s. 35 (`Sources/4ed/Liber Fanatica/Kampanie i porady GM.pdf`)
 
 ### wm-pietna-aqshy
 
 - [Modyfikacje podstawki] **Tajemne piętna Aqshy** – Wiatry Magii, s. 130 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Fanowskie] **Tajemne piętna – zdobywanie i częstotliwość (Arcane Marks)** – Arcane Marks, s. 1 (`Sources/4ed/Arcane-marks.pdf`)
 - [Fanowskie] **Tajemne piętna Aqshy – tabela k100 (Arcane Marks)** – Arcane Marks, s. 2–4 (`Sources/4ed/Arcane-marks.pdf`)
-- [Fanowskie] **Piętna Lodowej Wiedźmy (Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 9 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
-- [Fanowskie] **Piętna Wiedźmy (Hag) (Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 9 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
 
 ### cecha-stworzenia-niestabilny
 
@@ -189,12 +180,6 @@ _Brak._
 
 - [Oficjalne] **Runotwórcy i magia runiczna – wiedza tajemna, uczniowie, prawo run, Kuźnia Kowadła** – Krasnoludy – Podręcznik Gracza, s. 121 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 122 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 - [Fanowskie] **Dar Thungniego – runotwórstwo krasnoludów (Runy – fan)** – Runy PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
-
-### rasa-krasnoludy
-
-- [Podręcznik główny] **Krasnoludy (Dawi)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25–26 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Oficjalne] **Pochodzenie Krasnoludów – Umiejętności i Talenty rasowe wg twierdzy** – Krasnoludy – Podręcznik Gracza, s. 48 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 49 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 50 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
-- [Fanowskie] **Odmiany krasnoludów: z Karaku, szare, norskie, imperialne (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 2 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
 
 ### dpg-dlugobrodzi
 
@@ -466,11 +451,6 @@ _Brak._
 
 - [Oficjalne] **Magia Runiczna** – Krasnoludy – Podręcznik Gracza, s. 82 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 - [Fanowskie] **Rycie Run Pomniejszych (Runy – fan)** – Runy PL, s. 4 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
-
-### postac-ambicje
-
-- [Podręcznik główny] **Ambicje (osobiste i drużyny)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 40–41 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 41–42 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Oficjalne] **Urazy – alternatywa dla Ambicji (krasnoludzcy Bohaterowie)** – Krasnoludy – Podręcznik Gracza, s. 84 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 85 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 86 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 
 ### cecha-broni-salwa
 
@@ -959,14 +939,6 @@ _Brak._
 - [Modyfikacje podstawki] **Losowe Rzucanie Czarów** – Wiatry Magii, s. 214 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 214 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Oficjalne] **Losowe Rzucanie Czarów** – Imperium w Ruinie – Niezbędnik, s. 18 (`Sources/4ed/Imperium_w_Ruinie_Niezbednik.pdf`)
 
-### rasa-ludzie
-
-- [Podręcznik główny] **Ludzie (Reiklandczycy)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 25 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Gospodarzy i Ungolowie – ludzie Kislevu (Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 3 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
-- [Fanowskie] **Nacje Ludzkości – umiejętności i talenty rasowe ludzi według nacji (Albion, Arabia, Bretonia, Kataj, Estalia, Ind, Kislev, Nippon, Norska, Południowe Krainy, Strigańczycy, Tilea, Westerland)** – Nacje Ludzkości PL, s. 1–3 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
-- [Fanowskie] **Prowincje Imperium – umiejętności i talenty rasowe ludzi według prowincji (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 3–4 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
-- [Fanowskie] **Człowiek z Tilei – rasa (Supplement)** – Supplement, s. 2 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
-
 ### nacje-domena-lodu
 
 - [Fanowskie] **Tradycja Lodu – zasady (Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
@@ -1097,39 +1069,15 @@ _Brak._
 - [Fanowskie] **Furia Tora (cud – Tor, Kin of the Bear God)** – Kin of the Bear God – Kislev (Ratter 7), s. 14 (`Sources/4ed/Rat Catchers Guild Homebrews/R7 Special - Kin of the Bear God - Kislev Supplement - Ratter 7.pdf`)
 - [Fanowskie] **Furia Tora (cud – Tor, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
 
-### testy-automatyczne
-
-- [Homebrew [dom]] **HR-004 Rzut 96–00 zawsze porażką** – Pomoc gracza A4, s. 1 (`Sources/4ed/Pomoce/Pomoc_gracza_A4.pdf`)
-- [Podręcznik główny] **Automatyczny sukces i porażka (01–05 / 96–00)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 150 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
 ### pancerz-uszkodzenia
 
 - [Homebrew [dom]] **HR-012 Bez Odbicia Krytycznego** – Zalety i wady broni i pancerzy, s. 2 (`Sources/4ed/Pomoce/Zalety_i_Wady_broni_pancerzy.pdf`)
 - [Podręcznik główny] **Uszkodzenia pancerza, Odbicie Krytyczne i naprawa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 299 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 300 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
-### testy-fuks-pech
-
-- [Homebrew [dom]] **HR-002 Fuks i Pech poza walką** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Fuks i Pech w każdym Teście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Windhammer – Fuks i Pech** – Windhammer Tests 1.0, s. 3 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
-
 ### kmg-hr-003
 
 - [Homebrew [dom]] **HR-003 Stres (LAWhammer)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 9 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Fanowskie] **Stres – narastanie i Punkty Stresu (LAWhammer, pełne zasady)** – Stres PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Stres_WFRP4_PL.pdf`); Stres PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Stres_WFRP4_PL.pdf`)
-
-### testy-trudnosc
-
-- [Homebrew [dom]] **HR-005 Łączenie modyfikatorów (−60 do +60)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 1 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Trudność Testów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Windhammer – Trudność Testów i Szybka Trudność** – Windhammer Tests 1.0, s. 2 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
-
-### walka-trudnosc
-
-- [Homebrew [dom]] **HR-008 Zasięg broni – modyfikatory** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 3 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Zalety i wady broni i pancerzy, s. 2 (`Sources/4ed/Pomoce/Zalety_i_Wady_broni_pancerzy.pdf`)
-- [Homebrew [dom]] **HR-009 Ciasnota** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Trudność w walce (tabela modyfikatorów)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 161–162 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Broń zasięgowa – modyfikatory zasięgu i ruchu (Projekt Bronie Zasięgowe)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### walka-przewaga-liczebna
 
@@ -1145,42 +1093,6 @@ _Brak._
 
 - [Homebrew [dom]] **HR-013 Wada Powolna** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Powolna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 299 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### bron-korbacz
-
-- [Homebrew [dom]] **HR-014 Korbacz – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Korbacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Kiścień (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
-
-### bron-kiscien
-
-- [Homebrew [dom]] **HR-014 Kiścień – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Kiścień** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Kiścień wojskowy (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
-
-### bron-kusza-pistoletowa
-
-- [Homebrew [dom]] **HR-014 Kusza pistoletowa – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Kusza pistoletowa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Kusza pistoletowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
-
-### bron-kusza
-
-- [Homebrew [dom]] **HR-014 Kusza – Obrażenia** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Kusza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Kusza wojskowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
-
-### cecha-broni-prochowa
-
-- [Homebrew [dom]] **HR-015 Zaleta Prochowa – Strach** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 9 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Prochowa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 298 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### bron-sztylet
-
-- [Homebrew [dom]] **HR-016 Zaleta Sztylet** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Modyfikacje podstawki] **Sztylet** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Podręcznik główny] **Sztylet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Sztylet (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### talent-odpornosc-na-magie
 
@@ -1210,82 +1122,10 @@ _Brak._
 - [Homebrew [dom]] **HR-024 Pozycja / Dochód i status profesji w kampanii** – Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 12 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Utrzymywanie Statusu i koszty stylu życia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 51 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
-### zakupy-dostepnosc
-
-- [Homebrew [dom]] **HR-023/024 Ceny i handel w kampanii** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 26 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 27 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Dostępność towarów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 290 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 290 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 291 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### stan-oslepienie
-
-- [Homebrew [dom]] **HR-025 Oślepienie – premia nie rośnie** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Oślepienie** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 168 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### zepsucie-zrodla
-
-- [Homebrew [dom]] **HR-025 Zepsucie z umiarkowanego źródła** – Kompendium MG, s. 15 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Źródła spaczenia i Test Zepsucia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 182–183 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
 ### rany-krytyczne
 
-- [Modyfikacje podstawki] **Rany Krytyczne – podejście alternatywne (Pod Bronią)** – Pod Bronią, s. 80 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 81 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Rany Krytyczne i Tabela Ran Krytycznych** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 172–173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 174–178 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Rozszerzone Trafienia Krytyczne (fan) – założenia, kolumny Podst./PB, wyjaśnienia** – Trafienia Krytyczne PL, s. 1 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 2 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-
-### pb-krytyczne-glowa
-
-- [Modyfikacje podstawki] **Rany Krytyczne Głowy (Pod Bronią)** – Pod Bronią, s. 83 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Strzały i Bełty – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 8 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 9 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Kule – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 16 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 17 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Miażdżone – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 24 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 25 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Cięte – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 32 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 33 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Płomienie i Energia – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 40 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 41 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Kłute – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 48 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 49 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Szrapnel i Śrut – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 56 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 57 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Proce – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 64 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 65 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 72 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 73 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Bez Broni – Głowa (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 80 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 81 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-
-### pb-krytyczne-rece
-
-- [Modyfikacje podstawki] **Rany Krytyczne Rąk (Pod Bronią)** – Pod Bronią, s. 84 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Strzały i Bełty – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 10 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 11 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Kule – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 18 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 19 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Miażdżone – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 26 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 27 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Cięte – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 34 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 35 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Płomienie i Energia – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 42 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 43 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Kłute – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 50 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 51 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Szrapnel i Śrut – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 58 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 59 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Proce – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 66 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 67 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 74 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 75 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Bez Broni – Ręka (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 82 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 83 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-
-### pb-krytyczne-korpus
-
-- [Modyfikacje podstawki] **Rany Krytyczne Korpusu (Pod Bronią)** – Pod Bronią, s. 85 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Strzały i Bełty – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 12 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 13 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Kule – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 20 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 21 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Miażdżone – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 28 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 29 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Cięte – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 36 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 37 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Płomienie i Energia – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 44 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 45 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Kłute – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 52 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 53 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Szrapnel i Śrut – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 60 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 61 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Proce – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 68 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 69 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 76 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 77 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Bez Broni – Korpus (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 84 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 85 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-
-### pb-krytyczne-nogi
-
-- [Modyfikacje podstawki] **Rany Krytyczne Nóg (Pod Bronią)** – Pod Bronią, s. 86 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Strzały i Bełty – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 14 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 15 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Kule – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 22 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 23 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Miażdżone – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 30 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 31 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Cięte – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 38 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 39 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Płomienie i Energia – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 46 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 47 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Rany Kłute – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 54 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 55 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Szrapnel i Śrut – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 62 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 63 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Proce – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 70 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 71 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Kły i Pazury – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 78 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 79 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
-- [Fanowskie] **Trafienia Krytyczne: Bez Broni – Noga (rozszerzone, fan)** – Trafienia Krytyczne PL, s. 86 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 87 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
 
 ### profesje-rozwoj
 
@@ -1550,16 +1390,6 @@ _Brak._
 - [Podręcznik główny] **Zbicie Broni** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 147 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Zbicie Broni (LAWhammer)** – Talenty (LAWhammer) PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
-### smierc
-
-- [Modyfikacje podstawki] **Śmierć – podejście alternatywne (Pod Bronią)** – Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Podręcznik główny] **Śmierć** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### nagla-smierc
-
-- [Modyfikacje podstawki] **Nagła śmierć (Pod Bronią, opcja)** – Pod Bronią, s. 82 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Podręcznik główny] **Nagła śmierć (opcjonalne)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
 ### stan-krwawienie
 
 - [Modyfikacje podstawki] **Krwawienie – aktualizacja (Pod Bronią)** – Pod Bronią, s. 80 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
@@ -1611,6 +1441,12 @@ _Brak._
 
 - [Modyfikacje podstawki] **Młot jednoręczny** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Fanowskie] **Młot ręczny (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-sztylet
+
+- [Modyfikacje podstawki] **Sztylet** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Sztylet** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Sztylet (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-pb-topor
 
@@ -1786,6 +1622,12 @@ _Brak._
 - [Modyfikacje podstawki] **Kamyk (1)** – Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 98 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Fanowskie] **Kamyk (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
+### bron-bomba
+
+- [Modyfikacje podstawki] **Bomba (1)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 103 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Bomba** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Bomba (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
 ### amunicja-pb-duzy-pocisk-i-proch
 
 - [Modyfikacje podstawki] **Duży pocisk i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 103 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
@@ -1817,6 +1659,12 @@ _Brak._
 - [Modyfikacje podstawki] **Szmelc i proch (12)** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 104 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Fanowskie] **Złom i proch (12) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
+### bron-ladunek-zapalajacy
+
+- [Modyfikacje podstawki] **Ładunek zapalający** – Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 103 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Podręcznik główny] **Ładunek zapalający** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Ładunek zapalający (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
 ### profesja-kaplan
 
 - [Podręcznik główny] **Kapłan** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 56 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -1844,6 +1692,11 @@ _Brak._
 - [Fanowskie] **Kapłan-Wojownik Morra (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 9 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
 - [Fanowskie] **Kapłan-Wojownik Sigmara (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 10 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
 - [Fanowskie] **Kapłan-Wojownik Ulryka (profesja, Wojownicy Zbawienia)** – Wojownicy Zbawienia PL, s. 11 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Zbawienia_PL.pdf`)
+
+### walka-trudnosc
+
+- [Podręcznik główny] **Trudność w walce (tabela modyfikatorów)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 161–162 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Broń zasięgowa – modyfikatory zasięgu i ruchu (Projekt Bronie Zasięgowe)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### cecha-broni-przekluwajaca
 
@@ -1894,6 +1747,16 @@ _Brak._
 
 - [Podręcznik główny] **Cep bojowy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Mały cep wiejski (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-korbacz
+
+- [Podręcznik główny] **Korbacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kiścień (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-kiscien
+
+- [Podręcznik główny] **Kiścień** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kiścień wojskowy (Projekt Bronie)** – Projekt Bronie 1.2, s. 2 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-floret
 
@@ -1955,16 +1818,6 @@ _Brak._
 - [Podręcznik główny] **Rusznica samopowtarzalna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Rusznica samopowtarzalna (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
-### bron-ladunek-zapalajacy
-
-- [Podręcznik główny] **Ładunek zapalający** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Ładunek zapalający (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
-
-### bron-bomba
-
-- [Podręcznik główny] **Bomba** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Bomba (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
-
 ### bron-krotki-luk
 
 - [Podręcznik główny] **Krótki łuk** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -1979,6 +1832,16 @@ _Brak._
 
 - [Podręcznik główny] **Łuk długi** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Łuk długi (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-kusza-pistoletowa
+
+- [Podręcznik główny] **Kusza pistoletowa** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kusza pistoletowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-kusza
+
+- [Podręcznik główny] **Kusza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Kusza wojskowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### bron-ciezka-kusza
 
@@ -2814,6 +2677,16 @@ _Brak._
 
 - [Podręcznik główny] **Test Ryzykowny i Poziomy Sukcesu (PS)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 152 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Windhammer – Test Ryzykowny, Umiejętności Zaawansowane, Szybkie Sukcesy** – Windhammer Tests 1.0, s. 3–4 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
+
+### testy-fuks-pech
+
+- [Podręcznik główny] **Fuks i Pech w każdym Teście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Windhammer – Fuks i Pech** – Windhammer Tests 1.0, s. 3 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
+
+### testy-trudnosc
+
+- [Podręcznik główny] **Trudność Testów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 153 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Windhammer – Trudność Testów i Szybka Trudność** – Windhammer Tests 1.0, s. 2 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
 
 ### testy-pomoc
 

@@ -20,7 +20,6 @@
     "category": "testy",
     "kind": "zasada",
     "status": "dom",
-    "topic": "testy-fuks-pech",
     "tags": ["testy", "fuks", "pech", "zasady domowe"],
     "summary": "Poza walką dublet też coś znaczy. **Fuks** (dublet przy sukcesie): rzuć k100 jeszcze raz – kość jedności to dodatkowe **+PS**. **Pech** (dublet przy porażce): tak samo, ale kość jedności to dodatkowe **−PS**. W walce bez zmian.",
     "refs": [
@@ -50,7 +49,6 @@
     "category": "testy",
     "kind": "zasada",
     "status": "dom",
-    "topic": "testy-trudnosc",
     "tags": ["testy", "trudność", "zasady domowe"],
     "summary": "Modyfikatory Testu **sumują się**; suma mieści się w przedziale **od −60 do +60**.",
     "refs": [
@@ -65,7 +63,6 @@
     "category": "walka",
     "kind": "zasada",
     "status": "dom",
-    "topic": "walka-trudnosc",
     "tags": ["walka", "broń zasięgowa", "zasady domowe"],
     "summary": "Zasięg **bezpośredni +30**, **bliski +10**; **daleki −10**, **bardzo daleki −30**. Premia za zasięg bezpośredni **nie działa, gdy strzelec jest Związany Walką** (pomoc „Zalety i Wady”).",
     "refs": [
@@ -81,7 +78,6 @@
     "category": "walka",
     "kind": "zasada",
     "status": "dom",
-    "topic": "walka-trudnosc",
     "tags": ["walka", "broń biała", "zasady domowe"],
     "summary": "Walka w ciasnocie (wąski korytarz): broń **Średnia −10**, dłuższa niż Średnia **−20**.",
     "refs": [
@@ -153,7 +149,6 @@
     "category": "wyposazenie",
     "kind": "bron",
     "status": "dom",
-    "topic": "bron-korbacz",
     "tags": ["broń biała", "korbacze", "zasady domowe"],
     "facts": { "Obrażenia": "+BS+4" },
     "summary": "Korbacz zadaje **+BS+4**.",
@@ -168,7 +163,6 @@
     "category": "wyposazenie",
     "kind": "bron",
     "status": "dom",
-    "topic": "bron-kiscien",
     "tags": ["broń biała", "korbacze", "zasady domowe"],
     "facts": { "Obrażenia": "+BS+5" },
     "summary": "Kiścień zadaje **+BS+5**.",
@@ -183,7 +177,6 @@
     "category": "wyposazenie",
     "kind": "bron",
     "status": "dom",
-    "topic": "bron-kusza-pistoletowa",
     "tags": ["broń zasięgowa", "kusze", "zasady domowe"],
     "facts": { "Obrażenia": "+5" },
     "summary": "Kusza pistoletowa zadaje **+5**.",
@@ -198,7 +191,6 @@
     "category": "wyposazenie",
     "kind": "bron",
     "status": "dom",
-    "topic": "bron-kusza",
     "tags": ["broń zasięgowa", "kusze", "zasady domowe"],
     "facts": { "Obrażenia": "+8" },
     "summary": "Kusza zadaje **+8**. Ciężka kusza bez zmian.",
@@ -213,7 +205,6 @@
     "category": "wyposazenie",
     "kind": "cecha-broni",
     "status": "dom",
-    "topic": "cecha-broni-prochowa",
     "tags": ["broń prochowa", "psychologia", "zasady domowe"],
     "summary": "Ostrzał bronią prochową: **Przeciętny (+20) Test Opanowania**, porażka = **Strach**. Talent Niewzruszony działa tak samo – Test dopiero po zranieniu.",
     "refs": [
@@ -228,7 +219,6 @@
     "category": "wyposazenie",
     "kind": "cecha-broni",
     "status": "dom",
-    "topic": "bron-sztylet",
     "tags": ["broń biała", "zalety broni", "zasady domowe"],
     "summary": "Nowa Zaleta **Sztylet**: **+20 do Inicjatywy** (przy HR-019: +2). Ma ją sztylet.",
     "refs": [
@@ -245,7 +235,7 @@
     "topic": "talent-odpornosc-na-magie",
     "tags": ["talenty", "magia", "zasady domowe"],
     "facts": { "Maksimum": "BSW/2 (w górę)" },
-    "summary": "Rzut obronny **k10 przeciw zaklęciu**: sukces przy wyniku **≥ (10 − X)**, gdzie X = liczba wykupień; maks. **BSW/2** (w górę). Talent **Odporny na (Magię)** to osobny Talent – pierwszy Test na sesji zdany automatycznie.",
+    "summary": "Rzut obronny **k10 przeciw zaklęciu**: sukces przy wyniku **≥ (10 − X)**, gdzie X = liczba wykupień; maks. **BSW/2** (w górę). Talent **Odporny na (Magię)** to osobny Talent – pierwszy Test na sesji zdany automatycznie.\n\nKompendium MG nie odnosi się do zakazu z podstawki (s. 139): postać z tym Talentem nie może mieć Magii Tajemnej, Błogosławieństwa, Inwokacji, Magii Prostej ani Czarownicy.",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-017", "to": "HR-018" },
       { "src": "kmg", "page": 17, "from": "HR-017: Odporność na Magię", "to": "MNIEJSZE MANIFESTACJE" }
@@ -360,7 +350,6 @@
     "category": "zakupy",
     "kind": "zasada",
     "status": "dom",
-    "topic": "zakupy-dostepnosc",
     "tags": ["zakupy", "ceny", "targowanie", "zasady domowe"],
     "summary": "**HR-023:** ceny w cenniku to **ceny wytwórcy** (hurt), handlarz dolicza marżę; Dostępność zwykle ustala MG (tabela pomocniczo).\n\n**Cena u kupca** = cena z cennika × marża zawodu × mnożnik osady × koniunktura × popyt i zapas. Kotwica nowych cen: dniówka robotnika 27,5 p.\n\n**Marże (skup):** Domokrążca +15% (45%), Kramarz +5% (40%), Kowal wiejski −10% (35%), Rzemieślnik cechowy −5% (45%), Mistrz cechu +40% (40%), Zbrojmistrz +10% (45%), Płatnerz mistrzowski +45% (40%), Rusznikarz z Nuln +30% (45%), Aptekarz +15% (40%), Handlarz koni +25% (50%), Kupiec bławatny +30% (40%), Księgarz +15% (35%), Paser −35% (30%), Kwatermistrz wojskowy −15% (50%), Medyk i balwierz +20% (35%). Towar spoza asortymentu – odmowa.\n\n**Osada:** wieś −15% (towar do 2 zk), miasteczko 0% (15 zk), miasto +10% (60 zk), metropolia +20%, Altdorf +30% (Rzadkie o stopień łatwiej), Marienburg +45%.\n\n**Koniunktura:** nadmiar po jarmarku ×0,8; niedobór ×1,4; wojna – broń, pancerz, amunicja ×1,8, prowiant ×1,3; zaraza – leki i protezy ×2,5, prowiant ×1,6, reszta ×0,85; oblężenie – prowiant ×3,5, broń ×1,4, reszta ×0,7; zamknięte szlaki – import ×1,6.\n\n**Popyt × zapas** (k10 zapas: 1–2 pełen skład, 3–7 normalny, 8–9 ostatnie sztuki, 10 brak): pełen −35/−20/−5%, normalny −15/0/+20%, ostatnie −25/+5/+50%, brak +5/+25/+70% (popyt niski/normalny/wysoki).\n\n**Dostępność:** Ograniczona 30/60/90%, Rzadka 15/30/45% (wieś/miasteczko/miasto), Egzotyczna – tylko na zamówienie.\n\n**HR-024 – skup:** handlarz płaci **45%** swojej ceny sprzedaży (wysoki popyt +15 pkt, niski −15, min. 20%). **Targowanie:** Przeciwstawny Test, **10% za PS, maks. 30%** (zamówienia 20%); poniżej ceny z cennika nikt nie zejdzie.\n\n**Zamówienia:** robota własna +25%, sprowadzenie +45%; jakość: każda Wada ×½, Wyśmienita ×2, Mistrzowska ×4; zaliczka 50%; terminy od 1k5 dni (<1 zk) do 3+1k4 miesięcy (≥50 zk). **Jakość zamiast przecen** – tańszy znaczy gorszy.",
     "refs": [
@@ -390,7 +379,6 @@
     "category": "stany",
     "kind": "stan",
     "status": "dom",
-    "topic": "stan-oslepienie",
     "tags": ["stany", "zasady domowe"],
     "summary": "Premia **+10 dla atakujących** Oślepionego **nie rośnie** z liczbą poziomów Stanu.",
     "refs": [
@@ -404,7 +392,6 @@
     "category": "zepsucie",
     "kind": "zasada",
     "status": "dom",
-    "topic": "zepsucie-zrodla",
     "tags": ["zepsucie", "zasady domowe"],
     "summary": "Test przeciw Zepsuciu:\n\n| Źródło | Porażka | −0 PS | +0/+1 | +2/+3 | +4 |\n|---|---|---|---|---|---|\n| Pomniejsze | 1 | 1 | 0 | 0 | 0 |\n| Umiarkowane | 2 | 1 | **1** | 0 | 0 |\n| Potężne | 3 | 3 | 2 | 1 | 0 |\n\nSukces 0–1 PS przy źródle umiarkowanym = **1 Punkt** (rozstrzygnięcie niejasności).",
     "refs": [

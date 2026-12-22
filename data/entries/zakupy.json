@@ -37,7 +37,7 @@
     "refs": [
       { "src": "core", "page": 289, "from": "Koszty utrzymania", "to": "PIENIĄDZE W SLANGU" }
     ],
-    "see": ["status-utrzymanie", "zakupy-pieniadze"]
+    "see": ["status-utrzymanie", "zakupy-pieniadze", "kmg-hr-024-status", "kmg-cennik-czynsze"]
   },
   {
     "id": "zakupy-falszerstwo",
@@ -77,7 +77,7 @@
       { "src": "core", "page": 290, "from": "Dostępność Wszystkie" },
       { "src": "core", "page": 291, "from": "Odgrywanie wypraw na zakupy", "to": "Sprzedawanie Sprzedawanie" }
     ],
-    "see": ["zajecie-zlecenie", "zajecie-wytworstwo", "zakupy-jakosc"]
+    "see": ["zajecie-zlecenie", "zajecie-wytworstwo", "zakupy-jakosc", "kmg-hr-023-024-handel"]
   },
   {
     "id": "zakupy-targowanie",
@@ -90,7 +90,7 @@
     "refs": [
       { "src": "core", "page": 291, "from": "Targowanie się i handel", "to": "Sprzedawanie Sprzedawanie" }
     ],
-    "see": ["umiejetnosc-targowanie", "umiejetnosc-wycena", "talent-zylka-handlowa"]
+    "see": ["umiejetnosc-targowanie", "umiejetnosc-wycena", "talent-zylka-handlowa", "kmg-hr-023-024-handel"]
   },
   {
     "id": "zakupy-sprzedawanie",
@@ -103,7 +103,7 @@
     "refs": [
       { "src": "core", "page": 291, "from": "Sprzedawanie Sprzedawanie", "to": "Wymiana towarowa" }
     ],
-    "see": ["zakupy-dostepnosc", "zakupy-targowanie"]
+    "see": ["zakupy-dostepnosc", "zakupy-targowanie", "kmg-hr-023-024-handel"]
   },
   {
     "id": "zakupy-wymiana",
@@ -129,7 +129,7 @@
       { "src": "core", "page": 292, "from": "Zalety przedmiotów Element", "to": "Poręczny Zmyślne" },
       { "src": "core", "page": 292, "from": "Wady przedmiotów Element", "to": "Brzydki Przedmiot" }
     ],
-    "see": ["cecha-przedmiotu-poreczny", "cecha-przedmiotu-praktyczny", "cecha-przedmiotu-wysmienity", "cecha-przedmiotu-wytrzymaly", "cecha-przedmiotu-brzydki", "cecha-przedmiotu-nieporeczny", "cecha-przedmiotu-tandetny", "cecha-przedmiotu-zawodny", "zakupy-cechy-rzemiosl"]
+    "see": ["cecha-przedmiotu-poreczny", "cecha-przedmiotu-praktyczny", "cecha-przedmiotu-wysmienity", "cecha-przedmiotu-wytrzymaly", "cecha-przedmiotu-brzydki", "cecha-przedmiotu-nieporeczny", "cecha-przedmiotu-tandetny", "cecha-przedmiotu-zawodny", "zakupy-cechy-rzemiosl", "kmg-hr-023-024-handel"]
   },
   {
     "id": "zakupy-cechy-rzemiosl",
@@ -181,7 +181,7 @@
     "refs": [
       { "src": "core", "page": 309, "from": "NAJMICI Jeśli", "to": "Pomocnicy Pomocnicy" }
     ],
-    "see": ["zakupy-pomocnicy"]
+    "see": ["zakupy-pomocnicy", "kmg-cennik-najmici"]
   },
   {
     "id": "zakupy-pomocnicy",
