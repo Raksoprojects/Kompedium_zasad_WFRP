@@ -16,8 +16,9 @@ const data = {
     "rdzen-mod": { rank: 2, label: "", canon: true },
     rdzen: { rank: 3, label: "", canon: true },
     oficjalne: { rank: 4, label: "", canon: true },
-    fan: { rank: 5, label: "", canon: false },
-    przygoda: { rank: 6, label: "", canon: false }
+    starsze: { rank: 5, label: "", canon: true },
+    fan: { rank: 6, label: "", canon: false },
+    przygoda: { rank: 7, label: "", canon: false }
   },
   sources: [
     { id: "core", tier: "rdzen" },

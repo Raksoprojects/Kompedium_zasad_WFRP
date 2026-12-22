@@ -14,7 +14,8 @@ Kompendium zasad i wiedzy do Warhammer Fantasy Roleplay 4 ed. – aplikacja webo
 3. Pod Bronią, Wiatry Magii
 4. Podręcznik główny
 5. Inne oficjalne (PDF-y w głównym folderze `Sources/4ed`, ich polskie tłumaczenia z `Przetłumaczone_dodatki`)
-6. Fanowskie (podfoldery), przygody
+6. Starsze edycje (`Sources/2ed`, `Sources/1ed`) – lore i porady wprost, mechanika oznaczona do konwersji
+7. Fanowskie (podfoldery), przygody
 
 Sprzeczności materiałów fanowskich z kanonem są oznaczane w aplikacji i zbierane w [KONFLIKTY.md](KONFLIKTY.md).
 

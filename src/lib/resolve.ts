@@ -4,7 +4,7 @@ import type { DataIndex, Entry, TierId } from "./types";
 export type Policy = "hierarchia" | "kanon";
 
 export const POLICY_LABEL: Record<Policy, string> = {
-  hierarchia: "Hierarchia: domowe › Pomoce › Pod Bronią/Wiatry Magii › podstawka › oficjalne › fanowskie",
+  hierarchia: "Hierarchia: domowe › Pomoce › Pod Bronią/Wiatry Magii › podstawka › oficjalne › starsze edycje › fanowskie",
   kanon: "Tylko kanon: fanowskie i domowe tylko, gdy brak oficjalnego wariantu"
 };
 
