@@ -60,6 +60,7 @@
     "title": "Ogry",
     "category": "bestiariusz",
     "kind": "stworzenie",
+    "topic": "stwor-ogry",
     "tags": ["rasy"],
     "groups": ["ogry"],
     "facts": { "Cechy": "Broń +8, Pancerz (1), Rozmiar (Duży), Uprzedzenie (Szczupłe Osoby), Widzenie w Ciemności, Żarłoczny", "Opcjonalne": "Tropiciel, Wojowniczy, Zaraza" },
@@ -254,7 +255,7 @@
     "refs": [
       { "src": "core", "page": 318, "from": "Zębacze jaskiniowe Zębacze to duże,", "to": "Półgryfy" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-skoczny", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-furia", "cecha-stworzenia-rogi", "cecha-stworzenia-rozmiar", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-ziemnowodny", "cecha-stworzenia-zioniecie"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-skoczny", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-furia", "cecha-stworzenia-rogi", "cecha-stworzenia-rozmiar", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-ziemnowodny", "cecha-stworzenia-zioniecie", "zw-zebacze-nocne-gobliny"]
   },
   {
     "id": "stwor-polgryfy",
@@ -280,13 +281,14 @@
     "refs": [
       { "src": "core", "page": 319, "from": "Smoki Smoki rządziły niebiosami", "to": "Bestie bagienne" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zioniecie", "cecha-stworzenia-bagnolaz", "cecha-stworzenia-jad", "cecha-stworzenia-magiczny", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-mutacja", "cecha-stworzenia-niewrazliwosc", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie-umyslu", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zakazony"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zioniecie", "cecha-stworzenia-bagnolaz", "cecha-stworzenia-jad", "cecha-stworzenia-magiczny", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-mutacja", "cecha-stworzenia-niewrazliwosc", "cecha-stworzenia-ozywieniec", "cecha-stworzenia-rzucanie-czarow", "cecha-stworzenia-spaczenie-umyslu", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zakazony", "zw-smoki"]
   },
   {
     "id": "stwor-bestie-bagienne",
     "title": "Bestie bagienne",
     "category": "bestiariusz",
     "kind": "stworzenie",
+    "topic": "wm-bestia-bagienna",
     "tags": ["potwory", "kolegia magii"],
     "places": ["altdorf"],
     "groups": ["magowie"],
@@ -337,7 +339,7 @@
     "refs": [
       { "src": "core", "page": 321, "from": "Gryfy Posiadające przód ciała", "to": "Hipogryfy" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony", "zw-gryf"]
   },
   {
     "id": "stwor-hipogryfy",
@@ -371,6 +373,7 @@
     "title": "Dżabersmoki",
     "category": "bestiariusz",
     "kind": "stworzenie",
+    "topic": "stwor-dzabersmoki",
     "tags": ["potwory"],
     "groups": ["chaos"],
     "facts": { "Cechy": "Atak Językiem +5 (12), Broń +9, Dekoncentrujący, Jad (+0), Kwasowa Krew, Ogon +8, Pancerz (3), Rozmiar (Wielki), Skoczny, Ugryzienie +9, Widzenie w Ciemności, Zaraza, Zwierzęcy", "Opcjonalne": "Mutacja, Terytorialny" },
@@ -419,7 +422,7 @@
     "refs": [
       { "src": "core", "page": 324, "from": "Trolle Trolle to brudne,", "to": "Zapewniam, sir, że przeprowadziliśmy" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-glupi", "cecha-stworzenia-nie-do-zdarcia", "cecha-stworzenia-pancerz", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-twardy", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-wymiot", "cecha-stworzenia-zaraza", "cecha-stworzenia-bagnolaz", "cecha-stworzenia-mutacja", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-odpornosc-na-magie", "cecha-stworzenia-skryty", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zakazony", "cecha-stworzenia-ziemnowodny", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-zarloczny"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-glupi", "cecha-stworzenia-nie-do-zdarcia", "cecha-stworzenia-pancerz", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-twardy", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-wymiot", "cecha-stworzenia-zaraza", "cecha-stworzenia-bagnolaz", "cecha-stworzenia-mutacja", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-odpornosc-na-magie", "cecha-stworzenia-skryty", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zakazony", "cecha-stworzenia-ziemnowodny", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-zarloczny", "zw-troll-rzeczny"]
   },
   {
     "id": "stwor-wywerny",
@@ -432,7 +435,7 @@
     "refs": [
       { "src": "core", "page": 325, "from": "Wywerny Chociaż niedouczeni często", "to": "HORDY ZIELONOSKÓRYCH" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-jad", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-rogi", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zioniecie"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-jad", "cecha-stworzenia-latanie", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-rogi", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zioniecie", "zw-wywerna"]
   },
   {
     "id": "stwor-orki",
@@ -623,6 +626,7 @@
     "title": "Ungory (zwierzoludzie)",
     "category": "bestiariusz",
     "kind": "stworzenie",
+    "topic": "stwor-ungory",
     "tags": ["potwory"],
     "groups": ["zwierzoludzie"],
     "facts": { "Cechy": "Broń +6, Mieszkaniec Lasu, Widzenie w Ciemności", "Opcjonalne": "Choroba (Ospa Zwierzęca), Mutacja, Pancerz (1), Rozmiar (Mały), Spaczenie (Pomniejsze), Strzelanie +7 (25), Zakażony, Zaraza" },
@@ -637,6 +641,7 @@
     "title": "Minotaury",
     "category": "bestiariusz",
     "kind": "stworzenie",
+    "topic": "stwor-minotaury",
     "tags": ["potwory"],
     "groups": ["zwierzoludzie"],
     "facts": { "Cechy": "Broń +9, Rogi +9, Rozmiar (Duży), Widzenie w Ciemności, Żarłoczny", "Opcjonalne": "Choroba (Ospa Zwierzęca), Furia, Mieszkaniec Lasu, Mutacja, Spaczenie (Pomniejsze), Wojowniczy, Zakażony, Zaraza" },
@@ -693,6 +698,7 @@
     "title": "Wojownicy Chaosu",
     "category": "bestiariusz",
     "kind": "stworzenie",
+    "topic": "stwor-wojownicy-chaosu",
     "tags": ["potwory"],
     "groups": ["chaos"],
     "facts": { "Cechy": "Czempion, Broń +8, Pancerz (5), Spaczenie (Pomniejsze)", "Opcjonalne": "Choroba, Dekoncentrujący, Mutacja, Rzucanie Czarów (Chaos), Spaczenie Umysłu, Szał Bojowy, Wojowniczy" },
@@ -800,6 +806,6 @@
     "refs": [
       { "src": "core", "page": 337, "from": "Szczurogry Szczurogry to zwaliste" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-glupi", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-choroba", "cecha-stworzenia-mutacja", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-spaczenie", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zakazony"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-glupi", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zaraza", "cecha-stworzenia-choroba", "cecha-stworzenia-mutacja", "cecha-stworzenia-atak-ogonem", "cecha-stworzenia-spaczenie", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-wyszkolony", "cecha-stworzenia-zakazony", "zw-szczurogr-lamignat"]
   }
 ]

@@ -18,6 +18,11 @@ _Brak._
 - [Oficjalne] **Tworzenie magicznego artefaktu – rezultat końcowy i Wytwórstwo** – Archiwa Imperium, Tom II, s. 54 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
 - [Oficjalne] **Magiczna robota – uproszczone tworzenie magicznych przedmiotów (Imperialny Zwierzyniec)** – Imperialny Zwierzyniec, s. 115 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 115 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
 
+### ai2-magiczna-bron
+
+- [Oficjalne] **Magiczna broń – rodzaj i właściwości (k100)** – Archiwa Imperium, Tom II, s. 57 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 58 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`); Archiwa Imperium, Tom II, s. 59 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
+- [Fanowskie] **Magiczna broń – losowanie (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 30 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
+
 ### wm-zwoje
 
 - [Modyfikacje podstawki] **Zwoje zaklęć i rytuałów** – Wiatry Magii, s. 153 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 154 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
@@ -104,10 +109,40 @@ _Brak._
 - [Homebrew [dom]] **HR-017 Odporność na Magię (Cecha Stworzenia)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 20 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Odporność na Magię** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 340 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
+### stwor-ogry
+
+- [Podręcznik główny] **Ogry** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 312 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Ogr (podstawowy) (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 19 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
+
+### wm-bestia-bagienna
+
+- [Modyfikacje podstawki] **Bestia bagienna** – Wiatry Magii, s. 179 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Podręcznik główny] **Bestie bagienne** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 319 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### stwor-dzabersmoki
+
+- [Podręcznik główny] **Dżabersmoki** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 322 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Dżabbersmok (Wojownicy Chaosu – fan)** – Wojownicy Chaosu PL, s. 63 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)
+
 ### stwor-pegazy
 
 - [Podręcznik główny] **Pegazy** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 323 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Królewski Pegaz (Supplement)** – Supplement, s. 44 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### stwor-ungory
+
+- [Podręcznik główny] **Ungory (zwierzoludzie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 332 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Ungor (Wojownicy Chaosu – fan)** – Wojownicy Chaosu PL, s. 57 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)
+
+### stwor-minotaury
+
+- [Podręcznik główny] **Minotaury** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 332 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Minotaur (Wojownicy Chaosu – fan)** – Wojownicy Chaosu PL, s. 57 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)
+
+### stwor-wojownicy-chaosu
+
+- [Podręcznik główny] **Wojownicy Chaosu** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 334 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Wojownik Chaosu (Wojownicy Chaosu – fan)** – Wojownicy Chaosu PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)
 
 ### stwor-klanbracia
 
@@ -119,6 +154,11 @@ _Brak._
 - [Podręcznik główny] **Szturmoszczury (skaveni)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 337 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Szturmoszczur (The Great Under-Empire)** – Under Empire (Ratter), s. 32 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
 
+### talent-best2-kantor
+
+- [Fanowskie] **Kantor (talent, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 3 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
+- [Przygody] **Kantor** – Przygody w Ubersreiku, s. 76 (`Sources/4ed/Przygody/WFRP 4ed Przygody w Ubersreiku.pdf`)
+
 ### talent-grim-zdjecie-klatwy
 
 - [Fanowskie] **Zdjęcie Klątwy (talent, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 3 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
@@ -129,6 +169,21 @@ _Brak._
 
 - [Fanowskie] **Zionięcie – rodzaje Zaraza i Para (Cecha Stworzenia, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 4 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
 - [Fanowskie] **Zionięcie (Spaczogień) (Cecha Stworzenia, Ekran MG fan)** – Ekran MG (fanowski) PL, s. 5 (`Sources/4ed/Fanowskie dodatki/Ekran_MG_WFRP4_PL-2.pdf`)
+
+### cecha-stworzenia-best2-znak-tzeentcha
+
+- [Fanowskie] **Znak Tzeentcha (Cecha Stworzenia, Bestiariusz 2.0)** – Bestiariusz 2.0 PL, s. 6 (`Sources/4ed/Fanowskie dodatki/Bestiariusz_2.0_polski.pdf`)
+- [Fanowskie] **Znak Tzeentcha (Cecha Stworzenia, Ekran MG fan)** – Ekran MG (fanowski) PL, s. 6 (`Sources/4ed/Fanowskie dodatki/Ekran_MG_WFRP4_PL-2.pdf`)
+
+### cdnn-tygrysie-pazury
+
+- [Oficjalne] **Tygrysie pazury (broń z Indu)** – Ciężkie Dnie i Niespokojne Noce, s. 67 (`Sources/4ed/WFRP 4ed Ciezkie Dnie i Niespokojne Noce.pdf`)
+- [Fanowskie] **Tygrysie pazury (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### talent-dostrojony-do
+
+- [Modyfikacje podstawki] **Dostrojony do (Wiatr)** – Wiatry Magii, s. 186 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Oficjalne] **Dostrojony do Ulgu (talent)** – Ciężkie Dnie i Niespokojne Noce, s. 88 (`Sources/4ed/WFRP 4ed Ciezkie Dnie i Niespokojne Noce.pdf`)
 
 ### dpg-runotworstwo-wstep
 
@@ -160,11 +215,17 @@ _Brak._
 
 - [Oficjalne] **Zwiadowca Karaku** – Krasnoludy – Podręcznik Gracza, s. 72 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 73 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 - [Fanowskie] **Leśny Zwiadowca (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 9 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
+- [Fanowskie] **Krasnoludzki Zwiadowca (Supplement)** – Supplement, s. 23 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 
 ### profesja-dpg-runotworca
 
 - [Oficjalne] **Runotwórca** – Krasnoludy – Podręcznik Gracza, s. 76 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 77 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 - [Fanowskie] **Runotwórca (profesja, Runy – fan)** – Runy PL, s. 2 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`); Runy PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
+
+### profesja-dpg-than
+
+- [Oficjalne] **Than** – Krasnoludy – Podręcznik Gracza, s. 78 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 79 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+- [Fanowskie] **Than (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 6 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
 
 ### profesja-inzynier
 
@@ -391,6 +452,11 @@ _Brak._
 - [Oficjalne] **Runa Mistrzowska Nadziewania** – Krasnoludy – Podręcznik Gracza, s. 132 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 - [Fanowskie] **Runa Mistrzowska Nadziewania** – Runy PL, s. 16 (`Sources/4ed/Przetłumaczone_dodatki/Runy_WFRP4_PL.pdf`)
 
+### talent-pb-dowodca-zalogi
+
+- [Modyfikacje podstawki] **Dowódca Załogi** – Pod Bronią, s. 140 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Oficjalne] **Dowódca Załogi** – Krasnoludy – Podręcznik Gracza, s. 81 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
+
 ### talent-dpg-magia-run-mistrzowskich
 
 - [Oficjalne] **Magia Run Mistrzowskich** – Krasnoludy – Podręcznik Gracza, s. 82 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
@@ -416,6 +482,16 @@ _Brak._
 - [Modyfikacje podstawki] **Rozrzucająca** – Pod Bronią, s. 89 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Oficjalne] **Rozrzut (Krasnoludy PG) = Rozrzucająca z Pod Bronią** – Krasnoludy – Podręcznik Gracza, s. 92 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
 - [Fanowskie] **Rozpryskowy (X) (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 7 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-dwemp-kilof-bojowy
+
+- [Fanowskie] **Kilof bojowy (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
+- [Fanowskie] **Kilof bojowy (The Great Under-Empire)** – Under Empire (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### bron-dwemp-bomba-zarowa
+
+- [Fanowskie] **Bomba żarowa (The Dwarf Empire)** – The Dwarf Empire (Ratter), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/The Dwarf Empire (Ratter Submission).pdf`)
+- [Fanowskie] **Bomba żarowa (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 53 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
 
 ### profesja-supp-lamacz-tarcz
 
@@ -444,6 +520,7 @@ _Brak._
 
 - [Podręcznik główny] **Leśne Elfy (Asrai i Eonirowie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 28–30 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Leśne elfy (Asrai) – królestwa Athel Loren (Elven Civilizations)** – Elven Civilizations (Ratter), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Leśne Elfy (Asrai) – pochodzenie, trzy leśne królestwa, język, temperament i osobowość (fanowski „Wood Elves”)** – Wood Elves, s. 3–8 (`Sources/4ed/Wood_elves.pdf`)
 
 ### talent-law-blogoslawienstwo-hekarti
 
@@ -459,6 +536,7 @@ _Brak._
 
 - [Oficjalne] **Straż Morska (Wysokie Elfy)** – Wysokie Elfy – Podręcznik Gracza, s. 64 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 65 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
 - [Fanowskie] **Straż Morska Lothernu (Elven Civilizations)** – Elven Civilizations (Ratter), s. 22 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Morska Straż Lothernu (Supplement)** – Supplement, s. 27 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 
 ### profesja-hpg-wojownik-cienia
 
@@ -468,6 +546,7 @@ _Brak._
 ### profesja-we-spiewak-zaklec
 
 - [Fanowskie] **Śpiewak Zaklęć (Elven Civilizations)** – Elven Civilizations (Ratter), s. 28 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Śpiewak Zaklęć (Supplement)** – Supplement, s. 25 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 - [Fanowskie] **Śpiewak Zaklęć (profesja zaawansowana, 2 ed.)** – Wood Elves, s. 42 (`Sources/4ed/Wood_elves.pdf`)
 
 ### profesja-hpg-mistrz-miecza
@@ -484,6 +563,79 @@ _Brak._
 
 - [Fanowskie] **Jeździec Wojennego Jastrzębia (Elven Civilizations)** – Elven Civilizations (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
 - [Fanowskie] **Jeździec Wojennego Jastrzębia (profesja zaawansowana, 2 ed.)** – Wood Elves, s. 44 (`Sources/4ed/Wood_elves.pdf`)
+
+### profesja-elven-straznik-dzikiej-puszczy
+
+- [Fanowskie] **Strażnik Dzikiej Puszczy (Elven Civilizations)** – Elven Civilizations (Ratter), s. 35 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Strażnik Dzikiej Puszczy (Supplement)** – Supplement, s. 26 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### hpg-wielki-miecz-hoetha
+
+- [Oficjalne] **Wielki miecz Hoetha** – Wysokie Elfy – Podręcznik Gracza, s. 33 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Wielki miecz Mistrza Miecza (Elven Civilizations)** – Elven Civilizations (Ratter), s. 41 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### hpg-peleryna-bialego-lwa
+
+- [Oficjalne] **Peleryna z Białego Lwa** – Wysokie Elfy – Podręcznik Gracza, s. 35 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+- [Fanowskie] **Płaszcz lwa (Elven Civilizations)** – Elven Civilizations (Ratter), s. 41 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### zw-lew-bojowy
+
+- [Oficjalne] **Lew bojowy z Chrace** – Imperialny Zwierzyniec, s. 82 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 83 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Lew z Chrace (Elven Civilizations)** – Elven Civilizations (Ratter), s. 44 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### zw-mroczny-pegaz
+
+- [Oficjalne] **Mroczny pegaz** – Imperialny Zwierzyniec, s. 56 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 57 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Mroczny pegaz (Elven Civilizations)** – Elven Civilizations (Ratter), s. 44 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+
+### stworzenie-elven-elfi-wierzchowiec
+
+- [Fanowskie] **Elfi wierzchowiec (Elven Civilizations)** – Elven Civilizations (Ratter), s. 45 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Elfi rumak (2 ed.) – towarzysz jeźdźca, Polany Stajenne, taktyka walki** – Wood Elves, s. 98–99 (`Sources/4ed/Wood_elves.pdf`)
+
+### zw-smoki
+
+- [Oficjalne] **Smoki: leśny smok i Caledair, Kosa Ognia** – Imperialny Zwierzyniec, s. 30 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 31 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Smok leśny (Elven Civilizations)** – Elven Civilizations (Ratter), s. 45 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Smok leśny (2 ed.) – smoczy jeźdźcy, gniazda, Beithir Seun, Tanos i Tamarix** – Wood Elves, s. 99–100 (`Sources/4ed/Wood_elves.pdf`)
+
+### zw-wielki-orzel
+
+- [Oficjalne] **Wielki orzeł** – Imperialny Zwierzyniec, s. 62 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 63 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Wielki orzeł (Elven Civilizations)** – Elven Civilizations (Ratter), s. 45 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Wielki orzeł (2 ed.) – towarzysz, gniazda i jaja orła, Gwandor Czarny** – Wood Elves, s. 100 (`Sources/4ed/Wood_elves.pdf`)
+
+### zw-wielki-jelen
+
+- [Oficjalne] **Wielki jeleń i Cień Rzeki** – Imperialny Zwierzyniec, s. 10 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 11 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Wielki jeleń (Elven Civilizations)** – Elven Civilizations (Ratter), s. 45 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Wielki jeleń (2 ed., nowe stworzenie) – profil, poroże, inspiracja; Biały Jeleń Athel Loren** – Wood Elves, s. 101 (`Sources/4ed/Wood_elves.pdf`)
+
+### stworzenie-elven-rok-bystropiory
+
+- [Fanowskie] **Rok Bystropióry (Elven Civilizations)** – Elven Civilizations (Ratter), s. 46 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Rok Szybkopióry (Supplement)** – Supplement, s. 45 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### stworzenie-elven-jednorozec
+
+- [Fanowskie] **Jednorożec (Elven Civilizations)** – Elven Civilizations (Ratter), s. 46 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Jednorożce (2 ed.) – towarzysze, taktyka walki** – Wood Elves, s. 105 (`Sources/4ed/Wood_elves.pdf`)
+
+### stworzenie-elven-wojenny-jastrzab
+
+- [Fanowskie] **Wojenny jastrząb (Elven Civilizations)** – Elven Civilizations (Ratter), s. 46 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Wojenny jastrząb (2 ed.) – rytuał przejścia jeźdźców, taktyka powietrzna; Władca Jastrzębi Cetan** – Wood Elves, s. 106 (`Sources/4ed/Wood_elves.pdf`)
+
+### stworzenie-elven-driada
+
+- [Fanowskie] **Driada (Elven Civilizations)** – Elven Civilizations (Ratter), s. 62 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Driady (2 ed.) – postać dziewczęca i drzewna, gałęziowe zjawy, Zimowe Driady, Służki, Drycha** – Wood Elves, s. 97–98 (`Sources/4ed/Wood_elves.pdf`)
+
+### stworzenie-elven-drzewiec-treeman
+
+- [Fanowskie] **Drzewiec (Treeman) (Elven Civilizations)** – Elven Civilizations (Ratter), s. 62 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
+- [Fanowskie] **Drzewcy (2 ed.) – Pasterze Lasu: rój chochlików, budzenie pieśnią; Panowie Lasu Adanhu, Durthu, Rhydysann, Coeddil** – Wood Elves, s. 104–105 (`Sources/4ed/Wood_elves.pdf`)
 
 ### zaklecie-zioniecie
 
@@ -544,6 +696,31 @@ _Brak._
 
 - [Modyfikacje podstawki] **Zwodniczy wygląd** – Wiatry Magii, s. 113 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Fanowskie] **Zwodniczy wygląd (Tradycja Cieni – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 18 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
+### zaklecie-wampiry-przeklenstwo-nagasha
+
+- [Fanowskie] **Przekleństwo Nagasha (Tajemne Zaklęcia Chaosu – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 32 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Przekleństwo Nagasha (Nekromancja – Wampiry)** – Wampiry PL, s. 43 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
+
+### zaklecie-wampiry-fontanny-krwi
+
+- [Fanowskie] **Fontanny krwi (Tradycja Nekromancji – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 39 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Fontanny Krwi (Nekromancja – Wampiry)** – Wampiry PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
+
+### zaklecie-wampiry-inwokacja-neheka
+
+- [Fanowskie] **Inwokacja Neheka (Tradycja Nekromancji – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 39 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Inwokacja Neheka (Nekromancja – Wampiry)** – Wampiry PL, s. 42 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
+
+### zaklecie-wampiry-jazda-przez-noc
+
+- [Fanowskie] **Jazda przez noc (Tradycja Nekromancji – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 40 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Jazda przez Noc (Nekromancja – Wampiry)** – Wampiry PL, s. 44 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
+
+### zaklecie-wampiry-fala-uwiadu
+
+- [Fanowskie] **Fala uwiądu (Tradycja Nekromancji – Grimuar)** – Grimuar (Unofficial Grimoire) PL, s. 40 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+- [Fanowskie] **Fala Uwiądu (Nekromancja – Wampiry)** – Wampiry PL, s. 46 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
 
 ### zaklecie-grim-upiorny-plomien
 
@@ -712,6 +889,11 @@ _Brak._
 - [Fanowskie] **Magia Skavenów (Nieoficjalny Grimuar) – profile czarnoksiężników, talent Piskoczar, Cecha Rzucanie Czarów (Spaczenie), jedna Tradycja** – Grimuar (Unofficial Grimoire) PL, s. 41 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
 - [Fanowskie] **Magia skavenów – zasady ogólne (The Great Under-Empire)** – Under Empire (Ratter), s. 26 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
 
+### wm-magia-rytualna
+
+- [Modyfikacje podstawki] **Magia rytualna – zasady i format** – Wiatry Magii, s. 27 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 34 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Magia Rytualna (Nieoficjalny Grimuar) – nauka rytuałów, talent Magia Rytualna, rytualne splatanie i rzucanie** – Grimuar (Unofficial Grimoire) PL, s. 53–54 (`Sources/4ed/Przetłumaczone_dodatki/Grimuar_WFRP4_PL.pdf`)
+
 ### hpg-wysoka-magia
 
 - [Oficjalne] **Wysoka Magia (Qhaysh) – pochodzenie, nauka, Biała Wieża, kult Ishy i Lileath** – Wysokie Elfy – Podręcznik Gracza, s. 76 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 77 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 78 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
@@ -756,6 +938,26 @@ _Brak._
 
 - [Oficjalne] **Krok Między Światami (Wysoka Magia)** – Wysokie Elfy – Podręcznik Gracza, s. 89 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
 - [Fanowskie] **Krok Między Światami (Wysoka Magia, Supplement)** – Supplement, s. 47 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+
+### artefakt-iwr-srebrna-pieczec
+
+- [Oficjalne] **Srebrna Pieczęć – Ochrona (8+) i Odporność na Magię (2)** – Imperium w Ruinie, s. 27 (`Sources/4ed/Imperium_w_Ruinie.pdf`)
+- [Fanowskie] **Srebrna Pieczęć (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 12 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
+
+### wm-niebiescy-skrybowie
+
+- [Modyfikacje podstawki] **Niebiescy Skrybowie Tzeentcha – nemezis** – Wiatry Magii, s. 212 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 213 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 214 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Oficjalne] **Niebiescy skrybowie Tzeentcha – P’tarix i Xirat’p (Syfon Zaklęć, Losowe Rzucanie Czarów)** – Imperium w Ruinie – Niezbędnik, s. 18 (`Sources/4ed/Imperium_w_Ruinie_Niezbednik.pdf`)
+
+### cecha-stworzenia-syfon-zaklec
+
+- [Modyfikacje podstawki] **Syfon Zaklęć** – Wiatry Magii, s. 214 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Oficjalne] **Syfon Zaklęć** – Imperium w Ruinie – Niezbędnik, s. 18 (`Sources/4ed/Imperium_w_Ruinie_Niezbednik.pdf`)
+
+### cecha-stworzenia-losowe-rzucanie-czarow
+
+- [Modyfikacje podstawki] **Losowe Rzucanie Czarów** – Wiatry Magii, s. 214 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 214 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Oficjalne] **Losowe Rzucanie Czarów** – Imperium w Ruinie – Niezbędnik, s. 18 (`Sources/4ed/Imperium_w_Ruinie_Niezbednik.pdf`)
 
 ### rasa-ludzie
 
@@ -1180,6 +1382,102 @@ _Brak._
 - [Podręcznik główny] **Poddanie się Zepsuciu i mutacja** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 183 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Zasady mutacji (Podręcznik Mutanta) – nabywanie, rasa, nasilenie, prawdopodobieństwo, poziomy, limity, Pomiot Chaosu** – Podręcznik Mutanta PL, s. 8–10 (`Sources/4ed/Przetłumaczone_dodatki/Podrecznik_Mutanta_PL.pdf`)
 
+### profesja-nacje-wielorybnik
+
+- [Fanowskie] **Wielorybnik (profesja, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Wielorybnik (profesja Chaosu)** – Wojownicy Chaosu PL, s. 32 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)
+
+### profesja-nacje-norski-jasnowidz
+
+- [Fanowskie] **Norski Jasnowidz (profesja, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 16–17 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Wieszcz (profesja Chaosu)** – Wojownicy Chaosu PL, s. 25 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)
+
+### profesja-nacje-skald
+
+- [Fanowskie] **Skald (profesja, Nacje Ludzkości)** – Nacje Ludzkości PL, s. 17 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Skald (profesja Chaosu)** – Wojownicy Chaosu PL, s. 26 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)
+
+### bron-pb-palka
+
+- [Modyfikacje podstawki] **Pałka** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Pałka (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Pałka (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-buzdygan
+
+- [Modyfikacje podstawki] **Buzdygan** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Buzdygan (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Buzdygan (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-nadziak-jednoreczny
+
+- [Modyfikacje podstawki] **Nadziak jednoręczny** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Nadziak (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Nadziak (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-bulat
+
+- [Modyfikacje podstawki] **Bułat** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Bułat (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Bułat (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-szabla
+
+- [Modyfikacje podstawki] **Szabla** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Szabla kawaleryjska (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Szabla kawaleryjska (Projekt Bronie)** – Projekt Bronie 1.2, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-projekt-szabla
+
+- [Fanowskie] **Szabla (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Szabla (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-szpada
+
+- [Modyfikacje podstawki] **Szpada** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Szpada (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Szpada (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-pb-topor-drzewcowy
+
+- [Modyfikacje podstawki] **Topór drzewcowy** – Pod Bronią, s. 96 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 97 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Topór drzewcowy (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+
+### bron-projekt-gizarma
+
+- [Fanowskie] **Gizarma (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Gizarma (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-projekt-estoc
+
+- [Fanowskie] **Estok (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Estoc (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
+
+### bron-projekt-kacza-stopa
+
+- [Fanowskie] **Kaczonóg (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 53 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Kacza stopa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-projekt-garlacz-pistoletowy
+
+- [Fanowskie] **Garłacz ręczny (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 53 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Garłacz pistoletowy (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-projekt-arabski-jezzail
+
+- [Fanowskie] **Dżezail (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 53 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Arabski jezzail (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-projekt-luk-refleksyjny
+
+- [Fanowskie] **Łuk refleksyjny (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 53 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Łuk refleksyjny (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### pancerz-projekt-helm-lamelkowy
+
+- [Fanowskie] **Hełm lamelkowy (Nacje Ludzkości)** – Nacje Ludzkości PL, s. 54 (`Sources/4ed/Przetłumaczone_dodatki/Nacje_WFRP4_PL-1.pdf`)
+- [Fanowskie] **Hełm lamelkowy (Projekt Pancerze)** – Projekt Pancerze 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Pancerze-publiczne1.2.pdf`)
+
 ### walka-pech
 
 - [Podręcznik główny] **Pech i Tabela „Ożeż!”** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 160 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -1293,16 +1591,6 @@ _Brak._
 - [Podręcznik główny] **Tarcza** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 298 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Tarcza (wartość) (Projekt Bronie)** – Projekt Bronie 1.2, s. 6 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
-### bron-pb-bulat
-
-- [Modyfikacje podstawki] **Bułat** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Bułat (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
-
-### bron-pb-buzdygan
-
-- [Modyfikacje podstawki] **Buzdygan** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Buzdygan (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
-
 ### bron-bron-improwizowana
 
 - [Modyfikacje podstawki] **Broń Improwizowana** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
@@ -1324,16 +1612,6 @@ _Brak._
 - [Modyfikacje podstawki] **Młot jednoręczny** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Fanowskie] **Młot ręczny (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
-### bron-pb-nadziak-jednoreczny
-
-- [Modyfikacje podstawki] **Nadziak jednoręczny** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 90 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Nadziak (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
-
-### bron-pb-palka
-
-- [Modyfikacje podstawki] **Pałka** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Pałka (Projekt Bronie)** – Projekt Bronie 1.2, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
-
 ### bron-pb-topor
 
 - [Modyfikacje podstawki] **Topór** – Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 91 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
@@ -1354,16 +1632,6 @@ _Brak._
 
 - [Modyfikacje podstawki] **Lanca** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Fanowskie] **Lanca (Projekt Bronie)** – Projekt Bronie 1.2, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
-
-### bron-pb-szabla
-
-- [Modyfikacje podstawki] **Szabla** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Szabla kawaleryjska (Projekt Bronie)** – Projekt Bronie 1.2, s. 5 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
-
-### bron-pb-szpada
-
-- [Modyfikacje podstawki] **Szpada** – Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 93 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
-- [Fanowskie] **Szpada (Projekt Bronie)** – Projekt Bronie 1.2, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
 ### bron-pb-bosak
 
@@ -1456,17 +1724,47 @@ _Brak._
 - [Podręcznik główny] **Wielki topór** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 294 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Wielki topór (Projekt Bronie)** – Projekt Bronie 1.2, s. 4 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-publiczne1.2.pdf`)
 
+### bron-pb-arkebuz
+
+- [Modyfikacje podstawki] **Arkebuz** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Arkebuz (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
 ### bron-garlacz
 
 - [Modyfikacje podstawki] **Garłacz** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Garłacz** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Garłacz (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
+### bron-pb-garlacz-lontowy
+
+- [Modyfikacje podstawki] **Garłacz lontowy** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Garłacz lontowy (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
 ### bron-muszkiet-hochlandzki
 
 - [Modyfikacje podstawki] **Muszkiet hochlandzki** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
 - [Podręcznik główny] **Muszkiet hochlandzki** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 295 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Muszkiet hochlandzki (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-pb-rusznica-dwulufowa
+
+- [Modyfikacje podstawki] **Rusznica dwulufowa** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Rusznica dwulufowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-pb-rusznica-lontowa
+
+- [Modyfikacje podstawki] **Rusznica lontowa** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 102 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Rusznica lontowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 1 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-pb-laska-pistoletowa
+
+- [Modyfikacje podstawki] **Laska pistoletowa** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 103 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Laska czarnoprochowa (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
+
+### bron-pb-mozdzierz-reczny
+
+- [Modyfikacje podstawki] **Moździerz ręczny** – Pod Bronią, s. 101 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`); Pod Bronią, s. 103 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
+- [Fanowskie] **Ręczny moździerz (Projekt Bronie)** – Projekt Bronie Zasięgowe, s. 3 (`Sources/4ed/Fanowskie dodatki/Projekt-Bronie-Zasięgowe-publiczne.pdf`)
 
 ### amunicja-pb-strzala-przebijajaca
 
@@ -1782,6 +2080,8 @@ _Brak._
 - [Oficjalne] **Skaveńska broń zasięgowa – pistolet, flinta i muszkiet spaczeniowy, kula trującego wichru; Zaleta Spaczeniowa** – Rogaty Szczur, s. 8 (`Sources/4ed/Rogaty_Szczur.pdf`)
 - [Oficjalne] **Muszkiet spaczeniowy (skaveni)** – Imperialny Zwierzyniec, s. 94 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
 - [Oficjalne] **Pistolet spaczeniowy (skaveni)** – Imperialny Zwierzyniec, s. 94 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Muszkiet spaczeniowy (The Great Under-Empire)** – Under Empire (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+- [Fanowskie] **Pistolet spaczeniowy (The Great Under-Empire)** – Under Empire (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
 
 ### poscig
 
@@ -1793,6 +2093,11 @@ _Brak._
 - [Podręcznik główny] **Błękitna Krew** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 133 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Kupiecka Szlachta (Talent, Supplement)** – Supplement, s. 14 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
 - [Fanowskie] **Błękitna Krew (LAWhammer)** – Talenty (LAWhammer) PL, s. 3 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### artefakt-treas-kostur-potepienia
+
+- [Fanowskie] **Kostur Potępienia (Supplement)** – Supplement, s. 46 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
+- [Fanowskie] **Kostur Potępienia (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 12 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
 
 ### talent-aptekarz
 
@@ -2515,10 +2820,30 @@ _Brak._
 - [Podręcznik główny] **Pomoc w Teście** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 155 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Windhammer – współpraca i pomoc w Teście** – Windhammer Tests 1.0, s. 4 (`Sources/4ed/Lawhammer/Windhammer Tests 1.0.pdf`)
 
+### mikstura-mikstura-lotu
+
+- [Modyfikacje podstawki] **Mikstura Lotu** – Wiatry Magii, s. 162 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Mikstura Lotu (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 23 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
+
+### mikstura-mikstura-niewidzialnosci
+
+- [Modyfikacje podstawki] **Mikstura Niewidzialności** – Wiatry Magii, s. 162 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
+- [Fanowskie] **Mikstura Niewidzialności (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 24 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
+
 ### wm-przeklete-przedmioty
 
 - [Modyfikacje podstawki] **Przeklęte przedmioty i Wada Przeklęty** – Wiatry Magii, s. 170 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`); Wiatry Magii, s. 170 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Fanowskie] **Przeklęte przedmioty – zasady (Skarby i Artefakty)** – Unofficial Treasure & Artefacts 1.0, s. 39 (`Sources/4ed/Fanowskie dodatki/WFRP4-Unofficial-Treasure-Artefacts-1.0.pdf`)
+
+### zw-bron-szybkostrzal
+
+- [Oficjalne] **Szybkostrzał (skaveni)** – Imperialny Zwierzyniec, s. 94 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Szybkostrzał (The Great Under-Empire)** – Under Empire (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zw-bron-miotacz-spacz-ognia
+
+- [Oficjalne] **Miotacz spacz-ognia (skaveni)** – Imperialny Zwierzyniec, s. 94 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Miotacz spaczognia (The Great Under-Empire)** – Under Empire (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
 
 ### zw-szczurogr-lamignat
 
@@ -2529,3 +2854,13 @@ _Brak._
 
 - [Oficjalne] **Szczurowilk** – Imperialny Zwierzyniec, s. 41 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
 - [Fanowskie] **Szczurowilk (The Great Under-Empire)** – Under Empire (Ratter), s. 35 (`Sources/4ed/Rat Catchers Guild Homebrews/Under Empire (Ratter Submission).pdf`)
+
+### zw-chimera
+
+- [Oficjalne] **Chimera** – Imperialny Zwierzyniec, s. 66 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 67 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Chimera (Wojownicy Chaosu – fan)** – Wojownicy Chaosu PL, s. 62 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)
+
+### zw-wielki-taurus
+
+- [Oficjalne] **Wielki taurus** – Imperialny Zwierzyniec, s. 74 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 75 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
+- [Fanowskie] **Wielki Taurus (Wojownicy Chaosu – fan)** – Wojownicy Chaosu PL, s. 63 (`Sources/4ed/Przetłumaczone_dodatki/Wojownicy_Chaosu_PL.pdf`)

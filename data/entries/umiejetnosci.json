@@ -131,7 +131,8 @@
     "summary": "Każdy mówi w **reikspielu** i języku ojczystym bez Testu. Umiejętność = porozumiesz się; Test przy trudnej rozmowie, dialekcie, fachowym słownictwie. **Język (Magiczny)** służy do rzucania czarów.\n\n**Języki Starego Świata:** albioński, bitewny, bretoński, elthárin (elfy), estalijski, grumbarth (ogry), hospodarnyj (Kislev), Jałowej Krainy, khazalid (krasnoludy), klasyczny (uczeni), Krainy Zgromadzenia (niziołki), magiczny (Lingua Praestantia), norsmeński, queekish (skaveni), reikspiel, tileański, złodziejska grypsera.\n\n**Opcjonalnie – Język Bitewny:** tylko jego znający mogą koordynować działania w trakcie walki.",
     "refs": [
       { "src": "core", "page": 121, "pageEnd": 123, "from": "Język (Int) zaawansowana, grupa", "to": "Kuglarstwo (Zw) zaawansowana, grupa" }
-    ]
+    ],
+    "see": ["umiejetnosc-runy-jezyk-tajemny-krasnoludzki"]
   },
   {
     "id": "umiejetnosc-kuglarstwo",
@@ -376,7 +377,8 @@
     "summary": "Przywoływanie i kontrola Wiatrów Magii (rozdz. 8). Dla czarodziejów grupa ze Specjalizacjami; dla pozostałych – zwykła Umiejętność.",
     "refs": [
       { "src": "core", "page": 128, "from": "Splatanie Magii (SW) zaawansowana, grupa", "to": "Sztuka (Zr) podstawowa, grupa" }
-    ]
+    ],
+    "see": ["umiejetnosc-hpg-splatanie-magii-qhaysh"]
   },
   {
     "id": "umiejetnosc-sztuka",
@@ -461,7 +463,8 @@
     "summary": "Ogólne informacje z dziedziny bez Testu; mniej znane fakty – Test, PS = szczegółowość. **Walka:** za zgodą MG **+1 Przewagi** (np. Geologia w jaskini, Inżynieria wobec maszyny), gromadzona do **BInt**.",
     "refs": [
       { "src": "core", "page": 130, "from": "Wiedza (Int) zaawansowana, grupa", "to": "Wioślarstwo (S) podstawowa" }
-    ]
+    ],
+    "see": ["umiejetnosc-dpg-wiedza-runy"]
   },
   {
     "id": "umiejetnosc-wioslarstwo",
@@ -559,6 +562,7 @@
     "summary": "Obsługa żaglowców; z wyszkoloną załogą Test tylko przy trudnym manewrze, wyścigu, płyciznach, sztormie. Też węzły. **Jedna Specjalizacja = pozostałe traktujesz jak Podstawowe.**",
     "refs": [
       { "src": "core", "page": 131, "pageEnd": 132, "from": "Żeglarstwo (Zw) zaawansowana, grupa", "to": "TALENTY" }
-    ]
+    ],
+    "see": ["umiejetnosc-dpg-zeglarstwo-machiny-latajace"]
   }
 ]

@@ -403,6 +403,7 @@
     "title": "Krasnoludzki Zwiadowca (Supplement)",
     "category": "profesje",
     "kind": "profesja",
+    "topic": "profesja-dpg-zwiadowca-karaku",
     "tags": ["profesje", "zasady domowe", "dzicz", "góry"],
     "places": [],
     "groups": ["krasnoludy", "wedrowcy"],
@@ -472,6 +473,7 @@
     "title": "Śpiewak Zaklęć (Supplement)",
     "category": "profesje",
     "kind": "profesja",
+    "topic": "profesja-we-spiewak-zaklec",
     "tags": ["profesje", "zasady domowe", "czarowanie"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy", "wedrowcy"],
@@ -500,6 +502,7 @@
     "title": "Strażnik Dzikiej Puszczy (Supplement)",
     "category": "profesje",
     "kind": "profesja",
+    "topic": "profesja-elven-straznik-dzikiej-puszczy",
     "tags": ["profesje", "zasady domowe", "dzicz"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy", "wedrowcy"],
@@ -528,6 +531,7 @@
     "title": "Morska Straż Lothernu (Supplement)",
     "category": "profesje",
     "kind": "profesja",
+    "topic": "profesja-hpg-straz-morska",
     "tags": ["profesje", "zasady domowe", "morze", "okręty"],
     "places": ["lothern"],
     "groups": ["wysokie-elfy", "wodniacy"],
@@ -953,6 +957,7 @@
     "title": "Rok Szybkopióry (Supplement)",
     "category": "bestiariusz",
     "kind": "stworzenie",
+    "topic": "stworzenie-elven-rok-bystropiory",
     "tags": ["wierzchowce", "zwierzęta", "zasady domowe"],
     "places": [],
     "facts": { "W źródle": "Swiftfeather Roc", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
@@ -1059,6 +1064,7 @@
     "title": "Kostur Potępienia (Supplement)",
     "category": "magia",
     "kind": "artefakt",
+    "topic": "artefakt-treas-kostur-potepienia",
     "tags": ["artefakty", "nekromancja", "zasady domowe"],
     "facts": { "W źródle": "The Staff of Damnation", "Język źródła": "angielski (przekład własny)", "Autor": "Leo Gunnemarsson" },
     "summary": "Skąpany we krwi zdradzieckiego nekromanty Ulbrechta Trzykroć Przeklętego, wycięty z poczerniałego rdzenia drzewa wisielca, obwiązany kośćmi morderców. Nekromanta, który go dzierży, zna zaklęcie poniżej. Może je też zapamiętać na stałe – wtedy od razu dostaje 6 Punktów Zepsucia.\n\n**Klątwa Wisielca** – PZ 10, Zasięg 30 m, Cel: wszyscy sprzymierzeni ożywieńcy w zasięgu, Czas: natychmiast. Każdy objęty ożywieniec natychmiast atakuje poza kolejnością Inicjatywy (nie zmienia to jego późniejszych Akcji).",
@@ -1269,7 +1275,7 @@
     "refs": [
       { "src": "supplement", "page": 48, "from": "Doombolt" }
     ],
-    "see": ["supp-magia-mroczna"]
+    "see": ["supp-magia-mroczna", "zaklecie-grim-pocisk-zaglady"]
   },
   {
     "id": "zaklecie-supp-lodowy-wicher",
@@ -1334,7 +1340,7 @@
     "refs": [
       { "src": "supplement", "page": 48, "from": "Soul Stealer" }
     ],
-    "see": ["supp-magia-mroczna"]
+    "see": ["supp-magia-mroczna", "zaklecie-wampiry-zlodziej-dusz"]
   },
   {
     "id": "zaklecie-supp-czarna-groza-arnzipala",

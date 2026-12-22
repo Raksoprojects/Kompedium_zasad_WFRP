@@ -1857,13 +1857,14 @@
     "refs": [
       { "src": "grimuar", "page": 32 }
     ],
-    "see": ["grim-tradycja-chaos"]
+    "see": ["grim-tradycja-chaos", "zaklecie-supp-pocisk-zaglady"]
   },
   {
     "id": "zaklecie-grim-przeklenstwo-nagasha",
     "title": "Przekleństwo Nagasha (Tajemne Zaklęcia Chaosu – Grimuar)",
     "category": "magia",
     "kind": "zaklecie",
+    "topic": "zaklecie-wampiry-przeklenstwo-nagasha",
     "tags": ["magia chaosu", "chaos", "zaklęcia"],
     "groups": ["kultysci-chaosu"],
     "facts": { "Tradycja": "Tajemne Zaklęcia Chaosu", "PZ": "10", "Zasięg": "Siła Woli metrów", "Cel": "Obszar (Premia z Siły Woli metrów)", "Czas": "Natychmiastowy" },
@@ -2410,6 +2411,7 @@
     "title": "Fontanny krwi (Tradycja Nekromancji – Grimuar)",
     "category": "magia",
     "kind": "zaklecie",
+    "topic": "zaklecie-wampiry-fontanny-krwi",
     "tags": ["nekromancja", "nieumarli", "zaklęcia"],
     "groups": ["nieumarli"],
     "facts": { "Tradycja": "Tradycja Nekromancji", "PZ": "3", "Zasięg": "Ty", "Cel": "Obszar (Premia z Siły Woli metrów)", "Czas": "Premia z Siły Woli rund" },
@@ -2452,6 +2454,7 @@
     "title": "Inwokacja Neheka (Tradycja Nekromancji – Grimuar)",
     "category": "magia",
     "kind": "zaklecie",
+    "topic": "zaklecie-wampiry-inwokacja-neheka",
     "tags": ["nekromancja", "nieumarli", "zaklęcia"],
     "groups": ["nieumarli"],
     "facts": { "Tradycja": "Tradycja Nekromancji", "PZ": "6", "Zasięg": "Premia z Siły Woli metrów", "Cel": "1", "Czas": "Premia z Siły Woli rund" },
@@ -2480,6 +2483,7 @@
     "title": "Jazda przez noc (Tradycja Nekromancji – Grimuar)",
     "category": "magia",
     "kind": "zaklecie",
+    "topic": "zaklecie-wampiry-jazda-przez-noc",
     "tags": ["nekromancja", "nieumarli", "zaklęcia"],
     "groups": ["nieumarli"],
     "facts": { "Tradycja": "Tradycja Nekromancji", "PZ": "6", "Zasięg": "Ty", "Cel": "Obszar (Premia z Siły Woli metrów)", "Czas": "Do wschodu słońca" },
@@ -2494,6 +2498,7 @@
     "title": "Fala uwiądu (Tradycja Nekromancji – Grimuar)",
     "category": "magia",
     "kind": "zaklecie",
+    "topic": "zaklecie-wampiry-fala-uwiadu",
     "tags": ["nekromancja", "nieumarli", "zaklęcia"],
     "groups": ["nieumarli"],
     "facts": { "Tradycja": "Tradycja Nekromancji", "PZ": "11", "Zasięg": "Siła Woli metrów", "Cel": "Obszar (Premia z Siły Woli metrów)", "Czas": "Natychmiastowy" },
@@ -3767,7 +3772,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-zwierzat"]
   },
   {
     "id": "grim-tradycja-smierci",
@@ -3780,7 +3785,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-smierci"]
   },
   {
     "id": "grim-tradycja-ognia",
@@ -3793,7 +3798,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-ognia"]
   },
   {
     "id": "grim-tradycja-niebios",
@@ -3806,7 +3811,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-niebios"]
   },
   {
     "id": "grim-tradycja-zycia",
@@ -3819,7 +3824,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-zycia"]
   },
   {
     "id": "grim-tradycja-swiatla",
@@ -3832,7 +3837,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-swiatla"]
   },
   {
     "id": "grim-tradycja-metalu",
@@ -3845,7 +3850,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-metalu"]
   },
   {
     "id": "grim-tradycja-cieni",
@@ -3858,7 +3863,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-cieni"]
   },
   {
     "id": "grim-tradycja-druid-prosta",
@@ -3923,7 +3928,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-nurgla"]
   },
   {
     "id": "grim-tradycja-slaanesha",
@@ -3936,7 +3941,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-slaanesha"]
   },
   {
     "id": "grim-tradycja-tzeentcha",
@@ -3949,7 +3954,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-tzeentcha"]
   },
   {
     "id": "grim-tradycja-demonologii",
@@ -3962,7 +3967,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-demonologii"]
   },
   {
     "id": "grim-tradycja-nekromancji",
@@ -3975,7 +3980,7 @@
     "refs": [
       { "src": "grimuar" }
     ],
-    "see": ["grim-korekty-magii"]
+    "see": ["grim-korekty-magii", "tradycja-nekromancji"]
   },
   {
     "id": "grim-tradycja-spaczenie-proste",

@@ -26,7 +26,7 @@
     "refs": [
       { "src": "dwarf-pg", "page": 80, "from": "Żeglarstwo (Machiny Latające)", "to": "Umiejętności podstawowej" }
     ],
-    "see": ["dpg-nowe-umiejetnosci-talenty", "talent-dpg-odszczepieniec"]
+    "see": ["dpg-nowe-umiejetnosci-talenty", "talent-dpg-odszczepieniec", "umiejetnosc-zeglarstwo"]
   },
   {
     "id": "umiejetnosc-dpg-wiedza-runy",
@@ -41,7 +41,7 @@
     "refs": [
       { "src": "dwarf-pg", "page": 80, "from": "Wiedza (Runy)", "to": "przekazuje wiedzę bezpośrednio, ustnie" }
     ],
-    "see": ["umiejetnosc-dpg-runotworstwo"]
+    "see": ["umiejetnosc-dpg-runotworstwo", "umiejetnosc-wiedza"]
   },
   {
     "id": "umiejetnosc-dpg-runotworstwo",
@@ -93,6 +93,7 @@
     "title": "Dowódca Załogi",
     "category": "talenty",
     "kind": "talent",
+    "topic": "talent-pb-dowodca-zalogi",
     "tags": ["krasnoludy", "artyleria", "dowodzenie"],
     "places": [],
     "groups": ["krasnoludy"],

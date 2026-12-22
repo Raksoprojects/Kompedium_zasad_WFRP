@@ -17,6 +17,7 @@
     "title": "Pałka (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-pb-palka",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "4 s", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Krótki", "Obrażenia": "BS+2", "Zalety i Wady": "Ogłuszająca, Tępa" },
     "summary": "Obrażenia **BS+2**; Ogłuszająca, Tępa.\n\n(W źródle: Tłukąca, Nieszkodliwa.)",
@@ -36,20 +37,21 @@
     "refs": [
       { "src": "nacje", "page": 52 }
     ],
-    "see": ["nacje-wyposazenie-przeglad"]
+    "see": ["nacje-wyposazenie-przeglad", "bron-nacje-gwiazda-zaranna-dwureczna"]
   },
   {
     "id": "bron-nacje-buzdygan",
     "title": "Buzdygan (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-pb-buzdygan",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "3 ZK 12 s", "Obc.": "1", "Dostępność": "Rzadka", "Długość": "Średni", "Obrażenia": "BS+4", "Zalety i Wady": "Druzgocząca, Ciężka" },
     "summary": "Obrażenia **BS+4**; Druzgocząca, Ciężka.\n\n(W źródle: Druzgocąca, Męcząca.)",
     "refs": [
       { "src": "nacje", "page": 52 }
     ],
-    "see": ["nacje-wyposazenie-przeglad", "cecha-broni-druzgoczaca", "cecha-broni-ciezka"]
+    "see": ["nacje-wyposazenie-przeglad", "cecha-broni-druzgoczaca", "cecha-broni-ciezka", "bron-nacje-buzdygan-dwureczna"]
   },
   {
     "id": "bron-nacje-oszczep-reczny",
@@ -69,7 +71,7 @@
     "title": "Nadziak (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
-    "topic": "bron-nadziak",
+    "topic": "bron-pb-nadziak-jednoreczny",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "1 ZK 10 s", "Obc.": "1", "Dostępność": "Powszechna", "Długość": "Średni", "Obrażenia": "BS+4", "Zalety i Wady": "Ogłuszająca" },
     "summary": "Obrażenia **BS+4**; Ogłuszająca.\n\n(W źródle: Tłukąca.)",
@@ -109,6 +111,7 @@
     "title": "Bułat (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-pb-bulat",
     "tags": ["broń", "broń biała", "egzotyczne"],
     "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Egzotyczna", "Długość": "Średni", "Obrażenia": "BS+4", "Zalety i Wady": "Parująca" },
     "summary": "Obrażenia **BS+4**; Parująca.\n\n(W źródle: Obronna.)",
@@ -122,6 +125,7 @@
     "title": "Szabla kawaleryjska (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-pb-szabla",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Kawaleryjska", "Umiejętność": "Broń Biała (Kawaleryjska)", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Rzadka", "Długość": "Średni", "Obrażenia": "BS+5", "Zalety i Wady": "Przebijająca" },
     "summary": "Obrażenia **BS+5**; Przebijająca.\n\n(W źródle: Raniąca.)",
@@ -148,6 +152,7 @@
     "title": "Szabla (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-projekt-szabla",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Szermiercza", "Umiejętność": "Broń Biała (Szermiercza)", "Cena": "5 ZK", "Obc.": "1", "Dostępność": "Rzadka", "Długość": "Długi", "Obrażenia": "BS+4", "Zalety i Wady": "Parująca, Szybka" },
     "summary": "Obrażenia **BS+4**; Parująca, Szybka.\n\n(W źródle: Obronna, Szybka.)",
@@ -161,6 +166,7 @@
     "title": "Szpada (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-pb-szpada",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Szermiercza", "Umiejętność": "Broń Biała (Szermiercza)", "Cena": "5 ZK", "Obc.": "1", "Dostępność": "Rzadka", "Długość": "Długi", "Obrażenia": "BS+3", "Zalety i Wady": "Parująca, Szybka, Nadziewająca, Tępa" },
     "summary": "Obrażenia **BS+3**; Parująca, Szybka, Nadziewająca, Tępa.\n\n(W źródle: Obronna, Szybka, Przebijająca, Nieszkodliwa.)",
@@ -174,6 +180,7 @@
     "title": "Tygrysie pazury (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "cdnn-tygrysie-pazury",
     "tags": ["broń", "broń biała", "egzotyczne"],
     "facts": { "Kategoria": "Biała – Bijatyka", "Umiejętność": "Broń Biała (Bijatyka)", "Cena": "3 ZK 8 s", "Obc.": "0", "Dostępność": "Egzotyczna", "Długość": "Bardzo krótki", "Obrażenia": "BS+2", "Zalety i Wady": "Szybka" },
     "summary": "Obrażenia **BS+2**; Szybka.",
@@ -330,6 +337,7 @@
     "title": "Topór drzewcowy (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-pb-topor-drzewcowy",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "4 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Długość": "Długi", "Obrażenia": "BS+5", "Zalety i Wady": "Parująca, Rąbiąca, Druzgocząca, Ciężka" },
     "summary": "Obrażenia **BS+5**, **dwuręczna**; Parująca, Rąbiąca, Druzgocząca, Ciężka.\n\n(W źródle: Obronna, Rąbiąca, Druzgocąca, Męcząca.)",
@@ -395,6 +403,7 @@
     "title": "Gizarma (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-projekt-gizarma",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Drzewcowa (dwuręczna)", "Umiejętność": "Broń Biała (Drzewcowa)", "Cena": "1 ZK 8 s", "Obc.": "3", "Dostępność": "Powszechna", "Długość": "Bardzo długi", "Obrażenia": "BS+4", "Zalety i Wady": "Hakowata" },
     "summary": "Obrażenia **BS+4**, **dwuręczna**; Hakowata.",
@@ -460,6 +469,7 @@
     "title": "Estok (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-projekt-estoc",
     "tags": ["broń", "broń biała"],
     "facts": { "Kategoria": "Biała – Dwuręczna (dwuręczna)", "Umiejętność": "Broń Biała (Dwuręczna)", "Cena": "8 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Długość": "Długi", "Obrażenia": "BS+5", "Zalety i Wady": "Przebijająca, Nadziewająca" },
     "summary": "Obrażenia **BS+5**, **dwuręczna**; Przebijająca, Nadziewająca.\n\n(W źródle: Raniąca, Przebijająca.)",
@@ -544,7 +554,7 @@
     "refs": [
       { "src": "nacje", "page": 52 }
     ],
-    "see": ["nacje-wyposazenie-przeglad", "cecha-broni-ogluszajaca", "cecha-broni-powolna"]
+    "see": ["nacje-wyposazenie-przeglad", "cecha-broni-ogluszajaca", "cecha-broni-powolna", "bron-nacje-gwiazda-zaranna"]
   },
   {
     "id": "bron-nacje-buzdygan-dwureczna",
@@ -557,7 +567,7 @@
     "refs": [
       { "src": "nacje", "page": 52 }
     ],
-    "see": ["nacje-wyposazenie-przeglad", "cecha-broni-druzgoczaca", "cecha-broni-ogluszajaca", "cecha-broni-ciezka"]
+    "see": ["nacje-wyposazenie-przeglad", "cecha-broni-druzgoczaca", "cecha-broni-ogluszajaca", "cecha-broni-ciezka", "bron-nacje-buzdygan"]
   },
   {
     "id": "bron-nacje-nefrytowy-dlugi-miecz",
@@ -603,6 +613,7 @@
     "title": "Kaczonóg (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-projekt-kacza-stopa",
     "tags": ["broń", "broń zasięgowa"],
     "facts": { "Kategoria": "Zasięgowa – Prochowa", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "14 ZK", "Obc.": "1", "Dostępność": "Bardzo rzadka", "Zasięg": "10", "Obrażenia": "+8", "Zalety i Wady": "Odłamkowa 3, Pistolet, Przeładowanie 3" },
     "summary": "Obrażenia **+8**; Odłamkowa 3, Pistolet, Przeładowanie 3.\n\n(W źródle: Wybuchowa 3, Pistolet, Przeładowanie 3.)",
@@ -642,6 +653,7 @@
     "title": "Garłacz ręczny (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-projekt-garlacz-pistoletowy",
     "tags": ["broń", "broń zasięgowa"],
     "facts": { "Kategoria": "Zasięgowa – Prochowa", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "20 ZK", "Obc.": "1", "Dostępność": "Bardzo rzadka", "Zasięg": "10", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczna, Druzgocząca, Pistolet, Przeładowanie 3" },
     "summary": "Obrażenia **+9**; Niebezpieczna, Druzgocząca, Pistolet, Przeładowanie 3.\n\n(W źródle: Niebezpieczna, Druzgocąca, Pistolet, Przeładowanie 3.)",
@@ -655,6 +667,7 @@
     "title": "Dżezail (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-projekt-arabski-jezzail",
     "tags": ["broń", "broń zasięgowa", "egzotyczne"],
     "facts": { "Kategoria": "Zasięgowa – Prochowa (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Prochowa)", "Cena": "50 ZK", "Obc.": "3", "Dostępność": "Egzotyczna", "Zasięg": "150", "Obrażenia": "+9", "Zalety i Wady": "Niebezpieczna, Precyzyjna, Przeładowanie 4" },
     "summary": "Obrażenia **+9**, **dwuręczna**; Niebezpieczna, Precyzyjna, Przeładowanie 4.",
@@ -668,6 +681,7 @@
     "title": "Łuk refleksyjny (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-projekt-luk-refleksyjny",
     "tags": ["broń", "broń zasięgowa"],
     "facts": { "Kategoria": "Zasięgowa – Łuki (dwuręczna)", "Umiejętność": "Broń Zasięgowa (Łuki)", "Cena": "4 ZK", "Obc.": "2", "Dostępność": "Rzadka", "Zasięg": "40", "Obrażenia": "BS+3", "Zalety i Wady": "Precyzyjna" },
     "summary": "Obrażenia **BS+3**, **dwuręczna**; Precyzyjna.",
@@ -759,6 +773,7 @@
     "title": "Bomba żarowa (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "bron",
+    "topic": "bron-dwemp-bomba-zarowa",
     "tags": ["broń", "broń zasięgowa", "egzotyczne"],
     "facts": { "Kategoria": "Zasięgowa – Materiały wybuchowe", "Umiejętność": "Broń Zasięgowa (Materiały wybuchowe)", "Cena": "6 ZK", "Obc.": "0", "Dostępność": "Egzotyczna", "Zasięg": "BS", "Obrażenia": "+15", "Zalety i Wady": "Odłamkowa 5, Niebezpieczna, Druzgocząca, Zapalająca" },
     "summary": "Obrażenia **+15**; Odłamkowa 5, Niebezpieczna, Druzgocząca, Zapalająca.\n\n(W źródle: Wybuchowa 5, Niebezpieczna, Druzgocąca, Zapalająca.)",
@@ -1214,6 +1229,7 @@
     "title": "Hełm lamelkowy (Nacje Ludzkości)",
     "category": "wyposazenie",
     "kind": "pancerz",
+    "topic": "pancerz-projekt-helm-lamelkowy",
     "tags": ["pancerz", "pancerze"],
     "facts": { "Typ": "Lamelkowa", "Cena": "3 ZK", "Obc.": "2", "Dostępność": "Egzotyczna", "Kara": "−10 Percepcji", "Lokacja": "głowa", "PP": "2", "Zalety i Wady": "Odporny na Pociski, Częściowy" },
     "summary": "**2 PP** – głowa; Odporny na Pociski, Częściowy.",
