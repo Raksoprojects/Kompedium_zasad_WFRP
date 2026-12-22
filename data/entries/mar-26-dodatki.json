@@ -1,0 +1,334 @@
+[
+  {
+    "id": "mar-karczmy",
+    "title": "Karczmy i gospody Marienburga – spis (Marienburg Project)",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["karczmy", "gospody", "miasta"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – lore uniwersalne" },
+    "summary": "Spis z dodatku I; źródło zaznacza, że wyszynków jest w mieście dużo więcej.\n\n| Lokal | Dzielnica | Co to za miejsce |\n|---|---|---|\n| Ślepe Oko | Winkelmarkt | naprzeciw koszar straży; Czarne Kaszkiety po służbie |\n| Tańczący Pirat | Winkelmarkt | długa, wąska gospoda w zaułkach; przytulna, dobra obsługa |\n| Fartuch Esmeraldy | przy Elfiej Dzielnicy | mały lokal niziołków nad wodą, niskie stoły i strop; ulubiony lokal Sama Warble’a |\n| Mewa i Trójząb | Paleisbuurt | wygodne pokoje, świetne jedzenie, widok z tarasu; przykrywka największej paserki między Erengradem, L’Anguille i Altdorfem |\n| Wesoły Przewoźnik | Doodkanaal | obskurna, jedno okno zabite deskami; na szyldzie podejrzany typ oddający mocz |\n| Długi Smok | Suiddock, Plac Mikstur | znany ze znakomitego piwa i z tego, że lepiej się tam nie wychylać |\n| Klub Dżentelmenów | Suiddock, Riddra | ośrodek nerwowy przestępczości miasta |\n| Gniazdo Pelikana | Suiddock | duża, niepozorna; tragarze i rzecznicy |\n| Spoczynek Księcia | Goudberg | bardzo stara, trzypiętrowa; elitarna i ekskluzywna |\n| **Pióro i Atrament** (Quill and Ink) | Tempelwijk, Aleja Uczonych | przyjazna studentom |\n| Czerwony Kogut | północ miasta | od ponad 30 lat dobre jedzenie, piwo i szacowna atmosfera – i tak samo długo ulubiona kryjówka przemytników na kontrabandę |\n| **Mewa i Spluwaczka** (Seagull and Spittoon) | wschodni Goudberg | prowadzi ją figlarny Bretończyk **Jacques Pottage**, przesadnie rozkochany w czosnku, czosnku i jeszcze raz czosnku, co nie przeszkodziło mu zbudować dochodowego interesu; poprzedni właściciele siedzą na Wyspie Rijkera za morderstwo – podobno mięso ofiar trafiało do potraw |\n\nPogrubione lokale źródło opisuje tylko tutaj. Inne lokale z osobnymi wpisami: zob. powiązane.",
+    "refs": [
+      { "src": "marienburg", "page": 292, "from": "Appendix I: Taverns of Marienburg" },
+      { "src": "marienburg", "page": 292, "from": "The Seagull and Spittoon: A tavern in Goudberg’s east" },
+      { "src": "marienburg", "page": 292, "from": "The Quill and Ink: A student-friendly tavern on Scholar’s" }
+    ],
+    "see": ["mar-w20-slepe-oko", "mar-w39-tanczacy-pirat", "mar-gv52-fartuch-esmeraldy", "mar-p34-mewa-i-trojzab", "mar-d21-wesoly-przewoznik", "mar-sl18-dlugi-smok", "mar-sr33-klub-dzentelmenow", "mar-sb12-gniazdo-pelikana", "mar-gb09-spoczynek-ksiecia", "mar-gv11-czerwony-kogut", "mar-sl44-nowa-gospoda", "mar-sl77-rozbitek", "mar-sb35-sternik", "mar-t31-szalona-malpa", "mar-vk02-wieprz-i-mewa", "mar-d11-szczur-i-fajka", "mar-gb49-koza-i-gronostaj", "mar-k63-zardzewiala-pakla", "mar-handelaarmarkt"]
+  },
+  {
+    "id": "mar-alkohol-punkty",
+    "title": "Rozszerzone zasady alkoholu – punkty alkoholu (zasada opcjonalna, 2 ed.)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["alkohol", "zasada opcjonalna", "karczmy"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Kiedy test": "gdy suma punktów alkoholu dzieli się przez BWt" },
+    "summary": "Nieco bardziej złożona, opcjonalna wersja zasad picia z podręcznika 2 ed. (s. 115).\n\n- Gracz prowadzi bieżącą **sumę punktów alkoholu** (PA). Gdy suma jest podzielna przez **Bonus z Wytrzymałości** postaci, trzeba zdać test Mocnej głowy.\n- Trudność zaczyna się od Rutynowej (+10) i rośnie o stopień po każdym nieudanym teście (jak w zwykłych zasadach), a dodatkowo test ma **karę równą sumie punktów alkoholu**.\n- Skutki każdej porażki są takie jak w podręczniku.\n\n*Przykład:* postać z Odpornością 32 po 3 PA robi Rutynowy test z karą −3: 32 + 10 − 3 = 39%. Kolejny przy 6 PA: 36% (a jeśli pierwszy oblała – test jest już Przeciętny, więc 26%). Następne przy 9, 12, 15 PA itd.\n\n**Punkty alkoholu**\n\n| Trunek | PA |\n|---|---|\n| *Piwa (kufel; pół kufla = połowa PA)* | |\n| Piwo słabe | 1 |\n| Piwo miejscowe | 2 |\n| Piwo mocne | 3 |\n| Braakbroew (Gniazdo Pelikana) | 2 |\n| Blozenbroew (Długi Smok) | 2 |\n| Stout Doodehonnd (Zardzewiała Pąkla) | 2 |\n| Boekbier (Długi Smok) | 4 |\n| *Cydr (kufel)* | |\n| Cydr Neerval (Zardzewiała Pąkla) | 4 |\n| *Wino (kielich; butelka = 4 kielichy)* | |\n| Białe reiklandzkie | 1 |\n| Białe z Mousillon | 1 |\n| Czerwone bretońskie | 1,5 |\n| Czerwone tileańskie | 1 |\n| *Wódki i okowity (kielich; butelka = 4 kielichy)* | |\n| Brandy imperialna | 4 |\n| Brandy z Bögenhafen | 4 |\n| Brandy bretońska | 3,5 |\n| „Zgniłoflak” – brandy podłej jakości | 4 |\n| Rum z Jałowej Krainy | 4 |\n| Rum Alte Geheerentode | 4 |\n| Wódka kislevska | 4,5 |\n| Akvavit norsmeński | 4,5 |\n| Mezcal lustriański | 4 |\n| Uisce z Albionu | 5 |",
+    "refs": [
+      { "src": "marienburg", "page": 296, "from": "Appendix III: Expanded Alcohol Rules" },
+      { "src": "marienburg", "page": 296, "from": "Alcohol Points" }
+    ],
+    "see": ["uber-poradnik-mocna-glowa", "mar-sb12-gniazdo-pelikana", "mar-sl18-dlugi-smok", "mar-k63-zardzewiala-pakla", "mar-ziolo-trinkwort"]
+  },
+  {
+    "id": "mar-kontrabanda",
+    "title": "Kontrabanda – losowe towary przemytników i ich wartość (Marienburg Project, 2 ed.)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": ["przemyt", "handel", "ceny", "paserstwo", "tabele losowe"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – ceny i obciążenie do konwersji na 4 ed.", "Cena wyjściowa kupca": "ok. 3/4 wartości z tabeli", "Górna granica": "zwykle 100% wartości z tabeli" },
+    "summary": "Przez Marienburg cały rok płynie ogromna ilość towarów, a część jest dość cenna lub obłożona cłem, by opłacał się przemyt. Jeśli BG znajdą kontrabandę w kryjówce (np. w Jaskiniach Przemytników lub na Nabrzeżu Haagena), zapewne spróbują ją wywieźć i sprzedać.\n\n**Sprzedaż:** ceny to wskazówka. Kupujący zaczynają targi od ok. **trzech czwartych** wartości, a większość kupców da najwyżej **100%**; więcej można zarobić, sprzedając drobniejsze partie pojedynczym handlarzom. **Zakup:** handlarze zaczynają od 90% wartości z tabeli i kończą na 90% ceny z podręcznika albo dwukrotności ceny z tabeli – zależnie, co niższe.\n\n**Rodzaj towaru (k100):** 01–50 wina i trunki · 51–90 dobra luksusowe · 91–00 luksusowa żywność (po jednym rzucie). Naprawdę podejrzani przemytnicy mają zamiast tego w 50% przypadków nieprzyjemne substancje.\n\n**Wina i trunki**\n\n| k100 | Towar | Skrzyń | Obc./skrzynia | Wartość/skrzynia |\n|---|---|---|---|---|\n| 01–20 | Brandy bretońska | k10+14 | 70 | 5 Gu |\n| 21–35 | Brandy estalijska | k10+8 | 70 | 5 Gu 10 s |\n| 36–42 | Akvavit norsmeński | k10+8 | 70 | 6 Gu |\n| 43–50 | Wódka kislevska | k10+2 | 70 | 6 Gu |\n| 51–55 | Mezcal lustriański | k10+2 | 70 | 8 Gu |\n| 56–60 | Uisce z Albionu | k10+2 | 70 | 7 Gu 10 s |\n| 61–65 | Sake nippońska | k10 | 70 | 9 Gu |\n| 66–75 | Białe wino z Mousillon | k10+20 | 70 | 4 Gu |\n| 76–85 | Czerwone wino bretońskie | k10+25 | 70 | 4 Gu 10 s |\n| 86–97 | Musujące czerwone wino tileańskie | k10+22 | 70 | 4 Gu 5 s |\n| 98–00 | Białe wino morskich elfów | k10+2 | 70 | 7 Gu |\n\n**Dobra luksusowe**\n\n| k100 | Towar | Skrzyń | Obc./skrzynia | Wartość/skrzynia |\n|---|---|---|---|---|\n| 01–05 | Rzeźby w drewnie z Lustrii | k10+2 | 100 | k10+2 Gu |\n| 06–35 | Tileańskie wyroby skórzane | k10+10 | 150 | 20 Gu |\n| 36–60 | Norsmeńskie futra | k10+10 | 120 | 22 Gu |\n| 61–70 | Kislevskie srebro | k10 | 80 | 75 Gu |\n| 71 | Dzieła sztuki morskich elfów | k10/2 | 100 | 100 Gu |\n| 72–76 | Kitajska porcelana | k10+8 | 120 | 20 Gu |\n| 77–80 | Kitajski jedwab | k10 | 100 | 50 Gu |\n| 81–85 | Arabski jedwab | k10 | 100 | 35 Gu |\n| 86–90 | Kitajskie kadzidło | k10/2 | 60 | 25 Gu |\n| 91–97 | Arabskie kadzidło | k10 | 60 | 20 Gu |\n| 98–00 | Nippońskie kadzidło | k10+2 | 60 | 30 Gu |\n\n**Luksusowa żywność**\n\n| k100 | Towar | Skrzyń | Obc./skrzynia | Wartość/skrzynia |\n|---|---|---|---|---|\n| 01–60 | Arabskie przyprawy | k10 | 40 | 20 Gu |\n| 61–80 | Lustriańskie przyprawy | k10/2 | 40 | 40 Gu |\n| 81–85 | Kitajskie przyprawy | k10/2 | 40 | 35 Gu |\n| 86–90 | Lustriańskie orzechy palmowe | k10/2 | 100 | 10 Gu |\n| 91–00 | Arabskie daktyle | k10+2 | 100 | 5 Gu |\n\n**Nieprzyjemne substancje** – nielegalne i trudno dostępne, więc bez ceny: warte tyle, ile BG zdołają wytargować. Handel nimi jest bardzo niebezpieczny – nie tylko dlatego, że zamrożony troll może odtajać w trakcie szukania kupca; ludziom, którzy się tym zajmują, lepiej nie wchodzić w drogę.\n\n| k100 | Towar | Obc./skrzynia |\n|---|---|---|\n| 01–10 | Proszek z mumii (1/4 pinty) | 2 |\n| 11–60 | Nielegalne narkotyki | 3k10 |\n| 61–65 | Zwłoki goblina na lodzie | 600 |\n| 66–72 | Zwłoki orka, zwierzoludzia lub skavena na lodzie | 700 |\n| 73–74 | Zwłoki trolla lub ogra na lodzie | 900 |\n| 75–81 | Zwłoki mutanta na lodzie | 600 |\n| 82–86 | Artefakt Chaosu (symbol, broń, bożek itp.) | różnie |\n| 87–88 | Część ciała czempiona Chaosu na lodzie (kończyna, serce, mózg…) | 5 |\n| 89–95 | Krew demona (1/4 pinty) | 2 |\n| 96–98 | Serce demona na lodzie | 20 |\n| 99–00 | Spaczeń (1/2 funta) | 20 |",
+    "refs": [
+      { "src": "marienburg", "page": 297, "from": "Appendix IV: Contraband" },
+      { "src": "marienburg", "page": 297, "from": "Smuggled Goods Table" },
+      { "src": "marienburg", "page": 297, "from": "Unpleasant Substances" }
+    ],
+    "see": ["mar-kd12-jaskinie-przemytnikow", "mar-sr10-nabrzeze-haagena", "mar-gv11-czerwony-kogut", "mar-sl11-emporium-klugera", "mar-gielda-zasady"]
+  },
+  {
+    "id": "mar-ziola-tabela",
+    "title": "Zioła marienburskich zielarzy – ceny, dostępność i zbieranie (Marienburg Project, 2 ed.)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["zioła", "ceny", "dostępność", "aptekarze"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed." },
+    "summary": "Zioła, które mają na składzie marienburscy zielarze, np. Jan van Arzneier (Florakopea). Każde ma osobny wpis z działaniem.\n\n| Zioło | Cena | Dostępność | Środowisko | Zbieranie (Sztuka przetrwania) |\n|---|---|---|---|---|\n| Agurk (Gysenblat) | 1 Gu | Rzadka (−20) | trawiaste równiny | Trudne (−20) |\n| Tonik Cococo | 25 Gu | Rzadka (−20) | tropikalna dżungla | Wymagające (−10) |\n| Zupa z grobowego korzenia | 20 s | Ograniczona (Scarce, −10) | cmentarze | Wymagające (−10) |\n| Juck (pasta swędząca) | 1 Gu | Ograniczona (Scarce, −10) | las | Wymagające (−10) |\n| Liść maga | 60 Gu | Bardzo rzadka (−30) | druidyczne kamienne kręgi | Bardzo trudne (−30) |\n| Wołowy liść | 5 Gu | Rzadka (−20) | trawiaste równiny (Stary Świat) | Rutynowe (+10) |\n| Pieczony trinkwort (trzeźwy korzeń) | 1 Gu (bulwa) | Bardzo rzadka (−30) | las (Stary Świat) | Bardzo trudne (−30) |\n| Schlafenkraut (Dormifolio, Liść Snów) | 10 s | Rzadka (−20) | trawiaste równiny (Imperium) | Trudne (−20) |\n| Przygłupnik | 10 Gu | Bardzo rzadka (−30) | bagna | Trudne (−20) |\n| Nakrapiana rdzawica | 8 Gu | Rzadka (−20) | wzgórza | Trudne (−20) |\n| Zaklętnik | 10 Gu | Bardzo rzadka (−30) | las | Bardzo trudne (−30) |\n| Herbata z waleriany | 1 s | Rzadka (−20) | las (Stary Świat) | Trudne (−20) |\n| Vanera | 2 Gu | Ograniczona (Scarce, −10) | wzgórza | Wymagające (−10) |\n| Vigwort | 1 Gu | Ograniczona (Scarce, −10) | trawiaste równiny | Wymagające (−10) |",
+    "refs": [
+      { "src": "marienburg", "page": 298, "from": "Marienburg’s herbalists (such as Van Arzneier) stock various" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-sl09-florakopea", "mar-ziolo-agurk", "mar-ziolo-tonik-cococo", "mar-ziolo-zupa-z-grobowego-korzenia", "mar-ziolo-juck", "mar-ziolo-lisc-maga", "mar-ziolo-wolowy-lisc", "mar-ziolo-trinkwort", "mar-ziolo-schlafenkraut", "mar-ziolo-przyglupnik", "mar-ziolo-nakrapiana-rdzawica", "mar-ziolo-zakletnik", "mar-ziolo-herbata-z-waleriany", "mar-ziolo-vanera", "mar-ziolo-vigwort"]
+  },
+  {
+    "id": "mar-ziolo-agurk",
+    "title": "Agurk (Gysenblat) (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "trucizny"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Agurk", "Przygotowanie": "Przyrządzanie trucizn, Wymagające (−10)", "Cena": "1 Gu", "Dostępność": "Rzadka (−20)", "Środowisko": "trawiaste równiny", "Zbieranie (Sztuka przetrwania)": "Trudne (−20)" },
+    "summary": "Z dobrze ususzonych liści robi się napar, którego wdychanie wywołuje drżenie. Norsmeni nazywają to ziele *Gysenblat* i czasem używają go w swoich łaźniach parowych. **Działanie:** po wdychaniu naparu Przeciętny test Odporności albo **−20 do testów Zręczności przez 1k5 godzin**.",
+    "refs": [
+      { "src": "marienburg", "page": 298, "from": "If properly dried, the leaves of this plant can be used to make" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-tonik-cococo",
+    "title": "Tonik Cococo (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "choroby", "leczenie"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Cococo Tonic", "Przygotowanie": "Aptekarstwo, Wymagające (−10)", "Cena": "25 Gu", "Dostępność": "Rzadka (−20)", "Środowisko": "tropikalna dżungla", "Zbieranie (Sztuka przetrwania)": "Wymagające (−10)" },
+    "summary": "Lek z egzotycznej Lustrii, dziś uprawiany też w południowej Estalii. Skuteczny niemal na każdą chorobę; wiele zielarni i gabinetów znachorskich ma go (albo twierdzi, że ma) w sprzedaży. Brązowy, słodki płyn trzeba wypić w ciągu godziny od przygotowania. **Działanie:** butelka uodparnia na skutki **jednej choroby**, na którą postać cierpi, przez cały dzień. **Skutek uboczny (odstawienie):** pierwszego dnia bez toniku Rutynowy (+10) test Odporności albo −10 do testów Krzepy i Zręczności.",
+    "refs": [
+      { "src": "marienburg", "page": 298, "from": "This medicine originated from the exotic lands of Lustria" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-zupa-z-grobowego-korzenia",
+    "title": "Zupa z grobowego korzenia (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "choroby", "leczenie", "nieumarli"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Graveroot Soup", "Przygotowanie": "Zielarstwo, Trudne (−20)", "Cena": "20 s", "Dostępność": "Ograniczona (Scarce, −10)", "Środowisko": "cmentarze", "Zbieranie (Sztuka przetrwania)": "Wymagające (−10)" },
+    "summary": "Niepospolite ziele cmentarzy i innych miejsc przesyconych Ametystowym Wiatrem Magii. Poza wieloma mistycznymi własnościami jest jedynym skutecznym lekiem na **Grobową Zgniliznę** (Tomb Rot). **Działanie:** świeża miska zupy wymaga Rutynowego testu Odporności, by utrzymać to paskudztwo w żołądku; sukces daje **+20 do wszystkich testów Odporności przeciw Grobowej Zgniliźnie** i podobnym chorobom do końca dnia.",
+    "refs": [
+      { "src": "marienburg", "page": 298, "from": "Graveroot is an uncommon herb found" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-juck",
+    "title": "Juck (pasta swędząca) (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "trucizny", "pułapki"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Juck", "Przygotowanie": "Przyrządzanie trucizn, Wymagające (−10)", "Cena": "1 Gu", "Dostępność": "Ograniczona (Scarce, −10)", "Środowisko": "las", "Zbieranie (Sztuka przetrwania)": "Wymagające (−10)" },
+    "summary": "Sok tego jadowitego chwastu daje się wygotować na gęstą pastę, która w zetknięciu ze skórą wywołuje świąd. Mali chłopcy robią nią psoty, a niektórzy mieszczanie smarują klamki i zamki, by zniechęcić złodziei. **Działanie:** silny świąd przez 2k10+40 minut – **−20 do wszystkich testów**. Nie ma testu Odporności, ale udany test Siły Woli zmniejsza karę o połowę, do −10.",
+    "refs": [
+      { "src": "marienburg", "page": 298, "from": "The sap of this virulent weed can be rendered down to a thick" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-lisc-maga",
+    "title": "Liść maga (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "magia", "składniki"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Mage Leaf", "Przygotowanie": "niepotrzebne", "Cena": "60 Gu", "Dostępność": "Bardzo rzadka (−30)", "Środowisko": "druidyczne kamienne kręgi", "Zbieranie (Sztuka przetrwania)": "Bardzo trudne (−30)" },
+    "summary": "Ważna w rytuałach Jadeitowego Zakonu, rzadka roślina, która rośnie tylko wokół wielkich kamiennych kręgów na najodleglejszych wzgórzach Imperium. **Działanie:** żucie gałązki podczas rzucania zaklęcia daje **+1 do rzutu na rzucanie**. Za każdym razem rzuć 1k5 – jeśli wynik jest większy od liczby już zużytych liści, liść nie działa.",
+    "refs": [
+      { "src": "marienburg", "page": 298, "from": "An important plant in the Rituals of the Jade Order of Wizards" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-wolowy-lisc",
+    "title": "Wołowy liść (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "trucizny", "alkohol"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Oxleaf", "Przygotowanie": "Przyrządzanie trucizn, „Average (+10%)” (sprzeczność w źródle)", "Cena": "5 Gu", "Dostępność": "Rzadka (−20)", "Środowisko": "trawiaste równiny (Stary Świat)", "Zbieranie (Sztuka przetrwania)": "Rutynowe (+10)" },
+    "summary": "Sok wygotowuje się na drobny proszek, który rozpuszcza się w każdym alkoholu. Przeciętny (+0) test Spostrzegawczości pozwala zauważyć, że napój zaprawiono. **Działanie:** Przeciętny test Odporności albo po 1k10 rundach postać **traci przytomność na 1k10 godzin**, dokładnie jak po upiciu się do nieprzytomności.",
+    "refs": [
+      { "src": "marienburg", "page": 298, "from": "The sap of this herb can be rendered down to a fine powder" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-trinkwort",
+    "title": "Pieczony trinkwort (trzeźwy korzeń) (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "alkohol"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Roasted Trinkwort", "Przygotowanie": "Zielarstwo, Bardzo łatwe (+30)", "Cena": "1 Gu (bulwa)", "Dostępność": "Bardzo rzadka (−30)", "Środowisko": "las (Stary Świat)", "Zbieranie (Sztuka przetrwania)": "Bardzo trudne (−30)" },
+    "summary": "Zwany też *Sober-root*, a przez elfy *Corrylliamid*. Gorzka roślina podobna do cebuli, rosnąca wśród korzeni drzew w głębi lasów. Bulwę piecze się kilka godzin, aż zmięknie. **Działanie:** zjedzona **neutralizuje połowę dotąd wypitych trunków**; na kolejne nie działa.",
+    "refs": [
+      { "src": "marienburg", "page": 298, "from": "Also known as Sober-root, or Corrylliamid" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-schlafenkraut",
+    "title": "Schlafenkraut (Dormifolio, Liść Snów) (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "trucizny", "kult morra"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Schlafenkraut", "Przygotowanie": "Przyrządzanie trucizn, Łatwe (+20)", "Cena": "10 s", "Dostępność": "Rzadka (−20)", "Środowisko": "trawiaste równiny (Imperium)", "Zbieranie (Sztuka przetrwania)": "Trudne (−20)" },
+    "summary": "Popularny środek nasenny kultu Morra, który zna go jako *Dormifolio* („Liść Snów”). Herbatę lub grzane wino ze schlafenkrautem piją cierpiący na bezsenność albo na hałaśliwych sąsiadów. Łatwy (+20) test Spostrzegawczości pozwala zauważyć, że napój zaprawiono. **Działanie:** Przeciętny test Odporności albo po 2k10+10 minutach postać **zasypia na 1k10 godzin**, jak po upiciu się do nieprzytomności. Kto chce zasnąć, może zrezygnować z testu.",
+    "refs": [
+      { "src": "marienburg", "page": 299, "from": "This herb is a popular sedative among the Cult of Morr, who" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-przyglupnik",
+    "title": "Przygłupnik (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "trucizny", "lekarz"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Slowmind", "Przygotowanie": "Przyrządzanie trucizn, Wymagające (−10)", "Cena": "10 Gu", "Dostępność": "Bardzo rzadka (−30)", "Środowisko": "bagna", "Zbieranie (Sztuka przetrwania)": "Trudne (−20)" },
+    "summary": "Rośnie przy liliach wodnych, w stawach, na bagnach i przy innych stojących wodach. Medycy podają go w herbacie lub grzanym winie jako łagodny środek znieczulający, bo otępia zmysły – kogo na to stać. Przeciętny (+0) test Spostrzegawczości pozwala zauważyć, że napój zaprawiono. **Działanie:** Przeciętny test Odporności albo **−10 do testów Inteligencji i Siły Woli przez 2k10+4 godziny**.",
+    "refs": [
+      { "src": "marienburg", "page": 299, "from": "This flowing plant is often found growing" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-nakrapiana-rdzawica",
+    "title": "Nakrapiana rdzawica (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "choroby", "leczenie"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Speckled Rustwort", "Przygotowanie": "Aptekarstwo, Wymagające (−10)", "Cena": "8 Gu", "Dostępność": "Rzadka (−20)", "Środowisko": "wzgórza", "Zbieranie (Sztuka przetrwania)": "Trudne (−20)" },
+    "summary": "Rzadkie ziele z odległych górskich szczelin. Suszony i zjedzony kwiat skutecznie leczy **Czerwoną Ospę** (Red Pox, zob. *Barony of the Damned*). **Działanie:** zmniejsza dzisiejszą utratę Odporności chorego o 5%.",
+    "refs": [
+      { "src": "marienburg", "page": 299, "from": "A rare herb found in remote mountain crannies" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-zakletnik",
+    "title": "Zaklętnik (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "magia", "łowcy czarownic"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Spellwort", "Przygotowanie": "Zielarstwo, Wymagające (−10)", "Cena": "10 Gu", "Dostępność": "Bardzo rzadka (−30)", "Środowisko": "las", "Zbieranie (Sztuka przetrwania)": "Bardzo trudne (−30)" },
+    "summary": "Dziwna roślina, ulubiona przez łowców czarownic: herbata z niej ma być potężną ochroną przed zaklęciami wiedźm, drugą po surowej cebuli. **Działanie:** świeży kubek daje **Odporność na magię (10) na 1k5 godzin** – +10 do testów Siły Woli przeciw magii i jej skutkom. Sumuje się ze zdolnością Odporność na magię (i podobnymi rasowymi), ale nie z odpornością z innych mikstur lub przedmiotów. **Skutek uboczny:** czarodzieje, którzy ją wypiją, mają przez ten czas karę 1k5 do rzutów na rzucanie.",
+    "refs": [
+      { "src": "marienburg", "page": 299, "from": "Beloved of Witch Hunters, this strange plant can be made into a" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-herbata-z-waleriany",
+    "title": "Herbata z waleriany (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "leczenie"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Valerian Tea", "Przygotowanie": "Zielarstwo, Rutynowe (+10)", "Cena": "1 s", "Dostępność": "Rzadka (−20)", "Środowisko": "las (Stary Świat)", "Zbieranie (Sztuka przetrwania)": "Trudne (−20)" },
+    "summary": "Ciemnozielone ziele z głębi lasów Starego Świata; suszone i parzone daje ostro pachnącą herbatę o wielu właściwościach leczniczych. **Działanie:** świeży kubek **przywraca 1 ranę** i daje +10 do pierwszego testu przeciw chorobie lub truciźnie następnego dnia.",
+    "refs": [
+      { "src": "marienburg", "page": 299, "from": "This dark green herb grows deep in the forests of the Old World" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-vanera",
+    "title": "Vanera (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła", "leczenie", "kult vereny"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Vanera", "Przygotowanie": "Zielarstwo, Rutynowe (+10)", "Cena": "2 Gu", "Dostępność": "Ograniczona (Scarce, −10)", "Środowisko": "wzgórza", "Zbieranie (Sztuka przetrwania)": "Wymagające (−10)" },
+    "summary": "Roślina o grubych liściach, niejadalna, póki co najmniej dwa tygodnie nie moknie w solance. W Imperium i Tilei wierzy się, że błogosławi ją Verena, by odpędzała natręctwa jej męża Morra jako boga snów. **Działanie:** po zjedzeniu potrawki następne 1k10 godzin **liczy się jako odpoczynek**, cokolwiek postać robi; jeśli naprawdę odpoczywa, korzyści się podwajają. **Skutek uboczny:** potem pękający ból głowy – −10 do testów Inteligencji i Ogłady przez 1k5 godzin.",
+    "refs": [
+      { "src": "marienburg", "page": 299, "from": "This thick leafy plant is naturally quite inedible" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-ziolo-vigwort",
+    "title": "Vigwort (zioło, 2 ed.) – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "tags": ["zioła"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Oryginał": "Vigwort", "Przygotowanie": "Zielarstwo, Przeciętne (+0)", "Cena": "1 Gu", "Dostępność": "Ograniczona (Scarce, −10)", "Środowisko": "trawiaste równiny", "Zbieranie (Sztuka przetrwania)": "Wymagające (−10)" },
+    "summary": "Kwitnące ziele ugorów. Kieliszek wina wzmocniony startym vigwortem pobudza: daje krótki zastrzyk energii, a po nim długą senność. **Działanie:** **+10 do testów Zręczności i Spostrzegawczości przez k10+4 minuty**. **Skutek uboczny:** potem test Odporności albo senność przez 1k10 godzin.",
+    "refs": [
+      { "src": "marienburg", "page": 299, "from": "A flowering herb often found growing in" },
+      { "src": "marienburg", "page": 298, "from": "Herb Prices" },
+      { "src": "marienburg", "page": 299, "from": "Herb Climate Outdoor" }
+    ],
+    "see": ["mar-ziola-tabela", "mar-sl09-florakopea"]
+  },
+  {
+    "id": "mar-profesja-makler",
+    "title": "Makler (Broker) – profesja podstawowa, 2 ed. (Marienburg Project)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "handel", "targowanie"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Rodzaj": "podstawowa", "Oryginał": "Broker", "Losowanie": "za zgodą MG można zamienić Skrybę na Maklera" },
+    "summary": "Maklerzy robią na Giełdzie prawdziwe interesy. Jedni pracują dla wielkich domów kupieckich Marienburga, inni należą do małych niezależnych firm i wynajmują się handlarzom spoza Gildii. Wszystko robią bardzo szybko i bardzo głośno – jakby żyli dwa razy szybciej i dwa razy głośniej niż inni.\n\n**Schemat rozwoju (2 ed.)**\n\n| WW | US | K | Odp | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|\n| – | – | – | – | +5 | +10 | +10 | +10 |\n\n| A | Żyw | S | Wt | Sz | Mag | PO | PP |\n|---|---|---|---|---|---|---|---|\n| – | +2 | – | – | – | – | – | – |\n\n**Umiejętności:** Nauka (prawo) lub Czytanie z ruchu warg, Gadanina, Wiedza (Jałowa Kraina), Wycena, Targowanie, Czytanie i pisanie, Język tajemny (język gildii), Znajomość języka (klasyczny), Znajomość języka (dowolny).\n\n**Zdolności:** Żyłka handlowa lub Błyskawiczny refleks, Przemawianie, Błyskotliwość lub Geniusz arytmetyczny.\n\n**Wyposażenie:** ubranie dobrej jakości, sztylet, przybory do pisania.\n\n**Profesje wejściowe:** Poborca akcyzy (Exciseman), Akolita (Handricha), Pieniacz (Litigant), Skryba, Żak.\n\n**Profesje wyjściowe:** Poborca akcyzy (Exciseman), Szuler, Akolita (Handricha), Kupiec, Pamflecista (Pamphleteer).",
+    "refs": [
+      { "src": "marienburg", "page": 300, "from": "Brokers are the people who do the real business of the ‘Change" },
+      { "src": "marienburg", "page": 300, "from": "Note: If you are rolling randomly for your Starting Career" }
+    ],
+    "see": ["mar-sh04-gielda", "mar-gielda-zasady", "mar-t61-swiatynia-haendryka"]
+  },
+  {
+    "id": "mar-zaklecia-zwiazane",
+    "title": "Zaklęcia związane (Bound Spells) – rzucanie z przedmiotów magicznych (Marienburg Project, 2 ed.)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magia", "artefakty", "rzucanie"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed." },
+    "summary": "By ułatwić grę, wiele podobnych przedmiotów ujednolicono jako „zaklęcia związane”. Przy rzucaniu z przedmiotu działają zwykłe zasady:\n\n- Najpierw **test Siły Woli**. Po sukcesie postać rzuca tyloma kośćmi, ile daje przedmiot (najwyżej), i sprawdza, czy zaklęcie się udało.\n- Zaklęcie podlega **Przekleństwu Tzeentcha**, nawet jeśli pochodzi z tradycji kapłańskiej lub czarownic.\n- **Pancerz nie przeszkadza** w rzucaniu zaklęcia związanego.\n- Nie można użyć składników zaklęć, umiejętności Splatanie magii, zdolności Czarna magia ani niczego innego, co zmienia rzut na rzucanie lub zwiększa liczbę kości.\n\n**Przedmioty z zaklęciem związanym w Marienburgu:** Buty Lotu (Podniebny krok), Pierścień Kalekiego Szczytu (Dłoń prochu), Talizman Cieni (Cień śmierci); tak samo działa zdolność nieumarłego rozbójnika morskiego.",
+    "refs": [
+      { "src": "marienburg", "page": 303, "from": "Bound Spells" },
+      { "src": "marienburg", "page": 303, "from": "To ease play, a lot of similar items have been standardised" }
+    ],
+    "see": ["mar-art-buty-lotu", "mar-art-pierscien-kalekiego-szczytu", "mar-art-talizman-cieni", "mar-stw-nieumarly-rozbojnik"]
+  },
+  {
+    "id": "mar-art-ikona-chaosu",
+    "title": "Ikona Chaosu – Marienburg Project",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "tags": ["artefakty", "demony", "chaos", "rytuały", "slaanesh"],
+    "places": ["marienburg"],
+    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wiedza": "Nauka (demonologia)", "Obecny właściciel": "Rodzeństwo Wiecznej Miłości (Siblinghood of Eternal Love)" },
+    "summary": "**Moc:** w każdej Ikonie związany jest konkretny demon, którego można uwolnić tylko przez przypisany jej rytuał. Typowe obejmują ofiary z niewinnych, samookaleczenie i wiele godzin ceremonii.\n\n**Historia:** to jedna z najbardziej zaszczytnych nagród dla wyznawcy, a zarazem najsurowsza kara dla demona. Ikony często spotyka się wśród sił Chaosu, zwłaszcza u wyznawców Khorne’a, którzy nie mają czarnoksiężników do przyzywania demonów. Skupiają łaskę swego boga i mogą mieć dowolny rozmiar, kształt i materiał: bywają wprawione w broń lub pancerz, przybierają postać tatuażu, ołtarza, sztandaru, a nawet kolumny żywego ognia.\n\nW Marienburgu jedną ma Rodzeństwo – więzi demonetkę w klubie Bosfor.",
+    "refs": [
+      { "src": "marienburg", "page": 303, "from": "Chaos Icon" },
+      { "src": "marienburg", "page": 303, "from": "Powers: Each Chaos Icon has a specific Daemon bound" }
+    ],
+    "see": ["mar-gb31-bosfor", "mar-gb30-bonner"]
+  }
+]

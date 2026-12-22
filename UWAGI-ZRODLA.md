@@ -665,3 +665,34 @@ Te same nazwy poprawiono w danych Generatora BN (`professions.json`, `talents.js
 - s. 73: Linie Ratchetta są tu podupadłą firmą z siedzibą w Weissbruck. W 4 ed. (Altdorf) to jedna z najstarszych i szanowanych linii. Opis z LF IX dotyczy innej epoki i ujęto go we wpisie fanowskim jako wariant.
 - *Carnival of Darkness* (wspominany na s. 21 i 76) nie występuje w cz. 1.
 - Mechanika 3 ed. (karty miejsc, napięcie drużyny, Nemezis, licznik postawy, liczniki śledztwa i licznik „H”) jest oznaczona „do konwersji na 4 ed.”.
+
+## The Marienburg Project (marienburg, fan, 2 ed.)
+
+- s. 4: akapit o wymianie pieniędzy powtórzony dwa razy.
+- s. 52 i 64: profil Groenewouda jest identyczny z profilem Foogera.
+- Spis lokacji Goudberg podaje GB60, a na stronie lokacja ma numer GB50.
+- Leo Haan: w zdolnościach Magia tajemna (niebiosa), w opisie walki tradycja metalu.
+- Floris: tradycja złota w jednym miejscu, metalu w innym.
+- R01/R02: donżon raz na wschodzie, raz na zachodzie wyspy.
+- Linie Ratchetta (LF IX) nie zgadzają się z opisem Altdorfu w 4 ed.
+- s. 227: Jean-Paul Mainsoyeux ma w umiejętnościach dwa razy Spostrzegawczość oraz Czytanie i pisanie.
+- s. 237–238: opis Złotego Lotosu mówi o milczącym nippońskim wykidajle Masahito, a statystyki dotyczą arabskiego odźwiernego Faraqa.
+- s. 241: Olaf Thurgansson melduje o zdarzeniu „Loretcie Walker” – w reszcie tekstu Loretta Wakker.
+- s. 241–242: profile Loretty Wakker, Olafa Thurganssona i Duraka Chubloca II są przestawione względem opisów; przypisano je według spójności z obrażeniami broni i rasą (krasnolud Sz 3).
+- s. 252: trzy profile stoją za opisami Rolfa Schrijvena, Egberta Kanaalgidsa i Hansa Dokhanda; przypisano je według profesji i obrażeń broni (Rolf 32/32/41…, Egbert 44/42/51…, Hans 39/34/43…). Profil Rolfa ma S 5 przy K 41, a jego miecz (k10+4) pasuje do S 4.
+- s. 254: Crispijn (Fałszerz, bez profesji magicznej) ma w profilu Mag 2 i PO 3.
+- s. 255–256: właściciel Herbu Gildii nazywany jest raz „Jona”, raz „Jonas” van Helijden.
+- s. 256: opis Bijla Rensenbrinka raz nazywa go „Robert”.
+- s. 249 i 252: listy umiejętności Andersa Muurbloema i Hansa Dokhanda mają rozbite nawiasy („Secret Language, Ranger Tongue…”, „Speak Language, (Reikspiel)”) – poprawiono.
+- s. 269: Benedictus Voogt ma S 3, a sztylet k10+2 – bez Silnego ciosu powinno być k10+0. Zostawiono zapis źródła.
+- s. 272: Klaus Kaagger ma w profilu drugorzędnym te same liczby co Haam Markvalt (S 3, Wt 2), co nie pasuje do Odp 43 i PZ (5).
+- s. 272 i 277: pisownia „Baron Hændryk’s”, „Haendryk” i „Handrich” stosowana zamiennie.
+- s. 274: literówka „TT41” w nagłówku świątyni Myrmidii.
+- s. 274 i 277: siostra Maria von Konczyk i Norbert van Strijen mają identyczny profil główny.
+- s. 276: siostra Rutha ma w zdolnościach Magię powszechną „Exorcise”, a w opisie walki „Exorcism”.
+- s. 280: Edvard van der Kraal ma na korpusie PZ 5 (8), choć przy Wt 4 powinno być 5 (9).
+- s. 286 i 289: „Wrażenia” z Tańczącego Pirata to powtórzony słowo w słowo tekst z opisu dzielnicy Winkelmarkt.
+- s. 298: Oxleaf ma trudność przygotowania „Average (+10%)”, choć Przeciętna to +0.
+- s. 298: Graveroot Soup wymaga testu „Routine (+120%)” – zapewne +10.
+- Spis lokacji wymienia V02 Oostenpoort, W19 Koszary Winkelmarkt i Dwergsbezit, ale nie mają one własnych opisów.
+- Dodatek II (spis mieszkańców) to indeks osób opisanych w lokacjach, dlatego nie ma osobnego wpisu.
