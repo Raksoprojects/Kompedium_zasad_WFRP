@@ -1,0 +1,251 @@
+[
+  {
+    "id": "szczur2-stwor-gekomandra",
+    "title": "Gekomandra",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "podziemia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 28, US 36, K 34, Odp 32, Zr 45, Int 12, SW 34, Ogd 12; A 1, Żyw 8, S 3, Wt 3, Sz 6, Mag 0, PO 0, PP 0" },
+    "summary": "Ciepłokrwisty gad wielkości dużego psa (metr długości, 60 cm wysokości) z wulkanicznych obszarów Pod-Imperium. Poluje w stadach, łuski ma rudawo-brązowe i zmienia ich barwę jak kameleon. W chłodniejszych tunelach wytrzymuje dzień lub dwa. Zionie gorącym gazem i chwyta ofiary językiem.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 28 | 36 | 34 | 32 | 35 | 45 | 40 | 12 | 34 | 12 | 12 |\n\n**Cechy:** Atak Językiem +0 (6), Broń +7, Pancerz 1, Skryty, Widzenie w Ciemności, Zionięcie +2 (gorąco)\n\n**Umiejętności:** Skradanie 45, Percepcja 40, Wspinaczka 34.\n- **Ciepłokrwisty:** nie odnosi Obrażeń od ognia i gorąca.\n- **Gorący dech:** Zionięcie co najwyżej raz na 3 Rundy; obłok długi na 16 m (szeroki od 1 do 5 m), 2 trafienia ignorujące Punkty Pancerza.\n- **Zwinny język:** nie zadaje Obrażeń, chwyta (Stan Pochwycenie); w tej samej Akcji może przyciągnąć ofiarę i ugryźć.",
+    "refs": [
+      { "src": "szczur2", "page": 124, "pageEnd": 125 }
+    ],
+    "see": ["cecha-stworzenia-atak-jezykiem", "cecha-stworzenia-zioniecie"]
+  },
+  {
+    "id": "szczur2-stwor-koralowiec-jaskiniowy",
+    "title": "Koralowiec jaskiniowy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "podziemia", "woda"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 45, US 0, K 35, Odp 55, Zr 45, Int —, SW —, Ogd —; A 2, Żyw 15, S 3, Wt 5, Sz 0, Mag 0, PO 0, PP 0" },
+    "summary": "Drapieżny wodny grzyb z płytkich podziemnych stawów i jezior, z wyglądu podobny do morskiego koralowca. Tuż pod powierzchnią wody unoszą się jego chwytne macki, które wciągają ofiarę, trzymają ją aż do uduszenia i karmią nią grzybnię.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 0 | 45 | - | 35 | 55 | 35 | 45 | 40 | - | - | - | 13 |\n\n**Cechy:** Broń +7, Macki +7, Nieustraszony, Ziemnowodny\n\n- **Bezrozumny:** brak Int, SW i Ogd, nie wykonuje związanych z nimi Testów.\n- **Chwytne macki:** kto dotknie korpusu, jest natychmiast atakowany; trafiony otrzymuje Stan Pochwycenie i jest wciągany pod wodę (zasady tonięcia i duszenia).",
+    "refs": [
+      { "src": "szczur2", "page": 125, "pageEnd": 126 }
+    ],
+    "see": ["cecha-stworzenia-macki", "cecha-stworzenia-ziemnowodny"]
+  },
+  {
+    "id": "szczur2-stwor-kosciogryz",
+    "title": "Kościogryz",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "podziemia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 32, US 0, K 40, Odp 32, Zr 36, Int 18, SW 41, Ogd 10; A 1, Żyw 10, S 4, Wt 3, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "Ślepy, podobny do kreta gryzoń długości półtora metra, żywiący się kośćmi. Dzięki kościogryzom skaveny nie muszą grzebać zmarłych: trupy odnajduje bezbłędnie węchem i rozłupuje wielkimi, ząbkowanymi siekaczami. Świeżego mięsa nie lubi i boi się żywych, ale zaciekle broni wylęgarni i zapasów. Gromady kościogryzów trafiały na ludzkie cmentarze, a poszukiwacze przygód zarabiali u kapłanów Morra, zapędzając je z powrotem pod ziemię.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 32 | - | 40 | 32 | 26 | 36 | 31 | 18 | 41 | 10 | 14 |\n\n**Cechy:** Broń +8, Ryjący (2), Tropiciel, Widzenie w Ciemności\n\n**Umiejętności:** Skradanie 41, Percepcja 36, Tropienie 26.\n- **Siekacze:** ataki ignorują 2 Punkty Pancerza.\n- **Kopacz:** drąży tunele z połową Szybkości (Ryjący).",
+    "refs": [
+      { "src": "szczur2", "page": 126 }
+    ],
+    "see": ["cecha-stworzenia-ryjacy"]
+  },
+  {
+    "id": "szczur2-stwor-roj-szczurow",
+    "title": "Rój szczurów",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "podziemia", "walka"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 32, US 0, K 48, Odp 36, Zr 48, Int 6, SW 12, Ogd 5; A 1, Żyw 16, S 4, Wt 3, Sz 6, Mag 0, PO 0, PP 0" },
+    "summary": "Ponad setka brązowych, czarnych i białych szczurów wytresowanych, by działać jak jeden organizm; skaveny wykorzystują więzi wspólnego miotu, narkotyki i inne stymulanty. Życie poza rojem jest dla tych szczurów czymś tak nienaturalnym jak wejście w ogień. Zdolny poganiacz kieruje rojami nawet na polu bitwy, a sam widok chmary potrafi przerazić weterana.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 42 | - | 48 | 36 | 38 | 48 | 43 | 6 | 12 | 5 | 55 |\n\n**Cechy:** Broń +8, Rój, Strach (2), Szał Bojowy, Widzenie w Ciemności\n\n**Umiejętności:** Pływanie 53, Skradanie 48, Percepcja 48, Unik 48. (WW i Żywotność uwzględniają Cechę Rój.)\n- **Otoczenie:** po zadaniu obrażeń rój oblepia ofiarę: ma +20 do trafienia jej, a ona −20 do wszystkich Testów.\n- **Niezniszczalny ciosem:** w 2 ed. całkiem zniszczyć go mógł tylko czar obszarowy; po utracie całej Żywotności rozprasza się, a ocalałe szczury uciekają.",
+    "refs": [
+      { "src": "szczur2", "page": 126, "pageEnd": 127 }
+    ],
+    "see": ["cecha-stworzenia-roj", "stwor-olbrzymie-szczury"]
+  },
+  {
+    "id": "szczur2-stwor-szczur-zarazy",
+    "title": "Szczur zarazy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "choroby"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 28, US 0, K 36, Odp 30, Zr 48, Int 18, SW 21, Ogd 12; A 1, Żyw 9, S 3, Wt 3, Sz 6, Mag 0, PO 0, PP 0" },
+    "summary": "Spaczony olbrzymi szczur klanu Pestilens, nosiciel zgnilizny Nurgla.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 28 | - | 36 | 30 | 38 | 48 | 43 | 18 | 21 | 12 | 8 |\n\n**Cechy:** Broń +7, Choroba (Zgnilizna Nurgla), Rozmiar (Mały), Widzenie w Ciemności\n\n**Umiejętności:** Pływanie 41, Skradanie 53, Percepcja 43.\n- **Nosiciel:** po ugryzieniu, które zabrało Żywotność, ofiara zdaje Problematyczny (−10) Test Odporności albo zapada na chorobę.",
+    "refs": [
+      { "src": "szczur2", "page": 128, "pageEnd": 129 }
+    ],
+    "see": ["szczur2-szczury-zarazy-hodowla", "stwor-olbrzymie-szczury", "cecha-stworzenia-choroba"]
+  },
+  {
+    "id": "szczur2-stwor-szczurza-samica",
+    "title": "Szczurza samica",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 24, US 0, K 41, Odp 63, Zr 12, Int 6, SW 57, Ogd 5; A 1, Żyw 26, S 4, Wt 6, Sz 2, Mag 0, PO 0, PP 0" },
+    "summary": "Wydęte, groteskowe stworzenia: jedyne znane samice skavenów. Ważą co najmniej 300 kg i mają 3 m od pyska do ogona; dziesiątki wypustek w ich sflaczałych cielskach ociekają cuchnącym mlekiem dla młodych. Często są ślepe i okaleczone, nie umieją same jeść, obsługują je wykastrowani niewolnicy. Trzymane są w malignie stałymi dawkami halucynogenów i narkotyków. Nie spotyka się ich poza osiedlami skavenów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2 | 24 | - | 41 | 63 | 5 | 12 | 7 | 6 | 57 | 5 | 42 |\n\n**Cechy:** Broń +8, Groza (2), Rozmiar (Duży), Żarłoczny\n\n**Umiejętności:** Percepcja 10. **Talenty:** Odporny na (Choroby).\n**Talenty:** Wyczulony Zmysł (Słuch), Szósty Zmysł.\n- **Czarny głód:** jak u innych skavenów.\n- **Rozpłodowiec:** dobrze karmiona co tydzień rodzi miot 1k10 młodych; dojrzałość po 2–3 tygodniach.",
+    "refs": [
+      { "src": "szczur2", "page": 130 }
+    ],
+    "see": ["szczur2-typ-samice", "under-spolecznosc", "rs-czarny-glod-skaveny"]
+  },
+  {
+    "id": "szczur2-stwor-wij-latarniowy",
+    "title": "Wij latarniowy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "podziemia", "ciemność"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 44, US 0, K 38, Odp 38, Zr 60, Int 24, SW 31, Ogd 5; A 4, Żyw 18, S 3, Wt 3, Sz 7, Mag 0, PO 0, PP 0" },
+    "summary": "Inteligentny, czarny drapieżnik o sześciometrowym cielsku, przyczepiony setkami haczykowatych odnóży do sklepienia tunelu. Z głowy zwiesza mu się wypustka ze świecącym końcem, z daleka podobna do górniczej lampy; kto wejdzie w krąg światła, zostaje opleciony z góry. Dla wzmocnienia złudzenia wije kradną lub niszczą znalezione źródła światła i same zajmują ich miejsce. Postrach górników i inżynierów. Skaveny, które nie potrzebują lamp, zwykle je omijają, a czasem uciekając przed pościgiem, wciągają go na tereny łowieckie wijów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 44 | - | 38 | 38 | 50 | 60 | 55 | 24 | 31 | 5 | 24 |\n\n**Cechy:** Broń +7, Pancerz 2, Rozmiar (Duży), Strach (2), Widzenie w Ciemności, Wspinacz\n\n**Umiejętności:** Percepcja 50, Skradanie 60. **Talenty:** Chodu!.\n**Talenty:** Człowiek Guma.\n- **Atak z góry:** zaskakuje po udanym Przeciętnym (+20) Teście Skradania.",
+    "refs": [
+      { "src": "szczur2", "page": 131 }
+    ],
+    "see": ["cecha-stworzenia-wspinacz"]
+  },
+  {
+    "id": "szczur2-stwor-zmija-jaskiniowa",
+    "title": "Żmija jaskiniowa",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "potwory", "podziemia", "trucizny"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 45, US 0, K 15, Odp 21, Zr 35, Int 6, SW 16, Ogd 0; A 1, Żyw 6, S 1, Wt 2, Sz 3, Mag 0, PO 0, PP 0" },
+    "summary": "Bezoki gad o bladych łuskach z rodzimej fauny Pod-Imperium. Poluje na zwykłe szczury, leża zakłada przy gorących źródłach, ciemność mu nie przeszkadza, bo wyczuwa drgania i ciepło. Zaciekle broni łowisk. Rzadko przekracza metr, choć podobno widywano okazy prawie siedmiometrowe. Skaveny boją się ich ogromnie, jak wszystkich węży, które budzą w nich paraliżujący strach.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 45 | - | 15 | 21 | 25 | 35 | 30 | 6 | 16 | 5 | 5 |\n\n**Cechy:** Broń +5, Jad (Problematyczny), Rozmiar (Mały)\n\n**Umiejętności:** Percepcja 35, Tropienie 35, Skradanie 40.\n- **Zabójczy jad:** po ukąszeniu, które zabrało Żywotność, Problematyczny (−10) Test Odporności; porażka to śmierć po 3 + Bonus z Wytrzymałości Rundach, w tym czasie ofiara jest Bezbronnym Celem. Ratuje udany Problematyczny (−10) Test Leczenia.\n- **Ślepa:** nie działają na nią efekty wzrokowe.\n- **Wyczucie ciepła:** wykrywa źródła ciepła i żywe istoty w promieniu 10 m.",
+    "refs": [
+      { "src": "szczur2", "page": 131 }
+    ],
+    "see": ["cecha-stworzenia-jad"]
+  },
+  {
+    "id": "szczur2-tabela-spotkan-pod-imperium",
+    "title": "Losowe spotkania w Pod-Imperium (k100)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["skaveni", "podziemia", "tabele losowe", "potwory", "prowadzenie gry"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "tabela k100 jak w treści, bez zmian" },
+    "summary": "Dla dziczy Pod-Imperium, poza obszarami zamieszkanymi; rzuć, gdy tempo podróży siada. MG może dopisywać inne stwory. Stado skavenów: jeden rzut w tabeli losowych jednostek skaveńskich.\n\n| k100 | Istota (liczba) | k100 | Istota (liczba) |\n|---|---|---|---|\n| 01–02 | demoniczny chochlik (1k10/2) | 58–61 | skaveny (tabela jednostek) |\n| 03–05 | duch (1) | 62–64 | spaczony nietoperz (1k10/2) |\n| 06–08 | gekomandra (1 lub 2, po 50%) | 65–67 | spaczośluz (1) |\n| 09–14 | gobliny (2k10) | 68–69 | szczury olbrzymie (2k10) |\n| 15 | hydra (1) | 70–71 | szczury zarazy (1k10+5) |\n| 16–17 | koralowiec jaskiniowy (1) | 72 | szczurogr (1) |\n| 18–21 | kościogryz (1k10/2) | 73 | szczurowilk ((1k10+2)/3) |\n| 22–25 | kuc tunelowy (Tunelowy Pędziwiatr) ((1k10+2)/3) | 74–76 | szkielety (1k10) |\n| 26–29 | kultyści Chaosu (2k10) | 77–79 | tregara (1 lub 2, po 50%) |\n| 30–31 | minotaur (1) | 80–82 | troll (1) |\n| 32–39 | mutanci (2k10) | 83 | upiór (1) |\n| 40–42 | nocne gobliny (2k10) | 84 | widmo (1k10/2) |\n| 43–45 | orkowie (1k10+5) | 85–88 | wij latarniowy (1k10/2) |\n| 46–48 | pająk olbrzymi (1) | 89–90 | zębacze (1k10) |\n| 49–51 | pomniejszy demon (1) | 91–92 | zombi (2k10) |\n| 52–55 | poszukiwacze przygód (1k10) | 93–96 | zwierzoludzie (1k10) |\n| 56–57 | rój szczurów (1) | 97–99 | żmija jaskiniowa (1) |\n| | | 00 | wybór MG |\n\nProfile istot bierz z 4 ed.; spaczośluz to Szlam spaczenia.",
+    "refs": [
+      { "src": "szczur2", "page": 124, "pageEnd": 125 }
+    ],
+    "see": ["szczur2-stada-bojowe", "szczur2-stwor-gekomandra", "szczur2-stwor-koralowiec-jaskiniowy", "szczur2-stwor-kosciogryz", "szczur2-kuce-tunelowe", "stworzenie-under-tunelowy-pedziwiatr", "szczur2-stwor-roj-szczurow", "szczur2-spaczone-nietoperze-leza", "stworzenie-under-szlam-spaczenia", "zw-tregara", "szczur2-stwor-wij-latarniowy", "szczur2-stwor-zmija-jaskiniowa"]
+  },
+  {
+    "id": "szczur2-talent-warzenie-zarazy",
+    "title": "Warzenie zarazy (zdolność)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["skaveni", "choroby", "trucizny"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "1k10/2 udanych testów rzemiosła (piwowarstwo), 1 grudka na test, trwałość 1k10 dni" },
+    "summary": "Skaven warzy zarazę według receptur kapłanów, używając Rzemiosła (Piwowarstwo) zamiast piwa do zakaźnej brei. Każda dawka to rozszerzony Test o wymaganej liczbie udanych prób 1k10/2, z jedną grudką spaczenia i odrażającymi składnikami na każdą próbę. Dawka zakaża dotykających przez 1k10 dni, potem wietrzeje.",
+    "refs": [
+      { "src": "szczur2", "page": 117 }
+    ],
+    "see": ["szczur2-typ-czciciele-zarazy", "under-tradycja-zarazy"]
+  },
+  {
+    "id": "szczur2-talent-zawodny-konstrukt",
+    "title": "Zawodny konstrukt (zdolność)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["skaveni", "inżynieria"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "1k10, 1–2 awaria; wynik 1: trafienie S 5 bez Wt i pancerza; 7–9: +30; 10: −20" },
+    "summary": "Wada Skaveńskiego Konstruktu (patrz Cecha Konstrukt). Przy każdym poleceniu rzuć 1k10; wynik 1–2 to awaria i drugi rzut:\n\n| 1k10 | Skutek |\n|---|---|\n| 1 | pęka zawór: trafienie o Obrażeniach +5, ignoruje Bonus z Wytrzymałości i Punkty Pancerza |\n| 2–6 | atakuje najbliższą istotę, wroga lub sojusznika |\n| 7–9 | nic nie robi w tej Rundzie; ataki przeciw niemu +30 |\n| 10 | słucha, ale przez 1 Rundę ma −20 do wszystkich Cech |",
+    "refs": [
+      { "src": "szczur2", "page": 117 }
+    ],
+    "see": ["szczur2-talent-skavenski-konstrukt", "cecha-stworzenia-konstrukt"]
+  },
+  {
+    "id": "szczur2-kuce-tunelowe",
+    "title": "Kuce tunelowe (szczurze konie)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "potwory", "podziemia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Kuce tunelowe, zwane też szczurzymi końmi, uchodzą za nieudany eksperyment klanu Moulder. Te sześcionogie stwory o sile szczurogra miały być zwierzętami pociągowymi: wózki w kopalniach, rydwany bojowe, Wrzeszczące Dzwony. Hersztowie klanów szybko policzyli, że niewolnicy robią to samo, jedzą dużo mniej i łatwiej ich zastraszyć, więc kuce wypuszczono. Przetrwały i żywią się padliną oraz odpadkami.\n\nBywają łapane na mięso i jako środek transportu. Są bardzo szybkie, ale w bitwie zwykle wpadają w popłoch. Pędzące na oślep stado może jednak wywołać panikę w całej armii, dlatego skaveny czasem używają ich, by zmieszać szeregi wroga i zyskać czas na manewr lub ucieczkę. Stado w popłochu tratuje przewróconych, a takiego ataku nie da się sparować.\n\nProfil 4 ed. podobnego stworzenia: Tunelowy Pędziwiatr.",
+    "refs": [
+      { "src": "szczur2", "page": 126 }
+    ],
+    "see": ["stworzenie-under-tunelowy-pedziwiatr"]
+  },
+  {
+    "id": "szczur2-spaczone-nietoperze-leza",
+    "title": "Spaczone nietoperze z głębin",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "potwory", "podziemia", "spaczeń"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Jeden z gatunków nietoperzy Pod-Imperium żyje głębiej, niż sięga Piekielna Otchłań, i żeruje na spaczeniu. Skaveńscy górnicy stale wypatrują tych stworzeń, bo ich obecność to pewny znak, że w pobliżu jest żyła spaczenia.\n\nSierść mają bladą, ciała wydęte i zniekształcone. Bywają wielkie jak koń i wtedy nie latają, lecz pełzają po ziemi i ścianach, orientując się echem własnych pisków (w zasięgu 30 m „widzą” bezbłędnie, także w całkowitej ciemności). Echolokacja nie jest całkiem niezauważalna: uważny słuchacz może wychwycić przenikliwe piski i zorientować się, że stwór jest blisko. Ogłuszający pisk potrafi na wiele godzin odebrać słuch, a ugryzienie, które raniło, grozi mutacją po 1k10 dniach.",
+    "refs": [
+      { "src": "szczur2", "page": 127 }
+    ],
+    "see": ["stworzenie-under-spaczeniowy-nietoperz", "szczur2-postaci-spaczenia"]
+  },
+  {
+    "id": "szczur2-szczury-zarazy-hodowla",
+    "title": "Szczury zarazy klanu Pestilens",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "choroby", "choroba", "spaczeń", "potwory"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Skaveny od zawsze pędzą zwykłe szczury w pierwszym szeregu na włócznie i miecze wroga. Klan Pestilens poszedł dalej: zanurzając olbrzymie szczury w kadziach wrzącej, spaczeniowej brei, wyhodował odmianę roznoszącą zgniliznę Nurgla.\n\nSzczury zarazy są duże, mają powycierane brązowe futro, gnijące ciało z wybroczynami i pyski ociekające pomarańczową pianą. Są straszliwie żarłoczne i mnożą się w zastraszającym tempie. Większość ginie od własnych chorób, gubiąc łapy, nosy i pyski; świadkowie widzieli, jak wlokły w zębach własne przegniłe zady, by je pożreć. Na szczęście jest ich niewiele, bo po wyczerpaniu żywności walczą między sobą do ostatniego osobnika.",
+    "refs": [
+      { "src": "szczur2", "page": 128, "pageEnd": 129 }
+    ],
+    "see": ["szczur2-stwor-szczur-zarazy", "stwor-olbrzymie-szczury"]
+  },
+  {
+    "id": "szczur2-olbrzymie-szczury-w-pod-imperium",
+    "title": "Olbrzymie szczury jako siły dywersyjne",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "potwory", "miasto", "podziemia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Olbrzymie szczury żyją w kanałach pod największymi miastami Imperium, spotyka się je też gdzie indziej. Skaveny często używają ich jako tanich i łatwych do zastąpienia sił dywersyjnych. Trzymają się w stadach po dziesięć i więcej sztuk, atakują grupą i zagryzają ofiarę. Pojedynczy szczur zwykle unika walki, chyba że przeciwnik jest ranny lub bezbronny.",
+    "refs": [
+      { "src": "szczur2", "page": 128 }
+    ],
+    "see": ["stwor-olbrzymie-szczury"]
+  },
+  {
+    "id": "szczur2-szczurogry-wyglad-i-hodowla",
+    "title": "Szczurogry: hodowla, wygląd i bezwolność",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "potwory", "mutacje", "spaczeń"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Szczurogry to duma klanu Moulder: efekt krzyżowania różnych stworzeń i precyzyjnie odmierzanych dawek spaczenia. Długie serie eksperymentów mają utrwalić żądzę krwi i bezmyślny szał. W żyłach części płynie krew ogrów, ale szczegóły hodowli znają tylko klanowi mistrzowie mutatorzy. Zwykle wyglądają jak przerośnięte skaveny wysokie na ponad 3 metry, bywają groteskowo zgarbione lub okaleczone; niektóre mają wszyte w ciało metalowe płytki i kolce albo przeszczepione kawałki innych istot.\n\n**Bezwolność:** od pokoleń hodowane do walki na rozkaz. Bez wyraźnych poleceń poganiacza lub przywódcy szczurogr rozgląda się i krąży bez ładu; walczy dopiero, gdy trafi na przeciwnika, który go zaatakuje. By zrobić cokolwiek z własnej woli, musi się na to zdobyć (w 2 ed. udany test SW). To dobry sposób dla graczy: zabić lub odciąć poganiacza.",
+    "refs": [
+      { "src": "szczur2", "page": 129 }
+    ],
+    "see": ["stwor-szczurogry", "zw-szczurogr-lamignat"]
+  },
+  {
+    "id": "szczur2-szczurowilki-pochodzenie",
+    "title": "Szczurowilki: nieudany eksperyment klanu Moulder",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "potwory", "mutacje", "podziemia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Dawno temu klan Moulder zmieszał krew skavenów i wielkich kislevskich wilków. Powstało monstrum tak agresywne, że mistrzowie ciałokształtowania z trudem nad nim panowali, o przysposobieniu do walki nie mówiąc. Wybili niemal wszystkie, ale kilka uciekło do tuneli Pod-Imperium. Większość wydostała się potem na powierzchnię, parę zostało w podziemiach i poluje na niedoszłych panów.\n\nPrzypominają zarazem skaveny i wilki: grube szare futro w białe cętki, nogi krótsze niż u skaveńskich przodków (stale gotowe do skoku), chód na czterech łapach, nagie blade ogony i szerokie łby pełne żółtych kłów. Przednimi kończynami potrafią niezdarnie chwytać i przesuwać przedmioty. Węch mają niezwykle czuły, są świetnymi tropicielami.",
+    "refs": [
+      { "src": "szczur2", "page": 129, "pageEnd": 130 }
+    ],
+    "see": ["stworzenie-under-szczurowilk", "zw-szczurowilk"]
+  }
+]

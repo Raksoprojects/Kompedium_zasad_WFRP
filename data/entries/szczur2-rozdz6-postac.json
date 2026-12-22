@@ -1,0 +1,74 @@
+[
+  {
+    "id": "szczur2-talent-skavenski-konstrukt",
+    "title": "Skaveński konstrukt (zdolność skavenów, 2 ed.)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["skaveni", "talenty"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "zdolność skaveński konstrukt" },
+    "summary": "Żywa machina napędzana spaczeniem. Ma Cechy Konstrukt (brak Int, SW i Ogd) i Niewrażliwość na Psychologię; nie działają na nią Ogłuszenie, trucizny, choroby ani nic, co wpływa na emocje i umysł. Czego 4 ed. nie daje samej Cechą: skaveny w asyście Inżyniera Spaczenia wydają jej telepatyczne polecenia (natychmiast), a ona wykonuje je dosłownie. Gdy poleceń brak, są niejasne albo sprzeczne, nie robi nic. Gdy dwóch chce nią władać, rozstrzyga Przeciwstawny Test SW.",
+    "refs": [
+      { "src": "szczur2", "page": 116 }
+    ],
+    "see": ["cecha-stworzenia-konstrukt", "szczur2-talent-zawodny-konstrukt"]
+  },
+  {
+    "id": "szczur2-laska-rogatego-szczura",
+    "title": "Łaska Rogatego Szczura (mechanika drużyn skavenów)",
+    "category": "przeznaczenie",
+    "kind": "zasada",
+    "tags": ["skaveni", "szczęście", "drużyna"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed. (zasada opcjonalna)", "Oryginał 2 ed.": "sekretny numer 1–10 i rzut 1k10; użycie jak Punkt Szczęścia" },
+    "summary": "Na początku każdej sesji każdy gracz zapisuje imię i numer od 1 do 10 (może go ukryć). MG rzuca w tajemnicy 1k10; bohaterowie, których numer się zgadza, mają Łaskę Rogatego Szczura, o czym nikt nie wie na pewno. W dowolnym momencie gracz może spróbować użyć Łaski z efektem jak wydanie Punktu Szczęścia; działa tylko, jeśli postać faktycznie ją ma. Łaskę można przejąć, zabijając obdarzonego nią skavena (zabicie innego może, ale nie musi, ją dać; decyduje MG). Im sprytniejsza i podlejsza zdrada, tym głośniej śmieje się Rogaty Szczur.",
+    "refs": [
+      { "src": "szczur2", "page": 103 }
+    ],
+    "see": ["szczur2-druzyna-skavenow", "zaklecie-grim-laska"]
+  },
+  {
+    "id": "szczur2-odgrywanie-skavena",
+    "title": "Jak odgrywać skavena",
+    "category": "mg",
+    "kind": "lore",
+    "tags": ["skaveni", "odgrywanie", "porady mg"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Skaven to istota całkowicie samolubna: kieruje nim strach przed przełożonymi, pragnienie zajęcia ich miejsca i przekonanie, że inne rasy trzeba wyniszczyć lub zniewolić. Nie ma honoru, odwagi ani etyki. Taka gra nie jest moralnie czysta: trzeba to wcześniej ustalić i pilnować, by animozje zostały między postaciami, nie między graczami. To jednak stworzenia inteligentne i opanowane, nie bezmyślne jak zwierzoludzie. Typowa mowa klanbrata do Szarego Proroka to kwieciste płaszczenie się („O, najbardziej zgniłe z serc...”).\n\nDziesięć haseł:\n- **Piszcz:** krótkie, urywane, pośpieszne zdania, powtórzenia; mowa tylko o tym, co ważne teraz.\n- **Czuwaj:** paranoja; najmniejsza przewaga wroga (choćby zły omen) wywołuje panikę. Atakuje ze strachu, pod wpływem piżma, szału lub z arogancji, nigdy z poczucia obowiązku.\n- **Węsz:** obserwuj cel tygodniami lub miesiącami, sprawdzaj każdy róg, zwlekaj w walce; pytanie „co ja z tego będę miał?”.\n- **Parskaj:** pomniejsze rasy to szkodniki psujące plany; nienawiść do ostatniego tchu.\n- **Narzekaj:** porażka to zawsze spisek innego skavena (klanbraci, pazur-lidera, Panów Rozkładu, Szarych Proroków).\n- **Klękaj:** przed przełożonym płaszcz się zwięźle; celem nie jest zrzucić jarzmo, lecz zostać panem.\n- **Przeżuwaj:** dręcz podwładnych, ale tak, by bali się buntu i woleli ciebie od innych.\n- **Przechwalaj się:** nie rzucaj się zbytnio w oczy, lecz każdy sukces to twój geniusz.\n- **Znakuj:** co nieoznakowane przez przełożonego, jest twoje, także jeńcy.\n- **Pożeraj:** „co zjesz, to twoje”; wszystko, najchętniej świeże mięso.\n\n**Przetrwaj** i **kłam:** skaven nie oddaje życia, ucieka, układa się, zgadza na niewolę; plany chowa pod innymi planami i nikomu nie wierzy.",
+    "refs": [
+      { "src": "szczur2", "page": 100, "pageEnd": 101 }
+    ],
+    "see": ["szczur2-charakter", "szczur2-druzyna-skavenow"]
+  },
+  {
+    "id": "szczur2-druzyna-skavenow",
+    "title": "Drużyna złożona ze skavenów",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["skaveni", "drużyna", "tworzenie postaci", "porady mg"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Skaven w zwykłej drużynie ze Starego Świata to katastrofa, bo szczuroludzie nie dogadują się z innymi rasami. Przygoda dla samych skavenów jest za to pełna intryg i zdrady: oprócz przeciwności są inne grupy skavenów i rywalizacja wewnątrz drużyny, a gracze muszą na chwilę zapomnieć o przyjaźni.",
+    "refs": [
+      { "src": "szczur2", "page": 102 }
+    ],
+    "see": ["szczur2-odgrywanie-skavena", "szczur2-laska-rogatego-szczura", "under-skaven-rasa"]
+  },
+  {
+    "id": "szczur2-brak-profesji-wodza",
+    "title": "Brak profesji wodza i członka Rady",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["skaveni", "profesje", "porady mg"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Książka celowo nie daje profesji wodza (jak Księga Zasad nie daje Imperatora). Sięgnięcie przez bohatera po miejsce w Radzie Trzynastu jest skrajnie mało prawdopodobne; wodzowie i radni to szczyt władzy, mają pozostać złowieszczy, tajemniczy i poza zasięgiem graczy.",
+    "refs": [
+      { "src": "szczur2", "page": 115 }
+    ],
+    "see": ["szczur2-rada-trzynastu"]
+  }
+]

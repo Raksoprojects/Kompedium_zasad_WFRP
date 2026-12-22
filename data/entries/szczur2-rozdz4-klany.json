@@ -1,0 +1,147 @@
+[
+  {
+    "id": "szczur2-stada-bojowe",
+    "title": "Losowe stada bojowe skavenów (tabela k100)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["skaveni", "bitwa", "tabele losowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "tabela k100 jak w treści, bez zmian" },
+    "summary": "Stado bojowe to podstawowy oddział skavenów: kilka typów jednostek wykonujących wspólne zadanie. Dla losowego stada rzuć na tabelę 1k10 razy, dla jednorazowego spotkania raz (k100).\n\n| k100 | Typ | Skład |\n|---|---|---|\n| 01 | Dowódca ze świtą | 1 herszt klanowy, 2 szponowładów, 1 Szary Prorok, 1k10 szturmoszczurów |\n| 02 | Szary Prorok ze świtą | 1 Szary Prorok, 2 uczniów, 1 szczurogr, 1k10 szturmoszczurów |\n| 03–08 | Stado uderzeniowe | 1 szponowład, 2k10 szturmoszczurów |\n| 09–15 | Zwiadowcy | 1 harcownik, 1k10 klanbraci |\n| 16–22 | Wojownicy | 1 szponowład, 2 szturmoszczury, 2k10 klanbraci |\n| 23–28 | Grupa niewolników | 2 klanbraci, 3k10 niewolników |\n| 29–30 | Skrytobójcy Eshin | 1 mistrz skrytobójca, 2 rynsztokowców, 1k10 posłańców nocy |\n| 31–37 | Zwiadowcy Eshin | 2 rynsztokowców, 1k10/2 posłańców nocy |\n| 38–44 | Stado szturmowe Eshin | 1k10 rynsztokowców |\n| 45–51 | Stado uderzeniowe Mors | 1 szponowład, 1k10/2 szturmoszczurów, 1k10+5 klanbraci |\n| 52–56 | Stado szpiegowskie Mors | 1k10 klanbraci (knujów) |\n| 57–62 | Stado szturmowe Moulder | 2 poganiaczy, 4 szczurogry, 1k10 olbrzymich szczurów |\n| 63–64 | Mistrz ciałokształtowania | 1 mistrz, 1 poganiacz, 2 szczurogry, 1k10 szturmoszczurów, 1k10 klanbraci |\n| 65–71 | Stado szczurów Moulder | 2 poganiaczy, 2k10 olbrzymich szczurów |\n| 72–77 | Kadzielnicy Pestilens | 2 kadzielników, 1k10 czcicieli zarazy |\n| 78–84 | Czciciele zarazy Pestilens | 2k10 czcicieli zarazy |\n| 85–86 | Kapłan zarazy ze świtą | 1 kapłan zarazy, 2 diakonów zarazy, 2 kadzielników, 1k10 czcicieli zarazy |\n| 87–91 | Stado wsparcia Skryre | 2 harcowników, 1k10 klanbraci |\n| 92–98 | Myszkieterzy Skryre | 1k10 harcowników z garłaczami |\n| 99 | Kulomioty Skryre | 1k10 harcowników z kulami trującego wichru |\n| 00 | Inżynier spaczenia ze świtą | 1 inżynier spaczenia, 4 szturmoszczury, 1k10 harcowników |",
+    "refs": [
+      { "src": "szczur2", "page": 68, "pageEnd": 69 }
+    ],
+    "see": ["szczur2-stado-skrinka", "rs-oddzialy-skavenow"]
+  },
+  {
+    "id": "szczur2-stado-skrinka",
+    "title": "Przykładowe stado bojowe: Szkodnicza horda Skrinka",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["skaveni", "bitwa", "szpiegostwo"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "składy stad bez zmian" },
+    "summary": "Wódz Skrink chce zniszczyć warownię sąsiedniego klanu. Wynajął zwiadowców klanu Eshin do rozpoznania obrony i doświadczone stado uderzeniowe Mors, a większość spaczenia wydał na decydujący cios: stado szturmowe Moulder z mistrzem ciałokształtowania i świtą.\n\n- Stado uderzeniowe: 1 szponowład, 7 szturmoszczurów.\n- Pierwsze stado bitewne: 1 szponowład, 2 szturmoszczury, 12 klanbraci.\n- Drugie stado bitewne: 1 szponowład, 2 szturmoszczury, 9 klanbraci.\n- Zwiadowcy Eshin: 2 rynsztokowców, 5 posłańców nocy.\n- Stado uderzeniowe Mors: 1 szponowład, 8 szturmoszczurów, 6 klanbraci.\n- Stado szturmowe Moulder: 2 poganiaczy, 4 szczurogry, 8 klanbraci.\n- Mistrz ciałokształtowania ze świtą: 1 mistrz, 1 poganiacz, 2 szczurogry, 8 szturmoszczurów, 6 klanbraci.",
+    "refs": [
+      { "src": "szczur2", "page": 68, "pageEnd": 69 }
+    ],
+    "see": ["szczur2-stada-bojowe"]
+  },
+  {
+    "id": "szczur2-generator-klanu-wielkosc-wplywy",
+    "title": "Generator klanu skavenów: wielkość i wpływy",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["skaveni", "tabele losowe", "polityka"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "tabele 1k10 bez zmian" },
+    "summary": "Poza czterema Wielkimi Klanami w Pod-Imperium są tysiące mniejszych Wojowniczych Klanów. Klany poniżej tysiąca członków zwykle walczą o przetrwanie, największe (setki tysięcy) szukają słabszych na żer.\n\n**Wielkość (1k10):**\n\n| 1k10 | Populacja |\n|---|---|\n| 1–2 | 100–1 tys. (1k10×100) |\n| 3–4 | 1–10 tys. (1k10×1 tys.) |\n| 5–7 | 10–100 tys. (1k10×10 tys.) |\n| 8–9 | 100 tys.–1 mln (1k10×100 tys.) |\n| 10 | ponad 1 mln (1k10×1 mln + 1 mln) |\n\n**Wpływy (1k10; −1 gdy klan liczy mniej niż 1 tys., +1 gdy ponad 10 tys.):**\n\n| Wynik | Wpływy | Znaczenie |\n|---|---|---|\n| 1 lub mniej | Brak | klan niemal wymarły; mało kto o nim słyszał, może świeżo powstał albo zniknął i właśnie go odkryto na nowo |\n| 2–3 | Znikome | pogardzany i wykpiwany za dawne przewiny lub przez uprzedzenia; inne klany wypierają się kontaktów i próbują go zniszczyć |\n| 4–5 | Małe | niska pozycja, potencjalny cel; inni czekają na okazję, by przejąć zasoby |\n| 6–8 | Przeciętne | ostrożny szacunek, ale każda okazana słabość mocno go umniejsza |\n| 9 | Wielkie | wysoka pozycja, respekt i zazdrość większości klanów |\n| 10+ | Olbrzymie (w opisie: „Ogromne”) | wyżej są tylko klany z przedstawicielem w Radzie Trzynastu; inne wkupują się w łaski |\n\nWpływy mogą się mocno zmieniać z działaniami, liczebnością i reputacją klanu; decyduje MG.",
+    "refs": [
+      { "src": "szczur2", "page": 69, "pageEnd": 71 }
+    ],
+    "see": ["szczur2-generator-klanu-osady-talent", "szczur2-wojownicze-klany"]
+  },
+  {
+    "id": "szczur2-generator-klanu-osady-talent",
+    "title": "Generator klanu skavenów: osady, talent i przykład klanu Vectab",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["skaveni", "tabele losowe", "miasta"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "talent: Szał bojowy, Urodzony wojownik, Błyskotliwość, losowa mutacja, Intrygant, Bardzo szybki, nauka (inżynieria), +5 opieka/tresura, Zmysł magii, Odporność na choroby" },
+    "summary": "**Osady (1k10; modyfikator za wpływy: Brak −4, Znikome −2, Małe −1, Przeciętne 0, Wielkie +1, Ogromne +2):**\n\n| Wynik | Osady |\n|---|---|\n| 1 lub mniej | Włóczędzy: koczują po Pod-Imperium, pogardzani |\n| 2 | Brak włości: członkowie rozproszeni po osadach innych klanów |\n| 3–4 | Pojedyncza osada: 1 warownia kontrolująca 1k10 gniazd |\n| 5–7 | Skromne włości: co najmniej 1 warownia, 2k10 gniazd, wpływy w co najmniej jednej średniej norze |\n| 8–9 | Bogate włości: dobrze broniona warownia, gniazda i 1k10 nor, wpływy w co najmniej jednym większym mieście |\n| 10+ | Wielkie włości: liczne warownie z gniazdami i 2k10 nor, wpływy we władzach kilku większych miast |\n\n**Talent klanu (1k10 lub wybór):**\n\n| 1k10 | Klan | Efekt dla członków |\n|---|---|---|\n| 1 | Berserkerzy | Szał Bojowy |\n| 2 | Bitni | Urodzony Wojownik |\n| 3 | Inteligentni | Błyskotliwość |\n| 4 | Spaczeni | losowe Spaczenie Fizyczne |\n| 5 | Szpiedzy | Intrygant |\n| 6 | Szybcy | Bardzo Szybki |\n| 7 | Technolodzy | Wiedza (Inżynieria) |\n| 8 | Treserzy | +5 do Testów Opieki nad Zwierzętami i Tresury |\n| 9 | Umagicznieni | Zmysł Magii |\n| 10 | Zarażeni | Odporny na (Choroby) |\n\n**Przykład, klan Vectab:** 4 tys. członków, wpływy małe, 1 warownia i 2 gniazda, talent Bitni. Mały Wojowniczy Klan, który zagarnął kawałek Pod-Imperium samą siłą zbrojną; nawet ich niewolnicy umieją walczyć. Bez pewniejszej pozycji jego dni są policzone.",
+    "refs": [
+      { "src": "szczur2", "page": 70, "pageEnd": 71 }
+    ],
+    "see": ["szczur2-generator-klanu-wielkosc-wplywy"]
+  },
+  {
+    "id": "szczur2-pod-delberz-mysi-targ",
+    "title": "Pod-Delberz: Mysi Targ",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "miasta", "handel"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Plątanina krętych tuneli pełnych kramów i stoisk. Kupić tu można niemal wszystko: od spaczeniowych kadzideł po niziołki sprzedawane jako „domowe maskotki” i zwykłych niewolników. To skromniejszy rynek niż w Pod-Altdorfie, Skavenblight czy Piekielnej Otchłani, ale i tak dobre źródło dóbr i usług. Większość mieszkańców robi tu codzienne zakupy, piskliwie i ostro się targując. Kłótni nie powstrzymują nawet więzi klanowe: targowanie to dla skavena forma walki o przetrwanie i przewagę, a zdobycie lepszej pozycji w transakcji, choćby jawnym rabunkiem, jest godnym celem.",
+    "refs": [
+      { "src": "szczur2", "page": 68 }
+    ],
+    "see": ["szczur2-pod-delberz"]
+  },
+  {
+    "id": "szczur2-pod-delberz-zabijacze",
+    "title": "Pod-Delberz: kwatera główna zabijaczy",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["skaveni", "miasta", "straż", "więzienie"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Kwatery garnizonu klanbraci (oddziałów ochotniczych, „zabijaczy”) sąsiadują z siedzibą Wielkiej Wysokiej Rady; są tu też biura, lochy i koszary. Budynek jest w kiepskim stanie po zamieszkach sprzed kilku lat, w których brutalnie zginęła większość garnizonu. Oddziały są słabo wyszkolone i niezdyscyplinowane, ale służbę pełnią całkiem nieźle. Mało kto odważyłby się samotnie sprzeciwić klanbraciom, więc przyjęcie do zabijaczy to cel każdego skaveńskiego oprycha łaknącego władzy. Śmiertelność w garnizonie pozostaje jednak bardzo wysoka: walki wewnętrzne i napady rozwścieczonych obywateli.",
+    "refs": [
+      { "src": "szczur2", "page": 68 }
+    ],
+    "see": ["szczur2-pod-delberz-rada"]
+  },
+  {
+    "id": "szczur2-pod-delberz-nory-miotu",
+    "title": "Nory miotu: wychowanie młodych",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "obyczaje", "rodzina"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Ciemne, brudne komory przy wylęgarniach, gdzie dorastają młode skaveny. Udogodnień prawie brak, bo potomstwo uchodzi za bezwartościowe, o ile czymś się nie wyróżni. Czarnofutre szturmoszczury i jasnofutrzy Szarzy Prorocy są od razu oddzielani od miotu; reszta trafia do komór do czasu, aż sama o siebie zadba. Nowonarodzone samce przenoszą do nor szczurzy kastraci i dzielą je na grupy według klanu ojca. Młode karmi się mlekiem zaprawionym krwią, rosną szybko i błyskawicznie uczą się przetrwania. Słabsze są natychmiast pożerane przez braci, nawet z tego samego miotu.",
+    "refs": [
+      { "src": "szczur2", "page": 68 }
+    ],
+    "see": ["szczur2-rozmnazanie", "szczur2-pod-delberz-wylegarnie"]
+  },
+  {
+    "id": "szczur2-pod-delberz-niewolnicy",
+    "title": "Zagrody niewolnicze w skaveńskim mieście",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "niewolnictwo", "miasta"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Niewolnicy i więźniowie robotnicy należą w Pod-Delberz do miasta jako całości i władze używają ich wedle uznania, m.in. do wznoszenia budowli publicznych. Zagrody to chyba najpodlejsza część miasta: odór setek jeńców niemytych od tygodni lub miesięcy przytłacza nawet skaveny. Trzyma się ich w wielkich grupach bez względu na rasę; skaveńscy niewolnicy są traktowani tak samo jak krasnoludy, elfy i ludzie. Nadzorcy z pejczami i pałkami utrzymują surowy rygor, ale śmierć od maltretowania jest rzadka, bo każdy niewolnik to mała inwestycja. Znacznie częściej niewolnik zaharowuje się na śmierć.",
+    "refs": [
+      { "src": "szczur2", "page": 68 }
+    ],
+    "see": ["szczur2-pod-delberz"]
+  },
+  {
+    "id": "szczur2-pod-delberz-swiatynia",
+    "title": "Pod-Delberz: Świątynia Rogatego Szczura i oczyszczenie heretyków",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "święte miejsca", "chaos", "religia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Jedna z największych i najbardziej imponujących budowli w norze, utrzymywana przez Szarych Proroków i ich świtę. Obrzędy trwają bez przerwy: kazania, ofiary i pokazy spaczonej magii, które trzymają społeczność w ryzach. Ściany z zewnątrz i wewnątrz zdobią wyszczerbiony metal, odłamki czarnego szkła i malowidła farbą z domieszką spaczenia. Na najwyższej wieży wisi wielki dzwon bijący o trzynastej godzinie każdego dnia. Widać elitarne straże i szczurogry, ale największe zagrożenie dla intruzów to prorocy (około tuzina).\n\nSzarzy Prorocy chodzą po mieście samotnie lub w grupkach i wypatrują każdego, kto występuje przeciw woli Rogatego Szczura. Schwytani trafiają do Świątyni na „oczyszczenie”, zależne od wagi winy. Wielu heretyków kończy na ołtarzu przed tłumem śpiewających wyznawców.",
+    "refs": [
+      { "src": "szczur2", "page": 68, "pageEnd": 69 }
+    ],
+    "see": ["szczur2-swiatynie", "szczur2-szarzy-prorocy"]
+  },
+  {
+    "id": "szczur2-pod-delberz-zajazd-nora",
+    "title": "Pod-Delberz: zajazd-nora i Koło",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "miasta", "podróż", "handel"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Dzielnica dla podróżnych i gości. Najlepsze miejsca do spania są prawie zawsze zajęte i stale się o nie biją; za pieniądze można kupić trochę prywatności we wspólnej izbie lub osobne pomieszczenie. Bardzo poszukiwane są gospody z czasowym mieszkaniem. Jedzenie o każdej porze sprzedają sąsiednie dzielnice.\n\n**Koło** to plac w pętli głównej drogi przed północną bramą: tu rozładowują się karawany z odległych stron Pod-Imperium. Handel jest tu jeszcze zacieklejszy niż na Mysim Targu. Patrole ochotników tu nie zaglądają i zostawiają przyjezdnych własnemu losowi.",
+    "refs": [
+      { "src": "szczur2", "page": 69 }
+    ],
+    "see": ["szczur2-pod-delberz-mysi-targ"]
+  }
+]

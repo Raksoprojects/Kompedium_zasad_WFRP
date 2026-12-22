@@ -1,0 +1,90 @@
+[
+  {
+    "id": "szczur2-bron-ostrze-jadowe",
+    "title": "Ostrze jadowe (klan Eshin)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["skaveni", "broń biała", "trucizny"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "cena 4, Obc. 10, Siła S, parująca, dostępność sporadyczna", "Cena 2 ed.": "4 zk" },
+    "summary": "Szerokie, wydrążone ostrze, którym łatwiej parować i które kryje truciznę działającą jak sok z czarnego lotosu. Walka nim wymaga wprawy (Broń Biała (Parująca)).\n\n| Obrażenia | Zalety | Obciążenie |\n|---|---|---|\n| +BS+4 | Parująca, zbiornik na truciznę | 1 |",
+    "refs": [
+      { "src": "szczur2", "page": 82 }
+    ],
+    "see": ["szczur2-skavenska-bron-jakosc"]
+  },
+  {
+    "id": "szczur2-generator-spaczeniowy",
+    "title": "Generator spaczeniowy (sprzęt inżyniera)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["skaveni", "spaczeń", "inżynieria", "zaklęcia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "spaczeniowy grom: dwie kości obrażeń, wyższa; dublet: test Int −20 albo wybuch S 5 w 5 m" },
+    "summary": "Sprzęt klanu Skryre, który wzmacnia Błyskawicę Spaczenia: inżynier dolicza +1 PS przy ustalaniu Obrażeń zaklęcia. Jeśli Test Rzucania wypadnie dubletem, generator się przeciąża; gdy inżynier nie wyłączy go udanym Trudnym (−20) Testem Int, urządzenie wybucha i każdy w promieniu 5 m otrzymuje trafienie o Obrażeniach +5.",
+    "refs": [
+      { "src": "szczur2", "page": 84 }
+    ],
+    "see": ["zaklecie-under-blyskawica-spaczenia", "under-technomancja"]
+  },
+  {
+    "id": "szczur2-kondensator-spaczeniowy",
+    "title": "Kondensator spaczeniowy",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["skaveni", "spaczeń", "inżynieria", "zaklęcia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+1 do Siły broni; dodatkowa kość przy poziomie mocy" },
+    "summary": "Skupia energię inżyniera, który rzuca Błyskawicę Spaczenia przez spaczeniowe ostrza. Walcząc ostrzami, ma +1 do Obrażeń, a rzucając przez nie Błyskawicę Spaczenia dostaje +1 PS w Teście Rzucania.",
+    "refs": [
+      { "src": "szczur2", "page": 84 }
+    ],
+    "see": ["zw-bron-spaczeniowe-ostrze", "zaklecie-under-blyskawica-spaczenia"]
+  },
+  {
+    "id": "szczur2-maska-przeciwgazowa",
+    "title": "Maska przeciwgazowa klanu Skryre",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["skaveni", "trucizny", "ochrona", "oddech"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+20 do testów Odporności przeciw wdychanym truciznom i gazom" },
+    "summary": "Aparat z metalowych rur i miechów na plecach, połączony ze skórzaną maską dopasowaną do szczurzego pyska; noszą go kulomioty, by chronić się przed gazami z uszkodzonych kul trującego wichru. Skaven w masce ma +20 do Testów Odporności przeciw wdychanym truciznom i szkodliwym gazom.",
+    "refs": [
+      { "src": "szczur2", "page": 84 }
+    ],
+    "see": ["bron-under-kula-trujacego-wichru", "profesja-under-miotacz-trujacego-wichru"]
+  },
+  {
+    "id": "szczur2-slimak-cierpietnik",
+    "title": "Ślimak cierpiętnik (narzędzie tortur)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["skaveni", "przesłuchanie", "lustria", "kwas"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "1 Żyw na rundę bez Wt i pancerza" },
+    "summary": "Niepozorny mięczak sprowadzony z dżungli Lustrii i hodowany przez skaveny od wieków. Położony na ciele wydziela kwas przepalający skórę; oprawcy używają go do przesłuchań. Każdy ślimak odbiera 1 punkt Żywotności na Rundę (ignoruje Bonus z Wytrzymałości i Punkty Pancerza). Podobno nikt nie wytrzymał po położeniu trzech na miękkich tkankach i w zagłębieniach ciała.",
+    "refs": [
+      { "src": "szczur2", "page": 82 }
+    ]
+  },
+  {
+    "id": "szczur2-skavenska-bron-jakosc",
+    "title": "Skaveński oręż: jakość i ceny w spaczeniu",
+    "category": "wyposazenie",
+    "kind": "lore",
+    "tags": ["skaveni", "broń", "jakość wykonania", "spaczeń"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Broń i pancerze skavenów są zwykle proste i kiepskiej jakości (w najlepszym razie zwykłej), bo kuźnie Pod-Imperium produkują w pośpiechu dla tłumów klanbraci; w szczurzych łapach i tak są skuteczne. Ceny podaje się w grudkach spaczenia, a te przedmioty nigdy nie są sprzedawane na powierzchni. Skaveny uzupełniają oręż magią i magicznymi przedmiotami, wykutymi przez własnych kowali albo wykradzionymi wrogom.",
+    "refs": [
+      { "src": "szczur2", "page": 81 }
+    ],
+    "see": ["under-zalety-broni", "szczur2-anatomia-siersc"]
+  }
+]

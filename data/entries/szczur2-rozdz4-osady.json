@@ -1,0 +1,393 @@
+[
+  {
+    "id": "szczur2-pod-imperium-geografia",
+    "title": "Pod-Imperium: geografia, klimat i podróż",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "podziemia", "geografia", "podróż", "miasta"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "- Obejmuje obszar **znacznie większy niż cały Stary Świat**; skaveny nie tylko zajmują jaskinie, ale drążą i przerabiają własne środowisko. Na dalekie dystanse unikają otwartego nieba.\n- Wielkość osady zależy od spaczenia, żywności, świeżej wody i niewolników. Pod niemal każdym miastem jest leże, wpięte w ludzkie kanały.\n- **Populacja** skaveńska bywa niemal dwukrotnie większa niż naziemna; w czasach obfitości rośnie wykładniczo – wojny domowe i ekspansja w górę.\n- **Klimat** dość stały, zależny od wilgoci, głębokości, wody, wiatru i geotermii; tłum grzeje jaskinię. Nie lubią skrajnego gorąca i zimna.\n- **Podróż:** głównie pieszo; samotnik (leniwy, głodny) rzadko wędruje, ale tłum z piżmem bitwy, biczami i instynktem stadnym pokonuje ogromne odległości prawie bez odpoczynku.",
+    "refs": [
+      { "src": "szczur2", "page": 58, "pageEnd": 59 }
+    ],
+    "see": ["szczur2-wielki-labirynt", "szczur2-pociag-spaczeniowy"]
+  },
+  {
+    "id": "szczur2-pociag-spaczeniowy",
+    "title": "Pociąg spaczeniowy",
+    "category": "wyposazenie",
+    "kind": "lore",
+    "tags": ["skaveni", "pojazdy", "podróż", "spaczeń", "inżynieria"],
+    "places": ["skavenblight", "piekielna-otchlan"],
+    "groups": ["skaveni"],
+    "summary": "Żelazne wozy Skryre na torach, z silnikiem na spaczeń. **Eksperymentalny**, lecz – gdy działa – najszybszy transport Pod-Imperium. Lokomotywy się przegrzewają i mają kłopoty z ciśnieniem; źle obsługiwana **eksploduje**, zabija i zawala tunel.\n\nLokomotyw jest kilka (nie wszystkie sprawne), tory łączą tylko wielkie miasta: **Skavenblight, Piekielną Otchłań i Miasto Słupów**. Dopracowanie pozwoliłoby przerzucać ogromne masy wojska i surowców.",
+    "refs": [
+      { "src": "szczur2", "page": 59 }
+    ],
+    "see": ["szczur2-wielki-labirynt"]
+  },
+  {
+    "id": "szczur2-typy-osad",
+    "title": "Typy osad skavenów: miasta, nory, gniazda i warownie",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["skaveni", "miasta", "geografia", "podziemia"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "| Typ | Ludność | Opis |\n|---|---|---|\n| Miasto | 10–50 tys. (często 2× naziemne) | w dużej mierze samowystarczalne |\n| Nora | 1–10 tys. | jak miasteczko; musi handlować |\n| Gniazdo | kilkadziesiąt–kilkaset (największe jak nora) | jak wieś; jeden klan lub wódz, związane z miastem, norą lub warownią |\n| Warownia | – | twierdza o ściśle strzeżonych wejściach, często w centrum osady; gniazda dają jej robotników, dochód i wojsko |",
+    "refs": [
+      { "src": "szczur2", "page": 60 }
+    ],
+    "see": ["szczur2-architektura"]
+  },
+  {
+    "id": "szczur2-architektura",
+    "title": "Budownictwo skavenów i tunele",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "miasta", "podziemia", "fortyfikacje", "niewolnictwo"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "- Skleciane chaty z drewna, odchodów i błota, na małej przestrzeni; skaven woli ukraść dom niż budować, a gdy nie może – **podkopie sąsiada**. Bez fundamentów (chyba że ludzkie lub krasnoludzkie), częste pożary i zawalenia; niewolnicy podpierają i odbudowują.\n- Porządne budynki i planowe drogi to zawsze zasługa niewolników (ludzi, krasnoludów) i tylko dla najważniejszych.\n- **Nie lubią kątów prostych:** gładkie, obłe, „organiczne” tunele. Dla pojedynczych skavenów często poniżej **1,5 m** średnicy; wielkie trakty dla wojsk i wozów dowolnie duże.\n- Kopią niewolnicy (skaveni, ludzie, elfy, krasnoludy) łopatami i oskardami; duże osady łączą naturalne jaskinie z tunelami, czasem z pomocą ludzkich rzemieślników.",
+    "refs": [
+      { "src": "szczur2", "page": 60, "pageEnd": 61 }
+    ],
+    "see": ["szczur2-typy-osad", "szczur2-zycie-w-norach"]
+  },
+  {
+    "id": "szczur2-zycie-w-norach",
+    "title": "Życie w norach – brak prywatności, legowiska i smród",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["skaveni", "obyczaje", "status", "miasta"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "- **Drzwi** są rzadkością; tylko możni mają drewniane, kamienne lub kraty przed skrytobójcami. Okien prawie nie ma, poza strzelnicami.\n- **Legowiska** publiczne, klanowe, ze słomy, skór i szmat. Status widać w stosie ciał: najważniejszy śpi **na szczycie**, im niżej, tym podlejszy.\n- Gęsto zamieszkane miejsca cuchną uryną (znakowanie śladów). Nie znają wychodków.",
+    "refs": [
+      { "src": "szczur2", "page": 61 }
+    ],
+    "see": ["szczur2-obyczaje-zeby-i-znakowanie"]
+  },
+  {
+    "id": "szczur2-swiatynie",
+    "title": "Świątynie Rogatego Szczura i labirynt próby",
+    "category": "religia",
+    "kind": "miejsce",
+    "tags": ["skaveni", "religia", "święte miejsca", "pułapki", "rytuały"],
+    "places": [],
+    "groups": ["skaveni"],
+    "summary": "Jedyne porządne budowle: ambitni skaveni znoszą grudki spaczenia, niewolników i materiały, by wkupić się w łaski Szarych Proroków.\n- **Dzwonnica na 13 pięter** (liczebność Rady).\n- Pod wieżą **labirynt** pełen pułapek, ruchomych ścian i ukrytych przejść: służy do wróżb, **inicjacji uczniów** i egzekucji niepożądanych. Kto przejdzie, jest prowadzony przez Rogatego Szczura; kto zginie, został przez niego porzucony.",
+    "refs": [
+      { "src": "szczur2", "page": 60 }
+    ],
+    "see": ["kult-under-rogaty-szczur", "szczur2-rogaty-szczur-wiara"]
+  },
+  {
+    "id": "szczur2-czarna-rozpadlina",
+    "title": "Czarna Rozpadlina (Bretonia)",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "podziemia", "geografia", "zaczepki-przygod"],
+    "places": ["czarna-rozpadlina"],
+    "groups": ["skaveni"],
+    "summary": "Urwiska i jaskinie w **środkowej Bretonii**, **25 tys.** mieszkańców. Niczego cennego nie wytwarza, choć ostatnio znaleziono artefakty Pestilens.\n**Klany:** Eshin 35%, Pestilens 34%, Moulder 18%, Flem 13%.\n\nJeden z pierwszych domów Pestilens po powrocie z Lustrii. Eshin zajął porzucone warownie i nie oddaje; Pestilens walczy o dziedzictwo z pomocą Flem, Eshin najął poganiaczy Moulder.",
+    "refs": [
+      { "src": "szczur2", "page": 61, "pageEnd": 62 }
+    ],
+    "see": ["szczur2-przygoda-czarna-rozpadlina"]
+  },
+  {
+    "id": "szczur2-miasto-slupow",
+    "title": "Miasto Słupów (dawny Karak Osiem Szczytów)",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "miasta", "krasnoludy", "spaczeń", "najemnicy"],
+    "places": ["karak-osiem-szczytow"],
+    "groups": ["skaveni"],
+    "summary": "W ruinach **Karaku Osiem Szczytów**, **95 tys.** mieszkańców, klan **Mors**. Bogate złoża spaczenia napędzają jego potęgę; klan szkoli też najemników i tanio ich wynajmuje.\nDawne sale krasnoludów na mistrzowskich kolumnach, zdobyte przez skaveny z zielonoskórymi; miasto przechodziło z rąk do rąk klanów.",
+    "refs": [
+      { "src": "szczur2", "page": 61 }
+    ],
+    "see": ["szczur2-przygoda-miasto-slupow", "szczur2-klan-mors"]
+  },
+  {
+    "id": "szczur2-mousillon",
+    "title": "Skaveńskie Mousillon",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "choroby", "bagna", "podziemia"],
+    "places": ["mousillon"],
+    "groups": ["skaveni"],
+    "summary": "Pod ruinami **Mousillon** w Bretonii, **55 tys.** mieszkańców; **Pestilens 93%, Flem 7%**. Poligon najnowszych i najzaraźliwszych plag; są też bogate żyły spaczenia.\n\nPrzeklęte miasto zapada się w bagna i łączy z metropolią w kanałach, a plagi wypełzają na powierzchnię. O spaczeń skaveny walczą z armią ghuli, którymi podobno dowodzi **Rycerz-Ludożerca**, władca parodii bretońskiego księstwa (zob. dodatek „Baronia Przeklętych”).",
+    "refs": [
+      { "src": "szczur2", "page": 61, "pageEnd": 62 }
+    ],
+    "see": ["szczur2-przygoda-mousillon"]
+  },
+  {
+    "id": "szczur2-piekielna-otchlan",
+    "title": "Piekielna Otchłań (Hell Pit) i Spaczony Zwierzyniec",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "miasta", "potwory", "mutacje", "treserzy"],
+    "places": ["piekielna-otchlan", "kislev"],
+    "groups": ["skaveni"],
+    "summary": "Daleko na północ od **Praag** (Kislev), **115 tys.** mieszkańców, klan **Moulder**. Nazwa od wylęgarni: bestie przechodzą ostrą selekcję, są tresowane do wojen klanu lub sprzedawane i wypożyczane. Spaczeń idzie głównie na programy hodowlane.\n\nW powietrzu dziwne dymy z wylęgarni; **Spaczony Zwierzyniec** pokazuje dorobek hodowli, mutacji i chirurgii, a ryki słychać w całym mieście.",
+    "refs": [
+      { "src": "szczur2", "page": 62 }
+    ],
+    "see": ["szczur2-przygoda-zwierzyniec", "szczur2-klan-moulder"]
+  },
+  {
+    "id": "szczur2-pod-altdorf",
+    "title": "Pod-Altdorf w 2 ed. – ludność, klany, dochody",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "miasta", "altdorf", "narkotyki", "niewolnictwo"],
+    "places": ["altdorf", "altdorf-podziemia"],
+    "groups": ["skaveni"],
+    "summary": "- **120 tys.** (z niewolnikami) – jedno z największych skupisk, lecz bez złóż spaczenia nigdy nie prześcignie Skavenblight.\n- Porwania z biedniejszych dzielnic dają niewolników; klany (zwłaszcza **Skaul**) sprzedają narkotyki kupcom i przemytnikom; łapówki i szantaż dają łatwą kontrolę nad politykami.\n- **Klany:** Skryre 33%, Eshin 28%, Moulder 15%, Pestilens 12%, Skab 6%, Mors 4%, Skaul 3%. Przewagę ma Skryre.\n\nWięcej w 2 ed.: „Wieże Altdorfu”, „Dziedzictwo Sigmara”.",
+    "refs": [
+      { "src": "szczur2", "page": 62 }
+    ],
+    "see": ["altdorf-skaveni-pod-altdorfem", "szczur2-przygoda-pod-altdorf"]
+  },
+  {
+    "id": "szczur2-skavenblight",
+    "title": "Skavenblight – stolica skavenów",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "miasta", "spaczeń", "inżynieria", "pojazdy"],
+    "places": ["skavenblight", "duszne-bagna"],
+    "groups": ["skaveni"],
+    "summary": "Na **Dusznych Bagnach**, **250 tys.** mieszkańców. Jedno z najbogatszych dzięki wydobyciu spaczenia; wielka **szkoła inżynierii Skryre** i siedziba **Szarych Proroków**, którzy kontrolują miasto.\n**Klany:** Skryre 25%, Moulder 22%, Eshin 18%, Pestilens 16%, Mors 11%, inne 8%.\n\nPełne mechanizmów: niebezpieczny i zawodny **transport publiczny**, **latarnie** na gazy ze spaczeniem dające wieczne, dziwne światło. Ulice roją się od ciał – ludność znów zbliża się do poziomu krytycznego. Uważane przez wielu za stolicę Pod-Imperium; wyjątkowo „nowoczesne”.",
+    "refs": [
+      { "src": "szczur2", "page": 62, "pageEnd": 63 }
+    ],
+    "see": ["szczur2-przygoda-pazur-rogatego"]
+  },
+  {
+    "id": "szczur2-szczurza-studnia",
+    "title": "Szczurza Studnia – gniazdo górnicze",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "górnictwo", "góry", "spaczeń"],
+    "places": ["szczurza-studnia", "pavona"],
+    "groups": ["skaveni"],
+    "summary": "Na wschód od **Pavony**, pod Górami Apuccini; **450** mieszkańców, klan **Skaar**. Drobne wydobycie spaczenia, żelaza i metali szlachetnych; związana z warownią Skaar w Pavonie. Senne gniazdo, które nawiedzają **trzęsienia ziemi** z epicentrum w kopalniach; górnicy giną w zawałach, a klan każe kopać dalej.",
+    "refs": [
+      { "src": "szczur2", "page": 63 }
+    ],
+    "see": ["szczur2-przygoda-szczurza-studnia"]
+  },
+  {
+    "id": "szczur2-pod-delberz",
+    "title": "Pod-Delberz – nora na szlaku Altdorf–Middenheim",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "miasta", "podróż", "niewolnictwo"],
+    "places": ["pod-delberz"],
+    "groups": ["skaveni"],
+    "summary": "Pod miasteczkiem **Delberz**, w połowie drogi Altdorf–Middenheim; **10 tys.** mieszkańców. Postój dla podróżnych, punkt zborny oddziałów Moulder, Skryre, Mors i Skab; źródło żywności, niewolników (napływ uchodźców) i obiektów eksperymentów Moulder, towary kradzione z doków na górze.\n**Klany:** Moulder 19%, Eshin 16%, Skryre 14%, Mors 11%, Pestilens 11%, Skab 10%, Sleekit 10%, Skaar 6%, inne 3%.\n\nTłok wojska sprawia, że nie ma spokoju; Skryre i Mors biją się ostatnio na ulicach, a otwartej wojny broni tylko interwencja Szarych Proroków.\n\n**Dzielnice z planu:** Bij-pisk-jama, jamy klanów, kwatera zabijaczy, Mysi Targ, Wielki Pisk, Wielka Wysoka Rada, jama niewolników, Koło, Nora miotu, wylęgarnie, Świątynia Rogatego Szczura.",
+    "refs": [
+      { "src": "szczur2", "page": 63 }
+    ],
+    "see": ["szczur2-pod-delberz-jamy", "szczur2-pod-delberz-klan-gniazda", "szczur2-pod-delberz-rada", "szczur2-pod-delberz-doki"]
+  },
+  {
+    "id": "szczur2-delberz-list-magistra",
+    "title": "Zaczepka: list o strzygańskim artefakcie i mapie nory",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "śledztwo", "czarodzieje", "strzyganie", "mapy", "skaveni"],
+    "places": ["pod-delberz"],
+    "groups": ["skaveni"],
+    "summary": "Handout przy planie Pod-Delberz (tekst częściowo nieczytelny w skanie). Ktoś pisze do **Magistra Fischera**: na łodzi mieszkalnej **Strzyganów** zacumowanej na Delb znaleziono rzeźbiony przedmiot z metalowymi ożebrowaniami (może broń) i kawałek skóry ze schematyczną mapą w nieznanym języku. Autor przypuszcza, że Strzyganie nieświadomie odwzorowali cudzą mapę. **Lord Otto von Siert** załącza listę zadań (m.in. porównać z krasnoludzkimi zapiskami w bibliotece, skontaktować się z **V.K.**). Dopisek cytuje mistrza: „Strzeż się Szarego” i wspomina księgę **„Wstrętni szczuroludzie”**; mapa okazuje się planem klan-gniazd w norze.",
+    "refs": [
+      { "src": "szczur2", "page": 64, "pageEnd": 65 }
+    ],
+    "see": ["szczur2-uczeni-uciszeni"]
+  },
+  {
+    "id": "szczur2-pod-delberz-jamy",
+    "title": "Pod-Delberz: Jama, bij-pisk-jamy i Wielki Pisk",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "miasta", "obyczaje", "przestępczość"],
+    "places": ["pod-delberz"],
+    "groups": ["skaveni"],
+    "summary": "- **Bij-pisk-jamy:** jaskinie na kwatery klanbraci, wiecznie przepełnione; setki śpią w cuchnących stosach, najpodlejsi jako żywe materace. Starsi próbują rozdzielać wrogów; bójki częste.\n- **Jama (dzielnica pospólstwa):** jedna z największych; zwykli robotnicy, siła gospodarki nory. Wąskie brukowane uliczki, przekupnie dniem i nocą, ślepe zaułki z budami. Rodzeństwa z miotu mieszkają obok siebie; dzielnice wyznacza dominacja klanów, w wojnę wybuchają zamieszki.\n- **Wielki Pisk:** rynek i miejsce spotkań. **Wieściopiski** (heroldzi) roznoszą wieści i plotki; kradzieże i bójki o status. Tu ogłasza się ważne sprawy i przeprowadza egzekucje, oglądane przez Radę z balkonu.",
+    "refs": [
+      { "src": "szczur2", "page": 66, "pageEnd": 68 }
+    ],
+    "see": ["szczur2-pod-delberz-rada"]
+  },
+  {
+    "id": "szczur2-pod-delberz-wylegarnie",
+    "title": "Wylęgarnie i „podcięci” opiekunowie samic",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "rodzina", "straż", "narkotyki"],
+    "places": ["pod-delberz"],
+    "groups": ["skaveni"],
+    "summary": "Najlepiej strzeżona część nory: legowiska samic, patrole straży bez przerwy. Dostęp mają tylko silni i wpływowi oraz wybrane samce. Ciche, ciemne i czystsze (z braku ruchu, nie z dbałości).\n\nSamicami opiekują się **szczurzy kastraci** („podcięci”) – słabi do walki i pracy, ale zdolni w medycynie i podawaniu narkotyków. Los uważany za gorszy niż niewola.",
+    "refs": [
+      { "src": "szczur2", "page": 66 }
+    ],
+    "see": ["szczur2-rozmnazanie"]
+  },
+  {
+    "id": "szczur2-pod-delberz-klan-gniazda",
+    "title": "Pod-Delberz: klan-gniazda Wielkich i Wojowniczych Klanów",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "straż", "pułapki", "zaczepki-przygod"],
+    "places": ["pod-delberz"],
+    "groups": ["skaveni"],
+    "summary": "Klan-gniazda to małe klanowe forty, gdzie mieszkają dygnitarze.\n- **Eshin:** surowe, mroczne, wstęp obcym pod karą śmierci; straży nie widać (jest niewidzialna), zawsze przynajmniej jeden skrytobójca.\n- **Moulder:** dwa głupie, agresywne szczurogry przykute łańcuchami; bez eskorty członka klanu rozszarpią.\n- **Pestilens:** pozornie bez ochrony – strzeże strach przed chorobą i smród.\n- **Skryre:** łuk zielonej energii spaczenia trzaska między prętami nad wejściem; intruz zostaje popiołem.\n- **Mors:** świeżo kupione, może największe z wojowniczych; widoczna straż na pokaz.\n- **Skaar:** prowadzi większość górnictwa (stąd wpływy większe niż liczba); zna sekrety Delberz i podobno kopie tajne wejścia do najpilniej strzeżonych komnat miasta.\n- **Skab:** czarne szturmoszczury zaczepiają przechodniów; mało kto podchodzi bez interesu.\n- **Sleekit:** maleńkie, bez ochrony, przy dokach – jak kantor kompanii; wynajmuje łodzie z załogami.\n\nInne klany nie dostają gniazda z braku miejsca – chyba że przekupią Radę Starszych.",
+    "refs": [
+      { "src": "szczur2", "page": 66, "pageEnd": 67 }
+    ]
+  },
+  {
+    "id": "szczur2-pod-delberz-rada",
+    "title": "Wielka Wysoka Rada Pod-Delberz",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["skaveni", "polityka", "instytucje", "przekupstwo", "straż"],
+    "places": ["pod-delberz"],
+    "groups": ["skaveni"],
+    "summary": "**11** przywódców wybieranych spośród najbardziej szanowanych; tryb tajny, pełen łapówek i machinacji; wybory po śmierci lub zniknięciu członka (często). Większość ma **Moulder**.\n- Siedziba przy Wielkim Pisku, z długim niskim balkonem do ogłoszeń; zardzewiałe żelazne bramy, patrole garnizonu; intruz ginie od razu. Wpuszczani tylko członkowie i delegaci klan-gniazd.\n- Każdy Starszy chodzi z co najmniej dwoma ochroniarzami, ale na posiedzenia nie wolno ich wprowadzać – ożywiona debata nierzadko kończy się trupem.",
+    "refs": [
+      { "src": "szczur2", "page": 67 }
+    ]
+  },
+  {
+    "id": "szczur2-pod-delberz-doki",
+    "title": "Doki Pod-Delberz na Czarnej Rzece",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["skaveni", "rzeka", "handel"],
+    "places": ["pod-delberz"],
+    "groups": ["skaveni"],
+    "summary": "Wzdłuż **Czarnej Rzeki** płynącej szlakiem Delb; rządzi klan **Sleekit** i dobrze zarabia na towarach i pasażerach. Łodzie ledwo się unoszą, wioślarze radzą sobie dzięki wiosłom i tyczkom. Stare kamienne nabrzeża rzeka co roku podmywa. Powietrze świeższe; w wodzie ślepe ryby i dziwne stwory o białych łuskach.",
+    "refs": [
+      { "src": "szczur2", "page": 67 }
+    ],
+    "see": ["szczur2-klan-sleekit"]
+  },
+  {
+    "id": "szczur2-przygoda-czarna-rozpadlina",
+    "title": "Zaczepka: poseł do Eshin i Pestilens (Czarna Rozpadlina)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "skaveni"],
+    "places": ["czarna-rozpadlina"],
+    "groups": ["skaveni"],
+    "summary": "Wojna Eshin z Pestilens rozlała się z Czarnej Rozpadliny aż do Skavenblight. Panowie Rozkładu radzą, a wysłannik Pestilens nie przybył – co budzi podejrzenia. Drużyna ma wynegocjować porozumienie, zanim wojna zagrozi stolicy.",
+    "refs": [
+      { "src": "szczur2", "page": 62 }
+    ]
+  },
+  {
+    "id": "szczur2-przygoda-miasto-slupow",
+    "title": "Zaczepka: tajna broń klanu Mors",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "skaveni"],
+    "places": ["karak-osiem-szczytow"],
+    "groups": ["skaveni"],
+    "summary": "Mors w zmowie ze zbuntowanym inżynierem spaczenia buduje tajną broń – nie wiadomo przeciw komu. Skryre chce informacji, kradzieży lub zniszczenia broni i unieszkodliwienia zdrajcy.",
+    "refs": [
+      { "src": "szczur2", "page": 61 }
+    ]
+  },
+  {
+    "id": "szczur2-przygoda-mousillon",
+    "title": "Zaczepka: plaga pod Mousillon",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "skaveni"],
+    "places": ["mousillon"],
+    "groups": ["skaveni"],
+    "summary": "Nowa plaga za granicami Mousillon przyciąga władze. Jeśli Bretończycy odkryją skaveny, zniszczą je raz na zawsze – zaradni BG mogą to wykorzystać, zwłaszcza gdy mają wrogów w Pestilens.",
+    "refs": [
+      { "src": "szczur2", "page": 62 }
+    ]
+  },
+  {
+    "id": "szczur2-przygoda-zwierzyniec",
+    "title": "Zaczepka: otwarte klatki Spaczonego Zwierzyńca",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "skaveni"],
+    "places": ["piekielna-otchlan"],
+    "groups": ["skaveni"],
+    "summary": "Sabotażyści wypuścili dziesiątki zmutowanych bestii na ulice Piekielnej Otchłani. Trzeba je opanować, zanim dotrą do wylęgarni i przerwą pracę mutatorów.",
+    "refs": [
+      { "src": "szczur2", "page": 62 }
+    ]
+  },
+  {
+    "id": "szczur2-przygoda-pod-altdorf",
+    "title": "Zaczepka: tajemniczy informator polityka",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "skaveni"],
+    "places": ["altdorf"],
+    "groups": ["skaveni"],
+    "summary": "Przeciwnicy wpływowego męża stanu znikają ze sceny, a kto nie – bywa znajdowany martwy. Ślady wiodą do informatora, z którym polityk regularnie się spotyka. Czy to skaven i co polityk zrobi, by utrzymać tajemnicę?",
+    "refs": [
+      { "src": "szczur2", "page": 62, "pageEnd": 63 }
+    ]
+  },
+  {
+    "id": "szczur2-przygoda-pazur-rogatego",
+    "title": "Zaczepka: skradziony Pazur Rogatego",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "skaveni"],
+    "places": ["skavenblight"],
+    "groups": ["skaveni"],
+    "summary": "Szarym Prorokom skradziono potężny artefakt, Pazur Rogatego. Tropy wskazują na kogoś, kto dobrze zna ich siedzibę: posłańca nocy Eshin czy któregoś z Proroków?",
+    "refs": [
+      { "src": "szczur2", "page": 63 }
+    ]
+  },
+  {
+    "id": "szczur2-przygoda-szczurza-studnia",
+    "title": "Zaczepka: odkrycie w kopalni Skaar",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "skaveni"],
+    "places": ["szczurza-studnia"],
+    "groups": ["skaveni"],
+    "summary": "Klanbracia Skaar znaleźli coś w kopalniach Apuccini i zazdrośnie strzegą sekretu: grobowiec z artefaktami Chaosu albo bogata żyła spaczenia? Może ma to związek z silnymi trzęsieniami ziemi.",
+    "refs": [
+      { "src": "szczur2", "page": 63 }
+    ]
+  },
+  {
+    "id": "szczur2-przygoda-delberz-szczurogr",
+    "title": "Zaczepka: morderstwa uchodźców w Delberz",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "skaveni"],
+    "places": ["pod-delberz"],
+    "groups": ["skaveni"],
+    "summary": "Brutalne zabójstwa uchodźców przypisuje się wielkiemu szczurowatemu stworowi wychodzącemu po zmroku – pewnie szczurogrowi. Jeśli złapią go lub zabiją strażnicy, najemnicy albo BG, ściągnie to uwagę na osadę skavenów.",
+    "refs": [
+      { "src": "szczur2", "page": 66 }
+    ]
+  }
+]
