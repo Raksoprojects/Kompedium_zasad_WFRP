@@ -25,5 +25,19 @@
       { "src": "pom-zalety", "page": 2, "from": "USZKODZENIA PANCERZA", "to": "Naprawa" }
     ],
     "see": ["pancerz-uszkodzenia"]
+  },
+  {
+    "id": "kmg-kalendarz-imperium",
+    "title": "Kalendarz Imperium – miesiące, święta, dni tygodnia",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["kalendarz", "święta", "zasady domowe"],
+    "places": ["imperium"],
+    "summary": "**Rok = 400 dni:** 12 miesięcy (Powiedźmie i Po Tajemnicy po 32 dni, reszta po 33) i 6 dni świątecznych między nimi. Równonoce i przesilenia wypadają co 100 dni: Uśpienie → Rozkwitanie → Dzień Słońca → Przekwitanie.\n\n| Nazwa | Staroświatowa | Dni | Krasnoludzka |\n|---|---|---|---|\n| **Dzień Wiedźm** (święto) | Hexentag, Nowy Rok | 1 | Hekesdeg |\n| Powiedźmie | Nachexen | 32 | Adderhekes |\n| Zmiana Roku | Jahrdrung | 33 | Czas Siewu (Verzet) |\n| **Rozkwitanie** (święto) | Mitterfruhl, równonoc | 1 | Materfran |\n| Czas Orki | Pflugzeit | 33 | Czas Przygotowań (Durgzet) |\n| Czas Sigmara | Sigmarzeit | 33 | Czas Wojny (Kazakzet) |\n| Czas Lata | Sommerzeit | 33 | Czas Słońca (Zhomerzet) |\n| **Dzień Słońca** (święto) | Sonnstill, przesilenie | 1 | Długie Słońce (Zhomerstikul) |\n| Przed Tajemnicą | Vorgeheim | 33 | Fornskrak |\n| **Dzień Tajemnicy** (święto) | Geheimnistag | 1 | Skraksdreg |\n| Po Tajemnicy | Nachgeheim | 32 | Adderskrak |\n| Czas Zbiorów | Erntezeit | 33 | Egrizet |\n| **Przekwitanie** (święto) | Mittherbst, równonoc | 1 | Materhazt |\n| Czas Warzenia | Brauzeit | 33 | Valdazet |\n| Czas Mrozów | Kaldezeit | 33 | Czas Ognisk (Kulkelzet) |\n| Czas Ulryka | Ulriczeit | 33 | Czas Lodu (Wyrzet) |\n| **Uśpienie** (święto) | Mondstille, przesilenie | 1 | Ziąb (Wyrstikul) |\n| Przedwiedźmie | Vorhexen | 33 | Fornhekes |\n\n**Tydzień ma 8 dni** (dawna → obecna nazwa): Wellentag – Dzień Pracy, Aubentag – Dzień Poboru, Marktag – Dzień Targowy, Backertag – Dzień Wypieków, Bezahltag – Dzień Podatków, Konigstag – Dzień Królewski, Angestag – Początek Tygodnia, Festag – Dzień Świąteczny. Nazwy są symboliczne – każdy dzień może być dniem handlu.\n\n🏠 **Konwencja kampanii:** dni świąteczne mają swój dzień tygodnia, a Dzień Wiedźm to Festag. Rok ma dokładnie 50 tygodni, więc każdy rok wygląda tak samo.",
+    "refs": [
+      { "src": "kmg", "page": 31, "from": "IMPERIALNY ROK" },
+      { "src": "kmg", "page": 32, "from": "Almanach" }
+    ],
+    "see": ["imperium-religia-codzienna", "akademik-znaki-gwiezdne"]
   }
 ]

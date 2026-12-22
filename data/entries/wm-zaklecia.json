@@ -1817,5 +1817,215 @@
       { "src": "wm", "page": 149, "to": "Zimowy płaszcz PZ:" }
     ],
     "see": ["tradycja-zwierzat", "wm-kolegium-zwierzat", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-ziemia-przewodniczka",
+    "title": "Ziemia przewodniczka (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-ziemia-przewodniczka",
+    "tags": ["czarowanie", "magiczne", "podróż", "nawigacja", "dzicz"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Życia", "PZ": "5", "Zasięg": "Liczba kilometrów równa półtorakrotnemu Bonusowi z Inicjatywy", "Cel": "Rzucający", "Czas": "Specjalny", "Źródło": "Wiatry Magii" },
+    "summary": "Dotykasz ziemi i po minucie dostrajania masz dokładną **mentalną mapę** naturalnych cech okolicy (pola, lasy, rzeki – bez osad) w Zasięgu. Na osiedla mogą wskazywać puste połacie, wykopane rowy itd. Każde zwiększenie Zasięgu z Nadczarowania wydłuża dostrajanie o 1 minutę.\n\n**Różnica wobec podręcznika:** Zasięg to **1,5 × Bonus z Inicjatywy** km (podstawka: BI+2 km).",
+    "refs": [
+      { "src": "wm", "page": 89, "from": "Ziemia przewodniczka PZ:" }
+    ],
+    "see": ["tradycja-zycia", "zaklecie-ziemia-przewodniczka", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-pieszczota-laniph",
+    "title": "Pieszczota Laniph (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-pieszczota-laniph",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "4", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Uschnięta, szkieletowa dłoń wysysa Shyish z celu: magiczny pocisk **+6 Obrażeń ignorujących Bonus z Wytrzymałości i Punkty Pancerza**. Za każde zadane 2 Rany możesz uleczyć 1 swoją.\n\n**Różnica wobec podręcznika:** **PZ 4** (podstawka: 7).",
+    "refs": [
+      { "src": "wm", "page": 123, "from": "Pieszczota Laniph PZ:" }
+    ],
+    "see": ["tradycja-smierci", "zaklecie-pieszczota-laniph", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-kosa-zniwiarza",
+    "title": "Kosa żniwiarza (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-kosa-zniwiarza",
+    "tags": ["czarowanie", "magiczne", "walka"],
+    "groups": ["magowie", "nieumarli"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Wyczarowujesz magiczną kosę, którą walczysz Umiejętnością Broń Biała (Drzewcowa). Korzysta ze **statystyk zwykłej halabardy**, Obrażenia **+BSW+3**. Stworzenia z Cechą **Ożywieniec** nie otrzymują żadnej Przewagi w walce z tobą w Zwarciu.\n\n**Różnica wobec podręcznika:** tam działa jak „normalna kosa”, tu jawnie jak halabarda.",
+    "refs": [
+      { "src": "wm", "page": 122, "from": "Kosa żniwiarza PZ:" }
+    ],
+    "see": ["tradycja-smierci", "zaklecie-kosa-zniwiarza", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-glos-pana",
+    "title": "Głos pana (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-glos-pana",
+    "tags": ["czarowanie", "magiczne", "zwierzęta"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "10", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Liczba dni równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przekonujesz jedno stworzenie z Cechą **Zwierzęcy** o **Rozmiarze Małym, Średnim albo Dużym**, że jesteś przewodnikiem stada: walczy w twojej obronie do śmierci i instynktownie rozumie proste polecenia. Gdy zaklęcie przestaje działać, w zwierzęciu zostają szacunek i strach – nie zaatakuje cię, chyba że zostanie zmuszone. Sojusznicy nie muszą mieć tyle szczęścia.\n\n**Różnica wobec podręcznika:** ograniczenie Rozmiaru celu.",
+    "refs": [
+      { "src": "wm", "page": 146, "from": "Głos pana PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "zaklecie-glos-pana", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-gorejacy-miecz-rhuin",
+    "title": "Gorejący miecz Rhuin (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-gorejacy-miecz-rhuin",
+    "tags": ["czarowanie", "magiczne", "walka", "ogień"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Oplatasz miecz płomieniami: broń zadaje **+BS+6 Obrażeń**, zyskuje Zaletę **Druzgocząca**, a każdy trafiony otrzymuje 1 poziom Stanu **Podpalenie**. Władający bez Talentu Magia Tajemna (Ognia), który przy ataku wyrzuci Pecha, sam dostaje 1 poziom Podpalenia.\n\n**Różnica wobec podręcznika:** Obrażenia **+BS+6** (podstawka: +6).",
+    "refs": [
+      { "src": "wm", "page": 135, "from": "Gorejący miecz Rhuin PZ:" }
+    ],
+    "see": ["tradycja-ognia", "zaklecie-gorejacy-miecz-rhuin", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-przeksztalcenie-metalu",
+    "title": "Przekształcenie metalu (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-przeksztalcenie-metalu",
+    "tags": ["czarowanie", "magiczne", "rzemiosło"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Dotknięty niemagiczny metalowy przedmiot staje się ciepły i plastyczny: zginasz go i formujesz udanym Przeciętnym (+20) Testem Siły. **Za zgodą MG** przy bardziej skomplikowanej przeróbce możesz zamiast tego wykonać Przeciętny (+20) Test odpowiedniego **Rzemiosła lub Sztuki**.\n\n**Różnica wobec podręcznika:** wymagana zgoda MG, dopuszczona także Sztuka.",
+    "refs": [
+      { "src": "wm", "page": 76, "from": "Przekształcenie metalu PZ:" }
+    ],
+    "see": ["tradycja-metalu", "zaklecie-przeksztalcenie-metalu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-rumak-z-cieni",
+    "title": "Rumak z cieni (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-rumak-z-cieni",
+    "tags": ["czarowanie", "magiczne", "podróż", "jeździectwo"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Do następnego wschodu słońca", "Źródło": "Wiatry Magii" },
+    "summary": "Cienisty rumak do następnego wschodu słońca. Poza słońcem ma Cechy **Długi Krok, Eteryczny, Magiczny, Nie Czuje Bólu, Skryty, Strach (1), Ochrona (9+), Widzenie w Mroku**; **nie ma Cechy Płochliwy**. Obowiązują zwykłe zasady jeździectwa: Talent Magia Tajemna (Cienia) daje +20 do Testów Jeździectwa, inni mają −20. Nie męczy się. O świcie rozwiewa się – jeździec (także przy Rozproszeniu) otrzymuje Obrażenia od Upadku.\n\n**Różnica wobec podręcznika:** dodany Długi Krok i brak płochliwości.",
+    "refs": [
+      { "src": "wm", "page": 112, "from": "Rumak z cieni PZ:" }
+    ],
+    "see": ["tradycja-cieni", "zaklecie-rumak-z-cieni", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-wyssanie-zycia",
+    "title": "Wyssanie życia (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-wyssanie-zycia",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Śmierci", "PZ": "7", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Fioletowa mgła: magiczny pocisk zadający 1 poziom Stanu **Zmęczenie** i **+6 Obrażeń ignorujących Punkty Pancerza**. Możesz usunąć wszystkie swoje poziomy Zmęczenia i wyleczyć Rany w liczbie połowy zadanych celowi (w górę).\n\n**Różnica wobec podręcznika:** tekst WM nie wymienia ignorowania Bonusu z Wytrzymałości (podstawka: ignoruje BWt i PP).",
+    "refs": [
+      { "src": "wm", "page": 125, "from": "Wyssanie życia PZ:" }
+    ],
+    "see": ["tradycja-smierci", "zaklecie-wyssanie-zycia", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-strefa-zametu",
+    "title": "Strefa zamętu (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-strefa-zametu",
+    "tags": ["czarowanie", "magiczne", "walka", "stany"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Kłęby cienistej mgły. Każdy na Obszarze bez Talentu Magia Tajemna (Cienia) otrzymuje po 1 poziomie Stanów **Ogłuszenie, Oślepienie i Zmęczenie** na czas trwania zaklęcia. Istota, która **próbuje wykonać Ruch**, musi zdać Wymagający (+0) Test Percepcji albo otrzymuje Stan **Powalenie**. Przy Rozproszeniu każdy objęty zdaje Łatwy (+40) Test Inicjatywy albo dostaje 1 poziom Oszołomienia.\n\n**Różnica wobec podręcznika:** tam Test Percepcji robi każdy objęty, tu tylko ten, kto próbuje się ruszyć.",
+    "refs": [
+      { "src": "wm", "page": 112, "from": "Strefa zamętu PZ:" }
+    ],
+    "see": ["tradycja-cieni", "zaklecie-strefa-zametu", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-zwierzeca-postac",
+    "title": "Zwierzęca postać (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-zwierzeca-postac",
+    "tags": ["czarowanie", "magiczne", "zwierzęta", "przebranie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Przemiana w zwierzę ze Zwierzyńca Reiklandu (WFRP s. 314): wszystkie podstawowe Cechy stworzenia oprócz Zwierzęcy, za każde 2 PS jedna Opcjonalna. **Podmieniasz Szybkość, S, Wt, Zw i Zr** na atrybuty zwierzęcia i przeliczasz Żywotność. Wyglądasz jak zwykły osobnik z bursztynowym odcieniem; nie mówisz, nie rzucasz i nie Rozpraszasz zaklęć. Utraconą w tej postaci Żywotność tracisz też po powrocie (minimum 0).\n\n**Różnica wobec podręcznika:** podmieniana jest także Szybkość. Zob. pytania o przemiany.",
+    "refs": [
+      { "src": "wm", "page": 149, "from": "Zwierzęca postać PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "zaklecie-zwierzeca-postac", "wm-nadczarowanie", "wm-zwierzeca-forma-pytania"]
+  },
+  {
+    "id": "zaklecie-wm-tarcza-aqshy",
+    "title": "Tarcza Aqshy (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-tarcza-aqshy",
+    "tags": ["czarowanie", "magiczne", "obrona", "ogień"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Płomienny płaszcz: **pełna odporność na niemagiczny ogień** (także zionięcia) i ignorowanie Stanu Podpalenie. Masz też **Ochronę (9+)** przeciw atakom magicznym ogniem, **włącznie ze spaczogniem, Cechą Zionięcie (Ogień) i zaklęciami Tradycji Ognia**.\n\n**Różnica wobec podręcznika:** tam Ochrona tylko przed magicznym ogniem Tradycji Ognia.",
+    "refs": [
+      { "src": "wm", "page": 137, "from": "Tarcza Aqshy PZ:" }
+    ],
+    "see": ["tradycja-ognia", "zaklecie-tarcza-aqshy", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-pozoga-zaglady-u-zhula",
+    "title": "Pożoga zagłady U’zhula (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-pozoga-zaglady-u-zhula",
+    "tags": ["czarowanie", "magiczne", "walka", "obrażenia", "ogień", "bitwa"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Ognia", "PZ": "10", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Wybuch Aqshy – magiczny pocisk: pierwszy cel **+10 Obrażeń ignorujących PP, 2 poziomy Podpalenia i Powalenie**. Każdy na Obszarze (liczonym od pierwszego celu) otrzymuje pocisk **+5** (ignoruje PP) i zdaje Wymagający (+0) Test Uniku albo dostaje 1 poziom Podpalenia. Potem ogień pali przez czas trwania: na początku Rundy każdy na Obszarze **1k10+6** (ignoruje PP) i 1 poziom Podpalenia.\n\n**Różnica wobec podręcznika:** pierwszy cel dostaje 2 poziomy Podpalenia (podstawka: „+1”).",
+    "refs": [
+      { "src": "wm", "page": 136, "from": "Pożoga zagłady U’zhula PZ:", "pageEnd": 137 }
+    ],
+    "see": ["tradycja-ognia", "zaklecie-pozoga-zaglady-u-zhula", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-leczace-swiatlo",
+    "title": "Leczące światło (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-leczace-swiatlo",
+    "tags": ["czarowanie", "magiczne", "rany i leczenie", "zepsucie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Światła", "PZ": "9", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
+    "summary": "Cel rozświetla się oczyszczającym światłem i leczy **BInt + BSW Ran**. Jeśli zda **Bardzo Trudny (−30)** Test Odporności, traci 1 Punkt Zepsucia zdobyty w ciągu ostatniej godziny.\n\n**Różnica wobec podręcznika:** tam „Bardzo Trudny (−20)”; WM podaje −30.",
+    "refs": [
+      { "src": "wm", "page": 63, "from": "Leczące światło PZ:" }
+    ],
+    "see": ["tradycja-swiatla", "zaklecie-leczace-swiatlo", "wm-nadczarowanie"]
+  },
+  {
+    "id": "zaklecie-wm-mowa-zwierzat",
+    "title": "Mowa zwierząt (wersja z Wiatrów Magii)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "topic": "zaklecie-mowa-zwierzat",
+    "tags": ["czarowanie", "magiczne", "zwierzęta", "oswajanie"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Zwierząt", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
+    "summary": "Rozmawiasz ze wszystkimi stworzeniami z Cechą **Zwierzęcy** i zyskujesz **+20 do Testów Oswajania i Tresury**. Zwierzęta nie muszą odpowiadać ani słuchać sugestii, ale zwykle są zaciekawione. W tym czasie nie mówisz cywilizowanymi językami, więc **nie możesz rzucać ani Rozpraszać** zaklęć.\n\n**Różnica wobec podręcznika:** WM dopisuje zakaz Rozpraszania.",
+    "refs": [
+      { "src": "wm", "page": 147, "from": "Mowa zwierząt PZ:" }
+    ],
+    "see": ["tradycja-zwierzat", "zaklecie-mowa-zwierzat", "wm-nadczarowanie"]
   }
 ]

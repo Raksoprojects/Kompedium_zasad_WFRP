@@ -696,3 +696,11 @@ Te same nazwy poprawiono w danych Generatora BN (`professions.json`, `talents.js
 - s. 298: Graveroot Soup wymaga testu „Routine (+120%)” – zapewne +10.
 - Spis lokacji wymienia V02 Oostenpoort, W19 Koszary Winkelmarkt i Dwergsbezit, ale nie mają one własnych opisów.
 - Dodatek II (spis mieszkańców) to indeks osób opisanych w lokacjach, dlatego nie ma osobnego wpisu.
+
+## Zaklęcia: Wiatry Magii a podręcznik główny (przegląd końcowy)
+
+14 zaklęć z podstawki ma w Wiatrach Magii inną treść. Zgodnie z hierarchią źródeł obowiązuje wersja WM, a obie są w Kompendium jako warianty. Trzy różnice mogą być błędem druku lub przekładu:
+
+- **Pieszczota Laniph:** PZ 4 w WM (s. 123), PZ 7 w podstawce (s. 250).
+- **Wyssanie życia:** WM (s. 125) nie wspomina o ignorowaniu Bonusu z Wytrzymałości, podstawka (s. 250) tak.
+- **Leczące światło:** podstawka (s. 250) podaje „Bardzo Trudny (−20)”, WM (s. 63) „Bardzo Trudny (−30)”. Bardzo Trudny to −30, więc błąd jest w podstawce.
