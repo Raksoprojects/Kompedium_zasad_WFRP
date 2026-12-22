@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { adventureOf, editionOf } from "../resolve";
+import { adventureOf, editionNote, editionOf } from "../resolve";
 import type { Entry, Source } from "../types";
 
 const src = (id: string, tier: Source["tier"], campaign?: string): Source =>
@@ -31,5 +31,14 @@ describe("editionOf", () => {
     expect(editionOf(e("we", "talent"), d2)).toBe("2 ed.");
     expect(editionOf(e("lf", "lore"), d2)).toBe("3 ed.");
     expect(editionOf(e("core", "talent"), d2)).toBeNull();
+  });
+});
+
+describe("editionNote", () => {
+  it("odróżnia mechanikę przeliczoną, czekającą i samo lore", () => {
+    const f = (Edycja?: string) => ({ ...e("we", "bn"), facts: Edycja ? { Edycja } : undefined });
+    expect(editionNote(f("Konwersja z 2 ed."), "2 ed.")).toContain("przeliczona na 4 ed.");
+    expect(editionNote(f("2 ed. – do konwersji na 4 ed."), "2 ed.")).toContain("nieprzeliczona");
+    expect(editionNote(f(), "2 ed.")).toBe("Źródło do 2 ed.");
   });
 });

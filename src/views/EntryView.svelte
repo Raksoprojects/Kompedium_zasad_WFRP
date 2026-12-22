@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app, byId, effectiveFor, originalsFor, setNote, setResolution, toggleFavorite, user } from "../lib/app.svelte";
-  import { adventureOf, editionOf, entryTier } from "../lib/resolve";
+  import { adventureOf, editionNote, editionOf, entryTier } from "../lib/resolve";
   import type { Entry, OriginalPart, Ref } from "../lib/types";
   import AdventureBadge from "../components/AdventureBadge.svelte";
   import Markdown from "../components/Markdown.svelte";
@@ -84,7 +84,7 @@
     {#if adventure}<AdventureBadge name={adventure} spoiler={entry.spoiler} />
     {:else if entry.spoiler}<span class="chip warn">spoiler</span>{/if}
     <TierBadge tier={entryTier(entry, data)} />
-    {#if edition}<span class="chip warn" title="Źródło do {edition} – mechanika niezgodna z 4 ed., do konwersji">zasady {edition}</span>{/if}
+    {#if edition}<span class="chip warn" title={editionNote(entry, edition)}>{edition}</span>{/if}
     {#if entry.kind && entry.kind !== "zasada"}<span class="chip kind">{data.taxonomy.kinds[entry.kind]}</span>{/if}
     {#if entry.status === "opcjonalne"}<span class="chip">zasada opcjonalna</span>{/if}
     {#if entry.status === "dom"}<span class="chip">[dom] zasada domowa</span>{/if}

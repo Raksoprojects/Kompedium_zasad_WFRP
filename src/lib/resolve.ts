@@ -72,6 +72,14 @@ export function editionOf(e: Entry, data: Pick<DataIndex, "sources">): string | 
   return m && m[1] !== "4" ? `${m[1]} ed.` : null;
 }
 
+/** Objaśnienie znacznika edycji: czy mechanika wpisu jest już przeliczona na 4 ed., czy dopiero czeka. */
+export function editionNote(e: Entry, edition: string): string {
+  const f = String(e.facts?.["Edycja"] ?? "");
+  if (f.startsWith("Konwersja")) return `Treść z ${edition}, mechanika przeliczona na 4 ed.`;
+  if (/do konwersji/.test(f)) return `Mechanika z ${edition}, jeszcze nieprzeliczona na 4 ed.`;
+  return `Źródło do ${edition}`;
+}
+
 /** Formy wpisów opisowych (miejsce, grupa, tło) – nie są oznaczane jako treść z przygody, chyba że to spoiler. */
 const DESCRIPTIVE_KINDS = new Set(["miejsce", "lore", "organizacja", "kult", "rasa"]);
 
