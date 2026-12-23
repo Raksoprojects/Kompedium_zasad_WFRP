@@ -1,7 +1,7 @@
 <script lang="ts">
   import { app, byId, fullTextAvailable, go, loadFullText, searchEntries, searchFullText, sectionText } from "../lib/app.svelte";
   import { snippet } from "../lib/search";
-  import { adventureOf } from "../lib/resolve";
+  import { adventureOf, bySection } from "../lib/resolve";
   import EntryCard from "../components/EntryCard.svelte";
   import type { Entry } from "../lib/types";
 
@@ -14,7 +14,12 @@
   const data = $derived(app.data!);
   const entries = $derived(searchEntries(q).map((r) => byId(String(r.id))).filter(Boolean) as Entry[]);
   /** Zasady i opisy ogólne osobno od treści z przygód/kampanii (te pogrupowane wg przygody). */
-  const general = $derived(entries.filter((e) => !adventureOf(e, data)));
+  const sections = $derived(bySection(entries.filter((e) => !adventureOf(e, data)), data));
+  const general = $derived(sections["4ed"]);
+  const others = $derived([
+    { title: "📜 Ze starszych edycji", list: sections.starsze },
+    { title: "👤 Statystyki BN", list: sections.bn }
+  ]);
   const byAdventure = $derived.by(() => {
     const m = new Map<string, Entry[]>();
     for (const e of entries) {
@@ -23,7 +28,7 @@
     }
     return [...m.entries()];
   });
-  const advCount = $derived(entries.length - general.length);
+  const advCount = $derived(byAdventure.reduce((n, [, l]) => n + l.length, 0));
 
   // Pełny tekst: domyślnie źródła kanoniczne; fanowskie na życzenie.
   let includeFan = $state(false);
@@ -62,12 +67,19 @@
   <button class="btn primary">Szukaj</button>
 </form>
 
-<h2 class="sec">Opracowane wpisy <span class="muted small">({general.length})</span></h2>
+<h2 class="sec">Zasady i wiedza 4 ed. <span class="muted small">({general.length})</span></h2>
 {#if general.length}
   <div class="grid list">{#each general as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
 {:else}
-  <p class="muted">Brak trafień w skrótach{advCount ? " poza przygodami" : ""}.</p>
+  <p class="muted">Brak trafień w 4 ed.</p>
 {/if}
+
+{#each others as o (o.title)}
+  {#if o.list.length}
+    <h2 class="sec old">{o.title} <span class="muted small">({o.list.length})</span></h2>
+    <div class="grid list">{#each o.list as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
+  {/if}
+{/each}
 
 {#if advCount}
   <h2 class="sec adv">🎭 Z przygód i kampanii <span class="muted small">({advCount}) – fabuła ukryta jako spoiler</span></h2>
@@ -106,6 +118,7 @@
 <style>
   .row .input { flex: 1; }
   .sec { margin: 1.6rem 0 0.6rem; }
+  .sec.old { border-top: 2px solid var(--border); padding-top: 0.8rem; }
   .sec.adv { color: var(--t-przygoda); border-top: 2px solid var(--t-przygoda); padding-top: 0.8rem; }
   .sub { margin: 1rem 0 0.5rem; font-size: 1rem; }
   .list { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }

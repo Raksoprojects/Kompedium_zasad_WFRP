@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app } from "../lib/app.svelte";
-  import EntryCard from "../components/EntryCard.svelte";
+  import EntryList from "../components/EntryList.svelte";
 
   let { tag }: { tag: string } = $props();
   const data = $derived(app.data!);
@@ -23,7 +23,7 @@
 {#if tag}
   <h1>#{tag}</h1>
   {#if facetOf}<p class="muted small">{facetOf.icon} {facetOf.label} · {entries.length} wpisów</p>{/if}
-  <div class="grid list">{#each entries as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
+  {#key tag}<EntryList {entries} />{/key}
 {/if}
 {#each byFacet as g (g.f.id)}
   {#if g.tags.length}
@@ -35,6 +35,5 @@
 {/each}
 
 <style>
-  .list { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
   .sec { margin: 1.6rem 0 0.6rem; }
 </style>

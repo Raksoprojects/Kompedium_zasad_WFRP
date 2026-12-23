@@ -1,0 +1,85 @@
+[
+  {
+    "id": "sigmar2-zaw-aptekarze",
+    "title": "Aptekarze w Imperium – wojna z medykami",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["gildie", "plotki"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Aptekarze wyrabiają leki (proszki, maści, napary do wdychania) z minerałów i ziół. Medycy tępią ich gildie jako konkurencję, więc ambitny aptekarz albo studiuje medycynę lub alchemię (licząc, że medycy pozwolą mu otworzyć aptekę), albo schodzi na złą drogę: uzależnia klientów i podnosi ceny dawek albo warzy trucizny za udział w spadku po mężu czy ojcu.",
+    "refs": [
+      { "src": "sigmar2", "page": 142 }
+    ],
+    "see": ["profesja-aptekarka"]
+  },
+  {
+    "id": "sigmar2-zaw-bajarze",
+    "title": "Bajarze – opowieści za srebro i ciepłą strawę",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["kultura", "karczmy", "plotki"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Mile widziani w karczmach i na dworach; w niepiśmiennym kraju niosą też wieści i życiowe prawdy. Wędrują po niebezpiecznych stronach po materiał, ciągną z taborami lub awanturnikami – albo siedzą w domu i zmyślają wielkie bitwy.",
+    "refs": [
+      { "src": "sigmar2", "page": 142 }
+    ],
+    "see": ["profesja-artystka"]
+  },
+  {
+    "id": "sigmar2-zaw-falszerze",
+    "title": "Fałszerze – artyści podziemia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["bandyci", "sąd i kara", "handel"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Podrabiają dokumenty, przedmioty, monety, dzieła sztuki i klejnoty, zwykle pod przykrywką legalnego rzemiosła. Kryją kunszt nie tylko ze strachu przed karą (**obcięcie dłoni**), ale też dlatego, że zdemaskowanie odbiera im radość z „dzieła”.",
+    "refs": [
+      { "src": "sigmar2", "page": 145 }
+    ],
+    "see": ["profesja-falszerz"]
+  },
+  {
+    "id": "sigmar2-zaw-sledczy-vereny",
+    "title": "Śledczy Vereny – dochodzenia kultu",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["śledztwo", "religia", "prawo"],
+    "places": ["imperium"],
+    "groups": ["kult-vereny"],
+    "summary": "Wyjaśniają zbrodnie i wewnętrzne sprawy kultu Vereny, których świątynia nie chce powierzać władzom, łowcom czarownic ani strażnikom dróg. Dedukcja: oględziny miejsca, logiczne wnioski z dowodów. **Unikają tortur**, choć potrafią działać bezwzględnie. Zwykle kapłani, ale kult bierze też bystrych strażników, łowców nagród, a nawet ludzi z kryminalną przeszłością, jeśli okażą skruchę i wierność bogini. Znak rozpoznawczy warsztatu: wytrychy, lupa, kajdany, gołębie pocztowe.",
+    "refs": [
+      { "src": "sigmar2", "page": 146 }
+    ],
+    "see": ["profesja-sledczy"]
+  },
+  {
+    "id": "sigmar2-zaw-astrolodzy",
+    "title": "Astrolodzy i wizje przyszłości (porady MG)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["plotki", "prowadzenie gry", "magia"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Jedni mają dar, inni potwierdzają życzenia naiwnych. Możni strzegą dokładnej daty urodzenia; **horoskop władcy bez jego zgody to przestępstwo równe zdradzie** – wielu astrologów wygnano lub stracono.\n**Wróżba w grze** (zwykły astrolog, bez magii): o trafności decyduje MG. Test Wiedzy (Astronomia/Astrologia), najlepiej tajny; im ogólniejsze pytanie, tym łatwiejszy, a bardzo szczegółowe („czy baron Übersreiku umrze w 48 godzin?”) może być Bardzo Trudne (−30). Nawet po sukcesie odpowiedź zagadkowa. +3 PS lub więcej: jedno pewne zdarzenie bez całego obrazu; −3 PS lub mniej: konkretna rzecz, która na pewno się nie stanie.",
+    "refs": [
+      { "src": "sigmar2", "page": 143, "pageEnd": 144 }
+    ],
+    "see": ["akademik-astrologia-przyrzady", "ai2-astrologia"]
+  },
+  {
+    "id": "sigmar2-prow-cechy-regionalne",
+    "title": "Cechy mieszkańców prowincji – w czym są dobrzy",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["kultura", "bn", "prowadzenie gry"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Opcjonalne różnice między prowincjami (przydatne przy tworzeniu BN i tła postaci); w 2 ed. zastępowały cechy rasowe.\n\n| Prowincja | Typowe umiejętności | Typowe przymioty |\n|---|---|---|\n| Averland | jeździectwo lub plotkowanie; opieka nad zwierzętami lub górnictwo | różne |\n| Hochland | plotkowanie lub ukrywanie się | celne oko lub włóczęgostwo |\n| Middenland | plotkowanie lub zastraszanie | groźny wygląd lub zapał wojownika |\n| Nordland | mocna głowa lub język norski | odporność lub odwaga |\n| Ostermark | mocna głowa; plotkowanie lub kislevski | różne |\n| Ostland | plotkowanie lub sztuka przetrwania | odporność lub zimna krew |\n| Reikland | dowodzenie lub plotkowanie | charyzma lub błyskotliwość |\n| Stirland | opieka nad zwierzętami; plotkowanie lub tresura | różne |\n| Talabekland | plotkowanie lub tropienie; sztuka przetrwania | różne |\n| Wissenland | górnictwo lub uprawa ziemi | zimna krew lub twardość |\n\nKażdy najlepiej zna sprawy własnej prowincji.",
+    "refs": [
+      { "src": "sigmar2", "page": 147, "pageEnd": 148 }
+    ]
+  }
+]

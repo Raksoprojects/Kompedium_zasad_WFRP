@@ -2,7 +2,7 @@
   import { app, isSuperseded } from "../lib/app.svelte";
   import { entryTier } from "../lib/resolve";
   import { fold } from "../lib/fold";
-  import EntryCard from "../components/EntryCard.svelte";
+  import EntryList from "../components/EntryList.svelte";
 
   let { id }: { id: string } = $props();
   let showAll = $state(false);
@@ -92,9 +92,7 @@
         <button class="chip" onclick={() => (moreTags = !moreTags)}>{moreTags ? "mniej" : `+${tags.length - TAGS_SHOWN} tagów`}</button>
       {/if}
     </div>
-    <div class="grid list">
-      {#each list as e (e.id)}<EntryCard entry={e} />{/each}
-    </div>
+    {#key id}<EntryList entries={list} compact={false} min={270} />{/key}
   {/if}
 {/if}
 
@@ -103,5 +101,4 @@
   .filter { max-width: 260px; }
   .tags { margin: 0.5rem 0; gap: 0.35rem; }
   .kind { color: var(--accent); }
-  .list { margin-top: 1rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
 </style>

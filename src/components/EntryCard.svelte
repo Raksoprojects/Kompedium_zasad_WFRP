@@ -35,7 +35,7 @@
   <div class="row meta">
     {#if adventure}<AdventureBadge name={adventure} spoiler={entry.spoiler} />
     {:else if entry.spoiler}<span class="chip warn" title="Sekrety MG – treść ukryta">spoiler</span>{/if}
-    <TierBadge {tier} />
+    {#if tier !== "starsze"}<TierBadge {tier} />{/if}
     {#if edition}<span class="chip warn" title={editionNote(entry, edition)}>{edition}</span>{/if}
     {#if entry.kind && entry.kind !== "zasada"}<span class="chip kind">{data.taxonomy.kinds[entry.kind]}</span>{/if}
     {#if srcShort}<span class="muted small">{srcShort} s. {src?.page}</span>{/if}

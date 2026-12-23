@@ -8,6 +8,9 @@ export const POLICY_LABEL: Record<Policy, string> = {
   kanon: "Tylko kanon: fanowskie i domowe tylko, gdy brak oficjalnego wariantu"
 };
 
+/** Dodatek do rangi wpisów spoza 4 ed.: zawsze za wszystkimi wpisami 4 ed. */
+export const OLD_EDITION_PENALTY = 1000;
+
 const NON_CANON: TierId[] = ["fan", "przygoda", "homebrew"];
 
 /** Poziom źródła wpisu: homebrew dla zasad domowych, inaczej poziom pierwszego źródła. */
@@ -38,7 +41,9 @@ export function resolveTopic(
   }
   const scored = variants.map((v, i) => {
     const tier = entryTier(v, data);
-    return { v, i, r: policyRank(tier, data.tiers[tier].rank, policy) };
+    // Wariant ze starszej edycji nigdy nie wypiera wariantu 4 ed. (też fanowskiego).
+    const old = editionOf(v, data) ? OLD_EDITION_PENALTY : 0;
+    return { v, i, r: old + policyRank(tier, data.tiers[tier].rank, policy) };
   });
   scored.sort((a, b) => a.r - b.r || a.i - b.i);
   return scored[0].v;
@@ -79,6 +84,35 @@ export function editionNote(e: Entry, edition: string): string {
   if (/do konwersji/.test(f)) return `Mechanika z ${edition}, jeszcze nieprzeliczona na 4 ed.`;
   return `Źródło do ${edition}`;
 }
+
+export type SectionId = "4ed" | "starsze" | "bn";
+
+/** Zakładki list i wyników: zasady i wiedza 4 ed. oddzielone od starszych edycji i od statystyk BN. */
+export const SECTIONS: { id: SectionId; label: string; icon: string; desc: string }[] = [
+  { id: "4ed", label: "4 ed.", icon: "📗", desc: "Zasady, wiedza i porady z 4 edycji oraz zasady domowe" },
+  { id: "starsze", label: "Starsze edycje", icon: "📜", desc: "Treść z 1–3 edycji, której nie ma w 4 ed.; mechanika przeliczona albo oznaczona do przeliczenia" },
+  { id: "bn", label: "Statystyki BN", icon: "👤", desc: "Bohaterowie niezależni z profilem cech (wszystkie edycje)" }
+];
+
+/** Tabela profilu cech (kolumna WW). */
+const STAT_TABLE = /\|\s*WW\s*\|/;
+
+/** Zakładka wpisu. Statystyki BN mają pierwszeństwo przed edycją, stworzenia zostają w swojej edycji. */
+export function sectionOf(e: Entry, data: Pick<DataIndex, "sources">): SectionId {
+  if (e.kind === "profil-bn" || (e.kind === "bn" && STAT_TABLE.test(e.summary))) return "bn";
+  return editionOf(e, data) ? "starsze" : "4ed";
+}
+
+/** Podział na zakładki z zachowaniem kolejności; w statystykach BN najpierw 4 ed. */
+export function bySection(entries: Entry[], data: Pick<DataIndex, "sources">): Record<SectionId, Entry[]> {
+  const out: Record<SectionId, Entry[]> = { "4ed": [], starsze: [], bn: [] };
+  for (const e of entries) out[sectionOf(e, data)].push(e);
+  out.bn = [...out.bn.filter((e) => !editionOf(e, data)), ...out.bn.filter((e) => editionOf(e, data))];
+  return out;
+}
+
+/** Pierwsza niepusta zakładka (domyślnie 4 ed.). */
+export const firstSection = (g: Record<SectionId, Entry[]>): SectionId => SECTIONS.find((s) => g[s.id].length)?.id ?? "4ed";
 
 /** Formy wpisów opisowych (miejsce, grupa, tło) – nie są oznaczane jako treść z przygody, chyba że to spoiler. */
 const DESCRIPTIVE_KINDS = new Set(["miejsce", "lore", "organizacja", "kult", "rasa"]);

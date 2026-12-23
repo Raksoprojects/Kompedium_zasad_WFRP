@@ -1,7 +1,7 @@
 <script lang="ts">
   import { app, byId, go, goBack, historyLabel, nav, searchEntries } from "../lib/app.svelte";
   import { fold } from "../lib/fold";
-  import { adventureOf } from "../lib/resolve";
+  import { adventureOf, editionOf, sectionOf } from "../lib/resolve";
 
   let { onclose }: { onclose: () => void } = $props();
   let q = $state("");
@@ -25,16 +25,27 @@
     const tags = new Set(data.entries.flatMap((e) => e.tags ?? []));
     for (const t of tags) if (fold(t).startsWith(f)) out.push({ href: `#/tag/${encodeURIComponent(t)}`, label: `#${t}`, kind: "Tag", icon: "🏷️" });
     const top = out.slice(0, 5);
+    // Kolejność: 4 ed., starsze edycje, statystyki BN, przygody; każda grupa z własnym limitem.
+    const old: Hit[] = [];
+    const npc: Hit[] = [];
     const adv: Hit[] = [];
-    for (const r of searchEntries(q).slice(0, 12)) {
+    const room = top.length + 12;
+    for (const r of searchEntries(q).slice(0, 80)) {
       const e = byId(String(r.id));
       if (!e) continue;
       const cat = data.categories.find((c) => c.id === e.category);
       const a = adventureOf(e, data);
-      if (a) adv.push({ href: `#/e/${e.id}`, label: e.title, kind: `🎭 ${a}`, icon: "🎭", sub: e.spoiler ? "spoiler" : cat?.label, adv: true });
-      else top.push({ href: `#/e/${e.id}`, label: e.title, kind: cat?.label ?? "", icon: cat?.icon ?? "📄" });
+      const s = sectionOf(e, data);
+      const ed = editionOf(e, data);
+      if (a) {
+        if (adv.length < 4) adv.push({ href: `#/e/${e.id}`, label: e.title, kind: `🎭 ${a}`, icon: "🎭", sub: e.spoiler ? "spoiler" : cat?.label, adv: true });
+      } else if (s === "bn") {
+        if (npc.length < 3) npc.push({ href: `#/e/${e.id}`, label: e.title, kind: `Statystyki BN${ed ? ` · ${ed}` : ""}`, icon: "👤" });
+      } else if (s === "starsze") {
+        if (old.length < 4) old.push({ href: `#/e/${e.id}`, label: e.title, kind: `📜 ${ed} · ${cat?.label ?? ""}`, icon: cat?.icon ?? "📄" });
+      } else if (top.length < room) top.push({ href: `#/e/${e.id}`, label: e.title, kind: cat?.label ?? "", icon: cat?.icon ?? "📄" });
     }
-    return [...top, ...adv];
+    return [...top, ...old, ...npc, ...adv];
   });
 
   $effect(() => {

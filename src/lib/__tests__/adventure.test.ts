@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { adventureOf, editionNote, editionOf } from "../resolve";
-import type { Entry, Source } from "../types";
+import { adventureOf, bySection, editionNote, editionOf, firstSection, resolveTopic, sectionOf } from "../resolve";
+import type { DataIndex, Entry, Source } from "../types";
 
 const src = (id: string, tier: Source["tier"], campaign?: string): Source =>
   ({ id, title: id.toUpperCase(), short: id, edition: "4ed", tier, lang: "pl", file: "", campaign }) as Source;
@@ -40,5 +40,32 @@ describe("editionNote", () => {
     expect(editionNote(f("Konwersja z 2 ed."), "2 ed.")).toContain("przeliczona na 4 ed.");
     expect(editionNote(f("2 ed. – do konwersji na 4 ed."), "2 ed.")).toContain("nieprzeliczona");
     expect(editionNote(f(), "2 ed.")).toBe("Źródło do 2 ed.");
+  });
+});
+
+describe("zakładki edycji i statystyk BN", () => {
+  const old = { ...src("k2", "starsze"), edition: "2ed" } as Source;
+  const d = {
+    sources: [src("core", "rdzen"), src("ue", "fan"), old],
+    tiers: { rdzen: { rank: 3 }, starsze: { rank: 5 }, fan: { rank: 6 } }
+  } as unknown as DataIndex;
+  const stat = "| WW | US |\n|---|---|\n| 40 | 30 |";
+  it("rozdziela 4 ed., starsze edycje i profile BN", () => {
+    expect(sectionOf(e("core", "profesja"), d)).toBe("4ed");
+    expect(sectionOf(e("k2", "profesja"), d)).toBe("starsze");
+    expect(sectionOf({ ...e("core", "bn"), summary: stat }, d)).toBe("bn");
+    expect(sectionOf(e("k2", "profil-bn"), d)).toBe("bn");
+    expect(sectionOf(e("core", "bn"), d)).toBe("4ed");
+    expect(sectionOf({ ...e("core", "stworzenie"), summary: stat }, d)).toBe("4ed");
+  });
+  it("domyślnie pokazuje 4 ed., a bez niej pierwszą niepustą", () => {
+    expect(firstSection(bySection([e("k2", "lore"), e("core", "lore")], d))).toBe("4ed");
+    expect(firstSection(bySection([e("k2", "lore")], d))).toBe("starsze");
+  });
+  it("starsza edycja nie wypiera 4 ed., nawet fanowskiej", () => {
+    const a = { ...e("k2", "talent"), id: "a" };
+    const b = { ...e("ue", "talent"), id: "b" };
+    expect(resolveTopic([a, b], d, "hierarchia").id).toBe("b");
+    expect(resolveTopic([a, b], d, "kanon").id).toBe("b");
   });
 });

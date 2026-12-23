@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app, isSuperseded } from "../lib/app.svelte";
-  import EntryCard from "../components/EntryCard.svelte";
+  import EntryList from "../components/EntryList.svelte";
 
   let { id }: { id: string } = $props();
   const data = $derived(app.data!);
@@ -37,7 +37,7 @@
       {/if}
       <h3 class="sec">Powiązane wpisy</h3>
       {#if entries.length}
-        <div class="grid list">{#each entries as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
+        {#key id}<EntryList {entries} />{/key}
       {:else}
         <p class="muted small">Brak opracowanych wpisów – w przygotowaniu.</p>
       {/if}
@@ -52,7 +52,6 @@
   ul { list-style: none; margin: 0.2rem 0 0; padding-left: 0.9rem; }
   a.active { font-weight: 700; }
   .sec { margin: 1.2rem 0 0.5rem; }
-  .list { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
   @media (max-width: 860px) {
     .layout { grid-template-columns: 1fr; }
     aside { position: static; max-height: 40vh; }

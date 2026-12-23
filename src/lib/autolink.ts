@@ -7,7 +7,7 @@
 // na liście po etykiecie („Cechy:”, „Talenty:”, „Zaklęcia:”…), po słowie określającym rodzaj
 // („Cecha”, „talent”, „Stan”, „zaklęcie”…), przed wartością („Strach (2)”, „Broń +7”) albo w kolumnie
 // tabeli o takim nagłówku. Etykieta wskazuje też rodzaj, gdy ta sama nazwa ma kilka znaczeń.
-import { entryTier } from "./resolve";
+import { editionOf, entryTier, OLD_EDITION_PENALTY } from "./resolve";
 import type { DataIndex } from "./types";
 
 /** Formy wpisów, których nazwy linkujemy; kolejność = pierwszeństwo przy tej samej nazwie. */
@@ -176,7 +176,8 @@ export function buildLinker(data: Pick<DataIndex, "entries" | "sources" | "tiers
       if (!words.every((w) => CONNECTORS.has(w) || /^\p{Lu}/u.test(w))) continue;
       if (e.kind === "bn" && words.length < 2) continue;
     }
-    const r = data.tiers[entryTier(e, data)]?.rank ?? 99;
+    // Ta sama nazwa w kilku edycjach: odnośnik prowadzi do wpisu 4 ed.
+    const r = (data.tiers[entryTier(e, data)]?.rank ?? 99) + (editionOf(e, data) ? OLD_EDITION_PENALTY * 10 : 0);
     add(term, { key: `e:${e.id}`, href: `#/e/${e.id}`, title: e.title, kind: e.kind!, rank: k * 100 + r }, WEAK_KINDS.has(e.kind!));
   }
 

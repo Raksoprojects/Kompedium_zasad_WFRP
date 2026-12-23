@@ -2,6 +2,7 @@
   import { app, byId, isSuperseded, setContext, user } from "../lib/app.svelte";
   import { contextScore, tagLabel } from "../lib/context";
   import EntryCard from "../components/EntryCard.svelte";
+  import EntryList from "../components/EntryList.svelte";
   import PlaceSelect from "../components/PlaceSelect.svelte";
   import type { Entry } from "../lib/types";
 
@@ -21,7 +22,6 @@
       .map((e) => ({ e, s: contextScore(e, data, ctx.place, ctx.tags) }))
       .filter((x) => x.s > 0)
       .sort((a, b) => b.s - a.s || a.e.title.localeCompare(b.e.title, "pl"))
-      .slice(0, 30)
       .map((x) => x.e);
   });
 
@@ -51,9 +51,7 @@
     {/each}
   </div>
   {#if relevant.length}
-    <div class="grid list">
-      {#each relevant as e (e.id)}<EntryCard entry={e} compact />{/each}
-    </div>
+    <EntryList entries={relevant} limit={30} />
   {:else if ctx.place || ctx.tags.length}
     <p class="muted small">Brak opracowanych wpisów dla tego kontekstu (jeszcze).</p>
   {/if}
@@ -84,7 +82,6 @@
   .context h2 { margin: 0; }
   .between { justify-content: space-between; }
   .sits { margin: 0.6rem 0; }
-  .list { margin-top: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
   .sec { margin: 1.8rem 0 0.8rem; }
   .tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   .tile { display: flex; flex-direction: column; gap: 0.2rem; color: var(--text); transition: border-color 0.15s, transform 0.15s; }

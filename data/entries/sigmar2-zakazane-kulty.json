@@ -1,0 +1,99 @@
+[
+  {
+    "id": "sigmar2-zk-pomniejsze",
+    "title": "Pomniejsze i zakazane kulty Imperium",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kulty", "chaos"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Obok wielkich bogów są dziesiątki drobnych wyznań: duchy lokalne (**Bögenauer** – rzeka Bögen), aspekty bóstw (**Rhya-Dyrath**, patronka drzew owocowych w Reiklandzie, zach. Sudenlandzie i Averlandzie), zapomniani bogowie (wiedźmia bogini **Szarka**, niegdyś opiekunka zmarłych w Ostlandzie, wyparta przez Morra). Większość legalna, a ostrożni czczą „na wszelki wypadek”.\nZakazane kulty karane są śmiercią; wstępują do nich żądni władzy, zemsty i perwersji, ale też zrozpaczeni (matka wzywa Nurgla, gdy Shallya nie leczy dziecka; starzec modli się do Slaanesha o kobietę). Łatwe obietnice, cena: potępienie i śmierć.",
+    "refs": [
+      { "src": "sigmar2", "page": 116 }
+    ]
+  },
+  {
+    "id": "sigmar2-zk-zolty-kiel",
+    "title": "Kult Żółtego Kła – ludzie w służbie Rogatego Szczura",
+    "category": "religia",
+    "kind": "organizacja",
+    "tags": ["kulty", "skaveni", "kultyści", "śledztwo"],
+    "places": ["carroburg", "altdorf", "middenland", "reikland"],
+    "groups": ["skaveni", "kultysci-chaosu"],
+    "summary": "Przekonani, że Imperium upada (inwazja Archaona rozpaliła te myśli), chcą stać po stronie zwycięzców jako wybrańcy **Rogatego Szczura**.\n- **Symbol:** skaveński trójkąt z dłuższym, brudnożółtym dolnym bokiem; zakrzywiony sztylet-kieł (rytuały, zabójstwa). Oddani mają żółty tatuaż kła pod przedramieniem lub wybijają sobie ząb i noszą na sznurku.\n- **Zasięg:** zach. Middenland i płn. Reikland; centrum w **Carroburgu** (wysokie stanowiska we władzach), odłam w Altdorfie, agenci w Marienburgu i Bögenhafen, wpływy wśród piratów Dolnego Reiku.\n- **Metody:** cień, manipulacja, fałszywi kapłani i wielowarstwowa hierarchia; akty publicznego terroru, zabójcy (w Delberz niziołek-szczurołap zamordował na turnieju baronową **Chrobok**; wcześniej usunięto mu znaki kultu), winę zrzuca się na szanowane rody.\n- **Ukryty cel:** hierarchowie chcą po upadku Imperium odebrać władzę samym skavenom.\n- Brak prawdziwych kapłanów (tylko skaveny); bywają czarownicy i adepci mrocznej magii.\n**Zasady kultu** (pod karą tortur i śmierci): nie ujawniać istnienia; niszczyć dzieła Imperium lub obracać je przeciw twórcom; siać strach i rozpacz; co kwartał przy Morrslieb w pierwszej kwadrze złożyć w ofierze człowieka, elfa, krasnoluda lub niziołka – gdy brak ofiary, jest nią kultysta.",
+    "refs": [
+      { "src": "sigmar2", "page": 116, "pageEnd": 117 }
+    ]
+  },
+  {
+    "id": "sigmar2-zk-zolty-kiel-mg",
+    "title": "Żółty Kieł w kampanii",
+    "category": "mg",
+    "kind": "lore",
+    "tags": ["kulty", "śledztwo", "zaczepki-przygod"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Wróg na jedną sesję, serię lub całą kampanię: śledztwa, intrygi i spiski niezwiązane z wojną z Archaonem.",
+    "refs": [
+      { "src": "sigmar2", "page": 117 }
+    ],
+    "see": ["sigmar2-zk-zolty-kiel"]
+  },
+  {
+    "id": "sigmar2-przygoda-zk-rogata-dusza",
+    "title": "Przygoda: Rogata dusza",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "kultyści", "śledztwo", "skaveni"],
+    "places": ["carroburg", "middenland"],
+    "groups": [],
+    "summary": "Nocą w Carroburgu (Morrslieb blisko pierwszej kwadry) rybak błaga: „Zabrali mojego wnuka! Znajdźcie go, zanim pojawią się rogi!” – i pada martwy od rany kłutej; w dłoni żółty ząb na sznurku. Straż obojętna (przemytnik, pijak, hazardzista). Miejscowi: kochał wnuka **Heinza**; na łodzi ślady walki.\n**Prawda:** **Otto Bogdorf**, kultysta i ważna figura gildii rybaków, musi dostarczyć ofiarę albo sam nią zostanie; porwał Heinza, rybak zerwał mu symbol. Trzyma chłopca na łodzi i użyje go jako żywej tarczy. Ceremonia następnej nocy w piwnicy porzuconej gospody; przyjdą też skaveny.",
+    "refs": [
+      { "src": "sigmar2", "page": 117, "pageEnd": 118 }
+    ],
+    "see": ["sigmar2-zk-zolty-kiel"]
+  },
+  {
+    "id": "sigmar2-zk-ahalt",
+    "title": "Kult Ahalta Łaknącego – krwawi łowcy z Sollandu",
+    "category": "religia",
+    "kind": "organizacja",
+    "tags": ["kulty", "kultyści", "las"],
+    "places": ["wissenland", "sudenland", "averland"],
+    "groups": [],
+    "summary": "**Ahalt** – pradawny duch łowów i płodności, który nie uległ Taalowi i Rhyi. Po latach prześladowań uznany za wytępiony, przetrwał ponad tysiąclecie w ukryciu; nienawiść wypaczyła go w krwawą parodię dawnych obrzędów.\n- **Symbole:** skrwawiony sierp; wisielec (los kapłanów Taala i Rhyi); człowiek w ogniu (zemsta). W święta płoną chochoły, a w **Najświętsze Noce** kapłani wpychają więźniów do wielkiej kukły i ją podpalają.\n- **Zasięg:** od Górnego Solu (dawny Solland) po Wissenland i granice Sylvanii; nieliczny, ukryty w małych miastach i wsiach. Niedawny proces czarownic w Talabheim sugeruje ekspansję na północ.\n- **Działanie:** ci, co się zbliżą do prawdy (łowcy czarownic, kapłani Taala i Rhyi), giną od sierpa lub w chochole. Krew to płodność: ofiary w święta; rozumni są najcenniejsi – stają się zwierzyną w wielkim polowaniu **Czarnych Szat** (przywódców).\n**Zasady:** zwalczać i zabijać kapłanów Taala i Rhyi; cierpliwie i skrycie nawracać Południe, świadomie odmawiających zabijać; chronić braci choćby życiem; co miesiąc czcić krwią (choć kroplami własnej); żadnych kontaktów z demonami i nieumarłymi.",
+    "refs": [
+      { "src": "sigmar2", "page": 118, "pageEnd": 119 }
+    ]
+  },
+  {
+    "id": "sigmar2-zk-ahalt-mg",
+    "title": "Kult Ahalta w kampanii",
+    "category": "mg",
+    "kind": "lore",
+    "tags": ["kulty", "zaczepki-przygod"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Tajemniczy wróg jako odmiana od dobrze znanego Chaosu; dla bohaterów z wyższymi celami niż zarobek; tradycja sprzed Imperium to zagadka dla czarodziejów i uczonych, a dla kapłanów Taala i Rhyi – mocne przeżycie.",
+    "refs": [
+      { "src": "sigmar2", "page": 119 }
+    ],
+    "see": ["sigmar2-zk-ahalt"]
+  },
+  {
+    "id": "sigmar2-przygoda-zk-scharmbeck",
+    "title": "Przygoda: Scharmbeck w ogniu",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "kultyści", "śledztwo"],
+    "places": ["wissenland", "geschburg", "nuln"],
+    "groups": [],
+    "summary": "Przyjaciel BG (min. jeden wykształcony), **Hieronim Kaldehaus**, badacz z Nuln, pojechał do **Scharmbeck** badać kręgi głazów i obrzędy pamiętające czasy Imperatora Alberta. Trzy listy docierają naraz: (1) nieufni wieśniacy, baron **von Preiss** i czarcie głazy; (2) baron zaprosił go na święto – przełom w badaniach; (3) pośpieszny: odkrył prawdę mogącą wstrząsnąć historią religii, prosi o spotkanie w **Geschburgu**.\n**Prawda:** w Geschburgu śladu nie ma – **Czarne Szaty** złapały go pod Scharmbeck i złożyły w ofierze. Wieś kłamie, że tydzień temu wyjechał „chyba do Księstw Granicznych”; baron von Preiss przewodzi tutejszym Czarnym Szatom. Dociekliwi BG staną się następną ofiarą.",
+    "refs": [
+      { "src": "sigmar2", "page": 119 }
+    ],
+    "see": ["sigmar2-zk-ahalt"]
+  }
+]

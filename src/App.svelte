@@ -1,5 +1,6 @@
 <script lang="ts">
   import { app, loadData, route, setTheme, user } from "./lib/app.svelte";
+  import { sectionOf } from "./lib/resolve";
   import SearchPalette from "./components/SearchPalette.svelte";
   import BackNav from "./components/BackNav.svelte";
   import Start from "./views/Start.svelte";
@@ -46,6 +47,13 @@
   );
   const conflictCount = $derived(app.data?.entries.filter((e) => e.conflict).length ?? 0);
   const quick = $derived(app.data?.categories.filter((c) => c.quick) ?? []);
+  /** Liczba wpisów 4 ed. w kategorii (starsze edycje i statystyki BN są w osobnych zakładkach). */
+  const catCount = $derived.by(() => {
+    const n: Record<string, number> = {};
+    const d = app.data;
+    if (d) for (const e of d.entries) if (sectionOf(e, d) === "4ed") n[e.category] = (n[e.category] ?? 0) + 1;
+    return n;
+  });
   const groupsOfCats = $derived(
     app.data ? [...new Set(app.data.categories.map((c) => c.group))] : []
   );
@@ -83,7 +91,7 @@
       {#each app.data?.categories.filter((c) => c.group === g) ?? [] as c (c.id)}
         <a href="#/k/{c.id}" class:active={route.view === "k" && route.arg === c.id}>
           <span class="ic">{c.icon}</span> {c.label}
-          <span class="n">{app.data?.entries.filter((e) => e.category === c.id).length || ""}</span>
+          <span class="n">{catCount[c.id] ?? ""}</span>
         </a>
       {/each}
     {/each}

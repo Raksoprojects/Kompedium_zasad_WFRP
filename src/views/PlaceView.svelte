@@ -1,7 +1,7 @@
 <script lang="ts">
   import { app, isSuperseded, setContext, user } from "../lib/app.svelte";
   import { ancestors, descendants } from "../lib/context";
-  import EntryCard from "../components/EntryCard.svelte";
+  import EntryList from "../components/EntryList.svelte";
 
   let { id }: { id: string } = $props();
   const data = $derived(app.data!);
@@ -66,17 +66,17 @@
 
       <h3 class="sec">Wpisy o tym miejscu</h3>
       {#if direct.length}
-        <div class="grid list">{#each direct as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
+        {#key id}<EntryList entries={direct} />{/key}
       {:else}
         <p class="muted small">Brak opracowanych wpisów – w przygotowaniu.</p>
       {/if}
       {#if viaGroups.length}
         <h3 class="sec">Przez grupy działające tutaj</h3>
-        <div class="grid list">{#each viaGroups as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
+        {#key id}<EntryList entries={viaGroups} />{/key}
       {/if}
       {#if inherited.length}
         <h3 class="sec">Obowiązujące z regionów nadrzędnych</h3>
-        <div class="grid list">{#each inherited as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
+        {#key id}<EntryList entries={inherited} />{/key}
       {/if}
     {/if}
   </div>
@@ -90,7 +90,6 @@
   .tree li { margin: 0.15rem 0; }
   .tree a.active { font-weight: 700; }
   .sec { margin: 1.3rem 0 0.5rem; }
-  .list { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
   @media (max-width: 860px) {
     .layout { grid-template-columns: 1fr; }
     aside { position: static; max-height: 40vh; }
