@@ -150,11 +150,11 @@
     "tags": ["alchemia", "eliksiry"],
     "groups": ["magowie"],
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "7", "Typowe powiązania sympatyczne": "bluszcz, wino, mech", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "2 ed. – do konwersji na 4 ed." },
-    "summary": "Z siarką i ziołami – żółty eliksir kojący umysł: pijący wykonuje Test SW, sukces = −1 Punkt Obłędu.",
+    "summary": "Z siarką i ziołami – żółty eliksir kojący umysł: pijący wykonuje Test SW, sukces = −1 Punkt Stresu.",
     "refs": [
       { "src": "akademik", "page": 50, "from": "Krok 7: Elixir Salis" }
     ],
-    "see": ["akademik-eliksir-filozoficzny"]
+    "see": ["akademik-eliksir-filozoficzny", "stres-zasady"]
   },
   {
     "id": "mikstura-akademik-aqua-regia",
@@ -262,11 +262,11 @@
     "tags": ["alchemia", "eliksiry"],
     "groups": ["magowie"],
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "15", "Typowe powiązania sympatyczne": "kryształ, sowie oczy, eter", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "2 ed. – do konwersji na 4 ed." },
-    "summary": "Fioletowy eliksir, który przygotowuje umysł alchemika na odsłonięcie tajemnic świata: Problematyczny (−10) Test SW – sukces: trwale +5% SW; porażka: k10 Punktów Obłędu. Tylko raz.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
+    "summary": "Fioletowy eliksir, który przygotowuje umysł alchemika na odsłonięcie tajemnic świata: Problematyczny (−10) Test SW – sukces: trwale +5% SW; porażka: k10 Punktów Stresu. Tylko raz.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
       { "src": "akademik", "page": 51, "from": "Krok 15: Aqua Philosophorum" }
     ],
-    "see": ["akademik-eliksir-filozoficzny"]
+    "see": ["akademik-eliksir-filozoficzny", "stres-zasady"]
   },
   {
     "id": "mikstura-akademik-aqua-metallorum",
@@ -388,7 +388,7 @@
     "tags": ["czarowanie", "odporność na magię", "magia prosta"],
     "groups": ["magowie"],
     "facts": { "Tradycja": "magia pomniejsza (kontrzaklęcie)", "Poziom Mocy": "10", "Czas rzucania": "akcja połowiczna", "Składnik": "żywy komar (+1)", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "2 ed. – do konwersji na 4 ed." },
-    "summary": "Rzuć k10 i odejmij od rzutu na rzucanie zaklęcia-celu; jeśli spadnie poniżej PM, zaklęcie zawodzi.\n\nGdy zaklęcie zostaje rzucone, ciało rzucającego pochłania energię magiczną. Jego następną akcją musi być rzucenie zaklęcia – może dodać wyssaną magię do rzutu na rzucanie (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia (albo Punktów Obłędu, jeśli nie gracie z Zepsuciem), ile magii wyssał.",
+    "summary": "Rzuć k10 i odejmij od rzutu na rzucanie zaklęcia-celu; jeśli spadnie poniżej PM, zaklęcie zawodzi.\n\nGdy zaklęcie zostaje rzucone, ciało rzucającego pochłania energię magiczną. Jego następną akcją musi być rzucenie zaklęcia – może dodać wyssaną magię do rzutu na rzucanie (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia, ile magii wyssał.",
     "refs": [
       { "src": "akademik", "page": 53, "from": "Pomniejsze Wyssanie" }
     ],
@@ -444,7 +444,7 @@
     "tags": ["czarowanie", "odporność na magię", "magia prosta"],
     "groups": ["magowie"],
     "facts": { "Tradycja": "magia pomniejsza (kontrzaklęcie)", "Poziom Mocy": "20", "Czas rzucania": "akcja połowiczna", "Składnik": "słój pijawek (+2)", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "2 ed. – do konwersji na 4 ed." },
-    "summary": "Rzuć 2k10 i odejmij od rzutu na rzucanie zaklęcia-celu; poniżej PM – zawodzi.\n\nGdy zaklęcie zostaje rzucone, ciało rzucającego pochłania energię magiczną. Jego następną akcją musi być rzucenie zaklęcia – może dodać wyssaną magię do rzutu na rzucanie (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia (albo Punktów Obłędu, jeśli nie gracie z Zepsuciem), ile magii wyssał.",
+    "summary": "Rzuć 2k10 i odejmij od rzutu na rzucanie zaklęcia-celu; poniżej PM – zawodzi.\n\nGdy zaklęcie zostaje rzucone, ciało rzucającego pochłania energię magiczną. Jego następną akcją musi być rzucenie zaklęcia – może dodać wyssaną magię do rzutu na rzucanie (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia, ile magii wyssał.",
     "refs": [
       { "src": "akademik", "page": 53, "from": "Wyssanie" }
     ],
@@ -458,7 +458,7 @@
     "tags": ["czarowanie", "odporność na magię", "magia prosta"],
     "groups": ["magowie"],
     "facts": { "Tradycja": "magia pomniejsza (kontrzaklęcie)", "Poziom Mocy": "30", "Czas rzucania": "akcja połowiczna", "Składnik": "ząb wampira (+3)", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "2 ed. – do konwersji na 4 ed." },
-    "summary": "Rzuć 3k10 i odejmij od rzutu na rzucanie zaklęcia lub rytuału-celu; poniżej PM – zawodzi.\n\nGdy zaklęcie zostaje rzucone, ciało rzucającego pochłania energię magiczną. Jego następną akcją musi być rzucenie zaklęcia – może dodać wyssaną magię do rzutu na rzucanie (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia (albo Punktów Obłędu, jeśli nie gracie z Zepsuciem), ile magii wyssał.",
+    "summary": "Rzuć 3k10 i odejmij od rzutu na rzucanie zaklęcia lub rytuału-celu; poniżej PM – zawodzi.\n\nGdy zaklęcie zostaje rzucone, ciało rzucającego pochłania energię magiczną. Jego następną akcją musi być rzucenie zaklęcia – może dodać wyssaną magię do rzutu na rzucanie (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia, ile magii wyssał.",
     "refs": [
       { "src": "akademik", "page": 53, "from": "Większe Wyssanie" }
     ],

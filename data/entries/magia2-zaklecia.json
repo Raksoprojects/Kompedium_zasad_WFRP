@@ -233,11 +233,11 @@
     "places": [],
     "groups": ["magowie"],
     "facts": { "Tradycja": "Tradycja Metalu", "PZ": "8", "Zasięg": "Dotyk", "Cel": "1 istota rozumna (nie ty, nie zwierzę)", "Czas": "Natychmiastowy", "Składnik": "strona z księgi napisanej przez szaleńca", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "poziom mocy 23; czas rzucania: 10 minut; składnik (+3)" },
-    "summary": "Ryzykowne leczenie obłędu: wykonaj Test Splatania Magii. Sukces – cel pozbywa się **jednego zaburzenia psychicznego**; porażka – dostaje nowe (w oryginale ±1k10 Punktów Obłędu, których 4 ed. nie ma).",
+    "summary": "Ryzykowne leczenie obłędu: wykonaj Test Splatania Magii. Sukces – cel traci **1k10 Punktów Stresu**; porażka – zyskuje **1k10 Punktów Stresu**.",
     "refs": [
       { "src": "magia2", "page": 145 }
     ],
-    "see": ["tradycja-metalu"]
+    "see": ["tradycja-metalu", "stres-zasady"]
   },
   {
     "id": "magia2-tlumienie-magii",
@@ -413,11 +413,11 @@
     "places": [],
     "groups": ["magowie"],
     "facts": { "Tradycja": "Tradycja Śmierci", "PZ": "5", "Zasięg": "Dotyk", "Cel": "grób, krypta albo zwłoki", "Czas": "1 rok", "Składnik": "ziemia z rozkopanego grobu", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "poziom mocy 10; czas rzucania: 1 minuta; składnik (+2)" },
-    "summary": "Kto zbezcześci zwłoki lub okradnie grób, otrzymuje **1 Punkt Zepsucia** i przez tydzień **−10 do Inteligencji, Siły Woli i Ogłady** (w oryginale zamiast Zepsucia 1 Punkt Obłędu).",
+    "summary": "Kto zbezcześci zwłoki lub okradnie grób, otrzymuje **1 Punkt Stresu** i przez tydzień **−10 do Inteligencji, Siły Woli i Ogłady**.",
     "refs": [
       { "src": "magia2", "page": 154 }
     ],
-    "see": ["tradycja-smierci"]
+    "see": ["tradycja-smierci", "stres-zasady"]
   },
   {
     "id": "magia2-lodowaty-uscisk-smierci",

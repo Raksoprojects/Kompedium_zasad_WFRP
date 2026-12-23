@@ -38,11 +38,11 @@
     "places": [],
     "groups": [],
     "facts": { "Cena 2 ed.": "300 zk", "Obc.": "0", "Dostępność": "Egzotyczna", "Trudność przygotowania": "Wymagający (+0) Test Rzemiosła (Aptekarz)", "Cena składników": "połowa ceny", "Czas przygotowania": "k10 godzin", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Punkty Obłędu o połowę na 1k10 minut; potem SW −10 albo +1 PO" },
-    "summary": "Jasnoniebieski płyn w szklanej fiolce, który na k10 minut **uspokaja szaleńca**: objawy zaburzeń psychicznych ustępują o połowę. Po ustaniu działania Problematyczny (−10) Test **Siły Woli**; porażka to nawrót cięższy niż przed wypiciem.",
+    "summary": "Jasnoniebieski płyn w szklanej fiolce, który na k10 minut **uspokaja szaleńca**: objawy Przypadłości ustępują o połowę. Po ustaniu działania Problematyczny (−10) Test **Siły Woli**; porażka to nawrót cięższy niż przed wypiciem.",
     "refs": [
       { "src": "zbroj2", "page": 70 }
     ],
-    "see": ["zbroj2-mikstury-warzenie"]
+    "see": ["zbroj2-mikstury-warzenie", "stres-przypadlosci"]
   },
   {
     "id": "zbroj2-lek-na-wszelkie-zlo",
@@ -113,11 +113,11 @@
     "places": [],
     "groups": [],
     "facts": { "Edycja": "Konwersja z 2 ed." },
-    "summary": "Skutek nieudanej odtrutki (medyk go nie zna).\n\n| k100 | Efekt |\n|---|---|\n| 01–20 | **Tfu, gorzkie!** Bezużyteczny i medyk o tym wie. |\n| 21–40 | **Całkiem niezłe!** Nie działa, liczy się jak porcja alkoholu. |\n| 41–60 | **Środek usypiający:** zwala z nóg na k10 godzin. |\n| 61–80 | **Odrobina rtęci dla zdrowia:** chory dostaje zaburzeń umysłu (w 2 ed. Punkt Obłędu). |\n| 81–00 | **Zemsta konowała:** trucizna; Test Odporności albo k10 Żywotności (ignoruje Wytrzymałość i PP). |",
+    "summary": "Skutek nieudanej odtrutki (medyk go nie zna).\n\n| k100 | Efekt |\n|---|---|\n| 01–20 | **Tfu, gorzkie!** Bezużyteczny i medyk o tym wie. |\n| 21–40 | **Całkiem niezłe!** Nie działa, liczy się jak porcja alkoholu. |\n| 41–60 | **Środek usypiający:** zwala z nóg na k10 godzin. |\n| 61–80 | **Odrobina rtęci dla zdrowia:** chory dostaje 1 Punkt Stresu. |\n| 81–00 | **Zemsta konowała:** trucizna; Test Odporności albo k10 Żywotności (ignoruje Wytrzymałość i PP). |",
     "refs": [
       { "src": "zbroj2", "page": 71 }
     ],
-    "see": ["zbroj2-odtrutka-pacjenta", "zbroj2-lek-na-wszelkie-zlo"]
+    "see": ["zbroj2-odtrutka-pacjenta", "zbroj2-lek-na-wszelkie-zlo", "stres-zasady"]
   },
   {
     "id": "zbroj2-pocalunek-dworki",
@@ -278,11 +278,11 @@
     "places": [],
     "groups": [],
     "facts": { "Cena 2 ed.": "80 zk", "Obc.": "0", "Dostępność": "Rzadka", "Trudność przygotowania": "Łatwy (+40) Test Rzemiosła (Truciciel)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Odp lub 2 PO; +5 Odp przez 24 h" },
-    "summary": "Alchemiczna rtęć, lek „na wszystko od bólu brzucha po nieszczęśliwą miłość”, z napadami szału, a czasem śmiercią jako skutkiem ubocznym. Dawka wymaga Testu **Odporności**; porażka to zaburzenia umysłu (w 2 ed. 2 Punkty Obłędu). Daje **+5 do następnego Testu Odporności** przeciw chorobie lub truciźnie w ciągu 24 godzin.",
+    "summary": "Alchemiczna rtęć, lek „na wszystko od bólu brzucha po nieszczęśliwą miłość”, z napadami szału, a czasem śmiercią jako skutkiem ubocznym. Dawka wymaga Testu **Odporności**; porażka to 2 Punkty Stresu. Daje **+5 do następnego Testu Odporności** przeciw chorobie lub truciźnie w ciągu 24 godzin.",
     "refs": [
       { "src": "zbroj2", "page": 74 }
     ],
-    "see": ["zbroj2-trucizny-lore"]
+    "see": ["zbroj2-trucizny-lore", "stres-zasady"]
   },
   {
     "id": "zbroj2-lubczyk",
@@ -383,10 +383,10 @@
     "places": [],
     "groups": [],
     "facts": { "Cena 2 ed.": "35 zk", "Obc.": "0", "Dostępność": "Rzadka", "Trudność przygotowania": "Trudny (−20) Test Rzemiosła (Truciciel)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Odp −20; SW dziennie, PO i Żw" },
-    "summary": "Ślina wściekłego psa; w jedzeniu lub na ostrzu niemal pewna śmierć, która może się rozprzestrzeniać. Trudny (−20) Test **Odporności** albo wścieklizna: codziennie Test **Siły Woli**, porażka to pogłębienie obłędu i −1 Żywotności; przy 0 śmierć. Po sześciu porażkach bluźnierczy szał. Kto zetknie się ze śliną chorego: Trudny (−20) Test Odporności albo zaraża się – ginęły całe rodziny.",
+    "summary": "Ślina wściekłego psa; w jedzeniu lub na ostrzu niemal pewna śmierć, która może się rozprzestrzeniać. Trudny (−20) Test **Odporności** albo wścieklizna: codziennie Test **Siły Woli**, porażka to +1 Punkt Stresu i −1 Żywotności; przy 0 śmierć. Po sześciu porażkach bluźnierczy szał. Kto zetknie się ze śliną chorego: Trudny (−20) Test Odporności albo zaraża się – ginęły całe rodziny.",
     "refs": [
       { "src": "zbroj2", "page": 74 }
     ],
-    "see": ["zbroj2-trucizny-lore"]
+    "see": ["zbroj2-trucizny-lore", "stres-zasady"]
   }
 ]
