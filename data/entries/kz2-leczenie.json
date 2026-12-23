@@ -1,0 +1,18 @@
+[
+  {
+    "id": "kz2-leczenie-obledu",
+    "title": "Leczenie obłędu – operacja na mózgu i medykamenty (2 ed.)",
+    "category": "urazy",
+    "kind": "zasada",
+    "spoiler": false,
+    "tags": ["leczenie", "chirurgia", "psychologia", "stres", "aptekarstwo"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Punkty Obłędu; testy Wymagający, Trudny, Bardzo Trudny (−30); składniki 2k10 zk; nieudana operacja −10 Int" },
+    "summary": "Metody eksperymentalne i niebezpieczne. Uzupełniają magię i cuda (cud Shallyi „Leczenie obłędu”).\n\n## Operacja\n\nWymaga Umiejętności **Leczenie** i Talentu **Chirurgia**, trwa 1k10 godzin i sprowadza pacjenta do **0 Żywotności** (kroi się żywy mózg); potem zdrowieje normalnie. Trudność wybiera medyk:\n\n| Test Leczenia | Efekt udanego Testu |\n|---|---|\n| Wymagający (+0) | −1 Punkt Stresu |\n| Trudny (−20) | −1k10 Punktów Stresu |\n| Bardzo Trudny (−30) | wyleczona jedna Przypadłość |\n\n**Nieudana operacja (k100)**\n\n| k100 | Skutek |\n|---|---|\n| 01–20 | **To prawdziwy sukces!** Nic nie daje, ale pacjent przeżywa. |\n| 21–40 | **To nie będzie bolało.** +1k10 Punktów Stresu. |\n| 41–60 | **Och, nóż mi się omsknął…** −10 do Inteligencji. |\n| 61–80 | **Nie lubię, gdy się tak rzucają!** Test Odporności: porażka to śmierć, sukces +1k10 Punktów Stresu i −10 do Inteligencji. |\n| 81–00 | **Mamy krwotok!** Operacja się udała, ale pacjent zmarł. |\n\n## Medykamenty\n\nZioła i mikstury nie leczą, tylko na krótko tłumią objawy. Dawka wymaga Narzędzi (Aptekarza), składników za **2k10 zk**, 1k10 godzin pracy i **Bardzo Trudnego (−30)** Testu **Rzemiosła (Aptekarz)**. Sukces tłumi objawy na tydzień. Po porażce rzuć k100 (medyk i tak jest przekonany, że lek działa):\n\n| k100 | Skutek |\n|---|---|\n| 01–20 | **Tfu, ale gorzkie!** Bezużyteczny i medyk to widzi. |\n| 21–40 | **Całkiem niezłe!** Działa jak porcja alkoholu. |\n| 41–60 | **Środek usypiający.** Sen na 1k10 godzin. |\n| 61–80 | **Odrobina rtęci dla zdrowia.** +1 Punkt Stresu. |\n| 81–00 | **Zemsta konowała.** Trucizna: Test Odporności, porażka to utrata 1k10 Żywotności bez względu na Wytrzymałość. |",
+    "refs": [
+      { "src": "kz2", "page": 219, "pageEnd": 220 }
+    ],
+    "see": ["zbawienie2-cud-leczenie-obledu", "talent-chirurgia", "stres-zasady"]
+  }
+]

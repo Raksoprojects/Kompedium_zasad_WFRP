@@ -1,0 +1,34 @@
+[
+  {
+    "id": "lf1-profesja-bydlokrad",
+    "title": "Bydłokrad",
+    "category": "profesje",
+    "kind": "profesja",
+    "spoiler": false,
+    "tags": ["profesje", "przestępstwo", "dzicz", "zwierzęta"],
+    "places": [],
+    "groups": ["lotry", "ludzie"],
+    "facts": { "Klasa": "Łotry", "Rasy": "człowiek", "Ścieżka": "Pastuch (Brąz 1) → Bydłokrad (Brąz 3) → Koniokrad (Srebro 1) → Herszt Bydłokradów (Srebro 2)", "Zarabianie": "Skradanie (Wieś)", "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)", "Oryginał 2 ed.": "WW +10, US +10, Odp +10, SW +5, Żyw +3; wstępne: Banita, Kłusownik, Pasterz; wyjściowe: Banita, Handlarz niewolników" },
+    "summary": "*Kradniesz bydło i owce i sprzedajesz je, zanim właściciel się obejrzy.*\n\n**1. Pastuch** – Brąz 1\n- **Cechy:** Zwinność, Siła, Wytrzymałość\n- **Umiejętności:** Atletyka, Broń Zasięgowa (Unieruchamiająca), Opieka nad Zwierzętami, Oswajanie, Percepcja, Powożenie, *Skradanie (Wieś)*, Sztuka Przetrwania\n- **Talenty:** Chodu!, Posłuch u Zwierząt, Przestępca, Włóczykij\n- **Wyposażenie:** 10 metrów liny, latarnia\n\n**2. Bydłokrad** – Brąz 3\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Biała (Podstawowa), Intuicja, Nawigacja, Plotkowanie, Targowanie, Unik\n- **Talenty:** Etykieta (Przestępcy), Obieżyświat, Wyczucie Kierunku, Z Bata\n- **Wyposażenie:** koń i wóz, broń ręczna\n\n**3. Koniokrad** – Srebro 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Jeździectwo (Konie), Przekupstwo, Tresura (Pies), Wycena\n- **Talenty:** Urodzony w Siodle, Woltyżerka, Łapówkarz, Żyłka Handlowa\n- **Wyposażenie:** koń wierzchowy z rzędem, pies pasterski, dwóch pomocników\n\n**4. Herszt Bydłokradów** – Srebro 2\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Wiedza (Lokalna)\n- **Talenty:** Groźny, Intrygant, Nos do Kłopotów, Zimna krew\n- **Wyposażenie:** kryjówka z zagrodami, banda złodziei bydła\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej. *Poziomy 3–4 ułożone przy konwersji.*\n\nZyskowny, ale bardzo ryzykowny fach: za kradzież bydła grozi śmierć lub okaleczenie. W odróżnieniu od innych wiejskich przestępców bydłokradzi nie mają sympatii chłopów, bo rzadko działają w rodzinnych stronach i okradają małe, niestrzeżone gospodarstwa. Mieszkają z dala od ludzi, zarobek wydają w mieście.",
+    "refs": [
+      { "src": "lf1", "page": 24 }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana", "kmg-hr-024-status"]
+  },
+  {
+    "id": "lf1-profesja-hipnotyzer",
+    "title": "Hipnotyzer",
+    "category": "profesje",
+    "kind": "profesja",
+    "spoiler": false,
+    "tags": ["profesje", "rozrywka", "psychika", "leczenie"],
+    "places": ["imperium"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed. (jeden etap)", "Oryginał 2 ed.": "Int +15, SW +10, Żyw +2; Hipnoza, Wykrywanie magii" },
+    "summary": "*Masz dar uspokajania i usypiania umysłów.* Krótki fach bez poziomów: ścieżki w 4 ed. brak, to dodatek do profesji artysty, medyka lub szarlatana.\n\nW Starym Świecie hipnoza służy rozrywce i leczeniu nerwic, nałogów (alkohol i inne) oraz chorób umysłu. Poza nielicznymi szarlatanami hipnotyzerzy nie udają, że znają tajniki rozumu – mówią tylko, że umieją złagodzić niektóre dolegliwości.\n\n- **Sztuka:** hipnoza oraz wyczuwanie magii (to drugie tylko u osób ze zmysłem magii)\n- **Wyposażenie:** srebrny wisiorek\n- **Skąd się przychodzi:** artyści cyrkowi, medycy; **dokąd się odchodzi:** artyści cyrkowi, medycy, szarlatani",
+    "refs": [
+      { "src": "lf1", "page": 26 }
+    ],
+    "see": ["lf3-umiejetnosci-spoleczne", "kz2-leczenie-obledu"]
+  }
+]
