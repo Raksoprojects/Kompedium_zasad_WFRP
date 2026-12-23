@@ -1,0 +1,100 @@
+[
+  {
+    "id": "bestie2-szaman-plemienny",
+    "title": "Szaman plemienny (profesja)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["czarowanie", "religijne", "dzicz"],
+    "groups": ["zielonoskorzy", "ogry"],
+    "facts": { "Klasa": "Uczeni", "Rasy": "ludy plemienne, ogry, zielonoskórzy (BN)", "Ścieżka": "Uczeń Szamana (Brąz 1) → Szaman (Brąz 3) → Wielki Szaman (Srebro 2) → Wódz-Szaman (Srebro 5)", "Zarabianie": "Występy (Śpiew)", "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)", "Oryginał 2 ed.": "Uczeń szamana (WW +5, US +5, Odp +5, Zr +5, Int +10, SW +10, Ogd +10; Żyw +2, Mag +1) → Szaman (+10 WW/US, +5 K, +10 Odp/Zr, +15 Int, +20 SW, +15 Ogd; Żyw +4, Mag +2) → Wielki szaman (+15 WW/US, +10 K, +15 Odp/Zr, +20 Int, +25 SW, +20 Ogd; A +1, Żyw +6, Mag +3)" },
+    "summary": "*Pośredniczysz między plemieniem a światem duchów; tylko ty wiesz, jakiej ofiary chcą przodkowie.*\n\nU barbarzyńców, ogrów i niemal wszystkich zielonoskórych szamani często są zastępcami wodzów. Uczniowie nierzadko popadają w obłęd i są dręczeni przez przesądnych krewniaków, a przed gniewem plemienia chroni ich tylko szaman. Szamani proszą duchy totemu i przodków o przychylność, co wymaga ofiar. Wielcy szamani doradzają wodzom, czasem sami nimi zostają i muszą zwalczać rywali.\n\n**1. Uczeń Szamana** – Brąz 1\n- **Cechy:** Zręczność, Inteligencja, Siła Woli\n- **Umiejętności:** Jeździectwo (dowolne), *Występy (Śpiew)*, Leczenie, Wiedza (Teologia), Plotkowanie, Charyzma, Splatanie Magii, Percepcja, Intuicja, Język (dowolny)\n- **Talenty:** Magia Prosta, Morderczy Atak, Ogłuszenie, Mówca\n- **Wyposażenie:** kociołek, instrument muzyczny\n\n**2. Szaman** – Brąz 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Język (Magiczny), Występy (Gawędziarstwo), Występy (Taniec), Zastraszanie, Wiedza (dowolna), Modlitwa\n- **Talenty:** Krasomówstwo, Błogosławieństwo (duchy przodków i totemu), Zmysł Magii, Percepcja Magiczna\n- **Wyposażenie:** lusterko\n\n**3. Wielki Szaman** – Srebro 2\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Opanowanie, Sztuka Przetrwania, Wiedza (Duchy)\n- **Talenty:** Inwokacja (duchy przodków i totemu), Nieustraszony, Odporność Psychiczna, Żelazna Wola\n- **Wyposażenie:** magiczny przedmiot, uczeń\n\n**4. Wódz-Szaman** – Srebro 5\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Broń Biała (Podstawowa), Odporność\n- **Talenty:** Posłuch u Zwierząt, Groźny, Wódz, Szycha\n- **Wyposażenie:** świta wojowników, własny namiot lub jaskinia z ołtarzem duchów\n\n*Kursywą* – Umiejętność Zarabiania. *Poziom 4 ułożony przy konwersji.*\n\n**Zaklęcia:** magia duchów (szamani plemienni) – zob. powiązane wpisy. **Wyjścia z 2 ed.:** Knuj, Siłacz (z Szamana), Wódz (z Wielkiego Szamana).",
+    "refs": [
+      { "src": "bestie2", "page": 80 }
+    ],
+    "see": ["profesja-szamanka", "bestie2-zaklety-kostur", "bestie2-ogien-zemsty", "bestie2-glos-duchow", "bestie2-odegnanie-ducha-choroby", "bestie2-koszmarny-sen", "bestie2-tarcza-duchow"]
+  },
+  {
+    "id": "bestie2-zaklety-kostur",
+    "title": "Zaklęty kostur",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["zielonoskorzy", "ogry"],
+    "facts": { "Tradycja": "Magia Duchów (szamani plemienni)", "PZ": "2", "Zasięg": "dotyk", "Cel": "drewniany kostur", "Czas": "Bonus z SW Rund", "Składnik": "kropla krwi", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wymagany poziom mocy 5" },
+    "summary": "Zwykły drewniany kij staje się na chwilę magiczną bronią o obrażeniach równych Bonusowi z Siły; przeciw istotom eterycznym ma zaletę **Druzgocząca**.",
+    "refs": [
+      { "src": "bestie2", "page": 81 }
+    ],
+    "see": ["bestie2-szaman-plemienny", "profesja-szamanka"]
+  },
+  {
+    "id": "bestie2-ogien-zemsty",
+    "title": "Ogień zemsty",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["zielonoskorzy", "ogry"],
+    "facts": { "Tradycja": "Magia Duchów (szamani plemienni)", "PZ": "5", "Zasięg": "36 metrów", "Cel": "1", "Czas": "natychmiastowy", "Składnik": "2 miedziane monety", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wymagany poziom mocy 8" },
+    "summary": "Magiczny pocisk o obrażeniach +4; przeciw istotom eterycznym +6.",
+    "refs": [
+      { "src": "bestie2", "page": 81 }
+    ],
+    "see": ["bestie2-szaman-plemienny", "profesja-szamanka"]
+  },
+  {
+    "id": "bestie2-glos-duchow",
+    "title": "Głos duchów",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["zielonoskorzy", "ogry"],
+    "facts": { "Tradycja": "Magia Duchów (szamani plemienni)", "PZ": "6", "Zasięg": "szaman", "Cel": "sojusznicy w promieniu 12 metrów", "Czas": "1 minuta", "Składnik": "talizman plemienia", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wymagany poziom mocy 11" },
+    "summary": "Przodkowie przemawiają przez szamana. On i sojusznicy w promieniu 12 metrów zadają +1 obrażeń i mają +10 do Testów przeciw Strachowi.",
+    "refs": [
+      { "src": "bestie2", "page": 81 }
+    ],
+    "see": ["bestie2-szaman-plemienny", "profesja-szamanka"]
+  },
+  {
+    "id": "bestie2-odegnanie-ducha-choroby",
+    "title": "Odegnanie ducha choroby",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["zielonoskorzy", "ogry"],
+    "facts": { "Tradycja": "Magia Duchów (szamani plemienni)", "PZ": "6", "Zasięg": "dotyk", "Cel": "1 chory", "Czas": "natychmiastowy (rzucanie 1 minuta)", "Składnik": "kubek świeżo stopionego śniegu", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wymagany poziom mocy 13" },
+    "summary": "Szaman wykonuje Test **Siły Woli**; sukces wypędza ducha choroby, a przy co najmniej +2 PS pacjent natychmiast zdrowieje. Nie działa na zmarłych.",
+    "refs": [
+      { "src": "bestie2", "page": 81 }
+    ],
+    "see": ["bestie2-szaman-plemienny", "profesja-szamanka"]
+  },
+  {
+    "id": "bestie2-koszmarny-sen",
+    "title": "Koszmarny sen",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["zielonoskorzy", "ogry"],
+    "facts": { "Tradycja": "Magia Duchów (szamani plemienni)", "PZ": "7", "Zasięg": "dowolny", "Cel": "śpiąca ofiara", "Czas": "do następnego spotkania (rzucanie 1 minuta)", "Składnik": "lalka przedstawiająca ofiarę", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wymagany poziom mocy 15" },
+    "summary": "Śpiąca ofiara widzi we śnie swoją śmierć. Gdy następnym razem zobaczy szamana, wykonuje **Problematyczny (−10)** Test Grozy.",
+    "refs": [
+      { "src": "bestie2", "page": 81 }
+    ],
+    "see": ["bestie2-szaman-plemienny", "profesja-szamanka"]
+  },
+  {
+    "id": "bestie2-tarcza-duchow",
+    "title": "Tarcza duchów",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["zielonoskorzy", "ogry"],
+    "facts": { "Tradycja": "Magia Duchów (szamani plemienni)", "PZ": "8", "Zasięg": "12 metrów", "Cel": "sojusznicy w zasięgu", "Czas": "Bonus z SW ÷ 2 (w górę) Rund (rzucanie 2 Rundy)", "Składnik": "kieł olbrzymiego dzika", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wymagany poziom mocy 20" },
+    "summary": "Duchy osłaniają sojuszników w promieniu 12 metrów: każdy może raz na Rundę przerzucić nieudane parowanie lub unik.",
+    "refs": [
+      { "src": "bestie2", "page": 81 }
+    ],
+    "see": ["bestie2-szaman-plemienny", "profesja-szamanka"]
+  }
+]

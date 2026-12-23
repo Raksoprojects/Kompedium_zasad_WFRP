@@ -1,0 +1,84 @@
+[
+  {
+    "id": "bestie2-furia-chaosu",
+    "title": "Furia Chaosu",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["chaos", "strach"],
+    "groups": ["demony", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 35, US 0, K 41, Odp 36, Zr 44, Int 30, SW 42, Ogd 15; A 1, Żyw 12, Sz 4(6)" },
+    "summary": "Dzikie, skrzydlate demony, które nie służą żadnemu z Mrocznych Bóstw. Walczą długimi szponami i kłami, bez broni. Są z natury tchórzliwe: atakują tylko w grupie i wybierają słabszych, najchętniej samotnych wędrowców. Cenią każdą chwilę w Starym Świecie, więc nie ryzykują starcia z kimś większym. W grupie ich gwałtowność nie zna granic.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | - | 41 | 36 | 34 | 44 | 39 | 30 | 42 | 15 | 14 |\n\n**Cechy:** Broń +8, Demoniczny (8+), Latanie (60), Niestabilny, Strach (2), Widzenie w Ciemności\n**Opcjonalne:** Mutacja (w 2 ed. 50% szans na jedną)\n**Talenty:** Oburęczność, Żelazna Wola\n**Umiejętności:** Percepcja, Unik, Język (Demoniczny), Język (Mroczna Mowa)",
+    "refs": [
+      { "src": "bestie2", "page": 83 }
+    ],
+    "see": ["bestie2-demony-przekonania"]
+  },
+  {
+    "id": "bestie2-siewca-zarazy",
+    "title": "Siewca zarazy Nurgla",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["chaos", "choroba", "strach"],
+    "groups": ["demony", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 45, US 0, K 41, Odp 47, Zr 40, Int 30, SW 44, Ogd 11; A 1, Żyw 12, Sz 4" },
+    "summary": "Demony Nurgla podobne do ohydnie zmutowanych ludzi trawionych chorobami: blade, wzdęte brzuchy, otwarte wrzody sączące cuchnące płyny. Walczą bronią i pazurami, a wokół nich unosi się chmara much.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | - | 41 | 47 | 30 | 40 | 35 | 30 | 44 | 11 | 16 |\n\n**Cechy:** Broń +8, Demoniczny (8+), Niestabilny, Strach (2), Widzenie w Ciemności, Wymiot, Zaraza\n**Talenty:** Morderczy Atak, Oburęczność, Żelazna Wola\n**Umiejętności:** Percepcja, Unik, Język (Demoniczny), Język (Mroczna Mowa)\n\n**Zasady specjalne**\n- **Wymiot zarazy:** co drugą Rundę Siewca może zwymiotować na przeciwnika (w 2 ed. obrażenia o Sile 3). Trafiony wykonuje Test **Odporności**; porażka oznacza zarażenie chorobą.\n- **Rój much:** walczący z Siewcą wręcz ma −10 do Walki Wręcz.\n- **Zakażenie:** rany zadane przez Siewcę grożą infekcją.",
+    "refs": [
+      { "src": "bestie2", "page": 83, "pageEnd": 84 }
+    ],
+    "see": ["bestie2-demony-przekonania"]
+  },
+  {
+    "id": "bestie2-driada",
+    "title": "Driada – opis",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["dzicz", "walka"],
+    "groups": ["lesne-elfy"],
+    "summary": "Piękne i niebezpieczne duchy drzew z prastarych lasów, przede wszystkim Athel Loren. Wyglądają jak elfki lub kobiety o zielonkawej albo brązowej skórze, a w walce zmieniają się w przerażające, poskręcane istoty podobne do drzew. Są porywcze i zagadkowe: potrafią z uznaniem skomentować elegancką broń lub celne trafienie przeciwnika, a chwilę później urwać mu głowę.",
+    "refs": [
+      { "src": "bestie2", "page": 85 }
+    ],
+    "see": ["stworzenie-elven-driada", "bestie2-driady-opowiesci", "we-stw-driady"]
+  },
+  {
+    "id": "bestie2-drzewiec",
+    "title": "Drzewiec – opis",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["dzicz", "walka", "strach"],
+    "groups": ["lesne-elfy"],
+    "summary": "Wysokie, potężne istoty przypominające chodzące drzewa. Większość mieszkańców Starego Świata ma je za legendę, a nieliczni, którzy coś o nich wiedzą, mówią o nich z szacunkiem i lękiem. Walczą pięściami.",
+    "refs": [
+      { "src": "bestie2", "page": 85, "pageEnd": 86 }
+    ],
+    "see": ["stworzenie-elven-drzewiec-tree-kin", "stworzenie-elven-drzewiec-treeman", "bestie2-drzewce-opowiesci"]
+  },
+  {
+    "id": "bestie2-poltergeist",
+    "title": "Poltergeist",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["strach", "cmentarze"],
+    "groups": ["nieumarli"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 22, US 0, K 30, Odp 30, Zr 45, Int 31, SW 18, Ogd 30; A 1, Żyw 14, Sz 6" },
+    "summary": "Zwany też stukaczem. Przypomina ducha, ale jest dużo bardziej złośliwy: uwielbia straszyć żywych i z nich drwić. Uczeni wciąż spierają się, dlaczego jedne dusze wracają jako duchy, a inne jako poltergeisty.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 22 | - | 30 | 30 | 35 | 45 | 40 | 31 | 18 | 30 | 10 |\n\n**Cechy:** Eteryczny, Ożywieniec, Widzenie w Ciemności\n**Umiejętności:** Charyzma, Percepcja, Skradanie, Język (dowolny)\n\n**Zasady specjalne**\n- **Niematerialne psoty:** może poruszyć nietrzymany przez nikogo przedmiot o Obc. do 10 na odległość do 12 metrów, otwierać drzwi i przewracać większe rzeczy (w 2 ed. o Obc. do 50) w promieniu 24 metrów.\n- **Niewidzialność:** może pozostawać niewidzialny.\n- Nie ma ataku. Zranić go może tylko broń magiczna lub zaklęcie.",
+    "refs": [
+      { "src": "bestie2", "page": 86, "pageEnd": 87 }
+    ],
+    "see": ["bestie2-duchy-natura"]
+  },
+  {
+    "id": "bestie2-zjawa",
+    "title": "Zjawa",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["strach", "cmentarze"],
+    "groups": ["nieumarli"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 42, US 0, K 40, Odp 43, Zr 42, Int 18, SW 18, Ogd 30; A 2, Żyw 20, Sz 6" },
+    "summary": "Dusze uwięzione w świecie żywych przez klątwę lub złamaną przysięgę. Niektóre układają się z żywymi w nadziei, że ci pomogą im zaznać spokoju. Większość to jednak oszalałe z bólu złe duchy, które od lat tkwią między życiem a śmiercią ze świadomością, że same sprowadziły na siebie ten los. Atakują z czystej nienawiści, zwykle z zaskoczenia, wyłaniając się ze ścian.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 42 | - | 40 | 43 | 32 | 42 | 37 | 18 | 18 | 30 | 13 |\n\n**Cechy:** Broń +8, Eteryczny, Groza (2), Ożywieniec, Widzenie w Ciemności\n**Umiejętności:** Percepcja, Skradanie, Język (dowolny)\n\n**Zasady specjalne**\n- **Lodowaty dotyk:** atak (Broń +8) ignoruje Punkty Pancerza i nie można go sparować, można go tylko unikać. Trafiony wykonuje Test **Siły Woli**; porażka oznacza paraliż na 1 Rundę.\n- **Niewidzialność:** może pozostawać niewidzialna.\n- Zranić ją może tylko broń magiczna lub zaklęcie.",
+    "refs": [
+      { "src": "bestie2", "page": 87 }
+    ],
+    "see": ["bestie2-widma-natura"]
+  }
+]

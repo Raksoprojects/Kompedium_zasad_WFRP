@@ -1,0 +1,94 @@
+[
+  {
+    "id": "bestie2-elfi-korsarz",
+    "title": "Elfi korsarz – opis",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["walka", "podróż wodna"],
+    "groups": ["mroczne-elfy"],
+    "summary": "Korsarze nazywają siebie Druchii i podobno są wygnańcami z Ulthuanu. Żeglarze, którzy przeżyli spotkanie z nimi, powtarzają, że przypominają elfy, lecz są od nich znacznie okrutniejsi: świetnie wyszkoleni wojownicy rozkoszujący się krwią i cierpieniem. Noszą łuskowe pancerze zdolne zatrzymać nawet silne ciosy. Na morzu lubią szybko podpływać do statku; bywa, że napadają też na porty i nadmorskie osady, a część mieszkańców biorą w łańcuchach do niewoli. Skąd ich nienawiść – uczeni nie wiedzą.",
+    "refs": [
+      { "src": "bestie2", "page": 87 }
+    ],
+    "see": ["stworzenie-elven-korsarz-czarnej-arki", "bestie2-elfi-korsarze-opowiesci"]
+  },
+  {
+    "id": "bestie2-harpia",
+    "title": "Harpia – opis",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["dzicz", "strach"],
+    "groups": ["chaos"],
+    "summary": "Rzadkie latające drapieżniki, prawie nieobecne w cywilizowanych stronach Starego Świata. Żyją w górach Północy, zwykle blisko wybrzeża, gdzie łatwiej o żer. Mają błoniaste, nietoperze skrzydła, a ciała częściowo pokryte piórami. Walczą szponami.",
+    "refs": [
+      { "src": "bestie2", "page": 90 }
+    ],
+    "see": ["stworzenie-elven-harpia", "bestie2-harpie-opowiesci"]
+  },
+  {
+    "id": "bestie2-hobgoblin",
+    "title": "Hobgoblin",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["walka", "trucizny", "walka konna"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 31, US 36, K 33, Odp 37, Zr 29, Int 25, SW 27, Ogd 20; A 1, Żyw 10, Sz 4" },
+    "summary": "Jedna z ras zielonoskórych: więksi i silniejsi od goblinów, a niektórzy dorównują siłą orkom, choć w odróżnieniu od nich są szczupli i żylaści. Hodują olbrzymie wilki i często na nich jeżdżą.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 31 | 36 | 33 | 37 | 19 | 29 | 24 | 25 | 27 | 20 | 11 |\n\n**Cechy:** Broń +7, Pancerz (1), Widzenie w Ciemności, Wrogość (w 2 ed. Nienawiść, gdy sprowokowany – Test Siły Woli)\n**Opcjonalne:** Strzelanie (Krótki Łuk)\n**Talenty:** Szybkie Przeładowanie, Strzał Przebijający, Włóczykij, Woltyżerka\n**Umiejętności:** Jeździectwo (Wilki), Opieka nad Zwierzętami, Percepcja, Skradanie, Sztuka Przetrwania, Rzemiosło (Trucicielstwo), Wiedza (Zielonoskórzy), Wspinaczka, Język (Gobliński)\n**Wyposażenie:** broń jednoręczna, tarcza albo druga broń, krótki łuk, skórznia\n\n**Trucizna kervalt:** hobgoblińscy wojownicy zatruwają nią ostrza. Kto został zraniony, wykonuje **Wymagający (+0) Test Odporności**; porażka oznacza utratę dodatkowych 2 punktów Żywotności.",
+    "refs": [
+      { "src": "bestie2", "page": 91 }
+    ],
+    "see": ["bestie2-hobgobliny"]
+  },
+  {
+    "id": "bestie2-jastrzab-bojowy",
+    "title": "Jastrząb bojowy – opis",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["dzicz", "walka"],
+    "groups": ["lesne-elfy"],
+    "summary": "Wielkie ptaki drapieżne o rozpiętości skrzydeł sięgającej 6 metrów, niekiedy dosiadane jak latające wierzchowce. Spotykane w Athel Loren. Szpony mają długie i ostre jak sztylety.",
+    "refs": [
+      { "src": "bestie2", "page": 91, "pageEnd": 92 }
+    ],
+    "see": ["stworzenie-elven-wojenny-jastrzab", "bestie2-jastrzebie-bojowe-opowiesci", "we-stw-wojenny-jastrzab"]
+  },
+  {
+    "id": "bestie2-jednorozec",
+    "title": "Jednorożec – opis",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["dzicz", "magiczne"],
+    "groups": ["lesne-elfy"],
+    "summary": "Przypomina wspaniałego rumaka z długim, spiralnym rogiem na czole – to jego główna broń. Jednorożce są wyjątkowo inteligentne i niemal bezbłędnie wyczuwają dobro i zło w duszach napotkanych istot. Nikt nigdy żadnego nie poskromił.",
+    "refs": [
+      { "src": "bestie2", "page": 92 }
+    ],
+    "see": ["stworzenie-elven-jednorozec", "bestie2-jednorozce-opowiesci", "we-stw-jednorozce"]
+  },
+  {
+    "id": "bestie2-krasnolud-chaosu",
+    "title": "Krasnolud Chaosu – opis",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["chaos", "walka", "czarowanie"],
+    "groups": ["chaos"],
+    "summary": "Potomkowie klanów, które przed tysiącami lat zawędrowały na Pustkowia Chaosu. Spaczeni i pełni nienawiści do krewniaków, służą nowemu bogu – Hashutowi, Ojcu Ciemności. Nie znają litości, podbijają i zniewalają napotkane ludy. Sprzymierzają się jedynie z hobgoblinami i wolą, by ktoś inny walczył za nich.",
+    "refs": [
+      { "src": "bestie2", "page": 92 }
+    ],
+    "see": ["stworzenie-wojch-wojownik-krasnoludow-chaosu", "bestie2-krasnoludy-chaosu", "bestie2-byko-centaur", "bestie2-hobgoblin"]
+  },
+  {
+    "id": "bestie2-byko-centaur",
+    "title": "Byko-centaur – opis",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["chaos", "walka", "strach"],
+    "groups": ["chaos"],
+    "summary": "Hybrydy krasnoluda i czworonożnej bestii, fanatyczni wyznawcy Hashuta i trzon elitarnych oddziałów szturmowych Krasnoludów Chaosu. Walczą bronią dwuręczną i jednoręczną.",
+    "refs": [
+      { "src": "bestie2", "page": 92, "pageEnd": 93 }
+    ],
+    "see": ["stworzenie-wojch-byczy-centaur-niezmodyfikowany", "bestie2-krasnolud-chaosu", "bestie2-krasnoludy-chaosu"]
+  }
+]
