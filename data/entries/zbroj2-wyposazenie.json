@@ -7,8 +7,8 @@
     "tags": ["pancerz"],
     "places": [],
     "groups": [],
-    "facts": { "Grupa": "Miękka skóra (ćwiekowana)", "Cena": "Cena 2 ed.: 10–30 zk za element", "Obc.": "1", "Dostępność": "Ograniczona", "Kara": "–", "Lokacja": "głowa / korpus / ramiona / nogi", "PP": "2", "Zalety i Wady": "–", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "PZ 1 (komplet 2); hełm 10, kaftan 20, kurta 30, nogawice 20, skórznia 90 zk; Obc. 10/40/50/20, komplet 160" },
-    "summary": "Skórznia nabijana ćwiekami, guzami lub kółkami; z dodatkowymi pasami skóry chroniącymi kółka przed wilgocią i uszkodzeniem zwie się ją **brygantyną** (nie daje to więcej ochrony). Nie nosi się jej pod cięższym pancerzem, ale elementy można mieszać (np. kurta z ćwiekowanymi rękawami i kaftan kolczy na korpusie).\n\n| Element | Lokacja | PP | Obc. | Cena 2 ed. |\n|---|---|---|---|---|\n| hełm | głowa | 2 | 1 | 10 zk |\n| kaftan | korpus | 2 | 1 | 20 zk |\n| kurta | korpus, ramiona | 2 | 1 | 30 zk |\n| nogawice | nogi | 2 | 1 | 20 zk |\n\nDostępność: Ograniczona (pełny komplet Rzadka). Kara: brak. Ochrona jak miękka skóra, przy kilkakrotnie wyższej cenie 2 ed.; pełny komplet (90 zk) dawał w 2 ed. 2 PZ.",
+    "facts": { "Grupa": "Miękka skóra (ćwiekowana)", "Cena": "15 s–2 ZK 5 s za element", "Obc.": "1", "Dostępność": "Ograniczona", "Kara": "–", "Lokacja": "głowa / korpus / ramiona / nogi", "PP": "2", "Zalety i Wady": "–", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "PZ 1 (komplet 2); hełm 10, kaftan 20, kurta 30, nogawice 20, skórznia 90 zk; Obc. 10/40/50/20, komplet 160", "Cena kampanii": "2–6 ZK za element" },
+    "summary": "Skórznia nabijana ćwiekami, guzami lub kółkami; z dodatkowymi pasami skóry chroniącymi kółka przed wilgocią i uszkodzeniem zwie się ją **brygantyną** (nie daje to więcej ochrony). Nie nosi się jej pod cięższym pancerzem, ale elementy można mieszać (np. kurta z ćwiekowanymi rękawami i kaftan kolczy na korpusie).\n\n| Element | Lokacja | PP | Obc. | Cena | Cena kampanii |\n|---|---|---|---|---|---|\n| hełm | głowa | 2 | 1 | 15 s | 2 ZK |\n| kaftan | korpus | 2 | 1 | 1 ZK 10 s | 4 ZK 5 s |\n| kurta | korpus, ramiona | 2 | 1 | 2 ZK 5 s | 6 ZK |\n| nogawice | nogi | 2 | 1 | 1 ZK 10 s | 4 ZK 5 s |\n\nPrzelicznik z 2 ed. (Cena / Cena kampanii): pancerz skórzany ×0,077 / ×0,21.\n\nDostępność: Ograniczona (pełny komplet Rzadka). Kara: brak. Ochrona jak miękka skóra, przy kilkakrotnie wyższej cenie; pełny komplet (7 ZK; kampania: 19 ZK) dawał w 2 ed. 2 PZ.",
     "refs": [
       { "src": "zbroj2", "page": 17 }
     ],
@@ -22,8 +22,8 @@
     "tags": ["pancerz", "nuln"],
     "places": ["nuln"],
     "groups": [],
-    "facts": { "Grupa": "Łuskowa", "Cena": "Cena 2 ed.: 30–300 zk za element", "Obc.": "1–3", "Dostępność": "Rzadka", "Kara": "−10 Zręczność, −1 Szybkość", "Lokacja": "głowa / korpus / ramiona / nogi", "PP": "3", "Zalety i Wady": "–", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "PZ 3 (komplet 4); czepiec 30, kaftan 150, koszulka i kolczuga 225, z rękawami 300, nogawice 75, komplet 360 zk; Obc. 50/260/340/400/470/130, komplet 600" },
-    "summary": "Stosunkowo **nowy pancerz z Nuln**: próba dania lepszej ochrony niż kolczuga. Zbudowany jak ona, lecz z metalowych płytek różnej wielkości, przypominających gadzie łuski. Zbyt ciężki, by wkładać go pod kolczugę lub płyty; łączy się tylko ze skórzaną zbroją (nie ćwiekowaną). Pełny komplet obejmuje skórznię.\n\n**Kara za dowolny element:** −10 do Zręczności i −1 do Szybkości.\n\n| Element | Lokacja | PP | Obc. | Cena 2 ed. |\n|---|---|---|---|---|\n| czepiec | głowa | 3 | 1 | 30 zk |\n| kaftan | korpus | 3 | 3 | 150 zk |\n| koszulka | korpus, ramiona | 3 | 3 | 225 zk |\n| kolczuga łuskowa | korpus, nogi | 3 | 3 | 225 zk |\n| z rękawami | korpus, ramiona, nogi | 3 | 3 | 300 zk |\n| nogawice | nogi | 3 | 3 | 75 zk |\n\nDostępność: Rzadka. Cały komplet (360 zk) dawał w 2 ed. 4 PZ.",
+    "facts": { "Grupa": "Łuskowa", "Cena": "1 ZK 5 s–14 ZK za element", "Obc.": "1–3", "Dostępność": "Rzadka", "Kara": "−10 Zręczność, −1 Szybkość", "Lokacja": "głowa / korpus / ramiona / nogi", "PP": "3", "Zalety i Wady": "–", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "PZ 3 (komplet 4); czepiec 30, kaftan 150, koszulka i kolczuga 225, z rękawami 300, nogawice 75, komplet 360 zk; Obc. 50/260/340/400/470/130, komplet 600", "Cena kampanii": "8–40 ZK za element" },
+    "summary": "Stosunkowo **nowy pancerz z Nuln**: próba dania lepszej ochrony niż kolczuga. Zbudowany jak ona, lecz z metalowych płytek różnej wielkości, przypominających gadzie łuski. Zbyt ciężki, by wkładać go pod kolczugę lub płyty; łączy się tylko ze skórzaną zbroją (nie ćwiekowaną). Pełny komplet obejmuje skórznię.\n\n**Kara za dowolny element:** −10 do Zręczności i −1 do Szybkości.\n\n| Element | Lokacja | PP | Obc. | Cena | Cena kampanii |\n|---|---|---|---|---|---|\n| czepiec | głowa | 3 | 1 | 1 ZK 5 s | 8 ZK |\n| kaftan | korpus | 3 | 3 | 7 ZK | 20 ZK |\n| koszulka | korpus, ramiona | 3 | 3 | 10 ZK | 30 ZK |\n| kolczuga łuskowa | korpus, nogi | 3 | 3 | 10 ZK | 30 ZK |\n| z rękawami | korpus, ramiona, nogi | 3 | 3 | 14 ZK | 40 ZK |\n| nogawice | nogi | 3 | 3 | 3 ZK 10 s | 20 ZK |\n\nPrzelicznik z 2 ed. (Cena / Cena kampanii): łuskowa ×0,045 / kampania: wartości dobrane między kolczugą a płytą.\n\nDostępność: Rzadka. Cały komplet (16 ZK; kampania: 60 ZK) dawał w 2 ed. 4 PZ.",
     "refs": [
       { "src": "zbroj2", "page": 18, "pageEnd": 22 }
     ],
@@ -37,7 +37,7 @@
     "tags": ["pancerz", "zimno"],
     "places": ["norska", "kislev"],
     "groups": [],
-    "facts": { "Grupa": "Futro", "Cena": "Cena 2 ed.: 30 zk", "Obc.": "2", "Dostępność": "Rzadka", "Kara": "−10 Zręczność, −1 Szybkość", "Lokacja": "korpus, ramiona, nogi", "PP": "2", "Zalety i Wady": "nie łączy się z innym pancerzem (poza hełmem)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Cena 30 zk; Obc. 80; korpus, ręce, nogi; PZ 2; Rzadka" },
+    "facts": { "Grupa": "Futro", "Cena": "2 ZK 5 s", "Obc.": "2", "Dostępność": "Rzadka", "Kara": "−10 Zręczność, −1 Szybkość", "Lokacja": "korpus, ramiona, nogi", "PP": "2", "Zalety i Wady": "nie łączy się z innym pancerzem (poza hełmem)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Cena 30 zk; Obc. 80; korpus, ręce, nogi; PZ 2; Rzadka", "Cena kampanii": "6 ZK" },
     "summary": "Grube, sztywne skóry zwierząt (białe niedźwiedzie, wilki, groźniejsze bestie), noszone już tylko przez Norsmenów. Poza ochroną **grzeje**. Dostępna, lecz rzadko noszona – ciężka, a w cieplejszym klimacie nie do wytrzymania.\n\n**Kara:** −10 do Testów Zręczności i −1 do Szybkości. Nie łączy się z żadnym innym pancerzem poza osłoną głowy.",
     "refs": [
       { "src": "zbroj2", "page": 18 }
@@ -52,7 +52,7 @@
     "tags": ["broń biała", "nieumarli"],
     "places": ["nehekhara"],
     "groups": ["nieumarli"],
-    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Chwyt": "jednoręczna", "Cena": "1 ZK", "Obc.": "1", "Dostępność": "Rzadka", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Powolna", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Cena 10 zk; Obc. 50; zwykła; Siła S; powolny; rzadka; najlepsza jakość +1 obrażeń" },
+    "facts": { "Kategoria": "Biała – Podstawowa", "Umiejętność": "Broń Biała (Podstawowa)", "Chwyt": "jednoręczna", "Cena": "2 ZK", "Obc.": "1", "Dostępność": "Rzadka", "Długość": "Średnia", "Obrażenia": "+BS+4", "Zalety i Wady": "Powolna", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Cena 10 zk; Obc. 50; zwykła; Siła S; powolny; rzadka; najlepsza jakość +1 obrażeń", "Cena kampanii": "1 ZK 15 s" },
     "summary": "Sierpowaty miecz Królów Grobowców: prosta klinga ok. 30 cm na długiej rękojeści przechodzi w ok. 60 cm zakrzywionego ostrza siecznego na zewnątrz. Walczy się nim jedną ręką, ale kształt i długość spowalniają. Egzemplarz najlepszej jakości zadaje +1 Obrażeń.",
     "refs": [
       { "src": "zbroj2", "page": 31 }
@@ -82,7 +82,7 @@
     "tags": ["broń dwuręczna", "ulryk", "rycerze"],
     "places": ["middenheim"],
     "groups": ["kult-ulryka"],
-    "facts": { "Kategoria": "Biała – Dwuręczna", "Umiejętność": "Broń Biała (Dwuręczna)", "Chwyt": "dwuręczna", "Cena": "3 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Długość": "Długa", "Obrażenia": "+BS+6 (w Szarży +BS+7)", "Zalety i Wady": "Druzgocząca, Wyśmienita, Ciężka", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Cena 40 zk; Obc. 300; osobna kategoria; Siła S+1 (S+2 w szarży); ciężki, druzgoczący; rzadka" },
+    "facts": { "Kategoria": "Biała – Dwuręczna", "Umiejętność": "Broń Biała (Dwuręczna)", "Chwyt": "dwuręczna", "Cena": "8 ZK", "Obc.": "3", "Dostępność": "Rzadka", "Długość": "Długa", "Obrażenia": "+BS+6 (w Szarży +BS+7)", "Zalety i Wady": "Druzgocząca, Wyśmienita, Ciężka", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Cena 40 zk; Obc. 300; osobna kategoria; Siła S+1 (S+2 w szarży); ciężki, druzgoczący; rzadka", "Cena kampanii": "7 ZK" },
     "summary": "Święta broń rycerzy Zakonu Białego Wilka: doskonale wyważony, jednym zamachem kruszy pancerz i kości. Wymaga długiego treningu i skupienia; **uczyć się nim walczyć mogą tylko rycerze i mistrzowie zakonu** (w 2 ed. osobna zdolność). Każdy jest kunsztownie wykuty, poświęcony i najlepszej jakości.\n\nW Szarży Obrażenia rosną do **+BS+7**.",
     "refs": [
       { "src": "zbroj2", "page": 36 }

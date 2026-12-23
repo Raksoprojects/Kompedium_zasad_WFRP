@@ -107,7 +107,7 @@
     "tags": ["maści", "leczenie", "rany"],
     "places": ["martwe-wrota"],
     "groups": [],
-    "facts": { "Edycja": "Konwersja z 2 ed.", "Cena": "5 zk (tubka, 2 użycia)", "Obciążenie": "0", "Oryginał 2 ed.": "+1k10+2 Żywotności; test rzemiosła (aptekarstwo) Bardzo Trudny (−30); 5 zk" },
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Cena": "10 s (tubka, 2 użycia)", "Obciążenie": "0", "Oryginał 2 ed.": "+1k10+2 Żywotności; test rzemiosła (aptekarstwo) Bardzo Trudny (−30); 5 zk; cena 5 zk", "Cena kampanii": "1 ZK 10 s (tubka, 2 użycia)" },
     "summary": "Leczniczy specyfik ze sklepu Grossów w Martwych Wrotach. Rany posmarowane maścią goją się nadzwyczaj szybko: ranny **natychmiast odzyskuje 1k10+2 Żywotności**, nawet gdy jest ciężko ranny. Tubka starcza na 2 użycia.\n\nSamodzielne przyrządzenie (po poznaniu przepisu) wymaga udanego Bardzo Trudnego (−30) Testu Rzemiosła (Aptekarstwo); porażka daje bezużyteczną maź.",
     "refs": [
       { "src": "azgal2", "page": 31 }
@@ -258,7 +258,8 @@
     "tags": ["ranald", "ceny", "cennik", "złodzieje"],
     "places": ["martwe-wrota"],
     "groups": [],
-    "summary": "| Towar | Cena | Towar | Cena |\n|---|---|---|---|\n| Krótki łuk | 5 zk | Lewak | 3 zk |\n| Rapier | 15 zk | Nóż/gwiazdka do rzucania | 3 zk |\n| Sieć | 2 zk | Strzały (5) | 1 s |\n| Sztylet | 15 s | Bukłak skórzany | 10 s |\n| Hubka i krzesiwo | 1 zk | Kaptur lub maska | 10 s |\n| Kołek | 3 s | Mikstura lecznicza | 4 zk |\n| Lina, 20 m | 10 s | Łom | 5 s |\n| Obciążone kości* | 5 zk | Odtrutki | 2 zk |\n| Płaszcz | 3 zk | Relikwia Ranalda | 4 zk |\n| Sakiewka | 4 s | Sakwa | 1 zk |\n| Szpadel | 1 zk | Napar leczniczy | 5 p |\n| Worek | 1 zk | Wytrych najlepszej jakości | 90 zk |\n| Zamek dobrej jakości | 9 zk | Zestaw do charakteryzacji | 5 zk |\n| Znaczone karty* | 10 zk | Czarny lotos | 25 zk |\n| Grzybki Szalonego Kapelusznika | 20 zk | Jad mantikory | 60 zk |\n| Korzeń mandragory | 20 zk | Ślina chimery | 140 zk |\n\n*Ułatwia Test Hazardu o jeden stopień.",
+    "facts": {  },
+    "summary": "| Towar | Cena | Cena kampanii | Towar | Cena | Cena kampanii |\n|---|---|---|---|---|---|\n| Krótki łuk | 3 ZK | 1 ZK 14 s | Lewak | 1 ZK | 1 ZK 2 s |\n| Rapier | 5 ZK | 13 ZK 15 s | Nóż/gwiazdka do rzucania | 18 s | 7 s |\n| Sieć | 1 ZK 10 s | 2 ZK 6 s | Strzały (5) | 2 s | 4 s |\n| Sztylet | 16 s | 11 s | Bukłak skórzany | 1 s 8 p | 3 s 6 p |\n| Hubka i krzesiwo | 4 s 2 p | 6 s | Kaptur lub maska | 5 s | 10 s |\n| Kołek | 1 s | 7 p | Mikstura lecznicza | 10 s | 1 ZK 10 s |\n| Lina, 20 m | 17 s | 1 ZK 5 s | Łom | 2 s 6 p | 5 s |\n| Obciążone kości* | 11 s | 2 ZK 5 s | Odtrutki | 3 ZK | 4 ZK 16 s |\n| Płaszcz | 10 s | 1 ZK 19 s | Relikwia Ranalda | 9 s | 1 ZK 15 s |\n| Sakiewka | 4 p | 1 s 2 p | Sakwa | 7 s | 7 s |\n| Szpadel | 8 s | 1 s 10 p | Napar leczniczy | 1 p | 2 p |\n| Worek | 7 s | 7 s | Wytrych najlepszej jakości | 8 ZK | 12 ZK |\n| Zamek dobrej jakości | 1 ZK | 4 ZK | Zestaw do charakteryzacji | 6 s 6 p | 18 s |\n| Znaczone karty* | 1 ZK | 4 ZK 10 s | Czarny lotos | 20 ZK | 30 ZK |\n| Grzybki Szalonego Kapelusznika | 5 ZK | 5 ZK | Jad mantikory | 7 ZK | 10 ZK |\n| Korzeń mandragory | 1 ZK | 1 ZK | Ślina chimery | 15 ZK | 20 ZK |\n\nPrzelicznik z 2 ed. (Cena / Cena kampanii): sprzęt i osobliwości ×0,11 / ×0,45; pojemniki ×0,33 / ×0,33; mikstury i zioła ×0,1 / ×0,3; narzędzia ×0,087 / ×0,13; trucizny ×0,11 / ×0,16; pozycje znane z 4 ed. wprost z cennika.\n\n*Ułatwia Test Hazardu o jeden stopień.",
     "refs": [
       { "src": "azgal2", "page": 34 }
     ],
@@ -331,8 +332,8 @@
     "tags": ["broń", "broń biała", "rzemiosło"],
     "places": ["martwe-wrota"],
     "groups": [],
-    "facts": { "Edycja": "Konwersja z 2 ed.", "Cena": "500 zk", "Obciążenie": "3", "Oryginał 2 ed.": "broń dwuręczna najlepszej jakości, druzgoczący, bez cechy powolny; 500 zk, miesiąc pracy" },
-    "summary": "Dwuręczny topór kuty według sekretu przekazanego Siegfriedowi przez ojca, wyważony lepiej niż imperialne. Najlepsza jakość, Zaleta **Druzgocząca** i **bez Wady** typowej dla broni dwuręcznej (nie jest Powolny). Obrażenia i Zasięg jak Topór dwuręczny z podstawki. Siegfried wykuwa go tylko zaufanym, około miesiąca, za 500 zk.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Cena": "100 ZK", "Obciążenie": "3", "Oryginał 2 ed.": "broń dwuręczna najlepszej jakości, druzgoczący, bez cechy powolny; 500 zk, miesiąc pracy; cena 500 zk", "Cena kampanii": "85 ZK" },
+    "summary": "Dwuręczny topór kuty według sekretu przekazanego Siegfriedowi przez ojca, wyważony lepiej niż imperialne. Najlepsza jakość, Zaleta **Druzgocząca** i **bez Wady** typowej dla broni dwuręcznej (nie jest Powolny). Obrażenia i Zasięg jak Topór dwuręczny z podstawki. Siegfried wykuwa go tylko zaufanym, około miesiąca, za 100 ZK (kampania: 85 ZK).",
     "refs": [
       { "src": "azgal2", "page": 38 }
     ],
