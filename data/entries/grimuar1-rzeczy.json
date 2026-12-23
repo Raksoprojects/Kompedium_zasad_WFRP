@@ -1,0 +1,126 @@
+[
+  {
+    "id": "grimuar1-kula-prorokow",
+    "title": "Kula Proroków – klucz do bezpieczeństwa przy Czarnej Arce",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": true,
+    "tags": ["artefakty", "skaveni", "spaczeń", "legendy"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 1 ed." },
+    "summary": "Kryształowa kula z kawałkiem surowego spaczenia w środku. Gdy w pobliżu jest Arca Chaotis, żarzy się czarnym blaskiem: im bliżej skrzyni, tym mocniej, z oddalaniem gaśnie – można nią Arkę odnaleźć.\n\nUżywać jej umieją tylko **Szarzy Prorocy**. Chroni posiadacza przed błyskawicami otwartej Arki, choć dookoła sieją one zniszczenie.",
+    "refs": [
+      { "src": "grimuar1", "page": 67 }
+    ],
+    "see": ["liczmistrz2-arca-chaotis"]
+  },
+  {
+    "id": "grimuar1-spaczpergamin",
+    "title": "Spaczpergamin – zwój nagłej starości",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["artefakty", "skaveni", "spaczeń", "magiczne"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "odczyt 1 runda; cel do 12 m, promień 4 m; test SW albo śmierć ze starości; ratunek: Punkt Przeznaczenia" },
+    "summary": "Zwój ze skóry zdartej z żywej istoty, zakonserwowanej spaczeniem i zapisanej spaczeniowym atramentem. Potrafią go użyć **Mnisi Zarazy** o statusie bohaterów.\n\n**Użycie:** rozwinięcie i odczytanie to cała Runda. W następnej czytający wskazuje wroga lub grupę w zasięgu **12 m**; działa w promieniu **4 m** od wybranego punktu (nie dalej niż 12 m od czytającego).\n\n**Skutek:** wszystkie żywe istoty w obszarze wykonują Wymagający (+0) Test **Siły Woli**. Porażka: gwałtownie i nieodwracalnie się starzeją i po chwili umierają jako zgrzybiali starcy. Można wydać Punkt Przeznaczenia.",
+    "refs": [
+      { "src": "grimuar1", "page": 66 }
+    ]
+  },
+  {
+    "id": "grimuar1-spaczamulet",
+    "title": "Spaczamulet – amulet wbijany w ciało skavena",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["artefakty", "skaveni", "spaczeń", "protezy"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "+10 do testów SW przeciw magii; raz dziennie powtórzenie nieudanego rzutu" },
+    "summary": "Barwny kamień, klejnot lub kawałek metalu ze spaczeniem, „żywy”: ciepły, miękki, poruszający się. Wbijany w ciało (często w głowę), sterczy jak ćwiek. Noszą go tylko najważniejsi skaveni.\n\n- **Zastępuje utracony narząd** (np. oko, ucho) i działa równie dobrze.\n- **+10 do Testów Siły Woli** przeciw magicznemu atakowi.\n- **Raz dziennie** skaven może powtórzyć dowolny nieudany Test.",
+    "refs": [
+      { "src": "grimuar1", "page": 66, "pageEnd": 66 }
+    ]
+  },
+  {
+    "id": "grimuar1-spaczeliksir",
+    "title": "Skaveński spaczeliksir bojowy",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "spoiler": false,
+    "tags": ["mikstury", "eliksiry", "skaveni", "spaczeń"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "K6: brak; +20 SW w testach magii; nienawiść; szaleństwo; Sz, I, A ×2 (K6=1 śmierć); 2K6 godzin" },
+    "summary": "Napój z oczyszczonego spaczenia i rzadkich ingrediencji, tylko dla przywódców (ma go ok. 5% skaveńskich bohaterów i czarowników). Działa **2K6 godzin**.\n\n| K6 | Skutek dla skavena |\n|---|---|\n| 1 | nic |\n| 2 | +20 do Siły Woli w Testach związanych z magią |\n| 3 | Nienawiść do każdego nie-skavena; natychmiast atakuje takich w pobliżu |\n| 4 | podatność na Szał Bojowy (1 ed.: „podatny na szaleństwo”) |\n| 5–6 | podwojona Szybkość i Inicjatywa, podwójne ataki; na początku każdej Rundy K6 – wynik 1 to śmierć |\n\n(Tabela 1 ed. kończy się na wyniku 5; 6 przypisano do niego.)\n\n**Nie-skaven:** Wymagający (+0) Test **Odporności**; porażka – śmierć. Sukces – potworny ból i obniżenie wszystkich Cech przez K4 godziny (1 ed. nie podaje o ile; proponowane −10).",
+    "refs": [
+      { "src": "grimuar1", "page": 66, "pageEnd": 67 }
+    ]
+  },
+  {
+    "id": "grimuar1-spaczgranat",
+    "title": "Spaczgranat (kula spaczognia)",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "spoiler": false,
+    "tags": ["broń zasięgowa", "skaveni", "spaczeń", "ogień", "materiały wybuchowe"],
+    "places": [],
+    "groups": ["skaveni"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Grupa": "Miotana albo Proca", "Obrażenia": "+8", "Cechy": "Wybuch 4", "Oryginał 1 ed.": "promień 4 m, K3 obrażeń z S 4, podpala wszystko" },
+    "summary": "Szklana kula z fosforyzującą, smolistą cieczą, która zapala się w zetknięciu z powietrzem. Rzucana ręką lub z procy (zasięg jak kamienia z procy, a z ręki jak innej broni miotanej).\n\nPo rozbiciu lepka, płonąca maź rozpryskuje się w promieniu **4 m**. Każdy w obszarze otrzymuje **K3 trafienia** o Obrażeniach +8 i stan **Podpalenie**; przedmioty zaczynają płonąć.",
+    "refs": [
+      { "src": "grimuar1", "page": 66 }
+    ],
+    "see": ["rs-bron-spaczeniowa"]
+  },
+  {
+    "id": "grimuar1-mniejszy-kamien-ziemi",
+    "title": "Mniejszy Kamień Ziemi – związany żywiołak",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["artefakty", "żywiołaki", "magiczne"],
+    "places": [],
+    "groups": ["magowie"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "raz dziennie, 2 PM; 3 zadania: 1. pewne, 2. 60%, 3. 30%; żywiołak Sz 3, WW 27, US 27, S 3, Wt 3, Żw 27, I 27, A 3, reszta 27" },
+    "summary": "Kawałek granitu wielkości pięści pokryty runami ziemi. W kamieniu siedzi mały żywiołak (u Wernera Silbermanna – Gorrr’ummraoorr). Magię rozpoznaje Test Inteligencji kogoś z Talentem Wykrywanie Magii lub Percepcja Magiczna.\n\n**Przyzwanie:** raz dziennie, tylko ktoś władający magią – Akcja i Wymagający (+0) Test **Języka (Magicznego)**.\n\n**Trzy zadania**, wydane naraz (z podaną kolejnością, inaczej ustala ją MG) albo po kolei:\n1. zawsze wykonane;\n2. udane tylko przy 01–60 na K100, inaczej żywiołak odchodzi do następnego dnia;\n3. udane tylko przy 01–30.\n\nRozkaz niewykonalny lub grożący zniszczeniem sprawia, że żywiołak znika do jutra.\n\n**Żywiołak:** Sz 3, WW 27, US 27, S 30, Wt 30, I 27, Zw 27, Int 27, SW 27, Żyw 12; 3 ataki (+7).",
+    "refs": [
+      { "src": "grimuar1", "page": 77, "pageEnd": 77 }
+    ]
+  },
+  {
+    "id": "grimuar1-orkowie-rozkazy-i-spotkania",
+    "title": "Orcza banda – wykonywanie rozkazów i nagłe spotkanie (tabele)",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["zielonoskórzy", "tabele losowe", "dowodzenie", "prowadzenie gry"],
+    "places": [],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "test CP; progi co 30%; modyfikatory +20/+10/−10" },
+    "summary": "**Rozkaz wodza** – Test **Dowodzenia** Morgluma (posłanie rozkazu do odległego oddziału zabiera czas):\n\n| Wynik | Reakcja |\n|---|---|\n| sukces +3 PS lub więcej | natychmiast robią, co kazano |\n| sukces 0–2 PS | K6 Rund zastanawiania, potem wykonują |\n| porażka 0 do −2 PS | nic albo po K6 Rundach coś innego |\n| porażka −3 PS lub gorzej | panika (2K6 ucieka) albo szał (biją, kogo popadnie) |\n\n**Modyfikatory:** Morglum przy oddziale +20; Bulg przy oddziale +10; oddział zaskoczył drużynę (lub obie strony zaskoczone) +10; wcześniej ją pokonał +10; atak z flanki lub tyłu −10; wcześniej z nią przegrał −10; zdany na siebie −10.\n\n**Nagłe spotkanie z drużyną** – Test Dowodzenia najstarszego rangą obecnego:\n\n| Wynik | Początkowa reakcja |\n|---|---|\n| +3 PS lub więcej | jak naoliwiona machina – od razu właściwe działanie |\n| 0–2 PS | K6 Rund niepewności, potem działają sensownie |\n| 0 do −2 PS | K6 Rund niepewności, co Rundę K3 orków idzie „zwiedzać” |\n| −3 PS lub gorzej | 2K6 ucieka; reszta szarżuje bez sensu, oskarża wodza itp. |\n\nGdy banda nie została rozbita, po walce wraca **75% dezerterów**.",
+    "refs": [
+      { "src": "grimuar1", "page": 53, "pageEnd": 55 }
+    ],
+    "see": ["grimuar1-orkowie-samowolka", "grimuar1-maruderzy-morgluma"]
+  },
+  {
+    "id": "grimuar1-orkowie-samowolka",
+    "title": "Orkowie bez nadzoru i orcza dyscyplina (tabela k100)",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["zielonoskórzy", "tabele losowe", "kary", "prowadzenie gry"],
+    "places": [],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "po 2K6 godzinach test CP co 2 godziny; 30% progu" },
+    "summary": "Oddział trzyma się razem (żołnierz nie dalej niż 12 m od reszty, oddziały do 48 m od siebie). Wysłany osobno słucha przez **2K6 godzin**, potem co 2 godziny Test **Dowodzenia** dowódcy: porażka do −2 PS – K6 orków robi co innego; −3 PS lub gorzej – 2K6 ucieka. Przy samowolce rzuć:\n\n| K100 | Co robią |\n|---|---|\n| 01–14 | **Zakłady:** bójka i obstawianie; walczący tracą K3−1 Żywotności |\n| 15–28 | **Lotto:** bójka z bronią; walczący tracą K6, gapie K3 |\n| 29–43 | **Coś na ząb:** szukają jedzenia; przy wozach znika K6 snotlingów |\n| 44–58 | **O żesz ty!** konkurs obelg o innym oddziale; jeśli usłyszy – Lotto |\n| 59–74 | **Samowolka:** drzemka na uboczu, wracają, kiedy zechce MG |\n| 75–89 | **Idy marcowe:** spisek na wodza, na który brak im odwagi |\n| 90–00 | **Chorzy wystąp:** „choroba od słońca i powietrza”, proszą o powrót do domu; wódz rozbija kilka łbów |\n\n**Kary:** ostrzeżenie (targanie za uszy); poważne (w łeb, K3 obrażeń – dodaje prestiżu); degradacja na snotlinga (ciągnie wóz; kto nie odzyska rangi przed końcem zapasów, zostanie zjedzony); odszkodowanie częściami ciała (palce, uszy, kończyny); egzekucja, zwykle ohydna.",
+    "refs": [
+      { "src": "grimuar1", "page": 52, "pageEnd": 54 }
+    ],
+    "see": ["grimuar1-orkowie-rozkazy-i-spotkania"]
+  }
+]

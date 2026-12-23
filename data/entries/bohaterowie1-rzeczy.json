@@ -1,0 +1,34 @@
+[
+  {
+    "id": "bohaterowie1-bydlecy-lisc",
+    "title": "Bydlęcy liść – narkotyk usypiający i mącący umysł",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "spoiler": false,
+    "tags": ["trucizna", "narkotyki", "kultyści"],
+    "places": [],
+    "groups": ["kultysci-chaosu"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "test zatrucia po każdej porcji: 1 porcja senność (−10) na K8+4−Wt godz., 2+ paraliż; test SW albo K6 punktów obłędu" },
+    "summary": "Dodawany do jedzenia; w przygodzie „Tańczący na ulicach” służy kultystom do ukrycia rytuałów.\n\n**Wykrycie** w potrawie: Test **Percepcji** (Przeciętny +20 dla kogoś z Rzemiosłem (Kucharz), dla innych Trudny −20).\n\n**Po każdej porcji:**\n- Wymagający (+0) Test **Odporności**. Porażka po 1 porcji: senność, **−10 do Testów** przez K8+4−BWt godzin. Porażka po 2 lub więcej: **paraliż** (Bezbronny Cel) na K8+4−BWt godzin.\n- Test **Siły Woli**; porażka: **K6 Punktów Stresu** (z Chaosu – Punkty Zepsucia).",
+    "refs": [
+      { "src": "bohaterowie1", "page": 16, "pageEnd": 16 }
+    ],
+    "see": ["bohaterowie1-przygoda-tanczacy-na-ulicach"]
+  },
+  {
+    "id": "bohaterowie1-mikstury-kurta",
+    "title": "Mikstury „Profesora” Kurta – co naprawdę robią (k6)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["mikstury", "tabele losowe", "oszustwo", "eliksiry"],
+    "places": [],
+    "groups": ["lotry"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "1: Sz +1, I i Op +2K10 (3K10 tur); 2: test Wt albo Sz −1 i cechy −2K10; 4: rana S K3; 5: test Wt albo 3K10 tur niezdolny; 6: test Wt albo 2K6 tur wymiotów" },
+    "summary": "Butelki po 5 ZK (kolorowa woda i proszki) „na wszystko”. Dla każdego preparatu rzuć **K6 dwa razy**: co naprawdę robi i co Kurt o nim myśli.\n\n| K6 | Prawdziwy skutek |\n|---|---|\n| 1 | **Pobudzający:** Szybkość +1, Inicjatywa i Siła Woli +2K10 przez 3K10 minut |\n| 2 | **Uspokajający:** Test Odporności albo Szybkość −1 i wszystkie Cechy −2K10 przez 3K10 minut |\n| 3 | **Na porost włosów:** natychmiast K12 cm włosów na głowie i całym ciele |\n| 4 | **Żrący:** na gołej skórze K3 Rany, pancerz nie pomaga |\n| 5 | **Przeczyszczający:** Test Odporności albo niezdolny do działania przez 3K10 minut |\n| 6 | **Wymiotny:** Test Odporności albo gwałtowne wymioty przez 2K6 Rund |\n\nPłyn na włosy może przeczyszczać, a maść na brodawki świetnie czyści srebro.",
+    "refs": [
+      { "src": "bohaterowie1", "page": 11 }
+    ],
+    "see": ["bohaterowie1-kurt-quacksalber"]
+  }
+]
