@@ -1,0 +1,148 @@
+[
+  {
+    "id": "baronia2-czerwona-ospa",
+    "title": "Czerwona ospa",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": false,
+    "tags": ["choroba", "choroby", "zdrowie"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Zarażenie": "głównie brudna woda", "Inkubacja": "natychmiast; krwotoki po 1 dniu", "Czas trwania": "7 dni", "Objawy": "ból gardła, dreszcze, krwotoki, krwawy kaszel", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Czas 7 dni; Odp −5 dziennie (−10 wśród chorych), dodatkowe −5 po nieudanym teście SW bez leżenia" },
+    "summary": "Krótka i śmiertelnie groźna choroba, która dwa razy niemal wyludniła Mousillon i sprawiła, że wzniesiono kordon. Zaczyna się ostrym bólem gardła i dreszczami; po dniu przychodzą krwotoki wewnętrzne (krew z nosa, ust i oczu), krwawy kaszel i silny ból w piersi. Chłopi leczą ją puszczaniem krwi, amputacją, wierceniem czaszki i przykładaniem żywych żab.\n\n**Przebieg:** każdego dnia chory traci **5 Wytrzymałości**, a gdy leży wśród innych chorych (jak w czasie oblężenia) **10**. Jeśli robi cokolwiek poza leżeniem w łóżku albo poddaje się groźnej „ludowej” terapii, musi zdać Test **Siły Woli**, inaczej traci dodatkowe 5. Przy Wytrzymałości 0 umiera.",
+    "refs": [
+      { "src": "baronia2", "page": 25, "pageEnd": 26 }
+    ],
+    "see": ["baronia2-zywnosc-woda-noclegi", "choroba-czerwonka"]
+  },
+  {
+    "id": "baronia2-krup-bagiennika",
+    "title": "Krup bagiennika",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": false,
+    "tags": ["choroba", "choroby", "zdrowie", "skradanie"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Zarażenie": "ślimaki (łapanie i oprawianie)", "Inkubacja": "brak w źródle", "Czas trwania": "5 dni", "Objawy": "kaszel z zieloną flegmą, oleista zielona skóra", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Czas 5 dni; −15 do testów Ogłady; test SW albo kaszel" },
+    "summary": "Choroba związana z łapaniem i oprawianiem ślimaków; wieśniacy mówią o zemście tych, których nie wypatroszono czysto. Głośny, charczący kaszel z ciemnozieloną flegmą, a później zielona maź wychodzi przez pory i nadaje skórze oleisty połysk, przez co chory przypomina zombie.\n\n**Skutki:** **−10** do Testów Ogłady. Gdy trzeba zachować ciszę (np. przy Teście Skradania), chory musi zdać Test **Siły Woli**, inaczej zaczyna gwałtownie kaszleć i zdradza swoją obecność.",
+    "refs": [
+      { "src": "baronia2", "page": 26 }
+    ],
+    "see": ["baronia2-zywnosc-woda-noclegi"]
+  },
+  {
+    "id": "baronia2-slepna-goraczka",
+    "title": "Ślepna gorączka",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": false,
+    "tags": ["choroba", "choroby", "zdrowie", "bagna"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Zarażenie": "długi pobyt na bagnach", "Inkubacja": "brak w źródle", "Czas trwania": "3 dni", "Objawy": "wysypka, silny katar, napady ślepoty", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Czas 3 dni; przy teście SW także test Odporności albo ślepota na 1k10 rund" },
+    "summary": "Dopada tych, którzy za długo siedzieli na bagnach; mówi się, że to złość Szarych Ludzi. Objawy są łagodne (wysypka, katar), dopóki chory się nie zdenerwuje.\n\n**Skutki:** przy każdym Teście **Siły Woli** (także przeciw Strachowi i Grozie) chory wykonuje też Test **Odporności**; nieudany oznacza **Oślepienie** na 1k10 rund. Dla awanturników bywa zabójcza.",
+    "refs": [
+      { "src": "baronia2", "page": 26 }
+    ],
+    "see": ["baronia2-zywnosc-woda-noclegi"]
+  },
+  {
+    "id": "baronia2-brosza-krwawego-opalu",
+    "title": "Brosza Krwawego Opala",
+    "category": "magia",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["magiczna broń", "artefakty", "czarownice", "odporność na magię"],
+    "places": ["zamek-oisement"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+20 do testów SW przeciw czarom" },
+    "summary": "Wielki pająk: mosiężne nogi tworzą zapięcie, a tułów to bladoróżowy kamień z purpurowymi żyłkami. Jedyna pamiątka po zalotniku Nicolette, czarodzieju z Księstw Granicznych, który zniknął po kilku tygodniach.\n\n**Moc:** noszący ma **+20** do Testów Siły Woli (i Opanowania) przeciw czarom i ich skutkom.",
+    "refs": [
+      { "src": "baronia2", "page": 35 }
+    ],
+    "see": ["baronia2-nicolette"]
+  },
+  {
+    "id": "baronia2-szata-lez",
+    "title": "Szata Łez",
+    "category": "magia",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["artefakty", "czarownice", "ubranie", "przeklęte przedmioty"],
+    "places": ["zamek-oisement"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "atakujący nie czerpie korzyści z Furii Ulryka" },
+    "summary": "Długa, dopasowana czarna suknia utkana podobno z włosów porwanych dzieci i magicznie wzmocniona, wysadzana kamieniami księżycowymi.\n\n**Moc:** atakujący noszącego nie czerpie żadnych korzyści z **Furii Ulryka**; w 4 ed. rozstrzygaj to tak, że jego trafienie krytyczne z dubletu nie wywołuje Rany Krytycznej (trafienie i Obrażenia liczą się normalnie). Rany Krytyczne od spadku Żywotności poniżej 0 działają bez zmian.",
+    "refs": [
+      { "src": "baronia2", "page": 35 }
+    ],
+    "see": ["baronia2-nicolette"]
+  },
+  {
+    "id": "baronia2-tiara-czarnego-diamentu",
+    "title": "Tiara Czarnego Diamentu",
+    "category": "magia",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["artefakty", "nekromancja", "nieumarli"],
+    "places": ["zamek-oisement"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+1 PZ zombi na wszystkich lokacjach" },
+    "summary": "Korona z czarnym diamentem wielkości pięści, który po założeniu zaczyna pulsować upiornym światłem. Nicolette miała ją przywieźć z Tilei; mówi się, że skradziono ją z grobowca Khemryjczyka. Pod światło widać w kamieniu skarabeusza.\n\n**Moc:** wszystkie zombie kontrolowane przez noszącego mają **+1 Punkt Zbroi** na każdej lokacji.",
+    "refs": [
+      { "src": "baronia2", "page": 35 }
+    ],
+    "see": ["baronia2-nicolette", "stwor-zombi"]
+  },
+  {
+    "id": "baronia2-szary-czlowiek",
+    "title": "Szary Człowiek (istota z bagien)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "spoiler": false,
+    "tags": ["potwory", "bagna", "woda"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 44, US 0, K 48, Odp 50, Zr 31, Int 25, SW 43, Ogd 22; A 1, Żyw 18, Sz 4" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 44 | – | 48 | 50 | 21 | 31 | 26 | 25 | 43 | 22 | 18 |\n\n**Cechy:** Broń +8 (kościane pazury), Rozmiar (Średni), Widzenie w Ciemności, Strach (1), Nieustraszony, Szał Bojowy, Potężny Cios, Ziemnowodny, Wyczulony Zmysł.\n**Umiejętności:** Nawigacja 41, Pływanie 58, Percepcja 41, Sztuka Przetrwania 35, Tropienie 31, Skradanie (Bagna) 51.\n\n- **Aura bagna:** kto znajdzie się w 6 m, zdaje Test **Siły Woli** albo ma **−20** do Testów Wytrzymałości i Siły Woli, póki zostaje w pobliżu.\n- **Paraliż:** wstrzykuje w ofiarę bagienną wodę.\n- **Bezkształtne ciało:** rzuty na Trafienia Krytyczne przeciw niemu zmniejsz o 20.\n\nPółtora raza wyższy od człowieka, z ciałem z błota; poza oczami nie ma żadnych rysów.",
+    "refs": [
+      { "src": "baronia2", "page": 43, "pageEnd": 44 }
+    ],
+    "see": ["baronia2-szarzy-ludzie"]
+  },
+  {
+    "id": "baronia2-profesja-bagiennik",
+    "title": "Bagiennik (profesja z Mousillon)",
+    "category": "profesje",
+    "kind": "profesja",
+    "spoiler": false,
+    "topic": "baronia2-profesja-bagiennik",
+    "tags": ["profesje", "bagna", "łowiectwo"],
+    "places": ["mousillon"],
+    "groups": ["pospolstwo", "ludzie"],
+    "facts": { "Klasa": "Wieśniacy", "Rasy": "człowiek", "Ścieżka": "Poławiacz Ślimaków (Brąz 1) → Bagiennik (Brąz 2) → Mistrz Bagien (Brąz 4) → Starszy Bagiennik (Srebro 1)", "Zarabianie": "Sztuka Przetrwania", "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)", "Oryginał 2 ed.": "WW +5, US +10, Odp +5, Zr +10, Int +5, Żyw +3" },
+    "summary": "*Żaby i ślimaki to jedyne bogactwo Mousillon, a ty wiesz, gdzie siedzą.*\n\nWszystko w bagnie należy do pana, więc bagiennik potrzebuje jego zgody; bywa, że po długim terminowaniu i przysiędze wierności. Zawód szanowany i zwykle męski, choć spostrzegawcza dziewczyna też może go dostać. Za zgodą MG można nim zastąpić wylosowanego Łowcę.\n\n**1. Poławiacz Ślimaków** – Brąz 1\n- **Cechy:** Walka Wręcz, Wytrzymałość, Zwinność\n- **Umiejętności:** Atletyka, Pływanie, Percepcja, *Sztuka Przetrwania*, Skradanie (Bagna), Zastawianie Pułapek, Odporność, Plotkowanie\n- **Talenty:** Twardziel, Wodniak, Świetny Pływak, Włóczykij\n- **Wyposażenie:** worek, ostry nóż, 1k10 kurzajek\n\n**2. Bagiennik** – Brąz 2\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Zasięgowa (Oplątująca), Broń Biała (Drzewcowa), Tropienie, Unik, Wiedza (Lokalna), Targowanie\n- **Talenty:** Strzelec Wyborowy, Szybki Refleks, Niezwykle Odporny, Doświadczony Wędrowiec (Bagna)\n- **Wyposażenie:** sieć, włócznia, zezwolenie od miejscowego szlachcica\n\n**3. Mistrz Bagien** – Brąz 4\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Intuicja, Nawigacja, Opanowanie, Wioślarstwo\n- **Talenty:** Czujny, Wyczulony Zmysł (Wzrok), Odporny na (Choroby), Wyczucie Kierunku\n- **Wyposażenie:** płaskodenna łódka\n\n**4. Starszy Bagiennik** – Srebro 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Dowodzenie, Leczenie\n- **Talenty:** Mówca, Etykieta (Słudzy), Żyłka Handlowa, Nieustraszony (Potwory z bagien)\n- **Wyposażenie:** chata, sieci i więcierze dla pomocników\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.\n\n**W książce:** profesje wstępne: chłop, flisak, łowca, ochotnik, przewoźnik, śmieciarz, żabiarka; wyjściowe: banita, oprych, pachołek, pielgrzym Graala, starszy wioskowy, włóczykij, zakapturzony, zbrojny. *Poziomy 1 i 3–4 ułożone przy konwersji.*",
+    "refs": [
+      { "src": "baronia2", "page": 28 }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana", "baronia2-rdzenni-mousillonczycy"]
+  },
+  {
+    "id": "baronia2-profesja-zabiarka",
+    "title": "Żabiarka (profesja z Mousillon)",
+    "category": "profesje",
+    "kind": "profesja",
+    "spoiler": false,
+    "topic": "baronia2-profesja-zabiarka",
+    "tags": ["profesje", "jedzenie", "plotki"],
+    "places": ["mousillon"],
+    "groups": ["pospolstwo", "ludzie"],
+    "facts": { "Klasa": "Wieśniacy", "Rasy": "człowiek", "Ścieżka": "Pomocnica Żabiarki (Brąz 1) → Żabiarka (Brąz 2) → Mądra Kobieta (Brąz 3) → Starsza Wioski (Srebro 1)", "Zarabianie": "Rzemiosło (Kucharz)", "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)", "Oryginał 2 ed.": "Odp +5, Zr +10, Int +5, SW +10, Ogd +5, Żyw +2" },
+    "summary": "*Kto patroszy wiadro żab, ten wie wszystko o wszystkich.*\n\nŻabiarki odbierają od bagienników pełne wiadra i przyrządzają połów. To filar wsi: znają nowiny, zioła i przesądy, czasem mają zgodę na wyjście po potrzebne rzeczy do sąsiedniej osady. Praca przy wiadrze to dla mężczyzny hańba. Za zgodą MG można nią zastąpić wylosowanego Ciurę.\n\n**1. Pomocnica Żabiarki** – Brąz 1\n- **Cechy:** Wytrzymałość, Zręczność, Ogłada\n- **Umiejętności:** *Rzemiosło (Kucharz)*, Plotkowanie, Percepcja, Targowanie, Odporność, Atletyka, Sztuka Przetrwania, Mocna Głowa\n- **Talenty:** Przestępca, Waleczne Serce, Twardziel, Włóczykij\n- **Wyposażenie:** wiadro z wnętrznościami, ostry nóż\n\n**2. Żabiarka** – Brąz 2\n- **Cechy:** Siła Woli\n- **Umiejętności:** Wiedza (Lokalna), Wiedza (Ludowa), Wycena, Charyzma, Intuicja, Leczenie\n- **Talenty:** Żyłka Handlowa, Odporny na (Choroby), Towarzyski, Czujny\n- **Wyposażenie:** żabie trzewia, ślimacze skorupy, garnek\n\n**3. Mądra Kobieta** – Brąz 3\n- **Cechy:** Inteligencja\n- **Umiejętności:** Występy (Gawędziarstwo), Wiedza (Zioła), Opanowanie, Zastraszanie\n- **Talenty:** Aptekarz, Charyzmatyczny, Gadanina, Czytanie z Ruchu Warg\n- **Wyposażenie:** zapas suszonych ziół, przybory do opatrunków\n\n**4. Starsza Wioski** – Srebro 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Przekonywanie\n- **Talenty:** Mówca, Odporność Psychiczna, Etykieta (Słudzy), Wytrwały\n- **Wyposażenie:** własna chata, posłuch we wsi\n\n*Kursywą* – Umiejętność Zarabiania. Cechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej.\n\n**W książce:** profesje wstępne: chłop, ciura obozowy, śmieciarz; wyjściowe: bagiennik, ciura, flisak, pielgrzym Graala, rzemieślnik, sługa, starszy wioskowy, śmieciarz, włóczykij, zakapturzony. *Poziomy 1 i 3–4 ułożone przy konwersji.*",
+    "refs": [
+      { "src": "baronia2", "page": 28 }
+    ],
+    "see": ["profesje-rozwoj", "profesje-zmiana", "baronia2-rdzenni-mousillonczycy"]
+  }
+]

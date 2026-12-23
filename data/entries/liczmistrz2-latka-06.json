@@ -1,0 +1,32 @@
+[
+  {
+    "id": "liczmistrz2-losy-bn-po-bitwie",
+    "title": "Liczmistrz: losy ważnych BN po bitwie o Frugelhofen",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": true,
+    "tags": ["kampania", "bitwa"],
+    "places": ["la-maisontaal"],
+    "groups": [],
+    "summary": "Po bitwie rzuć k100 za każdą ważną postać niezależną. Pierwsza liczba to próg śmierci, druga próg ran (wynik nie większy od niej, a większy od pierwszego: postać ranna, traci k6 punktów Żywotności). Wyższy wynik: wychodzi cało. Kolumna zależy od przebiegu odwrotu.\n\n| Postać | Obrona uporządkowana | Obrona bezładna | Ucieczka |\n|---|---|---|---|\n| Alain | 10 / 20 | 15 / 30 | 40 / 80 |\n| Albi | 10 / 20 | 12 / 24 | 15 / 30 |\n| Cecil | 05 / 10 | 05 / 10 | 05 / 10 |\n| Emmerich | 10 / 20 | 15 / 30 | 25 / 50 |\n| Gimbrin | 05 / 10 | 10 / 20 | 40 / 80 |\n| Shalyir | 05 / 10 | 05 / 10 | 10 / 20 |\n\nLiczba ocalałych obrońców: rzuty według stopnia porządku odwrotu.\n\n| Oddział | Uporządkowana | Bezładna | Ucieczka |\n|---|---|---|---|\n| słaby | 3k10+70 | 3k10+55 | 4k10 |\n| zwykły | 3k10+70 | 3k10+55 | 4k10 |\n| krasnoludy | 3k10+70 | 3k10+70 | 4k10 |\n\nLiczby w tej drugiej tabeli to procent ocalałych stanu oddziału.",
+    "refs": [
+      { "src": "liczmistrz2", "page": 50 }
+    ],
+    "see": ["liczmistrz2-przygoda-podsumowanie-bitwy"]
+  },
+  {
+    "id": "liczmistrz2-kiedy-przybywa-kemmler",
+    "title": "Liczmistrz: kiedy przybywa Kemmler",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": true,
+    "tags": ["kampania", "nekromancja"],
+    "places": ["la-maisontaal"],
+    "groups": [],
+    "summary": "W finale Bohaterowie przez pierwsze **3 rundy** są w krypcie sami. Czas przybycia Kemmlera z posiłkami zależy od sumy: początkowa siła jego armii plus punkty za czas spędzony w krypcie. Wynik rzutu to liczba rund.\n\n| Suma | Przybycie po |\n|---|---|\n| do 180 | k4+10 |\n| 181–200 | k6+8 |\n| 201–220 | k6+7 |\n| 221–240 | k4+7 |\n| 241–260 | k4+6 |\n| 261–280 | k4+5 |\n| 291–300 | k4+4 |\n| 301 i więcej | k3+4 |\n\n*W oryginale brakuje przedziału 281–290; można go liczyć jak 261–280 albo 291–300.*",
+    "refs": [
+      { "src": "liczmistrz2", "page": 71 }
+    ],
+    "see": ["liczmistrz2-przygoda-arka-w-bitwie", "liczmistrz2-przygoda-finalowa-walka"]
+  }
+]

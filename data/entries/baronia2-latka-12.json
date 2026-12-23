@@ -1,0 +1,492 @@
+[
+  {
+    "id": "baronia2-kordon-ochronny",
+    "title": "Kordon Ochronny wokół Mousillon",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["podróż", "wojsko", "prawo", "przemyt"],
+    "places": ["mousillon", "bretonnia"],
+    "groups": [],
+    "summary": "Z dwóch stron, lądem i wodą, Mousillon zamyka łańcuch ponad **dwudziestu czterech strażnic**, który ma nie wypuścić czerwonej ospy, a przy okazji banitów i potworów.\n\n**Załoga:** w każdej wieży 10–20 ochotników, mniej więcej co piąty to rycerz. Zaopatrzenie i zmiana przychodzą co trzy tygodnie. Dowodzą kasztelanowie. Służba jest znienawidzona, a król Louen od pewnego czasu kordon wzmacnia.\n\n**Przejście:** legalnie przepuszcza się tylko rycerzy albo posiadaczy zezwolenia lorda z pogranicza. Reszta płaci przemytnikom albo ryzykuje.\n\n**Patrole:** w odległości 2 km od kordonu co pół godziny jest **40% szansy** na spotkanie patrolu liczącego 1k10/2 + 2 ochotników lub rycerzy.",
+    "refs": [
+      { "src": "baronia2", "page": 19, "pageEnd": 20 }
+    ],
+    "see": ["baronia2-przemyt", "baronia2-wrota-grenouille"]
+  },
+  {
+    "id": "baronia2-wrota-grenouille",
+    "title": "Wrota Grenouille",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["handel", "podróż wodna", "gildie", "przemyt"],
+    "places": ["wrota-grenouille"],
+    "groups": [],
+    "summary": "Ufortyfikowane, drewniane miasteczko handlowe nad Grismerią, na granicy z Bastonne; jedna z niewielu bram do Mousillon. Rządzi rada kupiecka, a porządku pilnuje kasztelan sir Parvon.\n\n**Kompanie w radzie:** *Bractwo Latarni*, *Kocioł i Kogut* (skupuje broń palną) oraz *Droga Życia*, podejrzewana o przemyt. Kompanie przewoźników trzymają łodzie i pośredników, przez których łatwiej o miejsce na pokładzie niż o uczciwą cenę.\n\n**Zaczepka:** nurt przynosi pustą łódź ze śladami krwi. Jej pasażer zapłacił za przewóz złotem, a nikt nie chce powiedzieć, dokąd płynął.",
+    "refs": [
+      { "src": "baronia2", "page": 20 }
+    ],
+    "see": ["baronia2-przemyt"]
+  },
+  {
+    "id": "baronia2-las-arden-pogranicze",
+    "title": "Las Arden: północno-zachodnia rubież Mousillon",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["las", "zwierzoludzie", "dzicz", "podróż"],
+    "places": ["las-arden", "mousillon"],
+    "groups": [],
+    "summary": "Północno-zachodni skraj księstwa przechodzi w puszczę Arden. Dla mieszkańców to źródło drewna i kryjówka przed poborcami, ale przede wszystkim kraina bestii, z której schodzą zwierzoludzie. Wsie leżące przy skraju lasu żyją z nimi w niepewnym sąsiedztwie, a niektóre w praktyce podlegają leśnym wodzom. Nikt rozsądny nie zapuszcza się tam bez przewodnika i broni.",
+    "refs": [
+      { "src": "baronia2", "page": 20 }
+    ],
+    "see": ["baronia2-plemie-straszliwej-paszczy"]
+  },
+  {
+    "id": "baronia2-zwyciestwo-landuina",
+    "title": "Zwycięstwo Landuina",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["bitwy", "historia", "ruiny", "nieumarli"],
+    "places": ["zwyciestwo-landuina"],
+    "groups": [],
+    "summary": "Pole na północnym brzegu rzeki, na wschód od miejsca zwanego „Portand”: tu miał Landuin pokonać armię nieumarłych. Ziemia jest żyzna, ale płytko pod darnią leżą tysiące kości, które pług wydobywa na wierzch. Pośrodku stoi zrujnowana wieża. Chłopi uprawiają te pola, bo lepszych nie mają, i wieczorami wracają przed zmrokiem.",
+    "refs": [
+      { "src": "baronia2", "page": 21 }
+    ],
+    "see": ["baronia2-opowiesc-landuin"]
+  },
+  {
+    "id": "baronia2-sieroce-wzgorza",
+    "title": "Sieroce Wzgórza",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["ruiny", "zioła", "elfy", "dzicz"],
+    "places": ["sieroce-wzgorza"],
+    "groups": [],
+    "summary": "Porośnięte paprocią wzgórza, znane zielarzom jako jedno z niewielu miejsc w księstwie, gdzie rośnie dużo ziół leczniczych. Na szczycie stoją ruiny zamku, być może elfiej roboty. Wieść gminna mówi o wielkich szczurach pod ziemią i ma w tym więcej racji, niż sądzą ci, którzy ją powtarzają.",
+    "refs": [
+      { "src": "baronia2", "page": 21 }
+    ],
+    "see": ["baronia2-trzynasty-szpon"]
+  },
+  {
+    "id": "baronia2-grobowiec-merovecha",
+    "title": "Grobowiec Merovecha",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["grobowce", "historia", "skarby", "bagna"],
+    "places": ["grobowiec-merovecha"],
+    "groups": [],
+    "summary": "Mauzoleum, które rycerze wznieśli dla Merovecha w środkowej części Mousillon. Jego zwolenników zamurowano w środku żywcem. Z czasem budowla zapadła się w bagno i uważa się ją za zaginioną od 1016 roku KI. Według opowieści szkielet księcia wciąż siedzi na tronie i trzyma kielich z czarnego żelaza.",
+    "refs": [
+      { "src": "baronia2", "page": 21 }
+    ],
+    "see": ["graal2-historia-mousillon", "graal2-falszywy-graal"]
+  },
+  {
+    "id": "baronia2-grob-piratow",
+    "title": "Grób Piratów",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["morze", "okręty", "skarby", "zaczepki-przygod"],
+    "places": ["grob-piratow"],
+    "groups": [],
+    "summary": "Mielizny na północ od miasta Mousillon, gdzie po **Bitwie na Falach** spoczęły wraki pirackiej floty. Przy odpływie sterczą z mułu maszty i żebra kadłubów, a chętnych na łupy nie brakuje, choć mało kto wraca bogaty.\n\n**Zaczepki:**\n- Zakon Płonącego Słońca szuka na wrakach *Słonecznej Korony z Bilbali*.\n- Infantka Sartosy upomina się o dziedzictwo, które miało płynąć z flotą.\n- Szlachta z Remas płaci za diamentowe oko Czerwonego Giovanniego – spłata dawnego pirackiego długu.\n- Skaveny przeszukują wraki, bo wierzą, że zrozumieją, skąd brała się odporność Merovecha.",
+    "refs": [
+      { "src": "baronia2", "page": 22 }
+    ]
+  },
+  {
+    "id": "baronia2-kaplica-frenegrande",
+    "title": "Kaplica Frenegrande",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["święte miejsca", "historia", "duchy", "błogosławieństwa"],
+    "places": ["kaplica-frenegrande"],
+    "groups": [],
+    "summary": "Mała kaplica ukryta w skalistych wzgórzach na północy, wzniesiona na polecenie Czarodziejki Fay. W czasie wojny Maldreda tylko **Frenegrande** posłuchał jej wezwania. Malfleur posłał przeciw niemu sir Garina Surowego; po oblężeniu obaj przeciwnicy umarli z głodu w ciągu jednego dnia.\n\nDuch Frenegrande'a do dziś błogosławi rycerzy, którzy tu trafią i okażą się godni. Może stać się patronem drużyny: wskazuje drogę, ostrzega, prosi o przysługę.",
+    "refs": [
+      { "src": "baronia2", "page": 23 }
+    ],
+    "see": ["baronia2-opowiesc-maldred"]
+  },
+  {
+    "id": "baronia2-baszta-uludy",
+    "title": "Baszta Ułudy",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["ruiny", "iluzje", "elfy", "historia", "zaczepki-przygod"],
+    "places": ["baszta-uludy"],
+    "groups": [],
+    "summary": "Wieża z czarnego granitu na północnym zachodzie, sądząc po kształtach elfiej roboty. Więziono w niej Czarodziejkę, aż uwolnił ją **Gaston le Bard**, który potem został królem i obległ Mousillon.\n\n**Dziś:** na skałach leżą kości zdechłej bestii, most zniknął, a komnaty w środku są raz z żywego ciała, raz jak kwietne łąki. Zostały też zaklęte kajdany.\n\n**Zaczepka „Nowy więzień”:** ktoś znów jest trzymany w Baszcie i wysyła sygnały. Pytanie, kto go tam zamknął i czy na pewno należy go wypuszczać.",
+    "refs": [
+      { "src": "baronia2", "page": 23 }
+    ]
+  },
+  {
+    "id": "baronia2-bracia-farulina",
+    "title": "Bracia Farulina (kamienne kręgi)",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["kamienie węzłowe", "wizje", "grobowce", "dzicz"],
+    "places": ["bracia-farulina"],
+    "groups": [],
+    "summary": "Kamienne kręgi na północnym wschodzie. Kto w nich przesiedzi wiele dni, może wpaść w trans i mieć widzenia.\n\nObok leży kurhan dawnego wodza, pochowanego z rydwanem i w pancerzu z brązu. Płyty z brązu w komorze opowiadają o bitwach, zdradzie i samobójstwie – kto umie je odczytać, poznaje historię starszą niż księstwo.",
+    "refs": [
+      { "src": "baronia2", "page": 24 }
+    ]
+  },
+  {
+    "id": "baronia2-pied-a-cochon",
+    "title": "Pied a’Cochon – nawiedzona kaplica",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["duchy", "nieumarli", "ruiny", "zaczepki-przygod"],
+    "places": ["pied-a-cochon"],
+    "groups": [],
+    "summary": "Kaplica zburzona w 2450 roku KI. Co dzień w południe zombie i widmowe panny odgrywają tu na nowo ostatnie chwile świątyni. Miejscowi omijają ruiny o tej porze.\n\n**Zaczepka „Relikwia”:** pod nawą pochowano pannę Graala razem z sygnetem, o który ktoś chce się upomnieć. Żeby go wydobyć, trzeba kopać między uczestnikami upiornego przedstawienia albo zdążyć przed południem.",
+    "refs": [
+      { "src": "baronia2", "page": 24, "pageEnd": 25 }
+    ]
+  },
+  {
+    "id": "baronia2-zaczepka-krew-ozdrowienca",
+    "title": "Zaczepka: krew ozdrowieńca",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["choroby", "lekarz", "zlecenia"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "Ktoś przeżył czerwoną ospę, co prawie się nie zdarza. Medyk, czarownik albo kapłanka wierzy, że jego krew pozwoli przygotować lekarstwo, i płaci za sprowadzenie go żywego. Ozdrowieniec nie ma ochoty nigdzie iść, sąsiedzi uważają go za błogosławionego (albo przeklętego), a o zlecenie dowiedzieli się też inni, którzy potrzebują tylko samej krwi.",
+    "refs": [
+      { "src": "baronia2", "page": 25 }
+    ],
+    "see": ["baronia2-czerwona-ospa"]
+  },
+  {
+    "id": "baronia2-zywnosc-woda-noclegi",
+    "title": "Podróż po Mousillon: woda, noclegi i choroby",
+    "category": "mg",
+    "kind": "zasada",
+    "spoiler": false,
+    "tags": ["podróż", "choroby", "przetrwanie", "testy"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "W Mousillon choroba czyha w każdym kubku i na każdym sienniku.\n\n- **Nieprzegotowana woda:** Test **Odporności** albo choroba (losuj z tabeli; najczęściej czerwona ospa).\n- **Woda ze studni w mieście:** tylko **Łatwy (+40)** Test Odporności.\n- **Brudne kwatery:** Test co trzy dni i noce spędzone w plugawych warunkach.\n\n| k10 | Choroba |\n|---|---|\n| 1–2 | Czerwona ospa |\n| 3–4 | Krup bagiennika |\n| 5–6 | Krwawa biegunka (jak Krwawa Biegunka z podstawki) |\n| 7–8 | Ślepna gorączka |\n| 9–10 | Zielona ospa |",
+    "refs": [
+      { "src": "baronia2", "page": 25 }
+    ],
+    "see": ["choroba-czerwonka", "baronia2-czerwona-ospa", "baronia2-krup-bagiennika", "baronia2-slepna-goraczka", "spaczenie2-choroba-zielona-ospa"]
+  },
+  {
+    "id": "baronia2-pieniadze-transport",
+    "title": "Pieniądze i transport w Mousillon",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["handel", "pieniądze", "podróż", "drogi", "rzeki"],
+    "places": ["mousillon", "rzeka-grismerie", "miasto-mousillon"],
+    "groups": [],
+    "summary": "**Wymiana:** na wsi panuje handel towar za towar, a drobną „monetą” bywają czarne muszle ślimaków. Handluje się nawet prawami do polowania. Pieniądz w obiegu spotyka się właściwie tylko w mieście, gdzie przyjmują też obcą walutę.\n\n**Konie:** we wsiach ich nie ma. Drogi są okropne.\n\n**Rzeka:** po Grismerie pływają łodzie, ale przybijają tylko do wyznaczonych przystani.\n\n**W mieście:** chodzi się pieszo. Koń zostawiony bez opieki szybko staje się mięsem na straganie.",
+    "refs": [
+      { "src": "baronia2", "page": 26, "pageEnd": 27 }
+    ],
+    "see": ["baronia2-kronika"]
+  },
+  {
+    "id": "baronia2-rdzenni-mousillonczycy",
+    "title": "Rdzenni Mousillończycy",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["tworzenie postaci", "tło postaci", "kultura"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "Postać z Mousillon to zawsze **człowiek**, chudy, nieufny i przyzwyczajony do chorób oraz oszustwa.\n\n**Chłop z Mousillon** (wariant przy tworzeniu postaci):\n- Umiejętności, które powinien mieć: Plotkowanie, Wiedza (Bretonia), Język (Bretoński).\n- Talenty: **Odporny na (Choroby)** i jeden losowy.\n- Częste profesje: bagiennik, banita, chłop, żabiarka.\n\n**Zaczepka z monolitem:** dla mieszkańca stojący na skraju wsi głaz może być czymś, czego dotyka się na szczęście, a dla przybysza podejrzanym reliktem, za którego strzeżenie wioska gotowa jest zabić.",
+    "refs": [
+      { "src": "baronia2", "page": 27 }
+    ],
+    "see": ["baronia2-ludnosc-zywnosc", "baronia2-profesja-bagiennik", "baronia2-profesja-zabiarka"]
+  },
+  {
+    "id": "baronia2-deformacje",
+    "title": "Tabela deformacji mieszkańców Mousillon (k100)",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["mutacje", "wygląd", "tabele losowe", "tworzenie bn"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "Pokolenia chowu wsobnego i choroby sprawiają, że wielu Mousillończyków ma widoczne wady. Losuj dla BN lub (za zgodą gracza) postaci z księstwa. To nie są mutacje Chaosu i nie dają Punktów Zepsucia.\n\n| k100 | Deformacja | k100 | Deformacja |\n|---|---|---|---|\n| 01–05 | mały garb | 51–55 | dodatkowy palec u każdej stopy |\n| 06–10 | średni garb | 56–60 | oczy poruszają się niezależnie |\n| 11–15 | duży garb | 61–65 | jedno oko większe |\n| 16–20 | oczy zbyt nisko | 66–70 | jedno ucho większe |\n| 21–25 | oczy zbyt wysoko | 71–75 | wystająca górna szczęka |\n| 26–30 | oczy zbyt szeroko | 76–80 | wystająca dolna szczęka |\n| 31–35 | oczy zbyt blisko | 81–85 | błona między palcami stóp |\n| 36–40 | dodatkowy palec u jednej dłoni | 86–90 | nietypowy kształt czaszki |\n| 41–45 | dodatkowy palec u jednej stopy | 91–95 | trzeci sutek |\n| 46–50 | dodatkowy palec u każdej dłoni | 96–00 | czwarty sutek |",
+    "refs": [
+      { "src": "baronia2", "page": 27 }
+    ],
+    "see": ["graal2-deformacje-mousillon"]
+  },
+  {
+    "id": "baronia2-ludowe-opowiesci",
+    "title": "Ludowe opowieści z Mousillon",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["legendy", "plotki", "przesądy", "zaczepki-przygod"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "Plotki i bajdy do wrzucenia w dowolnej wsi (prawda w nich miesza się z bzdurą):\n\n- Ghule mają własne królestwo.\n- Światła nad Wieżą d'Alsace to czarownik ciskający dusze w gwiazdy.\n- Zaginionym dzieciom wyrastają rogi.\n- Ślimaków nigdy nie zabraknie – to błogosławieństwo Szarych Ludzi, którzy w zamian hodują sobie chłopów.\n- Sąsiednia wieś czci bestię z nieba.\n- Thierulf zdradził Landuina z zazdrości, a może poszło o jego żonę, Rozalindę.\n- Czarna Świnia jest wszędzie.\n- Dodatkowe palce to znak talentu.\n- Klątwa minie, gdy ktoś wjedzie na Wielkiej Maciorze do pałacu książęcego.\n- Jest wieś otoczona przez umarłych (albo stojące głazy).\n- Spalona za czary szlachcianka; las, w którym duchy drzew szukają lekarstwa; Pani, która zachorowała.\n- Pod Sierocymi Wzgórzami żyją ogromne szczury.\n- Kto pochowa zmarłego twarzą do góry, usłyszy krzyk.\n- Landuina nie pochowano jak należy; pomóc może tylko ofiara dla Shallyi.",
+    "refs": [
+      { "src": "baronia2", "page": 29 }
+    ]
+  },
+  {
+    "id": "baronia2-czarny-rycerz",
+    "title": "Czarny Rycerz – Mallobaude",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["rycerze", "intryga", "polityka", "nieumarli"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "Nikt nie wie, kim jest człowiek w czarnej płytowej zbroi z zawsze opuszczoną zasłoną i **żółtym wężem na czarnym polu**. Każe się nazywać Mallobaude. Teorie: bękart króla Louena, nobilitowany chłop, jedyny ocalały z wyprawy do Księstw Granicznych.\n\n**Droga:** dokonywał czynów godnych Rycerza Próby, słuchał rad swojej Panny, aż nad bagnistym stawem miał wizję fałszywego Graala i „prawdę” o Pani Jeziora. Od tej pory chce obalić porządek Bretonii.\n\n**Charakter:** wobec szlachty honorowy – pojedynkuje się i nigdy nie zabija bezbronnego szlachcica. Chłopi i cudzoziemcy nie mają dla niego żadnej wartości. Korzysta z najemników, broni palnej i nieumarłych. Nie ma stałej siedziby.\n\nStatystyk książka nie podaje.",
+    "refs": [
+      { "src": "baronia2", "page": 30, "pageEnd": 32 }
+    ],
+    "see": ["baronia2-armia-czarnego-rycerza", "baronia2-aucassin", "baronia2-nicolette", "graal2-falszywy-graal"]
+  },
+  {
+    "id": "baronia2-armia-czarnego-rycerza",
+    "title": "Armia Czarnego Rycerza",
+    "category": "lore",
+    "kind": "organizacja",
+    "spoiler": false,
+    "tags": ["wojsko", "wojna", "nieumarli", "szlachta"],
+    "places": ["wieza-d-alsace", "mousillon"],
+    "groups": [],
+    "summary": "Obóz stoi w pobliżu **Wieży d'Alsace**, na północnym zachodzie księstwa. Trzon to orszaki szlachciców, którzy przyłączyli się do Mallobaude'a, pospolite ruszenie chłopów, najemnicy i oddziały nieumarłych. Szlachtę werbuje głównie lord Aucassin na Zamku Hane, nieumarłych ma dostarczyć Nicolette z Oisement.",
+    "refs": [
+      { "src": "baronia2", "page": 32 }
+    ],
+    "see": ["baronia2-czarny-rycerz", "baronia2-aucassin", "baronia2-nicolette"]
+  },
+  {
+    "id": "baronia2-aucassin",
+    "title": "Lord Aucassin z Zamku Hane",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["wampiry", "szlachta", "intryga", "dwór i intryga"],
+    "places": ["zamek-hane", "mousillon"],
+    "groups": [],
+    "summary": "Pan Zamku Hane, wytworny mecenas sztuk i gospodarz, którego gościnność jest przysłowiowa – oraz wampir z rodziny wampirów i najważniejszy pomocnik Czarnego Rycerza. Przy stole w Hane werbuje szlachtę do jego sprawy.\n\n**Herb:** trzy czarne kwiaty i czarna lilia na białym polu. Na zamku trzymają się go m.in. rycerze domowi, Bertrand, Berenika i Gefrelar, który załatwia sprawy wymagające miecza.\n\nMa ludzką postać, która nie budzi strachu; ograniczają go bieżąca woda, słońce i głód krwi.",
+    "refs": [
+      { "src": "baronia2", "page": 32, "pageEnd": 33 }
+    ],
+    "see": ["baronia2-profil-aucassin", "baronia2-przygoda-zamek-hane", "stwor-wampiry"]
+  },
+  {
+    "id": "baronia2-nicolette",
+    "title": "Nicolette z Oisement",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["nekromancja", "czarownice", "szlachta", "nieumarli"],
+    "places": ["zamek-oisement", "mousillon"],
+    "groups": [],
+    "summary": "Bezdzietna wdowa, która żądała od poddanych oddawania jej dzieci i wychowywała je na akolitów. Sądził ją sir Isander; skazaną zamurowano mniej więcej pół wieku temu (1501 według rachuby imperialnej, 2479 KI – tak w podręczniku).\n\nNicolette żyje i opuszcza swoje więzienie, kiedy chce. Ma dla Mallobaude'a opanować armię nieumarłych.\n\n**Herb:** czarny zamek i klucz na białym polu. Ma przy sobie Broszę Krwawego Opala, Szatę Łez i Tiarę Czarnego Diamentu.",
+    "refs": [
+      { "src": "baronia2", "page": 34, "pageEnd": 36 }
+    ],
+    "see": ["baronia2-profil-nicolette", "baronia2-brosza-krwawego-opalu", "baronia2-szata-lez", "baronia2-tiara-czarnego-diamentu"]
+  },
+  {
+    "id": "baronia2-bougars-de-biaucaire",
+    "title": "Bougars de Biaucaire",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["szlachta", "rycerze", "prawo"],
+    "places": ["wieza-biaucaire", "mousillon"],
+    "groups": [],
+    "summary": "Ostatni z linii Merovecha i, jak przodek, ludożerca. Siedzi w **Wieży Biaucaire** na północny wschód od miasta, pełnej trupów. Jego prawa są absurdalne: w każdej chacie ma stać marmurowy posąg Merovecha, a za niespełnienie takich żądań rodzina oddaje kończynę jednego ze swoich.\n\n**Herb:** biała waga na polu dzielonym, czerwono-niebieskim. Walczy m.in. dwuręcznym toporem zwanym *Siekaczem Chłopów*.",
+    "refs": [
+      { "src": "baronia2", "page": 36, "pageEnd": 37 }
+    ],
+    "see": ["baronia2-profil-bougars", "graal2-historia-mousillon"]
+  },
+  {
+    "id": "baronia2-eustachy",
+    "title": "Eustachy Rdzewiejące Ostrze",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["szermierze", "skrytobójcy", "zemsta"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "Szermierz z Gisoreux, zdradzony i wydany w Nordlandzie. Uciekł i wrócił jako skrytobójca Czarnego Rycerza. Nosi zardzewiałą broń i starą urazę.\n\n**Herb ojca:** biała lilia i dzik w polu czwórdzielnym, czerwono-białym. Ojciec mieszka w zrujnowanej wieży w zachodniej części Grismerie i nie wie (albo nie chce wiedzieć), czym para się syn – to najlepsza droga do Eustachego.",
+    "refs": [
+      { "src": "baronia2", "page": 37, "pageEnd": 38 }
+    ],
+    "see": ["baronia2-profil-eustachy"]
+  },
+  {
+    "id": "baronia2-tedbald",
+    "title": "Tedbald Złamany",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["przestępcy", "bandyci", "miasto", "gangi"],
+    "places": ["miasto-mousillon", "mousillon"],
+    "groups": [],
+    "summary": "Około pięćdziesięcioletni król haraczy z uschniętą nogą. Ściąga opłaty od przestępców, obozuje na wybrzeżu na północ od miasta i jest łącznikiem Czarnego Rycerza z podziemiem. Kto chce czegoś od szumowin Mousillon – albo chce, by zostawiły go w spokoju – prędzej czy później trafia do niego.",
+    "refs": [
+      { "src": "baronia2", "page": 38, "pageEnd": 39 }
+    ],
+    "see": ["baronia2-profil-tedbald", "baronia2-miasto"]
+  },
+  {
+    "id": "baronia2-gefreid",
+    "title": "Gefreid Czysty",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["rycerze", "święte miejsca", "łowcy"],
+    "places": ["trupie-wzgorza", "mousillon"],
+    "groups": [],
+    "summary": "Rycerz Próby z Couronne, mniej więcej czterdziestoletni. Ponad dziesięć lat temu miał wizję, która posłała go do Mousillon, i od tamtej pory ściga Czarnego Rycerza. **Herb:** czarny jednorożec na polu dzielonym, niebiesko-białym.\n\nPoluje samotnie na Trupich Wzgórzach, w pobliżu kopca zwanego „Rzeźnią”, gdzie stoją szubienice. Jest nieprzejednany i nie targuje się z nikim, kto ma na sumieniu układy ze złem. To jego śmierci może zażądać Baron ghuli.",
+    "refs": [
+      { "src": "baronia2", "page": 39, "pageEnd": 40 }
+    ],
+    "see": ["baronia2-profil-gefreid", "baronia2-rzeznia-kopiec"]
+  },
+  {
+    "id": "baronia2-rudiger",
+    "title": "Rudiger Feirsinger",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["najemnicy", "wojsko", "jeździectwo"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "Imperialny najemnik, dawniej w kawalerii Talabeklandu, dowódca kompanii jezdnej na żołdzie Czarnego Rycerza. Prześladują go wspomnienia z Norderingen i nienawidzi Chaosu. Coraz bardziej rozumie, komu służy, i chce się wycofać – to słabe ogniwo, które bohaterowie mogą wykorzystać.",
+    "refs": [
+      { "src": "baronia2", "page": 40, "pageEnd": 41 }
+    ],
+    "see": ["baronia2-profil-rudiger"]
+  },
+  {
+    "id": "baronia2-asceline",
+    "title": "Asceline, Dziewica Mousillońska",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["kulty", "religia", "tłum", "agitacja"],
+    "places": ["mousillon", "lyonesse"],
+    "groups": [],
+    "summary": "Około dwudziestoletnia dziewczyna z Lyonesse, chorowite dziecko, które cudownie ozdrowiało. Prowadzi fanatyczne tłumy chłopów, które palą wsie uznane za skażone. Nosi kostur z drzewa z Arden i szuka kaplicy Frenegrande.\n\nMoże być sprzymierzeńcem przeciw Czarnemu Rycerzowi i jednocześnie zagrożeniem dla każdego, kogo jej tłum uzna za nieczystego.",
+    "refs": [
+      { "src": "baronia2", "page": 41, "pageEnd": 43 }
+    ],
+    "see": ["baronia2-profil-asceline", "baronia2-kaplica-frenegrande"]
+  },
+  {
+    "id": "baronia2-trzynasty-szpon",
+    "title": "Trzynasty Szpon – skaveńska pracownia chorób",
+    "category": "lore",
+    "kind": "organizacja",
+    "spoiler": false,
+    "tags": ["skaveni", "choroby", "spaczenie", "podziemia"],
+    "places": ["sieroce-wzgorza"],
+    "groups": [],
+    "summary": "Pod Sierocymi Wzgórzami około setki skavenów od 836 roku prowadzi pracownię badań nad chorobami. Kieruje nią kapłan zarazy **Czmychomrok**, który – jak na skavena – pracuje zaskakująco metodycznie: hoduje zarazki, porywa ludzi do prób i notuje wyniki.\n\nChoroby trapiące Mousillon mogą być po części jego dziełem, a jego zapiski kluczem do ich leczenia albo do czegoś znacznie gorszego.",
+    "refs": [
+      { "src": "baronia2", "page": 44, "pageEnd": 45 }
+    ],
+    "see": ["baronia2-profil-czmychomrok", "baronia2-czerwona-ospa"]
+  },
+  {
+    "id": "baronia2-plemie-straszliwej-paszczy",
+    "title": "Ograh i plemię Straszliwej Paszczy",
+    "category": "lore",
+    "kind": "organizacja",
+    "spoiler": false,
+    "tags": ["zwierzoludzie", "las", "chaos", "sny"],
+    "places": ["las-arden", "mousillon"],
+    "groups": [],
+    "summary": "Zwierzoludzie ze skraju Arden pod wodzą **Ograha**. Wódz hoduje porwane dzieci, szuka znaków w snach zsyłanych przez szamanów i chce zostać bogiem-królem. Wobec wsi stosuje tyle samo okrucieństwa co rachuby: część już mu płaci daninę.",
+    "refs": [
+      { "src": "baronia2", "page": 45, "pageEnd": 46 }
+    ],
+    "see": ["baronia2-profil-ograh", "baronia2-las-arden-pogranicze"]
+  },
+  {
+    "id": "baronia2-wielka-maciora",
+    "title": "Wielka Maciora",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["zwierzęta", "legendy", "magia prosta"],
+    "places": ["mousillon"],
+    "groups": [],
+    "summary": "Legendarna świnia o rozumie większym niż u niejednego chłopa: mówi brzuchomówstwem, przewodzi, hipnotyzuje i zna gusła. Wbrew opowieściom **nie lata**. Wieśniacy widzą w niej królową, wyrocznię albo Czarną Świnię zwiastującą nieszczęście, a ludowa przepowiednia mówi, że klątwa minie, gdy ktoś wjedzie na niej do książęcego pałacu.",
+    "refs": [
+      { "src": "baronia2", "page": 46 }
+    ],
+    "see": ["baronia2-profil-wielka-maciora", "baronia2-ludowe-opowiesci"]
+  },
+  {
+    "id": "baronia2-katakumby-de-valence",
+    "title": "Katakumby rodu de Valence",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["grobowce", "podziemia", "nieumarli", "hieny cmentarne"],
+    "places": ["katakumby-de-valence", "miasto-mousillon"],
+    "groups": [],
+    "summary": "Rodowe podziemia w Utraconym Mieście, z grobowcem lady Armengildy i kryptami wiernych sług, Orry'ego i Berty. Od dawna kuszą złodziei grobów, a pod spodem łączą się z tunelami, którymi chodzą ghule – stąd można dostać się do ich Baronii.",
+    "refs": [
+      { "src": "baronia2", "page": 79, "pageEnd": 81 }
+    ],
+    "see": ["baronia2-utracone-miasto", "baronia2-baronia"]
+  },
+  {
+    "id": "baronia2-baronia-zycie",
+    "title": "Życie w Baronii Przeklętych",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["ożywieńcy", "kultura", "podziemia"],
+    "places": ["baronia-przekletych"],
+    "groups": [],
+    "summary": "Ghule pod miastem urządziły karykaturę księstwa. Ich chaty zdobią proporce z czaszkami, muszlami i odciętymi dłońmi, „zamki” zbite są ze zgniłych desek, a mieszkańców są setki. Mają barona, dwór, heroldów, skrybów i tron z kości na szczycie schodkowej piramidy. Sami uważają się za porządnych poddanych prawowitego pana.\n\nGhul może mieć ludzką profesję: dawni rzemieślnicy, rycerze czy uczeni pamiętają strzępy swojego życia i po swojemu je odgrywają.",
+    "refs": [
+      { "src": "baronia2", "page": 85, "pageEnd": 86 }
+    ],
+    "see": ["baronia2-baronia", "stwor-ghule-z-krypt", "baronia2-rycerz-ludozerca"]
+  },
+  {
+    "id": "baronia2-rycerz-ludozerca",
+    "title": "Rycerz-Ludożerca – baron Jules de Fontainebleau",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["rycerze", "nieumarli", "szlachta", "historia"],
+    "places": ["baronia-przekletych"],
+    "groups": [],
+    "summary": "Dawniej Rycerz Królestwa. W 1480 wyruszył na wyprawę do Księstw Granicznych, w 1488 jego oddział wpadł w orczą zasadzkę. Przeżył pod stosem trupów, żywiąc się nimi, i został ghulem. Wygnany z domu, trafił pod Mousillon i założył Baronię Przeklętych.\n\n**Herb:** białe słońce na czerwonym polu. Nosi złoconą płytę i dwuręczny miecz. Mallobaude obiecał mu miasto w zamian za wsparcie. Wciąż zachowuje dworne maniery i oczekuje ich od gości.",
+    "refs": [
+      { "src": "baronia2", "page": 87, "pageEnd": 88 }
+    ],
+    "see": ["baronia2-profil-rycerz-ludozerca", "baronia2-baronia"]
+  }
+]
