@@ -1,0 +1,87 @@
+[
+  {
+    "id": "noc2-zaklecie-krwisty-plomien",
+    "title": "Krwisty płomień",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["nekromancja", "zaklęcia", "wampiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "PZ": "6", "Tradycja": "zaklęcie tajemne", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "magia powszechna, poziom mocy 14, akcja podwójna, 12 m, Siła 4, cele = Magia, składnik krew wampira (+2)" },
+    "summary": "**Zasięg:** 12 m. **Cel:** do (Bonus z Siły Woli ÷ 2, w górę) celów. **Czas:** natychmiastowy.\n\nZ ręki tryska struga płonącej krwi: magiczny pocisk o Obrażeniach +4, trafione cele zyskują **Podpalenie**. Wampir może upuścić sobie krwi (**5 Żywotności**) i podwoić liczbę celów.\n\n**Składnik:** krew wampira.",
+    "refs": [
+      { "src": "noc2", "page": 118 }
+    ]
+  },
+  {
+    "id": "noc2-zaklecie-pomor",
+    "title": "Pomór",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["nekromancja", "zaklęcia", "wampiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "PZ": "10", "Tradycja": "Nekromancja (Tradycja Nagasha)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "poziom mocy 27, 2 akcje podwójne, 2,5 km², składnik korzeń mięsożernej rośliny (+3)" },
+    "summary": "**Zasięg:** dotyczy obszaru ok. 2,5 km². **Cel:** kraina. **Czas:** natychmiastowy, skutki trwałe.\n\nNekromanta wysysa życie z wyznaczonego terenu: rośliny więdną, zwierzęta chorują i zdychają, woda staje się trująca, ziemia – popiołem. Zwierzęta omijają miejsce, ludzie zwą je nawiedzonym. Dhar zbiera się tam sam, wspierając czarnoksiężników (źródło Dharu). Nic nie urośnie, dopóki **magister Kolegium Jadeitu** nie odwróci skutku (w 2 ed. czarem siła natury).\n\n**Składnik:** korzeń mięsożernej rośliny.",
+    "refs": [
+      { "src": "noc2", "page": 120 }
+    ],
+    "see": ["wampiry-magia-ozywiencow"]
+  },
+  {
+    "id": "noc2-nekromancja-dzieje",
+    "title": "Skąd się wzięła nekromancja",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["nekromancja", "historia", "elfy", "księgi"],
+    "places": ["ulthuan", "nehekhara"],
+    "groups": [],
+    "summary": "Dhar, surową czarną magię, pierwsze poznały **elfy z Ulthuanu**, lecz przez wieki ją ignorowały; pierwsze uległy **Druchii**. Trzech druchijskich niewolników przyprowadzono przed **Nagasha** na khemryjskim tronie – torturował ich latami, wydzierając sekrety, i tak powstała nekromancja.\n\nDzisiejsi czarnoksiężnicy uczą się z ksiąg **Vanhela**, **Kadona** i innych oraz z ocalałych, źle przetłumaczonych fragmentów Nagasha; autorzy czasem zostawiali w nich pułapki. Opowiada się o kompletnym **Liber Mortis** Vanhela pod kluczem w świątyni Sigmara, który wysysa duszę czytelnika, i o demonie z samych palców przywołanym przez ten tom.\n\nOryginalna **Tradycja Nagasha** przetrwała głównie u wampirów, zwłaszcza nekrarchów, przekazywana z mistrza na ucznia razem z historią rasy; wiązała się z nią znajomość języka nehekharskiego.",
+    "refs": [
+      { "src": "noc2", "page": 118 }
+    ],
+    "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
+  },
+  {
+    "id": "noc2-nekromancja-tradycja-nagasha",
+    "title": "Tradycja Nagasha (2 ed.) a zaklęcia 4 ed.",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["nekromancja", "zaklęcia", "wampiry"],
+    "places": [],
+    "groups": [],
+    "summary": "Tradycja Nagasha z 2 ed. to niemal w całości zaklęcia obecne w wampirzej Nekromancji 4 ed.:\n\n| 2 ed. (poziom mocy) | 4 ed. |\n|---|---|\n| Fontanny krwi (6) | Fontanny Krwi |\n| Ożywienie (8), Ożywienie umarłych (22) | Ożywienie, Ożywienie umarłych |\n| Nocna jazda (11) | Jazda przez Noc |\n| Spojrzenie Nagasha (12) | Spojrzenie Nagasha |\n| Piekielna werwa (15) | Piekielny Wigor |\n| Przyzwanie ducha (17) | Panowanie nad Widmem |\n| Fala śmierci (21) | Fala Uwiądu / Wiatr Śmierci |\n| Przebudzenie upiora (24) | Zaklęcie Przebudzenia |\n| Pomór (27) | brak – patrz **Pomór** |\n\nRóżnice warte uwagi: Fontanny krwi w 2 ed. tylko sprawiały, że rany krwawią mocniej, co ułatwiało wampirowi ssanie; Przebudzenie upiora wymagało zwłok kogoś z zaawansowaną profesją.",
+    "refs": [
+      { "src": "noc2", "page": 118, "pageEnd": 120 }
+    ],
+    "see": ["wampiry-tradycja-nekromancji", "noc2-zaklecie-pomor"]
+  },
+  {
+    "id": "noc2-nekromancja-kontrola",
+    "title": "Kontrola nad przywołanymi ożywieńcami (2 ed.)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["nekromancja", "nieumarli"],
+    "places": [],
+    "groups": [],
+    "summary": "Ożywieńcy są zwykle bezrozumni; ci, którzy zachowali rozum, opierają się woli nekromanty.\n- **Słaby adept** (Magia 2 lub mniej w 2 ed.): musi być w promieniu **48 m** i widzieć swoje sługi; rozkaz to Akcja (jeden rozkaz dla wszystkich).\n- **Mistrz** (Magia 3+): rozkazuje w mgnieniu oka, nie musi ich widzieć, sięga przez grube mury i **patrzy ich oczami** – w pustych oczodołach płoną wtedy upiorne ogniki.\n\nW 4 ed. obowiązują zasady panowania nad Ożywieńcami (śmiertelnik: pole widzenia, 100 m); powyższe to inspiracja dla BN-nekromantów.",
+    "refs": [
+      { "src": "noc2", "page": 121 }
+    ],
+    "see": ["wampiry-magia-ozywiencow"]
+  },
+  {
+    "id": "noc2-nekromancja-wielka",
+    "title": "Wielka nekromancja – ożywianie potworów",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["nekromancja", "nieumarli", "potwory", "spaczeń"],
+    "places": [],
+    "groups": [],
+    "summary": "Nekromancję stworzono do ożywiania ludzi, a chciałoby się siły ogra czy mocy gryfa (kapłani Nagasha ożywiali podobno wielkie ścierwniki, olbrzymy i smoki).\n\n**Wymagania:** Wiedza (Nekromancja), moc co najmniej jak Magia 2 w 2 ed., ciało istoty i **spaczeń – 30 g za każdy punkt Żywotności** ożywianej istoty, rozłożony w zwłokach. Zdobycie tego to przygoda sama w sobie.\n\n**Rzut:** jak przy Przebudzeniu upiora, trudniej im potężniejsza istota (im większa „trudność zabicia” w 2 ed., tym większa kara; −3 za każdy stopień powyżej przeciętnego, a najtrudniejsze wymagają osobnego rytuału). Porażka niszczy spaczeń i zwłoki. Zawsze grozi Przekleństwo Tzeentcha (manifestacja).\n\n**Skutek:** bezrozumny nieumarły sługa; traci trochę Walki Wręcz i Zręczności, zyskuje Ożywieńca i Strach. Zachowanie umysłu kosztuje: istota liczy się jak o stopień trudniejsza.\n\n**Hybrydy:** dwie istoty w jedną – najpierw Trudny (−20) Test Wiedzy (Nekromancja), podwójny modyfikator silniejszej, spaczeń za obie; każda cecha przyjmuje wyższą wartość (Żywotności się nie sumują), Cechy z obu (poza tymi, które wymagają rozumu, jeśli go brak).\n\nPrzykład: nekrarchini zszywa tors ogra z odwłokiem pająka – **pajęczy ogr**.",
+    "refs": [
+      { "src": "noc2", "page": 128, "pageEnd": 129 }
+    ],
+    "see": ["noc2-pajeczy-ogr"]
+  }
+]

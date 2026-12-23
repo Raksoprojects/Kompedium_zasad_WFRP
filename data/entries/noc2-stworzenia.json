@@ -1,0 +1,128 @@
+[
+  {
+    "id": "noc2-blyszczak",
+    "title": "Błyszczak",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["potwory", "grobowce", "kwas"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW35 US0 K22 Odp14 Zr25 A1 Żyw16 S2 Wt1 Sz1; atak kwasem S5, oblepienie S4, puszcza poniżej 4 Żyw; trudność zabicia: znaczna" },
+    "summary": "Bezkształtna, śluzowata istota, której połysk przyciąga ciekawskich i chciwych; gdy ofiara się zbliży, tryska żrącym kwasem. Rzadko zabija, ale niejedna hiena cmentarna nosi poparzoną twarz.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 35 | - | 22 | 14 | 15 | 25 | 20 | - | - | - | 4 |\n\n**Umiejętności:** Skradanie 45\n**Cechy:** Broń +6 (bezkształtne wypustki), Konstrukt, Niewrażliwość na Psychologię, Rozmiar (Mały)\n\n- **Atak kwasem** (Akcja): automatycznie trafia jeden cel w odległości 1 metra w losową lokację, Obrażenia +5. Trafienie w głowę: **Problematyczny (−10) Test Zręczności** albo **Stan Oślepienia** na k10 Rund.\n- **Oblepienie:** jeśli wypustka zada obrażenia, cel zyskuje **Stan Pochwycenia** i co Rundę otrzymuje automatyczne trafienie (Obrażenia +4) w tę samą lokację; przy głowie stosuj zasady duszenia. Ciosy w oblepioną część ranią tak samo błyszczaka i ofiarę. Puszcza dopiero, gdy zostanie mu mniej niż połowa Żywotności.\n- **Śluz:** trafienie niemagiczną bronią zabiera najwyżej 1 punkt Żywotności; ogień, magia i magiczna broń działają normalnie. Każde trafienie to korpus. Odporny na trucizny i choroby.",
+    "refs": [
+      { "src": "noc2", "page": 138, "pageEnd": 139 }
+    ]
+  },
+  {
+    "id": "noc2-chyza-dlon",
+    "title": "Chyża dłoń",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ożywieńcy", "nekromancja", "wampiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW33 US25 K15 Odp12 Zr50 A1 Żyw3 S1 Wt1 Sz3; skradanie +20, ukrywanie +10, unik +10, wspinaczka; bijatyka; trudność zabicia: bardzo mała" },
+    "summary": "Odcięta dłoń mordercy, zwana **Ręką Chwały**, to dla wielu magów i czarnoksiężników składnik o licznych właściwościach. Wampiry udoskonaliły jej ożywianie i używają takich dłoni jako pomocników, służących, a nawet chowańców. Krzywdy wiele nie zrobią, ale w decydującej chwili potrafią odwrócić uwagę przeciwnika.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 33 | 25 | 15 | 12 | 40 | 50 | 45 | - | - | - | 1 |\n\n**Umiejętności:** Skradanie 70, Unik 60, Wspinaczka 25\n**Cechy:** Broń +5 (pięść), Konstrukt, Niewrażliwość na Psychologię, Ożywieniec, Rozmiar (Drobny), Wspinacz\n\n**Niekompletna:** to sama dłoń – nie mówi i nie robi niczego, do czego trzeba reszty ciała.",
+    "refs": [
+      { "src": "noc2", "page": 139 }
+    ]
+  },
+  {
+    "id": "noc2-mogilna-trawa",
+    "title": "Mogilna trawa",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zioła", "magia", "cmentarze", "pułapki"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW30 US0 K42 Odp34 Zr1 A4 Żyw24 S4 Wt3 Sz0; nie spada poniżej 16 Żyw z powierzchni; trudność zabicia: przeciętna" },
+    "summary": "Na cmentarzach i pobojowiskach, gdzie pod dostatkiem gnijącego mięsa, rośnie niepozorny płat jasnozielonej trawy (czy to natura, czy twór Dhar – nie wiadomo). Pod ziemią ma rozgałęzione korzenie z twardymi, półtorametrowymi kolcami, które wystrzeliwują jak ze sprężyny. Po wystrzale płat jest niegroźny, więc co bardziej bezwzględni puszczają przodem psy albo pomagierów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 0 | 30 | - | 42 | 34 | 5 | 5 | 5 | - | - | - | 14 |\n\n**Cechy:** Broń +8 (kolce), Konstrukt, Niewrażliwość na Psychologię\n\n- **Zaskoczenie:** kto nadepnie na trawę, wykonuje **Trudny (−20) Test Percepcji**; porażka – trawa zaskakuje. Sukces pozwala zejść lub się przyjrzeć.\n- **Jedna salwa:** w pierwszej Turze 4 ataki (po kolcu), potem przez 24 godziny odrasta i nie atakuje.\n- **Korzenie:** ciosy z powierzchni nie obniżą Żywotności poniżej 9; trawa odzyskuje 1 punkt dziennie. Zabija ją dopiero wykopanie korzeni – godzina + k10×10 minut z porządnym szpadlem (bez niego dwa razy dłużej).\n- **Nieruchoma:** każdy atak trafia automatycznie i zadaje dodatkowe k10 Obrażeń.",
+    "refs": [
+      { "src": "noc2", "page": 139, "pageEnd": 140 }
+    ]
+  },
+  {
+    "id": "noc2-skrzydlaty-koszmar",
+    "title": "Skrzydlaty koszmar",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ożywieńcy", "nekromancja", "wampiry", "wierzchowce", "potwory"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW56 US0 K64 Odp52 Zr44 A3 Żyw46 S6 Wt5 Sz6 (9); łuski (2), latanie, przerażający; trudność zabicia: bardzo duża" },
+    "summary": "Największe wyzwanie nekromanty: ożywione truchło gryfa, hipogryfa, a czasem wywerny, zwykle „wzbogacone” o dodatkowe rogi, kły, pazury czy kolce. Łączy krwiożerczość bestii z siłą nieumarłego. Wampiry wybierają je na wierzchowce – po części na drwinę z gryfów Imperatora i jego rycerzy, przede wszystkim dlatego, że sam ich widok sieje popłoch.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 56 | - | 64 | 52 | 34 | 44 | 39 | - | - | - | 88 |\n\n**Cechy:** Broń +10 (pazury, dziób), Groza (2), Konstrukt, Latanie (90), Niewrażliwość na Psychologię, Ożywieniec, Pancerz (2), Rogi +10, Rozmiar (Wielki), Ugryzienie +10, Widzenie w Ciemności\n\n**Przebijające kły:** gdy szarżuje, jego atak zyskuje Zaletę **Druzgoczący**.",
+    "refs": [
+      { "src": "noc2", "page": 140 }
+    ]
+  },
+  {
+    "id": "noc2-upiorny-orez",
+    "title": "Upiorny oręż",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ożywieńcy", "duchy", "miecze", "przekleństwa"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW56 US0 K42 Odp60 Zr33 Int5 SW46 Ogd8 A2 Żyw10 S4 Wt6 Sz0; spostrzegawczość +10; błyskawiczny blok, morderczy atak, rozbrajanie; niekompletny; test SW −20, test Zr +10; trudność zabicia: znaczna" },
+    "summary": "Gdy wielki wojownik ginie, nie dopełniwszy przysięgi, albo wskutek klątwy, jego duch bywa uwięziony w broni, którą walczył. Poczerniała klinga czeka, aż ktoś ją podniesie, i pcha go do mordu. Jeśli nikt się nie skusi, może sama unieść się i atakować. Żądzę krwi kończy dopiero **złamanie klingi**.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 0 | 56 | - | 42 | 60 | 23 | 33 | 28 | 5 | 46 | 8 | 20 |\n\n**Umiejętności:** Percepcja 33\n**Talenty:** Morderczy Atak, Riposta, Rozbrojenie\n**Cechy:** Broń +10 (ostrze, już z premią +2), Ożywieniec\n\n- **Dominacja:** kto chwyci rękojeść, wykonuje **Trudny (−20) Test Siły Woli**; porażka – zabija każdą żywą istotę w zasięgu wzroku, potem szuka następnych. Oręż trzeba mu wyrwać: ogłuszonemu, nieprzytomnemu lub martwemu bez testu, inaczej udanym **rozbrojeniem**. Kto próbuje gołymi rękami albo dotknie oręża w walce, wykonuje **Przeciętny (+20) Test Zręczności**; porażka – dotknął rękojeści i sam może ulec.\n- **Upiorna broń:** magiczna, +2 do Obrażeń.",
+    "refs": [
+      { "src": "noc2", "page": 140 }
+    ]
+  },
+  {
+    "id": "noc2-widmuszka",
+    "title": "Widmuszka",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["ożywieńcy", "duchy", "nekromancja"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW22 US0 K20 Odp20 Zr22 Int16 SW29 Ogd0 A1 Żyw5 S2 Wt2 Sz4; ukrywanie +20; trudność zabicia: bardzo mała" },
+    "summary": "Słabsi nekromanci nie umieją sami wymknąć się Morrowi; bywa, że mistrz zamienia ucznia w oszalałego ducha. Widmuszka przypomina widmo, lecz widać tylko fragmenty: migoczący kaptur, smużki w kształcie szaty i dwie wychudłe dłonie z rozcapierzonymi palcami. Gniew ma mniej skupiony niż widma – nienawidzi wszystkiego, co żywe, i próbuje lodowatymi dłońmi wydusić życie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 22 | - | 20 | 20 | 12 | 22 | 17 | 16 | 29 | 5 | 8 |\n\n**Umiejętności:** Skradanie 42\n**Cechy:** Broń +6 (dłonie), Eteryczny, Ożywieniec, Widzenie w Ciemności\n\n- **Lodowaty dotyk:** ignoruje Punkty Pancerza; nie można go parować, można unikać.\n- **Półcielesna:** przenika przez przeszkody, ale – wyjątek od Cechy Eteryczny – **niemagiczna broń rani ją normalnie**.",
+    "refs": [
+      { "src": "noc2", "page": 141 }
+    ]
+  },
+  {
+    "id": "noc2-wiklinowa-baba",
+    "title": "Wiklinowa baba",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["konstrukty", "nekromancja", "czarownicy"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW48 US15 K44 Odp52 Zr75 A2 Żyw15 S4 Wt5 Sz5; broń naturalna, bezrozumny, straszny; trudność zabicia: znaczna" },
+    "summary": "Ożywiony twór z drewna, metalu i płótna, podobny do olbrzymiego człowieka z wielką głową i zakrzywionymi klingami u rąk. Budują je nekromanci, guślarze i czarownicy w rytuale podobnym do tworzenia bagiennej bestii. Na szyi wiszą ożywiające talizmany (okaleczone istoty lub części ciała, np. kot bez łapy), a z brakującej części czarodziej robi lalkę, którą steruje. Najlepiej zniszczyć talizman albo lalkę. Wygląda rachitycznie, lecz magia daje jej zręczność i twardość.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 48 | 15 | 44 | 52 | 65 | 75 | 70 | - | - | - | 36 |\n\n**Cechy:** Broń +8 (klingi, pazury), Konstrukt, Niewrażliwość na Psychologię, Rozmiar (Duży), Strach (2)\n\n- **Sterowanie:** wymaga czarodzieja władającego magią (w 2 ed. Magia co najmniej 2) z lalką. Gdy oddali się ponad 1,5 km, baba się rozpada. Nie musi jej widzieć, ale wtedy ma ona −10 do wszystkich Testów.\n- **Talizman:** Trafienie Krytyczne w głowę rozbija go i niszczy babę. Inne krytyki nie działają, chyba że oznaczają śmierć.",
+    "refs": [
+      { "src": "noc2", "page": 141, "pageEnd": 142 }
+    ]
+  },
+  {
+    "id": "noc2-wilk-zaglady-przywodca",
+    "title": "Wilk zagłady – przywódca upiornej watahy",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["zwierzęta", "ożywieńcy", "wampiry"],
+    "places": [],
+    "groups": [],
+    "summary": "Upiornym wilkom brakuje sprytu, więc wampirzy książę wybiera czasem osobnika większego i bystrzejszego i utrwala jego cechy rytuałem. Tak powstaje **wilk zagłady** – o czarnym, zbryzganym krwią futrze i czerwonych ślepiach, towarzysz pana na łowach i w siedzibie.\n\n**Przywódca stada (2 ed.):** wydaje watasze polecenia – zaatakować groźnego przeciwnika albo rzucić się gromadnie na najsłabszego. Prowadzone przez niego upiorne wilki **skradają się** (mogą zaskakiwać) i **mogą biec**.",
+    "refs": [
+      { "src": "noc2", "page": 142 }
+    ],
+    "see": ["stworzenie-wampiry-wilk-zaglady", "stwor-upiorne-wilki"]
+  },
+  {
+    "id": "noc2-zombismok",
+    "title": "Zombismok z Równiny Kości",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["smoki", "ożywieńcy", "wampiry", "historia"],
+    "places": [],
+    "groups": [],
+    "summary": "W głębi Krain Południowych leży **Równina Kości**, dokąd w zamierzchłych czasach smoki przylatywały umierać. **Nagash** obudził je Rytuałem Przebudzenia i szkieletowe olbrzymy szukały śmiertelników, by wyładować furię; po jego upadku znów zaległy. Czasem wampirzy książę o niezwykłej woli zdoła dosiąść jednej z bestii – wtedy „drży ziemia i armie idą w rozsypkę”.\n\n**Właściwości z 2 ed.** (uzupełniają profil Smoka Zombie):\n- **Rozszarpywanie:** ataki mają Zalety Druzgoczący i Przebijający.\n- **Rój much:** walczący z nim wręcz mają −10 do WW.\n- **Śmiercionośny dech:** czarny dym w stożku długości 16 m (szerokość od 1 do 5 m), Obrażenia jak Siła 8. Krytyk w kończynę oznacza jej utratę, w korpus lub głowę – rozsypanie się w pył, chyba że postać wyda Punkt Przeznaczenia.",
+    "refs": [
+      { "src": "noc2", "page": 142, "pageEnd": 143 }
+    ],
+    "see": ["stworzenie-wampiry-smok-zombie"]
+  }
+]

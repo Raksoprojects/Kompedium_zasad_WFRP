@@ -1,0 +1,255 @@
+[
+  {
+    "id": "noc2-zaklecie-powstrzymanie-ozywienca",
+    "title": "Powstrzymanie ożywieńca (zaklęcie tajemne)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["wampiry", "nieumarli", "zaklęcia", "łowcy"],
+    "places": [],
+    "groups": [],
+    "facts": { "PZ": "5", "Tradycja": "zaklęcie tajemne", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "poziom mocy 10, akcja podwójna, dotyk, składnik fiolka wody święconej (+2), czas: tyle godzin, ile Magii" },
+    "summary": "Nowe zaklęcie tajemne. **Zasięg:** dotyk (można na siebie). **Cel:** 1. **Czas:** Bonus z Siły Woli ÷ 2 (w górę) godzin.\n\nCel zyskuje ochronę przed nieumarłymi: żadna istota z Cechą **Ożywieniec** nie zbliży się na mniej niż 2 m, dopóki nie zda Testu **Opanowania**. Za istoty bezrozumne testuje kontrolujący je nekromanta.\n\n**Składnik:** fiolka wody święconej.",
+    "refs": [
+      { "src": "noc2", "page": 96 }
+    ],
+    "see": ["zaklecie-grim-powstrzymanie-nieumarlych"]
+  },
+  {
+    "id": "noc2-lowcy-wykrywanie",
+    "title": "Wykrywanie wampira – obserwacja i lustro",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["wampiry", "łowcy", "śledztwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Większość wampirów kryje swą naturę, więc najpierw trzeba ustalić, że w okolicy w ogóle jest wampir. Kto tygodniami nie wychodzi za dnia, rzadko pływa łodzią, mało je i pije, nie używa lusterka, omija kałuże, wzdraga się przed wiedźmim zielem, niepokoi czarodziejów i wywołuje swędzenie rany ostrzegawczej – zapewne jest wampirem. Sztuka polega na zebraniu tego po cichu: niektórzy łowcy latami tkwią w uśpieniu w mieście, na dworze czy w organizacji, aż uznają, że wszyscy są dziećmi mroku poza nimi.\n\n**Lustro** to pewna metoda, ale droga (co najmniej **10 zk** w dużym mieście, na prowincji więcej). Zerknięcie tak, by nikt nie zauważył: **Zwinne Palce** (albo Trudny (−20) Test Skradania bez tej Umiejętności). Zerkanie w lusterko w rękawicy to w najlepszym razie dziwactwo, w najgorszym wezwanie medyka, straży lub łowców czarownic; arystokrata może żądać chłosty za zniewagę. Odbicie w kałuży albo polerowanej powierzchni: Bardzo Trudny (−30) Test **Percepcji** i osobno Skradania, by się nie zdradzić.",
+    "refs": [
+      { "src": "noc2", "page": 93, "pageEnd": 94 }
+    ],
+    "see": ["wampiry-slabosc-brak-odbicia", "noc2-poradnik-sledczego"]
+  },
+  {
+    "id": "noc2-lowcy-ziola-srebro",
+    "title": "Wiedźmie ziele, diabli korzeń i srebro jako próba",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["wampiry", "łowcy", "śledztwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Skuteczniejsze niż lustro, ale widoczne: zmusić podejrzanego do bliskości **wiedźmiego ziela** lub **diablego korzenia** (czosnek nic nie daje – każdy rozsądny, może poza cuchnącymi nim Bretończykami, i tak go unika). Zioła trzeba zebrać o właściwej porze i przyrządzić (**Rzemiosło (Zielarz)**) albo kupić od uczciwego handlarza, co bywa trudne.\n\nWampir w promieniu **2 m** testuje Siłę Woli (**Opanowanie**), inaczej wzdryga się odruchowo (MG modyfikuje zależnie od dawki). Ze **srebrem** podobnie, ale wampir ma wtedy **+20** do Testu.\n\nFałszywe tropy: każdy może zareagować agresywnie, gdy macha mu się przed nosem wiechciem, monetą, łyżką albo mieczem.",
+    "refs": [
+      { "src": "noc2", "page": 94 }
+    ],
+    "see": ["wampiry-slabosc-demoniczny-korzen", "noc2-lowcy-wykrywanie"]
+  },
+  {
+    "id": "noc2-lowcy-ostrzegacz",
+    "title": "Ostrzegacz – rana czuła na wampiry",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["wampiry", "łowcy"],
+    "places": [],
+    "groups": [],
+    "summary": "Łowca zadaje sobie głęboką ranę (**3 obrażenia**) i wciera w nią maść ze srebrem (Test **Wiedzy (Nekromancja)**). Rana nigdy się nie goi do końca: **na stałe −1 Żywotności**. Odtąd w promieniu **12 m** od wampira czuje dotkliwe swędzenie; odróżnienie go od zwykłych bólów wymaga **Percepcji** (błędna interpretacja to fałszywe oskarżenie). Moc zanika po **2k10 miesiącach** i trzeba ranę zadać od nowa.\n\n**Nieudana maść:** rana się jątrzy, **−20 do WW, US, Siły i Zręczności** do czasu pomocy medycznej; **2 lub więcej PS porażki** w Teście Leczenia oznacza amputację. Dlatego tnie się ramię, nie tors – choć niektórzy twierdzą, że znak nad sercem działa mocniej i dłużej.",
+    "refs": [
+      { "src": "noc2", "page": 94 }
+    ],
+    "see": ["noc2-lowcy-wykrywanie"]
+  },
+  {
+    "id": "noc2-lowcy-wiedzmi-wzrok",
+    "title": "Wiedźmi wzrok na wampiry",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["wampiry", "łowcy", "czarodzieje"],
+    "places": [],
+    "groups": [],
+    "summary": "**Percepcja Magiczna** pozwala zobaczyć wokół krwiopijcy ciemne macki **Dhar** i **Shyish**. Ta sama aura spowija jednak nekromantę, magistra Kolegium Ametystu, kapłana Morra obcującego z nieumarłymi i osobę zdominowaną przez wampira; obraz Wiatrów rzadko jest czytelny. Czarodzieje często mający do czynienia z Shyish dostają **+10**. Wielu mędrców Ametystu uważa, że już samo oglądanie mrocznej magii kazi duszę – dowodem liczba magistrów, którzy ulegli nekromancji.",
+    "refs": [
+      { "src": "noc2", "page": 94 }
+    ],
+    "see": ["noc2-lowcy-wykrywanie"]
+  },
+  {
+    "id": "noc2-lowcy-orez",
+    "title": "Srebrny i błogosławiony oręż przeciw wampirom",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["wampiry", "łowcy", "walka"],
+    "places": [],
+    "groups": [],
+    "summary": "Zabicie wampira nie wymaga specjalnych zasad: ma ciało, szyję i serce, a odrąbanie głowy to najpewniejszy sposób. Łowcy celują w odsłoniętą szyję (w 2 ed. osobna zdolność **mierzony cios** – +20 zamiast +10 po wycelowaniu; w 4 ed. najbliższy jest **Cios Mierzony**).\n\n- **Błogosławiona** (także przez kultystę Chaosu) lub **posrebrzana** broń rani szczególnie: w 2 ed. po zadaniu choć 1 obrażenia wampir traci jeszcze 3.\n- Błogosławieństwo ostrza daje tylko kapłan z boską mocą; trwa **tydzień za PS** Testu (0 PS – jeden dzień). Zwyczajowo datek na ubogich. Błogosławiona broń liczy się jako magiczna.\n- **Broń Chaosu i demoniczna** też łatwo przebija wampira; kultysta władający Dhar może chwilowo nasączyć Chaosem dowolne ostrze (Test Splatania; dublet – mutacja).\n- **Nie działają:** kołki osinowe (poza słabością Kołki), sok z czosnku ani magiczne ziemniaki od wędrownego handlarza.\n\n**Różnica wobec 4 ed.:** posrebrzana broń zadaje Ożywieńcom +BSW Obrażeń, nie stałe +3.",
+    "refs": [
+      { "src": "noc2", "page": 94, "pageEnd": 95 }
+    ],
+    "see": ["treas-bron-posrebrzana", "talent-cios-mierzony"]
+  },
+  {
+    "id": "noc2-lowcy-bron-srebrna",
+    "title": "Posrebrzanie i lite srebro – ceny i zawodność (2 ed.)",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["wampiry", "łowcy", "walka", "rzemiosło"],
+    "places": [],
+    "groups": [],
+    "summary": "Zasady posrebrzania są w **Broni posrebrzanej**; tu to, co dodaje 2 ed.\n- Posrebrzyć można broń białą (bez rękawicy, tarczy, arkanu i bicza) jakości zwykłej lub lepszej oraz groty włóczni, strzał i bełtów, noże, toporki, gwiazdki i młoty do rzucania. **Sztaba srebra 25 ss** wystarcza na jedną broń albo 5 grotów (dwuręczna: 2 sztaby); Test Rzemiosła (Płatnerstwo). Gotowa: podwójna cena albo +2 zk. Warstwa wytrzymuje **k10+5 udanych ataków**.\n- **Lite srebro:** nie traci działania, kosztuje jak broń najlepszej jakości (samemu: materiały za pół ceny broni i Test Płatnerstwa). W walce **−10** do WW lub US; po każdym udanym parowaniu Test – porażka łamie klingę; przy ataku 96–99 ostrze tępieje (−2 obrażenia do naostrzenia), 00 – strzaskane.",
+    "refs": [
+      { "src": "noc2", "page": 95, "pageEnd": 96 }
+    ],
+    "see": ["treas-bron-posrebrzana", "noc2-lowcy-orez"]
+  },
+  {
+    "id": "noc2-tworzenie-wampira-przeciwnika",
+    "title": "Tworzenie wampira-przeciwnika – porady",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["wampiry", "bn"],
+    "places": [],
+    "groups": [],
+    "summary": "Wampiry to BN. Jeśli BG dostanie Krwawy Pocałunek, w 2 ed. gracz oddaje kartę MG (w 4 ed. gra wampirem jest możliwa tylko z dodatkiem fanowskim).\n\n- Najpierw ustal **rolę w przygodzie**: członek rodu krwi czy samotny unikat niemający nic wspólnego z Nehekharą?\n- **Szybko:** weź gotowego wampira z Bestiariusza i dodaj Dary Krwi rodu.\n- **Starannie:** stwórz śmiertelnika z karierą (lepiej nie więcej niż 2–3 ukończone profesje – im więcej, tym groźniejszy), dopiero potem nałóż wampiryzm. Traci Punkty Przeznaczenia i nie może ich zdobywać.\n- Nekrarchowie i strzygonie po przemianie tracą połowę Ogłady zamiast ją zyskać.\n- Wampirami zostają ludzie; krasnolud i niziołek – prawie nikt w to nie wierzy; o elfie nikt nie słyszał.\n\n**Reakcja odpornościowa:** nie dawaj zbyt mało słabości ani zbyt wiele odporności. Wampir, który chodzi w słońcu, odbija się w lustrze, zwiedza świątynie i goli się srebrną brzytwą, trudno uznać za wampira; zbyt wiele słabości budzi śmiech. Każda słabość to odbicie mocy: jeśli słaby za dnia, łowcy bój się zmierzchu; jeśli nie przekroczy bieżącej wody, drugi brzeg to schronienie. Gracze muszą wybierać czas i miejsce walki, a o tych starciach krążą legendy.",
+    "refs": [
+      { "src": "noc2", "page": 101, "pageEnd": 104 }
+    ],
+    "see": ["wampiry-tworzenie-postaci", "wampiry-slabosci"]
+  },
+  {
+    "id": "noc2-wampirze-kariery-2ed",
+    "title": "Ścieżka wampira: sługa, hrabia, książę (2 ed.)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "profesje"],
+    "places": [],
+    "groups": [],
+    "summary": "- **Wampirzy sługa** – uczy się panować nad głodem u mentora (zwykle sprawcy Pocałunku), który chroni go przed łowcami i ożywieńcami; rzadko oddala się od siedziby. Zachowuje wyjścia ostatniej śmiertelnej profesji.\n- **Wampirzy hrabia** – nie dzika bestia, lecz cierpliwy łowca ludzi z planami; włada dużym obszarem, śmiertelnikami, ożywieńcami i słabszymi wampirami. Atrybuty: magiczny przedmiot, k10 zaufanych pomocników, biżuteria warta 1000 zk, obszerna kryjówka, 1000 zk, maniakalny śmiech i nieokiełznana megalomania.\n- **Wampirzy książę** – potęga osobista i polityczna; trzeba być mistrzem zabijania i panowania nad umysłami, nie wystarczy władza i wiek. Armia ożywieńców, 2k10 fanatyków, 3 magiczne przedmioty, olbrzymia siedziba. Dalej już tylko „hańba na wieki”.\n\nZ każdą kolejną profesją wampirzą wampir zyskiwał dar krwi swego rodu i dar dowolnego innego. **Strzygońscy książęta** są tak zdeformowani, że nie noszą pancerza, za to skóra daje im 3 PP na każdej lokacji; pazury przeszkadzają w każdej innej broni (−10) i w precyzyjnych ruchach palców.\n\nW 4 ed. te etapy obsługują profesje z dodatku fanowskiego (m.in. Wampirzy Hrabia).",
+    "refs": [
+      { "src": "noc2", "page": 110, "pageEnd": 112 }
+    ],
+    "see": ["wampiry-profesje", "profesja-wampiry-wampirzy-hrabia"]
+  },
+  {
+    "id": "noc2-wampir-zerowanie-i-post",
+    "title": "Żerowanie, post i hibernacja – co dodaje 2 ed.",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "psychika"],
+    "places": [],
+    "groups": [],
+    "summary": "Zasady karmienia w 4 ed. opisuje **Karmienie wampirów**; 2 ed. dodaje:\n- **Głód a wiek:** bez krwi wytrzymuje tyle, ile wynosi jego Wytrzymałość: w godzinach (świeżak), dniach (sługa), tygodniach (hrabia), miesiącach (książę). Potem testy coraz trudniejsze, a każdy okres postu odbiera siły.\n- W głodzie zachowuje się jak w Szale Bojowym; przy dużej porażce cofa się do bestii z czasu przemiany.\n- Całkiem wyniszczony ledwo się rusza i potrzebuje sług z krwią.\n- Bez poddanych może zapaść w **trans hibernacyjny**, regenerując się latami; zranienie lub obudzenie dłuższe niż godzina zeruje licznik. Rzadko się na to decyduje – zwierząt i starców w okolicy zwykle nie brakuje.",
+    "refs": [
+      { "src": "noc2", "page": 112, "pageEnd": 113 }
+    ],
+    "see": ["wampiry-karmienie", "wampiry-zasady-niezycia"]
+  },
+  {
+    "id": "noc2-wampir-rozrod",
+    "title": "Jak powstaje wampir – przebieg przemiany",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "nieumarli", "psychika"],
+    "places": [],
+    "groups": [],
+    "summary": "Pocałunek niemal zawsze dostaje ktoś **dobrowolny**; bywa jednak kaprysem złośliwości. Wtedy wampir najpierw wysysa ofiarę do utraty sił i zmusza ją do picia swojej krwi. Zamiast siły może użyć dominacji lub uroku – namowa to Test przeciwstawny (ofiara z dużą premią, bo prośba jest nienaturalna; umierający łatwiej przyjmie).\n\nZostawiona sama ofiara przez **k10 dni** leży w śmiertelnym letargu i wstaje jako wampir z dojmującym głodem. Ugryziony, lecz niedoprowadzony na skraj śmierci, przez **k10 godzin** chodzi jak pijany, miewa gorączkowe wizje, a duszę atakują duchy z pogranicza. Przemiana (i przebudzenie w trumnie) wystawia umysł na ciężką próbę.\n\nPo upuszczeniu krwi ofiara przez godzinę jest odurzona, a podczas picia wampir budzi szczególną grozę.",
+    "refs": [
+      { "src": "noc2", "page": 113 }
+    ],
+    "see": ["wampiry-krwawy-pocalunek-przemiana"]
+  },
+  {
+    "id": "noc2-wampir-slabosci-2ed",
+    "title": "Słabości wampirów w 2 ed. – różnice i dopowiedzenia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "słabości"],
+    "places": [],
+    "groups": [],
+    "summary": "Wszystkich obejmuje Klątwa Krwi: pragnienie krwi, a pierwotnie też woda, odbicie, srebro, zioła i słońce; mieszanie linii osłabiło dawne i dodało nowe. Konkretne zasady są w tabeli słabości 4 ed.; 2 ed. dopowiada:\n- **Woda:** akwen co najmniej 1 m szerokości, 30 cm głębokości i z nurtem; deszcz i wiadro nie szkodzą; most, łódź, wóz, koń czy lot omijają słabość.\n- **Łzy:** wampir nie znosi śmierci niewinnych – poluje na złoczyńców i przed atakiem wypytuje ofiarę, kim jest.\n- **Próg:** bez zaproszenia nie wejdzie; jedno wystarcza na zawsze. Typowa dla nekrarchów.\n- **Trociny:** odraza do tego, co kojarzy się z grabarzami (wióry, pył drzewny, płyn do balsamowania).\n- **Liczenie:** ziarna maku, monety, sznurki.\n- **Spaczeń:** dłuższy kontakt zmienia wampirowi słabość i Dar Krwi na losowe.\n\nKsiążka pisze też, że wampiry „są odporne na ciosy niemagicznym orężem”, co przeczy rozdziałowi o łowcach (prawdopodobnie błąd przekładu). Rany leczą jak żywi (szybciej krwią i nekromancją) i mogą od nich umrzeć; nie mają prawdziwej duszy, więc nie idą do Morra ani Chaosu i łatwiej je przywołać z powrotem.",
+    "refs": [
+      { "src": "noc2", "page": 114, "pageEnd": 115 }
+    ],
+    "see": ["wampiry-slabosci"]
+  },
+  {
+    "id": "noc2-wampir-oblakanie",
+    "title": "Wampiry i obłęd",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "psychika", "szaleństwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Wampiry ulegają obłędowi łatwiej niż śmiertelnicy. Zagrażają im:\n- opilstwo krwią (więcej niż **12 wypić w ciągu doby**),\n- każda **setna rocznica** Pocałunku (im starszy, tym trudniej; hibernacja się nie liczy),\n- załamanie z głodu, powrót do bestii,\n- rany od srebra, błogosławionej broni, ognia i słońca (lęk przed końcem chwalebnego istnienia),\n- zaklęcia, nieudane rytuały i spotkania z Chaosem.\n\n**Nie** łamie ich groza, przemoc ani tortury. Wielu starych ma 2–3 lub więcej zaburzeń; to norma, ale zbyt głębokie szaleństwo bywa uznane za słabość i pobratymcy razem usuwają obłąkanego. Obłęd dziedziczy się z krwią. W 4 ed. zapisuj to jako zaburzenia psychiczne i Ambicje.",
+    "refs": [
+      { "src": "noc2", "page": 115, "pageEnd": 116 }
+    ],
+    "see": ["wampiry-zepsucie-tabele", "noc2-wampir-choroby-apatia", "noc2-wampir-choroby-kompleks-boga"]
+  },
+  {
+    "id": "noc2-wampir-choroby-apatia",
+    "title": "Wampirze zaburzenie: Apatia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "psychika", "szaleństwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Po stuleciach nic nie fascynuje: sztuka, walka, nauka, władza nad zwierzętami. Wampir zamyka się w zamku, porzuca ukochanych i wielkie plany, przestaje nawet chcieć krwi, chudnie, śpi coraz dłużej. Częsta u strzygoni. To bliskie wampirzemu samobójstwu; niektórzy bronią się, celowo wybierając opilstwo albo rozkosze cierpienia.\n\n**W grze:** −10 do Siły Woli i Ogłady; każda wyprawa na żer wymaga Testu **Opanowania**; oprzeć się głodowi po wytrzymanym poście za to nie trudno (automatycznie), choć post nadal wyniszcza.",
+    "refs": [
+      { "src": "noc2", "page": 116, "pageEnd": 117 }
+    ],
+    "see": ["noc2-wampir-oblakanie"]
+  },
+  {
+    "id": "noc2-wampir-choroby-kompleks-boga",
+    "title": "Wampirze zaburzenie: Kompleks boga",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "psychika", "szaleństwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Arogancja do potęgi: wampir jest lepszy od śmiertelników i wampirów, panuje nad słabościami i światem („czy słońce zagrozi władcy niebios?”). Chętnie marzy o podboju świata i niszczeniu niewierzących w jego boskość – i nie dba o własne bezpieczeństwo.\n\n**W grze:** w walce Test **Opanowania** przed każdą obroną (Unik, parowanie, odwrót); ucieczka lub poddanie – Bardzo Trudny (−30). Nawet po sukcesie przez k10 dni ma Siłę Woli o połowę i myśli tylko o rewanżu.",
+    "refs": [
+      { "src": "noc2", "page": 117 }
+    ],
+    "see": ["noc2-wampir-oblakanie"]
+  },
+  {
+    "id": "noc2-wampir-choroby-mordercza-obsesja",
+    "title": "Wampirze zaburzenie: Mordercza obsesja",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "psychika", "szaleństwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Po tysiącach walk wampir czuje tylko dreszcz zabijania. Poza bitwą gaśnie jak ktoś na głodzie mandragory, a euforia mija coraz szybciej. Otacza się śmiercią: tron z kości, trumna, czaszki na ścianach, ludzkie skóry; bywa, że uważa się za samą Śmierć.\n\n**W grze:** co tydzień Test **Opanowania** – porażka oznacza szukanie ofiary, inaczej −10 do Inteligencji, Siły Woli i Ogłady do przelania krwi. Widząc walkę, testuje, by się nie rzucić; po pokonaniu wrogów testuje, by nie zaatakować towarzyszy (co rundę, −10 za każdego zabitego w starciu).",
+    "refs": [
+      { "src": "noc2", "page": 117 }
+    ],
+    "see": ["noc2-wampir-oblakanie"]
+  },
+  {
+    "id": "noc2-wampir-choroby-perfekcjonizm",
+    "title": "Wampirze zaburzenie: Perfekcjonizm",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "psychika", "szaleństwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Czas, władza i zasoby pozwalają cyzelować każdy plan; obsesja staje się najwyższym celem: kolekcja (np. **Demesh Szalony** zbierający czaszki wszystkich arystokratów Imperium), doskonałość w szermierce, idealny porządek w zamku (który psują wiatr albo złe duchy) albo cel niemożliwy (zniszczyć słońce). Po osiągnięciu realnego celu wampir go umniejsza („smok był mały”) i szuka nowego.\n\n**W grze:** nie zboczy z drogi; kto przeszkodzi, budzi szał. Świetny motor kampanii i haczyk (plotka o brakującym egzemplarzu).",
+    "refs": [
+      { "src": "noc2", "page": 117 }
+    ],
+    "see": ["noc2-wampir-oblakanie"]
+  },
+  {
+    "id": "noc2-wampir-choroby-rozkosze-cierpienia",
+    "title": "Wampirze zaburzenie: Rozkosze cierpienia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["wampiry", "psychika", "szaleństwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Na nudę wieków – ból jako najintensywniejsze doznanie. Ciało w bliznach i śladach eksperymentów; wampir torturuje siebie, potem jeńców.\n\n**W grze:** −20 do Ogłady i wyniszczone ciało. Gdy śmiertelnik trafia pod jego władzę, Trudny (−20) Test **Opanowania**, inaczej męczy go godzinami; przerywa dopiero po ataku lub śmierci ofiary, po czym popada w ponury nastrój i szuka nowej (albo zaczyna od siebie). Porywa i nie zabija od razu, więc ofiara ma szansę uciec.",
+    "refs": [
+      { "src": "noc2", "page": 118 }
+    ],
+    "see": ["noc2-wampir-oblakanie"]
+  }
+]
