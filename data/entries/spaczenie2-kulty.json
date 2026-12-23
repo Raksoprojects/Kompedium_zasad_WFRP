@@ -1,0 +1,345 @@
+[
+  {
+    "id": "spaczenie2-profesja-kultysta-tzeentcha",
+    "title": "Kultysta Tzeentcha (ścieżka z 2 ed.)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "chaos", "tzeentch", "magia"],
+    "places": [],
+    "groups": ["tzeentch", "kultysci-chaosu"],
+    "facts": { "Rasy": "człowiek", "Ścieżka": "Neofita Tzeentcha (Brąz 1) → Akolita Kultu Tzeentcha (Srebro 4) → Wtajemniczony Kultu Tzeentcha (Złoto 1) → Władca Przemiany (Złoto 2)", "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)" },
+    "summary": "*Cierpliwie tkasz sieć planów, które mają obalić Imperium.*\n\n**1. Neofita Tzeentcha** – Brąz 1\n- **Cechy:** Inteligencja, Ogłada, Siła Woli\n- **Umiejętności:** Występy (Aktorstwo), Charyzma, Język (dowolny), Percepcja, Plotkowanie, Rzemiosło (dowolne), Wiedza (dowolna), Wycena\n- **Talenty:** Charyzmatyczny, Czytanie/Pisanie, Intrygant, Poliglota\n- **Wyposażenie:** sztylet, dobre ubranie\n\n**2. Akolita Kultu Tzeentcha** – Srebro 4\n- **Cechy:** Zwinność\n- **Umiejętności:** Dowodzenie, Język (Demoniczny), Rzemiosło (Truciciel), Splatanie Magii, Wiedza (Demonologia), Zastraszanie\n- **Talenty:** Czysta Dusza, Magia Chaosu (Tzeentch), Opanowanie Przemiany, Mówca\n- **Wyposażenie:** ubranie najlepszej jakości, symbol Tzeentcha, szaty kultysty\n\n**3. Wtajemniczony Kultu Tzeentcha** – Złoto 1\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Język (Magiczny), Wiedza (Magia), Wiedza (Imperium), Opanowanie\n- **Talenty:** Groźny, Magia Tajemna (Tzeentch), Percepcja Magiczna, Zimna Krew\n- **Wyposażenie:** 30 zk, symbol Tzeentcha, przynależność do drugiego, jawnego stowarzyszenia\n\n**4. Władca Przemiany** – Złoto 2\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Przekupstwo, Wiedza (Polityka)\n- **Talenty:** Błyskotliwość, Krasomówstwo, Odporność na Magię, Szczęście\n- **Wyposażenie:** siatka agentów\n\n**Warunek:** poziom 2 i wyższe tylko dla kultysty z przynajmniej jedną mutacją. *Poziomy 1 i 4 ułożone przy konwersji.*",
+    "refs": [
+      { "src": "spaczenie2", "page": 95 }
+    ],
+    "see": ["spaczenie2-kult-tzeentcha-w-imperium", "spaczenie2-talent-opanowanie-przemiany", "profesja-wojch-kultysta-khorne-a"]
+  },
+  {
+    "id": "spaczenie2-talent-opanowanie-przemiany",
+    "title": "Opanowanie Przemiany",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "chaos", "mutacje"],
+    "places": [],
+    "groups": ["kultysci-chaosu", "tzeentch"],
+    "facts": { "Maksimum": "1", "Edycja": "Konwersja z 2 ed." },
+    "summary": "Potrafisz wpłynąć na to, jak Chaos cię odmieni. Gdy losujesz mutację, rzuć dwa razy i wybierz wynik. Za to otrzymujesz **−10** do testów chroniących przed kolejnymi mutacjami.",
+    "refs": [
+      { "src": "spaczenie2", "page": 94 }
+    ],
+    "see": ["spaczenie2-profesja-kultysta-tzeentcha"]
+  },
+  {
+    "id": "spaczenie2-kulty-chaosu-w-imperium",
+    "title": "Kulty Chaosu: kto i jak czci Mroczne Potęgi",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "kulty"],
+    "places": [],
+    "groups": ["chaos", "kultysci-chaosu"],
+    "summary": "Wpływ Chaosu jest wszędzie, a większość mieszkańców Starego Świata woli o nim nie wiedzieć: z kultystą zetkną się dopiero, gdy na stos trafi ktoś bliski. Bardziej niż hord Archaona boją się ludzi, którzy sami oddają się Mrocznym Bogom.\n\n- **Mutant** jest ofiarą Chaosu i zwykle uważa odmienność za klątwę. **Kultysta** otwiera się na Chaos świadomie i cieszy się nim jako nagrodą.\n- Przeciętnego wyznawcy nie da się odróżnić od sąsiada: ma dom i rodzinę, w święta modli się u Sigmara, bywa lubianym dobroczyńcą. Dlatego łowcy czarownic mają tyle kłopotów.\n- Zbór to od kilku obłąkańców po tysiące ludzi. Działa pod przykrywką stowarzyszeń dobroczynnych, bractw wojowników, sierocińców, a nawet świątyń. Im większa organizacja oficjalna, tym łatwiej się w niej ukryć.\n- Kulty zawiązują się wokół charyzmatycznego przywódcy, który dobrze wie, czym jest Chaos, i czyni zło z radością.\n- Kto szuka kultu, w końcu go znajdzie. Raz zrobiony krok nie ma odwrotu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 75, "pageEnd": 77 }
+    ],
+    "see": ["spaczenie2-kulty-motywy", "spaczenie2-kulty-budowa"]
+  },
+  {
+    "id": "spaczenie2-kulty-motywy",
+    "title": "Dlaczego ludzie wstępują do kultów",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["chaos", "kulty", "prowadzenie gry"],
+    "places": [],
+    "groups": ["chaos", "kultysci-chaosu"],
+    "summary": "Ściąga do tworzenia kultystów i pokus dla bohaterów.\n\n- **Ambicja:** władza kończy głód i pogardę. Kuszą się biedacy, ale też szlachta, kapłani i Magistrowie. Kult bywa zakamuflowanym bractwem uczonych lub wojowników, z którego mało kto odchodzi, gdy pozna prawdę.\n- **Zamęt religijny:** granice między bogami się zacierają (Ulryk i Khorne, wiara Norsmenów). Niektóre kulty udają uznany ruch religijny, karmią biednych i tak trafiają na dwory.\n- **Anarchia:** po jawnej niesprawiedliwości niezadowoleni chcą zburzyć porządek świata.\n- **Nuda:** dzieci szlachty szukają dreszczu i tajemnicy.\n- **Rozpacz:** po stracie rodziny, plonów, zdrowia kult daje pomoc i złudną nadzieję. Los naprawdę się poprawia, i tym łatwiej przyjąć resztę.\n- **Strach:** kto widział Chaos z bliska, czasem sam się mu oddaje, by ocaleć.\n\nWiększość nowych nie wie, do czego przystępuje.",
+    "refs": [
+      { "src": "spaczenie2", "page": 79, "pageEnd": 80 }
+    ],
+    "see": ["spaczenie2-kulty-chaosu-w-imperium"]
+  },
+  {
+    "id": "spaczenie2-kulty-budowa",
+    "title": "Budowa kultu: Wtajemniczony, akolici, zbór",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "kulty", "prowadzenie gry"],
+    "places": [],
+    "groups": ["chaos", "kultysci-chaosu"],
+    "summary": "- **Wtajemniczony** to przywódca: ma Piętno, Dar lub Nagrodę patrona, często kontakt z demonem lub chowańcem. Nie ukryje już piętna, więc działa przez innych.\n- **Akolici** tworzą wewnętrzny krąg i tylko oni znają cel. Zwykle noszą piętno swego boga. Warunkiem jest przynajmniej jedna mutacja, czasem także czyn dowodzący oddania.\n- **Szeregowi wyznawcy** bywają nieświadomi: sądzą, że należą do bractwa, koła wolnomyślicieli czy dobroczynnej organizacji.\n\nOpanowanie wsi lub miasta pozwala kultowi działać niemal jawnie. Zagrożone są też świątynie, Kolegia Magii i sierocińce. Kulty walczą między sobą, a serie pozornie przypadkowych mordów to ślad takiej wojny.\n\n**Kult to nie profesja.** Kultysta ma zwykłą profesję; ścieżkę akolity przyjmuje dopiero z pierwszą mutacją.\n\n**Kulty i inwazje:** na co dzień wyznawcy różnych bogów się nienawidzą, ale podczas najazdu z Pustkowi działają razem.",
+    "refs": [
+      { "src": "spaczenie2", "page": 77, "pageEnd": 81 }
+    ],
+    "see": ["spaczenie2-kulty-chaosu-w-imperium", "profesja-wojch-kultysta-khorne-a", "profesja-wojch-mag-kultu-nurgle-a", "profesja-wojch-magus-kultu-slaanesha", "spaczenie2-profesja-kultysta-tzeentcha"]
+  },
+  {
+    "id": "spaczenie2-swiatynie-kultow",
+    "title": "Siedziby kultów i przykładowa świątynia Nurgla",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "kulty", "miasto"],
+    "places": [],
+    "groups": ["chaos", "kultysci-chaosu"],
+    "summary": "Zbory zbierają się w dziczy albo tuż pod nosem bogobojnych sąsiadów: za niepozornymi drzwiami, w ruinach świątyń, w opuszczonych zajazdach. Napadnięci uciekają w zakamarki miasta albo bronią się do końca pułapkami i zaklęciami.\n\n**Przykład:** porzucona kaplica Sigmara, z dala od osad, unikana z powodu wyjątkowo złośliwego ducha. Akolita Nurgla nawrócił kilku chłopów i zajął ją wraz z katakumbami, których grobowce czas oszczędził, co uznał za łaskę Ojca Zgnilizny. Parter: sień, świątynia, refektarz, kuchnia, biblioteka, cele kapłana i braci, świątynia Chaosu w dawnym magazynie. Niżej katakumby. Raz w roku wierni schodzą się tu po rozkazy.",
+    "refs": [
+      { "src": "spaczenie2", "page": 92 }
+    ],
+    "see": ["spaczenie2-kulty-budowa"]
+  },
+  {
+    "id": "spaczenie2-kult-khorna-w-imperium",
+    "title": "Czciciele Khorna w Imperium",
+    "category": "lore",
+    "kind": "kult",
+    "tags": ["chaos", "kulty", "bogowie"],
+    "places": [],
+    "groups": ["khorne", "kultysci-chaosu"],
+    "summary": "Do Khorna pcha wojna: niektórzy weterani nie potrafią już żyć bez przemocy i po latach walki z sobą trafiają do kultu.\n\n- **Liczba:** 8. **Symbol:** rogata czaszka z brązu, najczęściej znak czaszki (przekreślona litera na belce). **Barwy:** czerwień, czerń, rdzawy metal.\n- Kulty są w Imperium rzadkie, bo ciągłe przelewanie krwi zdradza. Najwięcej wyznawców to zwierzoludzie i wojownicy Chaosu.\n- Nie ma świątyń: ofiarą jest każde morderstwo i bitwa. Czasem spotykają się na starych pobojowiskach i przy głazach ofiarnych.\n- Kto nie zabije nikogo w ciągu dnia, ściąga gniew boga.\n- Khorne nienawidzi magii, więc jego ludzie polują na czarodziejów; niektórzy sprzedają ich krasnoludom Chaosu za broń i zbroje.\n\nWtajemniczeni łatwo wpadają w szał i rzadko umieją się ukrywać; większość rusza na Pustkowia.",
+    "refs": [
+      { "src": "spaczenie2", "page": 81, "pageEnd": 82 }
+    ],
+    "see": ["spaczenie2-karmazynowa-czaszka", "spaczenie2-mosiezne-siostry", "profesja-wojch-kultysta-khorne-a"]
+  },
+  {
+    "id": "spaczenie2-karmazynowa-czaszka",
+    "title": "Karmazynowa Czaszka (kult Khorna)",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["chaos", "kulty"],
+    "places": [],
+    "groups": ["khorne", "kultysci-chaosu"],
+    "summary": "Cierpliwy, ostrożny kult, który zamiast rzezi wybiera wypaczanie wiary i przeciąganie dzielnych wojowników na stronę Khorna.\n\n**Historia:** powstał tuż przed Wielką Wojną z Chaosem z niedobitków tuzina zborów. Chciał skłócić ulrykan z sigmarytami i przejąć bractwa wojowników; plan w Middenheim zniweczył Magnus Pobożny. Przez dwa stulecia kult przejął **Bractwo Topora**, szanowane bractwo Ulryka. Przed Burzą Chaosu liczył na przeciągnięcie Valtena na swoją stronę, lecz ten zniknął.\n\n**Organizacja:** komórki po 8 (akolita i siedmiu, z których zwykle trzech zna prawdę). Raz w roku akolici pielgrzymują do Middenheim na **Konwokację Krwi**. Przywódca **Borys Eicherman**, były sługa świątyni Ulryka z rodu Teutogenów, sfingował śmierć po zamordowaniu gołymi rękami 35 kobiet.\n\n**Cele:** zniszczyć świątynię Sigmara i pogrążyć Imperium w wojnie domowej. Szuka trzech artefaktów, w których zaklęto demona **Xathrodoxa**, by z nim zburzyć Middenheim.\n\n**Werbunek:** wybierają porywczych, sączą nienawiść do Sigmara, po czym aranżują „przypadkowe” zabicie kapłana i pomagają ukryć zwłoki. Kto się cofnie, ginie i zostaje zjedzony.\n\n**Obrzędy:** ludzka krew i mięso, rytualne pojedynki, ofiara z jeńca.",
+    "refs": [
+      { "src": "spaczenie2", "page": 83, "pageEnd": 84 }
+    ],
+    "see": ["spaczenie2-kult-khorna-w-imperium", "spaczenie2-przygoda-ulice-we-krwi"]
+  },
+  {
+    "id": "spaczenie2-przygoda-ulice-we-krwi",
+    "title": "Ulice we krwi (zaczątek przygody)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "kulty", "śledztwo", "miasto"],
+    "places": [],
+    "groups": ["khorne"],
+    "summary": "Patrol straży morduje na oczach gapiów kapłana. Władze proszą bohaterów o śledztwo, a strażnicy milczą nawet na mękach. Zeznaje tylko młody **Steiner**: w koszarach znikają ludzie, wybuchają bójki, a on uczestniczył ze strachu.\n\nStraż opanował kult Karmazynowej Czaszki. Na rozkaz akolity po cichu sprowadzano do koszar kapłanów i zabijano; ostatni stawiał opór i szał wziął górę. Akolita się nie martwi, bo trzyma w garści kilku notabli.",
+    "refs": [
+      { "src": "spaczenie2", "page": 84, "pageEnd": 85 }
+    ],
+    "see": ["spaczenie2-karmazynowa-czaszka"]
+  },
+  {
+    "id": "spaczenie2-mosiezne-siostry",
+    "title": "Mosiężne Siostry (banda Maegin)",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["chaos", "kulty", "bitwy"],
+    "places": ["imperium", "middenheim"],
+    "groups": ["khorne", "kultysci-chaosu"],
+    "summary": "Po Burzy Chaosu wdowa **Maegin**, która straciła męża, wszystkich synów i dom, zebrała kobiety ze zniszczonej wsi na północy. Nie chciały iść na żebry ani sprzedawać się, więc wzięły broń poległych; władać nią Maegin nauczył ją mąż, strażnik.\n\nNienawiść obróciła przeciw szlachcie, która porzuciła lud. Kobiety wyrżnęły cały oddział z Middenheim, a w szale zjadły ciała i piły krew. Część uciekła ze wstydu. Reszta poczuła przypływ sił, uznała Maegin przywódczynią i dziś jako banda łupieżców Chaosu morduje na północy kraju wszystkich, także dzieci, pod pozorem usuwania słabych.",
+    "refs": [
+      { "src": "spaczenie2", "page": 85 }
+    ],
+    "see": ["spaczenie2-kult-khorna-w-imperium"]
+  },
+  {
+    "id": "spaczenie2-kult-nurgla-w-imperium",
+    "title": "Czciciele Nurgla w Imperium",
+    "category": "lore",
+    "kind": "kult",
+    "tags": ["chaos", "nurgle", "kulty", "choroby", "bogowie"],
+    "places": [],
+    "groups": ["nurgle", "kultysci-chaosu"],
+    "summary": "Do Nurgla pchają rozpacz i strach. Chorobę uważa się w Imperium za karę dla grzeszników, biednych i słabych duchem; chorych wypędza się, by konali z głodu. Lęk ten tkwi w ludziach od Czarnej Zarazy. Kapłankom Shallyi udało się w miastach zastąpić wypędzenia kordonem kwarantanny.\n\nKogo nie stać na medyka ani kapłankę, tego znajdują wyznawcy: obiecują koniec bólu i życie w gnijącej, lecz pełnej wigoru formie.\n\n- **Liczba:** 7. **Symbol:** rzadko noszony, zwykle sylwetka muchy. **Barwy:** zgniła zieleń, brąz, żółć; głębokie kaptury.\n- Kultów jest niewiele. Na wsi upatrują małych osad z dala od traktów, w miastach schodzą się w kanałach i na wysypiskach.\n- Niektórzy modlą się, by choroba spadła na innych. Działa to do czasu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 85, "pageEnd": 86 }
+    ],
+    "see": ["spaczenie2-dzieci-zaglady", "spaczenie2-cuchnaca-paszczeka", "profesja-wojch-mag-kultu-nurgle-a"]
+  },
+  {
+    "id": "spaczenie2-dzieci-zaglady",
+    "title": "Dzieci Zagłady (kult Nurgla)",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["chaos", "nurgle", "kulty", "choroby"],
+    "places": ["imperium"],
+    "groups": ["nurgle", "kultysci-chaosu"],
+    "summary": "Wierzą, że Sigmar nie żyje, jego gnijące ciało zatruwa świat, a przed tą plagą ocali tylko Nurgle.\n\n**Historia:** podczas Czarnej Zarazy i najazdu skavenów kapłani Sigmara zabarykadowali świątynię w Marienburgu i zeszli do katakumb, zostawiając lud pod drzwiami. Zrozpaczony kapłan wezwał Nurgla; skaveny wymordowały tłum, a ocaleni uznali, że Sigmar jest martwy.\n\n**Przywódca:** tamten pierwszy kapłan żyje po półtora tysiąca lat jako Wielki Nieczysty **Be'la'krothrogor** („Plugawy Książę”) w komnatach pod kanałami Marienburga. Ma 21 akolitów; komórki liczą 7–14 osób, z czego około połowa zna prawdę.\n\n**Cele:** boją się przemijania i rozkładu, więc by powstrzymać je we własnych ciałach, szerzą zarazy. Valtena mają za oszusta, a mimo to pomagali Purpurowej Dłoni go szukać.\n\n**Werbunek:** rozsiewają zarazę, doprowadzają do kwarantanny, a w najgorszej chwili wskazują „ratunek”. Kto go przyjmie, idzie w dzicz; reszta zostaje dla zwierzoludzi.\n\n**Obrzędy:** w świetle Morrslieba ogniska, wywar z krwi, alkoholu i rozłożonego ciała, taniec, a o świcie wspólne wymioty do ognia. Czasem profanują symbol młota.",
+    "refs": [
+      { "src": "spaczenie2", "page": 87, "pageEnd": 88 }
+    ],
+    "see": ["spaczenie2-kult-nurgla-w-imperium", "spaczenie2-przygoda-wojna-plag"]
+  },
+  {
+    "id": "spaczenie2-przygoda-wojna-plag",
+    "title": "Wojna plag (zaczątek przygody)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "nurgle", "kulty", "choroby", "miasto"],
+    "places": [],
+    "groups": ["nurgle"],
+    "summary": "Klan Pestilens chce zarazić miasto: warzy zarazę w kadziach i śle szczury. Dzieci Zagłady planowały to samo, ale odkryły spisek. Chcą epidemii, lecz skaveńska zabiłaby wszystkich, więc postanawiają pozbyć się szczuroludzi.\n\nBohaterowie słyszą o ropnych wrzodach w dzielnicy biedoty, potem o drugiej, gorszej chorobie: dwóch plag naraz nikt nie pamięta. Władca zleca śledztwo, a wojska elektorskie otaczają miasto kordonem. Bohaterowie sami mogą się zarazić.",
+    "refs": [
+      { "src": "spaczenie2", "page": 88, "pageEnd": 89 }
+    ],
+    "see": ["spaczenie2-dzieci-zaglady"]
+  },
+  {
+    "id": "spaczenie2-cuchnaca-paszczeka",
+    "title": "Reila, „Cuchnąca Paszczęka”, i jej wyznawcy",
+    "category": "lore",
+    "kind": "bn",
+    "tags": ["chaos", "nurgle", "kulty", "bn"],
+    "places": ["ostland"],
+    "groups": ["nurgle", "kultysci-chaosu"],
+    "summary": "**Reila** była markietanką przy kompanii najemników. Liczyła na zarobek i męża, a trafiła w ręce wojownika Chaosu oddanego Nurglowi, który torturował ją pięć dni i wypuścił, by głosiła jego nauki. Po błąkaniu się z chorobami wezwała Pana Zarazy i zyskała wyznawców równie chorych jak ona; mają ją za świętą męczennicę.\n\nNie może się już sama ruszać. Wierni noszą ją w zasłoniętej lektyce, zza kotar naucza. Teraz przebywa w **Wolfenburgu**, gdzie po wojnie zginęło ponad 8000 ludzi, pomoc z Talabheim nie nadchodzi, a głód i zaraza sprawiły, że nieufni mieszkańcy zaczęli przychodzić po pociechę. Niejeden poznał tajemnicę lektyki.",
+    "refs": [
+      { "src": "spaczenie2", "page": 89 }
+    ],
+    "see": ["spaczenie2-kult-nurgla-w-imperium"]
+  },
+  {
+    "id": "spaczenie2-kult-slaanesha-w-imperium",
+    "title": "Czciciele Slaanesha w Imperium",
+    "category": "lore",
+    "kind": "kult",
+    "tags": ["chaos", "slaanesh", "kulty", "bogowie"],
+    "places": [],
+    "groups": ["slaanesh", "kultysci-chaosu"],
+    "summary": "Kulty Księcia Rozkoszy są wszędzie, od metropolii po miasteczka, a liczbą wyznawców mogą równać się z uznanymi religiami.\n\nPopycha ku nim ciasny porządek Imperium: zakazy świątyń i przywileje stanu. Poeta czy malarz może dzięki talentowi zajść wysoko i z dnia na dzień trafić do rynsztoka; kupiec patrzy zazdrośnie na szlachtę. Slaanesh daje natchnienie, lecz po jednym dziele nie da się bez niego stworzyć równie dobrego.\n\n- **Liczba:** 6; zbierają się często w szóstkach.\n- **Symbol:** złączone znaki mężczyzny i kobiety, rzadko noszony otwarcie. **Barwy:** pastele (róż, zieleń, purpura) i egzotyczna biżuteria.\n- Orgie bywają połączone z zabijaniem; zapraszany gość, który się wzdraga, idzie na ofiarę.",
+    "refs": [
+      { "src": "spaczenie2", "page": 89, "pageEnd": 90 }
+    ],
+    "see": ["spaczenie2-sybaryci", "spaczenie2-posepne-stowarzyszenie", "profesja-wojch-magus-kultu-slaanesha"]
+  },
+  {
+    "id": "spaczenie2-sybaryci",
+    "title": "Sybaryci z Nuln (kult Slaanesha)",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["chaos", "slaanesh", "kulty", "miasto"],
+    "places": ["imperium"],
+    "groups": ["slaanesh", "kultysci-chaosu"],
+    "summary": "Tajna organizacja szukająca rozkoszy i bólu na granicy ludzkiej wytrzymałości. Przyjmuje kobiety i mężczyzn, możnych, urzędników, kapłanów różnych wyznań. Jeden z największych kultów Slaanesha w Imperium, większy od Jadeitowego Berła.\n\n**Historia:** wyrośli w Nuln za imperatora Fulka, gdy przeniósł tam stolicę. Przez pięć stuleci byli tajemnicą poliszynela. W 1100 roku łowca czarownic po pożarze świątyni Sigmara ujawnił, że do kultu należał Arcylektor; Borys Złotobierny przeniósł stolicę do Altdorfu. Od tamtej pory Sybaryci dbają o tajemnicę. Plotka wymienia wśród nich samą Hrabinę.\n\n**Organizacja:** kilku Wtajemniczonych, co najmniej jeden na dzielnicę. Najpotężniejsza, **Jedwabista**, sama zabija Wtajemniczonych, szukając doznań, i tym ogranicza rozrost kultu.\n\n**Symbole i cele:** znak Slaanesha, żywe węże i gady, skóra z łańcuchami i ćwiekami, maski. Polityka ich nie obchodzi.\n\n**Werbunek:** młodzi z bogatych domów, oswajani krok po kroku przez opiekuna. Kult prowadzi sierocińce i przytułki, by bezkarnie wykorzystywać podopiecznych.\n\n**Obrzęd:** w pierwszą pełnię Morrslieba po przesileniu zimowym: rozpusta z udziałem demonów, na koniec ofiara z kobiety i mężczyzny.\n\n**W grze:** mają potężnych przyjaciół i usuną każde zagrożenie.",
+    "refs": [
+      { "src": "spaczenie2", "page": 91, "pageEnd": 93 }
+    ],
+    "see": ["spaczenie2-kult-slaanesha-w-imperium", "spaczenie2-przygoda-taniec-smierci"]
+  },
+  {
+    "id": "spaczenie2-przygoda-taniec-smierci",
+    "title": "Taniec śmierci (zaczątek przygody)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "slaanesh", "kulty", "śledztwo", "dwór i intryga"],
+    "places": ["imperium"],
+    "groups": ["slaanesh", "khorne"],
+    "summary": "Sybaryta wydaje w Nuln bankiet dla arystokratów, by wprowadzić któregoś do kultu i nawiązać kontakty z innymi zborami. Bohaterowie są gośćmi (jeśli ktoś z nich jest szlachcicem) albo dyskretną ochroną.\n\nPo północy gospodarz leży martwy w zaułku z wyciętym znakiem Slaanesha. Wśród gości są wyznawcy Khorna. Im głębiej śledztwo, tym więcej brudów w całym Nuln, a bohaterowie stają się celem obu kultów.",
+    "refs": [
+      { "src": "spaczenie2", "page": 93 }
+    ],
+    "see": ["spaczenie2-sybaryci"]
+  },
+  {
+    "id": "spaczenie2-posepne-stowarzyszenie",
+    "title": "Posępne Stowarzyszenie (kult Slaanesha z Luccini)",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["chaos", "slaanesh", "kulty", "księgi"],
+    "places": [],
+    "groups": ["slaanesh", "kultysci-chaosu"],
+    "summary": "Filozofowie z Luccini chcieli odkryć zasadę istnienia. Sięgnęli po zakazane księgi i uznali, że bogowie Chaosu uosabiają ludzkie dążenia, a sens życiu może dać tylko rozkosz, także poznania. Kilku wezwało Slaanesha; szaleństwa uniknęli ci, których sam uchronił.\n\nDziś są zmutowanymi istotami żyjącymi dla wiedzy, bez względu na cenę i ludzi wokół. Wypędzeni z Luccini, podobno ukryli się w Imperium. Trop: rzadkie, zakazane księgi nagle wypływające u antykwariuszy.\n\nPokazują, że Slaanesh patronuje każdej żądzy, nie tylko cielesnej: ciekawości, natchnieniu, awansowi.",
+    "refs": [
+      { "src": "spaczenie2", "page": 93, "pageEnd": 94 }
+    ],
+    "see": ["spaczenie2-kult-slaanesha-w-imperium"]
+  },
+  {
+    "id": "spaczenie2-kult-tzeentcha-w-imperium",
+    "title": "Czciciele Tzeentcha w Imperium",
+    "category": "lore",
+    "kind": "kult",
+    "tags": ["chaos", "tzeentch", "kulty", "magia", "bogowie"],
+    "places": [],
+    "groups": ["tzeentch", "kultysci-chaosu"],
+    "summary": "Bramą jest nadzieja na zmianę niesprawiedliwego porządku. Tzeentch daje władzę: jedno błogosławieństwo robi z pospolitaka czarodzieja, za cenę mutacji.\n\n- **Liczba:** 9. **Barwy:** błękit, róż, ciemny brąz, purpura, często subtelnie łączone; po nich i symbolach rozpoznają się współwyznawcy. Symboli publicznie nie noszą.\n- Uchodzą za najsilniejsze kulty Chaosu, bo mają cel: przebudować ludzką cywilizację i zmieść inne religie i magiczne stowarzyszenia.\n- Bez oporów posługują się kultami innych bogów. Udają kapłanów Sigmara, Ulryka, Shallyi, przeniknęli do Kolegiów Magii.\n- Zbory pełne są mutantów, którzy chełpią się przemianami i kryją w dolinach i kniejach.\n- Wiele kultów innych bogów założyli lub kontrolują słudzy Pana Przemian.",
+    "refs": [
+      { "src": "spaczenie2", "page": 94 }
+    ],
+    "see": ["spaczenie2-purpurowa-dlon", "spaczenie2-czerwona-korona", "spaczenie2-profesja-kultysta-tzeentcha"]
+  },
+  {
+    "id": "spaczenie2-purpurowa-dlon",
+    "title": "Purpurowa Dłoń: cele i sposób działania",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["chaos", "tzeentch", "kulty", "dwór i intryga"],
+    "places": ["imperium"],
+    "groups": ["tzeentch", "kultysci-chaosu"],
+    "summary": "Najpotężniejszy kult Chaosu. Ma agentów wśród szlachty, rzemieślników i pospólstwa, w zakonach rycerskich i świątyniach. Celem jest przejęcie władzy w Imperium, a potem niszczenie go prowincja po prowincji.\n\n**Historia:** niejasna; jedni wywodzą ją z syndykatów zbrodni z Sartosy, inni uważają za młodą. Głośne akcje: zamach na Borysa Todbringera i próba podstawienia figuranta w miejsce Karla Franza (lub jego syna). Szukała Valtena. Ma złoże spaczenia w porzuconym leżu skavenów pod Middenheim i chce nim zatruć wodę w mieście.\n\n**Organizacja:** komórki po 9, nic o sobie nie wiedzą i czasem działają przeciw sobie. W mieście przynajmniej jeden ukrywający twarz akolita przekazuje rozkazy Wtajemniczonego. Zdekonspirowanych z ocalałych zabija inna komórka. Działa wszędzie prócz Bretonii.\n\n**Werbunek:** długie sprawdzanie; obok kultystów ludzie trzymani szantażem, często usuwani, gdy przestają być potrzebni.\n\n**Obrzędy:** raz w miesiącu akolita nacina dłoń, a wyznawcy piją krew z czary. **Znak:** krwawy odcisk dłoni; purpurowe szaty. Zawołanie: „W wyznaczonym czasie powstaniemy z naszych miejsc ukrycia”.\n\n**W grze:** idealny przeciwnik na całą kampanię.",
+    "refs": [
+      { "src": "spaczenie2", "page": 95, "pageEnd": 97 }
+    ],
+    "see": ["altdorf-kult-purpurowa-dlon", "spaczenie2-kult-tzeentcha-w-imperium", "spaczenie2-przygoda-wewnetrzny-wrog"]
+  },
+  {
+    "id": "spaczenie2-przygoda-wewnetrzny-wrog",
+    "title": "Zdrajca w drużynie (zaczątek przygody)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "tzeentch", "kulty", "dwór i intryga"],
+    "places": [],
+    "groups": ["tzeentch"],
+    "summary": "Do drużyny trafia agent Purpurowej Dłoni: przyjaciel, sprzymierzeniec, BN albo jeden z bohaterów (tylko za zgodą gracza, który sobie z tym poradzi). Kiedy zdobędzie zaufanie, regularnie raportuje o działaniach i zamiarach drużyny. Kult, zależnie od kampanii, po cichu pomaga albo szkodzi. Gdy bohaterowie się zorientują, poznają zasięg organizacji.",
+    "refs": [
+      { "src": "spaczenie2", "page": 97 }
+    ],
+    "see": ["spaczenie2-purpurowa-dlon"]
+  },
+  {
+    "id": "spaczenie2-czerwona-korona",
+    "title": "Czerwona Korona: partyzantka mutantów i zwierzoludzi",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["chaos", "tzeentch", "kulty", "dzicz", "mutacje"],
+    "places": ["imperium", "drakwald"],
+    "groups": ["tzeentch", "mutanci", "zwierzoludzie"],
+    "summary": "Zamiast infiltrować instytucje zbiera zwierzoludzi, mutantów i włóczęgów w dzikich ostępach. Ciągłe napady z lasu mają złamać morale, aż ludzie sami przyjdą do kultu.\n\n- Uderza na podróżnych na leśnych traktach, najchętniej na duże grupy; wie o nich od rozległej siatki szpiegów w miastach i wsiach.\n- Wysłannicy wyszukują mutantów i robią z nich żołnierzy.\n- Na czele stoi zawsze **Władca Przemiany** (tytuł kolejnych Wtajemniczonych). Obok mutantów służą czarodzieje, wojownicy Chaosu i wodzowie werbujący zwierzoludzi.\n- Przywódca siedzi podobno w Altdorfie; siły kryją się w Reikwaldzie, Wielkiej Puszczy i Drakwaldzie.",
+    "refs": [
+      { "src": "spaczenie2", "page": 97 }
+    ],
+    "see": ["altdorf-kult-czerwona-korona", "spaczenie2-kult-tzeentcha-w-imperium", "spaczenie2-przygoda-spaczeniowe-wzgorza"]
+  },
+  {
+    "id": "spaczenie2-przygoda-spaczeniowe-wzgorza",
+    "title": "Spaczeniowe Wzgórza (zaczątek przygody)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "tzeentch", "kulty", "dzicz", "podróż"],
+    "places": ["imperium"],
+    "groups": ["tzeentch", "zwierzoludzie"],
+    "summary": "Bohaterowie ochraniają karawanę na Skrócie Gimbela. Atakują zwierzoludzie; przy jednym trupie leży mapa na ludzkiej skórze, z symbolem Tzeentcha pośród Jałowych Wzgórz. Na miejscu górnicy mówią o odpartych napadach i nocnych wędrowcach.\n\nRozbita grupa szła wymordować górników i oddać kopalnię kultowi: Władca Przemian sądzi, że na dnie sztolni leży spaczeń, który zrobi z wielu ludzi mutantów i pozwoli ruszyć na miasta.",
+    "refs": [
+      { "src": "spaczenie2", "page": 97, "pageEnd": 98 }
+    ],
+    "see": ["spaczenie2-czerwona-korona"]
+  },
+  {
+    "id": "spaczenie2-sekty-heretyckie",
+    "title": "Pomniejsze sekty heretyckie",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["religia", "kulty", "bogowie"],
+    "places": ["imperium"],
+    "groups": ["kult-sigmara", "lowcy-czarownic"],
+    "summary": "Nie każdy kult służy Chaosowi, ale łowcy czarownic ścigają je tak samo.\n\n- **Apostołowie Prawdy:** Sigmar był śmiertelnikiem natchnionym przez bogów. Duże poparcie szlachty z północnego wschodu; krytykują łowców czarownic, a mimo wysiłków świątyni nie udowodniono im służby Chaosowi.\n- **Ariasanizm:** z II wieku; Sigmar był pomiotem Chaosu. Zgnieciony w 199 KI, podobno przetrwał.\n- **Nordenianie:** przeciwnicy Apostołów, dosłowni czytelnicy Księgi Sigmara. Mordowali innowierców i zaatakowali samego Wielkiego Teogonistę. Niedobitki służą dziś Khornowi.\n- **Wolfenburgianie:** z XIV wieku; dwóch bogów, dobry od duszy i zły od ciała i świata (to on jest „Mrocznymi Bogami”). Sigmar to dobry bóg w ciele, ma wrócić w najczarniejszej godzinie. Wymordowani po pożarze świątyni; zniknięcie Valtena przywróciło czytelników ich pismom.",
+    "refs": [
+      { "src": "spaczenie2", "page": 98 }
+    ],
+    "see": ["spaczenie2-kulty-chaosu-w-imperium"]
+  }
+]

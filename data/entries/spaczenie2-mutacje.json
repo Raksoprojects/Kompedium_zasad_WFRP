@@ -1,0 +1,632 @@
+[
+  {
+    "id": "spaczenie2-cielesna-korona",
+    "title": "Cielesna Korona (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; wielokrotna" },
+    "summary": "Wokół skroni wyrasta żywa korona z części ciała. Organy są szczątkowe i nic nie dają.\n\nRodzaj (1k10): 1 języków, 2 macek, 3 malutkich rączek, 4 nosów, 5 oczu, 6 palców stóp; pozostałe wyniki to uszy i inne organy według MG (dalsza część tabeli nieczytelna).",
+    "refs": [
+      { "src": "spaczenie2", "page": 37, "pageEnd": 38 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-cuchnacy-dotyk",
+    "title": "Cuchnący Dotyk (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Dłonie stale pokrywa śmierdząca, lepka wydzielina, której nie da się zmyć. Kto zje jedzenie dotknięte gołymi rękami mutanta, wykonuje test **Odporności**. Porażka: zaraża się chorobą **smrodliwych wiatrów** (objawy według MG, np. dolegliwości żołądkowe).",
+    "refs": [
+      { "src": "spaczenie2", "page": 38 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-demoniczny-byt",
+    "title": "Demoniczny Byt (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Mutant traci łączność ze światem materialnym i staje się istotą Domeny, którą można wypędzić. W każdej rundzie, w której zostanie zraniony w walce wręcz, a sam nie zada obrażeń, musi zdać test **Siły Woli**. Porażka: wygnanie do Domeny Chaosu, koniec postaci.",
+    "refs": [
+      { "src": "spaczenie2", "page": 38 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-do-gory-nogami",
+    "title": "Do Góry Nogami (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Ramiona i nogi zamieniają się miejscami. Przez pierwszy tydzień **−20 do WW i US** (50% szans, że jeszcze przez kolejny). Potem funkcjonuje w miarę normalnie, ale broni dwuręcznej (także strzeleckiej) używa tylko na siedząco.",
+    "refs": [
+      { "src": "spaczenie2", "page": 39 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-drgawki",
+    "title": "Drgawki (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Gwałtowne przeżycia wywołują ataki padaczkowe. Po każdym nieudanym teście Strachu lub Grozy wykonaj test **Siły Woli**. Porażka: drgawki uniemożliwiają działanie, aż któryś kolejny test SW się powiedzie.",
+    "refs": [
+      { "src": "spaczenie2", "page": 40 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji", "mutacja-mutant-nerwowe-drgawki"]
+  },
+  {
+    "id": "spaczenie2-dziob",
+    "title": "Dziób (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; pojedyncza" },
+    "summary": "Wokół ust i nosa formuje się ptasi dziób. Cecha **Broń** (dziób, Obrażenia +BS+3).",
+    "refs": [
+      { "src": "spaczenie2", "page": 41 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-dziwny-chod",
+    "title": "Dziwny Chód (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; wielokrotna" },
+    "summary": "Mutant chodzi dziwacznie (niekontrolowane ruchy, zachwiana równowaga, obracanie się co krok). Każde kolejne wylosowanie: chód jeszcze dziwniejszy i **Szybkość −1**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 41 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-dziwny-glos",
+    "title": "Dziwny Głos (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Głos się zmienia: **−10 do Ogłady**. Brzmienie wybierz lub wylosuj (np. beczący, dudniący, głośny, niepokojąco cichy, obleśny, warczący, zachrypnięty, zawodzący).",
+    "refs": [
+      { "src": "spaczenie2", "page": 41 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-falszywy-demon",
+    "title": "Fałszywy Demon (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 5; pojedyncza" },
+    "summary": "Po bolesnej przemianie mutant wygląda jak demon: nietoperze skrzydła, dwa rogi, czerwonawa skóra, smoliste włosy, tlące się oczy. W środku pozostaje tym samym człowiekiem.\n\nZyskuje Cechy **Latanie** (Szybkość lotu równa jego Szybkości), **Widzenie w Ciemności** i mutację Rogi. Wygląd możesz dopasować do boga. Budzi **Strach (2)**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 41 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji", "mutacja-mutant-rogi", "mutacja-mutant-skrzydla"]
+  },
+  {
+    "id": "spaczenie2-gietkie-konczyny",
+    "title": "Giętkie Kończyny (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Kończyny stają się rozciągliwe na **1k10×2 metry**, więc można atakować bronią białą z daleka. Zaatakowany może się bronić, a jego udane trafienie spada na wydłużone ręce. Zwykły pancerz nie chroni rozciągniętych członków, chroni je tylko Zbroja Chaosu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 41 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-glowonog",
+    "title": "Głowonóg (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; pojedyncza" },
+    "summary": "Korpus marnieje, głowa się rozrasta, kończyny osadzają się przy szyi. Cechy bez zmian, ale **każde trafienie w korpus liczy się jako trafienie w głowę**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 41 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-grzybnia",
+    "title": "Grzybnia (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; pojedyncza" },
+    "summary": "Na skórze rosną grzybnie, które przy ruchu sieją chmury zarodników, a zraniony mutant wypuszcza duszący kłąb. Objęty nim przeciwnik zdaje test **Odporności** albo traci następną Akcję na czyszczenie nosa i oczu. Nie działa na ożywieńców i istoty, które nie oddychają.\n\n**Wariant (10%):** grzybnia spaczeniowa. Porażka daje ten sam skutek, a kto nie ma Talentu Czysta Dusza, dostaje mutację.",
+    "refs": [
+      { "src": "spaczenie2", "page": 42, "pageEnd": 43 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-hipnotyczny-trans",
+    "title": "Hipnotyczny Trans (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "psychika"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "psychiczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "W ciężkiej opresji mutant wpada w trans: przy każdym teście Strachu lub Grozy drętwieje, a ciało bezwiednie idzie **1k10×2 metry** w losowym kierunku. W następnej rundzie działa normalnie.",
+    "refs": [
+      { "src": "spaczenie2", "page": 43 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-jednonogi",
+    "title": "Jednonogi (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Jedna noga usycha, druga się wzmacnia. **Szybkość o połowę** (w dół), bieg i zwykłe chodzenie niemożliwe.",
+    "refs": [
+      { "src": "spaczenie2", "page": 43 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-kly-jadowe",
+    "title": "Kły Jadowe (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Ostre kły z kanalikami i gruczołami w szyi. Cecha **Broń** (ugryzienie, Obrażenia +BS+2, Precyzyjna). Ugryzienie, które odbierze choć 1 Żywotność, wstrzykuje jad: test **Odporności** Wymagający (+0) albo utrata **1k10/2 Żywotności** (ignoruje Pancerz i BWt). Jad odnawia się po 1k10 rund.",
+    "refs": [
+      { "src": "spaczenie2", "page": 44 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-krysztalowe-cialo",
+    "title": "Kryształowe Ciało (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 2; pojedyncza" },
+    "summary": "Ciało, krew i kości zmieniają się w żywy kryształ, twardy, lecz kruchy. **Wytrzymałość +3k10, Żywotność o połowę** (w dół). Odłupany kawałek po 1k10 minutach rozsypuje się w pył.",
+    "refs": [
+      { "src": "spaczenie2", "page": 44 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-kwasowa-wydzielina",
+    "title": "Kwasowa Wydzielina (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; wielokrotna do 3" },
+    "summary": "Z porów sączy się zielony, żrący szlam. **Wytrzymałość +1k10.** Zbroja i ubranie rozpuszczają się w kilka minut (magiczne przedmioty są odporne).\n\n- Trafienie mutanta wręcz lub bronią naturalną: dodatkowo 1 obrażenie ignorujące Pancerz i BWt (+1 za każdą kolejną mutację).\n- Broń, która go trafi, może zostać strawiona, jeśli atakujący nie zda testu Zwinności.\n- Kto uderza go gołym ciałem, chwyta lub trzyma (co rundę), otrzymuje 1 obrażenie ignorujące Pancerz i BWt.",
+    "refs": [
+      { "src": "spaczenie2", "page": 44, "pageEnd": 45 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-marionetka",
+    "title": "Marionetka (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 2; pojedyncza" },
+    "summary": "Z twarzy znika wszystko poza ustami, a z czubka głowy wyrasta figurka, idealna kopia mutanta. Mówi za niego (gracz ją odgrywa), jest chamska i złośliwa. Nosiciel głównie je, by ją utrzymać. Przy trafieniu w głowę **25%** szans, że dostaje figurka. Ma **1 Żywotność**, a jej śmierć zabija mutanta.",
+    "refs": [
+      { "src": "spaczenie2", "page": 46 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-mechanoid",
+    "title": "Mechanoid (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 2; pojedyncza" },
+    "summary": "Drobne demony rozrywają ciało i wstawiają metalowe części. Rzuć 1k10: **1–6** wszystkie członki są mechaniczne, **7+** tylko część (liczba kończyn z 1k10: 1–3 jedna, 4–6 dwie, 7–9 trzy, 10 cztery).\n\n**Pełna przemiana:** Siła i Wytrzymałość **+4k10**, **+3 PP** na wszystkich lokacjach, zwykłego pancerza nosić nie można, Cecha Broń, **−30 do Skradania**. Nogi (1k100):\n\n| 1k100 | Nogi |\n|---|---|\n| 01–40 | mechaniczne: Szybkość +1 |\n| 41–60 | koła: Szybkość +3 na równym terenie |\n| 61–80 | urządzenie zasilane Chaosem: Szybkość 0, unosi się z Latanie 1k10 |\n| 81–00 | gąsienice: Szybkość 1k10 |\n\n**Częściowa** (1k100; na tych częściach nie ma pancerza):\n\n| 1k100 | Część | Efekt |\n|---|---|---|\n| 01–10 | głowa | Cecha Broń, +3 PP na głowie |\n| 11–20 | korpus | Wytrzymałość +2k10, +3 PP na korpusie |\n| 21–50 | ręka | Siła +1k10, +3 PP na tej ręce |\n| 51–60 | dłoń | Siła +1k10, +3 PP na tej ręce |\n| 61–00 | obie nogi | tabela nóg powyżej, +3 PP na nogach |\n\n**Leczenie:** części mechaniczne nie goją się naturalnie. Można je naprawiać testem Wiedzy (Inżynieria) Trudnym (−20): sukces przywraca 1k10 Żywotności lekko rannemu, 1 ciężko rannemu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 46, "pageEnd": 47 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-metalowe-cialo",
+    "title": "Metalowe Ciało (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 3; pojedyncza" },
+    "summary": "Ciało staje się mieszaniną stali, srebra i złota. **5 PP** na wszystkich lokacjach (nie łączy się z pancerzem), **WW i US −2k10, Siła i Wytrzymałość +3k10**. Odporny na ogień i mróz, ale **podwójne obrażenia od elektryczności**. Odrąbanie palca, ucha lub wykłucie oka: −2 Żywotności. Odcięcie kończyny lub głowy zwykle zabija.\n\nChciwi kompani mogą go „oskubać”. Każdy kawałek mutuje jak depozyt spaczenia. Wartość:\n\n| Część | Stal | Srebro | Złoto |\n|---|---|---|---|\n| nos, ucho | 1k10/5 s | 1k10/2 s | 1k10 s |\n| palec, oko | 1k10/2 s | 1k10 s | 2k10 s |\n| dłoń, stopa | 1k10 s | 2k10 s | 1k10 ZK |\n| ręka | 2k10 s | 1k10 ZK | 2k10 ZK |\n| noga | 3k10 s | 1k10+5 ZK | 3k10 ZK |\n| głowa | 1k10+4 s | 1k10+2 ZK | 2k10+2 ZK |\n| korpus | 8k10 s | 3k10+7 ZK | 8k10+2 ZK |",
+    "refs": [
+      { "src": "spaczenie2", "page": 47 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-mistrz-broni",
+    "title": "Mistrz Broni (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "psychika"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "psychiczna", "Oryginał 2 ed.": "PS 0; wielokrotna" },
+    "summary": "Bogowie nagradzają umiejętnością zabijania: **+1k10 do WW albo US** (do wyboru).",
+    "refs": [
+      { "src": "spaczenie2", "page": 48 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-myslaca-narosl",
+    "title": "Myśląca Narośl (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 2; wielokrotna do 3" },
+    "summary": "W ciele rośnie inteligentny guz (Int 2k10+20) z własną osobowością i celami. Za każde wylosowanie **Wytrzymałość −1k10, Żywotność +4**.\n\nCodziennie test **Siły Woli**. Porażka: ciałem rządzi narośl, a mutant nic nie pamięta. Następnego dnia można próbować ponownie. Skutki jej działań wychodzą po kilku dniach. Po śmierci nosiciela ucieka na nowych nóżkach i wkrótce staje się Pomiotem Chaosu.\n\n**Wariant (10%):** narośl na zewnątrz, odsłonięta budzi **Strach (2)**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 48 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-niekontrolowane-gazy",
+    "title": "Niekontrolowane Gazy (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza", "Uwaga": "2 ed. nazywa test (−10) Wymagającym" },
+    "summary": "Gdy mutant jest atakowany lub testuje Strach albo Grozę, wypuszcza chmurę fetoru o średnicy **3 m** na 1k10/2 rund. Chmura przesuwa się 2 m na rundę w losowym kierunku (1k10: 1 stoi, 10 rozwiewa się). Sam jest na nią odporny. Efekt (1k10):\n\n| 1k10 | Efekt |\n|---|---|\n| 1–2 | trucizna: Odporność Problematyczny (−10) albo obrażenia +4 ignorujące Pancerz |\n| 3–4 | paraliż: Odporność Problematyczny (−10) albo brak Akcji przez 1k10 rund |\n| 5–6 | oleista mgła: −20 do testów wymagających wzroku |\n| 7–8 | mdlący opar: Odporność Problematyczny (−10) albo Siła o połowę na 1k10 rund |\n| 9–10 | opar szaleństwa: wszyscy w chmurze zachowują się jak po grzybkach Szalonego Kapelusznika (panika i szaleństwo) |\n\nPoza tym w każdej rundzie w chmurze test Odporności, inaczej kłopoty żołądkowe.",
+    "refs": [
+      { "src": "spaczenie2", "page": 48, "pageEnd": 49 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-oblicze-gorejacej-czaszki",
+    "title": "Oblicze Gorejącej Czaszki (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 2; pojedyncza" },
+    "summary": "Twarz obumiera, odsłaniając czaszkę płonącą piekielnym ogniem. Cecha **Broń** (płonący czerep, Obrażenia +1, ignoruje Punkty Pancerza). Obrażenia rogów, kłów i innej broni na głowie kumulują się z ogniem.",
+    "refs": [
+      { "src": "spaczenie2", "page": 51 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-obwisly",
+    "title": "Obwisły (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza", "Uwaga": "w skanie „przez 4”" },
+    "summary": "Szkielet kurczy się o jedną czwartą, a mięśnie i ścięgna zwisają luźno. **Siła i Wytrzymałość o jedną czwartą w dół** (minimum 1).",
+    "refs": [
+      { "src": "spaczenie2", "page": 51 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-odlaczalne-konczyny",
+    "title": "Odłączalne Kończyny (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 2; pojedyncza" },
+    "summary": "Kończyny, a nawet głowę, można odłączyć lub urwać bez śmierci z szoku i upływu krwi. Nie przyrastają same (tylko zabieg lub magia), ale działają samodzielnie z **Szybkością 1**. Odcięta ręka atakuje z połową WW. Odcięcie głowy nie zabija od razu, grozi śmierć głodowa. W walce zabija go tylko wynik śmiertelny (w 2 ed. „10” w tabeli trafień krytycznych lub Nagłej Śmierci); ogień, kwas i elektryczność obejmujące całe ciało zabijają normalnie.",
+    "refs": [
+      { "src": "spaczenie2", "page": 51, "pageEnd": 52 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-odporny",
+    "title": "Odporny (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; wielokrotna" },
+    "summary": "Demoniczna wytrzymałość: **Wytrzymałość +1k10** za każde wylosowanie.",
+    "refs": [
+      { "src": "spaczenie2", "page": 52 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-olbrzymia-glowa",
+    "title": "Olbrzymia Głowa (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; pojedyncza" },
+    "summary": "Głowa trzykrotnie większa. Każde nakrycie głowy trzeba zamawiać za **potrójną cenę**. **20% trafień w korpus i 10% w ręce** idzie w głowę.",
+    "refs": [
+      { "src": "spaczenie2", "page": 53 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-organ-chaosu",
+    "title": "Organ Chaosu (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; wielokrotna" },
+    "summary": "W ciele rośnie guz pełen energii Chaosu. Za każde wylosowanie **Wytrzymałość +1k10, Żywotność +2, Ogłada −2k10** (smród, głośne bulgotanie).\n\nPo śmierci nosiciela organ wypełza na nóżkach i po kilku dniach upodabnia się do niego w pomniejszeniu: cechy równe połowie, +2 Żywotności za każdą taką mutację, Cecha Broń. Po kilku miesiącach tworzy **idealną kopię**. Liczy się jako jedna mutacja.\n\n**Wariant:** guz rośnie na zewnątrz, odsłonięty budzi **Strach (2)**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 53 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-porazajacy-dotyk",
+    "title": "Porażający Dotyk (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "**Zwinność +1k10.** Udany atak bez broni poraża: **Obrażenia +3** (+5 przy metalowej zbroi), ignorują Punkty Pancerza. Ładunek zbiera się 1k10 rund. Nierozładowany przeskakuje na tego, kto zrani mutanta metalową bronią: test Zwinności albo obrażenia +5 ignorujące Pancerz.",
+    "refs": [
+      { "src": "spaczenie2", "page": 54 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-powielenie",
+    "title": "Powielenie (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 3; pojedyncza" },
+    "summary": "„A imię twoje legion”. Akcją mutant rozdziela się na **1k10** mniejszych istot, dzielących po równo Siłę i Żywotność (w górę). Działają niezależnie i po **1k10 rund** się łączą, po czym mutant jest przez rundę Oszołomiony. Za każdego zabitego sobowtóra trwale traci jego część Siły i Żywotności.",
+    "refs": [
+      { "src": "spaczenie2", "page": 55 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-przeniesienie-konczyny",
+    "title": "Przeniesienie Kończyny (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; pojedyncza" },
+    "summary": "Od 1 do 5 części ciała (1k10/2 w górę) zmienia miejsce, np. nos na plecy, ucho na biodro, dłoń w miejsce stopy. Część i nowe miejsce wylosuj lub wybierz. Skutki ustala MG.",
+    "refs": [
+      { "src": "spaczenie2", "page": 55 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-przezroczysta-skora",
+    "title": "Przezroczysta Skóra (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 3; pojedyncza" },
+    "summary": "Widać kości, mięśnie i organy. Bez innych skutków mechanicznych. Budzi **Strach (1)**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 55 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-roj-much",
+    "title": "Rój Much (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Chmura tłustych much stale krąży wokół mutanta i włazi mu do ust i nosa. W niebezpieczeństwie bzyczy głośniej. **Przeciwnicy w walce wręcz mają −10 do WW.** Przyjrzawszy się owadowi, widać ludzkie dłonie i płaczącą twarz. Wariant: pszczoły, żuki, szarańcza, karaluchy, termity.",
+    "refs": [
+      { "src": "spaczenie2", "page": 56, "pageEnd": 57 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-spiczastoglowy",
+    "title": "Spiczastogłowy (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 0; pojedyncza" },
+    "summary": "Mózg próbował uciec górą: głowa jak ostre jajo. **Inteligencja −1k10.** Hełm (poza Zbroją Chaosu) tylko na zamówienie za podwójną cenę.",
+    "refs": [
+      { "src": "spaczenie2", "page": 58 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-syrena",
+    "title": "Syrena (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; pojedyncza", "Uwaga": "2 ed. daje godzinę za każdy punkt cechy Wytrzymałość (BWt)" },
+    "summary": "Rybi ogon zamiast nóg i skrzela obok płuc. Zyskuje Umiejętność Pływanie, w wodzie ma normalną Szybkość, na lądzie pełza z **Szybkością 1**.\n\n**Wariant:** rybia głowa i własne nogi, lecz bez płuc. Poza wodą przeżyje godzinę za każdy punkt Bonusu z Wytrzymałości, potem się dusi.",
+    "refs": [
+      { "src": "spaczenie2", "page": 58, "pageEnd": 59 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji", "mutacja-mutant-przystosowanie-do-wody"]
+  },
+  {
+    "id": "spaczenie2-trupia-czaszka",
+    "title": "Trupia Czaszka (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 1; pojedyncza" },
+    "summary": "Ciało spływa z twarzy, zostaje goła czaszka. **Ogłada −2k10.** Budzi **Strach (1)**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 60 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-zanik-kosci",
+    "title": "Zanik Kości (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 5; pojedyncza" },
+    "summary": "Kości wymykają się z ciała i żyją dalej jako ożywieniec. Mutant to wstrząsany spazmami wór mięsa: **WW i US 0, pozostałe cechy o połowę** (w dół), **Szybkość 1**, **+6 Żywotności**, gumowe ciało (Talent Akrobata-człowiek-guma według MG). Budzi **Strach (2)**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 63 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-zatracenie-duszy",
+    "title": "Zatracenie Duszy (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "psychika"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "psychiczna", "Oryginał 2 ed.": "PS 0; wielokrotna", "Uwaga": "2 ed. przyznaje Punkty Obłędu" },
+    "summary": "Chaos pochłania duszę i osobowość, a puste ciało zajmuje wędrujący duch zmarłego. Przejmuje cechy, blizny, rany krytyczne, mutacje i dobytek. Gracz gra nową postacią: losuje nową profesję (kolumna ludzi), dostaje jej Umiejętności i Talenty (bez ekwipunku) oraz **2k10×100 PD**, plus **1k10/2 Punktów Zepsucia**. Z MG ustala historię ducha, który mógł pamiętać Wielką Wojnę albo samego Sigmara.",
+    "refs": [
+      { "src": "spaczenie2", "page": 63 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji", "mutacja-mutant-zniszczenie-duszy"]
+  },
+  {
+    "id": "spaczenie2-zywy-szkielet",
+    "title": "Żywy Szkielet (mutacja, Księga Spaczenia)",
+    "category": "zepsucie",
+    "kind": "mutacja",
+    "tags": ["chaos", "mutacje", "mutacja fizyczna"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Rodzaj": "fizyczna", "Oryginał 2 ed.": "PS 5; pojedyncza" },
+    "summary": "Skóra i mięśnie uciekają, zostaje okrwawiony szkielet z organami. **WW, US i Siła −2k10, Ogłada −3k10, Zwinność +2k10.** Nie może biegać. Budzi **Strach (2)**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 67 }
+    ],
+    "see": ["spaczenie2-zasady-mutacji"]
+  },
+  {
+    "id": "spaczenie2-operacja-mutacji",
+    "title": "Operacja usunięcia mutacji – wymagania i tabela nieudanego zabiegu",
+    "category": "urazy",
+    "kind": "zasada",
+    "tags": ["chaos", "mutacje", "rany i leczenie", "cyrulik"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Punkty Obłędu zamienione 1:1 na Punkty Zepsucia" },
+    "summary": "Za zgodą MG część mutacji da się wyciąć. Dodatkowe oko pójdzie łatwo, żelazna skóra bardzo trudno albo wcale. Cięcie usuwa tylko objaw: z czasem ciało może wytworzyć nową, gorszą przemianę.\n\n**Zabieg:** chirurg potrzebuje Leczenia i talentu **Chirurgia**, operacja trwa 1k10 godzin. Trudność testu Leczenia zależy od mutacji, nigdy łatwiej niż **Problematyczny (-10)**. Po operacji pacjent ma **0 Żywotności** i zdrowieje zwykłym trybem. Po nieudanym teście:\n\n| 1k100 | Wynik |\n|---|---|\n| 01–20 | Zabieg nic nie daje, ale pacjent przeżywa |\n| 21–40 | Pacjent przeżywa, zyskuje 1k10 Punktów Zepsucia |\n| 41–60 | Nóż się omsknął: -1k10 do każdej Cechy głównej (rzut osobno) |\n| 61–80 | Test Odporności albo śmierć; ocalały zyskuje 1k10 Punktów Zepsucia i traci 1k10 Wytrzymałości |\n| 81–00 | Operacja się udała, pacjent zmarł |",
+    "refs": [
+      { "src": "spaczenie2", "page": 72, "pageEnd": 73 }
+    ],
+    "see": ["spaczenie2-leczenie-mutacji-chirurgia"]
+  },
+  {
+    "id": "spaczenie2-herman-schmidt-profil",
+    "title": "Herman Schmidt, węglarz i pomiot – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["chaos", "mutacje", "zwierzoludzie", "bn"],
+    "places": ["drakwald"],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "mutant: WW 45, US 29, K 41, Odp 35, Zr 51, Int 26, SW 32, Ogd 21, A 2, Żyw 18, Sz 4, PO 6; pomiot: WW 25, US 0, K 19, Odp 15, Zr 46, A 2, Żyw 18, Sz 4" },
+    "summary": "Węglarz z obrzeży Drakwaldu przeżył rzeź pod trupem zwierzoczłeka, którego zabił; krew bestii go skaziła. W lesie przyszły sny o przemocy, gryzienie własnego ciała i kolejne mutacje, aż zwierzoludzie przygarnęli go jak maskotkę. Modląc się wszystkimi ustami o ocalenie, stał się pomiotem. Można go użyć jako mutanta albo jako potwora.\n\n**Jako mutant** (zwiadowca, dawniej węglarz)\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 29 | 41 | 35 | 51 | 51 | 51 | 26 | 32 | 21 | 13 |\n\n**Umiejętności:** Broń Biała 65, Plotkowanie 36, Powożenie 66, Percepcja 66, Sekretne Znaki (Łowców) 41, Skradanie 71, Sztuka Przetrwania 41, Targowanie 36, Tropienie 66, Unik 66, Wiedza (Imperium) 41, Wspinaczka 56, Język (Staroświatowy) 41\n\n**Talenty i cechy:** Bardzo Silny, Chodu!, Naśladowca, Niezwykle Odporny, Groza (2), Broń +8 (siekiera)\n\n**Mutacje:** bestia o tysiącu ust, odporny, potworna otyłość, spaczony umysł, wywrócony na wierzch, zły, zniekształcona twarz\n\n**Wyposażenie:** koń z siodłem, 10 m liny, hubka i krzesiwo, pochodnia\n\n**Jako pomiot** (kłębowisko organów, gąb i oczu, ciągnione mackami; ropne strupy co jakiś czas pękają i sieją mutagenne zarodniki)\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | – | 19 | 15 | 36 | 46 | – | – | – | – | 3 |\n\n**Umiejętności:** Percepcja 51\n\n**Cechy:** Broń +5 (macki), Groza (2), Nieustraszony, Bezrozumny; te same mutacje",
+    "refs": [
+      { "src": "spaczenie2", "page": 70, "pageEnd": 72 }
+    ],
+    "see": ["spaczenie2-pomiot-chaosu-los", "stworzenie-wojch-pomiot-chaosu"]
+  }
+]

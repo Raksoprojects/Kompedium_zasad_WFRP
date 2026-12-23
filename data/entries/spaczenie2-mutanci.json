@@ -1,0 +1,347 @@
+[
+  {
+    "id": "spaczenie2-zgnilizna-nurgla",
+    "title": "Zgnilizna Nurgla",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["chaos", "choroby", "nurgle", "mutacje"],
+    "places": [],
+    "groups": ["nurgle"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Wrzody, narośle, pęcherze z ropą, dreszcze i wysoka gorączka. Wielu chorych popada w obłęd, nieliczni przytomni wolą odebrać sobie życie. Zabija powoli, całymi tygodniami. Prawie na pewno czyni z chorego sługę Nurgla, a ozdrowieńcowi i tak grozi stos za mutacje.\n\n**Zarażenie:** dotyk skóry chorego. Częściej przez rany od nosiciela (np. wojownika Nurgla), dotknięcie Trupiej Głowy albo wdepnięcie w nieczystości Wielkiego Nieczystego. Bywa, że epidemia wybucha sama.\n\n**Przebieg:**\n- Codziennie test **Odporności**. Porażka: wszystkie cechy −5. Przy Wytrzymałości 0 postać umiera.\n- Po każdym tygodniu losowa mutacja z tabeli mutacji Nurgla.\n- Pod koniec każdego tygodnia dodatkowo 1k10:\n\n| 1k10 | Efekt |\n|---|---|\n| 1–4 | 1 mutacja z tabeli Nurgla |\n| 5–6 | 2 mutacje z tabeli Nurgla |\n| 7 | rzuć 2 razy w tej tabeli, ignorując 7 |\n| 8 | rzuć 3 razy w tej tabeli, ignorując 8 |\n| 9 | ponów rzut w tabeli Darów Nurgla |\n| 10 | chory zmienia się w Siewcę Zarazy (Roznosiciela Zarazy), BN pod kontrolą MG |",
+    "refs": [
+      { "src": "spaczenie2", "page": 24 }
+    ]
+  },
+  {
+    "id": "spaczenie2-zasady-opetania",
+    "title": "Opętanie bohatera: testy i prowadzenie",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["chaos", "demony", "psychika", "prowadzenie gry"],
+    "places": [],
+    "groups": ["chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Testy SW Prosty (+10) do Bardzo Trudnego (−30); porażka 1 Punkt Obłędu; 12 PO = trwałe przejęcie; za każde 3 PO mutacja" },
+    "summary": "Przy pierwszym kontakcie ofiara wykonuje test **Siły Woli** (MG może rzucić w tajemnicy):\n\n| Demon | Trudność |\n|---|---|\n| Bestia | Przeciętny (+20) |\n| Sługa | Wymagający (+0) |\n| Pomniejszy demon | Problematyczny (−10) |\n| Wywyższony demon, Książę Demonów | Trudny (−20) |\n| Wielki demon | Bardzo Trudny (−30) |\n\n- Sukces odpiera demona. Porażka wpuszcza go do umysłu. W miarę jak się zadomawia, ofiara powtarza test o tej samej trudności.\n- Po kolejnej porażce demon przejmuje ciało i osobowość na **1k10 dni**. Każdego dnia można ponowić test. Po odzyskaniu kontroli potrzebny jest jeszcze jeden udany test, inaczej demon wraca.\n- Każda porażka daje 1 Punkt Zepsucia (mutacje według zasad Zepsucia 4 ed.). Gdy demon w ten sposób „uzbiera” **12**, przejmuje ofiarę na zawsze i niszczy duszę.\n\n**Prowadzenie:** w pełni opętany staje się BN, chyba że gracz dobrze zagra podstępnego demona, który przeciąga towarzyszy na swoją stronę. Zawiązanie wątku: przeklęty artefakt, wyprawa na skraj Pustkowi. Podsuwaj tropy: zapachy, wizje, napady szału, test SW przy każdej próbie mówienia o demonach. Gdy widać mutacje, dusza jest stracona.",
+    "refs": [
+      { "src": "spaczenie2", "page": 27, "pageEnd": 28 }
+    ],
+    "see": ["spaczenie2-opetanie-demoniczne"]
+  },
+  {
+    "id": "spaczenie2-krwawa-marysia-profil",
+    "title": "Krwawa Maryśka – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["chaos", "mutacje", "cyrulik", "bn"],
+    "places": [],
+    "groups": ["mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 48, US 28, K 51, Odp 45, Zr 53, Int 50, SW 56, Ogd 41; A 1, Żyw 15, Sz 4, Mag 0, PO 6, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 48 | 28 | 51 | 45 | 53 | 53 | 53 | 50 | 56 | 41 | 18 |\n\n**Umiejętności:** Broń Biała 73, Charyzma 61, Język (Tileański) 70, Leczenie 80, Percepcja 75, Plotkowanie 61, Powożenie 73, Rzemiosło (Aptekarstwo) 73, Rzemiosło (Truciciel) 73, Targowanie 61, Wiedza (Imperium) 70, Zastraszanie 71 (także tortury).\n\n**Talenty:** Charyzmatyczny, Chirurgia, Czytanie/Pisanie, Groźny, Odporny na (Choroby)\n\n**Wyposażenie:** skórzany kaftan i kaftan kolczy (korpus 3), tasak (Broń +9), 5 noży, 4 mikstury lecznicze, kwaterka kislevskiej wódki, 3 pary kajdan, narzędzia medyczne.",
+    "refs": [
+      { "src": "spaczenie2", "page": 30 }
+    ],
+    "see": ["spaczenie2-krwawa-marysia"]
+  },
+  {
+    "id": "spaczenie2-lek-przed-mutacja",
+    "title": "Mutacja – największy lęk Starego Świata",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "kultura"],
+    "places": ["stary-swiat"],
+    "groups": ["mutanci"],
+    "summary": "Ludzie są gotowi stawić czoło hordom i kultom, ale na myśl o mutacji drżą: może dotknąć każdego i zrobić z niego wroga, choć nic złego nie uczynił. Nie wiadomo, co sąsiad skrywa pod koszulą albo w piwnicy.\n\n- Przyczyny są sporne: zepsucie duszy, brzemię grzechu, klątwa. Łowcy czarownic toczą bitwę skazaną na klęskę, bo muszą też walczyć z ożywieńcami, renegatami i zwierzoludźmi.\n- Rośnie liczba mutantów od urodzenia: ptasie szpony, trzecie oko, macki, futro, zrośnięte bliźnięta. **Obyczaj i prawo każą zabić także oseska.**\n- Rodzice często nie potrafią. Wynoszą dziecko do lasu, spuszczają w koszyku z prądem, w miastach podrzucają do kanałów lub w biednych dzielnicach albo ukrywają i wmawiają sobie, że „nic się nie stało”. Ukryty mutant często wraca, by dręczyć porządnych ludzi, czasem własnych rodziców.\n- W dokach Nuln i podobnych miejscach odmieńcy kryją się w cieniu, a łowcy czarownic czasem robią obławy.",
+    "refs": [
+      { "src": "spaczenie2", "page": 17, "pageEnd": 18 }
+    ]
+  },
+  {
+    "id": "spaczenie2-gusla-porodowe",
+    "title": "Gusła przeciw odmieńcom i omeny przy porodzie",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "kultura"],
+    "places": ["stary-swiat"],
+    "groups": [],
+    "summary": "Każda ciężarna woli radę znachorki niż ryzyko urodzenia szkarady, choć wiele sposobów nie działa albo szkodzi matce.\n\n- Najpopularniejsze: **smarowanie brzucha zwierzęcym łojem** co najmniej raz w tygodniu (chroni przed złymi oparami). Kto zapomni, musi wypić **kwartę koziego mleka zmieszanego z krwią wołu**.\n- Inne: unikanie światła **Morrslieba**, pielgrzymka do świątyni **Shallyi**.\n- Złe omeny: **wróbel wijący gniazdo na poddaszu**, pająk idący ku matce w dzień porodu.\n- Dzieci urodzone nocą przy pełni Morrslieba „prawie zawsze” są odmieńcami, więc położne próbują opóźnić poród do świtu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 18, "pageEnd": 19 }
+    ]
+  },
+  {
+    "id": "spaczenie2-podmiency",
+    "title": "Podmieńcy – mutacja ujawniająca się po latach",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "kultura"],
+    "places": ["stary-swiat"],
+    "groups": ["mutanci", "zwierzoludzie"],
+    "summary": "**Podmieniec** to dziecko urodzone zdrowe, u którego po kilku latach pojawiają się zmiany: najpierw kolor oczu, kształt twarzy, potem coraz wyraźniejsze. **Prawo każe je bez zwłoki spalić.**\n\nRodzice często wyprowadzają je w leśne ostępy. Prędzej czy później trafia na zwierzoludzi, którzy je przygarniają. Nieraz taki wygnaniec wraca po latach ze stadem, by pożreć rodziców, którzy chcieli go oszczędzić. Prawie połowa mutantów to podmieńcy.",
+    "refs": [
+      { "src": "spaczenie2", "page": 19 }
+    ]
+  },
+  {
+    "id": "spaczenie2-przygoda-narodziny",
+    "title": "Pomysł na przygodę: Narodziny",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "mutacje", "śledztwo", "dzicz"],
+    "places": [],
+    "groups": [],
+    "summary": "Nocny tłum przed chatą w odludnej wsi. Blada położna wynosi kwilące zawiniątko na skraj wsi i wszyscy wiedzą, co „musi zrobić”. Kto dyskretnie ruszy za nią, zobaczy, że **oddaje niemowlę zakapturzonym postaciom**. Mutanci? Zwierzoludzie? A może coś znacznie gorszego?",
+    "refs": [
+      { "src": "spaczenie2", "page": 19 }
+    ],
+    "see": ["spaczenie2-podmiency"]
+  },
+  {
+    "id": "spaczenie2-skazona-ziemia",
+    "title": "Skażona ziemia i jej oczyszczanie ogniem",
+    "category": "zepsucie",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "dzicz"],
+    "places": ["stary-swiat"],
+    "groups": ["chaos", "lowcy-czarownic"],
+    "summary": "Po każdym najeździe zostają płaty ziemi, na których prawa natury już nie wracają. Skażają je czary czarnoksiężników, miejsca zbiórek kultystów, śmierć potężnego wybrańca, przeklęte kurhany, depozyty **czarciego pyłu** w zgliszczach Mordheim, a czasem nic znanego. Źródłem bywa żyła spaczenia lub miejsce Mrocznych Bóstw.\n\n- Objawy: kora sącząca śluz, jęcząca ziemia, „odwrócony” horyzont, trójokie jelenie, mówiące żółwie, dwugłowe węże. Mięsożerną trawę spotyka się tylko na Pustkowiach.\n- Obszar powoli rośnie, a im jest większy, tym słabsza moc źródła.\n- **Oczyszczanie:** palić żywym ogniem przez wiele dni, tym dłużej, im większe skażenie. Mało kto wytrwa, więc zło zwykle odrasta.\n- Łowcy czarownic otaczają rejon kordonem żołnierzy i palą piędź po piędzi, kapłani egzorcyzmują. W miastach kwarantanną obejmuje się dzielnice, bywa, że równa z ziemią całe wsie. Używa się ognia, święconej wody i soli.\n\nSiłę ekspozycji określ według zasad Zepsucia 4 ed. (podręcznikowa opcja 2 ed. z dodatkowymi kośćmi przy czarowaniu nie ma odpowiednika).",
+    "refs": [
+      { "src": "spaczenie2", "page": 19, "pageEnd": 21 }
+    ]
+  },
+  {
+    "id": "spaczenie2-miasta-i-mutacje",
+    "title": "Dlaczego mutantów najwięcej jest w miastach",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "miasto"],
+    "places": ["stary-swiat"],
+    "groups": ["mutanci", "kultysci-chaosu"],
+    "summary": "- Miasta, zwłaszcza kiedyś oblegane (hordom towarzyszy huragan eterycznej energii), są najmocniej skażone. Żadne nie jest czyste, większość przeludniona.\n- Nędza, głód i widok szlachty w powozach rodzą gniew i zazdrość. Zrozpaczeni szukają pociechy w religii i trafiają do **kultów Chaosu**, często nie wiedząc, komu służą. Aż gniew przybiera postać macek lub oczu na szypułkach.\n- Uczeni wskazują też na zwykłą statystykę: im więcej ludzi, tym więcej mutantów. Dowodem mają być duże wsie z odmieńcami.",
+    "refs": [
+      { "src": "spaczenie2", "page": 20 }
+    ]
+  },
+  {
+    "id": "spaczenie2-przygoda-przeklete-uroczysko",
+    "title": "Pomysł na przygodę: Przeklęte uroczysko",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "dzicz", "mutacje"],
+    "places": ["drakwald"],
+    "groups": ["zwierzoludzie"],
+    "summary": "W Drakwaldzie leży kotlina, gdzie trawa unika stóp, gałęzie poruszają się bez wiatru, słońce świeci blado, a wzgórza wyglądają jak ochłapy gnijącego mięsa z poczerniałymi pniami i kamieniami niczym pokruszone zęby. W środku kamienny krąg z ołtarzem w zaschniętej krwi. Przy jasnej pełni Morrslieba schodzą się tam dziwne istoty i tańczą, a wsie ryglują okiennice.\n\nW osadzie **Kopf** myśliwy **Alton** błaga o pomoc: potwór porwał mu córkę, gdy sprawdzał wnyki. Nikt ze wsi nie pójdzie na widmowe wzgórza. A tej nocy zapowiada się pełnia.",
+    "refs": [
+      { "src": "spaczenie2", "page": 21 }
+    ],
+    "see": ["spaczenie2-skazona-ziemia"]
+  },
+  {
+    "id": "spaczenie2-przeklete-ksiegi-i-tusz",
+    "title": "Księgi, które mutują – zakazana wiedza i zatruty tusz",
+    "category": "zepsucie",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "artefakty"],
+    "places": ["altdorf"],
+    "groups": [],
+    "summary": "Kapłani Sigmara uczą, że umysł karmiony heretyckimi myślami choruje, a objawem jest mutacja.\n\n- Są księgi, które z każdą stroną wypaczają umysł i ciało czytelnika.\n- Inne mają niewinną treść, ale są pisane **inkaustem ze sproszkowanego spaczenia i moczu**. Wystarczy musnąć palcem, a jad działa powoli, dzień po dniu, aż do szaleństwa i mutacji.\n- Przed laty **sekta morderców** wydała tak spreparowany podręcznik skrytobójstwa. Spokojni obywatele z pianą na ustach rzucali się na ludzi. Łowcy czarownic po miesiącach znaleźli przyczynę i spalili egzemplarze.",
+    "refs": [
+      { "src": "spaczenie2", "page": 21, "pageEnd": 22 }
+    ]
+  },
+  {
+    "id": "spaczenie2-krypty-swiatyni-sigmara",
+    "title": "Krypty zakazanych ksiąg pod świątynią Sigmara w Altdorfie",
+    "category": "religia",
+    "kind": "miejsce",
+    "tags": ["chaos", "sigmar", "altdorf"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara", "lowcy-czarownic"],
+    "summary": "Główną świątynię (rywalizują z nią tylko Kolegia Magii) wznieśli **krasnoludzcy uchodźcy** szukający bezpiecznej przystani wśród ludzi. Największe sekrety kryją piwnice.\n\n- W archiwach leżą heretyckie woluminy z **dziesięciu wieków** służby kapłanów i łowców czarownic. Zasługują na stos, ale oszczędzono je dla wiedzy lub trafności autora.\n- Krypty strzegą zaklęcia oraz **ślepi i niemi strażnicy**.\n- Wstęp mają tylko kapłani czystego ducha i wysokiej rangi, szukający broni przeciw bieżącym wrogom. Od czasu, gdy pewien łowca przeczytał Necrodomusa i zniknął, bluźniąc, dostęp ograniczono.\n- Mimo to księgi bywają wykradane, a ich kopie kończą się rozruchami i nieszczęściem.",
+    "refs": [
+      { "src": "spaczenie2", "page": 22 }
+    ],
+    "see": ["spaczenie2-necrodomus-i-przepowiednie"]
+  },
+  {
+    "id": "spaczenie2-przygoda-podkop",
+    "title": "Pomysł na przygodę: Podkop pod świątynię",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "przestępstwo", "altdorf", "śledztwo"],
+    "places": ["altdorf"],
+    "groups": ["kult-sigmara", "lowcy-czarownic"],
+    "summary": "Zrujnowani wojną saperzy i górnicy kopią z kanałów tunel do „imperatorskiego skarbca” pod świątynią Sigmara. Trafiają do biblioteki. Po chwili złości orientują się, że księgi warte są fortunę, wynoszą, ile zdołają, i znikają w zaułkach. Po dwóch dniach rycerze świątynni znajdują podkop. Łowców czarownic brakuje, więc hierarchia zleca odzyskanie ksiąg awanturnikom.\n\nKażdy dzień zwłoki zwiększa zagrożenie. Co zrobią łowcy, gdy przyłapią BG z zakazanymi tomami? Czy BG oprą się ciekawości?",
+    "refs": [
+      { "src": "spaczenie2", "page": 22, "pageEnd": 23 }
+    ],
+    "see": ["spaczenie2-krypty-swiatyni-sigmara"]
+  },
+  {
+    "id": "spaczenie2-magowie-a-mutacje",
+    "title": "Mutacje, guślarze i tajemnice Kolegiów Magii",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "czarowanie"],
+    "places": ["altdorf"],
+    "groups": ["chaos"],
+    "summary": "Czarodziej traktuje znamię Wiatru jako cenę, czarnoksiężnik cieszy się mutacją jako łaską patronów.\n\n- Każdy błąd przy splataniu może wypalić ciało i duszę, przywołać demona, sprowadzić opętanie, szaleństwo lub mutację. Dlatego **Magnus Pobożny** ustanowił Kolegia.\n- Największe zagrożenie to renegaci, wioskowi zaklinacze i wiedźmy: mocy im nie brak, umiejętności tak.\n- **Kolegia ukrywają swoje problemy.** Plotki o mutantach wśród Magistrów budzą jeszcze większy lęk.\n- Uczniowie giną bez wieści. Rodzicom mówi się, że Kapituła wymaga zerwania więzi z dawnym życiem. Prawda: **adepta z oznakami mutacji zabija się bez wahania**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 23 }
+    ]
+  },
+  {
+    "id": "spaczenie2-przygoda-upadek-w-ciemnosc",
+    "title": "Pomysł na przygodę: Upadek w ciemność",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "czarowanie", "śledztwo"],
+    "places": [],
+    "groups": [],
+    "summary": "Płomienisty Czarodziej zabija Czarnego Magistra i zagląda do jego księgi. Po kilku dniach lektury wstępuje na „jedynie słuszną” ścieżkę. BG przybywają do miasta po pojedynku magów: z nieba spadają martwe ptaki, mleko kwaśnieje, dzieci rodzą się ze znamionami. Śledztwo prowadzi do kryjówki czarnoksiężnika, a zwycięzca już **jedzie z księgą do Altdorfu**. Po co?",
+    "refs": [
+      { "src": "spaczenie2", "page": 23 }
+    ],
+    "see": ["spaczenie2-magowie-a-mutacje"]
+  },
+  {
+    "id": "spaczenie2-plaga-i-zarazeni",
+    "title": "Zaraza i los zarażonych: dzwonek, kordon, ucieczka",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "choroby", "nurgle", "kultura"],
+    "places": ["stary-swiat"],
+    "groups": ["nurgle", "lowcy-czarownic"],
+    "summary": "Zaraza nie wybiera, modlitwy i pielgrzymki nie pomagają. Najbardziej zdesperowani błagają o ratunek Ojczulka Nurgla. Karmi się on strachem i daje siłę do przedłużania walki: im dłuższa choroba, tym większa szansa na nową zarazę lub mutację.\n\n- Wsie wypędzają chorych. Wędrują bandami od miasta do miasta. **Prawo imperialne każe im nosić na szyi lub plecach dzwon** i uderzać w niego, ostrzegając; towarzyszy temu okrzyk „Plaga!”.\n- Przy dużych epidemiach stawia się **kordon**: do środka wpuszcza się tylko kapłanki Shallyi. Gdy to nie działa, łowcy czarownic i kapłani Sigmara tworzą „kordon ochronny” (tak w Bretonii powstrzymywano czerwoną ospę) i **zabijają każdego, kto przekroczy linię**, aż przez kilka tygodni nie będzie nowych zachorowań. Nieraz nie wiadomo, czy odcięte wsie wymarły od choroby, czy z głodu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 23, "pageEnd": 24 }
+    ]
+  },
+  {
+    "id": "spaczenie2-przygoda-osterlaff",
+    "title": "Pomysł na przygodę: Dziwny przypadek wioski Osterlaff",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "choroby", "nurgle", "śledztwo"],
+    "places": [],
+    "groups": ["nurgle"],
+    "summary": "W leśnej głuszy koło Nuln leży wioska, której nie ma na mapach: walące się chałupy i bezzębni nędzarze. Wszyscy od dawna chorują na to samo, nikt od tego nie umarł i nikogo to nie dziwi. To ofiary eksperymentu **czarodzieja-renegata** z serum nieśmiertelności opartym na czarach Nurgla. Sam cierpi na bóle brzucha i potworne wymioty. Jeśli zaklęcie pęknie, BG obudzą się w wiosce gnijących trupów i potworów.",
+    "refs": [
+      { "src": "spaczenie2", "page": 24, "pageEnd": 25 }
+    ]
+  },
+  {
+    "id": "spaczenie2-opetanie-demoniczne",
+    "title": "Opętanie: jak demon przejmuje ciało",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["chaos", "demony", "czarowanie"],
+    "places": [],
+    "groups": ["chaos"],
+    "summary": "Im większy potencjał umysłu i uczuć, tym łatwiej istocie pomieścić demona. Opętać może każdy **bezcielesny** demon (najczęściej książęta demonów i demonetki), ale spotkać go można tylko przez przywołanie, broń, w której go zaklęto, albo Dar Chaosu. Gdy opętane ciało ginie, demon ma 4 rundy na znalezienie następnego, inaczej wraca do Domeny (nie dotyczy istot z natury eterycznych).\n\n- **Bezwolne:** celem są przede wszystkim nieświadomi utalentowani magicznie, którym demon szepcze obietnice. Nigdy nie zdradza swej natury. Ofiara słyszy w głowie obce myśli i wpada w szaleństwo, co jeszcze ułatwia przejęcie. Bywa też, że kultyści opętują ofiarę przed złożeniem jej na ołtarzu albo że młodemu czarodziejowi wymknie się energia.\n- Guślarze i nekromanci przyzywający duchy zmarłych często dostają w odpowiedzi demona.\n- Choroba psychiczna objawiająca się jako opętanie ułatwia demonowi atak (testy obrony o stopień trudniejsze).\n- **Dobrowolne:** wyrok śmierci. Kultyści robią to z obowiązku, w nadziei na bycie demonem albo pewni, że go ujarzmią. Wszyscy się mylą: demon pochłania umysł, zostawiając strzępy świadomości na wieki cierpienia, zużywa ciało jak narzędzie, a jego moc mutuje je i rozrywa.",
+    "refs": [
+      { "src": "spaczenie2", "page": 25, "pageEnd": 26 }
+    ],
+    "see": ["spaczenie2-objawy-opetania", "spaczenie2-zasady-opetania", "spaczenie2-egzorcyzmy"]
+  },
+  {
+    "id": "spaczenie2-objawy-opetania",
+    "title": "Oznaki opętania demonicznego",
+    "category": "magia",
+    "kind": "lore",
+    "tags": ["chaos", "demony", "śledztwo"],
+    "places": [],
+    "groups": ["chaos", "lowcy-czarownic"],
+    "summary": "Na początku opętany niczym się nie różni. Potem:\n\n- **Dla samej ofiary:** więcej energii, zdrowia i apetytu, ostrzejsze zmysły, postacie w cieniach, twarze w chmurach, pogarda widoczna na twarzach ludzi, a w lustrze coraz wyraźniej potwór, którego inni nie widzą.\n- **Dla łowców czarownic:** nadludzka siła, konwulsje, nagłe zmiany osobowości i nastroju, znajomość przyszłości lub okultystycznej wiedzy, obce języki, stale rozszerzone źrenice, wymioty żółcią, mutacje, nieludzkie żądze. Czasem pod skórą znamię w kształcie symbolu boga (zwykle imię pisane wspak).\n- **Po bogu:** Slaanesh – rozwiązłość; Nurgle – smród rozkładu; Khorne – gwałtowność; Tzeentch – najtrudniejsi do wykrycia, knują dziesiątki lat.\n- Opętany na widok znaków bóstw próbuje oddać im cześć: trzęsie się jak w febrze i bluźni.\n\nGdy oznaki są już wyraźne, władza demona jest zwykle pełna.",
+    "refs": [
+      { "src": "spaczenie2", "page": 26 }
+    ],
+    "see": ["spaczenie2-opetanie-demoniczne"]
+  },
+  {
+    "id": "spaczenie2-egzorcyzmy",
+    "title": "Egzorcyzmy w Imperium",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["chaos", "demony", "sigmar", "modlitwa"],
+    "places": ["imperium"],
+    "groups": ["kult-sigmara", "kult-shallyi", "lowcy-czarownic"],
+    "summary": "Egzorcyzmy znano już za Młotodzierżcy. **Księga Sigmara** opowiada, jak za Reikiem opętany wojownik poprosił go o pomoc. Sigmar zażądał imienia, sługa Lanshora (Slaanesha) **Lhh'eeg'gae'lion'n** ujawnił się z pychy, uciekł w góry i po **13 dniach i nocach** pościgu został odesłany do Chaosu.\n\n- Kapłani Sigmara i łowcy czarownic odprawiają starodawny **Rytuał Egzorcyzmu**, wzywając imienia boga. Demon nie znosi jego obecności.\n- Niektóre kapłanki Shallyi znają **Inkantację Wypędzenia** o tym samym działaniu.\n- Słowa i gesty może pojąć każdy, odwagę mają nieliczni. Egzorcysta musi być sprawny i mieć niezłomną wolę, rzadko bywa stary.\n- Formuła z „Przestróg Sigmara” (fragment): „Wypędzam cię! […] Potęgą woli z żelaza, ogniem słowa […] Precz z tej ziemi, wygnany poza ziemie świętego Imperium”.",
+    "refs": [
+      { "src": "spaczenie2", "page": 26, "pageEnd": 27 }
+    ],
+    "see": ["spaczenie2-opetanie-demoniczne"]
+  },
+  {
+    "id": "spaczenie2-droga-mutanta",
+    "title": "Przemiana i droga mutanta ku Chaosowi",
+    "category": "zepsucie",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "psychika"],
+    "places": [],
+    "groups": ["mutanci", "chaos"],
+    "summary": "- Mutacja rzadko przychodzi nagle: kłucie w części ciała albo utrata kontroli przez dni lub tygodnie. Ofiara podświadomie jej oczekuje i godzi się z losem.\n- Najpewniejsza droga do niej to służba Mrocznym Bóstwom. Dla kultystów, czarnoksiężników i wybrańców mutacja to nagroda i szczebel ku doskonałej formie: piętno Chaosu, księstwo demonów, albo, w gniewie bogów, Pomiot Chaosu.\n- Zwykły mutant nie jest z początku wyznawcą ani mordercą. Szaleństwo budują: samotność, paranoja, ciągły strach, wstręt do siebie i życie w ukryciu. W końcu staje się potworem, którego widzą w nim inni.",
+    "refs": [
+      { "src": "spaczenie2", "page": 28 }
+    ]
+  },
+  {
+    "id": "spaczenie2-ofiarowanie",
+    "title": "Ofiarowanie – porzucanie dziecka-mutanta",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "kultura", "dawna-wiara"],
+    "places": ["imperium"],
+    "groups": ["mutanci", "zwierzoludzie"],
+    "summary": "Prawo każe oddać noworodka-mutanta łowcom czarownic, kapłanom Sigmara lub władzom. Dziecko jest **topione i palone na stosie**, więc mało kto słucha.\n\n- **Ofiarowanie** to zwyczaj z Dawnej Wiary, starszy niż Sigmar: rodzice lub litościwa położna zostawiają dziecko na skraju puszczy „bóstwom”. Nie brudzą rąk i wierzą, że trafi do lepszego świata.\n- W rzeczywistości pożerają je drapieżniki albo zabierają stada zwierzoludzi, które stale przeczesują dzicz, by uzupełnić straty.\n- Przyłapanych na Ofiarowaniu Imperium karze tak jak mutanta.",
+    "refs": [
+      { "src": "spaczenie2", "page": 28, "pageEnd": 29 }
+    ],
+    "see": ["spaczenie2-podmiency"]
+  },
+  {
+    "id": "spaczenie2-ukrywanie-mutanta-w-rodzinie",
+    "title": "Mutant ukrywany przez rodzinę",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje", "kultura"],
+    "places": ["imperium"],
+    "groups": ["mutanci"],
+    "summary": "- Obcego lub nielubianego mutanta ludzie chętnie wydają i sami układają drwa. Swojego chronią, choć karą jest kaźń.\n- Krewniak trafia na strych, do piwnicy, komórki lub leśnej chatki. Rodzina nosi jedzenie i dotrzymuje towarzystwa.\n- Zmiany postępują, natura mutanta bierze górę: ucieka w dzicz, zabija kogoś po drodze albo opiekuna. Gdy tajemnica wyjdzie na jaw, **na stosie kończą wszyscy**.\n\n**Pomysł:** wynajęci BG szukają „zaginionego kuzyna”, a rodzina nie mówi im całej prawdy.",
+    "refs": [
+      { "src": "spaczenie2", "page": 28, "pageEnd": 29 }
+    ]
+  },
+  {
+    "id": "spaczenie2-leczenie-mutacji-chirurgia",
+    "title": "Usuwanie mutacji nożem",
+    "category": "urazy",
+    "kind": "zasada",
+    "tags": ["chaos", "mutacje", "rany i leczenie", "cyrulik"],
+    "places": [],
+    "groups": ["mutanci"],
+    "summary": "Pomagający mutantowi ryzykuje stos, a mimo to niektórzy medycy po kryjomu tną. Zdradza ich napływ żebraków i dziwolągów w okolicy. Interes jest bardzo dochodowy, a gdy przypadek jest beznadziejny, medyk może donieść na pacjenta i wziąć jeszcze nagrodę.\n\n- Zabieg to test **Leczenia**, trudność ustala MG: amputacja macki jest dużo łatwiejsza niż oddzielenie pasożytniczego bliźniaka.\n- Brak gwarancji: zakażenie, gangrena („rzeźnie”), utrata krwi. Część pacjentów nie budzi się ze śpiączki, inni mają wizje i koszmary i kończą w przytułku.\n- Czasem mutacja **wraca ze zdwojoną siłą**.",
+    "refs": [
+      { "src": "spaczenie2", "page": 29 }
+    ]
+  },
+  {
+    "id": "spaczenie2-krwawa-marysia",
+    "title": "Krwawa Maryśka – medyczka mutantów z Nuln",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["chaos", "mutacje", "cyrulik", "bn"],
+    "places": [],
+    "groups": ["mutanci"],
+    "summary": "Córka balwierza z tileańskiego miasta-państwa, od dziecka szyła rany piratów. Uciekła przed wydaniem za syna kupca, przez Rzekę Pogłosów popłynęła do Nuln, gdzie została medyczką pokładową, a potem cyrulikiem i **oprawcą w straży miejskiej** (najtwardsi płakali po 10 minutach). Kieruje nią niemal naukowa ciekawość mutacji. Porzuciła straż i otworzyła sklepik w **Labiryncie** przy Nocnym Rynku: wycina oczy na szypułkach, amputuje macki, szpony, dzioby. Bywa u niej tuzin mutantów tygodniowo. Jej sława dotarła do pałacu hrabiny Emmanuelle i wie, że łowcy czarownic w końcu przyjdą.\n\nW średnim wieku, brązowy warkocz, wąskie usta, pokrwawiony nabijany kaftan, pas z piłami, hakami i skalpelami. Medyk (wcześniej: cyrulik, oprawca).",
+    "refs": [
+      { "src": "spaczenie2", "page": 30 }
+    ],
+    "see": ["spaczenie2-leczenie-mutacji-chirurgia", "spaczenie2-krwawa-marysia-profil"]
+  }
+]

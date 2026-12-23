@@ -1,0 +1,149 @@
+[
+  {
+    "id": "spaczenie2-centigory-i-minotaury",
+    "title": "Centigory i minotaury jako sojusznicy stad",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["zwierzoludzie", "chaos", "dzicz"],
+    "places": ["imperium"],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "**Centigory** mają dolne partie ciała końskie lub innego czworonoga. Są silne i szybkie, władają potężnym orężem, ale brak im cierpliwości do delikatnych przedmiotów i zazdroszczą dwunogom kształtów; ludzie doprowadzają je do szału. Najczęstsze na północnych i wschodnich rubieżach, widywane aż w Wissenlandzie. Siłacz wśród nich to **Krwawokopytny**. Pancerz noszą tylko na ludzkiej części; w tułów końskiej części cios trafia bez osłony (w 2 ed. połowa trafień w korpus).\n\n**Minotaury:** dwa razy wyższe od najwyższych ludzi, z rogami ok. 1,5 m. Zapach krwi wprawia je w szał, pożerają poległych w trakcie walki. Strzegą grobowców wojowników Chaosu i opuszczonych świątyń w głębi lasów, ozdobionych stosami czaszek. Siłacz to **Krwaworóg**.\n\n**Głód krwi (2 ed.):** po zabiciu wroga, gdy nikt inny go nie wiąże walką, test **Przeciętny (+20) Siły Woli** albo zaczyna żreć; może testować ponownie co turę, a zaatakowany opanowuje się od razu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 128, "pageEnd": 130 }
+    ],
+    "see": ["stworzenie-wojch-centigor", "stwor-minotaury", "spaczenie2-zwierzoludzie-pietna"]
+  },
+  {
+    "id": "spaczenie2-gor-szablozebny",
+    "title": "Gor szablozębny",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzoludzie", "chaos", "mutacje"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 33, US 0, K 36, Odp 44, Zr 32, Int 20, SW 37, Ogd 12; A 1, Żyw 8, S 3, Wt 4, Sz 7" },
+    "summary": "Skrzyżowanie zwierzoczłeka z dzikiem: przerośnięty odyniec z rogami na całym ciele. Stada trzymają je jako strażników i zaprzęgają do rydwanów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 33 | – | 36 | 44 | 22 | 32 | 27 | 20 | 37 | 12 | 14 |\n\n**Cechy:** Broń +7 (kły), Rogi +7, Strach (1), Furia, Tropiciel\n\n**Umiejętności:** Skradanie 42, Percepcja 32, Sztuka Przetrwania 30, Tropienie 40\n\n- **Wielkie kły:** przy szarży mają cechę **Druzgoczący**.\n- **Leśny stwór:** +20 do Skradania, +10 do ukrywania się w lesie.\n- **25%** szans na dodatkową mutację.",
+    "refs": [
+      { "src": "spaczenie2", "page": 130, "pageEnd": 131 }
+    ],
+    "see": ["spaczenie2-zwierzoludzie-kasty"]
+  },
+  {
+    "id": "spaczenie2-wilczarz-chaosu",
+    "title": "Wilczarz Chaosu",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzoludzie", "chaos", "mutacje"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 44, US 0, K 34, Odp 38, Zr 47, Int 18, SW 34, Ogd 5; A 1, Żyw 12, S 3, Wt 3, Sz 7" },
+    "summary": "Zmutowany pies o szarym futrze, coś wilczego i demonicznego zarazem, często z kolcami, rogami lub kłami dzika. Sfory liczą **6–12** sztuk, kręcą się przy obozach zwierzoludzi i porywają resztki, a czasem nieostrożnych rykowców. Bardzo wierne. Hodowane od szczeniaka stają się bestiami bojowymi; przed wojną głodzi się je i drażni.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 44 | – | 34 | 38 | 37 | 47 | 42 | 18 | 34 | 5 | 12 |\n\n**Cechy:** Broń +7 (kły), Strach (1), Furia, Wyczulony Zmysł\n\n**Umiejętności:** Pływanie 40, Skradanie 57, Percepcja 47, Tropienie 47\n\n- **Leśny stwór:** +20 do Skradania, +10 do ukrywania się w lesie.\n- **25%** szans na mutację „Długie kolce”.",
+    "refs": [
+      { "src": "spaczenie2", "page": 131 }
+    ],
+    "see": ["spaczenie2-stado-zbrojne-zwyczaje"]
+  },
+  {
+    "id": "spaczenie2-kostur-rykowca",
+    "title": "Kostur rykowca",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": ["broń", "zwierzoludzie", "magia"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "obciążenie 60, dwuręczny, S−1, druzgoczący, parujący, powolny" },
+    "summary": "Oznaka szamana: drzewce z wprawionymi kawałkami żelaza i odłamkami kamienia, obwieszone kośćmi, muszlami, skalpami i czaszkami.\n\n| Grupa | Obc. | Obrażenia | Cechy |\n|---|---|---|---|\n| dwuręczna | 3 | +BS+4 | Druzgocząca, Parująca, Powolna |",
+    "refs": [
+      { "src": "spaczenie2", "page": 127, "pageEnd": 128 }
+    ],
+    "see": ["spaczenie2-profesja-szaman-rykowcow"]
+  },
+  {
+    "id": "spaczenie2-profesja-bestigor",
+    "title": "Wojownik stada: od gora do wielkiego wodza (ścieżka)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zwierzoludzie", "chaos"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Rasy": "zwierzoludzie", "Ścieżka": "Gor (Brąz 1) → Bestigor (Brąz 3) → Wódz Stada (Srebro 1) → Wielki Wódz (Srebro 3)", "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)" },
+    "summary": "*W stadzie rządzi ten, kto ma większe rogi i mocniejsze uderzenie.* Ścieżka dla BN-ów i kampanii zwierzoludzi.\n\n**1. Gor** – Brąz 1\n- **Cechy:** Walka Wręcz, Siła, Wytrzymałość\n- **Umiejętności:** Atletyka, Broń Biała (Podstawowa), Język (Mroczna Mowa), Percepcja, Skradanie (Wieś), Sztuka Przetrwania, Tropienie, Zastraszanie\n- **Talenty:** Groźny, Bardzo Silny, Obieżyświat, Wyczulony Zmysł (Węch)\n- **Wyposażenie:** skórzana kurta, broń jednoręczna lub włócznia, tarcza\n\n**2. Bestigor** – Brąz 3\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Broń Biała (Dwuręczna), Dowodzenie, Mocna Głowa, Odporność, Opanowanie, Unik\n- **Talenty:** Bardzo Silny, Niezwykle Odporny, Silny Cios, Wściekły Atak\n- **Wyposażenie:** kolczuga, broń dwuręczna, ludzkie czaszki\n\n**3. Wódz Stada** – Srebro 1\n- **Cechy:** Siła Woli\n- **Umiejętności:** Intuicja, Nawigacja, Wiedza (Las), Wycena\n- **Talenty:** Ogłuszenie, Rozbrojenie, Szósty Zmysł, Szybki Refleks\n- **Wyposażenie:** napierśnik, sztandar, stado\n\n**4. Wielki Wódz** – Srebro 3\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Wiedza (Wojna)\n- **Talenty:** Krzepki, Odporność Psychiczna, Urodzony Wojownik, Waleczne Serce\n- **Wyposażenie:** Dar lub Nagroda Chaosu\n\nPoziomy 2 i 3 odpowiadają profesjom bestigora i wodza z 2 ed. *Poziomy 1 i 4 ułożone przy konwersji.*",
+    "refs": [
+      { "src": "spaczenie2", "page": 124, "pageEnd": 125 }
+    ],
+    "see": ["spaczenie2-zwierzoludzie-kasty", "stwor-gory"]
+  },
+  {
+    "id": "spaczenie2-profesja-szaman-rykowcow",
+    "title": "Szaman rykowców (ścieżka)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "zwierzoludzie", "magia", "chaos"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Rasy": "zwierzoludzie", "Ścieżka": "Wróżbita Stada (Brąz 1) → Szaman Rykowców (Srebro 1) → Wielki Szaman (Srebro 3) → Prorok Głazu Zbornego (Złoto 1)", "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)" },
+    "summary": "*Rodzisz się z wiedzą, jak naginać Wiatry, tak jak inni rodzą się z umiejętnością polowania.* Szamani przypominają gory, ale mają ślepia w barwie swego boga (błękit lub żółć Tzeentcha, zieleń lub brąz Nurgla, róż lub szkarłat Slaanesha, czerwień Khorne’a). Szamani Khorne’a nigdy nie czarują. Wysyłają jaźń do Domeny Chaosu po radę, upijając się lub wdychając dym u głazu zbornego; nikt nie śmie ich zaatakować.\n\n**1. Wróżbita Stada** – Brąz 1\n- **Cechy:** Wytrzymałość, Inteligencja, Siła Woli\n- **Umiejętności:** Intuicja, Język (Mroczna Mowa), Percepcja, Splatanie Magii, Sztuka Przetrwania, Występy (Gawędziarstwo), Wiedza (Las), Zastraszanie\n- **Talenty:** Groźny, Magia Prosta, Percepcja Magiczna, Mówca\n- **Wyposażenie:** broń jednoręczna, zioła, skalpy\n\n**2. Szaman Rykowców** – Srebro 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Dowodzenie, Język (Demoniczny), Język (Magiczny), Leczenie, Unik, Wiedza (Magia)\n- **Talenty:** Magia Chaosu (bóg) lub Magia Tajemna (Cień, Śmierć, Zwierzęta), Zmysł Magii, Wiedza Tajemna lub Mistyczna, Szczęście\n- **Wyposażenie:** kostur rykowca, szaty\n\n**3. Wielki Szaman** – Srebro 3\n- **Cechy:** Zręczność\n- **Umiejętności:** Wiedza (Demonologia), Wiedza (dowolna), Język (dowolny), Opanowanie\n- **Talenty:** Krasomówstwo, Nieustraszony, Odporność Psychiczna, Zmysł Magii\n- **Wyposażenie:** magiczny przedmiot, czaszki\n\n**4. Prorok Głazu Zbornego** – Złoto 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Wiedza (Teologia), Charyzma\n- **Talenty:** Odporność na Magię, Precyzyjne Inkantowanie, Szósty Zmysł, Zimna Krew\n- **Wyposażenie:** sztandar ze skalpami\n\nU szamana Khorne’a zamiast magii: Silny Cios, broń dwuręczna, Zastraszanie tortur. Mniej więcej połowa szamanów ma mutację Rogi. *Poziomy 1 i 4 ułożone przy konwersji.*",
+    "refs": [
+      { "src": "spaczenie2", "page": 126, "pageEnd": 128 }
+    ],
+    "see": ["stwor-szamani-rykowcow", "spaczenie2-kostur-rykowca", "spaczenie2-zwierzoludzie-kasty"]
+  },
+  {
+    "id": "spaczenie2-przydomki-zwierzoludzi",
+    "title": "Przydomki zwierzoludzi (Tabela 7-6)",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "tags": ["zwierzoludzie", "kultura"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Przydomki noszą tylko bestigorzy i wybrańcy; dają miejsce przy ognisku i pierwszeństwo do mięsa i łupów. Zdobywa się je doniosłym czynem (np. tuzin zabitych). Każdy daje **+5** do testów Charyzmy i Dowodzenia wobec zwierzoludzi. W 2 ed. kosztował 100 PD.\n\n| Przydomek | Wymagania |\n|---|---|\n| Twardorogi | bestigor |\n| Rozpruwacz | wybraniec zwierzoludzi |\n| Wojogor | wybraniec, Rozpruwacz |\n| Zwierzowódz | wybraniec, Wojogor |",
+    "refs": [
+      { "src": "spaczenie2", "page": 132, "pageEnd": 133 }
+    ],
+    "see": ["spaczenie2-rykowisko"]
+  },
+  {
+    "id": "spaczenie2-tworzenie-stada",
+    "title": "Tworzenie stada: powód zgromadzenia i rozmiar (Tabele 7-7, 7-8)",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "tags": ["zwierzoludzie", "prowadzenie gry", "bitwy"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "summary": "Ułamki zaokrąglaj w górę. Najpierw rzuć **1k10** na powód; w nawiasie modyfikator rozmiaru.\n\n| 1k10 | Powód (modyfikator) |\n|---|---|\n| 1 | „My głodni!” – brak zwierzyny, napad na osady (+2) |\n| 2 | „My wściekli!” – gniew szuka ujścia (+1) |\n| 3 | „My zabijać!” – żądza krwi (+3) |\n| 4 | „My ciekawi!” – ruszają obejrzeć słońce, na wschód lub zachód (−2) |\n| 5 | „My zabijać!” ze strachu przed czymś w puszczy (+2) |\n| 6 | „Bogowie przemówić!” – wizja szamana (+3) |\n| 7 | „Bogowie dać znak!” – znalezione ofiarowane dziecko (+1) |\n| 8 | „My znudzeni!” (−1) |\n| 9 | „My zabijać!” z zemsty (+0) |\n| 10 | „My zabijać!” bez powodu (+0) |\n\nPotem **1k10 + modyfikator** na rozmiar. Uzyskany „modyfikator rozmiaru” dodaje się do dalszych rzutów.\n\n| Wynik | Rozmiar stada | Modyfikator rozmiaru |\n|---|---|---|\n| 0 i mniej | niewielkie | −1k10 |\n| 1–5 | małe | 0 |\n| 6–8 | średnie | +1k10/5 |\n| 9–10 | duże | +(1k10+2)/3 |\n| 11–12 | wielkie | +1k10/2 |\n| 13 | ogromne | +1k10 |",
+    "refs": [
+      { "src": "spaczenie2", "page": 132, "pageEnd": 133 }
+    ],
+    "see": ["spaczenie2-stado-wodz-i-wojownicy", "spaczenie2-stado-sprzymierzency"]
+  },
+  {
+    "id": "spaczenie2-stado-wodz-i-wojownicy",
+    "title": "Tworzenie stada: wódz i wojownicy (Tabele 7-9, 7-10)",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "tags": ["zwierzoludzie", "prowadzenie gry", "bitwy"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "summary": "| Stado | Dowództwo |\n|---|---|\n| niewielkie | gor |\n| małe | bestigor |\n| średnie | wybraniec, szaman, (1k10+2)/3 bestigorów |\n| duże | wybraniec*, szaman, 1k10 bestigorów |\n| wielkie | wybraniec*, wielki szaman, szaman, 5k10 bestigorów** |\n| ogromne | wybraniec*, wielki szaman*, (1k10+2)/3 szamanów, 10k10 bestigorów** |\n\n\\* z piętnem Chaosu; \\** 1k10 z nich ma piętno.\n\nWojownicy: **1k10 + modyfikator rozmiaru**.\n\n| Wynik | Gory | Ungory | Rykowce | Mutanci |\n|---|---|---|---|---|\n| 0 i mniej | 1+(1k10/5) | 0 | 0 | 0 |\n| 1 | 2+(1k10/5) | 0 | 0 | 0 |\n| 2 | 4+(1k10/5) | 1+(1k10/5) | 0 | 0 |\n| 3 | 6+(1k10/5) | 1+(1k10/5) | 0 | 0 |\n| 4 | 8+(1k10/5) | 2+(1k10/5) | 0 | 0 |\n| 5 | 10+(1k10/5) | 2+(1k10/5) | 0 | 0 |\n| 6 | 15+(1k10/5) | 4+(1k10/5) | 1+(1k10/5) | 0 |\n| 7 | 15+(1k10/2) | 4+(1k10/5) | 1+(1k10/5) | 0 |\n| 8 | 20+(1k10/5) | 6+(1k10/5) | 1+(1k10/5) | 1 |\n| 9 | 20+(1k10/2) | 6+(1k10/5) | 2+(1k10/5) | 2 |\n| 10 | 20+1k10 | 8+(1k10/5) | 2+(1k10/5) | 3 |\n| 11 | 30+1k10 | 8+(1k10/5) | 2+(1k10/5) | 4 |\n| 12 | 40+1k10 | 10+(1k10/5) | 4+(1k10/5) | 5 |\n| 13 | 50+1k10 | 10+(1k10/5) | 4+(1k10/5) | 6 |\n| 14 | 60+2k10 | 15+(1k10/5) | 4+(1k10/5) | 7 |\n| 15 | 70+3k10 | 15+(1k10/5) | 6+(1k10/5) | 8 |\n| 16 | 80+4k10 | 15+(1k10/2) | 6+(1k10/5) | 9 |\n| 17 | 90+5k10 | 15+(1k10/2) | 6+(1k10/5) | 10 |\n| 18 | 100+5k10 | 20+(1k10/5) | 8+(1k10/5) | 11 |\n| 19 | 150+5k10 | 20+(1k10/5) | 8+(1k10/5) | 12 |\n| 20 | 200+10k10 | 20+(1k10/2) | 8+(1k10/5) | 13 |",
+    "refs": [
+      { "src": "spaczenie2", "page": 133, "pageEnd": 134 }
+    ],
+    "see": ["spaczenie2-tworzenie-stada"]
+  },
+  {
+    "id": "spaczenie2-stado-sprzymierzency",
+    "title": "Tworzenie stada: sprzymierzeńcy i bestie (Tabele 7-11, 7-12)",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "tags": ["zwierzoludzie", "prowadzenie gry", "bitwy"],
+    "places": [],
+    "groups": ["zwierzoludzie"],
+    "summary": "Sprzymierzeńcy ściągają tylko do wielkich hord. **1k10 + modyfikator rozmiaru:**\n\n| Wynik | Centigory | Minotaury | Byki zagłady |\n|---|---|---|---|\n| 10 i mniej | 0 | 0 | 0 |\n| 11–12 | 1 | 0 | 0 |\n| 13–14 | 1k10/5 | 1 | 0 |\n| 15–16 | 1k10/2 | 1k10/5 | 0 |\n| 17–18 | 1k10 | 1k10/2 | 1 |\n| 19–20 | 5+1k10 | 1k10 | 1k10/5 |\n\nBestie, osobny rzut **1k10 + modyfikator rozmiaru:**\n\n| Wynik | Gory szablozębne | Wilczarze Chaosu |\n|---|---|---|\n| 0 i mniej | 0 | 0 |\n| 1–2 | 0 | 1 |\n| 3–4 | 0 | 1k10/5 |\n| 5–6 | 1 | (1k10+2)/3 |\n| 7–8 | 1k10/5 | 1k10/2 |\n| 9–10 | (1k10+2)/3 | 1k10 |\n| 11–12 | 1k10/2 | 2k10 |\n| 13–14 | 1k10 | 3k10 |\n| 15–16 | 2k10 | 4k10 |\n| 17–18 | 3k10 | 5k10 |\n| 19 i więcej | 4k10 | 6k10 |\n\n**Przykład hordy:** wybraniec z piętnem Khorne’a, szaman, siedmiu bestigorów, prawie trzy tuziny każdego rodzaju zwierzoludzi, centigor oraz liczne gory szablozębne i wilczarze.",
+    "refs": [
+      { "src": "spaczenie2", "page": 133, "pageEnd": 135 }
+    ],
+    "see": ["spaczenie2-tworzenie-stada", "spaczenie2-centigory-i-minotaury"]
+  }
+]

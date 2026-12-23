@@ -1,0 +1,44 @@
+[
+  {
+    "id": "spaczenie2-zasady-mutacji",
+    "title": "Mutacje w Księdze Spaczenia: strach, ukrywanie, dobór",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "mutacje", "prowadzenie gry"],
+    "places": [],
+    "groups": ["chaos", "mutanci"],
+    "summary": "Kiedy i ile mutacji dostaje postać, rozstrzygają zasady **Zepsucia 4 ed.** Z tej księgi bierzemy katalog przemian, warianty i porady.\n\n**Punkty Strachu (PS).** Każda mutacja ma PS, które się sumują: 1 – **Strach (1)**, 5 – **Strach (2)**, 10 – **Groza (2)**. Niektóre połączenia straszą bardziej niż suma (płonący barani łeb), inne śmieszą. MG może przesunąć sumę o 1–3.\n\n**Ukrywanie:** za każde 2 PS **−10** do testów maskowania odmienności. Niektórych mutacji w ogóle nie da się ukryć.\n\n**Dziwny wygląd** to mutacje bez skutku w mechanice (poza PS i ewentualnym utrudnieniem przebrania).\n\n**Porady dla MG:**\n- Możesz wstrzymać mutację albo zesłać ją, gdy gracze się nie spodziewają. Kilka rzutów nie powinno zepsuć kampanii ani wpędzić graczy w marazm.\n- Jeśli cecha spada od mutacji do 0, postać umiera (chyba że opis mówi inaczej).\n- Lokację przemiany dobieraj tak, by była straszna, nie komiczna. Lista nie jest zamknięta, twórz własne (np. robactwo pod skórą).\n- Mutacja może trafić w gracza znienacka i obrócić przeciw niemu towarzyszy. Jak zareagują, co im grozi za ukrywanie odmieńca?\n- Demon nie może stać się Pomiotem Chaosu i zniesie cechy 0 i niżej.\n- **Wyznawca boga** może losować z tabeli swego patrona.\n\n**Różnica wobec 4 ed.:** 2 ed. ustalała limit mutacji (tajne 1k10 + Wytrzymałość) i przy kolejnej pełni Morrslieba kazała testować Odporność na następną przemianę. W 4 ed. obowiązują limity i Punkty Zepsucia z podstawki.",
+    "refs": [
+      { "src": "spaczenie2", "page": 32, "pageEnd": 36 }
+    ],
+    "see": ["spaczenie2-tabela-mutacji-1", "mutant-zasady"]
+  },
+  {
+    "id": "spaczenie2-przygody-o-mutantach",
+    "title": "Pomysły na przygody o zmutowanych bohaterach",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["chaos", "mutacje", "prowadzenie gry"],
+    "places": [],
+    "groups": ["mutanci"],
+    "summary": "- **Mroczni sprzymierzeńcy:** mutant szuka ratunku i kilka dyskretnych pytań prowadzi go do kultu. Albo pomoc zjawia się sama, a „przyjaciel” szykuje ofiarę lub liczy na nagrodę. Albo BG trafia do enklawy mutantów, jak **Nocny Rynek w Nuln**.\n- **Służba Niszczycielskim Bogom:** mutacja jako powód, by założyć własny kult, werbować ludzi i po cichu usunąć miejscową władzę.\n- **Banicja:** za granicę lub na Pustkowia po sławę, bogactwo i władzę. Znajdą też to, czego się nie spodziewali.\n- **Ścigani:** dawni pogromcy Chaosu stają się zdrajcami. Uciekają, a za nimi idą łowcy czarownic.\n- **Wstydliwa tajemnica:** oko pod opaską, macka pod płaszczem, aż w końcu błąd. Czy towarzysze wydadzą przyjaciela, czy pomogą?",
+    "refs": [
+      { "src": "spaczenie2", "page": 68 }
+    ]
+  },
+  {
+    "id": "spaczenie2-pomiot-chaosu-los",
+    "title": "Skąd bierze się Pomiot Chaosu",
+    "category": "zepsucie",
+    "kind": "lore",
+    "tags": ["chaos", "mutacje"],
+    "places": [],
+    "groups": ["chaos", "mutanci"],
+    "summary": "Od pierwszej mutacji człowiek idzie ku zagładzie. Praktycznie każdy mutant, który pożyje dość długo, zmienia się w **pomiot**: bełkoczącą, drgającą górę mięsa na usługach Mrocznych Potęg. Niektórzy wojownicy Chaosu powstrzymują upadek wielkimi i straszliwymi czynami, zdobywając Dary i Nagrody.\n\nMimo to tej chwili dożywa niewielu: wcześniej giną w walkach, z rąk łowców czarownic albo w bitwach na Pustkowiach.",
+    "refs": [
+      { "src": "spaczenie2", "page": 68 }
+    ],
+    "see": ["stworzenie-wojch-pomiot-chaosu"]
+  }
+]

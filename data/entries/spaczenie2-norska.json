@@ -4,788 +4,396 @@
     "title": "Ymir – biały łowca ludzi",
     "category": "bestiariusz",
     "kind": "stworzenie",
-    "tags": [
-      "potwory",
-      "zwierzoludzie",
-      "chaos",
-      "mutanci",
-      "dzicz",
-      "zimno"
-    ],
-    "places": [
-      "norska"
-    ],
-    "groups": [
-      "zwierzoludzie",
-      "chaos"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "WW 44, US 12, K 38, Odp 47, Zr 31, Int 23, SW 28, Ogd 18; A 2, Żyw 14, Sz 5; PZ 1 wszędzie; trudność zabicia: Przeciętna"
-    },
+    "tags": ["potwory", "zwierzoludzie", "chaos", "mutanci", "dzicz", "zimno"],
+    "places": ["norska"],
+    "groups": ["zwierzoludzie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 44, US 12, K 38, Odp 47, Zr 31, Int 23, SW 28, Ogd 18; A 2, Żyw 14, Sz 5; PZ 1 wszędzie; trudność zabicia: Przeciętna" },
     "summary": "Uważany za odmianę zwierzoluda. Dziki i bardzo podstępny łowca, **poluje wyłącznie na ludzi**. Żyje samotnie, spotyka inne ymiry tylko w porze godów. Porozumiewa się warknięciami, rozumie mroczną mowę. Ponad 2 m wzrostu, ok. 150 kg, gęsta biała sierść (dołem żółtawa), cuchnie skwaśniałym mlekiem i gnijącym mięsem. Futro pozlepiane soplami krwi i resztkami ofiar, które w głodzie odrywa i zjada. Bywa celem prób inicjacyjnych norsmeńskich młodzieńców.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 44 | 12 | 38 | 47 | 21 | 31 | 26 | 23 | 28 | 18 | 13 |\n\n**Umiejętności:** Percepcja 31, Skradanie (Śnieg) 41, Sztuka Przetrwania 28, Tropienie 23, Zastraszanie 38, Język (Mroczna mowa) 23\n**Cechy:** Broń +7 (pazury), Mutacja (albinizm, gęste futro, ohydny wygląd, pazury), Pancerz 1, Strach (2), Widzenie w Ciemności, Wspinacz, Wyczulony Zmysł, Długi Krok\n**Opcjonalne:** 25% szans na dodatkową losową mutację.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 172
-      }
+      { "src": "spaczenie2", "page": 172 }
     ],
-    "see": [
-      "spaczenie2-norska-wojowie"
-    ]
+    "see": ["spaczenie2-norska-wojowie"]
   },
   {
     "id": "spaczenie2-zwierzolak",
     "title": "Zwierzołak – norsmeński wojownik zmieniający się w bestię",
     "category": "bestiariusz",
     "kind": "zasada",
-    "tags": [
-      "zmiennokształtni",
-      "mutacje",
-      "szał bojowy",
-      "chaos"
-    ],
-    "places": [
-      "norska"
-    ],
-    "groups": [
-      "chaos",
-      "mutanci"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "Brak Punktów Przeznaczenia; przemiana akcją podwójną i przy wpadaniu w szał bojowy"
-    },
+    "tags": ["zmiennokształtni", "mutacje", "szał bojowy", "chaos"],
+    "places": ["norska"],
+    "groups": ["chaos", "mutanci"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Brak Punktów Przeznaczenia; przemiana akcją podwójną i przy wpadaniu w szał bojowy" },
     "summary": "Krążą plotki, że niektórzy Norsmeni w bitwie zamieniają się w bestie. Jako ludzie nie różnią się niczym; w szale walki tracą kontrolę i przybierają postać **wilka lub niedźwiedzia** (czasem np. borsuka albo rosomaka).\n\n**W grze (konwersja):** zwierzołak może świadomie przemienić się w ludzko-zwierzęcego mieszańca, poświęcając **całą Turę** (Akcję i Ruch), a przemienia się też **za każdym razem, gdy wpada w Szał Bojowy**. Zmiany cech jak przy mutacji „Zmiennokształtny” (rozdział o mutacjach Księgi Spaczenia). Taka postać nie ma Punktów Przeznaczenia.\n\n**Częstość (opcjonalnie):** Norsmen ma 20% szans na losową mutację na starcie, a z mutacją 10% na bycie zwierzołakiem.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 180,
-        "pageEnd": 181
-      }
+      { "src": "spaczenie2", "page": 180, "pageEnd": 181 }
     ],
-    "see": [
-      "wojch-ulfwerener"
-    ]
+    "see": ["wojch-ulfwerener"]
   },
   {
     "id": "spaczenie2-profesja-woj",
     "title": "Woj – drużynnik norsmeńskiego jarla",
     "category": "profesje",
     "kind": "profesja",
-    "tags": [
-      "profesje",
-      "wojna"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["profesje", "wojna"],
+    "places": ["norska"],
     "groups": [],
-    "facts": {
-      "Klasa": "Wojownicy",
-      "Rasy": "człowiek (Norsmen)",
-      "Ścieżka": "Młody Woj (Brąz 4) → Woj (Srebro 2) → Zaufany Drużynnik (Srebro 4) → Wódz Drużyny (Złoto 1)",
-      "Zarabianie": "Mocna Głowa",
-      "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)",
-      "Oryginał 2 ed.": "WW +10, US +5, K +5, Odp +5, Zr +5, SW +5, A +1, Żyw +2"
-    },
+    "facts": { "Klasa": "Wojownicy", "Rasy": "człowiek (Norsmen)", "Ścieżka": "Młody Woj (Brąz 4) → Woj (Srebro 2) → Zaufany Drużynnik (Srebro 4) → Wódz Drużyny (Złoto 1)", "Zarabianie": "Mocna Głowa", "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)", "Oryginał 2 ed.": "WW +10, US +5, K +5, Odp +5, Zr +5, SW +5, A +1, Żyw +2" },
     "summary": "*Służysz jarlowi, mieszkasz w jego domu i jesz z jego stołu.* Woj winien jest panu bezwzględną lojalność; dostaje za nią oręż, zbroje i inne dary, a sławny woj nawet ziemię i tytuł. Dary to prestiż, nie zapłata – woj nie jest najemnikiem.\n\n*Poziomy 1, 3 i 4 ułożone przy konwersji.*\n\n**1. Młody Woj** – Brąz 4\n- **Cechy:** Walka Wręcz, Siła, Wytrzymałość\n- **Umiejętności:** Atletyka, Broń Biała (Podstawowa), Hazard, *Mocna Głowa*, Odporność, Plotkowanie, Unik, Zastraszanie\n- **Talenty:** Groźny, Twardziel, Waleczne Serce, Silny Cios\n- **Wyposażenie:** broń jednoręczna, tarcza, skórzana kurta, manierka z miodem\n\n**2. Woj** – Srebro 2\n- **Cechy:** Zwinność\n- **Umiejętności:** Broń Biała (Dwuręczna), Opanowanie, Percepcja, Sztuka Przetrwania, Tropienie, Żeglarstwo\n- **Talenty:** Bitewny Refleks, Błyskotliwość, Morderczy Atak, Zimna Krew\n- **Wyposażenie:** broń dwuręczna, skórznia i kaftan kolczy, trzy dary od jarla (każdy wart 1k10/2 zk)\n\n**3. Zaufany Drużynnik** – Srebro 4\n- **Cechy:** Siła Woli\n- **Umiejętności:** Dowodzenie, Intuicja, Jeździectwo (Konie), Wiedza (Norska)\n- **Talenty:** Nieustraszony, Nieustępliwy, Urodzony Wojownik, Wściekły Atak\n- **Wyposażenie:** pancerz kolczy, hełm, naramiennik od jarla\n\n**4. Wódz Drużyny** – Złoto 1\n- **Cechy:** Ogłada\n- **Umiejętności:** Charyzma, Wiedza (Wojna)\n- **Talenty:** Inspirujący, Mistrz Walki, Władcza Postura, Wódz\n- **Wyposażenie:** własna drużyna, kawałek ziemi\n\n**Profesje wstępne (2 ed.):** berserker z Norski, gladiator, najemnik\n**Profesje wyjściowe (2 ed.):** berserker z Norski, grabieżca, korsarz, najemnik, obszarnik, ochroniarz, skald, weteran, wódz",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 182,
-        "pageEnd": 183
-      }
+      { "src": "spaczenie2", "page": 182, "pageEnd": 183 }
     ],
-    "see": [
-      "spaczenie2-norska-wojowie",
-      "profesja-wojch-maruder-chaosu",
-      "profesje-rozwoj"
-    ]
+    "see": ["spaczenie2-norska-wojowie", "profesja-wojch-maruder-chaosu", "profesje-rozwoj"]
   },
   {
     "id": "spaczenie2-norska-wyobrazenia",
     "title": "Norska – co mówią o Norsmenach (głosy i uprzedzenia)",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "plotki",
-      "kultura",
-      "odgrywanie",
-      "uprzedzenia"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["plotki", "kultura", "odgrywanie", "uprzedzenia"],
+    "places": ["norska"],
     "groups": [],
     "summary": "- **Uczony Edgil:** hańba handlować z tymi dzikusami; pod prostodusznością, jasnymi włosami i surowymi rysami kryją się bezduszne potwory, niewolnicy mroku.\n- **Viggo, chłop:** poznasz barbarzyńcę po niebieskich oczach – to kolor magii; a rudzi mają włosy od opętania przez demony.\n- **Alfons Mann, kupiec z Marienburga:** gadanie o krwawych bogach to bzdury; trzeba zgadnąć, czego potrzebują, i sprzedać im to, zanim uniosą topory. Na tym rynku ma niewielką konkurencję.\n- **Maida Durrbein, dwórka:** wielcy, umięśnieni, ostre rysy – kolana się uginają; jedne wolą blondynów, ona rudych.\n- **Arius Vogel, weteran:** niewarci zaufania, zdradzają za każdym razem; gdy nadejdą armie Chaosu, pod czyim sztandarem staną? Pamiętaj, co zrobili pod Erengradem.\n- **Xavier Pfaff, historyk z Middenheim:** uczciwi kupcy i zarazem łupieżcy, którzy za spokój biorą haracz w srebrze i złocie. Sprzeczność bierze się stąd, że **nie są jednym ludem**, lecz wieloma plemionami o różnym podejściu do życia.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 168
-      }
+      { "src": "spaczenie2", "page": 168 }
     ],
-    "see": [
-      "spaczenie2-norsmeni-stary-swiat"
-    ]
+    "see": ["spaczenie2-norsmeni-stary-swiat"]
   },
   {
     "id": "spaczenie2-norska-morza-i-bogactwa",
     "title": "Droga do Norski: Morze Chaosu, Morze Szponów i bogactwa Północy",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "geografia",
-      "morze",
-      "żeglarstwo",
-      "handel",
-      "podróż wodna"
-    ],
-    "places": [
-      "norska",
-      "kislev"
-    ],
+    "tags": ["geografia", "morze", "żeglarstwo", "handel", "podróż wodna"],
+    "places": ["norska", "kislev"],
     "groups": [],
     "summary": "Wyprawa do Norski jest trudna, niebezpieczna i rzadko warta ryzyka.\n\n- **Morze Chaosu** (północ i zachód, skaliste klify): potwory spłodzone przez Wiatry Magii z Pustkowi; olbrzymie okręty mutantów i barbarzyńców pod wybrańcami Chaosu, szukające artefaktów i atakujące każdy statek; **Czarne Arki z Naggaroth** łowiące niewolników i ofiary; niespodziewane sztormy.\n- **Morze Szponów** (południe): niewiele lepiej – lodowate wody, wiatr zamrażający oddech, potwory z Morza Chaosu atakujące zwykle nocą.\n- **Lądem:** przez Kraj Trolli i północne pustkowia równie groźnie, a u celu lód i spaczone bestie.\n- **Po co więc płynąć?** Dla pieniędzy: rozległe lasy rzadkich drzew, żyły złota, srebra i innych metali, których zaczyna brakować w Imperium i na Południu – oraz **spaczeń**, którym cały kraj wydaje się skażony. Kupcy łożą ogromne sumy na wyprawy.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 169
-      }
+      { "src": "spaczenie2", "page": 169 }
     ],
-    "see": [
-      "spaczenie2-norska-geografia"
-    ]
+    "see": ["spaczenie2-norska-geografia"]
   },
   {
     "id": "spaczenie2-norska-geografia",
     "title": "Norska – klimat i geografia",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "geografia",
-      "pogoda",
-      "zimno",
-      "góry"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["geografia", "pogoda", "zimno", "góry"],
+    "places": ["norska"],
     "groups": [],
     "summary": "- Ok. **pół roku panuje mrok** – słońce to blady dysk ledwo nad horyzontem; mróz, częste śniegi, góry wiecznie w lodzie, do tego zimny wiatr znad Morza Chaosu. Najemnik Mikel Kraus: te ciemne miesiące były najgroźniejsze w jego życiu.\n- Druga połowa roku jest nieco cieplejsza; Norsmeni pracują na nielicznych polach i zbierają skromne plony.\n- Niebosiężne góry otaczają kraj ze wszystkich stron (np. **Góry Thjazi** i **Jotunheims**, nazwy od mitycznych olbrzymów lub twierdz). Większość przybyszów dociera tylko do ufortyfikowanych wiosek na południowym i zachodnim wybrzeżu.\n- Na osłoniętych wewnętrznych stokach gęste lasy świerkowe i sosnowe.\n- Na północnym wschodzie **Zamarznięte Morze** – lodowe pola sięgające od Pustkowi po poszarpane północne góry. Latem odtaje kilka pasów równin, które uzupełniają dietę z ryb, niedźwiedziego i foczego mięsa.\n- Dokładnej mapy nie da się sporządzić: wąwozy, parowy, ciemne lasy pełne spaczonych stworzeń.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 169,
-        "pageEnd": 170
-      }
+      { "src": "spaczenie2", "page": 169, "pageEnd": 170 }
     ],
-    "see": [
-      "spaczenie2-norska-mapa-plemiona"
-    ]
+    "see": ["spaczenie2-norska-mapa-plemiona"]
   },
   {
     "id": "spaczenie2-norska-mapa-plemiona",
     "title": "Norska – plemiona i miejsca (mapa z 2522 roku)",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "geografia",
-      "mapy",
-      "miejsca"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["geografia", "mapy", "miejsca"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Mapa „Kraina i plemiona barbarzyńskiej Północy”, dar Matthiasa Thornhausera dla księcia Ottona von Sierta. Autor korzystał z elfich map z Marienburga i relacji norsmeńskich kupców i wędrowców; położenie krasnoludzkich twierdz ustalił Gardrinsson.\n\n- **Siedem głównych plemion:** Vargowie i Aeslingowie (północ i północny wschód), Graelingowie (północny zachód), Bjornlingowie (zachód), Skaelingowie (południe), Sarlowie (Sarlsowie, środek południa), Baersonlingowie (południowy wschód).\n- **Krasnoludzkie twierdze:** Kraka Drak oraz trzy mniejsze – Kraka Dorden, Kraka Ornsmotek, Kraka Ravnvake; port **Sjoktraken**.\n- Na północy Pustkowia Chaosu i Zamarznięte Morze, na zachodzie Morze Chaosu, na południu Morze Szponów; lądem przez Kraj Trolli do Kisleva (Praag, Erengrad).",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 169
-      }
+      { "src": "spaczenie2", "page": 169 }
     ],
-    "see": [
-      "spaczenie2-norska-spoleczenstwo",
-      "dpg-krasnoludy-norskie"
-    ]
+    "see": ["spaczenie2-norska-spoleczenstwo", "dpg-krasnoludy-norskie"]
   },
   {
     "id": "spaczenie2-norsmeni-pochodzenie",
     "title": "Pochodzenie Norsmenów: lud Norsii",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "historia",
-      "kultura",
-      "sigmar"
-    ],
-    "places": [
-      "norska",
-      "imperium"
-    ],
+    "tags": ["historia", "kultura", "sigmar"],
+    "places": ["norska", "imperium"],
     "groups": [],
     "summary": "**Niedorzeczne legendy:** związek ludzi i demonów; potomkowie gigantów z Królestw Ogrów; istoty ze śniegu i lodu.\n\n**Prawda:** przed Imperium ziemie na północ od Lasu Cieni zajmował lud **Norsii** – nieliczni, wojowniczy, dobrze zbudowani koczownicy, rybacy i myśliwi z prymitywnym rolnictwem, czczący tajemnicze bóstwa (pierwotne siły krwi i śmierci) i przodków. (Dwanaście plemion nie było pierwszymi w Starym Świecie – byli już Tileańczycy, Estalijczycy, Bretończycy, ludy Arabii i Khemri.)\n\n- W dorzeczu Reiku zaczęły walczyć nowe plemiona; najstraszniejsi **Teutogeni** zepchnęli Norsii na wschód, na ziemie Udosesów i Ungolów.\n- Sąsiedzi czcili Ulryka i Taala; różnice wiary i niższy rozwój sprawiły, że Norsii przestali się liczyć; brak ziemi pchał ich coraz dalej na północ.\n- Po zwycięstwie **Sigmara** nad zielonoskórymi ci, którzy nie przysięgli mu wierności (ostatnie plemiona Norsii i niezadowoleni z innych), zostali **wygnani**. Ungolowie przepędzili ich w mroźne góry – dzisiejszą Norskę.\n- Kolejni uciekinierzy znajdowali tam potomków pierwszych zbiegów o coraz mroczniejszych wierzeniach. Srogi klimat i łupieżcy z Pustkowi (czasem idący dalej na południe), istoty pokrewne zwierzoludziom – z tego zderzenia narodzili się Norsmeni.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 170,
-        "pageEnd": 171
-      }
+      { "src": "spaczenie2", "page": 170, "pageEnd": 171 }
     ],
-    "see": [
-      "wojch-norskanie"
-    ]
+    "see": ["wojch-norskanie"]
   },
   {
     "id": "spaczenie2-norsmeni-stary-swiat",
     "title": "Norsmeni wobec Starego Świata: wrogowie, sprzymierzeńcy, odkrywcy",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "handel",
-      "wojna",
-      "żeglarstwo",
-      "najemnicy"
-    ],
-    "places": [
-      "norska",
-      "marienburg",
-      "erengrad",
-      "lustria"
-    ],
+    "tags": ["kultura", "handel", "wojna", "żeglarstwo", "najemnicy"],
+    "places": ["norska", "marienburg", "erengrad", "lustria"],
     "groups": [],
     "summary": "**Wrogowie.** Gdy ludność przekracza to, co kraj wyżywi, płyną na wybrzeża Imperium i Bretonii po zboże, inwentarz i niewolników. Kilka razy atakowali Erengrad i Marienburg – bez skutku. Mniejsze osady często same oddają zapasy, kosztowności, nawet dziecko czy dwoje, by ocalić wioskę. Inne powody najazdów: zemsta za ziemie odebrane przez Sigmara; pogarda dla „tchórzy czczących słabych bogów” i obowiązek przygotowania końca świata; młodzi muszą dowieść wartości (jarlowie ich podjudzają).\n\n**Sprzymierzeńcy.** Dzięki staraniom Marienburga, który chciał mieć zaporę przed Kurganami, część Norsmenów handluje (wielorybi tłuszcz, kość, drewno) i służy jako najemnicy. Damy dworu zachwycają się opowieściami o romansach z dzikimi wojownikami; wśród bogatych w Marienburgu **modne są norsmeńskie straże przyboczne**.\n\n**Odkrywcy.** Jedni z najlepszych żeglarzy: szybkie, wytrzymałe łodzie, nawigacja z gwiazd. Podobno dotarli wszędzie: do Lustrii i na wojny z Mrocznymi Elfami, przez Morze Chaosu do kraju Hungów (skąd wrócili ze skarbami); kupcy z Jedwabnego Szlaku widywali jasnowłosych olbrzymów w wyższych sferach Kataju i Nipponu. Dumni z **Losterikssona**, pierwszego człowieka ze Starego Świata, który postawił stopę w Lustrii i przeżył; założył tam kolonię **Skeggi** (od imienia córki, pierwszego norsmeńskiego dziecka Nowego Świata).\n\n**Powody wojen:** bywa, że wróżbici mają wizje wzywające do boju, albo nasilone Wiatry Magii spychają Kurgan na Norskę i trzeba uciekać na południe przed ich ołtarzami.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 171,
-        "pageEnd": 172
-      }
+      { "src": "spaczenie2", "page": 171, "pageEnd": 172 }
     ],
-    "see": [
-      "spaczenie2-norsmeni-pochodzenie"
-    ]
+    "see": ["spaczenie2-norsmeni-pochodzenie"]
   },
   {
     "id": "spaczenie2-norsmeni-wyglad-wygnancy",
     "title": "Norsmen – wygląd, klan i wygnańcy",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "wygląd",
-      "odgrywanie",
-      "obyczaje"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "wygląd", "odgrywanie", "obyczaje"],
+    "places": ["norska"],
     "groups": [],
     "summary": "- Potężni, bardzo muskularni, jasnoskórzy, wyżsi i silniejsi od południowców; włosy zwykle blond lub rude, **wszyscy noszą długie**, splecione w warkocze, czasem z piórami lub paciorkami.\n- Pancerz to najczęściej futra i skóry; koszulki kolcze mają niektórzy jarlowie i wojowie (kupione lub zdobyte na południu).\n- Tożsamość określa **więź klanowa**: daje bezpieczeństwo, dom i cel.\n- Kto popadnie w konflikt z plemieniem, zostaje wygnany i traci wszystko. Wygnaniec idzie na północ po łaskę Mrocznych Bogów albo – w desperacji – na południe po wygody Imperium. Wraca tylko po legendarnym czynie; inaczej pobratymcy zabiją go bez wahania.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 170,
-        "pageEnd": 171
-      }
+      { "src": "spaczenie2", "page": 170, "pageEnd": 171 }
     ],
-    "see": [
-      "wojch-norskanie"
-    ]
+    "see": ["wojch-norskanie"]
   },
   {
     "id": "spaczenie2-norska-spoleczenstwo",
     "title": "Norsmeńskie społeczeństwo: siedem plemion, północ i południe, stany",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "polityka",
-      "wojna"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "polityka", "wojna"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Norska to nie jeden kraj, lecz luźny zbiór państewek jarlów i królów; siedem głównych plemion, w każdym mniejsze społeczności z 1–3 klanów zaprzysiężonych królowi plemienia.\n\n- **Plemiona północne** (Graelingowie, Vargowie, budzący grozę Aeslingowie): nad Zamarzniętym Morzem, mocniej skażone (gdy Oko się rozszerza), częstsze mutacje; brutalni, zabijają dla przyjemności, walczą z Kurganami z Pustkowi i często idą na czele inwazji, torując im drogę.\n- **Plemiona południowe** (Bjornlingowie, Skaelingowie, Baersonlingowie, Sarlsowie): łagodniejsze, najeżdżają z konieczności, pragną przygody i bohaterskich czynów, a nie rzezi; łatwiej o pokojowe kontakty. W inwazji Chaosu **muszą** walczyć z Imperium – odmowa oznacza okrutną śmierć.\n- Zacięte waśnie: Bjornlingowie z Graelingami, Sarlsowie z Aeslingami i Baersonlingami.\n- **Stany:** król rozdaje jarlom tereny łowieckie i uprawne, jarlowie obdarowują najlepszych wojowników; reszta to starcy, dzieci i kobiety; na dole jeńcy i niewolnice (ofiary, ciężkie prace, nałożnice).",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 172,
-        "pageEnd": 173
-      }
+      { "src": "spaczenie2", "page": 172, "pageEnd": 173 }
     ],
-    "see": [
-      "spaczenie2-norska-mapa-plemiona",
-      "spaczenie2-norska-jarlowie-krolowie"
-    ]
+    "see": ["spaczenie2-norska-mapa-plemiona", "spaczenie2-norska-jarlowie-krolowie"]
   },
   {
     "id": "spaczenie2-norska-kobiety",
     "title": "Kobiety w Norsce",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "obyczaje"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "obyczaje"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Patriarchat jest ścisły, ale kobiety znaczą więcej, niż się wydaje:\n- mogą posiadać ziemię i niewolników, a nawet **zostać jarlem**, gdy mąż umrze bez męskiego potomka (bękarty nie dziedziczą);\n- same decydują o zamążpójściu i rozwodzie;\n- gdy mężczyźni są na wyprawie, bronią osad – muszą władać orężem, nie znać strachu i mieć spryt wojownika.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 173
-      }
+      { "src": "spaczenie2", "page": 173 }
     ],
-    "see": [
-      "spaczenie2-norska-spoleczenstwo"
-    ]
+    "see": ["spaczenie2-norska-spoleczenstwo"]
   },
   {
     "id": "spaczenie2-norska-niewolnicy-chlopi",
     "title": "Niewolnicy i chłopi w Norsce",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "niewolnictwo",
-      "obyczaje",
-      "rytuały"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "niewolnictwo", "obyczaje", "rytuały"],
+    "places": ["norska"],
     "groups": [],
     "summary": "**Niewolnicy.** Z każdego najazdu przywożeni są jeńcy (kobiety, dzieci, wojownicy wzięci w bitwie) na dożywotnią służbę. Los zależy od plemienia: budowa drakkarów, praca w polu; ładna kobieta może zostać czwartą lub piątą żoną. Wielu trafia na ofiary:\n- po zbudowaniu łodzi układa się z niewolników rampę do morza, by drakkar zrosił się ich krwią (łaska bogów);\n- przed wyprawą jednemu wypruwa się wnętrzności i rzuca w morze dla drzemiących demonów, a ciało przywiązuje do masztu na żer kruków i duchów śmierci;\n- wróżbici mogą bezkarnie zabijać niewolników i używać ich krwi do przywoływania duchów.\n\nNiektórzy traktowani są życzliwie, większość czeka straszny los.\n\n**Chłopi** to niezdolni do walki lub marni w boju: pogardzani, uprawiają pola jarla, doglądają niewolników i zwierząt, budują i rzemieślniczą – bez nich Norska by nie przetrwała.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 173
-      }
+      { "src": "spaczenie2", "page": 173 }
     ],
-    "see": [
-      "spaczenie2-norska-waluta-handel"
-    ]
+    "see": ["spaczenie2-norska-waluta-handel"]
   },
   {
     "id": "spaczenie2-norska-wojowie",
     "title": "Norsmeńscy wojowie: inicjacja, drużyna jarla, przydomki i rozrywki",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "wojna",
-      "obyczaje",
-      "mocna głowa",
-      "odgrywanie"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "wojna", "obyczaje", "mocna głowa", "odgrywanie"],
+    "places": ["norska"],
     "groups": [],
     "summary": "**Ideał:** młody, odważny, utalentowany i wytrzymały **woj** – łowca, obrońca, najeźdźca i bohater, którego czyny opiewają skaldowie.\n\n**Inicjacja** (różna u plemion): trzy próby siły, sprawności i odwagi; polowanie z samą włócznią na potworną bestię (np. ymira); albo atak na sztuczną wioskę bronioną przez jeńców z maczugami i tarczami, by zdobyć nagrodę (złoto, piwo, mięso, brankę).\n\n**Drużyna.** Jarl przyjmuje wojów przysięgą wierności; walczą u jego boku i bronią osady, a on daje naramienniki, broń, zbroje, złotą biżuterię i jeńców. Liczna drużyna to prestiż i władza.\n\n**Życie.** Krótkie, ale ekscytujące: między wyprawami polują; szacunek daje śnieżny dzik, łoś lub wielki rekin. Najdzielniejsi zyskują przydomki: Krwawy Topór, Łowca Bestii, Zabójca, Gniewny, Wściekły. Dnie w naturalnych łaźniach przy ubarwionych opowieściach, noce na pijackich konkursach (przydomki Piworzyg, Drewnopała, Baborżnij, Kałdunopych). Przechwałki o niemożliwym prowadzą do siłowania na rękę, walk na noże, rzucania toporami lub bijatyki – rzadko śmiertelnych, bo **zabicie wojownika w czasie pokoju to ciężkie przestępstwo**.\n\n**Różnice klanów:** tylko topory, tarcze z naostrzonymi brzegami, niezwykły bieg i skoki, pancerz tylko z przodu (bo się nie cofają), czub na głowie, sploty brody lub jej brak.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 173,
-        "pageEnd": 174
-      }
+      { "src": "spaczenie2", "page": 173, "pageEnd": 174 }
     ],
-    "see": [
-      "spaczenie2-profesja-woj",
-      "spaczenie2-norska-smierc-i-bitwa"
-    ]
+    "see": ["spaczenie2-profesja-woj", "spaczenie2-norska-smierc-i-bitwa"]
   },
   {
     "id": "spaczenie2-norska-jarlowie-krolowie",
     "title": "Wróżbici, Vitki, jarlowie i królowie Norski",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "polityka",
-      "kapłani",
-      "czarownicy"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "polityka", "kapłani", "czarownicy"],
+    "places": ["norska"],
     "groups": [],
     "summary": "- **Wróżbici** (rzadko kobiety) doradzają jarlom w sprawach woli przodków i bogów: czytają Wiatry Magii, podszepty demonów i duchów poległych.\n- **Vitki** pełnią podobną rolę, ale znają arkana Niszczycielskich Mocy. Wielu to byli kultyści i banici zbiegli przed łowcami czarownic; tu są mędrcami. Jedno ich słowo wystarcza, by zginął wolny chłop, a na życzenie zabija się masowo niewolników dla energii czarnej magii.\n- **Jarlowie:** sławni wojownicy, odpowiadają tylko przed królem; dostają tereny, ludzi, skarby i niewolników, na swojej ziemi władają absolutnie, na wojnę stawiają się z drużyną. Po królu bez następcy toczą wojny o tron. Zdarzają się zamachy (i odwet); gdy król jest słaby, wręcz oczekuje się, że jarl przejmie władzę i poprowadzi wyprawy.\n- **Królowie:** zwykle najpotężniejsi w plemieniu, często dawni jarlowie; czasem tytuł przechodzi z ojca na syna. **Na północy wodza wybiera krwawa walka pretendentów**, na południu dziedziczy się jak w Imperium. Większość nosi piętno Chaosu jako znak łaski i prawa do władzy; jako wybrańcy muszą stale dowodzić swej wartości.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 174,
-        "pageEnd": 175
-      }
+      { "src": "spaczenie2", "page": 174, "pageEnd": 175 }
     ],
-    "see": [
-      "spaczenie2-norska-spoleczenstwo",
-      "spaczenie2-norska-religia"
-    ]
+    "see": ["spaczenie2-norska-spoleczenstwo", "spaczenie2-norska-religia"]
   },
   {
     "id": "spaczenie2-norska-osady",
     "title": "Norsmeńskie osady, chaty, świątynie i twierdze",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "geografia",
-      "miejsca",
-      "obóz",
-      "święte miejsca",
-      "fortyfikacje"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "geografia", "miejsca", "obóz", "święte miejsca", "fortyfikacje"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Społeczności po 3–5 rodzin na ziemi plemienia; klanem rządzi jarl z wróżbitą lub Vitki, obrona należy do wojów. Największe wioski to siedziby królów.\n\n**Zakładanie osady:** zasoby (ryby, drewno, ziemia), walory obronne (góry, gęsty las) i widok we wszystkich kierunkach. Gdzie widoczność jest słaba, stoją **wieże strażnicze ze stosami drewna nasączonego olejem**, wspólne dla kilku klanów; gdy wróg grozi całemu plemieniu, płoną wszystkie i jarlowie zbierają wojów.\n\n**Chaty:** duże, podłużne, niskie (śnieg je ukrywa), dach z gliny lub ziemi obsiewany trawą; rzeźbione smoki i mityczne stwory. Główna izba: kuchnia, miejsce opowieści skaldów i spania; obok spiżarnie, prywatne izby i zagrody. Niewolnicy w ziemiankach i szałasach ze skór, uszczelnianych błotem i odchodami; chodzą dość swobodnie – nie mają dokąd uciec.\n\n**Święte miejsca:** zwykle jaskinie, czasem wolno stojące budowle z ołtarzem, paleniskami, stertami czaszek i łupów. Wejście znaczone runami zakazującymi wstępu niewojownikom; nawet weterani boją się wnętrza. Opiekuje się nim wróżbita lub Vitki mieszkający w środku lub obok. Znawca od razu dostrzeże znaki Chaosu na okrwawionych ołtarzach i malowidłach.\n\n**Fortece:** największe osady, skromne na tle innych, lecz bardzo obronne; część to stare osady krasnoludów, część wykute przez dawnych ludzi, wiele na wybrzeżu; rządzą nimi królowie lub bogaci jarlowie.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 175
-      }
+      { "src": "spaczenie2", "page": 175 }
     ],
-    "see": [
-      "spaczenie2-norska-religia"
-    ]
+    "see": ["spaczenie2-norska-religia"]
   },
   {
     "id": "spaczenie2-norska-waluta-handel",
     "title": "Rzemiosło, waluta i ceny niewolników w Norsce (sceattas)",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "handel",
-      "pieniądze",
-      "rzemiosło",
-      "niewolnictwo",
-      "ceny"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["handel", "pieniądze", "rzemiosło", "niewolnictwo", "ceny"],
+    "places": ["norska"],
     "groups": [],
     "summary": "**Zasoby:** srebro i żelazo w górach, miejscami żyzna gleba z minerałami z roztopów, ryby i wieloryby; kość, żelazo i drewno wydobywają niewolnicy. Wyroby są poszukiwane w Imperium i Kislevie.\n\n**Waluta:** Norsmeni **nie używają złotej waluty** – złote monety przetapiają na bransolety, naszyjniki i brosze. Od niedawna, przez handel z Marienburgiem, biją małe srebrne **sceattas (sc)** ze znakiem króla plemienia. Uchodzą za słabszą walutę, więc wolą wymianę: drewno, niewolnicy, inwentarz, kość.\n\n| Towar | Wartość |\n|---|---|\n| 1 sceatta | 15 szylingów |\n| koza | 2 sc |\n| krowa | 6 sc |\n| niewolnik (jedna profesja) | 3 sc |\n| niewolnica (jedna profesja) | 2 sc |\n| każda dodatkowa profesja niewolnika | +3 sc |",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 175,
-        "pageEnd": 178
-      }
+      { "src": "spaczenie2", "page": 175, "pageEnd": 178 }
     ],
-    "see": [
-      "spaczenie2-norska-niewolnicy-chlopi"
-    ]
+    "see": ["spaczenie2-norska-niewolnicy-chlopi"]
   },
   {
     "id": "spaczenie2-norska-zycie-duchowe",
     "title": "Życie duchowe Norsmenów: świat ułudy i świat duchów",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "religia",
-      "odgrywanie",
-      "mutacje"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "religia", "odgrywanie", "mutacje"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Norsmeni żyją w dwóch światach i – inaczej niż Tileańczycy ceniący zmysły – uważają świat zmysłów za **ułudę i próbę**, a prawdziwy jest świat duchów. Zasłonę uchylają tylko wróżbici i błogosławieństwo bogów; przywołując demona, Vitki widzi prawdziwą rzeczywistość.\n\n- Skoro życie jest iluzją, nie trzymają się go kurczowo; ból i niewygody to urojenia.\n- Bliskość Pustkowi tłumaczy tę filozofię: tysiącletni głaz nagle się przenosi, ptak w locie spada jako wąż, burze przychodzą bez ostrzeżenia, nie wiadomo, czy jutro wzejdzie słońce, zmieniają się nawet gwiazdy. Życie i śmierć, zdrowie i choroba to aspekty snu śnionego przez całą zbiorowość.\n- Duchy i demony są zmiennokształtne, więc **mutacja to łaska**, znak wybranych.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 176
-      }
+      { "src": "spaczenie2", "page": 176 }
     ],
-    "see": [
-      "spaczenie2-norska-smierc-i-bitwa",
-      "spaczenie2-norska-religia"
-    ]
+    "see": ["spaczenie2-norska-smierc-i-bitwa", "spaczenie2-norska-religia"]
   },
   {
     "id": "spaczenie2-norska-smierc-i-bitwa",
     "title": "Śmierć, Sale Chwały i Wiedźmy Wojny",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "kultura",
-      "religia",
-      "śmierć",
-      "bogowie"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["kultura", "religia", "śmierć", "bogowie"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Śmierć to brama do prawdziwej rzeczywistości, strzeżona przez **Wiedźmy Wojny**. Do boskich **Sal Chwały** (przodkowie, polegli towarzysze) prowadzi tylko **chwalebna śmierć z bronią w ręku**. Błagający o litość i tchórzliwie trzymający się życia tułają się jako duchy albo – co gorsza – odradzają jako niewolnicy, kobiety lub słabi południowcy, godni jedynie żeru **Wielkiego Pełzającego Smoka**. Dlatego wojownicy stoją tak wysoko; reszta przesypia życie.\n\nOd dziecka wpaja się im, by nie bać się śmierci i dążyć do tego, co silne, agresywne i niebezpieczne. Podobieństwo do krasnoludów (zhańbiony szuka godnej śmierci, honorowy zgon zmazuje hańbę) rodzi teorie o dawnym pakcie obu ras.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 176,
-        "pageEnd": 177
-      }
+      { "src": "spaczenie2", "page": 176, "pageEnd": 177 }
     ],
-    "see": [
-      "spaczenie2-norska-zycie-duchowe"
-    ]
+    "see": ["spaczenie2-norska-zycie-duchowe"]
   },
   {
     "id": "spaczenie2-norska-zwyczaje",
     "title": "Norsmeńskie zwyczaje: przed bitwą, narodziny, żałoba",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "obyczaje",
-      "kultura",
-      "rytuały"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["obyczaje", "kultura", "rytuały"],
+    "places": ["norska"],
     "groups": [],
     "summary": "**Przed bitwą:** najczęściej ofiara z niewolników; też długie rytuały – symboliczne przelewanie krwi, jedzenie mięsa bestii Chaosu, a nawet próbna walka tępym orężem. Jedno z północnych plemion wchłania moc Chaosu: z żywego zwierzoczłeka upuszcza się krew do żelaznego kotła, gotuje z halucynogennymi ziołami; każdy woj wrzuca do wrzątku pasmo swoich włosów, Vitki rozlewa napój do kielichów z czaszek, a wojownicy wypijają do dna i całą noc czekają na wizje, obficie wymiotując.\n\n**Narodziny:** jedni uważają, że muszą się wiązać ze śmiercią (noworodek zagraża plemieniu, więc zabija się niewolnika dla głodnych duchów); inni widzą w nich najprawdziwszy znak woli Mrocznych Bóstw. Jedno plemię każe ojcu spożyć wody płodowe i łożysko – zawierają „istotę zmiany”, której nie może przejąć nikt niepożądany.\n\n**Żałoba:** kobietom nie wolno opłakiwać mężów i synów poległych w bitwie; urządzają ucztę. W niektórych plemionach wdowa obcina sobie kawałek palca dla Wiedźm Wojny, by zaprowadziły męża do Sal Chwały.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 177
-      }
+      { "src": "spaczenie2", "page": 177 }
     ],
-    "see": [
-      "spaczenie2-norska-wojowie"
-    ]
+    "see": ["spaczenie2-norska-wojowie"]
   },
   {
     "id": "spaczenie2-norska-prawo-wergild",
     "title": "Prawo Norski: jarl jako sędzia, wergild i kary",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "prawo",
-      "sąd i kara",
-      "przestępstwo",
-      "kultura"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["prawo", "sąd i kara", "przestępstwo", "kultura"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Nie ma kodeksu. **Każde przestępstwo to dług.** Za ciężkie zbrodnie (i coraz częściej za kradzież czy zniewagę, z innym przelicznikiem) płaci się **wergild** – wartość człowieka w złocie, zależną od statusu ofiary.\n\nPokrzywdzony idzie do jarla; oskarżyciel, obrona, świadkowie, wyrok. Rzadko sprawiedliwy – liczą się argumenty, a przede wszystkim sympatie jarla; bywa, że odszkodowanie płaci oskarżyciel.\n\n| Ofiara | Wergild |\n|---|---|\n| niewolnik | nie dotyczy |\n| dziecko | 1k10/2 sc albo 1 niewolnica (do urodzenia następnego dziecka) |\n| kobieta | 1k10−2 sc albo 1 niewolnik albo 2 niewolnice |\n| mężczyzna | 1k10 sc albo 1 niewolnik albo 2 niewolnice |\n| woj | 10+1k10 sc albo 2 niewolników albo 4 niewolnice |\n| wróżbita, Vitki | nie dotyczy – nikomu nie wolno ich skrzywdzić; zemsta bogów umarza długi |\n| jarl | 50+5k10 sc albo 50 niewolników i niewolnic |\n| król | 100+10k10 sc albo 100 niewolników i niewolnic |\n\n**Kary:** obcięcie kłamliwego języka za zniewagę, kastracja za napastowanie cudzej żony, odjęcie kończyny (gdy winny nie może zapłacić). Za ohydne zbrodnie – **niebezpieczna wyprawa**, zwykle śmiertelna: dla niewolników i wojów, którzy skrzywdzili kogoś z własnego klanu; wojownicy sami ją wybierają, bo nie mogą odzyskać honoru, płacąc niewojownikowi.\n\nWergild bywa wymierzony komuś innemu (żona lub dziecko traci kończynę albo oko za przywódcę), całemu klanowi (starszyzna wyznacza płacącego życiem lub złotem), a rada starszych (**ting**) może orzec, że karę poniesie pierwsza osoba, która wejdzie do wioski (ryzykowne, gdy w okolicy bawi król). Bywa też przekazanie pokrzywdzonemu tytułu, żon, dzieci, dobytku i niewolników winnego. „Oko za oko” – surowość kar utrzymuje porządek.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 177,
-        "pageEnd": 178
-      }
+      { "src": "spaczenie2", "page": 177, "pageEnd": 178 }
     ],
-    "see": [
-      "spaczenie2-norska-waluta-handel"
-    ]
+    "see": ["spaczenie2-norska-waluta-handel"]
   },
   {
     "id": "spaczenie2-norska-jezyk-obelgi",
     "title": "Język norski, powiedzenia i obelgi",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "język",
-      "kultura",
-      "odgrywanie"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["język", "kultura", "odgrywanie"],
+    "places": ["norska"],
     "groups": [],
     "summary": "**Język norski:** ponad tuzin plemiennych dialektów; składnią przypomina khazalid, z zapożyczeniami z archaicznego staroświatowego i mrocznej mowy; słowa tworzy się końcówkami i zrostami. Plemiona różnie nazywają te same rzeczy (niedźwiedź to na południu „miodownik”, na północy, gdzie nie ma pszczół, „rybołówca”). Biegła znajomość to także ukryte znaczenia zależne od kontekstu.\n\n**Powiedzenia:**\n- „Obudzić śniącego” – zabić śmiertelnika.\n- „Spijać śnieg” – wypić za dużo miodu.\n- „Uścisnął dłoń ojcu” – umarł z honorem i wszedł do Sal Chwały.\n\n**Obelgi** są prostackie i sprośne. Podważenie męstwa to zniewaga i pretekst do bójki; ulubiony temat to cudzy oręż. Pewne sposoby na bójkę: porównać Norsmena do mieszkańca Imperium; a na rozwścieczonego berserkera wystarczy sugestia, że inny mężczyzna potraktował go w łożu jak kobietę.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 175,
-        "pageEnd": 178
-      }
+      { "src": "spaczenie2", "page": 175, "pageEnd": 178 }
     ],
-    "see": [
-      "spaczenie2-norska-imiona"
-    ]
+    "see": ["spaczenie2-norska-imiona"]
   },
   {
     "id": "spaczenie2-norska-religia",
     "title": "Religia Norsmenów: cztery fundamenty i plemienne panteony",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "religia",
-      "bogowie",
-      "kultura",
-      "chaos"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["religia", "bogowie", "kultura", "chaos"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Norsmeni uważają mutacje za błogosławieństwo i tatuują symbole Mrocznych Bóstw, by przyciągnąć ich uwagę – ale nie są bezmyślnymi niewolnikami Chaosu. Mają się za uczciwych, silnych i odważnych i dziękują za to bogom, których moc widzą wokół. Bogowie Południa (Sigmar) wydają im się słabi wobec pierwotnych sił życia i śmierci.\n\n- Panteon: przodkowie, herosi, demony i bogowie; imiona i atrybuty różne u plemion, lecz każdy panteon opiera się na czterech fundamentach: **Wojnie, Żądzy, Zniszczeniu i Nadziei**, każdy z kilkoma bogami (np. osobni bogowie sprawności bojowej, śmierci i bojowego szału).\n- **Król bogów** – patron króla plemienia, niezwyciężony i mądry; często z żoną-boginią ogniska, małżeństwa i macierzyństwa; do tego bogowie ognia, wody, wiatru i ziemi (często odpowiednicy czterech Bóstw Chaosu; jeden zwykle bóg-oszust, aspekt Tzeentcha) oraz setka półbogów, herosów i demonów.\n- Teologowie Imperium: to wszystko aspekty czterech Mrocznych Bóstw, a herosi to ludzie, którzy przyjęli piętno lub stali się demonami. Przeczy temu po części to, że niektórzy czczą też **Ulryka i Taala**. Żaden nie uznaje **Morra** – zaświaty są tylko dla wojowników.\n- Północni bogowie są dziksi i okrutniejsi. Np. Skaelingowie czczą **Mermedusa**, mroczne wcielenie Mananna: niezdarny, potężny, wzdęty topielec pokryty wybałuszonymi oczami, chodzący po dnie Morza Szponów, wywołuje sztormy; ofiary z ludzi i zwierząt wrzuca się do morza obciążone kamieniami.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 178,
-        "pageEnd": 179
-      }
+      { "src": "spaczenie2", "page": 178, "pageEnd": 179 }
     ],
-    "see": [
-      "spaczenie2-norska-zycie-duchowe"
-    ]
+    "see": ["spaczenie2-norska-zycie-duchowe"]
   },
   {
     "id": "spaczenie2-norska-imiona",
     "title": "Norsmeńskie imiona (k100)",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "imiona",
-      "tabele losowe",
-      "tworzenie bn"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["imiona", "tabele losowe", "tworzenie bn"],
+    "places": ["norska"],
     "groups": [],
     "summary": "| k100 | Mężczyzna | Kobieta |\n|---|---|---|\n| 01–04 | Aðalsteinn | Anna |\n| 05–08 | Björn | Aðalbjörg |\n| 09–12 | Egill | Ásdís |\n| 13–16 | Fálki | Ástrid |\n| 17–20 | Friðrik | Auðr |\n| 21–24 | Hákon | Bera |\n| 25–28 | Halfdane | Brynja |\n| 29–32 | Hallbjörn | Drífa |\n| 33–36 | Halldór | Eríka |\n| 37–40 | Haraldur | Eydís |\n| 41–44 | Hinrik | Finna |\n| 45–48 | Hjörtur | Friðr |\n| 49–52 | Hrafn | Guðlaug |\n| 53–56 | Hreðric | Guðrún |\n| 57–60 | Hroðgar | Halga |\n| 61–64 | Lárus | Hildr |\n| 65–68 | Lúðvík | Hjördis |\n| 69–72 | Óskar | Hygd |\n| 73–76 | Ragnheiðr | Lilja |\n| 77–80 | Sindri | Pála |\n| 81–84 | Þór | Ragnhildur |\n| 85–88 | Þórir | Sigrún |\n| 89–92 | Trygve | Svanhildur |\n| 93–96 | Úlfir | Valdís |\n| 97–00 | Vilhjájmur | Vigdís |",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 183
-      }
+      { "src": "spaczenie2", "page": 183 }
     ],
-    "see": [
-      "spaczenie2-norska-jezyk-obelgi"
-    ]
+    "see": ["spaczenie2-norska-jezyk-obelgi"]
   },
   {
     "id": "spaczenie2-norska-krasnoludy",
     "title": "Krasnoludy z Norski – rozłam runiczny i odrębna kultura",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "krasnoludy",
-      "historia",
-      "runy",
-      "kultura",
-      "mutacje"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["krasnoludy", "historia", "runy", "kultura", "mutacje"],
+    "places": ["norska"],
     "groups": [],
     "summary": "Ok. **4000 lat przed Sigmarem** krasnoludy eksperymentowały z runami; część poszła za daleko i mimo więzów klanowych doszło do rozłamu. Odszczepieńcy ruszyli na północ przez **Zorn Uzkul**, Wielką Krainę Czaszek (wielu zawróciło, część została na Mrocznych Ziemiach), i w Norsce znaleźli bogate żyły żelaza i metali; pierwszą osadą była **Kraka Drak** (Smocza Twierdza).\n\n**Różnica wobec 4 ed.:** źródła 4 ed. wiążą norskie klany z końcem Wielkiej Wędrówki, nie z rozłamem o zakazane eksperymenty runiczne.\n\nTrzęsienia ziemi, zielonoskórzy i skaveni zerwały łączność z karakami; ocaleni nawiązali kontakty z ludźmi i rozeszli się po górach. Ich kultura i dialekt różnią się od południowych, za to temperamentem, sztuką i zamiłowaniem do walki przypominają Norsmenów. Krążą plotki o dziwnych zwyczajach; nie wiadomo, czy jak krewni z Mrocznych Ziem ulegli Chaosowi (rzadko są jawnymi wyznawcami). Częściej czczą zmienione wcielenia bogów krasnoludzkich – patronów wojny, mrozu i lodu. Poza Norską to wygnańcy (np. Zabójcy Trolli).\n\n**W grze:** opcjonalnie 5% szans, że krasnolud z Norski zaczyna z losową mutacją.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 174,
-        "pageEnd": 180
-      }
+      { "src": "spaczenie2", "page": 174, "pageEnd": 180 }
     ],
-    "see": [
-      "dpg-krasnoludy-norskie",
-      "dwemp-odmiany-krasnoludow"
-    ]
+    "see": ["dpg-krasnoludy-norskie", "dwemp-odmiany-krasnoludow"]
   },
   {
     "id": "spaczenie2-przygoda-norska-wyprawy",
     "title": "Przygody w Norsce: wyprawy badawcze, graniczny fort, najazd",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "zaczepki-przygod",
-      "kampania",
-      "porady mg",
-      "żeglarstwo",
-      "wojna"
-    ],
-    "places": [
-      "norska",
-      "kislev",
-      "marienburg"
-    ],
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "kampania", "porady mg", "żeglarstwo", "wojna"],
+    "places": ["norska", "kislev", "marienburg"],
     "groups": [],
     "summary": "Wielkie połacie Norski są niezbadane – MG może je zaludnić dowolnie: grobowce wybrańców Chaosu, relikty Pradawnych, lodowe jaskinie, potwory, zaginione miasta. BG mogą grać Norsmenów, Kurgan lub przybyszów.\n\n- **Wyprawy badawcze:** norsmeńscy wygnańcy szukający nowego domu (Naggaroth, Lustria i kolonia Skeggi, albo północ i Pustkowia). Ludzie ze Starego Świata: interesy (kupiec z Marienburga może wynegocjować wyłączność na cenny towar) lub ciekawość. W głębi lądu mogą trafić między dwa walczące plemiona – pogodzić je lub nie dopuścić do wspólnego najazdu na Stary Świat.\n- **Graniczny fort:** odległa placówka np. w Kislevie, służba obok imperialnych i wygnanych Norsmenów: zwiad, atak na linie zaopatrzenia, poszukiwanie zaginionego patrolu. Jako Norsmeni: przednia straż armii szykującej najazd na Erengrad lub Praag – rozpoznać teren, przeżyć w Kraju Trolli i wrócić z raportem do króla.\n- **Najazd:** BG organizują obronę wioski na wybrzeżu Imperium lub Bretonii – albo zdradzają sąsiadów, by ratować skórę. Jako Norsmeni: wyprawa po niewolników lub żywność, gdy sztorm uszkodzi łodzie albo osada się obroni – czy znajdą inny sposób, by rodziny przetrwały zimę?",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 179
-      }
+      { "src": "spaczenie2", "page": 179 }
     ],
-    "see": [
-      "spaczenie2-przygoda-norska-poszukiwania"
-    ],
-    "spoiler": true
+    "see": ["spaczenie2-przygoda-norska-poszukiwania"]
   },
   {
     "id": "spaczenie2-przygoda-norska-poszukiwania",
     "title": "Przygody w Norsce: poszukiwanie artefaktu, ratunek, na skałach",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "zaczepki-przygod",
-      "artefakty",
-      "żeglarstwo",
-      "przetrwanie"
-    ],
-    "places": [
-      "norska"
-    ],
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "artefakty", "żeglarstwo", "przetrwanie"],
+    "places": ["norska"],
     "groups": [],
     "summary": "- **Poszukiwanie:** w lodowcach i opuszczonych wioskach leżą zaginione legendarne artefakty; szlachta organizuje ekspedycje. Młodzi Norsmeni podejmują misje, by dowieść bogom, że są warci darów; odnalezienie broni bohatera z legend daje szacunek i łaskę bóstw.\n- **Ratunek:** np. siostrzenica Imperatora, podróżująca po północy wbrew rodzinie, porwana przez norsmeńskich najeźdźców; Imperator rozesłał heroldów po śmiałków.\n- **Na skałach:** sztorm rzuca statek na norsmeńskie wybrzeże. Ocalali muszą przetrwać, aż trafi się statek na południe – który może okazać się smoczą łodzią.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 179,
-        "pageEnd": 180
-      }
+      { "src": "spaczenie2", "page": 179, "pageEnd": 180 }
     ],
-    "see": [
-      "spaczenie2-przygoda-norska-wyprawy"
-    ],
-    "spoiler": true
+    "see": ["spaczenie2-przygoda-norska-wyprawy"]
   },
   {
     "id": "spaczenie2-norska-profesje",
     "title": "Profesje Norsmenów – odpowiedniki w 4 ed. i nowe tło",
     "category": "profesje",
     "kind": "lore",
-    "tags": [
-      "profesje",
-      "kultura"
-    ],
-    "places": [
-      "norska"
-    ],
+    "tags": ["profesje", "kultura"],
+    "places": ["norska"],
     "groups": [],
     "summary": "W kampanii norskiej odpadają m.in. szlachcice, dworzanie i mytnicy; w profesjach z Imperium zamień wiedzę o Imperium i staroświatowy na Wiedzę (Norska) i Język (Norski).\n\n- **Grabieżca** (Maruder / Łupieżca): marzy o dołączeniu do wybrańców Chaosu; trzon hord najeżdżających Stary Świat, w spokoju grabi południowe wioski (Hungowie: osady w Kataju). Kurganie i Hungowie walczą konno. Za zgodą MG może nim zostać każdy z mutacją.\n- **Korsarz** (Łupieżca): piraci po złoto, żywność i niewolników, okrutni wobec wiosek stawiających opór; niektórzy oddają dusze Mrocznym Mocom.\n- **Skald:** strażnik tradycji i kronikarz, pół bard, pół wojownik; na dworze każdego króla i większości jarlów; w boju niesie sztandar i jest świadkiem czynów.\n- **Wielorybnik:** szanowany nawet wśród wojów; w Morzu Chaosu pływają wielkie, zmutowane wieloryby o niesamowitych barwach, wywracające łodzie i połykające ludzi żywcem.\n- **Wróżbita** (Norski Jasnowidz): gdzie indziej cel łowców czarownic, w Norsce ceniony w świcie jarla; czyta znaki na niebie, płomienie i wnętrzności, przepowiada los bitew i wypraw.\n- **Handlarz niewolnikami** i **Wódz** (ścieżka Łupieżcy / Marudera): niewolników sprzedaje się kupcom z zewnątrz; słynne targi to Arabia, Sartosa i ciemne zaułki Marienburga. Wodzowie mają tatuaże i rytualne blizny, większość co najmniej jedną mutację, dowodzą drużynami wojów i bandami grabieżców.\n- **Obszarnik** (Wolny Gospodarz): jarl nadaje ziemię z niewolnikami; obdarowany niewojownik zyskuje status woja, a najbogatsi mogą zostać jarlami.\n- **Vitki** (4 ed.: ścieżka Wieszcza, poziom Vikti): większość norsmeńskich magów to guślarze, czarownicy i czarnoksiężnicy czerpiący Dhar od Mrocznych Bóstw, ale w niektórych regionach przetrwała starsza tradycja przepowiadania, leczenia i proroctw. Uczeni mają Vitki za czarnoksiężników, a oni używają magii, by pomagać klanowi i radzić jarlowi (sztylet, worek wnętrzności, brudne skóry).\n- **Woj** – nie ma odpowiednika, patrz osobny wpis.",
     "refs": [
-      {
-        "src": "spaczenie2",
-        "page": 180,
-        "pageEnd": 185
-      }
+      { "src": "spaczenie2", "page": 180, "pageEnd": 185 }
     ],
-    "see": [
-      "profesja-wojch-lupiezca",
-      "profesja-wojch-maruder-chaosu",
-      "profesja-nacje-skald",
-      "profesja-nacje-wielorybnik",
-      "profesja-nacje-norski-jasnowidz",
-      "profesja-wojch-wieszcz",
-      "profesja-wojch-wolny-gospodarz",
-      "spaczenie2-profesja-woj"
-    ]
+    "see": ["profesja-wojch-lupiezca", "profesja-wojch-maruder-chaosu", "profesja-nacje-skald", "profesja-nacje-wielorybnik", "profesja-nacje-norski-jasnowidz", "profesja-wojch-wieszcz", "profesja-wojch-wolny-gospodarz", "spaczenie2-profesja-woj"]
   }
 ]
