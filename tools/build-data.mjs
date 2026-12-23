@@ -108,6 +108,10 @@ function raw(src) {
   return cache.get(src);
 }
 const pageOffset = (src) => srcById.get(src).pageOffset ?? raw(src)?.pageOffset ?? 1;
+// Nienumerowane wklejki przesuwają druk w środku książki: pageBreaks = [[indeks pierwszej strony, przesunięcie], ...].
+const breaks = (src) => srcById.get(src).pageBreaks ?? [[0, pageOffset(src)]];
+const printed = (src, i) => i + breaks(src).filter(([s]) => s <= i).at(-1)[1];
+const indexOf = (src, page) => page - (breaks(src).filter(([s, off]) => s + off <= page).at(-1) ?? breaks(src)[0])[1];
 
 const haveCache = existsSync(CACHE);
 const entryOriginals = {}; // kategoria -> { entryId: [{src,page,pageEnd,text}] }
@@ -116,9 +120,8 @@ if (haveCache) {
     for (const r of e.refs ?? []) {
       const book = raw(r.src);
       if (!book) { warn.push(`${e.id}: brak cache dla ${r.src} (uruchom tools/extract.py)`); continue; }
-      const off = pageOffset(r.src);
-      const first = r.page - off;
-      const last = (r.pageEnd ?? r.page) - off;
+      const first = indexOf(r.src, r.page);
+      const last = indexOf(r.src, r.pageEnd ?? r.page);
       if (first < 0 || last >= book.pages.length || last < first) { fail(`${e.id}: strona ${r.page}-${r.pageEnd ?? ""} poza ${r.src}`); continue; }
       const text = sliceSection(book.pages.slice(first, last + 1).join("\n"), r.from, r.to);
       if (text === null) { fail(`${e.id}: nie znaleziono "${r.from}" / "${r.to}" w ${r.src} s.${r.page}`); continue; }
@@ -131,17 +134,16 @@ if (haveCache) {
 function fullText(src) {
   const book = raw(src.id);
   if (!book) return null;
-  const off = pageOffset(src.id);
   // Sekcje wg zakładek; bez zakładek - po stronie.
   const marks = book.toc.length
     ? book.toc.map((t) => ({ title: t.title, start: t.page })).sort((a, b) => a.start - b.start)
-    : book.pages.map((_, i) => ({ title: `Strona ${i + off}`, start: i }));
+    : book.pages.map((_, i) => ({ title: `Strona ${printed(src.id, i)}`, start: i }));
   const sections = [];
   marks.forEach((m, i) => {
     const end = Math.max(m.start, (marks[i + 1]?.start ?? book.pages.length) - 1);
     if (i + 1 < marks.length && marks[i + 1].start === m.start) return; // nadrzędna zakładka na tej samej stronie
     const text = reflow(book.pages.slice(m.start, end + 1).join("\n"));
-    if (text.length > 40) sections.push({ title: m.title, page: m.start + off, pageEnd: end + off, text });
+    if (text.length > 40) sections.push({ title: m.title, page: printed(src.id, m.start), pageEnd: printed(src.id, end), text });
   });
   return { src: src.id, sections };
 }
