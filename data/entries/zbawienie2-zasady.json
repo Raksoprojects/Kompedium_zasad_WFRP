@@ -1,0 +1,30 @@
+[
+  {
+    "id": "zbawienie2-zasady-asceza",
+    "title": "Asceza i posty (zasady opcjonalne)",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["religia", "religijne", "zasada opcjonalna", "głód", "modlitwa"],
+    "places": ["stary-swiat"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "kumulatywne −10 do cech; Punkty Obłędu; dodatkowa kość przy magii kapłańskiej za każde −10 z postu (liczona tylko do dubletów i trypletów); redukcja Puli Niełaski." },
+    "summary": "**Czuwanie:** pierwsza bezsenna doba tylko drażni. Każda następna: kumulatywne **−10** do Zr, Int, SW i Ogd. Gdy którakolwiek spadnie poniżej 10, fanatyk zaczyna słyszeć głos boga (dla wielu to cel). Odtąd każda kolejna bezsenna doba daje też **1 Punkt Stresu**, który nie znika wraz z odespaniem. Po zaśnięciu śpi 12 godzin + 1 za każdą bezsenną dobę; kary maleją o 10 po przebudzeniu i po każdej przespanej nocy.\n\n**Zimno:** bez ochrony mróz odbiera co godzinę od 1 Żywotności do 5 i więcej (wichura na szczycie). Niewyspani źle oceniają pogodę i zamarzają.\n\n**Post krótki** (tylko słabe trunki): do 3 dni – sama drażliwość (prawdziwi asceci mają to za pozerstwo). Potem co 3 dni **−10** do WW, US, S, Wt i Zr; gdy któraś spadnie poniżej 10, co dzień −1 Żywotność, przy 0 – Nagła Śmierć. Jedzenie przywraca Żywotność, a kary maleją o 10 dziennie.\n\n**Post długotrwały:** gracz sam wybiera karę (taką samą do tych pięciu cech, żadna poniżej 5). Do −10 wygląda blado i chudo, więcej – wyniszczony, z obłędem w oczach.\n\n**Nagroda u kapłanów:** bliższa więź z bogiem. Za każde −10 z postu MG może dać **+1 PS** w Teście Modlitwy albo pozwolić usunąć 1 Punkt Grzechu. Post lub czuwanie doprowadzone do granicy (utrata Żywotności, skrajne kary) w czasie przygód może zmazać wszystkie Punkty Grzechu.",
+    "refs": [
+      { "src": "zbawienie2", "page": 111, "pageEnd": 113 }
+    ],
+    "see": ["zbawienie2-zasady-umartwianie", "religia-sludzy-pokuta"]
+  },
+  {
+    "id": "zbawienie2-zasady-umartwianie",
+    "title": "Samobiczowanie, okaleczenie i piętna (zasady opcjonalne)",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["religia", "religijne", "zasada opcjonalna", "rany", "modlitwa"],
+    "places": ["stary-swiat"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "obciążony kańczug S−3 (S−5 przy unikaniu), bicz S−4 i test WW; samookaleczenie 20% szans śmierci na rundę i 1 Punkt Obłędu; kapłan z pustą Pulą Niełaski dodaje do poziomu mocy liczbę utraconych punktów Żywotności; piętna 1k10/2 Żywotności i −10 Ogłady na stałe." },
+    "summary": "- **Zwykłe samobiczowanie** boli, ale nie zadaje obrażeń; to Akcja (nie atak).\n- **Mocniej:** obciążony kańczug zawsze trafia i może zadać obrażenia; zwykłym biczem lub ostrzem trzeba udanego Testu Broni Białej. Kapłan bez Punktów Grzechu, który poświęci Akcję tuż przed Modlitwą i straci co najmniej 1 Żywotność, dostaje w udanym Teście Modlitwy **+1 PS** za każde rozpoczęte 3 utracone punkty Żywotności; z grzechami na koncie nie zyskuje nic. Można przy tym przypadkiem zadać sobie Ranę Krytyczną.\n- **Okaleczenie** (odcięcie kończyny): Żywotność spada do 0, bez szybkiej pomocy medycznej fanatyk się wykrwawia (Krwawienie). Samookaleczenie daje też **1 Punkt Stresu**. Rozsądni mają pod ręką kogoś obeznanego z leczeniem.\n- **Znaki wiary** (piętna – sigmaryci i myrmidianie; blizny – ulrykanie i morryci; tatuaże – mannanici, verenianie, ranaldyci; taalici – wszystko; shallyanie brzydzą się tym): na twarzy kosztują 1k10/2 Żywotności (goi się normalnie), dają trwałe **−10 Ogłady** i uniemożliwiają udawanie wyznawcy innego boga. MG może dać **+20** do Testów Ogłady wobec równie zagorzałych współwyznawców.",
+    "refs": [
+      { "src": "zbawienie2", "page": 113 }
+    ],
+    "see": ["zbawienie2-zasady-asceza", "profesja-biczownik"]
+  }
+]

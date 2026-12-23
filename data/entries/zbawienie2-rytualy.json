@@ -1,0 +1,32 @@
+[
+  {
+    "id": "zbawienie2-rytual-poswiecenie",
+    "title": "Poświęcenie (rytuał kapłański)",
+    "category": "religia",
+    "kind": "rytual",
+    "tags": ["religia", "rytuały", "modlitwa", "cuda"],
+    "places": ["stary-swiat"],
+    "groups": ["kulty"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "PZ": "5 (kaplica), 7 (świątynia lub klasztor), 10 (główna świątynia)", "PD": "100 / 200 / 300", "Czas": "1 godzina / 1 dzień / 3 dni", "Składniki": "poświęcony płyn (woda, solanka, krew zwierzęcia, piwo), symbol kultu, ofiara, przybytek; dla głównej świątyni także zbiór przedmiotów religijnych i ważny artefakt", "Oryginał 2 ed.": "poziom mocy 10/18/26; Magia 1/2/3; −1 w święto kultu i −1 za okazałość." },
+    "summary": "**Warunki:** kapłani oczyszczają się (post, izolacja, ablucje, biczowanie, picie, hazard, bójki – wedle kultu), od dnia do tygodnia. W większych świątyniach może być potrzebny chór psałterzystów, świece i kadzidła.\n\n**Test:** Rozszerzony Test Modlitwy. W święto kultu PZ −1; przybytek okazały lub szczególnie oddający charakter boga – jeszcze −1.\n\n**Sukces:** wszyscy kapłani tego boga w budowli i do 2 m od niej mają **+1 PS** do cudów i rytuałów za każdy stopień rytuału (kaplica +1, świątynia +2, główna +3). MG może uznać mury za nieprzekraczalne dla demonów lub nieumarłych.\n\n**Porażka:** przybytek nie jest poświęcony, choć wiedźmi wzrok może mówić co innego; skutki bywają poważne.",
+    "refs": [
+      { "src": "zbawienie2", "page": 246, "pageEnd": 247 }
+    ],
+    "see": ["zbawienie2-rytualy-swiatynne"]
+  },
+  {
+    "id": "zbawienie2-rytual-sluga-bozy",
+    "title": "Przywołanie sługi bożego (rytuał kapłański)",
+    "category": "religia",
+    "kind": "rytual",
+    "tags": ["religia", "rytuały", "modlitwa", "cuda"],
+    "places": ["stary-swiat"],
+    "groups": ["kulty"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "PZ": "10", "PD": "300", "Czas": "1k10 + 4 godziny", "Składniki": "kwarta poświęconego płynu i symbol kultu", "Oryginał 2 ed.": "poziom mocy 26, Magia 3." },
+    "summary": "**Warunki:** tydzień oczyszczania ciała, dwa dni czytania świętych ksiąg, symbol boga naznaczony płynem. W święto boga PZ −1, na ziemi mu poświęconej jeszcze −1.\n\n**Sukces:** w promieniu 12 m zjawia się sługa boga: Kruk Wrót Morra, Wielki Jeleń Taala, święty duchowny (Caccino Vereny, Pergunda Shallyi), tryton Mananna, perifata Myrmidii albo znak – kometa o dwóch ogonach, koci pazur Ranalda. Nie masz nad nim władzy; rzadko próbuje zabić kapłana własnego boga, ale bywa przerażający. Każda wersja rytuału przyzywa jedną istotę i spoczywa w strzeżonej księdze.\n\n**Porażka:** bóg czuje się obrażony zuchwałością i karze (rzut w tabeli Gniewu Bogów). Błahy powód może skończyć się gniewem nawet po sukcesie. Wielu uważa te rytuały za legendę – śmiałkowie zawodzą albo znikają.",
+    "refs": [
+      { "src": "zbawienie2", "page": 247 }
+    ],
+    "see": ["zbawienie2-rytualy-swiatynne"]
+  }
+]

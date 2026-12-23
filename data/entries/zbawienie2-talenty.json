@@ -1,0 +1,45 @@
+[
+  {
+    "id": "zbawienie2-talent-duch-przodka",
+    "title": "Duch przodka (Talent)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "duchy", "rodzina", "fuks", "religijne"],
+    "places": ["imperium"],
+    "facts": { "Maks.": "1", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "zdolność Duch przodka – rzut przy wydaniu Punktu Szczęścia; wynik 91–95: test SW albo 1 Punkt Obłędu." },
+    "summary": "Przodek zainteresował się Bohaterem i go nawiedza: pomaga, ale chętnie gani, gdy ten przynosi wstyd rodzinie. Za każdym razem, gdy wydajesz **Punkt Szczęścia**, dostajesz zwykłe korzyści i rzucasz k100:\n\n| k100 | Duch |\n|---|---|\n| 01–05 | **„Zhańbiłeś nazwisko!”** – odchodzi; przez 1k10/2 dni co najmniej godzinę dziennie błagaj o powrót. Misa świeżej krwi przy próbie skraca ten czas o połowę |\n| 06–15 | **+20** do następnego Testu |\n| 16–20 | przez dobę przy każdym Teście 10% szans, że duch narzuci **−10** |\n| 21–30 | jednorazowe **+10** do dowolnego Testu |\n| 31–35 | **„Idiota!”** – w następnej Turze tylko jedna czynność: Akcja albo Ruch |\n| 36–45 | odzyskujesz 1 Żywotność |\n| 46–50 | **wyrzeka się ciebie** – przez dobę Talent nie działa |\n| 51–60 | następny udany Test ma **+1 PS** |\n| 61–65 | następny udany Test ma **−1 PS** (min. +0) |\n| 66–75 | natychmiast jedna darmowa Akcja |\n| 76–80 | szloch w głowie: przez dobę **−10** do wszystkich Testów |\n| 81–90 | odzyskujesz 1k10/2 Żywotności |\n| 91–95 | **wrzaski i jęki** – Test Siły Woli albo 1 Punkt Stresu |\n| 96–00 | bez dodatkowego efektu |",
+    "refs": [
+      { "src": "zbawienie2", "page": 80, "pageEnd": 81 }
+    ],
+    "see": ["zbawienie2-ludowa-duchy-przodkow", "zbawienie2-ludowa-przodkowie"]
+  },
+  {
+    "id": "zbawienie2-talent-zrodzony-w-morzu",
+    "title": "Zrodzony w Morzu",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "manann", "morze", "pływanie", "religijne"],
+    "places": ["stary-swiat"],
+    "groups": ["kult-mannana"],
+    "facts": { "Maks.": "1", "Testy": "Pływanie i Żeglarstwo na słonych wodach", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "koszt 100 PD; +5 do testów pływania i żeglarstwa na słonych wodach." },
+    "summary": "Opcjonalnie, jeśli MG chce, by za opowieścią sekty kryła się prawda. Wymaga urodzenia na morzu i **ślubowania Manannowi**, że twoja noga nigdy nie postanie na lądzie.\n\nMożesz bez szkody **pić wodę morską**. Masz **+10** do Testów Pływania i Żeglarstwa na słonych wodach.\n\nJeśli zejdziesz na ląd, tracisz Talent; możesz go wykupić ponownie po złożeniu nowych ślubów.",
+    "refs": [
+      { "src": "zbawienie2", "page": 101 }
+    ],
+    "see": ["zbawienie2-sekta-zrodzeni-w-morzu", "zbawienie2-sekta-grobla"]
+  },
+  {
+    "id": "zbawienie2-talent-zaspiew",
+    "title": "Zaśpiew",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["pieśń", "religia", "rytuały"],
+    "places": ["stary-swiat"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "zdolność Zaśpiew – udany test kuglarstwa (śpiew) daje jednemu kapłanowi rzucającemu rytuał +1 do poziomu mocy.", "Maksimum": "1", "Testy": "Występy (Śpiew)" },
+    "summary": "Twój śpiew pomaga skupić boską moc. Gdy kapłan odprawia rytuał, możesz mu towarzyszyć: jeśli zdasz **Test Występów (Śpiew)** i śpiewasz do końca, jeden z rzucających otrzymuje **+1 PS** w udanym Teście Rzucania. Jednocześnie może wspierać najwyżej tylu śpiewaków, ilu kapłanów odprawia rytuał.",
+    "refs": [
+      { "src": "zbawienie2", "page": 199 }
+    ],
+    "see": ["zbawienie2-prof-psalterzysta"]
+  }
+]

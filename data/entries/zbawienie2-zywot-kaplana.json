@@ -1,0 +1,340 @@
+[
+  {
+    "id": "zbawienie2-zasady-tytuly",
+    "title": "Test: właściwa forma zwracania się do duchownego",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["religia", "etykieta", "kapłani"],
+    "places": ["imperium"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Prosty (+10) test nauki (teologia); obcy kult lub nietypowa sytuacja – Wymagający (−10)" },
+    "summary": "Ustalenie, jak należy się zwrócić do duchownego znanego kultu, wymaga **Przeciętnego (+20) Testu Wiedzy (Teologia)**. Przy obcej religii lub w nietypowej sytuacji (np. kapłan Händricha na pogrzebie) Test jest **Problematyczny (−10)**. Zwykli kapłani rzadko się obrażają; na oficjalnych spotkaniach hierarchów każde uchybienie jest odnotowane.",
+    "refs": [
+      { "src": "zbawienie2", "page": 191 }
+    ],
+    "see": ["zbawienie2-tytuly-kaplanskie"]
+  },
+  {
+    "id": "zbawienie2-wedrowka-tabela",
+    "title": "Tabela: Powód wędrówki kapłana",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religia", "kapłani", "tabele losowe", "tło postaci", "tworzenie bn"],
+    "places": ["stary-swiat"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "tabela 2k10 z rzutami k6 na czas pokuty" },
+    "summary": "| 2k10 | Kapłan… |\n|---|---|\n| 2 | złożył Przysięgę Wędrówki i głosi wiarę na drogach |\n| 3 | wędruje w ramach próby, która da mu awans |\n| 4 | obraził boga i pokutuje (rzuć k6: 1–3 – 2k6 miesięcy; 4 – k6 lat; 5 – 2k6 lat; 6 – aż wypełni misję boga) |\n| 5 | szuka świętego artefaktu |\n| 6 | szuka kogoś – zaginionego krewnego lub wroga |\n| 7 | szuka świętego miejsca |\n| 8 | jego świątynię zniszczono |\n| 9 | ukrywa się przed potężnymi wrogami |\n| 10 | wyrzucono go ze świątyni |\n| 11 | należy do zbuntowanego odłamu i unika kary |\n| 12 | jako członek sekty szuka nauczyciela |\n| 13 | jest przeklęty – gdzie zostanie dłużej niż kilka dni, spotka go tragedia |\n| 14 | niesie wiarę między niewiernych |\n| 15 | ma założyć nową świątynię |\n| 16 | szuka zapomnianej świątyni ważnej dla kultu |\n| 17 | wynajął go szlachcic lub kupiec, by strzegł duszy krewnego (jednego z towarzyszy) |\n| 18 | pielgrzymuje śladami słynnego kapłana |\n| 19 | szuka śmiertelnego potomka boga, choć bracia mają go za szaleńca |\n| 20 | zakłada własną religię lub odłam i szuka wyznawców |",
+    "refs": [
+      { "src": "zbawienie2", "page": 197 }
+    ],
+    "see": ["zbawienie2-przysiega-wedrowki"]
+  },
+  {
+    "id": "zbawienie2-kaplanstwo-powolanie",
+    "title": "Kto i dlaczego zostaje kapłanem",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "motywacja", "tło postaci"],
+    "places": ["stary-swiat"],
+    "summary": "Ludzie patrzą na duchownych z szacunkiem (pośredniczą między nimi a bogami), zawiścią (kult dba o swoich lepiej niż o owieczki) i żalem (reguł, które na siebie biorą, świecki nie zniesie).\n\n- **Z wiary:** większość kapłanów to wcześniej gorliwi świeccy wspomagający świątynię; hierarchowie wypatrują wśród nich powołania i posyłają kogoś na delikatną rozmowę.\n- **Z innej służby:** rycerze zakonni zmęczeni wojskiem, łowcy czarownic.\n- **Nagłe nawrócenie:** ocalenie z zarazy lub rzezi, znak (żołnierz, który ujrzał gołębicę na rozbitym dziale i nie tknął już miecza).\n- **Powolne:** od ciekawości po święcenia. Spóźnieni czasem porzucają majątek i rodziny, inni wykonują dawny fach z nowych pobudek.\n- **Ucieczka** przed gorszym losem, rozkaz, szukanie ukojenia.\n\n**Dla gracza:** dobry punkt wyjścia do tła postaci i Ambicji.",
+    "refs": [
+      { "src": "zbawienie2", "page": 180, "pageEnd": 181 }
+    ],
+    "see": ["zbawienie2-kaplanstwo-wychowankowie", "zbawienie2-kaplanstwo-ciemne-pobudki", "zbawienie2-akolita-przyjecie"]
+  },
+  {
+    "id": "zbawienie2-kaplanstwo-wychowankowie",
+    "title": "Wychowankowie świątyń i Dzieci Podarku",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "rodzina", "obyczaje"],
+    "places": ["imperium"],
+    "summary": "Sierocińce prowadzą głównie świątynie **Shallyi** i **Sigmara**; kulty wojskowe przyjmują zwykle tylko dzieci poległych kapłanów i rycerzy. Dzieci podrzuca się też z powodu mutacji, których rodzice nie mają serca ukrócić.\n\n**Podarek:** rodzina oddaje bogom dziecko w podzięce. Dawniej była to krwawa ofiara (w mrocznych zakątkach ponoć nadal), dziś życie w służbie; odmowa = odrzucenie wiary, zostaje ucieczka. Szlachta i kupcy oddają podobnie najmłodszego syna (*„Wojna dla najstarszego, habit dla najmłodszego”*).\n\nWychowankowie znają świat tylko z kultu; wyrastają na **fanatyków** albo pewnych swej nieomylności **heretyków** – w obu wypadkach lojalnych i awansujących. Ciekawość obcego boga wybija się z głowy szybko. Shallyanki, woląc wychowywać dziewczynki, odsyłają siedmioletnich chłopców do świątyń **Ulryka**; ci uciekają, a mówi się, że kto przeżył karę po piątym złapaniu, ma przed sobą świetlaną przyszłość.",
+    "refs": [
+      { "src": "zbawienie2", "page": 181, "pageEnd": 182 }
+    ],
+    "see": ["zbawienie2-kaplanstwo-powolanie"]
+  },
+  {
+    "id": "zbawienie2-kaplanstwo-ciemne-pobudki",
+    "title": "Fałszywi kapłani i habit jako schronienie",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "przestępczość", "sekrety", "porady mg"],
+    "places": ["imperium"],
+    "summary": "Habit chroni: ściganemu daje nowe życie (kapłanowi nikt nie stawia zarzutów – może prócz kapłana Ranalda), świadkowi zbrodni ochronę, przestępcy przykrywkę. Podszywanie się jest tym łatwiejsze, że ludzie unikają np. morrytów. Kultyści Chaosu infiltrują świątynie, by pod ich autorytetem parać się magią.\n\nZdemaskowany oszust wylatuje z kultu lub ponosi surową karę. Zdarza się jednak, że udając, naprawdę odnajduje wiarę – albo znika, gdy dopadnie go przeszłość.\n\n**Zahaczka:** powszechnie kochany kapłan okazuje się poszukiwanym mordercą, który od lat szczerze służy bogu. Wydać go?",
+    "refs": [
+      { "src": "zbawienie2", "page": 182, "pageEnd": 183 }
+    ],
+    "see": ["zbawienie2-kaplanstwo-powolanie"]
+  },
+  {
+    "id": "zbawienie2-akolita-przyjecie",
+    "title": "Przyjęcie i inicjacja akolity, akademie teologiczne",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "obyczaje"],
+    "places": ["stary-swiat"],
+    "summary": "Kandydata bada **Mistrz Nowicjatu** (starszy kapłan lub wybraniec boży) i świątynny katecheta. Młodych prawie zawsze się przyjmuje; starszym, trudniejszym do urobienia, częściej odmawia. Inicjacja to zwykle ogolenie głowy, spalenie ubrania, habit i przysięga ciała, umysłu i duszy.\n\n**Nauka:** w małych świątyniach na miejscu, między pracą a modlitwą. W miastach – w **akademiach teologicznych**: od paru ławek po całe skrzydła z dormitoriami; uczą zwykle sami kapłani. Bywają akademie niezależne, czasem celowo na odludziu; uczą się w nich też mnisi i giermkowie zakonni, osobno lub razem z kobietami.\n\nUlrykanie stawiają na szkolenie wojskowe, sigmaryci na dyscyplinę; rzadko istnieją centralne seminaria dla całego Starego Świata.",
+    "refs": [
+      { "src": "zbawienie2", "page": 183, "pageEnd": 184 }
+    ],
+    "see": ["zbawienie2-akolita-zycie", "zbawienie2-akademie-drakwald", "religia-kulty-zakony"]
+  },
+  {
+    "id": "zbawienie2-akademie-drakwald",
+    "title": "Drakwaldzkie Kolegium Świętego Wilka",
+    "category": "religia",
+    "kind": "miejsce",
+    "tags": ["religia", "ulryk", "uczeni", "las"],
+    "places": ["middenland"],
+    "groups": ["kult-ulryka"],
+    "summary": "Samotna świątynia na skalnym szczycie nad puszczą **Drakwaldu**, z dala od traktu Middenheim–Altdorf, bez wsi i wiernych. Jedno z najważniejszych miejsc kultu Ulryka: seminarium o żelaznej dyscyplinie.\n\nPrzyjmuje rocznie **tuzin** akolitów z Middenlandu i Middenheim; kary cielesne i długie obrzędy sprawiają, że kończy sześciu. Reszta ucieka, ale przez Drakwald mało kto dociera do ludzi. Absolwentami było wielu arcykapłanów, m.in. Ar-Ulryk **Bronnstein**, poległy w obronie świątyni w Middenheim przed skavenami w 1116 KI.",
+    "refs": [
+      { "src": "zbawienie2", "page": 184 }
+    ],
+    "see": ["zbawienie2-akolita-przyjecie", "kult-ulryka-opis"]
+  },
+  {
+    "id": "zbawienie2-akolita-zycie",
+    "title": "Życie akolity: praca, nauka, próby, święcenia",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "obyczaje"],
+    "places": ["stary-swiat"],
+    "summary": "Akolita stoi niżej niż świeccy. Szoruje, pierze, gotuje, dźwiga; przez pierwszy rok w najlepszym razie jest ignorowany, w najgorszym bity, wyzywany i pokutuje – także u shallyan. Co tydzień pobiera naukę: teologia, historia kultu, podstawy innych wyznań, w razie potrzeby czytanie i pisanie (także w klasycznym), obrzędy (których przed święceniami nie wolno mu odprawiać).\n\n**Próby wiary:** przepytywanie z ksiąg i wyczerpujące ćwiczenia – mannanitów przywiązuje się do masztu w sztormie, ulrykanów zostawia w dziczy. Zdolnych bada się też wróżbami, czy zdołają władać boską mocą.\n\nPo pierwszym roku akolita idzie **w świat** (shallyanie do chorych, mannanici na statki) i często wplątuje się w przygody – świątynie to chwalą.\n\n**Nieudany nowicjat:** część odchodzi, zostaje wiecznymi akolitami, zakonnikami, łowcami czarownic albo z goryczy – demagogami i biczownikami.",
+    "refs": [
+      { "src": "zbawienie2", "page": 184, "pageEnd": 185 }
+    ],
+    "see": ["zbawienie2-akolita-przyjecie", "zbawienie2-swiecenia"]
+  },
+  {
+    "id": "zbawienie2-swiecenia",
+    "title": "Święcenia kapłańskie",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "obyczaje"],
+    "places": ["stary-swiat"],
+    "summary": "Nowicjat trwa od kilku miesięcy po wiele lat, zależnie od kultu i świątyni; tylko świątynia, która go prowadziła, może go zakończyć – czasem po próbie, zadaniu lub znaku od boga. Święceń udziela wysoki rangą kapłan, setkom naraz albo pojedynczo.\n\nSednem jest **przysięga** służby bóstwu i świątyni na całe życie; złamanie jej karze się surowiej niż u świeckiego. Oprawa bywa od jednego zdania po długie modły z błogosławieństwami i wręczeniem szat. Potem przydział do świątyni lub kaplicy; wielu jest jeszcze miesiącami nadzorowanych, zakony i sekty dokładają własne próby.\n\n*Ja, nowicjusz Josef, biorę wszystkich obecnych na świadków i przysięgam na Święty Młot, że do śmierci będę strzegł prawa nadanego przez Sigmara Młotodzierżcę.*",
+    "refs": [
+      { "src": "zbawienie2", "page": 185, "pageEnd": 188 }
+    ],
+    "see": ["zbawienie2-akolita-zycie"]
+  },
+  {
+    "id": "zbawienie2-dzien-kaplana",
+    "title": "Dzień z życia kapłana (Sigmar, prowincja)",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "sigmar", "obyczaje"],
+    "places": ["imperium"],
+    "groups": ["kult-sigmara"],
+    "summary": "Wzór dnia w średniej świątyni (sześciu kapłanów, dziewięciu nowicjuszy, świecka służba):\n- **Świt:** dzwonek (w Festag godzina bicia dzwonów), modlitwy do Sigmara i wszystkich bogów Imperium, wspólne śniadanie – czas na sprawy przybytku; reprymendy słowne lub rózgą.\n- **Przedpołudnie:** rotacyjne obowiązki według rangi (naprawy, papiery, nauczanie) i wyjście do miasta w sprawach duchowych i przeciw przesądom.\n- **Południe:** dzwony wyznaczają czas całemu miasteczku; modlitwa.\n- **Popołudnie:** lżejsze prace, lekcje z akolitami (*Księga Sigmara*), pisanie kazania.\n- **Zachód:** modlitwy, kazanie, błogosławieństwa dla chętnych; kolacja z gośćmi i dysputy, potem czas własny.\n\n**Przykład:** wichura zwala drzewo na dom, tłum chce spalić staruszkę-„wiedźmę”; kapłan wali młotem o bruk, ogłasza, że dom nie był błogosławiony, i proponuje błogosławieństwo „od drzew” – za datek. Tłum się rozchodzi.",
+    "refs": [
+      { "src": "zbawienie2", "page": 186, "pageEnd": 187 }
+    ],
+    "see": ["zbawienie2-akolita-zycie", "kult-sigmara-opis"]
+  },
+  {
+    "id": "zbawienie2-tytuly-kaplanskie",
+    "title": "Jak zwracać się do kapłanów – tytuły",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religia", "kapłani", "etykieta"],
+    "places": ["imperium"],
+    "summary": "| Zwrot | Do kogo |\n|---|---|\n| Ojcze / Matko | wybraniec boży, arcykapłan; głowa świątyni – „święty”, głowa kultu – „najświętszy” |\n| Bracie / Siostro | kapłani, zakonnicy |\n| Akolito / Nowicjuszu | akolici (zwykle bez imienia) |\n| Czcigodny | świeccy członkowie, akolici; także „czcigodny bracie” |\n| Najjaśniejszy | wysocy duchowni (rzadko) |\n| Zdrożony / Wędrujący | po Przysiędze Wędrówki |\n\n**Tytuły kultów:** Władca Fal (Manann, wyżsi), Wypatrywacz Kruków (Morr), Strażnik Włóczni (Myrmidia – częściej stopień wojskowy), Władca Cieni (Ranald, wyżsi), Święte Serce (Shallya), Błogosławiony Młotem (Sigmar, wyżsi), Zielony Strażnik (Taal i Rhya), Wilczy Syn/Córka (Ulryk), Władca Wilków (Ulryk, wyżsi), Mistrz Stronic (Verena, wyżsi), Mistrz Wieży (arcykapłan Altdorfu).\n\n**Formalne:** Wasza Świątobliwość (głowa kultu, z pełnym tytułem), Wasza Eminencjo (wysocy rangą), Wasza Ekscelencjo / Wasza Miłość (wybraniec boży, arcykapłan), Wasza Wielebność (kapłan), Najczcigodniejszy (bardzo formalne), „Twój uniżony sługa” (o sobie, w listach).",
+    "refs": [
+      { "src": "zbawienie2", "page": 191 }
+    ],
+    "see": ["zbawienie2-zasady-tytuly"]
+  },
+  {
+    "id": "zbawienie2-zycie-manann",
+    "title": "Kapłani Mananna na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "manann", "przesądy", "obyczaje"],
+    "places": ["nordland", "imperium"],
+    "groups": ["kult-mannana"],
+    "summary": "- **Inicjacja:** próba wody; nad spokojnym Reikiem akolitę wiąże się do łodzi ciągniętej pod prąd – nielubiani rzadko przeżywają.\n- **Wachta:** wielu nie zaśnie, póki ktoś nie czuwa; śpiącego wartownika należy wybatożyć.\n- **Pierwsze spojrzenie** na morze lub rzekę w danym dniu ma swój rytuał (jeziora się nie liczą). W Nordlandzie za dary morza ciska się w wodę dary ziemi; na zachodzie wyławia się je dla świątyni, na wschodzie to bluźnierstwo – bywało, że krwawo to rozstrzygano.\n- Niektórzy ślubują nie stanąć na lądzie – trzeba ich nosić; od towarzyszy żądają posłuchu dla przesądów, na statku potrafią być tyranami.\n- Lubią rum, sprośne pieśni i flirty; wielu to byli żeglarze.",
+    "refs": [
+      { "src": "zbawienie2", "page": 190 }
+    ],
+    "see": ["kult-mannana-opis", "zbawienie2-zycie-morr"]
+  },
+  {
+    "id": "zbawienie2-zycie-morr",
+    "title": "Kapłani Morra na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "kult morra", "sny", "obyczaje"],
+    "places": ["imperium", "reikland"],
+    "groups": ["kult-morra"],
+    "summary": "- **Inicjacja:** wbrew plotkom o żywych trupach to tylko przysięga i modlitwa arcykapłana.\n- **Rytuał przed snem** (reiklandzki): łóżko wezgłowiem na południe, po lewej stojak z krukiem i świeczką lub kadzidłem, lewa ręka na poduszce, modlitwa o objawienie; zasnąć, zanim zgaśnie płomień. Większość prowadzi poufny dziennik snów.\n- **Nie mieszają się w sprawy żywych:** prawie nie podpisują umów, wielu nie składa żywym obietnic. Kto za bardzo się wmieszał, idzie do Ogrodu Morra albo szuka niepochowanych i ściga ożywieńców.\n- Znoszą każdy smród; milczący, cierpliwi, czuli dla zmarłych, chłodni dla żywych, z czarnym humorem – śmiać się przy nich nie wypada.",
+    "refs": [
+      { "src": "zbawienie2", "page": 190, "pageEnd": 192 }
+    ],
+    "see": ["kult-morra-opis", "zbawienie2-zycie-manann"]
+  },
+  {
+    "id": "zbawienie2-zycie-myrmidia",
+    "title": "Kapłani Myrmidii na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "myrmidia", "przesądy", "obyczaje"],
+    "places": ["imperium", "tilea", "estalia"],
+    "groups": ["kult-myrmidii"],
+    "summary": "- **Inicjacja** zwykle bez walki: publiczne wręczenie broni i zbroi z pochwałą jednego czynu (np. miecz za utracony w boju).\n- **Po przebudzeniu** – uzbrajanie się z modlitwą wymieniającą funkcję każdej części; gdy nie można, strój staje się „pancerzem”, narzędzie „bronią”.\n- **Przesądy:** nie wchodzić w ślepe uliczki ani pokoje z jednymi drzwiami; pochopna decyzja przynosi pecha; kapłan nigdy nie jest nieuzbrojony (choćby małą, ale prawdziwą bronią).\n- **Orły:** zabicie lub widok martwego to straszny pech; orzeł o poranku to dobry omen, lądujący przed podróżą ją odwołuje. Hodowcy owiec widzą w orłach szkodniki – przy rozroście kultu to przyszły kłopot.\n- Lubią hierarchię (niekoniecznie na szczycie) i plan – nawet na wyjście do karczmy; nie porzucają towarzysza.",
+    "refs": [
+      { "src": "zbawienie2", "page": 192 }
+    ],
+    "see": ["kult-myrmidii-opis"]
+  },
+  {
+    "id": "zbawienie2-zycie-ranald",
+    "title": "Kapłani Ranalda na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "ranald", "hazard", "obyczaje"],
+    "places": ["imperium"],
+    "groups": ["kult-ranalda"],
+    "summary": "- **Inicjacja:** brak centrali i jawność grożąca kłopotami dają anarchię; wspólny jest los – np. rzut złotą monetą do skutku, raz dziennie. Niektórzy wyrzucają rytuał kośćmi (łowca z Talabheim „znalazł” tabele z wynikiem „ofiara Mrocznym Bogom”, który sam dopisał – kapłana i tak skazano).\n- Drobne decyzje oddają monecie (np. z której strony wstać); zużyta moneta to ofiara – im ważniejsza sprawa, tym wyższy nominał, najlepiej kradziony.\n- **Opowieść:** kapłan ukradł kości z klejnotów i wyrzucił nimi Ostland tuż przed Burzą Chaosu; wyprowadził ponad stu uchodźców, a łupy sprzedał w Altdorfie. Wszyscy zgadzają się, że to wzorowa postawa.\n- Żyją chwilą, kochają pieniądze i nałogi, myślą najpierw o sobie; niejeden ma kilka tożsamości.",
+    "refs": [
+      { "src": "zbawienie2", "page": 192, "pageEnd": 193 }
+    ],
+    "see": ["kult-ranalda-opis"]
+  },
+  {
+    "id": "zbawienie2-zycie-shallya",
+    "title": "Kapłanki Shallyi na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "shallya", "obyczaje"],
+    "places": ["nordland", "imperium"],
+    "groups": ["kult-shallyi"],
+    "summary": "- **Inicjacja** (wersja z wielu świątyń Nordlandu): boso w cienkiej szacie dwie noce i dzień na dziedzińcu, bez jedzenia, snu i mowy, z obowiązkiem pomocy każdemu, lecz bez wychodzenia; potem gruba szata i posiłek – dar bogini. Próbę można powtórzyć.\n- Przed snem proszą o przebaczenie za krzywdy (bywa i łagodne samobiczowanie); rano karmią kogoś, zanim same zjedzą.\n- Unikają krzywdzenia nawet szturchnięciem; przepraszają każdego prócz sług Władcy Much (a kultystów Mrocznych Bogów – nigdy). Część nie je mięsa, skrajne tylko owoce; mało która zjadłaby gołębia.\n- Bywają apodyktyczne, nie skarżą się na siebie, radzą obcym na ulicy.",
+    "refs": [
+      { "src": "zbawienie2", "page": 193 }
+    ],
+    "see": ["kult-shallyi-opis"]
+  },
+  {
+    "id": "zbawienie2-zycie-sigmar",
+    "title": "Kapłani Sigmara na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "sigmar", "przesądy", "obyczaje"],
+    "places": ["imperium"],
+    "groups": ["kult-sigmara"],
+    "summary": "Nacisk na doktrynę sprawia, że każda świątynia uważa swoje obrządki za jedyne właściwe. Wspólne: młot, wtręty w khazalidzie (anegdoty o wiejskich świątynkach, gdzie kluczowe zdanie znaczy „muszę się odlać”) i poranna modlitwa twarzą na wschód, z młotem w ręku – przy zachodzącym słońcu to uchybienie.\n\n**Przesądy o zepsuciu:** pierwszy czytelnik księgi ma pecha (bada ją najpierw ktoś inny); literówka w imieniu Sigmara to znak Chaosu; świecki, który wypowie imię Sigmara przed kapłanem – lub nie odpowie na inwokację – jest podejrzany (albo to cudzoziemiec). Na wsi wszystko obce jest złe; krąży opowieść o kobiecie spalonej jako mutantka po obcięciu włosów w sąsiedniej wsi.\n\nMówią głośno i pewnie, przejmują dowodzenie, gdy nikt nie przewyższa ich rangą, dbają o schludność – porządek ciała to porządek myśli.",
+    "refs": [
+      { "src": "zbawienie2", "page": 193, "pageEnd": 194 }
+    ],
+    "see": ["kult-sigmara-opis", "zbawienie2-dzien-kaplana"]
+  },
+  {
+    "id": "zbawienie2-zycie-taal-rhya",
+    "title": "Kapłani Taala i Rhyi na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "taal", "dzicz", "obyczaje"],
+    "places": ["imperium"],
+    "groups": ["kult-taala", "kult-rhyi"],
+    "summary": "- **Inicjacja:** ku Rhyi – publiczne ogłoszenie i uczta; ku Taalowi – w dziczy, w kilku miejscach, na końcu przed wspólnotą; często z ucztą z własnoręcznie upolowanej zwierzyny. Dużo zwierząt przy obrzędzie wróży świetną przyszłość.\n- Wstają o świcie, myją ręce w naturalnej wodzie; niektórzy taalici przedtem rozbijają czaszkę wczorajszej zdobyczy, uwalniając jej ducha (dają mu noc na zemstę).\n- **Przesądy:** myć się tylko w naturalnej wodzie, jeść to, co samemu upolowane, dużo metalu i monet to pech, broń palna grozi strzelcowi.\n- Kapłani noszą gęste brody, kapłanki podkreślają kobiecość; jedzą, piją i kochają z zapałem, mówią bez ogródek.",
+    "refs": [
+      { "src": "zbawienie2", "page": 194 }
+    ],
+    "see": ["kult-taala-opis", "kult-rhyi-opis"]
+  },
+  {
+    "id": "zbawienie2-zycie-ulryk",
+    "title": "Kapłani Ulryka na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "ulryk", "przesądy", "obyczaje"],
+    "places": ["middenland", "nordland"],
+    "groups": ["kult-ulryka"],
+    "summary": "**Inicjacja w Dietershafen:** zimą akolita w przepasce łomocze w niezamknięte wrota, aż otworzy je samym łomotem, klęka, przysięga i dostaje wilczą skórę. Bez śniegu obrzęd nieważny; śnieg w trakcie to dobry znak, gdy ustanie – przerywa się.\n\nRano śniadanie, sprawdzenie broni i robota: Ulryka czci się czynem. Ustąpić wolno tylko przełożonemu, więc jedni ważą każde słowo, a większość po prostu nie przyznaje się do błędu. Przesądy każdy dobiera sam: skórę zdejmują tylko do kąpieli w lodowatym jeziorze; wchodzą wyłącznie głównym wejściem; nie rozstają się z toporem; dokarmiają wilki; nic nie robią w ciepłe dni. Lubią bijatyki, włosy i brody to powód rywalizacji, a wyzwań nie odrzucają.",
+    "refs": [
+      { "src": "zbawienie2", "page": 195 }
+    ],
+    "see": ["kult-ulryka-opis"]
+  },
+  {
+    "id": "zbawienie2-zycie-verena",
+    "title": "Kapłani Vereny na co dzień",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "kult vereny", "uczeni", "obyczaje"],
+    "places": ["nuln", "imperium"],
+    "groups": ["kult-vereny"],
+    "summary": "- **Inicjacja** bywa różna: w **Nuln** jak obrona na uczelni (mentor przedstawia akolitę i streszcza jego pracę), w **Kemperbadzie** to publiczna debata dwóch akolitów – święcenia dostaje ten, za kim zagłosują.\n- Dzień zamykają i otwierają lekturą.\n- **Pamięć:** zapomnieć to obrazić boginię; niektórzy spisują całe swoje życie.\n- **Sprawiedliwość:** decyzja musi być sprawiedliwa nawet kosztem własnym – np. kupują płaszcz u biedniejszego (więc gorszego) krawca i chodzą źle ubrani; inni odkładają na dzieła najlepszych.\n- Zbierają informacje i planują, gardzą pośpiechem i emocjami, podpierają się cytatami.",
+    "refs": [
+      { "src": "zbawienie2", "page": 195 }
+    ],
+    "see": ["kult-vereny-opis"]
+  },
+  {
+    "id": "zbawienie2-przysiega-wedrowki",
+    "title": "Przysięga Wędrówki i kapłani bez świątyń",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "podróż", "motywacja", "tło postaci"],
+    "places": ["stary-swiat"],
+    "summary": "**Przysięga Wędrówki** zwalnia z wielu świątynnych powinności w zamian za posługę tam, gdzie świątyń brak. Składają ją często zakonnicy; bywają stypendia albo tylko wikt przy kapliczkach. Jedni wędrują ze swoimi wiernymi (żeglarze, kupcy), inni służą każdemu.\n\nCele: poszukiwanie zapomnianej świątyni, grobu bohatera, relikwii, zaginionego krewnego, zemsta. Verenicki **Zakon Tajemnic** całe życie tropi utraconą wiedzę.\n\n**Bez świątyni:** Burza Chaosu zabiła mnóstwo duchownych – hordy Archaona polowały na nich z upodobaniem. Ocaleni, z uchodźcami szukającymi pociechy, mogą dołączyć gdzie indziej (bywa, że ich nie przyjmą), zostać na szlaku w pokucie albo szukać pomsty.\n\n**Dla gracza:** gotowy powód, by kapłan był awanturnikiem.",
+    "refs": [
+      { "src": "zbawienie2", "page": 196, "pageEnd": 198 }
+    ],
+    "see": ["zbawienie2-wedrowka-tabela", "zbawienie2-buntownicy", "religia-kulty-zakony"]
+  },
+  {
+    "id": "zbawienie2-buntownicy",
+    "title": "Kapłani-buntownicy i wyklęci",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "kulty", "tło postaci"],
+    "places": ["stary-swiat"],
+    "summary": "Świątynie to miejsca intryg; łatwo stracić łaskę kultu, nie tracąc łaski boga. Hierarchowie nie są jedynym autorytetem: wyrzucony kapłan może zachować **wiarę i moc cudów**. Traci przywileje, ale nie musi porzucać kapłaństwa – zakłada sektę (wielkie religie tępią je brutalnie) albo rusza na trakt, unikając dawnych braci.",
+    "refs": [
+      { "src": "zbawienie2", "page": 198 }
+    ],
+    "see": ["zbawienie2-przysiega-wedrowki", "zbawienie2-pokuta"]
+  },
+  {
+    "id": "zbawienie2-pokuta",
+    "title": "Pokuta kapłana",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "grzech", "obyczaje"],
+    "places": ["stary-swiat"],
+    "summary": "Bogowie są kapryśni, a święte księgi pełne sprzeczności i anegdot, choć spisują błędy poprzedników, by następcy ich unikali. Gdy kapłan ściągnie gniew boga, zostaje **pokuta**: unikanie grzechu i odzyskiwanie łaski we wspólnocie, a w cięższych razach abstynencja, post, śluby milczenia, biczowanie, okaleczenie. Im większe cierpienie, tym większa szansa na przebaczenie; rozsądni zaczynają łagodnie i podnoszą surowość, aż poczują ulgę. Są tacy, co pokutując całe życie, zapominają o posłudze.\n\nMechanikę grzechów i ich odpuszczania podaje 4 ed. (Punkty Grzechu, Gniew Boży); tu są zwyczaje.",
+    "refs": [
+      { "src": "zbawienie2", "page": 196 }
+    ],
+    "see": ["zbawienie2-buntownicy"]
+  },
+  {
+    "id": "zbawienie2-sluzba-swiecka",
+    "title": "Laicy, służba i ministranci świątyni",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "święte miejsca"],
+    "places": ["imperium"],
+    "summary": "Kult to duchowni, wyznawcy i **laicy** – bez ślubów, za to sprzątają, gotują, naprawiają, noszą wieści i dbają o ogrody, płatnie lub z poczucia obowiązku. W małych świątyniach robią to akolici lub kapłani.\n- **Strażnicy** chronią skarby (są szajki od okradania świątyń), duchownych przed oburzonymi i zakazane księgi przed fanatykami i kultystami; wojownicze kulty stawiają rycerzy.\n- **Paziowie** usługują wybrańcom i arcykapłanom w bogatych przybytkach.\n- **Ceremoniarz** dba o liturgię i sprawy bieżące; **zarządca** to świątynny majordomus.\n- **Furtian** (lub herold) wita wiernych, rozdaje pisma, oprowadza.\n- **Chór:** tylko najbogatsze stać na zawodowych **psałterzystów**; najczęstsze u Sigmara i Shallyi, a ulrykanie i myrmidianie śpiewają pieśni bitewne.\n- **Szkoły:** świątynie, zwłaszcza Vereny, uczą dzieci i akolitów, zatrudniając uczonych i katechetów.",
+    "refs": [
+      { "src": "zbawienie2", "page": 198, "pageEnd": 200 }
+    ],
+    "see": ["zbawienie2-prof-straznik-swiatynny", "zbawienie2-prof-ceremoniarz", "zbawienie2-prof-katecheta", "religia-kulty-zakony"]
+  },
+  {
+    "id": "zbawienie2-kaplani-bez-walki",
+    "title": "Kapłani świątynni i duchowni bez mocy – porady",
+    "category": "mg",
+    "kind": "lore",
+    "tags": ["religia", "kapłani", "tworzenie bn", "porady mg"],
+    "places": ["stary-swiat"],
+    "summary": "Nie każdy duchowny walczy i nie każdy czyni cuda – większość to zwykli ludzie. Profesje Akolity, Kapłana i Mniszki z podstawki opisują głównie cudotwórców i kapłanów-wojowników. BN (lub postać) świątynnego, pacyfistę z kultu Vereny czy Shallyi, zbuduj, nie biorąc Talentów bojowych i Inwokacji, a Rozwinięcia przesuwając z WW i US na Zr i Int. Zakonnicy o mistycznym podejściu mogą za to dostać Błogosławieństwo i Inwokację.\n\nPodróżujący kapłan bez broni i cudów zwykle szybko ginie – uprzedź o tym gracza.",
+    "refs": [
+      { "src": "zbawienie2", "page": 189 }
+    ],
+    "see": ["zbawienie2-zycie-shallya", "profesja-kaplan"]
+  }
+]

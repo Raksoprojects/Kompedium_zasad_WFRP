@@ -1,0 +1,508 @@
+[
+  {
+    "id": "zbawienie2-ludowa-lud-i-mozni",
+    "title": "Wiara ludu i wiara możnych",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "kultura", "odgrywanie"],
+    "places": ["imperium"],
+    "summary": "Niemal wszystkie obrzędy wywodzą się z czynów zwykłych ludzi; to prosty lud podtrzymuje kulty, gdy uczeni debatują o naturze bogów. Wioski dodają do wspólnych praktyk własne elementy. Arcykapłani tolerują takie „regionalizmy”, dopóki obrzęd jest zbliżony – **łowcy czarownic** krążą jednak po „bezpiecznych” okolicach, szukając odstępstw, które prowadzą ku Chaosowi.\n- **Lud** prosi o rzeczy proste: deszcz, plony, dzieci, ochronę przed bestiami i wojną. Obrzędy bywają rubaszne i prymitywne – nawet Verenę prosi się o zwyczajne dary.\n- **Możni** proszą o wpływy, przewagę nad rywalami, tytuły i wierność poddanych. Wystawność (kadzidła, ofiary, kaplice pałacowe ze złotem i marmurem) dowodzi zarazem wiary, bogactwa i władzy: im więcej ktoś wyda, tym większej nagrody oczekuje. Krzywo patrzy na to część kapłanów Taala, Rhyi i Vereny; większość pochwala.\n- Obie strony patrzą na siebie z niedowierzaniem, lecz mieszają się podczas świąt – kapłani mówią, że wtedy wszyscy są równi wobec bogów.\n- Święta to okazja do uczt, pokazywania drogich podobizn i darów. Zwykle plebs nie ma wstępu; pobożny (rzadziej szczerze hojny) pan urządza czasem festyn dla poddanych. W Altdorfie możni w urodziny Sigmara wyprawiają publiczne uczty: biedni cieszą się chlebem i piwem, bogaci obdarowują się złotem i klejnotami.",
+    "refs": [
+      { "src": "zbawienie2", "page": 74, "pageEnd": 75 }
+    ],
+    "see": ["religia-bogowie-imperium"]
+  },
+  {
+    "id": "zbawienie2-ludowa-prowincje",
+    "title": "Religie prowincji Imperium – bogowie główni i lokalni",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religia", "bogowie", "geografia", "kultura"],
+    "places": ["imperium"],
+    "summary": "| Prowincja | Najpopularniejsi | Przykłady lokalnych bóstw |\n|---|---|---|\n| Averland | Myrmidia, Sigmar, Shallya, Taal | Altaver (rzeka Aver), Dehagli (krawcy), Margileo (honor), Forsagh (wróżby), Gunndred (kradzież bydła), Sheirrich (wiatr) |\n| Hochland | Sigmar, Shallya, Taal i Rhya, Ulryk | Ahltler (stolarstwo), Lupos (drapieżniki), Oboroch (Góry Środkowe), Shrowl (polowanie), Tahrveg (łucznictwo) |\n| Middenland | Ulryk, Taal | Artho (tradycja), Mroczna Helga (wdowy), Haleth (płodność), Karnos (zwierzyna), Ktharta (jezioro Delb), Rudric (chwała) |\n| Kraina Zgromadzenia | Sigmar | Esmeralda (życie rodzinne), Gaffey (budownictwo), Hiacynt (płodność), Josias (tytoń), Phineas (uprawa ziemi), Quinsberry (przodkowie) |\n| Nordland | Manann, Sigmar, Ulryk | Błękitny Człowiek (niebo), Karog (lasy), Loerk (taniec), Manalt (rybacy), Stovarok (opowieści), Vallich (kowalstwo, szkutnictwo) |\n| Ostermark | Morr, Sigmar, Taal i Rhya, Ulryk | Arvala (stolarka), Eldal (Veldt), Gid (Przełęcz Szczytów), Kavarich (konie), Millavog (taniec), Urvijak (przymrozek) |\n| Ostland | Sigmar | Aach (rzeka Aach i Aachen), Guvaur (byki), Kakarol (konie), Narlog (nieuchronność), Skalor (handel wymienny), Wulfor (jezioro Wolfen) |\n| Reikland | Sigmar, Shallya | Dyrath (płodność), Borchband (przemowy), Furia (słuszny gniew), Dziadek Reik, Händrich (handel), Katya (porażające piękno) |\n| Stirland | Morr, Sigmar, Shallya, Taal | Albaulea (uprawa ziemi), Bylorak (bagno Bylorhof), Ishernos (Ojciec Ziemia), Manhavok (powodzie), Narvorga (płodność), Seppel (zemsta) |\n| Talabekland | Taal i Rhya, Ulryk | Karnos (zwierzyna), Koppalt (Koppens), Renbaeth (prawnicy), Scripsisti (skrybowie), Shadreth (tropienie), Toar (błyskawice) |\n| Wissenland | Sigmar, Taal i Rhya | Ahalt (polowanie, płodność, ofiara), Khirreth (Las Oberstein), Gargali (górnictwo), Mittlmund (strażnik niespokojnych dusz), Söll (słońce), Wendred (służba) |",
+    "refs": [
+      { "src": "zbawienie2", "page": 76 }
+    ],
+    "see": ["religia-bogowie-reiklandu", "zbawienie2-ludowa-pomniejsze-tabela"]
+  },
+  {
+    "id": "zbawienie2-ludowa-pomniejsi-status",
+    "title": "Pomniejsi bogowie – aspekty, herezje i obcy",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "bogowie", "kulty", "kultura"],
+    "places": ["imperium"],
+    "summary": "Obok dziewięciu głównych kultów Imperium czci dziesiątki, jeśli nie setki pomniejszych bóstw. Wiele znanych jest tylko w promieniu kilku kilometrów; czczą je gorliwie małe grupy (często skrycie, gdy bóstwo jest krwawe lub wątpliwe) albo wszyscy, ale tylko w określone święto.\n- Kapłani głównych kultów wiedzą o nich. Nowo odkryte bóstwo starają się uznać za **aspekt** jednego z dziewięciu; zależnie od miejsca i temperamentu ludzi takie włączenie przechodzi albo kończy się ogłoszeniem herezji.\n- Większość to w istocie aspekty, choć czci się je jak osobne istoty. Mieszczanin składa ofiary **Ranaldowi Handlarzowi** po to, by **Ranald Nocny Cień** trzymał się z dala od jego interesów – i nikt nie widzi w tym sprzeczności.\n- Część to **obcy bogowie** przywiezieni przez przybyszów; bywa, że ich kult rośnie. Przykład: **Myrmidia** z południa (o to, czy z Estalii, czy z Tilei, wciąż trwa spór) stała się w Imperium bardzo popularna. Zapewne zdarzy się to znowu, gdy stare przykazania pójdą w zapomnienie – lecz mówienie tego głośno jest herezją.\n- Niektórzy ludzie czczą też bóstwa elfów, krasnoludów i niziołków.",
+    "refs": [
+      { "src": "zbawienie2", "page": 76, "pageEnd": 77 }
+    ],
+    "see": ["religia-bogowie-imperium", "zbawienie2-ludowa-pomniejsze-tabela"]
+  },
+  {
+    "id": "zbawienie2-ludowa-bostwa-natury",
+    "title": "Bóstwa regionalne i bóstwa natury",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "bogowie", "duchy natury", "dzicz", "zaczepki-przygod"],
+    "places": ["imperium"],
+    "summary": "- **Regionalne:** wpływ sięga zwykle kilkudziesięciu kilometrów; wyjątkiem bywają bóstwa dróg i przydrożnych kapliczek. Granica między „prawdziwym” bogiem a Błogosławioną Duszą sprzed wieków jest mglista. Czciciele są żarliwi i często długo muszą przekonywać łowców czarownic, że to pobożność, nie herezja.\n- **Natury** (jeszcze częstsze): jedni mają je za pomniejsze aspekty Taala, Rhyi lub Mananna, inni za duchy brane omyłkowo za bogów albo za pradawne bóstwa o elfich lub krasnoludzkich korzeniach. Wiążą się ze świętymi gajami, pojedynczymi drzewami, jaskiniami i strumieniami. Część to w rzeczywistości nimfy, driady i najady. Czciciel zwykle składa ofiary i im, i Taalowi z Rhyią.\n\nObrzędy mogą brzmieć śmiesznie (np. bóg rzeki chce rocznie dziewiczej maciory, pukli trzech panien i krwi czarnego koguta, inaczej wyleje), ale dla miejscowych są śmiertelnie poważne.\n\n**Zaczepka:** obcy nieświadomie łamie prawo lokalnego bóstwa, a miejscowi postanawiają wyrównać rachunki – nawet składając go w ofierze, raczej za ignorancję niż za celową obrazę.",
+    "refs": [
+      { "src": "zbawienie2", "page": 77 }
+    ],
+    "see": ["zbawienie2-ludowa-pomniejsi-status"]
+  },
+  {
+    "id": "zbawienie2-ludowa-pomniejsze-tabela",
+    "title": "Inne pomniejsze bóstwa – sfery wpływu i ziemie",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religia", "bogowie", "geografia"],
+    "places": ["stary-swiat"],
+    "summary": "Zestawienie obejmuje też bogów innych ras uznawanych przez część ludzi (E – elfy, K – krasnoludy, N – niziołki).\n\n| Prowincja / kraj | Bóstwa (sfera) |\n|---|---|\n| Ostland | Aach (rzeka Aach i Aachen), Guvaur (byki), Kakarol (konie), Skalor (handel wymienny), Ursash (łowcy niedźwiedzi), Wulfor (jezioro Wolfen) |\n| Bretonia, Tilea, Estalia | Affairiche (kupcy), Pani Jeziora (Bretonia); Lucan i Luccina (założyciele Luccini), Mercopio (kupcy) – Tilea; O Prospero (kupcy) – Estalia |\n| Wissenland | Ahalt (łowy, płodność, poświęcenie), Khirreth (Las Oberstein), Millavog (taniec), Mittlmund (strażnik niespokojnych dusz), Söll (słońce) |\n| Hochland | Ahltler (stolarstwo), Lupos (drapieżniki), Oboroch (Góry Środkowe), Shrowl (polowanie) |\n| Stirland | Albaulea (rola), Bylorak (Bagno Bylorhof), Gadd (Góry Krańca Świata), Grungni (kuźnia, K), Manhavok (powodzie), Narvorga (płodność), Seppel (zemsta) |\n| Averland | Altaver (rzeka Aver), Dehagli (krawcy), Gunndred (kradzież bydła), Hyssron (święte kopce), Margileo (honor), Ojciec Kruk (kruki, wrony) |\n| Ostermark | Arvala (stolarka), Eldal (Veldt), Gid (Przełęcz Szczytów), Gorol (strumienie), Kavarich (konie), Styriss (kłusownicy), Urvijak (przymrozek) |\n| Nordland | Błękitny Człowiek (niebo), Karog (lasy), Manalt (rybacy), Stovarok (opowieści), Stromfels (burze), Vallich (kowalstwo, szkutnictwo) |\n| Reikland | Dyrath (płodność), Dziadek Reik (rzeka Reik), Furia (słuszny gniew), Händrich (handel), Klio (historia); Bögenauer (Bögenhafen) |\n| Kislev, Norska | Dazh (ogień, słońce), Kalita (kupcy), Salyak (dobroczynność), Tor (gromy), Ursun (niedźwiedzie) – Kislev; Mermedus (Morze Szponów) – Norska |\n| Kraina Zgromadzenia | Esmeralda (rodzina, N), Gaffey (budownictwo, N), Hiacynt (płodność, N), Josias (tytoń, N), Phineas (rola, N), Quinsberry (przodkowie, N) |\n| Middenland | Haleth (płodność), Ktharta (jezioro Delb), Rudric (chwała), Uutann (dęby) |\n| Talabekland | Ishnernos (duchy ziemi), Karnos (zwierzęta), Koppalt (Koppens), Scripsisti (skrybowie), Shadreth (tropienie), Toar (błyskawice) |\n| Jałowa Kraina; północ Imperium | Haendryk (kupcy); Haleth – Pani Polowania, Król Śniegu (śnieg) |\n| Las Laurelorn (E) | Mathlann (morze), Sarriel (sny), Torothal (deszcz, rzeki) |\n| Wschód Imperium | Gazul (obrońca zmarłych, K) |",
+    "refs": [
+      { "src": "zbawienie2", "page": 78 }
+    ],
+    "see": ["religia-bogowie-reiklandu", "zbawienie2-ludowa-prowincje"]
+  },
+  {
+    "id": "zbawienie2-ludowa-zwyczaje-bostw-1",
+    "title": "Zwyczaje czcicieli: Artho, Borchband, Helga, Forsagh, Gargali, Katya, Loerk",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "bogowie", "przesądy", "odgrywanie", "plotki"],
+    "places": ["imperium"],
+    "summary": "- **Artho Nieporuszony** (Middenland): zrzędliwi starcy noszą kamienne bożki i na widok „postępu” podtykają je winnym; gdy upomnienie nie działa, bożek jest solidną pałką.\n- **Borchband, Głos** (Reikland, Altdorf): prawodawcy moczą jego amulety w winie, by bóg nie nasłał na nich podżegaczy.\n- **Mroczna Helga, Matrona Wdów:** by nie zabrała mężów, żony ubierają zarżnięte zwierzę w ich stroje i porzucają w lesie.\n- **Forsagh, bóg wróżb** (Averland): zakochany pasterz po krótkiej modlitwie bada najbliższe odchody na szlaku – świeże i miękkie znaczą wzajemność, suche i twarde każą szukać gdzie indziej.\n- **Gargali, bóg ukrytej rudy** (Wissenland): górnicy przywiązują wróblowi do nogi karteczkę z symbolem boga i trzymają go w klatce; jeśli zdechnie, nowe złoże jest blisko. Mało kto potwierdza skuteczność.\n- **Katya, Pani Zniewalającego Piękna** (tylko Reikland): panny chowają jej symbole w rzeczach ukochanych, by stali się bezbronni wobec ich wdzięków.\n- **Loerk, Pan Tańca** (Nordland): kurzajki na stopach to jego klątwa. Przeciwnicy tańca rozmnażają je ropuchami i w święta siedzą z uniesionymi bosymi stopami. Podobno to przebrani czciciele Artha z Middenlandu.",
+    "refs": [
+      { "src": "zbawienie2", "page": 79 }
+    ],
+    "see": ["religia-bogowie-reiklandu", "zbawienie2-ludowa-pomniejsze-tabela"]
+  },
+  {
+    "id": "zbawienie2-ludowa-zwyczaje-bostw-2",
+    "title": "Zwyczaje czcicieli: Narlog, Renbaeth, Shaback, Sheirrich, Tahrveg, Wendred",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "bogowie", "przesądy", "odgrywanie"],
+    "places": ["imperium"],
+    "summary": "- **Narlog Nieuchronny** (Ostland): „dar Narloga” to śmierć, podatki, wzgarda kobiet i to, co się dzieje, gdy zostawisz Averlandczyka samego z owcą.\n- **Renbaeth Przebiegły**, patron prawników (Talabekland): „płacić cenę Renbaetha” to dać się złupić bez cienia sympatii przy zawieraniu lub wypełnianiu umowy – od stawek prawników z Talabheim.\n- **Shaback, bóg mokradeł:** czczony na Przeklętych Bagnach; poza nimi jego imię to przekleństwo, mamrotane po wdepnięciu w coś paskudnego.\n- **Sheirrich, Utracony Wiatr** (Averland): na brzydki zapach wołają „Utracony Wiatr Sheirricha!”; kto krzyknie ostatni, uchodzi za sprawcę – ku uciesze reszty.\n- **Tahrveg, Bystra Strzała:** dawniej łucznicy ofiarowali mu palec; w ostatniej Inwazji Chaosu ze strachu ucięli tyle palców, że nie utrzymywali łuków. Dziś dar jest symboliczny – zanurzenie palca we własnym moczu dla celności. Dziewczęta chichoczą, że pomaga też przy strzelaniu z innego łuku.\n- **Wendred, bóg obowiązku i służby** (Wissenland): o kimś z ważnym zadaniem mówi się, że „niesie ciężar Wendreda”.",
+    "refs": [
+      { "src": "zbawienie2", "page": 79 }
+    ],
+    "see": ["zbawienie2-ludowa-pomniejsze-tabela"]
+  },
+  {
+    "id": "zbawienie2-ludowa-przodkowie",
+    "title": "Kult przodków u ludzi, krasnoludów, niziołków i elfów",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "rodzina", "obyczaje", "krasnoludy", "niziołki", "elfy"],
+    "places": ["imperium", "wissenland", "averland", "ostermark"],
+    "summary": "Niemal każdy dom w Starym Świecie ma kapliczkę lub kąt z pamiątkami po przodkach; wzywa się ich razem z bogami o pomyślność i plony. Sławnych przodków woła się po imieniu. Najbogatsi możni stawiają im kaplice rywalizujące ze świątyniami, co pobożni mają za pychę.\n- **Sąsiedzi krasnoludów** (Wissenland, wschodni Averland, Ostermark) przesadzają i słyszą zarzut, że czczą zmarłych bardziej niż żywych bogów. Krasnoludy to szanują – dzięki temu obie rasy dobrze żyją obok siebie – choć dziwią się, jak można spamiętać tylu przodków krótko żyjących ludzi.\n- **Niziołki** rzadko budują kaplice; wolą pieśni i przypowieści. Dzieci muszą recytować imiona krewnych jak najdalej wstecz (lekcja ważna i nudna).\n- **Elfy** darzą przodków głębokim szacunkiem, ale nie czczą ich jak ludzie: długo żyją obok pradziadków, a zmarłego żegnają pogodnie pieśnią i wierszem. Ludzie patrzą na to krzywo, krasnoludy mają to za niestosowne i godne pogardy.",
+    "refs": [
+      { "src": "zbawienie2", "page": 79, "pageEnd": 80 }
+    ],
+    "see": ["dpg-czczenie-przodkow"]
+  },
+  {
+    "id": "zbawienie2-ludowa-duchy-przodkow",
+    "title": "Duchy przodków w grze – porada dla MG",
+    "category": "mg",
+    "kind": "lore",
+    "tags": ["porady mg", "duchy", "rodzina", "prowadzenie gry"],
+    "places": ["imperium"],
+    "summary": "Skoro rodzina tyle znaczy, gracze chętnie wychwalają rodowody swoich Bohaterów. Niektórzy BG mogą jednak dźwigać nieusuwalne **przewiny przodków**, kładące cień na całym rodzie.\n\nO wielu przodkach mówi się w przenośni, że „nawiedzają” żywych – czasem to smutna prawda: duchy, zjawy i inni nieumarli odwiedzają krewnych. To rzadkie, ale możliwe, że Bohater nawiąże kontakt z duchem przodka. MG może to rozegrać różnie: najmocniej – pełnym objawieniem, lecz wystarczy też coś subtelnego, jak szept na wietrze lub w głowie postaci.\n\nDla stałej więzi z duchem służy Talent **Duch przodka** z tabelą k100.",
+    "refs": [
+      { "src": "zbawienie2", "page": 80 }
+    ],
+    "see": ["zbawienie2-ludowa-przodkowie", "zbawienie2-talent-duch-przodka"]
+  },
+  {
+    "id": "zbawienie2-ludowa-przesady-natura",
+    "title": "Przesądy w Imperium",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["przesądy", "obyczaje", "odgrywanie", "prowadzenie gry"],
+    "places": ["imperium"],
+    "summary": "W świecie magów, demonów i mutantów mieszkańcy są przesądni z wyboru lub konieczności: mamroczą modlitwę po przejściu przez cień zarażonego, sypią sól przez ramię. Przesądy dotyczą wszystkiego – losu, uroków, łask; większość jest prastara i nikt nie pamięta ich początków, co w niczym nie przeszkadza.\n- Ciężkie, brutalne życie sprawia, że każde zdarzenie czyta się przesądnie, często z cynicznym, paranoicznym skrzywieniem. Gracze powinni to odgrywać.\n- **Wykształceni** są jeszcze gorsi: udowadniają ciemnym masom fałsz ich wierzeń w najgorszych momentach – a i tak sami mają przesądy.\n- „Przeklętego” przez złamanie zabobonu często „leczy” inny przesąd. Całe rzesze znachorów i kiepskich guślarzy (nie mylić z profesją Guślarz) sprzedają porady i ingrediencje. Żadna metoda naprawdę nie działa, ale MG może i powinien podsuwać te najbardziej cudaczne.",
+    "refs": [
+      { "src": "zbawienie2", "page": 81 }
+    ],
+    "see": ["zbawienie2-ludowa-przesady-lista", "zbawienie2-ludowa-magia-zabobon"]
+  },
+  {
+    "id": "zbawienie2-ludowa-magia-zabobon",
+    "title": "Magia a zabobon – pomniejsze klątwy przesądów",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["przesądy", "magia", "przekleństwa", "porady mg", "zasada opcjonalna"],
+    "places": ["imperium"],
+    "summary": "Uczeni i magistrowie spierają się, czy magia działa dzięki przesądom ludu, czy lud jest przesądny przez magię; najmądrzejsi uważają, że prawda leży pośrodku. Wiele zabobonów wyrosło z próżnych słów czarodzieja, po których Wiatry Magii naprawdę się skręciły. Zwykli ludzie nie odróżniają czarów od przesądu – kłopot dla tych, którzy z magii żyją.\n- **Tylko MG** decyduje, czy zabobon w ogóle działa. Odpowiednia czynność w odpowiednim czasie może dać drobny modyfikator do testu, trzymać kogoś na dystans albo sprowadzić pomniejszą klątwę – podobnie jak błogosławieństwo lub Wróżba Losu.\n- Pomniejsza klątwa nie zabija, nie szpeci straszliwie i nie budzi grozy; w najgorszym razie daje **−10** do jednego testu. Tu magia góruje nad przesądem.\n- Prawdziwie groźne klątwy chronią stare grobowce i ruiny.\n- Magistrowie nie potrafią wywołać efektów zabobonami (może przez więź z Wiatrami), ale zabobonne zachowania **działają na** magistrów, guślarzy, czarowników i innych adeptów, bo większość przesądów ma chronić przed magią.",
+    "refs": [
+      { "src": "zbawienie2", "page": 81, "pageEnd": 82 }
+    ],
+    "see": ["zbawienie2-ludowa-przesady-natura", "zbawienie2-ludowa-zle-oko"]
+  },
+  {
+    "id": "zbawienie2-ludowa-zle-oko",
+    "title": "Złe Oko – klątwa i sposoby na nią",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["przesądy", "przekleństwa", "pech", "plotki"],
+    "places": ["stary-swiat"],
+    "summary": "Większość Staroświatowców lęka się Złego Oka i przypisuje mu każdy pech: robaki w jedzeniu, piwo o smaku błota, nieudane skradanie, machanie mieczem jak cepem (i złe rzuty). Ofiara zwykle nie wie, kto i za co.\n- Rzuca je spojrzenie (zaszłe bielmem oko staruchy, nienawistny wzrok skrzywdzonej kobiety), ale też **znak**: wydrapany na futrynie, narysowany w błocie, wyrzeźbiony w glinie i podłożony do kieszeni.\n- **Zdejmowanie** to pokaz niedorzeczności: nago, wysmarowany łajnem, biegać z uniesionymi rękami, by przenieść urok na kolejnego głupca; zjeść oczy dziewięciu świń i zwymiotować do cna; najczęściej – zadośćuczynić temu, kto rzucił klątwę (choć można wtedy dostać drugą).\n- **Zapobieganie** jest najlepsze: przesądni otaczają się drobiem, bo kury wytrzymają każde spojrzenie (paranoicy z kurczętami pod pachami to częsty widok w zaściankach). Niektórzy się nawet oślepiają – bez oczu nie da się oberwać.",
+    "refs": [
+      { "src": "zbawienie2", "page": 82, "pageEnd": 83 }
+    ],
+    "see": ["zbawienie2-ludowa-magia-zabobon"]
+  },
+  {
+    "id": "zbawienie2-ludowa-przesady-lista",
+    "title": "Przykładowe przesądy z Imperium",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["przesądy", "obyczaje", "odgrywanie", "plotki"],
+    "places": ["imperium"],
+    "summary": "Większość jest niegroźna, lecz celowe łamanie niektórych może ściągnąć miano heretyka lub czarownika. Do losowania lub wyboru:\n- Kruk siadający na świeżym grobie: dusza odeszła spokojnie do Morra.\n- Nadepnięcie na cień zarażonego – straszny pech. Znalezioną monetę wydaj na ryzyko. Nie siadaj po ślepej stronie jednookiego.\n- Przysięga Sigmarowi przy uderzaniu młotem o metal wiąże solidnie; dzwony, gong i bicie w metal płoszą Chaos.\n- Buty zmarłego: nie wiąż sznurówek do następnej pełni, bo wróci.\n- Czarny kot przez drogę: Ranald patrzy; dwa koty: zagłada blisko. Gobliny nie atakują w czasie pełni.\n- Gnijące w kieszeni jabłko wyciąga złe wapory. Muczące po ciemku krowy wróżą mroczny dzień.\n- Przysięga na rozdrożach to wielki ciężar. Trzy razy wypowiedziane na siedząco imię przywołuje osobę.\n- Włosy i paznokcie pal lub zakop, bo użyje ich wiedźma. Potarcie brzucha pijanego niziołka daje szczęście nazajutrz.\n- Kto pyta o bliznę, musi wysłuchać całej historii. Zsiadłe mleko rozlane po obejściu chroni przed zarazą.\n- Sadza na świeżej mące: śmierć blisko. Wiedźmy kryją się w porzuconych studniach.\n- Zabiłeś pijanego – wylej mu kufel, bo wróci po swój. Spadająca szyszka w głowę: ożenek za rok.\n- Starych wioseł nie pal, tylko rzuć do wody (gniew Mananna). Piwo z włosem z krasnoludzkiej brody chroni ludzi przed chorobami.\n- Szczęściarz: koń karawanu je mu jabłko z ręki. Ukąszenie węża pocieraj złotem. Spalony chleb zaprasza pożar.",
+    "refs": [
+      { "src": "zbawienie2", "page": 82 }
+    ],
+    "see": ["zbawienie2-ludowa-przesady-natura"]
+  },
+  {
+    "id": "zbawienie2-ludowa-roznice-zwyczajow",
+    "title": "Różnice w zwyczajach religijnych i czujność łowców",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "kultura", "łowcy czarownic", "podróż"],
+    "places": ["imperium"],
+    "summary": "Większość Staroświatowców nie oddala się od rodzinnej wsi dalej niż kilka kilometrów, więc zwyczaje religijne różnią się nawet między sąsiednimi miejscowościami. Podróżnicy to akceptują, póki obrzęd nie jest bluźnierczy i nie odbiega zbyt mocno od tego, co znają.\n\nZwykle różnice są drobne: na święto wiosny w mieście wpina się kwiaty we włosy, w pobliskiej wiosce nosi się wieńce na szyi. Czasem jednak coś razi przybysza tak, że – zależnie od jego wiary i otwartości – uzna to za herezję.\n\n**Łowcy czarownic** niechętnie godzą się z tym, że w tak wielkim Imperium jednej wersji praktyk być nie może. Gdy izolowana społeczność zbyt mocno odbiega od normy, plotki i zgorszenie podróżnych szybko docierają do ich uszu.",
+    "refs": [
+      { "src": "zbawienie2", "page": 83 }
+    ],
+    "see": ["zbawienie2-ludowa-lud-i-mozni"]
+  },
+  {
+    "id": "zbawienie2-ludowa-modlitwy-na-co-dzien",
+    "title": "Drobne modlitwy i aforyzmy w mowie codziennej",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "modlitwa", "język", "odgrywanie", "prowadzenie gry"],
+    "places": ["imperium"],
+    "summary": "Przeciętny mieszkaniec wypowiada dziennie dziesiątki drobnych modlitw, podziękowań i błogosławieństw, gorliwy – setki. Większość ledwie to zauważa: zwroty te tworzą sporą część mowy potocznej.\n\nFrazy zmieniają się między prowincjami, a nawet w obrębie miasta miewają odcienie znaczeń. Dlatego ktoś w **przebraniu** może zdradzić pochodzenie, stan lub wykształcenie, mówiąc niewłaściwą formułę niewłaściwej osobie.\n\n**Porada:** MG powinien zachęcać graczy do wymyślania własnych religijnych powiedzonek i używania ich w grze.",
+    "refs": [
+      { "src": "zbawienie2", "page": 83 }
+    ],
+    "see": ["religia-drobne-modlitwy", "zbawienie2-ludowa-aforyzmy"]
+  },
+  {
+    "id": "zbawienie2-ludowa-uswiecone-imiona",
+    "title": "Uświęcone imiona kapłanów",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "imiona", "kapłani", "religijne", "odgrywanie"],
+    "places": ["stary-swiat"],
+    "summary": "Ludzie noszą kilka imion (przydomki, zdrobnienia, tajne imiona zakonów). Kapłani i magistrowie zgadzają się, że imię ma moc: kto je zna, częściowo panuje nad osobą; wiele obrzędów i czarów wymaga imienia celu.\n- W niemal każdym kulcie wierny dostaje nowe imię przy wyniesieniu na akolitę, kapłana i arcykapłana (gdzie taki podział istnieje).\n- **Ranald:** dwa lub więcej imion na każdym stopniu – jedno wśród współwyznawców, inne do samotnej modlitwy; zwykle któreś jest sprośne.\n- **Verena:** zamiast uświęconego imienia przyjmuje się tytuł.\n\nGracz wybierający profesję religijną powinien też wybrać imię kultowe. Zależnie od wyznania bywa prawie nieużywane albo całkiem zastępuje stare, zwłaszcza wśród współbraci.",
+    "refs": [
+      { "src": "zbawienie2", "page": 84 }
+    ],
+    "see": ["zbawienie2-ludowa-gesty-ranalda"]
+  },
+  {
+    "id": "zbawienie2-ludowa-gesty-manann-morr",
+    "title": "Gesty religijne: Manann i Morr",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "odgrywanie", "manann", "kult morra"],
+    "places": ["stary-swiat"],
+    "groups": ["kult-mannana", "kult-morra"],
+    "summary": "Gestami i pozdrowieniami wierni witają się i żegnają; każdy kult ma też znaki znane tylko swoim.\n\n**Manann** (gesty marynarskie):\n- salut prostą dłonią od skroni, szybko oderwaną – szacunek dla oficerów i dla boga;\n- po pechu: splecione dłonie na wysokości pasa i wzrok w ziemię;\n- w głębokiej modlitwie ręka nad głową z uniesionym palcem wskazującym łowi podmuchy, by odczytać wolę boga; długość trzymania to próba krzepy i woli;\n- klaśnięcie (jak uderzenie fali) oznacza dezaprobatę.\n\n**Morr:**\n- **„Całun Morra”:** otwarta dłoń przesuwana z góry na dół przed twarzą, jak zamykanie oczu zmarłego. Lud używa go wobec zmarłych bliskich, życząc im bezpiecznej drogi; w innej sytuacji przynosi pecha, bo przyciąga uwagę Morra do wykonującego;\n- ręce splecione za plecami: „zostaw mnie, rozmyślam o życiu i śmierci”;\n- ręce przed siebie, dłońmi w dół: porzuć tę sprawę – jest sporna, martwa albo lepiej jej nie ruszać.",
+    "refs": [
+      { "src": "zbawienie2", "page": 84 }
+    ],
+    "see": ["kult-mannana-opis", "kult-morra-opis"]
+  },
+  {
+    "id": "zbawienie2-ludowa-gesty-myrmidii",
+    "title": "Gesty religijne: Myrmidia",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "odgrywanie", "myrmidia"],
+    "places": ["estalia", "tilea", "imperium"],
+    "groups": ["kult-myrmidii"],
+    "summary": "- **Pozdrowienie słońca:** otwarte dłonie na wysokości piersi, stopniowo rozkładane palce – promienie, typowy znak kultu.\n- W głębokiej medytacji: zamknięte oczy i tak rozłożone dłonie przed czołem, w nadziei na oświecenie.\n- **Estalia:** klepnięcie się po karku – „czuję się zdradzony”. **Tilea:** skłon ku zachodowi – bezradność.\n- **Salut wojskowy** (jak w armiach Imperium): zaciśnięta pięść przed sercem, przedramię równolegle do ziemi.\n- **Głęboka aprobata:** zaciśnięte pięści na brzuchu; wśród wiernych to poważny, choć dość potoczny wyraz szacunku.\n- Między wyznawcami: położenie wierzchu dłoni na głowicy miecza to osobiste, subtelne „nie podoba mi się to”.",
+    "refs": [
+      { "src": "zbawienie2", "page": 84, "pageEnd": 85 }
+    ],
+    "see": ["kult-myrmidii-opis"]
+  },
+  {
+    "id": "zbawienie2-ludowa-gesty-ranalda",
+    "title": "Gesty religijne: Ranald",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "odgrywanie", "ranald", "pech"],
+    "places": ["imperium"],
+    "groups": ["kult-ranalda"],
+    "summary": "- **Powitanie Ranalda** zna każdy: skrzyżowany palec wskazujący i środkowy prawej dłoni, używany codziennie na szczęście i przeciw złemu losowi.\n- Skrzyżowane za plecami „ukrywają” kłamstwo; pokazane jawnie oznaczają szczerą prawdę.\n- **Wyznawcy w sekrecie** rozpoznają się, krzyżując palce **lewej** dłoni – dla obcych to wyjątkowo pechowy gest.\n- Skrzyżowane palce wystawione komuś przed twarz to śmiertelna zniewaga i pewna bójka.\n- Przysięgę składa się, zahaczając palce wskazujące.\n- W wielkiej potrzebie krzyżują palce obu rąk i stóp – im więcej, tym lepiej na pecha.\n- „Chód” palcem wskazującym i środkowym prawej po wnętrzu lewej dłoni: nadchodzą dziwne wydarzenia.\n- Przeciągnięcie wierzchem dłoni po podbródku w pechowej serii: „dostałem nauczkę, niech szczęście wróci”.",
+    "refs": [
+      { "src": "zbawienie2", "page": 85 }
+    ],
+    "see": ["kult-ranalda-opis"]
+  },
+  {
+    "id": "zbawienie2-ludowa-gesty-shallyi",
+    "title": "Gesty religijne: Shallya",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "odgrywanie", "shallya"],
+    "places": ["imperium"],
+    "groups": ["kult-shallyi"],
+    "summary": "- **Pozdrowienie:** kreślenie serca na piersi, zwykle z pochyloną głową.\n- Dotknięcie ust dwoma palcami i wyciągnięcie ich ku drugiej osobie – bezbrzeżny szacunek i podziw.\n- Opiekun konającego trzyma jedną dłoń na jego sercu, drugą na swoim: współczucie i nadzieja, że Shallya przyjmie łaskawie ciało i duszę.\n- **Klepnicy** – mała grupa, która przy powitaniu wymierza sobie policzek, by ukazać cierpienie bogini; wielu uważa ich za śmiesznych.",
+    "refs": [
+      { "src": "zbawienie2", "page": 85 }
+    ],
+    "see": ["kult-shallyi-opis"]
+  },
+  {
+    "id": "zbawienie2-ludowa-gesty-sigmara",
+    "title": "Gesty religijne: Sigmar",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "odgrywanie", "sigmar"],
+    "places": ["imperium"],
+    "groups": ["kult-sigmara"],
+    "summary": "- **„V” dwuogoniastej komety:** lewa dłoń na piersi, prawa wyciągnięta na wysokości twarzy, zaciśnięta, z dwoma wyprostowanymi palcami. **Odwrócone** (dłoń celuje w twarz wykonującego, nie w pozdrawianego) obraża wrogów Sigmara – ulubione u bezczelnych młodzieńców.\n- **Znak młota** (ochronny): palcem od pępka do linii „V” obojczyków, potem prawa i lewa strona piersi. Często jako tarcza przed Chaosem.\n- Szukając przewodnictwa, przesuwa się „V” z palców przed oczami – może za pierwszym razem coś umknęło.\n- Uderzenie pięścią o pięść: gniew. Pięścią w otwartą dłoń: wezwanie do opanowania.",
+    "refs": [
+      { "src": "zbawienie2", "page": 85, "pageEnd": 86 }
+    ],
+    "see": ["kult-sigmara-opis"]
+  },
+  {
+    "id": "zbawienie2-ludowa-gesty-taala-rhyi",
+    "title": "Gesty religijne: Taal i Rhya",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "odgrywanie", "kult-taala", "kult rhyi"],
+    "places": ["imperium"],
+    "groups": ["kult-taala", "kult-rhyi"],
+    "summary": "- **„Korzenie, pień i gałęzie”:** szybkie klepnięcie ud, piersi i ramion – na szczęście w drodze przez domenę Taala lub gdy potrzeba jego pomocy.\n- Samo klepanie ud to w całym Imperium subtelna (u obu płci) propozycja intymnego zbliżenia; w wyższych sferach uchodzi za wulgarną.\n- **Wierni Rhyi** całują się po dłoniach i przykładają je sobie do policzków – bardzo intymne powitanie, tylko dla bliskich i współwyznawców.\n- Zamknięcie czyjegoś palca wskazującego w dłoniach: u kapłanów głębokie zrozumienie i współczucie; poza kultem odczytywane jako sprośna propozycja.",
+    "refs": [
+      { "src": "zbawienie2", "page": 86 }
+    ],
+    "see": ["kult-taala-opis"]
+  },
+  {
+    "id": "zbawienie2-ludowa-gesty-ulryka",
+    "title": "Gesty religijne: Ulryk",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "odgrywanie", "ulryk", "bitwy"],
+    "places": ["middenland"],
+    "groups": ["kult-ulryka"],
+    "summary": "- **Znak „U”:** kciuk przyciska środkowy i serdeczny palec, sterczą wskazujący i mały. Przed bitwą i na powitanie współwyznawców; **odwrócony** to złowieszcza groźba dla wrogów. Uczeni widzą podobieństwo do znaku sigmarytów – oba zapewne pochodzą od jednego pradawnego plemienia.\n- U prymitywniejszych: rozchylone szczęki (jak wilk obnażający kły) to brak szacunku, często z gardłowym warkotem.\n- Kiwanie palcem lub tupanie: przychylność dla dobrego pomysłu.\n- Zamknięcie oczu: głębokie zaufanie.\n- Mała grupa zawiera pakty, gryząc dłonie do krwi i mieszając ją uściskiem.",
+    "refs": [
+      { "src": "zbawienie2", "page": 86 }
+    ],
+    "see": ["kult-ulryka-opis"]
+  },
+  {
+    "id": "zbawienie2-ludowa-gesty-vereny",
+    "title": "Gesty religijne: Verena",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "odgrywanie", "kult vereny", "sądy"],
+    "places": ["imperium"],
+    "groups": ["kult-vereny"],
+    "summary": "Gestów używają zwłaszcza w debatach i przy obronie przed sądem.\n- **Powitanie „szale”:** złączone dłonie przy pasie rozkładane na boki – waga Sprawiedliwości.\n- Lewa dłoń prosta, zwrócona w dół: dezaprobata. Prawa prosta, zwrócona w górę: aprobata.\n- Ciche poklepywanie gardła: „proszę o głos”; z jednoczesnym głaskaniem ucha: „druga osoba powinna zamilknąć”.\n- Pociągnięcie za podbródek: „ktoś kłamie”.\n- Wielu zamyka oczy przed wydaniem osądu – ślepa sprawiedliwość.",
+    "refs": [
+      { "src": "zbawienie2", "page": 86 }
+    ],
+    "see": ["kult-vereny-opis"]
+  },
+  {
+    "id": "zbawienie2-ludowa-aforyzmy",
+    "title": "Religijne aforyzmy i powiedzenia",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religia", "język", "odgrywanie", "przekleństwa"],
+    "places": ["imperium"],
+    "summary": "| Kult | Powiedzenie | Znaczenie |\n|---|---|---|\n| Taal i Rhya | „Na ziemię, drzewo i kość!” | typowa przysięga |\n| Taal | „Masz sztywne rogi Taala!” | zachowujesz się niestosownie |\n| Shallya | „Obyś mogła skosztować nektaru Shallyi” | błogosławieństwo dla brzemiennej |\n| Shallya | „Zawsze już powinnam płakać nad twym brzemieniem” | współczucie, zwłaszcza dla chorych |\n| Shallya | „Jej serce jest puste” | o straszliwym cierpieniu |\n| Shallya | „Z wyschniętymi oczami” | o kimś bez litości |\n| Sigmar | „Ja jestem metalem, Sigmar jest młotem” | oddanie bogu |\n| Sigmar | „Podług światła gwiazdy” | o złowieszczych lub zapowiedzianych zdarzeniach |\n| Sigmar | „Podążam drogą na wschód” | przywołanie odwagi |\n| Morr | „Niech kruki na tobie wylądują” | niech śmierć twa będzie łagodna |\n| Morr | „Zerwał czarną różę” | niedawno zmarł |\n| Morr | „Pielęgnuj swój Ogród” | otarłeś się o śmierć |\n| Myrmidia | „Podążaj za Orłem, nie za Wieżą” | użyj rozsądku |\n| Myrmidia | „Strzała zawsze trafia w cel” | odpowiedź na budzące grozę objawienie |\n| Ranald | „Idź i utnij łapę czarnemu kotu!” | powodzenia |\n| Ranald | „Ze skrzyżowanymi palcami” | osoba niegodna zaufania |\n| Ranald | „Niech Ranald cię zaszczyci” | przekleństwo |\n| Ulryk | „To nie ujadają małe pieski” | nadciąga śmiertelne niebezpieczeństwo |\n| Ulryk | „Zimny ogień ujawnia wszystko” | mów prawdę |\n| Ulryk | „Słowo sigmaryty” (rzadkie) | kłamstwo |\n| Verena | „Mów prawdę” – „Bądź prawdą” | pożegnanie, na dwa głosy |\n| Verena | „Trudna materia” | ostrzeżenie przed skrajnym stanowiskiem |",
+    "refs": [
+      { "src": "zbawienie2", "page": 85 }
+    ],
+    "see": ["religia-drobne-modlitwy", "zbawienie2-ludowa-modlitwy-na-co-dzien"]
+  },
+  {
+    "id": "zbawienie2-wiara-znamiona",
+    "title": "Rytualne tatuaże, piętna i blizny",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "religijne", "odgrywanie", "przedmioty"],
+    "places": ["imperium"],
+    "summary": "Być wiernym to nie tylko chodzić do świątyń: nosi się właściwy strój, odmawia właściwe modlitwy i ma ołtarzyki – nie one czynią pobożnym, lecz wynikają z wiary.\n- **Znakowanie ciała** (tatuaże, piętna, blizny, kolczyki) praktykują niemal wszyscy: marynarze, kapłani, żołnierze, magistrowie, szlachta. Talizman można ukraść, ołtarz rozbić, a tatuaż usuwa tylko śmierć albo nóż.\n- Widoczne znamiona noszą najczęściej wyznawcy **Mananna, Sigmara, Taala, Rhyi i Ulryka**; ukrywają je lub mają ich mało wyznawcy **Morra, Ranalda, Shallyi i Vereny**; u myrmidian bywa różnie – od żadnych po pokrycie od stóp do głów.\n- Tatuażyści są w każdym większym mieście; niektórzy traktują to jak służbę i biorą najwyżej za materiały. Dla wielu samo nadanie znaku to **obrzęd przejścia**.\n- **Piętnowanie** – barbarzyńskie, głównie na dalekiej północy: żołnierze, najemnicy, zwłaszcza ulrykanie, dowodzą odwagi i panowania nad bólem.\n- **Skaryfikacja** – w nacięcia wciera się popiół, atrament lub zioła.",
+    "refs": [
+      { "src": "zbawienie2", "page": 86, "pageEnd": 87 }
+    ],
+    "see": ["zbawienie2-wiara-znamiona-lokalizacja", "zbawienie2-wiara-odziez"]
+  },
+  {
+    "id": "zbawienie2-wiara-odziez",
+    "title": "Odzież rytualna wiernych",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "religijne", "odgrywanie", "przedmioty"],
+    "places": ["imperium"],
+    "summary": "Odzieży nie produkuje się masowo, więc strój wiele mówi; od członków kultu wymaga się typowych szat i dodatków.\n- Najpraktyczniejsza jest **szata** – choćby zgrzebna, z porządnie wykonanym przodem. Jasne kolory są drogie; kapłani **Shallyi i Vereny** wydają niemal wszystko na jak najbielsze szaty.\n- **Taal, Rhya, Ulryk:** praktyczne codzienne ubrania, na okazje zieleń, brąz i rdza; kilka rytuałów wymaga nagości. **Sigmar, Ulryk:** szaty łączone z pancerzem – wierni zawsze gotowi do walki.\n- **Święta:** kostiumy, wstążki, maski. Szlachta popisuje się drogimi tkaninami i wyznacza modę; biedni oszczędzają cały rok i stroją się kwiatami i skrawkami.\n- Gorliwi noszą dziwy: kapłani Vereny po tuzinie ksiąg na plecach, mannanici na północy ryby na głowie, inni padlinę o symbolice znanej tylko sobie (zakonnik z Obersreiku przykleił sobie do łysiny żywego warchlaka jako „cud”).\n- Uzdolnieni kapłani noszą **pacynki**, by dawać moralne przedstawienia tam, gdzie dzieje się zło – na ziemiach Chaosu zostają z nich tylko strzępy.\n- Uliczni kaznodzieje noszą tablice z tekstami lub przybite kawałki mięsa (w Wissenlandzie modna szynka), pienią się i miotają nieprzyzwoite pokuty.",
+    "refs": [
+      { "src": "zbawienie2", "page": 87, "pageEnd": 88 }
+    ],
+    "see": ["zbawienie2-wiara-ubior-tabela", "zbawienie2-wiara-talizmany"]
+  },
+  {
+    "id": "zbawienie2-wiara-talizmany",
+    "title": "Talizmany wiernych",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "religijne", "przedmioty", "odgrywanie"],
+    "places": ["imperium"],
+    "summary": "- Od prostych naszyjników po ogromne przedmioty ciągnięte po ziemi. Wierni są o nie skrajnie zaborczy i oddają tylko, gdy uznają to za wolę boga.\n- Czciciele bogów wojny (Sigmar, Ulryk) biorą talizmany do bitwy, ryzykując ich zniszczenie.\n- **Reguła:** im większy, cięższy i boleśniejszy talizman, tym bardziej fanatyczny właściciel. Mimo dziwacznego widoku większość ludzi reaguje szacunkiem, nie drwiną.\n- Talizmany nie mają żadnej mocy poza świadczeniem o wierze, chyba że MG postanowi inaczej; magiczne powinny być wyjątkową rzadkością.\n- **Uszkodzenia:** drobiazgom na ciele (filakterie, kolczyki, naszyjniki) nic nie grozi. Dużym (posążki, księgi na tyczkach) MG może przyznać Żywotność i Punkty Zbroi – pamiętając, że nie robiono ich do walki.",
+    "refs": [
+      { "src": "zbawienie2", "page": 88 }
+    ],
+    "see": ["zbawienie2-wiara-talizmany-tabela", "zbawienie2-wiara-talizmany-wytrzymalosc"]
+  },
+  {
+    "id": "zbawienie2-wiara-oltarzyki",
+    "title": "Ołtarzyki domowe",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "obyczaje", "religijne", "odgrywanie"],
+    "places": ["imperium"],
+    "summary": "Niemal każdy dom w Imperium ma ołtarzyk, w środku lub tuż obok.\n- **Ubodzy:** mała ręcznie robiona ikona na półce, z darami miłymi bogu; kilka kwiatów dla Rhyi albo stary młot ze śmietniska kuźni dla Sigmara wystarczy.\n- **Możni i arcykapłani:** drogie metale, rzadkie drewno, mistrzowskie obrazy, posągi i mozaiki.\n- To miejsce modlitwy rodziny lub samotnika, zwykle zdobione najlepszymi rzeczami w obejściu. Większość ma ołtarzyki kilku bogów i jedne traktuje lepiej od innych.\n- **Zaniedbanie** ołtarzyka jest pechowe i niemądre – pokazuje stosunek do boga.\n- Kulty zachęcają do ich utrzymywania; czasem dają biednym materiały, proste bożki lub obrazy tanio albo za darmo.",
+    "refs": [
+      { "src": "zbawienie2", "page": 88, "pageEnd": 91 }
+    ],
+    "see": ["zbawienie2-wiara-oltarzyki-tabela"]
+  },
+  {
+    "id": "zbawienie2-blogoslawione-dusze",
+    "title": "Błogosławione Dusze – święci Imperium",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "bogowie", "religijne", "kulty", "legendy"],
+    "places": ["imperium"],
+    "summary": "Tak jak śmiertelnik Sigmar został bogiem, tak wielu ludzi, którzy wykazali niezwykłą pobożność i siłę woli, czci się niemal jak półbogów. Nazywa się ich **Błogosławionymi Duszami** albo (zamiennie) świętymi. Najbardziej czci ich własny kult, ale szanuje większość Staroświatowców; bywa, że to, kto dla jednych jest Błogosławioną Duszą, dla innych jest heretykiem.\n\nKandydat musi okazać niezachwianą wiarę, siłę w przeciwnościach i zwykle znamiona męczeństwa. Kulty wybierają według siebie:\n- **Sigmar, Ulryk:** kapłani-wojownicy, wodzowie i wierni polegli wbrew przytłaczającej przewadze;\n- **Shallya:** ci, którzy przedkładali cudze życie nad własne;\n- **Verena:** najbardziej szanowani uczeni i mówcy;\n- **Manann:** najtwardsze wilki morskie.\n\nTworzą pomniejsze panteony pod patronatem bogów, każda od czegoś: obrony dzieci, śmierci w boju, ogniska domowego, dobrobytu skrybów i tysięcy spraw, czasem absurdalnie wąskich. Większość jest znana współwyznawcom, lecz modlą się do nielicznych.",
+    "refs": [
+      { "src": "zbawienie2", "page": 91, "pageEnd": 93 }
+    ],
+    "see": ["zbawienie2-blogoslawione-kanonizacja", "zbawienie2-blogoslawione-inne"]
+  },
+  {
+    "id": "zbawienie2-blogoslawiony-brat-szal",
+    "title": "Brat Szal – rzeźbiarz kruków z Nuln",
+    "category": "lore",
+    "kind": "bn",
+    "tags": ["bn", "kult morra", "legendy", "kryminał"],
+    "places": ["nuln"],
+    "groups": ["kult-morra"],
+    "summary": "Akolita w Ogrodach Morra w Nuln sprzed około trzystu lat, o niezwykłym talencie do nagrobków. Kładł na grobach godnych zmarłych kruki z obsydianu jak żywe; z czasem prawie przestał mówić, przyglądał się nowym zwłokom, a nocą rzeźbił zmarłego tak, jak wyglądał w chwili śmierci. Morryci uznali to za natchnienie.\n\nZginął, rzeźbiąc kobietę wyłowioną z rzeki: statua roztrzaskana, głowa zmiażdżona jednym z kruków. Gdy kapłani spierali się o mordercę, wszystkie obsydianowe kruki ożyły i poderwały się, skrzecząc „**Rudolf**”. Kapłan Rudolf, który nocami mordował młode kobiety w slumsach, przyznał się: Szal wyrył jego imię na głowie posągu.\n\nMała statua Szala stoi pośrodku Ogrodów; co miesiąc stado kruków siada na niej i wrzeszczy imię Rudolfa. Bliscy zamordowanych modlą się do niego o wskazanie zabójcy – zwykle bez odpowiedzi, lecz raz na dekadę przylatuje kruk, szepcze imię i rozbija się o bruk na okruchy obsydianu.",
+    "refs": [
+      { "src": "zbawienie2", "page": 93, "pageEnd": 94 }
+    ],
+    "see": ["zbawienie2-blogoslawione-dusze", "zbawienie2-blogoslawiony-przygoda-glowa"]
+  },
+  {
+    "id": "zbawienie2-blogoslawiony-przygoda-glowa",
+    "title": "Zaczepka: Zaginiona głowa Brata Szala",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "śledztwo", "kryminał", "kult morra", "miasto"],
+    "places": ["nuln"],
+    "summary": "W Nuln krąży wieść, że morryci dobrze zapłacą za skradzioną głowę posągu. Pod Ogrodami stoi kolejka z klockami drewna, łbami, znakami drogowymi i tuszami wołowymi; zirytowani kapłani w końcu odsyłają wszystkich.\n\nKilka dni później dzielnicę Kaufman ogarnia strach: ktoś morduje, straż jest bezradna, a gawiedź mówi o skavenach, nekromantach i bogach Chaosu.\n\n**Prawda:** zabójcą jest wyrzucony z posady brygadzista z nadrzecznej kuźni, gorliwy wyznawca Morra rodem z Nuln. Chciał mścić się na tych, których obwinia (sklepikarze, dawne kochanki, przyjaciele, rodzina), lecz bał się, póki posąg był cały. Oderwał głowę i ukrył ją w Labiryncie. Po kilku zabójstwach zasmakował w zabijaniu i nie zamierza przestać.",
+    "refs": [
+      { "src": "zbawienie2", "page": 94 }
+    ],
+    "see": ["zbawienie2-blogoslawiony-brat-szal"]
+  },
+  {
+    "id": "zbawienie2-blogoslawiona-gisela",
+    "title": "Gisela Saaur – święta od dymienic",
+    "category": "lore",
+    "kind": "bn",
+    "tags": ["bn", "shallya", "choroby", "legendy", "łowcy czarownic"],
+    "places": ["ostland"],
+    "groups": ["kult-shallyi"],
+    "summary": "Uzdrowicielka Shallyi z Ferlangen w czasach **Czarnej Plagi**. Gdy bardziej opłacało się palić domy niż leczyć, chodziła do najgorszych dzielnic i doglądała chorych z bliska. Leczyła dziwacznie: przebijała dymienice długą igłą, pocierała chorych szczurami, poiła ługiem.\n\nNależała do grupki shallyanek, które uważały zdejmowanie ubrań z chorych (i z siebie) za błąd. Nie wiedziała, że sama jest cała we wrzodach i każdą igłą roznosi kolejne choroby; miasto marło wokół niej. Odkrył to przejezdny sigmarycki łowca czarownic i spalił ją na stosie – lecz nie wyjaśnił powodów, więc tłum rozerwał go na strzępy.\n\nPo wygaśnięciu zarazy pewien szlachcic znalazł dziennik łowcy. Miejscowi nie uwierzyli i uznali, że to jej ofiara ocaliła miasto; kult Shallyi nazwał jej imieniem świątynię i postawił kapliczkę, a protestującego uciszono. Najgorliwsi czciciele zostawiają tam długie igły i kłują się nimi, prosząc o łaskę.",
+    "refs": [
+      { "src": "zbawienie2", "page": 94, "pageEnd": 95 }
+    ],
+    "see": ["zbawienie2-blogoslawione-dusze", "zbawienie2-blogoslawiony-przygoda-czyraki"]
+  },
+  {
+    "id": "zbawienie2-blogoslawiony-przygoda-czyraki",
+    "title": "Zaczepka: Czyraki i dymienice",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "shallya", "choroby", "pielgrzymki", "podróż"],
+    "places": ["ostland", "nordland", "couronne"],
+    "summary": "Kapłan Shallyi z Ferlangen wynajmuje BG do ochrony pielgrzymów idących do Couronne przez Las Cieni. Płaca niezła, towarzystwo miłe. Część pielgrzymów czci Giselę Saaur, a najgorliwsi owijają się od stóp do głów białym płótnem – kto wie, co pod nim jest.\n\nDroga wzdłuż Gór Środkowych do Nordlandu przebiega spokojnie (drobne potyczki ze zwierzoludźmi i mutantami), aż zaczynają znikać ludzie i zapasy liny.\n\n**Prawda:** jedna z kobiet ma zaawansowaną plagę; w delirium bierze ją za znak łaski Giseli i idzie prosić o radę arcymatriarchinię Lisegundę. Tych, którzy wyczuli smród i ją skonfrontowali, ogłuszyła i zostawiła związanych w lesie. Po oskarżeniu inni czciciele Giseli stają w jej obronie i nie pójdą bez niej, ona odmawia leczenia, reszta nie chce iść z zarażoną – a zaginieni wciąż leżą w lesie.",
+    "refs": [
+      { "src": "zbawienie2", "page": 95 }
+    ],
+    "see": ["zbawienie2-blogoslawiona-gisela"]
+  },
+  {
+    "id": "zbawienie2-blogoslawione-inne",
+    "title": "Inne Błogosławione Dusze",
+    "category": "lore",
+    "kind": "bn",
+    "tags": ["bn", "legendy", "religijne", "plotki"],
+    "places": ["imperium"],
+    "summary": "- **Adelbrecht Prock** (Taal i Rhya): wykarmił tysiąc wieśniaków zbieractwem; zmarł po tym, jak odgryzł sobie nogę w pułapce na niedźwiedzie. Czczony w Kiisel i północno-wschodnim Talabeklandzie.\n- **Czarny Angus** (Manann): patron zaginionych żeglarzy z Salkalten; wpław uratował całą załogę tonącego statku, po trzech miesiącach zmarł na suchoty.\n- **Dieter Sprawiedliwy** (Verena): ścigał syndykat Huydermana w Nuln mimo gróźb i dezercji innych oskarżycieli; znaleziony z językiem przybitym do czoła.\n- **Eckhardt Odważny** (Sigmar): sędzia zabity przez bandytę z Reikwaldu w skrzyni z pszczołami; Ubersreik co roku tak samo traci przestępcę z wypalonym piętnem komety.\n- **Gretchen Cierpiętnica** (Morr): po rzezi wioski w Averlandzie trzy tygodnie grzebała zmarłych, karmiąc towarzysza kawałkami własnego ciała.\n- **Ranalt Waldhauss** (Taal i Rhya): w Wielkiej Wojnie wybił trzydziestu zwierzoludzi nękających Bechafen; dziesięć lat później zabity jako mutant.\n- **Sigmund Zweiger** (Verena): patron urzędników sądowych; rozbił komórkę Chaosu w kulcie Vereny. Szeptem: zgładzili go sami verenianie.\n- **Szybki Guntar** (Ranald): altdorfski złodziej; o zakład zakradł się do Pałacu, pocałował żonę Imperatora i o świcie został poćwiartowany.",
+    "refs": [
+      { "src": "zbawienie2", "page": 95, "pageEnd": 96 }
+    ],
+    "see": ["zbawienie2-blogoslawione-dusze"]
+  },
+  {
+    "id": "zbawienie2-blogoslawione-czy-bog",
+    "title": "Pomniejszy bóg czy Błogosławiona Dusza?",
+    "category": "mg",
+    "kind": "lore",
+    "tags": ["porady mg", "bogowie", "religijne", "kult vereny"],
+    "places": ["altdorf"],
+    "summary": "To, co w jednej prowincji jest pomniejszym bóstwem, w innej bywa „tylko” świętym, gdzie indziej aspektem głównego boga albo niczym. Kapłani różnych kultów niewiele tu pomogą.\n\n**Spór można rozstrzygnąć** w świątyni Vereny w Altdorfie, której biblioteka ma pełną listę oficjalnie uznanych Błogosławionych Dusz (bez postaci czczonych tylko przez lud, nieuznanych przez Wielkie Konklawe). Dostęp wymaga udanego **Trudnego (−20) Testu Ogłady** – kapłani nie lubią obcych z brudnymi paluchami.\n\nZwykle to **MG** decyduje, czym dana istota jest. Na sposób czczenia i korzyści wpływa to mało, ale na to, jak otoczenie ocenia wiarę modlącego się – bardzo.",
+    "refs": [
+      { "src": "zbawienie2", "page": 96 }
+    ],
+    "see": ["zbawienie2-blogoslawione-dusze", "zbawienie2-ludowa-pomniejsi-status"]
+  },
+  {
+    "id": "zbawienie2-blogoslawione-kanonizacja",
+    "title": "Czempioni bogów – droga do wyniesienia",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "religijne", "kulty", "rozwój postaci", "prowadzenie gry"],
+    "places": ["stary-swiat"],
+    "summary": "BG mogą żyć ideałami boga z nadzieją dołączenia do Błogosławionych Dusz – ci, którzy bardzo się starają, rzadko to osiągają, bo droga wiedzie przez męczeństwo.\n- Nowe Dusze wybiera **Wielkie Konklawe**, **jednomyślnie** i bardzo ostrożnie.\n- Potrzebny jest jeden wybitny czyn albo całe życie w nieskazitelnym oddaniu; męczeństwo mocno przeważa.\n- Musi istnieć **niezbity dowód cudu** (świadek, pismo, dowód rzeczowy). Weryfikacja trwa lata lub dekady, więc wyniesienie następuje zwykle długo po śmierci; za życia niemal nigdy, chyba że na łożu śmierci.\n- Kandydaturę wymusza zwykle presja ludu i kapłanów, którzy często przywołują imię wiernego; zwierzchnicy muszą ją poddać pod głosowanie na następnym Konklawe. Petycja może czekać latami, a popularny dziś może nie przetrwać próby czasu.",
+    "refs": [
+      { "src": "zbawienie2", "page": 96 }
+    ],
+    "see": ["zbawienie2-blogoslawione-dusze", "religia-wielkie-konklawe"]
+  },
+  {
+    "id": "zbawienie2-blogoslawione-modlitwy",
+    "title": "Modlitwy do Błogosławionych Dusz",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["religia", "modlitwa", "religijne", "błogosławieństwa", "zasada opcjonalna"],
+    "places": ["stary-swiat"],
+    "summary": "Czasem wierny modli się nie do boga, lecz do świętego od danej sprawy (np. o ochronę domu przed zielonoskórymi – do Błogosławionej **Thei Disl**). Święty czerpie moc od boga, więc skutek jest zwykle taki sam jak modlitwy do niego.\n\n- Jeśli MG uzna, że modlitwa trafiła do właściwej Duszy z właściwych powodów, może ją nagrodzić drobną łaską w rodzaju Błogosławieństwa.\n- Właściwa modlitwa do odpowiedniego świętego może też zastąpić składnik przy inwokacji.\n- Łaska boska jest kapryśna: nie ma żadnej gwarancji pomocy.",
+    "refs": [
+      { "src": "zbawienie2", "page": 96 }
+    ],
+    "see": ["zbawienie2-blogoslawione-dusze", "religia-blogoslawienstwa-zasady"]
+  }
+]

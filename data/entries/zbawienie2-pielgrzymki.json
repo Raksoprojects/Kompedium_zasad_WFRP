@@ -1,0 +1,124 @@
+[
+  {
+    "id": "zbawienie2-pielgrzymki-ceny",
+    "title": "Ceny na pielgrzymim szlaku",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": ["pielgrzymki", "targowanie", "ceny"],
+    "places": ["imperium"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Prosty (+10) test targowania" },
+    "summary": "Na popularnych szlakach usługi i towary dla pątników są droższe niż zwykle, chyba że sprzedawca należy do tego samego kultu co pielgrzym. Cenę do zwykłej sprowadza udany **Przeciętny (+20) Test Targowania**. Gdy za plecami pielgrzyma stoi szlachcic lub urzędnik, handlarz nie odważy się jej podnieść – obrotni pątnicy to wykorzystują.",
+    "refs": [
+      { "src": "zbawienie2", "page": 177 }
+    ],
+    "see": ["zbawienie2-pielgrzymki-istota"]
+  },
+  {
+    "id": "zbawienie2-pielgrzymki-istota",
+    "title": "Pielgrzymki w Starym Świecie",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "pielgrzymki", "podróż"],
+    "places": ["stary-swiat"],
+    "summary": "Niemal każdy gorliwy wierny choć raz pielgrzymuje. Dla jednych kultów to obejście okolicznych świątyń, dla innych podróż na koniec świata; przy bandytach, zwierzoludziach i pogodzie to akt prawdziwej wiary. Przeszkadzać pątnikom to nietakt i pech (bandyci się tym nie przejmują), a śmierć w drodze uchodzi za ostateczny dowód wiary.\n\n**Kupcy** żyją z pielgrzymów: faktorie, noclegi, buty, żywność, dewocjonalia. Prawo zakazuje wyzysku pątników, ale luki są liczne – rozrzutny dojdzie na miejsce bez grosza. Handlarze sprzedają mapy z zaznaczonymi zerwanymi mostami i osuwiskami; bywają mapy wiodące prosto w zasadzkę, za udział w łupie.",
+    "refs": [
+      { "src": "zbawienie2", "page": 175, "pageEnd": 178 }
+    ],
+    "see": ["zbawienie2-pielgrzymki-w-sercu", "zbawienie2-pielgrzymka-eksodus", "zbawienie2-pielgrzymka-palcow", "zbawienie2-pielgrzymka-morze", "zbawienie2-pielgrzymka-kamieni", "zbawienie2-pielgrzymka-couronne"]
+  },
+  {
+    "id": "zbawienie2-pielgrzymki-w-sercu",
+    "title": "Dlaczego ludzie pielgrzymują",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "pielgrzymki", "motywacja", "tło postaci"],
+    "places": ["stary-swiat"],
+    "summary": "- **Cześć lub zadośćuczynienie** bogu za uchybienie czynem lub myślą.\n- **Tragedia:** nieurodzaj, upadek interesu, mutacja w rodzinie – pątnik liczy na uzdrowienie, niepamięć sąsiadów albo zysk. Czysty rozwój duchowy to rzadkość.\n- **Ucieczka:** od znoju, służby, wrogów, długów. W wielu prowincjach pielgrzym ma na czas drogi zwolnienie z podatków lub umorzone długi, więc wśród pątników roi się od dłużników i świeżo „nawróconych” złodziei.\n\nW drodze wypada milczeć w kontemplacji, modlić się lub rozprawiać o teologii. Wędruje się grupami, dzieląc jedzenie; rozbójników i potwory uważa się za próbę wiary.\n\n**Dla MG:** grupa pątników to gotowy zbiór podejrzanych, sprzymierzeńców i ukrywających się BN.",
+    "refs": [
+      { "src": "zbawienie2", "page": 177 }
+    ],
+    "see": ["zbawienie2-pielgrzymki-istota"]
+  },
+  {
+    "id": "zbawienie2-pielgrzymka-eksodus",
+    "title": "Eksodus Sigmara i Pielgrzymka Żołnierzy",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "pielgrzymki", "sigmar", "myrmidia"],
+    "places": ["imperium", "altdorf", "averheim", "estalia", "tilea"],
+    "summary": "**Eksodus Sigmara** – najpopularniejsza pielgrzymka: droga, którą Młotodzierżca opuścił Imperium. Z Altdorfu w górę Talabeku do Talabheim, dalej całym Starym Traktem Krasnoludzkim przez Averheim. Za „koniec” uchodzi Averheim, fanatycy idą do podnóży Przełęczy Czarnego Ognia. W dobrych warunkach – dwa miesiące; po drodze kapliczki upamiętniające życie Sigmara.\n\n**Pielgrzymka Żołnierzy** (Myrmidia) – weterani oczyszczają się z win popełnionych na polach bitew, idąc do **Magritty** albo **Remas** (oba miasta chcą być pierwszą siedzibą kultu). Każdy krok zdejmuje nieco ciężaru. Zwykle samotnie, czasem w grupkach po szczególnie strasznej kampanii. Białe szaty plamią własną krwią; bandyci ich omijają, bo wolą kupca od weterana.",
+    "refs": [
+      { "src": "zbawienie2", "page": 176 }
+    ],
+    "see": ["zbawienie2-pielgrzymki-istota", "zbawienie2-sigmar-swiete-miejsca"]
+  },
+  {
+    "id": "zbawienie2-pielgrzymka-palcow",
+    "title": "Pielgrzymka Palców (Ranald)",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "pielgrzymki", "ranald", "przestępczość", "zlecenia"],
+    "places": ["imperium", "altdorf"],
+    "groups": ["kult-ranalda"],
+    "summary": "Ranald nie ma sanktuariów, więc kapłani wysyłają wiernych w inną drogę: **osiem zadań**, po jednym na każdy palec bez kciuków, coraz trudniejszych. Treść zależy od miasta i kapłana (hazard, kradzież, handel…). Po każdym można wytatuować krzyżyk na palcu; mało kto dorobił się czwartego. Prędzej czy później trzeba w krótkim czasie zdobyć wielką ilość dóbr.\n\n**Dla MG:** osiem zadań to gotowa kampania dla łotrzyka lub łańcuch zleceń dla całej drużyny.",
+    "refs": [
+      { "src": "zbawienie2", "page": 176 }
+    ],
+    "see": ["zbawienie2-pielgrzymki-istota", "kult-ranalda-opis"]
+  },
+  {
+    "id": "zbawienie2-pielgrzymka-morze",
+    "title": "Podróż w Morze (Manann)",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "pielgrzymki", "manann", "morze", "śmierć"],
+    "places": ["marienburg", "altdorf"],
+    "groups": ["kult-mannana"],
+    "summary": "Bywa ostatnim dziełem starego żeglarza, który czuje, że jego czas nadszedł. Z świątyni Mananna w **Marienburgu** w górę Reiku przez Altdorf i Stirem do świątyni pod **Krugenheim**. Tam pątnik zostawia wszystko, co łączyło go z życiem na morzu, i wraca – każdy krok zbliża go do morza, Mananna i ostatecznej nagrody.\n\nBłękitne szaty z falą; najgorliwsi ciągną na linach małe kotwice lub stare wiosła. Wielu pada z wycieńczenia i kona z ostatnim krokiem w Marienburgu.",
+    "refs": [
+      { "src": "zbawienie2", "page": 177 }
+    ],
+    "see": ["zbawienie2-pielgrzymki-istota", "zbawienie2-manann-swiete-miejsca"]
+  },
+  {
+    "id": "zbawienie2-pielgrzymka-kamieni",
+    "title": "Pielgrzymka Kamieni (Taal)",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "pielgrzymki", "taal", "dzicz", "sztuka przetrwania"],
+    "places": ["talabekland"],
+    "groups": ["kult-taala"],
+    "summary": "Krótka w milach, lecz morderczo trudna: **dwanaście kapliczek** w sercu Talabeklandu, pieszo, bez łodzi i utwardzonych traktów, tylko o własnej wiedzy o drodze i przetrwaniu. Przy dwunastej pątnik składa w ofierze własnoręcznie upolowanego łosia, jelenia lub dzika i obmywa się jego krwią. Większość ocalałych wraca odmieniona: nie potrafią przekroczyć progu domu i gardzą dziełami cywilizacji – na pielgrzymkę idą chyba tylko ci, którzy tego pragną.",
+    "refs": [
+      { "src": "zbawienie2", "page": 177 }
+    ],
+    "see": ["zbawienie2-pielgrzymki-istota", "zbawienie2-taal-rhya-swiete-miejsca"]
+  },
+  {
+    "id": "zbawienie2-pielgrzymka-couronne",
+    "title": "Droga Shallyi do Couronne",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "pielgrzymki", "shallya", "choroby", "podróż"],
+    "places": ["altdorf", "bretonnia", "imperium"],
+    "groups": ["kult-shallyi"],
+    "summary": "Jedna z najpopularniejszych pielgrzymek Starego Świata: chorzy i kalecy idą po uzdrowienie do świątyni za Bladymi Siostrami. Start w świątyni Shallyi w **Altdorfie** – mówi się, że bogini łaskawiej patrzy na tych, którzy przejdą całość; naprawdę to świątynia pilnuje, by szli w grupach, a kapłanki potrafią tak omotać zbrojnych, że ci dziękują za zaszczyt eskorty (czasem opłaca ochronę z własnej kasy). Spisują imiona i modlą się za każdego do powrotu lub przez dwa lata. Około trzeciej części odległych pątników kończy w Altdorfie na błogosławieństwie.\n\nWiększość idzie pieszo, kalecy na taczkach i wózkach; pieniądze kończą się zwykle przed granicą, więc żebrzą, trafiają do aresztu za włóczęgostwo, kradną lub umierają. Do celu dociera **mniej niż jeden na dziesięciu**. Ponad połowa wracających jest uzdrowiona – kapłani chętnie o tym mówią; rzadziej o tym, że do domu wraca mniej niż jeden na stu wyruszających.",
+    "refs": [
+      { "src": "zbawienie2", "page": 178, "pageEnd": 179 }
+    ],
+    "see": ["zbawienie2-pielgrzymki-istota", "zbawienie2-pielgrzymka-couronne-trasa"]
+  },
+  {
+    "id": "zbawienie2-pielgrzymka-couronne-trasa",
+    "title": "Droga Shallyi: trasa i gospody",
+    "category": "podroze",
+    "kind": "lore",
+    "tags": ["pielgrzymki", "drogi", "gospody", "podatki", "przemytnicy"],
+    "places": ["bretonnia", "imperium"],
+    "summary": "- **Pół tuzina świątyń** między Altdorfem a Przełęczą Uderzającego Topora pomaga pątnikom (trzy Shallyi, trzy Morra; mówi się, że przy tych drugich śmierć bywa częściej).\n- **Przełęcz:** pątnicy bez wartościowych rzeczy nie płacą cła, więc przemytnicy udają pielgrzymów, a celnicy przeszukują właśnie „biedaków”.\n- **Studnia Łaski** (dwa dni za granicą Imperium) daje pielgrzymom darmową, przewiewną stodołę w obrębie murów; drugi zajazd każe płacić. **Przejścia Ludwiga** nie da się pieszo przebyć w dzień.\n- **Montfort:** opłata przy bramie. Świątynia Shallyi (kapłan-cudotwórca **Dhouda Białoręki**) daje każdemu sześć posiłków; tu pątnicy zmieniają białe szaty na żółte.\n- **Dalej** na północ u stóp gór, nieprzejezdnie dla wózków: noclegownie Shallyi co dzień drogi, ze studnią i darmowym łóżkiem; patroluje rycerz Graala **Chroderis**, wspiera król Louen. Na odcinku Montfort – Blade Siostry ginie niewielu; inną drogą, przez Jałową Krainę, przeżywa co dwudziesty.\n- U celu arcykapłanka osobiście modli się za pielgrzymów z Imperium.",
+    "refs": [
+      { "src": "zbawienie2", "page": 178, "pageEnd": 179 }
+    ],
+    "see": ["zbawienie2-pielgrzymka-couronne"]
+  }
+]

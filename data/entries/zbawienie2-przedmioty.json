@@ -1,0 +1,46 @@
+[
+  {
+    "id": "zbawienie2-blogoslawione-przedmioty",
+    "title": "Błogosławienie przedmiotów",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["religia", "przedmioty", "cuda", "modlitwa", "handel"],
+    "places": ["stary-swiat"],
+    "groups": ["kulty"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test splatania magii (w walce akcja podwójna), Gniew Boży za porażkę przy kolejnej próbie; +5 do umiejętności przy 2 PS." },
+    "summary": "Kapłan z darem cudów modli się nad przedmiotem i wykonuje **Test Modlitwy** (w walce zajmuje Akcję i Ruch). Sukces utrzymuje błogosławieństwo **1 tydzień za PS** (przy 0 PS – 1 dzień).\n\n- Przy **2 PS** lub więcej przedmiot daje **+5 do Testów** powiązanej Umiejętności.\n- Nawet słabo pobłogosławiona broń liczy się jako **Magiczna** (groźna choćby dla wampirów).\n\nBogowie nie lubią być wykorzystywani: porażka przy kolejnej próbie błogosławienia sprowadza **Gniew Bogów**.",
+    "refs": [
+      { "src": "zbawienie2", "page": 254 }
+    ],
+    "see": ["zbawienie2-relikwie-i-falsyfikaty"]
+  },
+  {
+    "id": "zbawienie2-amulety-tabela",
+    "title": "Typowe amulety i talizmany",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "tags": ["przedmioty", "religia", "przesądy", "zasada opcjonalna"],
+    "places": ["imperium"],
+    "groups": ["ludzie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Tabela 10-21; obciążenie 5 i 55 punktów." },
+    "summary": "Większość talizmanów z targowisk to fałszywki, ale wiara ma moc. W stosownej sytuacji amulet ma **5% szansy** zadziałać (sprawdzane najwyżej raz dziennie na amulet). Działa naraz tylko jeden; kilka takich samych nie sumuje premii. Elfy i krasnoludy nie korzystają; niziołki noszą je chętnie, ale nigdy im nie działają.\n\n| Bóstwo | Talizman | Cena | Obc. | Dostępność | Moc |\n|---|---|---|---|---|---|\n| Khaine | Czarny Ząb | 1 zk | 0 | Egzotyczna | +10 do rzutu na Ranę Krytyczną |\n| Manann | Święta Ryba | 12 s | 0 | Rzadka | +10 do Nawigacji na morzu |\n| Manann | Szczypce Kraba | 5 p | 0 | Ograniczona | +10 do Odporności na choroby |\n| Morr | Kościany Amulet | 5 zk | 0 | Ograniczona | +10 wobec Strachu i Grozy |\n| Morr | Poduszka Łaski | 1 zk | 0 | Rzadka | natychmiastowa śmierć zamiast wykrwawienia |\n| Myrmidia | Święta Tarcza | 35 zk | 1 | Egzotyczna | +10 do parowania |\n| Ranald | Szczęśliwe Kostki | 25 zk | 0 | Rzadka | +10 do Hazardu |\n| Ranald | Chustka Opoja | 7 p | 0 | Rzadka | +10 do Mocnej Głowy |\n| Rhya | Gałązka Jemioły | 12 s | 0 | Rzadka | +10 do Charyzmy |\n| Shallya | Modlitewnik | 10 zk | 0 | Ograniczona | +10 do Odporności na choroby |\n| Sigmar | Pieczęć Wiary | 15 zk | 0 | Ograniczona | +1 PP na jednej lokacji (maks. 5) |\n| Taal | Rzeźbiony Róg | 5 zk | 0 | Rzadka | +10 do Sztuki Przetrwania |\n| Ulryk | Wilczy Łeb | 10 zk | 0 | Ograniczona | +1 Obrażenie w walce wręcz |\n| Verena | Sowi Amulet | 25 zk | 0 | Rzadka | +10 do Percepcji |",
+    "refs": [
+      { "src": "zbawienie2", "page": 255 }
+    ],
+    "see": ["zbawienie2-relikwie-i-falsyfikaty"]
+  },
+  {
+    "id": "zbawienie2-rozpoznawanie-relikwii",
+    "title": "Rozpoznawanie świętych przedmiotów",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["religia", "artefakty", "percepcja magiczna", "badania naukowe"],
+    "places": ["stary-swiat"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "wykrywanie magii; nauka (teologia) lub nauka (historia)." },
+    "summary": "- **Prawdziwość:** postać z Percepcją Magiczną może odróżnić falsyfikat od świętego artefaktu (tajny Test Intuicji). Porażka nie daje odpowiedzi; 3 PS porażki lub więcej mogą dać odpowiedź zupełnie fałszywą. Samo wykrycie magii nie zdradza mocy.\n- **Moce i dzieje:** Test **Wiedzy (Teologia)** lub **Wiedzy (Historia)** o trudności podanej przy artefakcie; im więcej PS, tym dokładniej. Znów 3 PS porażki mogą zmylić.",
+    "refs": [
+      { "src": "zbawienie2", "page": 255 }
+    ],
+    "see": ["zbawienie2-relikwie-i-falsyfikaty"]
+  }
+]

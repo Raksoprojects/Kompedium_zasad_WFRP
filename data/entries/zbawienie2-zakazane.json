@@ -1,0 +1,215 @@
+[
+  {
+    "id": "zbawienie2-potwory-bogowie",
+    "title": "Potwory i ich bogowie",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religia", "bogowie", "chaos", "przeciwnicy"],
+    "places": ["stary-swiat"],
+    "summary": "| Rasa | Bóstwo | Domena |\n|---|---|---|\n| Krasnoludy Chaosu | Hashut | czarnoksięstwo, mroczni inżynierowie, Chaos |\n| Ogry | Wielka Paszcza | głód, potęga |\n| Skaveny | Rogaty Szczur | profanacja, zniszczenie, rozpacz |\n| Zielonoskórzy | Gork i Mork | przemoc, łajno |\n\n- **Gork i Mork** walczą ze sobą i innymi bogami, potrafią wyzwać żywego orka. Czci się ich bożkami z odchodów i ofiarami z jeńców, tchórzy i rywali. **Ogry:** Wielka Paszcza pożera wszystko i kradnie siłę ofiary; święta to zawody w jedzeniu.\n- **Zwierzoludzie i mutanci** czczą Mrocznych fanatycznie, czasem pod imieniem zwykłego boga – który bywa, że natchnie wiernych, by to ukrócili. Potężne demony, nieumarli i inne inteligentne potwory też zbierają wyznawców.\n- **Rogaty Szczur:** mało kto wierzy w skaveny, a ci uważają zwykle, że czczą Niszczycielskie Potęgi; o osobnym bogu mówią tylko zaufanym.\n- Ludzi czczących bogów potworów traktuje się jak same potwory: są skażeni, nawet nieświadomie. Łowcy uważają badanie tematu za herezję – poza świątyniami Vereny wie o tym niewielu.",
+    "refs": [
+      { "src": "zbawienie2", "page": 128, "pageEnd": 129 }
+    ],
+    "see": ["religia-bogowie-chaosu", "kult-ogre-wielka-paszcza", "kult-under-rogaty-szczur"]
+  },
+  {
+    "id": "zbawienie2-potwory-przygoda-pielgrzymka",
+    "title": "Zaczepka: Nieprzyjemna podróż",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "podróż", "pielgrzymki", "przeciwnicy", "sigmar"],
+    "places": ["imperium"],
+    "summary": "BG chronią bogatego kupca w pielgrzymce do odległej świątyni Sigmara. Ulewy, owady i coraz częstsze bandy orków i goblinów; zniesmaczony „niekompetencją” kupiec każe wyrzucić BG z karawany.\n- Jeśli zawrócą, po kilku dniach spotkają bandę orków obwieszonych łupami z karawany.\n- Jeśli nie, znajdą świątynię zburzoną, a w jej miejscu ogromny pomnik Gorka i Morka.\n\nW obu przypadkach kupiec i kilku ludzi żyją i czekają na złożenie w ofierze.",
+    "refs": [
+      { "src": "zbawienie2", "page": 129 }
+    ],
+    "see": ["zbawienie2-potwory-bogowie"]
+  },
+  {
+    "id": "zbawienie2-zakazani-bogowie",
+    "title": "Zakazani bogowie i prześladowania",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kulty", "łowcy czarownic", "sąd i kara", "chaos"],
+    "places": ["imperium"],
+    "summary": "Kulty zakazuje się za barbarzyńskie wierzenia i praktyki, skazę Chaosu albo „złe” poglądy polityczne; wielu szczerych wiernych napiętnowano, bo złamali dogmat lub weszli w drogę wpływowemu kapłanowi. Kara za praktykowanie: **stos**. Łowcy nie odróżniają nieszkodliwych obrzędów ku czci pomniejszego bóstwa od ofiar dla Mrocznych – a kultystów nie brakuje, bo zakazane kusi ucieczką od kieratu.\n- **Zakazane czy Chaosu?** Sami wierni uważają, że poznali prawdę, a odstępstwo od ortodoksji nie czyni ich sługami Chaosu. Łowcy odpowiadają: uznane kulty określają, jak czcić bogów, a jako odbicie ich woli znają prawdę – kto się nie zgadza, jest zepsuty. To uproszczenie, chętnie zastępujące rozsądek, lecz nie bez racji: Chaos przybiera wiele twarzy i bywa, że podszywa się pod prawowitych bogów.",
+    "refs": [
+      { "src": "zbawienie2", "page": 129, "pageEnd": 130 }
+    ],
+    "see": ["zbawienie2-zakazani-bogowie-tabela", "religia-bogowie-chaosu"]
+  },
+  {
+    "id": "zbawienie2-zakazani-bogowie-tabela",
+    "title": "Zakazani bogowie – zestawienie",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religia", "bogowie", "kultyści", "przeciwnicy"],
+    "places": ["imperium"],
+    "summary": "| Bóstwo | Domena | Wyznawcy |\n|---|---|---|\n| Khaine | morderstwo | mordercy, zabójcy, mroczne elfy |\n| Solden | tyrania i opresja | politycy, malkontenci, żołnierze |\n| Stromfels | morskie drapieżniki, zagrożenia morza, burze | rabusie wraków, morscy najeźdźcy, piraci |\n| Vylmar | dekadencja, rozpusta, pijaństwo | możni, pijacy, prostytutki |",
+    "refs": [
+      { "src": "zbawienie2", "page": 133 }
+    ],
+    "see": ["zbawienie2-zakazani-bogowie", "zbawienie2-khaine-kult-ludzki", "zbawienie2-zakazani-inne"]
+  },
+  {
+    "id": "zbawienie2-khaine-kult-ludzki",
+    "title": "Khaine – ludzki kult morderstwa",
+    "category": "religia",
+    "kind": "kult",
+    "tags": ["religia", "kultyści", "kryminał", "chaos", "przeciwnicy"],
+    "places": ["imperium", "wurtbad"],
+    "summary": "Khaine należy do uznanego panteonu, a mimo to jest zakazany: wyznawcy giną na stosach, nieliczne świątynie pali się do fundamentów. Wierzenia przybyły z Ulthuanu; ludzkie obrzędy to prostackie uproszczenie elfich (nie myl z Khainem elfów).\n- **Symbole** (skrywane): skorpion i wężowy sztylet o falistym ostrzu. Gorliwi tatuują żądło między kciukiem a palcem wskazującym lub pod lewym okiem, wyżsi rangą – plecy i przedramiona. Na obrzędach czarne szaty z czerwienią (bliźniak Morr i krew).\n- **Zasięg:** cały Stary Świat, głównie duże miasta – bez ofiar kult zjada się od środka. Zwłaszcza wschód Imperium: zamknięte, nieufne społeczności.\n- **Praktyki:** co najmniej raz w miesiącu porywa się kogoś, za kim nikt szybko nie zatęskni, wycina na ciele znaki, podrzyna gardło i porzuca w rzece lub zaułku. Śledczy rozpozna wzór, sprawców trudno. Liczy się też każdy przypadkowy mord.\n- **Struktura:** luźne komórki bez hierarchii, ostre spory o dogmat; kapłani przewodzą, członków obowiązują tylko zbroczone ręce. Kto się waha, zostaje następną ofiarą. Przeciwnicy budzą się z poderżniętym gardłem.",
+    "refs": [
+      { "src": "zbawienie2", "page": 130, "pageEnd": 132 }
+    ],
+    "see": ["kult-elven-khaine", "zbawienie2-khaine-przykazania", "zbawienie2-khaine-przygoda"]
+  },
+  {
+    "id": "zbawienie2-khaine-przykazania",
+    "title": "Khaine – przykazania i wykorzystanie kultu w grze",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kultyści", "kryminał", "porady mg", "kampania"],
+    "places": ["imperium"],
+    "summary": "**Przykazania:**\n- Każda śmierć jest święta, lecz tylko morderstwo jest święte w oczach Khaine'a.\n- Morderstwo to akt pobożności – nie spiesz się z nim; jest nagrodą samą w sobie.\n- Nie przepuść żadnej okazji: to jego błogosławieństwo.\n- Morderstwo cudzą ręką jest dobre, twoją – lepsze.\n- Nie zdradzaj kultu nawet w obliczu śmierci.\n- Nie ukrywaj dzieła Khaine'a, choćby miało cię to wydać.\n\n**Porada dla MG:** dzięki rozproszeniu kultu miejsce, liczebność i siłę można dowolnie dostroić – od prostej zagadki kryminalnej na jedną sesję po spisek nadający ton całej kampanii.",
+    "refs": [
+      { "src": "zbawienie2", "page": 132 }
+    ],
+    "see": ["zbawienie2-khaine-kult-ludzki"]
+  },
+  {
+    "id": "zbawienie2-khaine-przygoda",
+    "title": "Zaczepka: Morderstwa w Wurtbadzie",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "kryminał", "śledztwo", "kultyści", "miasto"],
+    "places": ["wurtbad"],
+    "summary": "Pod mroczniejącym Morrsliebem Wurtbad drży: najpierw ginęli uchodźcy z północy i obcy (nikt się nie przejął), teraz miejscowi. Każdy: poderżnięte gardło, prymitywna dłoń wycięta na piersi, ręce umazane własną krwią. Świadkowie opisują za każdym razem kogoś innego – kult zmienia zabójcę, lecz przez łatwość zdobywania ofiar robi się nieostrożny.\n\nStraż nie nadąża, morryci szepczą imię Khaine'a, widziano łowcę czarownic. BG mogą być celem, wynajętymi przez władze tropicielami albo podejrzanymi, którzy muszą się oczyścić przed linczem.",
+    "refs": [
+      { "src": "zbawienie2", "page": 132 }
+    ],
+    "see": ["zbawienie2-khaine-kult-ludzki"]
+  },
+  {
+    "id": "zbawienie2-zakazani-inne",
+    "title": "Inni zakazani bogowie: Solden, Vylmar, Rogaty Szczur, Ahalt",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "bogowie", "kultyści", "chaos"],
+    "places": ["imperium", "marienburg", "nordland"],
+    "summary": "- **Stromfels:** w Marienburgu i na północnym wybrzeżu władze ścierają się z jego czcicielami, którzy w bezksiężycowe noce próbują topić statki.\n- **Drobne kulty** są rozsiane i niezależne – brak im środków, a rozproszenie chroni.\n- **Solden**, bóg tyranii: komórki całkowicie posłuszne przywódcy; na każdym spotkaniu poniża się i chłoszcze jednego z członków, zwykle aż do śmierci. Przyciąga żądnych władzy. Jedni teologowie widzą w nim antytezę Chaosu, inni jego maskę.\n- **Vylmar**, bóg pijaństwa i rozpusty: przed wiekami modny wśród elit (uczty po kilka dób); pruderyjni sigmaryci wymusili na Imperatorze zakaz. Nie ma nic wspólnego ze Slaaneshem, lecz podobieństwo zaprowadziło wielu kapłanów na stos; dziś slaaneshyci udają czcicieli Vylmara.\n- **Rogaty Szczur:** np. kult **Żółtego Kła**. Nie jest oficjalnie zakazany, bo władze nie uznają istnienia skavenów; nieoficjalnie tępią go łowcy czarownic i skavenów pod pozorem walki z Chaosem.\n- Dwa dalsze (m.in. **Ahalt Łaknący**, dawny bóg łowów mszczący się na Taalu i Rhyi) opisuje *Dziedzictwo Sigmara*.",
+    "refs": [
+      { "src": "zbawienie2", "page": 132, "pageEnd": 133 }
+    ],
+    "see": ["zbawienie2-zakazani-bogowie-tabela"]
+  },
+  {
+    "id": "zbawienie2-falszywe-manann-morr",
+    "title": "Fałszywe wierzenia w kultach: Manann, Morr, Myrmidia",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kulty", "sąd i kara", "manann", "kult morra", "myrmidia"],
+    "places": ["stary-swiat"],
+    "summary": "To, co w jednej części kraju (lub odłamie kultu) normalne, w innej jest dewiacją; schizmy zdarzają się co kilkaset lat w każdym kulcie, a każdy sam ustala granice i kary.\n- **Manann:** kapłani-żeglarze widzieli wszystko, więc drobne różnice ich nie ruszają. Niewybaczalne jest jedno: odwrócić się od morza i czcić Mananna jako boga lądu – topienie albo piętno na czole.\n- **Morr:** praca ze zmarłymi naraża na wpływ nekromancji. Najczęstsze przewinienie to profanacja zwłok; kapłani pilnują się nawzajem przy rytuałach, grabieży grobów i handlu częściami ciał. Parających się Mroczną Sztuką zakon zabija bez litości.\n- **Myrmidia:** ściślejszy w usuwaniu heretyków jest tylko kult Sigmara. Sądzą trybunały na wzór wojskowych, z ławą i obrońcą z urzędu; verenianie mówią o procesach pokazowych na poszlakach. Czasem egzekucja, częściej dożywotni loch.",
+    "refs": [
+      { "src": "zbawienie2", "page": 133, "pageEnd": 134 }
+    ],
+    "see": ["zbawienie2-heretyckie-sekty", "zbawienie2-falszywe-ranald-shallya", "zbawienie2-falszywe-sigmar-taal-ulryk"]
+  },
+  {
+    "id": "zbawienie2-falszywe-ranald-shallya",
+    "title": "Fałszywe wierzenia w kultach: Ranald i Shallya",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kulty", "sąd i kara", "ranald", "shallya"],
+    "places": ["stary-swiat"],
+    "summary": "- **Ranald:** mało zasad, więc i mało odstępstw; liczy się, by nie dać się złapać i nie wydać towarzyszy. Kult przypomina gildie złodziei, więc jako pierwszy trafia na bluźnierców i ukrywających się kultystów Chaosu – większość zabija ich po cichu i podrzuca dowody stróżom prawa.\n- **Shallya:** tolerancyjna i wyrozumiała; niebezpiecznych stronnictw prawie nie rodzi. Najcięższe przewinienie to bez powodu odmówić pomocy potrzebującemu. Kto „otwiera interes” i zarabia na leczeniu (kapłani dostają tylko symboliczne datki), jest odstępcą – w skrajnych razach więzienie, częściej wydalenie.",
+    "refs": [
+      { "src": "zbawienie2", "page": 134 }
+    ],
+    "see": ["zbawienie2-falszywe-manann-morr"]
+  },
+  {
+    "id": "zbawienie2-falszywe-sigmar-taal-ulryk",
+    "title": "Fałszywe wierzenia w kultach: Sigmar, Taal i Rhya, Ulryk",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kulty", "sąd i kara", "sigmar", "kult-taala", "ulryk", "mutanci"],
+    "places": ["stary-swiat"],
+    "summary": "- **Sigmar:** najżarliwiej tępi zepsucie; wytyczne myśli i czynu są tak ścisłe, że łatwo o niezamierzony błąd. Zmiany bolesne i powolne; podważający porządek ląduje w jednym worku z kultystami. Kary od potępienia i więzienia po (częstszą) egzekucję. Kapłani mają pilnować trzódki i współbraci i karać szybko i jawnie.\n- **Taal i Rhya:** łagodni wobec różnic, póki składa się ofiary i broni natury. Nieprzekraczalna granica: **mutacje i skaza Chaosu** – tępione bez litości; przy nagich obrzędach nie da się ich ukryć.\n- **Ulryk:** jak sigmaryci ściga renegatów; liczy się kodeks honorowy boga, w zimnych, odludnych stronach także warunek przetrwania. Odstępców obdziera się ze skóry, porzuca na mrozie bez jedzenia albo odcina im dłonie i stopy; najgorszych rozciąga się nago dla wilków.",
+    "refs": [
+      { "src": "zbawienie2", "page": 135 }
+    ],
+    "see": ["zbawienie2-falszywe-manann-morr", "zbawienie2-heretyckie-sekty"]
+  },
+  {
+    "id": "zbawienie2-heretyckie-sekty",
+    "title": "Heretyckie sekty",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["religia", "kulty", "kultyści", "intryga"],
+    "places": ["stary-swiat"],
+    "summary": "Heretyckie odłamy, które przetrwały lata; część uchodzi za zniszczone, lecz czeka w ukryciu. Nie wszystkie zrobiły to, o co się je obwinia – mało która chce to jednak udowadniać w sądzie.\n\n| Sekta | Herezja |\n|---|---|\n| Apostołowie Prawdy | Sigmar nie był bogiem, tylko pobłogosławionym śmiertelnikiem |\n| Ariasanie | Sigmar to pomiot Mrocznych Bogów |\n| Białe Płomienie | łowcy czarownic przekonani, że wszyscy kupcy służą Mrocznym Bogom |\n| Bractwo Amara | Taal to słaby syn Rhyi, nie jej mąż i pan dziczy |\n| Bractwo Lancetów | shallyańscy heretycy „leczący” zdrowych |\n| Jemarianizm | Ranald stworzył innych bogów jako kosmiczny żart |\n| Morska Krew | piraci, którzy przeniknęli i zdeprawowali kult Mananna |\n| Nordenianie | tak brutalnie zwalczali Apostołów Prawdy, że sami zostali wyklęci |\n| Tavolianie | myrmidianie łupiący świątynie na własną armię, zapewne by obalić sigmarytów |\n| Wolfenburgianie | tylko dwaj bogowie: dobry Sigmar (stwórca dusz) i Mroczny Bóg, twórca świata-więzienia |",
+    "refs": [
+      { "src": "zbawienie2", "page": 135 }
+    ],
+    "see": ["zbawienie2-falszywe-manann-morr"]
+  },
+  {
+    "id": "zbawienie2-falszywe-verena",
+    "title": "Kult Vereny a fałszywe wiary",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["religia", "kulty"],
+    "places": ["imperium"],
+    "summary": "Kapłani Vereny nie tylko tolerują pytania o dogmaty, ale do nich zachęcają – w kulcie mądrości i sprawiedliwości wątpliwość jest drogą do prawdy. Spory rozstrzygają **trybunały**: strony przedstawiają racje, a pogląd uznany za niegodny kończy się najwyżej wykluczeniem z kultu.\n\nDlatego kult Vereny **nigdy nie przeżył poważnej schizmy** i prawie nie ma w nim sekt, które trzeba by tępić siłą. Dla innych świątyń ta łagodność jest podejrzana; łowcy czarownic czasem szukają u werenitów tego, czego sami kapłani nie uznali za herezję.",
+    "refs": [
+      { "src": "zbawienie2", "page": 136 }
+    ],
+    "see": ["zbawienie2-falszywe-sigmar-taal-ulryk", "zbawienie2-heretyckie-sekty", "kult-vereny-opis"]
+  },
+  {
+    "id": "zbawienie2-kulty-khorne-nurgle",
+    "title": "Kulty Khorne'a i Nurgle'a oczami kapłanów",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["chaos", "kulty", "religia", "przeciwnicy"],
+    "places": ["imperium"],
+    "groups": ["khorne", "nurgle", "kultysci-chaosu"],
+    "summary": "Kulty Czterech Potęg są zakazane wszędzie, a pomniejszych mrocznych bożków uczeni uznają za ich aspekty lub sługi.\n\n**Khorne.** Jego wyznawców najłatwiej wytropić – zostawiają po sobie trupy. Zorganizowane bandy utrzymują się tylko tam, gdzie prawo nie sięga. Przewodzi najsilniejszy i najkrwawszy, a gdy zabraknie wrogów, kultyści rzucają się na siebie.\n\n**Nurgle.** Werbuje chorych i zrozpaczonych, którym nikt inny nie pomógł. Kaznodzieje-wędrowcy roznoszą wraz z nauką zarazę, są przy tym pogodni i serdeczni, więc trudno ich rozpoznać. Gdy władze wreszcie odkryją ognisko, często palą całe dzielnice.\n\n**Prowadzenie:** śledztwo przeciw czcicielom Khorne'a to trop krwi i szybka walka; przeciw nurglitom – szpitale, przytułki, studnie i ludzie wdzięczni „dobroczyńcy”, którzy będą go bronić.",
+    "refs": [
+      { "src": "zbawienie2", "page": 136 }
+    ],
+    "see": ["religia-bogowie-chaosu", "spaczenie2-kulty-chaosu-w-imperium", "zbawienie2-mroczni-bogowie-imiona"]
+  },
+  {
+    "id": "zbawienie2-kulty-slaanesh-tzeentch",
+    "title": "Kulty Slaanesha i Tzeentcha oczami kapłanów",
+    "category": "religia",
+    "kind": "lore",
+    "tags": ["chaos", "kulty", "religia", "przeciwnicy"],
+    "places": ["imperium"],
+    "groups": ["slaanesh", "tzeentch", "kultysci-chaosu"],
+    "summary": "**Slaanesh.** Najsubtelniejszy z kultów: przenika do wszystkich warstw, szczególnie lubiany wśród możnych, którzy nieraz nie wiedzą, co właściwie wyznają. Zaczyna się od dziwnych bożków i rozwiązłych spotkań za zamkniętymi drzwiami, kończy na zbrodni. Wciąga artystów i poetów. Najtrudniej go wyplenić, bo ujawnienie herezji wśród elit mogłoby obalić Imperium. Ubogim daje wytchnienie od nędznego życia. Święta nawołujące do porzucenia powściągliwości to dla kultystów pora werbunku – łowcy czarownic i kapłani pilnują ich szczególnie.\n\n**Tzeentch.** Kult przemiany i zakazanej wiedzy, najbardziej mistyczny. Najłatwiej wpadają weń guślarze, byli kapłani i czarodzieje; nie ma dwóch takich samych zborów – jedne skupiają adeptów magii, inne maluczkich proszących o odmianę losu, często bez pojęcia, co to sprowadzi.\n\n**Kolegia Magii** polują na te kulty bez wytchnienia i przeprowadzają czystki we własnych szeregach. Głośno się o tym nie mówi, ale upadli magistrowie to zjawisko zatrważająco częste.",
+    "refs": [
+      { "src": "zbawienie2", "page": 136, "pageEnd": 137 }
+    ],
+    "see": ["religia-bogowie-chaosu", "spaczenie2-kult-slaanesha-w-imperium", "spaczenie2-kult-tzeentcha-w-imperium", "zbawienie2-mroczni-bogowie-imiona"]
+  },
+  {
+    "id": "zbawienie2-mroczni-bogowie-imiona",
+    "title": "Tabela: Mroczni Bogowie i ich imiona",
+    "category": "religia",
+    "kind": "tabela",
+    "tags": ["chaos", "bogowie", "tabele losowe"],
+    "places": ["imperium", "norska"],
+    "groups": ["kultysci-chaosu"],
+    "summary": "| Imię | Powiązane bóstwo | Domena |\n|---|---|---|\n| **Bóstwa Chaosu** | | |\n| Khorne | – | wojna, krew |\n| Krwawy Bóg | Khorne | bitwa, rzeź |\n| Kweethul¹ | nieznane | destrukcja |\n| Mosiężny Pan | Khorne | przemoc, gniew |\n| Necoho | nieznane | zwątpienie |\n| Nurgle | – | choroby, rozkład, entropia |\n| Pan Czaszek | Khorne | mord |\n| Władca Much | Nurgle | zarazy |\n| Plugawiec Zmysłów | Slaanesh | moralne zepsucie |\n| Slaanesh | – | rozkosz |\n| Tzeentch | – | przemiana |\n| Wąż | Slaanesh | pożądanie |\n| Wielki Spiskowiec | Tzeentch | spiski |\n| Wielki Niszczyciel | Nurgle | pomór |\n| Zmieniający Drogi | Tzeentch | magia |\n| Zuvassin | nieznane | odczynianie |\n| **Bóstwa Norsmenów** | | |\n| Arkhar | Khorne | wojna, bitwy |\n| Kharnath | Khorne | wojna, krew |\n| Lanshor | Slaanesh | ból |\n| Neiglen | Nurgle | rozkład |\n| Nurglitch | Nurgle | zarazy |\n| Onogal | Nurgle | śmierć, rozkład |\n| Shornaal | Slaanesh | przesyt |\n| Tchar | Tzeentch | przemiana |\n\n¹ Niektórzy uważają, że to inne imię Rogatego Szczura.",
+    "refs": [
+      { "src": "zbawienie2", "page": 137 }
+    ],
+    "see": ["religia-bogowie-chaosu"]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "zbawienie2-swieta-bron",
+    "title": "Święta broń: artefakty i relikwie",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["broń", "artefakty", "religia", "rycerze"],
+    "places": ["stary-swiat"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+10 do testów przekonywania i dowodzenia; artefakt liczy się jako broń najlepszej jakości, broń z relikwią – dobrej jakości." },
+    "summary": "Takiej broni (wyłącznie białej) nie sprzedaje się na targu: bywa darem ze skarbca kultu albo znaleziskiem.\n\n- **Broń-artefakt:** należała do wybrańca bogów lub pobożnego bohatera; bywa zaklęta, bywa cenna tylko historią. Posiadacz zyskuje **+10 do Testów Charyzmy i Dowodzenia** wobec wyznawców wiary, z którą jest związana – nawet jeśli pochodzenie broni nic dla nich nie znaczy. Broń najwyższej jakości, warta co najmniej **dziesięciokrotność** zwykłej.\n- **Broń z relikwią:** zawiera cząstkę ciała świętego wojownika – kość palca w rękojeści, czaszkę okutą żelazem na młocie. Daje ten sam bonus **+10**, o ile wyznawcy rozumieją, czym jest. Broń dobrej jakości, warta co najmniej **pięciokrotność** zwykłej.",
+    "refs": [
+      { "src": "zbawienie2", "page": 216, "pageEnd": 217 }
+    ],
+    "see": ["zbawienie2-lupy-wojenne"]
+  },
+  {
+    "id": "zbawienie2-futrzany-plaszcz",
+    "title": "Futrzany płaszcz rycerski",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "rycerze", "łowiectwo"],
+    "places": ["imperium"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Cena": "10 zk", "Obciążenie": "1", "Dostępność": "Ograniczona", "Lokacje": "głowa, korpus", "PP": "1", "Oryginał 2 ed.": "skórzany; obc. 20, 1 PZ, dostępność mała." },
+    "summary": "Skóra zwierzęcia zarzucana na zbroję – trofeum lub znak dawnego zwycięstwa (gryfy przywódców Rycerzy Gryfa, pantery Rycerzy Pantery, wilki upolowane w próbie przez Białe Wilki). Chroni też przed mrozem.\n\nNoszony sam jest lekkim pancerzem; na kolczudze lub płycie dodaje **+1 PP na głowie i korpusie** (łącznie najwyżej 5). Cena dotyczy zwierząt pospolitych, jak wilk czy niedźwiedź. Skóra tygrysa, pantery lub niedźwiedzia polarnego liczy się jako ubiór dobrej jakości, a futro stwora egzotycznego, choćby gryfa – najlepszej.",
+    "refs": [
+      { "src": "zbawienie2", "page": 217 }
+    ],
+    "see": ["zbawienie2-lupy-wojenne", "zbawienie2-tunika-heraldyczna"]
+  },
+  {
+    "id": "zbawienie2-pelna-zbroja-obsydianowa",
+    "title": "Pełna zbroja obsydianowa",
+    "category": "wyposazenie",
+    "kind": "pancerz",
+    "tags": ["pancerz", "pancerz płytowy", "strach", "kult morra"],
+    "places": ["stary-swiat"],
+    "groups": ["kult-morra"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Cena": "500 zk", "Obciążenie": "3", "Dostępność": "Egzotyczna", "Lokacje": "wszystkie", "PP": "5", "Oryginał 2 ed.": "płytowa; obc. 450, 5 PZ, dostępność znikoma, zdolność niepokojący." },
+    "summary": "Gruba płyta zdobiona kawałkami obsydianu, od której bierze nazwę Czarna Straż Morra. Cały komplet (płyty na kolczudze i skórze) daje **5 PP** na wszystkich lokacjach. Złowieszczy wygląd sprawia, że noszący ma Cechę **Strach (1)**. Jest tak nieporęczna, że nie warto jej nosić, jeśli nie ma budzić grozy.",
+    "refs": [
+      { "src": "zbawienie2", "page": 217 }
+    ],
+    "see": ["zbawienie2-czarna-straz"]
+  },
+  {
+    "id": "zbawienie2-tunika-heraldyczna",
+    "title": "Tunika heraldyczna",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": ["heraldyka", "rycerze", "przedmioty"],
+    "places": ["imperium", "stary-swiat"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Cena": "5 zk", "Obciążenie": "1", "Dostępność": "Ograniczona", "Oryginał 2 ed.": "obc. 10, dostępność mała; rozpoznanie: nauka (genealogia/heraldyka) albo Wymagający (−10) test wiedzy o kraju." },
+    "summary": "Prosta tunika na zbroję w barwach i z godłem zakonu lub pana, dzięki której wojownika łatwo rozpoznać w boju; oficerowie dodają własne znaki. Gdy lepiej nie dać się rozpoznać, łatwo ją schować w jukach.\n\nRozpoznanie godła: **Test Wiedzy (Heraldyka)** albo **Problematyczny (−10) Test Wiedzy** o danym kraju; rzadki wzór – trudniej.",
+    "refs": [
+      { "src": "zbawienie2", "page": 217 }
+    ],
+    "see": ["zbawienie2-heraldyka-religijna"]
+  }
+]
