@@ -49,6 +49,589 @@
     "summary": "Wyprawa to szczyt profesji rycerza Próby: mechanicznie – uzbierać PD, fabularnie – szlak wyrzeczeń.\n\n- **Wyzwanie:** (1) zagrożenie dla kraju lub kultu (kult Chaosu, orki, stado zwierzoludzi) albo (2) własne słabości i błędy (druga szansa obrony wsi po porażce; porywczy rycerz musi dyplomatycznie pogodzić dwóch magnatów).\n- To przygody wokół jednego BG; przy walce z własnymi słabościami inni mogą się nudzić – porozmawiaj z graczami.\n- **Finał** (Zielony Rycerz i Pani) rozegraj osobno, tylko z tym graczem. Symboliczny, jeśli rycerz wykazał się oddaniem, lub bardzo trudny test wiary.\n- **Oprawa:** nagła poświata nad jeziorem lub rzeką, dama w bieli unosząca się nad taflą, pierwszy łyk odmieniający świat.\n- Przez kampanię buduj nastrój: opowieści o poprzednikach, motywy z bretońskich legend.",
     "refs": [
       { "src": "graal2", "page": 56 }
+    ],
+    "see": ["graal2-wyprawa-graala"]
+  },
+  {
+    "id": "graal2-kariera-rycerza",
+    "title": "Kariera rycerza i błędni rycerze",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["rycerze", "profesje", "podróż"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Rycerz Królestwa tylko po nadaniu; po ukończeniu błędnego rycerza w dowolnej chwili za 100 PD" },
+    "summary": "Bez giermkostwa: w wieku zwykle **15–18 lat** syn szlachecki zostaje **błędnym rycerzem** i rusza w świat. Samotna wędrówka to niemal samobójstwo; rozsądni szukają towarzyszy – innego błędnego rycerza (grozi licytacja brawury) lub grupy z różnych klas i krajów, której „oczywiście” przewodzi Bretończyk. Wędrówka kończy się nadaniem ziemi lub stanowiskiem u seniora; dziedzice wracają czasem po kilku dniach. Można odmówić stanowiska jako przedwczesnego – chyba że proponuje sam król; na to niektórzy czekają całe życie.\n\n**Nadanie:** Rycerzem Królestwa zostaje się dopiero po rycerskim nadaniu; nie każdy właściciel ziemski czy dworzanin nim jest. To najliczniejsza grupa bretońskiej szlachty; magnaci wysyłają ich na zbójów, bunty i zielonoskórych.",
+    "refs": [
+      { "src": "graal2", "page": 53 }
+    ],
+    "see": ["profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-wyprawa-graala",
+    "title": "Wyprawa po Graala",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["rycerze", "religia", "święte miejsca"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "profesja rycerza Próby" },
+    "summary": "Rycerz Królestwa może w każdej chwili ogłosić wyprawę. Potrzeba poświęcenia, sprawności i żarliwej wiary (w 4 ed. poziom **Rycerz Wyprawy**, w książce rycerz Próby). Uroczysty ślub: wyrzeka się posłuszeństwa seniorowi i **odkłada kopię** (symbol lenna), walczy mieczem dwuręcznym lub ciężką bronią. Zbrojni odchodzą ze służby (to podnosi prestiż seniora i bywa wygodną ucieczką od okrutnego pana); posiadacze ziem mianują namiestnika. Częsty motyw pieśni: chciwy zarządca i rycerz wracający z łaską Graala (prawda jest inna).\n\nWyprawa to wędrówka w głąb duszy: codzienne modlitwy o znaki, każda inną trasą. Ostatni przeciwnik to zawsze **Zielony Rycerz**, najwierniejszy sługa Pani; pokonać go może tylko ten, kto odrzuci wątpliwości i całkowicie zawierzy bogini.",
+    "refs": [
+      { "src": "graal2", "page": 54 }
+    ],
+    "see": ["profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-wierzchowiec-rycerza",
+    "title": "Rycerz i jego wierzchowiec",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "tags": ["wierzchowce", "rycerze", "jeździectwo"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Punkt Przeznaczenia/Szczęścia na rzecz wierzchowca; PD na rozwinięcia rumaka" },
+    "summary": "Rumak to skarb i najbliższy towarzysz (temat sprośnych, zakazanych piosenek). Na postoju rycerz najpierw poi i czyści konia, potem dba o siebie; skręcona noga rumaka jest pilniejsza niż złamana ręka rycerza. Zwykle sam go dogląda.\n\n**Zasada:** rycerz może wydać własny **Punkt Przeznaczenia lub Szczęścia** na rzecz wierzchowca.",
+    "refs": [
+      { "src": "graal2", "page": 56, "pageEnd": 57 }
     ]
+  },
+  {
+    "id": "graal2-rumak-bretonski",
+    "title": "Bretoński rumak bojowy",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "zwierzęta"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "tresowany rumak korzysta z rozwinięć siłacza (KZ s. 239)" },
+    "summary": "Największe i najsilniejsze konie Starego Świata (Zbrojownia Starego Świata, s. 82): różne umaszczenie, mocna budowa, szerokie kopyta, bardzo długa grzywa i ogon (w bitwie zaplatane, zdobione szarfami i amuletami).\n\n**Zasady:** profil konia bojowego z 4 ed.; rumak wytresowany przez bretońskiego rycerza bywa wyjątkowo silny (MG może dać Cechę **Siłacz**).",
+    "refs": [
+      { "src": "graal2", "page": 57 }
+    ],
+    "see": ["graal2-wierzchowiec-rycerza", "stwor-konie"]
+  },
+  {
+    "id": "graal2-pegaz",
+    "title": "Pegaz jako wierzchowiec rycerza",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "latające", "tresura", "ceny"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "rozwinięcia wodza (KZ s. 239), od 10 rozwinięć pegaz królewski", "Cena 2 ed.": "źrebak ok. 1000 złotych ecu" },
+    "summary": "Bardziej dumny i mądry niż koń, ale posłuszny i umie współpracować – dla rycerzy ceniących zręczność i taktykę. Rzadkie oddziały powietrzne (długa tresura). Profil: **Pegazy** z 4 ed.\n\n**Tresura:** zaczyna się od źrebięcia (rycerz nie musi osobiście), zwykle po **roku** przyjmuje siodło i wędzidło. Źrebak ok. **1000 złotych ecu**; ubożsi szukają gniazd w górach. Najbardziej doświadczony, wyrośnięty pegaz to **pegaz królewski** (uważany za osobny gatunek, czemu jeźdźcy zaprzeczają).",
+    "refs": [
+      { "src": "graal2", "page": 57 }
+    ],
+    "see": ["graal2-wierzchowiec-rycerza", "stwor-supp-krolewski-pegaz", "stwor-pegazy"]
+  },
+  {
+    "id": "graal2-hipogryf",
+    "title": "Hipogryf jako wierzchowiec rycerza",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["wierzchowce", "latające", "tresura"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "co miesiąc test tresury; rozwinięcia wodza" },
+    "summary": "Gwałtowny, porywczy samotnik; dosiadają go nieliczni, m.in. król **Louen**. Nie toleruje ludzi, koni, innych hipogryfów ani niczego jadalnego – oddziału na hipogryfach nikt nie tworzy. Profil: **Hipogryfy** z 4 ed.\n\n**Tresura:** **osobiście przez rycerza od małego** (inaczej nie uzna pana); pisklę bywa groźne; można je zabierać na wyprawy. **Co miesiąc Wymagający (+0) Test Tresury** – porażka: ucieczka, atak na towarzysza, inny bunt (materiał na mini-przygodę). Ułożenie pod siodło ok. **roku**, także w drodze. MG: omów z graczem, żeby nie stało się uciążliwe.",
+    "refs": [
+      { "src": "graal2", "page": 57, "pageEnd": 58 }
+    ],
+    "see": ["graal2-wierzchowiec-rycerza", "stwor-hipogryfy"]
+  },
+  {
+    "id": "graal2-cnoty-zasady",
+    "title": "Cnoty rycerskie i błogosławieństwa Graala – zasady",
+    "category": "talenty",
+    "kind": "zasada",
+    "tags": ["talenty", "rycerze", "rozwój postaci"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "14 cnót; błędny rycerz: cnota rycerskości, rycerz Królestwa: jedna z 14, Próby: wyprawy, Graala: błogosławieństwo odpowiadające cnocie" },
+    "summary": "Cnoty naśladują zalety Towarzyszy Graala. Rycerz wybiera **jedną Cnotę Rycerską**, a jako rycerz Graala **Cnotę Graala** o tej samej nazwie (dawniej błogosławieństwo Graala). Rycerz Wyprawy ma dodatkowo **Cnotę Wyprawy**.\n\n| Cnota w książce | Cnota w 4 ed. | Patron |\n|---|---|---|\n| doskonałości | Ideału | Landuin z Mousillon |\n| dyscypliny | Dyscypliny | Markus z Bordeleaux |\n| męstwa | Bohaterstwa | Gilles Zjednoczyciel |\n| opanowania | Stoicyzmu | Lambard z Carcassonne |\n| pobożności | Czystości | Rademund z Quenelles |\n| pokory | Pokutnika | Corduin z L’Anguille |\n| słusznego gniewu | Rycerskiego Temperamentu | Beren z Gisoreux |\n| sprawiedliwości | Empatii | Martrud z Montfortu |\n| sprawności bojowej | Turnieju | Folgar z Artois |\n| szlachetności | Szlachetnej Pogardy | Fredemund z Akwitanii |\n| wierności | Obowiązku | Thierulf z Lyonesse |\n| wyszkolenia | Pewności Siebie | Caerlond z Couronne |\n| zręczności | Śmiałości | Agilgar z Parravonu |\n| zuchwałości | Porywczego Rycerza | Balduin z Brionne |",
+    "refs": [
+      { "src": "graal2", "page": 58 }
+    ],
+    "see": ["profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-rycerskosci",
+    "title": "Cnota Rycerska (cnota rycerskości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "pozwala modlić się o błogosławieństwo; niezbędna do innych cnót", "Maksimum": "1", "Testy": "Modlitwa" },
+    "summary": "Prawo do modlitwy do Pani Jeziora o błogosławieństwo (Talent **Błogosławieństwo (Pani Jeziora)**). Tylko rycerze z Bretonii; warunek **Cnót Rycerskich** i **Cnót Graala**. Przyjęcie cnoty wiąże rycerza Kodeksem Rycerskim.",
+    "refs": [
+      { "src": "graal2", "page": 58 }
+    ],
+    "see": ["graal2-blog-zasada", "graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-doskonalosci",
+    "title": "Cnota Ideału (cnota doskonałości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "atak"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "+1 do cechy Ataki w walce z przeciwnikami mającymi przewagę liczebną.", "Maksimum": "1", "Testy": "—" },
+    "summary": "Talent rycerski. Wzór: **Landuin z Mousillon**. W 4 ed. to **Cnota Ideału** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** uchodzisz za szczyt tego, co znaczy być Bretończykiem. Wybierz dodatkowe 3 bretońskie szlacheckie Umiejętności Rasowe i dodaj po +3 Rozwinięcia za darmo; rzuć po dodatkowy Talent w Tabeli Losowych Talentów.",
+    "refs": [
+      { "src": "graal2", "page": 58 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-dyscypliny",
+    "title": "Cnota Dyscypliny (cnota dyscypliny)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "przewaga liczebna"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Rycerz ignoruje modyfikatory do WW przeciwników wynikające z ich przewagi liczebnej (Księga Zasad 2 ed., s. 135). Nie wpływa na inne modyfikatory (np. zaskoczenie).", "Maksimum": "1", "Testy": "—" },
+    "summary": "Talent rycerski. Wzór: **Markus z Bordeleaux**. W 4 ed. to **Cnota Dyscypliny** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** przewaga liczebna przeciwników nie daje im żadnych modyfikatorów do trafienia ciebie (inne premie sytuacyjne działają).",
+    "refs": [
+      { "src": "graal2", "page": 58 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-mestwa",
+    "title": "Cnota Bohaterstwa (cnota męstwa)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "trafienia krytyczne"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Jeśli pojedyncze trafienie zada więcej niż 10 obrażeń (przed Wytrzymałością i pancerzem), automatycznie jest krytyczne, choćby cel miał jeszcze Żywotność. Wartość Krytyczna = obrażenia ponad 10 (+1 przy 11, +5 przy 15). Jeśli normalnie wyszłoby groźniejsze – bierze się korzystniejsze dla rycerza. Nie działa z magicznym orężem.", "Maksimum": "1", "Testy": "Broń Biała" },
+    "summary": "Talent rycerski. Wzór: **Gilles Zjednoczyciel**. W 4 ed. to **Cnota Bohaterstwa** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** gdy w udanym Teście Broni Białej masz +6 PS lub więcej, możesz zrezygnować z dodatkowych obrażeń i zadać Trafienie Krytyczne (Druzgocząca i Nadziewająca wtedy nie działają).",
+    "refs": [
+      { "src": "graal2", "page": 58 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-opanowania",
+    "title": "Cnota Stoicyzmu (cnota opanowania)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "strach", "przerzut"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Przerzut dowolnego nieudanego testu Strachu, Grozy lub przeciwko zastraszaniu; wiąże drugi wynik.", "Maksimum": "1", "Testy": "Strach, Groza, Zastraszanie" },
+    "summary": "Talent rycerski. Wzór: **Lambard z Carcassonne**. W 4 ed. to **Cnota Stoicyzmu** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** możesz przerzucić każdy nieudany Test Strachu, Grozy lub opierania się Zastraszaniu; po udanym przerzucie ignorujesz pierwszą porażkę.",
+    "refs": [
+      { "src": "graal2", "page": 58 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-poboznosci",
+    "title": "Cnota Czystości (cnota pobożności)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "szczęście"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Błogosławieństwa Pani bez modlitwy oraz +1 Punkt Szczęścia dziennie.", "Maksimum": "1", "Testy": "Modlitwa" },
+    "summary": "Talent rycerski. Wzór: **Rademund z Quenelles**. W 4 ed. to **Cnota Czystości** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** w udanym Teście Modlitwy możesz użyć wyrzuconych PS albo wyniku kości jedności.",
+    "refs": [
+      { "src": "graal2", "page": 58 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-pokory",
+    "title": "Cnota Pokutnika (cnota pokory)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "magiczna broń", "trafienia krytyczne"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Zakaz magicznych artefaktów i wierzchowców innych niż koń. Zwykły oręż rycerza w walce ze złem liczy się jako magiczny. Wartość Krytyczna każdego otrzymanego trafienia −1 (+1 nie ma więc efektu).", "Maksimum": "1", "Testy": "—" },
+    "summary": "Talent rycerski. Wzór: **Corduin z L’Anguille**. W 4 ed. to **Cnota Pokutnika** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** nie możesz używać przedmiotów magicznych ani dosiadać innych wierzchowców niż koń. Każda twoja broń liczy się jako magiczna, a wartość Trafień Krytycznych przeciw tobie spada o 10 (wynik 0 nie działa).",
+    "refs": [
+      { "src": "graal2", "page": 58 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-slusznego-gniewu",
+    "title": "Cnota Rycerskiego Temperamentu (cnota słusznego gniewu)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "szarża"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Jeśli w szarży zrani wroga, może natychmiast wykonać dodatkowy „zwykły atak” w tego samego przeciwnika (nieobowiązkowo), bez +10 WW za szarżę.", "Maksimum": "1", "Testy": "Broń Biała po Szarży" },
+    "summary": "Talent rycerski. Wzór: **Beren z Gisoreux**. W 4 ed. to **Cnota Rycerskiego Temperamentu** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** jeśli na koniec Szarży zranisz przeciwnika, możesz natychmiast wykonać przeciw niemu darmowy atak.",
+    "refs": [
+      { "src": "graal2", "page": 58 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-sprawiedliwosci",
+    "title": "Cnota Empatii (cnota sprawiedliwości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "ogłada"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "+10 do testów Ogłady wobec bretońskiego pospólstwa. Inni rycerze nie mają tego za uwłaczające (choć po cichu mogą gardzić).", "Maksimum": "1", "Testy": "Charyzma wobec niższego Statusu" },
+    "summary": "Talent rycerski. Wzór: **Martrud z Montfortu**. W 4 ed. to **Cnota Empatii** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** dodajesz Talent Etykieta (Chłopstwo) do każdej Profesji, do której wchodzisz; premie przy wpływaniu na osoby niższego Statusu są podwojone.",
+    "refs": [
+      { "src": "graal2", "page": 58, "pageEnd": 59 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-sprawnosci-bojowej",
+    "title": "Cnota Turnieju (cnota sprawności bojowej)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "walka konna"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "+10 do testów WW w walce kopią.", "Maksimum": "1", "Testy": "Broń Biała (Kawaleryjska)" },
+    "summary": "Talent rycerski. Wzór: **Folgar z Artois**. W 4 ed. to **Cnota Turnieju** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** +20 do WW przy walce kopią.",
+    "refs": [
+      { "src": "graal2", "page": 59 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-szlachetnosci",
+    "title": "Cnota Szlachetnej Pogardy (cnota szlachetności)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "walka"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "+10 WW przeciw istotom, które użyły broni strzeleckiej lub zasięgowej przeciw niemu lub towarzyszom. Na stałe −10 US.", "Maksimum": "1", "Testy": "Broń Biała" },
+    "summary": "Talent rycerski. Wzór: **Fredemund z Akwitanii**. W 4 ed. to **Cnota Szlachetnej Pogardy** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** +20 do WW przeciw tym, którzy użyli broni miotanej przeciw tobie lub sojusznikom; trwale −20 do Umiejętności Strzeleckich i Wrogość (broń zasięgowa).",
+    "refs": [
+      { "src": "graal2", "page": 59 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-wiernosci",
+    "title": "Cnota Obowiązku (cnota wierności)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "drużyna"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Ślub wierności wobec maks. 3 osób. Gdy walczy u ich boku, każda ma +5 WW; jeśli którejś brak w bitwie, rycerz ma −10 WW.", "Maksimum": "1", "Testy": "Broń Biała" },
+    "summary": "Talent rycerski. Wzór: **Thierulf z Lyonesse**. W 4 ed. to **Cnota Obowiązku** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** przysięgasz wierność najwyżej 3 postaciom. Walcząc u ich boku, każda ma +5 WW; jeśli któregoś brak w bitwie, masz −10 WW. Nie kumuluje się.",
+    "refs": [
+      { "src": "graal2", "page": 59 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-wyszkolenia",
+    "title": "Cnota Pewności Siebie (cnota wyszkolenia)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "pojedynki"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Rycerz może wyzwać przeciwnika w walce (ten może odmówić; rycerze z cnotą rycerskości z honoru nie odmawiają). +1 do obrażeń przeciw wyzwanemu. Nowe wyzwanie dopiero po pokonaniu lub ucieczce poprzedniego.", "Maksimum": "1", "Testy": "Broń Biała" },
+    "summary": "Talent rycerski. Wzór: **Caerlond z Couronne**. W 4 ed. to **Cnota Pewności Siebie** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** w ramach Akcji wyzywasz przeciwnika (rycerze z Talentem Cnoty muszą przyjąć). Przeciw wyzwanemu +1 obrażeń bronią białą; atakujesz tylko jego, póki nie padnie lub nie ucieknie.",
+    "refs": [
+      { "src": "graal2", "page": 59 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-zrecznosci",
+    "title": "Cnota Śmiałości (cnota zręczności)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "siła"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Przeciw przeciwnikowi o wyższej Sile rycerz może użyć jego Siły przy obrażeniach.", "Maksimum": "1", "Testy": "—" },
+    "summary": "Talent rycerski. Wzór: **Agilgar z Parravonu**. W 4 ed. to **Cnota Śmiałości** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** gdy BS przeciwnika jest wyższy od twojego, do obrażeń używasz jego wartości; gdy twój BS jest wyższy, ignorujesz wręcz 1 punkt BWt wroga za każde 2 punkty przewagi.",
+    "refs": [
+      { "src": "graal2", "page": 59 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-zuchwalosci",
+    "title": "Cnota Porywczego Rycerza (cnota zuchwałości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "szarża"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Szarża jako akcja pojedyncza (przy spełnieniu pozostałych warunków); poza +10 WW także +1 do obrażeń.", "Maksimum": "1", "Testy": "Broń Biała przy Szarży" },
+    "summary": "Talent rycerski. Wzór: **Balduin z Brionne**. W 4 ed. to **Cnota Porywczego Rycerza** (Talent Cnota Rycerska; można mieć tylko jedną).\n\n**Efekt:** Szarża o dwukrotnie większym zasięgu i +1 do obrażeń (poza +1 Przewagi).",
+    "refs": [
+      { "src": "graal2", "page": 59 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-cnota-wyprawy",
+    "title": "Cnota Wyprawy",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "leczenie"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "-50 WW z kopią; akcja i 1 Punkt Szczęścia: 1k10 Żywotności", "Maksimum": "1", "Testy": "Broń Biała (Kawaleryjska)" },
+    "summary": "Obowiązkowa dla wyruszającego po Graala (**Cnota Wyprawy**, poziom Rycerz Wyprawy). Wygasa po ukończeniu lub porzuceniu tego poziomu; po awansie na Rycerza Graala znika. Porzucona przed końcem wraca przy wznowieniu wyprawy.\n\n- **−50 WW** przy użyciu kopii.\n- Wizje i znaki Pani wytyczają drogę (zwykle ku wrogowi lub zagrożeniu kultu).\n- W ramach Akcji wydaj **Punkt Szczęścia**, by odzyskać **k10 + BSW** Żywotności.",
+    "refs": [
+      { "src": "graal2", "page": 59 }
+    ],
+    "see": ["graal2-cnoty-zasady", "graal2-wyprawa-graala", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-doskonalosci",
+    "title": "Cnota Graala Ideału (błogosławieństwo doskonałości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Stałe +5 WW i +5 Krzepy; przelicz pochodne (może zmienić Siłę).", "Maksimum": "1", "Testy": "—" },
+    "summary": "Talent rycerza Graala, rozwija cnotę doskonałości (wzór: **Landuin z Mousillon**). W 4 ed. to **Cnota Graala Ideału**; wymaga Cnoty Ideału.\n\n**Efekt:** trwałe +10 do WW i +10 do Siły (nie liczą się jako Rozwinięcia); 3 bretońskie szlacheckie Umiejętności Rasowe po +5 Rozwinięć.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-doskonalosci", "graal2-cnoty-zasady", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-dyscypliny",
+    "title": "Cnota Graala Dyscypliny (błogosławieństwo dyscypliny)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "atak"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Walcząc z co najmniej dwoma przeciwnikami i wykonując „atak wielokrotny”, rycerz ma +1 Ataki.", "Maksimum": "1", "Testy": "—" },
+    "summary": "Talent rycerza Graala, rozwija cnotę dyscypliny (wzór: **Markus z Bordeleaux**). W 4 ed. to **Cnota Graala Dyscypliny**; wymaga Cnoty Dyscypliny.\n\n**Efekt:** walcząc w mniejszości, dostajesz takie same modyfikatory do trafienia, jakie mieliby wrogowie.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-dyscypliny", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-mestwa",
+    "title": "Cnota Graala Bohaterstwa (błogosławieństwo męstwa)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "pancerz"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Cios, który odebrał Żywotność, zadaje dodatkowo tyle obrażeń, ile PZ ma trafiona lokacja (w praktyce ignoruje pancerz). Bez efektu, gdy Wytrzymałość i zbroja zredukowały obrażenia do 0 lub cel nie ma pancerza.", "Maksimum": "1", "Testy": "Broń Biała" },
+    "summary": "Talent rycerza Graala, rozwija cnotę męstwa (wzór: **Gilles Zjednoczyciel**). W 4 ed. to **Cnota Graala Bohaterstwa**; wymaga Cnoty Bohaterstwa.\n\n**Efekt:** po zadaniu obrażeń dodajesz tyle punktów Żywotności, ile Punktów Pancerza cel ma w trafionej lokacji; zbroja niemetalowa w ogóle nie chroni przed twoimi ciosami wręcz.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-mestwa", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-opanowania",
+    "title": "Cnota Graala Stoicyzmu (błogosławieństwo opanowania)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "strach"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Całkowita odporność na Strach, Grozę i zastraszanie; +20 do testów przeciw zaklęciom działającym na umysł.", "Maksimum": "1", "Testy": "Strach, Groza, Zastraszanie" },
+    "summary": "Talent rycerza Graala, rozwija cnotę opanowania (wzór: **Lambard z Carcassonne**). W 4 ed. to **Cnota Graala Stoicyzmu**; wymaga Cnoty Stoicyzmu.\n\n**Efekt:** jesteś niewrażliwy na Strach i Grozę i nie można cię zastraszyć; Nieustraszony (wszystko) daje +20 do Testów Psychologii sojusznikom w promieniu BSW metrów.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-opanowania", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-poboznosci",
+    "title": "Cnota Graala Czystości (błogosławieństwo pobożności)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Błogosławieństwo Pani bez Punktu Szczęścia, w każdej walce – automatycznie dowolnie wybrane.", "Maksimum": "1", "Testy": "Modlitwa" },
+    "summary": "Talent rycerza Graala, rozwija cnotę pobożności (wzór: **Rademund z Quenelles**). W 4 ed. to **Cnota Graala Czystości**; wymaga Cnoty Czystości.\n\n**Efekt:** możesz wykupić Talent Szczęście w swojej Profesji; w walce za 1 Punkt Szczęścia zyskujesz wszystkie Błogosławieństwa (Pani Jeziora) na 6 rund.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-poboznosci", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-pokory",
+    "title": "Cnota Graala Pokutnika (błogosławieństwo pokory)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "trafienia krytyczne"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Przy efekcie otrzymanego trafienia krytycznego gracz może zamienić kości k100 (np. 58 – efekt 8, poważne okaleczenie – na 85 – efekt 6).", "Maksimum": "1", "Testy": "—" },
+    "summary": "Talent rycerza Graala, rozwija cnotę pokory (wzór: **Corduin z L’Anguille**). W 4 ed. to **Cnota Graala Pokutnika**; wymaga Cnoty Pokutnika.\n\n**Efekt:** Rany Krytyczne nakładają o 1 Stan mniej (nie dotyczy nieudanych Testów); możesz odwrócić kości Trafienia Krytycznego, gdy obniży to wynik (nie łączy się z −10 z Cnoty Pokutnika).\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-pokory", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-slusznego-gniewu",
+    "title": "Cnota Graala Rycerskiego Temperamentu (błogosławieństwo słusznego gniewu)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "szarża"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Przy szarży zamiast kończącego ataku atak wielokrotny; każdy atak z +10 WW i z zasadami cnoty słusznego gniewu.", "Maksimum": "1", "Testy": "Broń Biała po Szarży" },
+    "summary": "Talent rycerza Graala, rozwija cnotę słusznego gniewu (wzór: **Beren z Gisoreux**). W 4 ed. to **Cnota Graala Rycerskiego Temperamentu**; wymaga Cnoty Rycerskiego Temperamentu.\n\n**Efekt:** po udanej Szarży darmowy atak przeciw dowolnemu wrogowi; jeśli szarżowany przeżyje, co turę dodatkowy darmowy atak, aż zginie. Liczba takich szarż na starcie równa BWW.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-slusznego-gniewu", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-sprawiedliwosci",
+    "title": "Cnota Graala Empatii (błogosławieństwo sprawiedliwości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "strach", "dowodzenie"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Dowodząc bretońskimi chłopami (maks. tylu, ile wynosi SW), rycerz testuje Strach i Grozę pierwszy; jego sukces zwalnia chłopów, porażka – testują normalnie. Za 2 Punkty Szczęścia błogosławieństwo Pani obejmuje też jego chłopów.", "Maksimum": "1", "Testy": "Charyzma wobec niższego Statusu" },
+    "summary": "Talent rycerza Graala, rozwija cnotę sprawiedliwości (wzór: **Martrud z Montfortu**). W 4 ed. to **Cnota Graala Empatii**; wymaga Cnoty Empatii.\n\n**Efekt:** dodajesz Porywającą Gorliwość i Krasomówstwo do każdej Profesji; Przeciwstawnym Testem Dowodzenia/Siły Woli werbujesz chłopów jako Zbrojnych; z Błogosławieństwem (Pani Jeziora) błogosławisz ich jak jedną istotę.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-sprawiedliwosci", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-sprawnosci-bojowej",
+    "title": "Cnota Graala Turnieju (błogosławieństwo sprawności bojowej)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "magiczna broń"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Zwykła kopia liczy się jako magiczna, obrażenia S+2, traci cechę „ciężki”. Magiczna kopia: dodatkowo +1 (S+3), też bez „ciężki”.", "Maksimum": "1", "Testy": "Broń Biała (Kawaleryjska)" },
+    "summary": "Talent rycerza Graala, rozwija cnotę sprawności bojowej (wzór: **Folgar z Artois**). W 4 ed. to **Cnota Graala Turnieju**; wymaga Cnoty Turnieju.\n\n**Efekt:** każda kopia w twoich rękach jest magiczna i przy konnej szarży zadaje +2 obrażeń; bez szarży nie staje się bronią improwizowaną w siodle. Kopia już magiczna zadaje +1.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-sprawnosci-bojowej", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-szlachetnosci",
+    "title": "Cnota Graala Szlachetnej Pogardy (błogosławieństwo szlachetności)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "trafienia krytyczne"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Trafienia krytyczne w przeciwnika, który użył broni zasięgowej lub strzeleckiej przeciw rycerzowi lub towarzyszom, mają podwojoną Wartość Krytyczną (maks. +10).", "Maksimum": "1", "Testy": "Broń Biała" },
+    "summary": "Talent rycerza Graala, rozwija cnotę szlachetności (wzór: **Fredemund z Akwitanii**). W 4 ed. to **Cnota Graala Szlachetnej Pogardy**; wymaga Cnoty Szlachetnej Pogardy.\n\n**Efekt:** podwajasz wartość Trafień Krytycznych zadanych przeciwnikowi, który użył broni miotanej przeciw tobie lub sojusznikom.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-szlachetnosci", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-wiernosci",
+    "title": "Cnota Graala Obowiązku (błogosławieństwo wierności)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "drużyna"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Towarzysze objęci ślubem wierności walczący u boku rycerza mają +1 Ataki i +10 Krzepy. Gdy któregoś brak w bitwie, rycerz ma −10 Krzepy i Odporności.", "Maksimum": "1", "Testy": "Broń Biała" },
+    "summary": "Talent rycerza Graala, rozwija cnotę wierności (wzór: **Thierulf z Lyonesse**). W 4 ed. to **Cnota Graala Obowiązku**; wymaga Cnoty Obowiązku.\n\n**Efekt:** zaprzysiężeni walczący u twego boku mają +1 obrażeń wręcz i +10 Siły; gdy któregoś brak, masz −10 Siły i Wytrzymałości. Nie kumuluje się.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-wiernosci", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-wyszkolenia",
+    "title": "Cnota Graala Pewności Siebie (błogosławieństwo wyszkolenia)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "pojedynki"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "W walce z wyzwanym przeciwnikiem inni atakujący rycerza mają −30 WW; on sam ma −30, atakując kogo innego (póki wyzwany żyje i nie uciekł). Ponadto +10 Odporności (+1 Wt) przeciw każdemu atakowi.", "Maksimum": "1", "Testy": "Broń Biała" },
+    "summary": "Talent rycerza Graala, rozwija cnotę wyszkolenia (wzór: **Caerlond z Couronne**). W 4 ed. to **Cnota Graala Pewności Siebie**; wymaga Cnoty Pewności Siebie.\n\n**Efekt:** inni przeciwnicy muszą zdać Bardzo Trudny (−30) Test WW, by cię trafić; +2 BWt przeciw wyzwanemu, nie może cię przestraszyć ani zastraszyć, a trafienia innych nie odbierają Przewagi.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-wyszkolenia", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-zrecznosci",
+    "title": "Cnota Graala Śmiałości (błogosławieństwo zręczności)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "obrona"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Dopóki rycerz sam nie zranił danego przeciwnika, wytrzyma lub sparuje każdy jego cios bez obrażeń. Po zranieniu wroga może być raniony. Przestaje działać, gdy przez więcej niż jedną turę starcia rycerz nie wykona żadnej akcji „atak”.", "Maksimum": "1", "Testy": "—" },
+    "summary": "Talent rycerza Graala, rozwija cnotę zręczności (wzór: **Agilgar z Parravonu**). W 4 ed. to **Cnota Graala Śmiałości**; wymaga Cnoty Śmiałości.\n\n**Efekt:** w walce wręcz +4 do BWt przez tyle trafień, ile wynosi twój BWt; broń większych stworzeń nie zyskuje przeciw tobie Nadziewającej ani Druzgoczącej z racji Rozmiaru.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-zrecznosci", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-bg-zuchwalosci",
+    "title": "Cnota Graala Porywczego Rycerza (błogosławieństwo zuchwałości)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "rycerze", "błogosławieństwa", "szarża"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Opis z 2 ed., efekt z 4 ed. (Nacje Ludzkości)", "Oryginał 2 ed.": "Dwie szarże w turze (wyjątek od limitu jednego ataku w rundzie); pozostałe warunki szarży obowiązują.", "Maksimum": "1", "Testy": "Broń Biała przy Szarży" },
+    "summary": "Talent rycerza Graala, rozwija cnotę zuchwałości (wzór: **Balduin z Brionne**). W 4 ed. to **Cnota Graala Porywczego Rycerza**; wymaga Cnoty Porywczego Rycerza.\n\n**Efekt:** po udanym ataku wręcz możesz zadawać Śmiertelne Ciosy przyległym wrogom tyle razy, ile wynosi BWW.\n\n**Każda Cnota Graala** daje ponadto +5 do Siły i Wytrzymałości (poza Rozwinięciami), Regenerację i Niewrażliwość (Zepsucie, Choroby, Zmęczenie, Trucizny).",
+    "refs": [
+      { "src": "graal2", "page": 60 },
+      { "src": "nacje", "page": 8, "pageEnd": 11 }
+    ],
+    "see": ["graal2-cnota-zuchwalosci", "profesja-nacje-rycerz-bretonnii"]
   }
 ]

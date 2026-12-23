@@ -49,7 +49,8 @@
     "summary": "Krąg obelisków poświęcony Taalowi i Rhyi na północnych wzgórzach: kwitnące krzewy, głosy zwierząt – wyspa normalności. Kapłani i akolici boskiej pary pełnią stałą straż, dzięki której okolica jest wolna od potworów i bandytów; przyjmują pieniądze, żywność lub obietnice patroli. Obok rośnie **Dąb Przepowiedni**.",
     "refs": [
       { "src": "graal2", "page": 110 }
-    ]
+    ],
+    "see": ["graal2-dab-przepowiedni"]
   },
   {
     "id": "graal2-mousillon-miasto",
@@ -315,5 +316,152 @@
     "refs": [
       { "src": "graal2", "page": 120 }
     ]
+  },
+  {
+    "id": "graal2-roza-mousillonska",
+    "title": "Róża mousillońska",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["trucizny", "zioła", "przekleństwa"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "kolce 1 Żyw; pyłek test Odporności +30, 1 Żyw za poziom porażki; połknięcie -30" },
+    "summary": "Kolczasty krzew dzikiej róży o ciemnozielonych liściach i pięknych fioletowo-purpurowych kwiatach niemal przez cały rok; gęsto porasta dawne pobojowiska (legenda: wyrasta z gnijących trupów).\n**Kolce:** dotknięcie gołą skórą i nieudany Wymagający (+0) Test Odporności – utrata 1 punktu Żywotności.\n**Sok:** śmiertelnie trujący.\n**Pyłek:** bliżej niż 3 m Łatwy (+40) Test Odporności; porażka – 1 punkt Żywotności za każdy PS porażki; Test co rundę, póki postać jest blisko. Połknięcie pyłku lub soku: Bardzo Trudny (−30) Test Odporności.",
+    "refs": [
+      { "src": "graal2", "page": 108 }
+    ]
+  },
+  {
+    "id": "graal2-wodorosty-bagienne",
+    "title": "Bagna Mousillon i pomosty wodorostów",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["bagna", "przetrwanie", "podróż", "pułapki"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test -10 spostrzegawczości lub sztuki przetrwania" },
+    "summary": "Ścieżki zwykle tuż pod mulistą wodą: w wysokich mocnych butach przejście możliwe, ale nie wiadomo, gdzie kończy się szlak. **Wodorosty bagienne** – płożąca trawa tworząca pomost, który po zamuleniu wygląda jak zwykła droga. Rozpoznanie: **Problematyczny (−10) Test Percepcji lub Sztuki Przetrwania**; łatwiej, gdy wejdzie się na zaschnięte łodygi. Utrzymają najwyżej małe zwierzę. Kto wpadnie, zwykle się wydostanie, chyba że pod spodem jest grzęzawisko lub ruchome piaski.",
+    "refs": [
+      { "src": "graal2", "page": 108 }
+    ]
+  },
+  {
+    "id": "graal2-deformacje-mousillon",
+    "title": "Deformacje Mousillończyków (tabela)",
+    "category": "postac",
+    "kind": "zasada",
+    "tags": ["mutacje", "tworzenie postaci", "tabele losowe"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "1 Ogd -10, 2 Int -10, 3 Zr -10, 4 K -10, 5 brak palców -20, 6 Sz -1, 7 US -20, 8 WW -10, 9 Odp -10" },
+    "summary": "Bohater z Mousillon **może** wykonać jeden rzut (k10) w zamian za **dodatkowy Punkt Przeznaczenia**; nie musi (bywają wybrańcy bez deformacji).\n\n| k10 | Deformacja |\n|---|---|\n| 1 | Plamy i wrzody na twarzy: −10 Ogłady |\n| 2 | Mała głowa: −10 Inteligencji |\n| 3 | Drgawki: −10 Zwinności i Zręczności |\n| 4 | Wychudzone kończyny: −10 Siły |\n| 5 | Brak palców u dłoni: −20 do Testów wymagających obu rąk; bez broni dwuręcznej, tarczę można przywiązać do kikuta |\n| 6 | Kulawy: −1 Szybkości |\n| 7 | Kurzajka zakrywająca oko: −20 do US i Testów opartych na wzroku |\n| 8 | Garb: −10 Walki Wręcz |\n| 9 | Suchy, krwawy kaszel: −10 Wytrzymałości |\n| 10 | Rzuć dwa razy (bez powtórek), obie deformacje |",
+    "refs": [
+      { "src": "graal2", "page": 110 }
+    ]
+  },
+  {
+    "id": "graal2-dab-przepowiedni",
+    "title": "Dąb Przepowiedni i jego żołędzie",
+    "category": "magia",
+    "kind": "artefakt",
+    "tags": ["wróżbiarstwo", "wizje", "taal", "kult rhyi"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "dolegliwości jak smrodliwe wiatry (KZ s. 141)" },
+    "summary": "Przy Kręgu Guerac; dzięki łasce Rhyi nie gubi liści i rodzi żołędzie przez cały rok. Zjedzenie żołędzia: bolesne dolegliwości (jak ostry przypadek choroby **Smrodliwe Wiatry**) i **wizja przyszłości** – zwykle łatwa do odczytania, pokazuje, co zrobić, by uniknąć zagrożenia, bez szczegółów samego zdarzenia. Kapłani i strażnicy używają go do odpierania ataków na gaj.",
+    "refs": [
+      { "src": "graal2", "page": 110 }
+    ],
+    "see": ["graal2-krag-guerac", "choroba-smrodliwe-wiatry"]
+  },
+  {
+    "id": "graal2-bn-eustachy-zombiak",
+    "title": "Eustachy Zombiak – uczciwy reketer",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "przestępcy", "gangi", "etykieta"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Wysoki, silny, łysy z wąską trupią głową; nigdy nie podnosi głosu, podwładni się go boją (plotka: wyłupił oczy zdrajcy). Twierdzi, że wychowali go zombi. Żyje z haraczu, lecz **naprawdę chroni** płacących; opornych „przekonuje”, ale nigdy nie każe zabijać kupców ani grozić rodzinom. Uciekł z Mousillon przed wszechobecnym złem; chce ujawniać i karać zbrodnie „porządnych”, zwłaszcza nekromancję – najmie awanturników, choćby z drugiej strony prawa.\n\n**Profesja:** reketer (wcześniej oprych).",
+    "refs": [
+      { "src": "graal2", "page": 111, "pageEnd": 112 }
+    ],
+    "see": ["graal2-profil-eustachy-zombiak"]
+  },
+  {
+    "id": "graal2-profil-eustachy-zombiak",
+    "title": "Eustachy Zombiak – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "przestępcy", "gangi", "etykieta"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 52, US 45, K 53, Odp 41, Zr 38, Int 23, SW 51, Ogd 33; A 2, Żyw 16, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 52 | 45 | 53 | 41 | 38 | 38 | 38 | 23 | 51 | 33 | 18 |\n\n**Umiejętności:** Broń Biała (Bijatyka) 77, Dowodzenie 48, Hazard 38, Mocna Głowa 56, Plotkowanie 48, Język (Złodziejski) 38, Percepcja 53, Targowanie 48, Unik 53, Wiedza (Bretonia) 43, Wycena 38, Zastraszanie 68\n\n**Talenty:** Groźny, Morderczy Atak, Odporność na Magię, Odporny na (Trucizny), Odporność Psychiczna, Ogłuszenie, Zimna Krew, Rozbrojenie, Szybki Refleks, Bitewny Refleks.\n**Zasady:** +10 do Testów Wiedzy o Mousillon; odporny na Strach i Grozę od szkieletów i zombi (nie od innych nieumarłych).\n**Zbroja:** skórzana kurta. **Uzbrojenie:** kastety (Broń +7).",
+    "refs": [
+      { "src": "graal2", "page": 111, "pageEnd": 112 }
+    ],
+    "see": ["graal2-bn-eustachy-zombiak"]
+  },
+  {
+    "id": "graal2-bn-estrebert",
+    "title": "Estrebert, pielgrzym bitewny",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "pielgrzymki", "wojsko"],
+    "places": ["parravon"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Od ponad 20 lat służy rycerzowi Graala **sir Letourowi**; szanowany, pełen wigoru, nie chce dowodzić. W wieku 9 lat rycerz Graala ocalił jego wieś przed zwierzoludźmi; wierzy, że śmierć za rycerza Graala pozwoli mu odrodzić się jako szlachcic i szukać Graala. Kiedyś niemal zginął, broniąc Letoura, a ten rzucił mu swój poobijany płytowy hełm – relikwię noszoną tylko w najważniejszych bitwach.\n\n**Profesja:** fechtmistrz (wcześniej: pielgrzym Graala, pielgrzym bitewny, weteran).",
+    "refs": [
+      { "src": "graal2", "page": 116 }
+    ],
+    "see": ["graal2-profil-estrebert"]
+  },
+  {
+    "id": "graal2-profil-estrebert",
+    "title": "Estrebert, pielgrzym bitewny – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "pielgrzymki", "wojsko"],
+    "places": ["parravon"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 77, US 54, K 61, Odp 62, Zr 66, Int 38, SW 47, Ogd 42; A 3, Żyw 21, Sz 5, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 77 | 54 | 61 | 62 | 66 | 66 | 66 | 38 | 47 | 42 | 22 |\n\n**Umiejętności:** Broń Biała (Dwuręczna) 112, Broń Zasięgowa (Kusza) 79, Dowodzenie 62, Hazard 58, Mocna Głowa 82, Plotkowanie 62, Charyzma 62, Język (Bitewny) 58, Percepcja 86, Sztuka Przetrwania 58, Targowanie 62, Unik 96, Wiedza (Bretonia) 58, Wycena 58, Zastraszanie 81, Broń Biała (Korbacz) 97\n\n**Talenty:** Bardzo Silny, Bardzo Szybki, Chodu!, Etykieta, Krzepki, Morderczy Atak, Niezwykle Odporny, Obieżyświat, Odporność Psychiczna, Waleczne Serce, Ogłuszenie, Mówca, Silny Cios, Strzał w Dziesiątkę, Szybki Refleks, Bitewny Refleks, Twardziel. +10 do Testów Wiedzy o Parravonie.\n**Zbroja:** kolczuga (korpus, ręce, nogi) i hełm rycerski. **Uzbrojenie:** młot bretoński najlepszej jakości (jak halabarda, Broń +10), kusza najlepszej jakości, 20 bełtów.",
+    "refs": [
+      { "src": "graal2", "page": 116 }
+    ],
+    "see": ["graal2-bn-estrebert"]
+  },
+  {
+    "id": "graal2-bn-notker",
+    "title": "Sir Notker, rycerz Graala",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "rycerze"],
+    "places": ["quenelles"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Młody, wciąż oszołomiony spotkaniem z Panią. Szlachcic z Quenelles, którego ród żyje głównie z karczm; by zmyć „hańbę kupiectwa”, ruszył po Graala przez Bretonię i Imperium (walczył z orkami), a boginię spotkał blisko domu. Modli się w kaplicy Czarodziejki i czeka na znak; rodzice dumni, ale nie mogą zrezygnować z dochodów. Łatwo wpleść w przygodę BG.\n\n**Profesja:** rycerz Graala (wcześniej: błędny rycerz, rycerz Królestwa, rycerz Próby).",
+    "refs": [
+      { "src": "graal2", "page": 120 }
+    ],
+    "see": ["graal2-profil-notker"]
+  },
+  {
+    "id": "graal2-profil-notker",
+    "title": "Sir Notker, rycerz Graala – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "rycerze"],
+    "places": ["quenelles"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 67, US 25, K 60, Odp 59, Zr 50, Int 42, SW 55, Ogd 55; A 3, Żyw 17, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 67 | 25 | 60 | 59 | 50 | 50 | 50 | 42 | 55 | 55 | 21 |\n\n**Umiejętności:** Broń Biała (Kawaleryjska) 102, Dowodzenie 75, Jeździectwo (Koń) 70, Wiedza (Heraldyka) 62, Wiedza (Strategia/Taktyka) 62, Wiedza (Teologia) 62, Opieka nad Zwierzętami 62, Plotkowanie 75, Charyzma 75, Język (Bitewny) 62, Percepcja 70, Sztuka Przetrwania 62, Tresura 62, Unik 80, Wiedza (Bretonia) 72, Wiedza (Imperium) 62, Język (Reikspiel) 62, Broń Biała (Dwuręczna) 87\n\n**Talenty:** Bardzo Silny, Błogosławieństwo (Pani Jeziora), Cnota Pokutnika, Cnota Graala Pokutnika, Etykieta, Krzepki, Morderczy Atak, Niezwykle Odporny, Obieżyświat, Czysta Dusza, Silny Cios, Szczęście, Urodzony Wojownik, Widzenie w Ciemności, Nienawiść. +10 do Testów Wiedzy o Quenelles.\n**Zbroja:** pełna płytowa z hełmem. **Uzbrojenie:** kopia, dwuręczny miecz (Broń +11).",
+    "refs": [
+      { "src": "graal2", "page": 120 }
+    ],
+    "see": ["graal2-bn-notker", "graal2-bg-pokory", "graal2-cnota-pokory"]
   }
 ]

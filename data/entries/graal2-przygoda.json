@@ -11,7 +11,8 @@
     "summary": "Przygoda wprowadzająca w Bretonię dla nowej drużyny (gotowi BG s. 149–150) albo doświadczonej (np. z Imperium). Dwa zestawy współczynników: **nowicjusze** i **weterani** (ok. 3. profesji).\n\n**Zarys:** wysoka fala w porcie L’Anguille przerywa wieczór w tawernie „Pod Strzaskanym Kompasem”. Ratując dobytek, BG znajdują zmutowane trupy, a te prowadzą do ukrytej świątyni Nurgla z więzionymi chłopami z wsi **Serrac**. Tam miejscowy pan **sir Enguerrand** okazuje się tyranem i przywódcą kultu Owrzodzonego Władcy; przeciwstawiają mu się Zakapturzeni pod **Bezimiennym** (w rzeczywistości rycerz **sir Laustic**, którego BG poznają w porcie). Finał: kurhan przerobiony na świątynię i kaplica Graala.\n\n**Przebieg:** 1) powódź, 2) świątynia pod domem, 3) droga i Serrac, 4) układ z Bezimiennym, 5) kurhan, 6) kaplica.",
     "refs": [
       { "src": "graal2", "page": 132 }
-    ]
+    ],
+    "see": ["graal2-objawy-zla-powodz"]
   },
   {
     "id": "graal2-objawy-zla-bezimienny",
@@ -25,7 +26,8 @@
     "summary": "Przy ognisku, z dziczyzną i winem, herszt w kapturze. O świątyni w porcie nie wie, lecz pasuje to do śladów zwierzoludzi i mutantów przy **kurhanie** kilka godzin na wschód. Prosi o pomoc.\n\n**Odmowa:** odwołuje się do honoru; potem BG zostają w obozie (mogą być szpiegami). Zwiadowcy widzą przednią straż Enguerranda, strażnicy zabierają BG – nawet siłą – i trafiają w pobliże kurhanu, gdzie atakują ich zwierzoludzie.\n\n**Zgoda:** w trakcie narady zwiadowca donosi, że Enguerrand wyrusza zniszczyć „kłusowników”. Banda odciąga jego ludzi (zna las – zamiany ról nie będzie), BG badają kurhan. Spostrzegawczy zauważą charyzmę nawykłego do rozkazów.",
     "refs": [
       { "src": "graal2", "page": 140 }
-    ]
+    ],
+    "see": ["graal2-bn-laustic", "graal2-objawy-zla-kurhan"]
   },
   {
     "id": "graal2-serrac",
@@ -38,6 +40,363 @@
     "summary": "Kilkadziesiąt rodzin w nędznych chałupach wokół błotnistego placu, dwa dni drogi na zachód od L’Anguille. Na północnym wzgórzu okazały, zdobiony zamek (co tłumaczy biedę wsi): palisada, donżon z czterema basztami, kamienna strażnica z kawałkami muru. Na południu pola, od wschodu i zachodu las pod same chaty; zamek chroni przed zwierzoludźmi. W okolicy banda Zakapturzonych, która szkodzi panu i strzeże chłopów przed potworami.",
     "refs": [
       { "src": "graal2", "page": 138 }
-    ]
+    ],
+    "see": ["graal2-objawy-zla-serrac"]
+  },
+  {
+    "id": "graal2-objawy-zla-powodz",
+    "title": "Objawy zła 1: wysoka fala w porcie",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "woda", "miasto", "karczma"],
+    "places": ["tor-alessi"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "żeglarze test Int +30, lądowi -10; spostrzegawczość +20; testy scen nowicjusze +20, weterani -10" },
+    "summary": "**Tawerna** „Pod Strzaskanym Kompasem” (właściciel **Gaston d’Aberre**, przyjazny cudzoziemcom, goście nawet z Norski i Arabii). Test Percepcji → hałas; Test Inteligencji (żeglarze Łatwy +40, lądowi Problematyczny −10) → to przybój; potem Przeciętny (+20) Test Percepcji → woda na podłodze (inaczej trzeba wybierać, co ratować). Testy scen: nowicjusze Przeciętne (+20), weterani Problematyczne (−10). Woda rośnie powoli, groźna dla dobytku, nie dla dorosłych; taka fala raz na kilkanaście lat, tylko dolne, biedne dzielnice.\n\n**Sceny kluczowe:**\n- **Wóz na drodze:** szlachcic z balkonu (błękit, czerwień, biel) każe go zepchnąć – Test Siły, +10 za pomocnika (maks. +30).\n- **Rycerz w błocie:** uwalany nieznajomy pomaga zatrzymać skrzynię; Percepcja → barwy szlachcica. To **sir Laustic**.\n\n**Sceny dodatkowe:** dziecko na beczce (Zwinność; Plotkowanie, by znaleźć matkę, −20 bez bretońskiego); płynąca skrzynia (Siła); kram z księgami (Inteligencja daje +30 do Zwinności); przerwana zapora i porwane dziecko lub kocię (Siła, Zwinność, Pływanie); szabrownicy (zwykłe zbiry: 1 lub 3).\n\n**Trupy:** topielec z trzecim okiem, drugi z mackami zamiast nóg – panika. Test Inteligencji wskazuje, skąd płyną; po drodze jeszcze trzy (dziób zamiast nosa; zielone futro; otyły z wrzodami, zaklinowany w okienku piwnicy opuszczonego domu).",
+    "refs": [
+      { "src": "graal2", "page": 132, "pageEnd": 134 }
+    ],
+    "see": ["graal2-objawy-zla-swiatynia", "graal2-bn-marperyk"]
+  },
+  {
+    "id": "graal2-objawy-zla-swiatynia",
+    "title": "Objawy zła 2: świątynia pod domem",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "kultyści", "nurgle", "śledztwo", "podziemia"],
+    "places": ["tor-alessi"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Prosty +10; przeszukiwanie +30/+10; Int -30 bez nauki; drzwi Wytrzymałość 6, Żyw 20 lub Krzepa -20; lalka -20; kufle -30" },
+    "summary": "Woda opada po godzinie. Dom stoi pusty (wynajmowała go rzekoma rodzina Bastończyków; Plotkowanie Przeciętny +20). **Klapa** w uliczce za domem: Percepcja Łatwy (+40), po opadnięciu wody Przeciętny (+20).\n\n**Kaplica** Nurgla: ołtarz i symbole (Wiedza: Demonologia, Historia, Magia, Nekromancja lub Teologia; bez niej Bardzo Trudny (−30) Test Inteligencji). Posiadanie rzeczy stąd groźne przy łowcach czarownic.\n**Cela:** pięcioro chłopów; przeżyli dzięki **Odo**, który wystawił miedzianą rurkę przez szparę w suficie. Krata na kłódkę, klucz w śmieciach.\n**Kwatera:** drzwi zaklinowane (wyważenie: Trudny (−20) Test Siły). Zawalona tylna ściana – dom obok runie tej nocy, trzeba ostrzec.\n\n**Odo:** porwany z Serrac (dwa dni na zachód); kultyści czcili boga chorób, zabili w ofierze trzech więźniów i jeszcze kogoś; co tydzień przywozili nowych, przestali dwa tygodnie temu; jedzenie nosił człowiek w kapturze, który nie wierzył, że chłopi zginą. Zna łamany staroświatowy.\n\n**Tropy:** Wycena – rzeczy dobrej jakości; Wiedza (Bretonia) – z okolic Serrac; lalka trójokiego (Trudny (−20) Test: styl z okolic Serrac); **cynowe kufle** z szyldami karczm (4 z L’Anguille, 1 z oddalonej o dzień na zachód, pozostałe Bardzo Trudne (−30) Testy: Serrac, 2 na drodze do Couronne, 4 ze stolicy); 4 ecu 10 pensów.\n\n**Gracze nie chcą śledztwa:** skarb, sława, honor rycerza – lepiej motywować niż porywać siłą.",
+    "refs": [
+      { "src": "graal2", "page": 134, "pageEnd": 137 }
+    ],
+    "see": ["graal2-objawy-zla-serrac"]
+  },
+  {
+    "id": "graal2-objawy-zla-serrac",
+    "title": "Objawy zła 3: droga i Serrac",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "geografia", "sądy", "banici"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test wiedzy (Bretonia) +30" },
+    "summary": "**Eskorta:** chłopi bez pieniędzy; nocleg w stajni lub sali wdzięczni przyjmą, prywatny pokój wzbudzi nieufność. Karczmarz (szyld z kufla; Test Inteligencji) wszystkiemu zaprzecza. Jeśli BG ruszą sami, wieś przyjmie ich nieufnie, także po powrocie chłopów.\n\n**Powrót:** radość („Odo!”), żal po trzech. Wjeżdża **sir Enguerrand** z sześcioma pachołkami (Percepcja: ślady ospy; u weteranów hełm). Każe wieszać zbiegów, a potem i BG. Łatwy (+40) Test Wiedzy (Bretonia): to zgodne z prawem, choć zwykle jest proces.\n\n**Obrona:** mowa i Test Charyzmy zmieniają śmierć chłopów w chłostę (rycerza w drużynie nie można karać cieleśnie). Dalszy protest – BG rozbrojeni i zamknięci w chacie; drużynę z rycerzem pan zaprosi na ucztę, by otruć i złożyć w ofierze. W razie walki ucieka po posiłki, część chłopów pomaga pachołkom.\n\n**Ratunek!** Zakapturzeni odbijają BG (w walce, nocą lub z zamku; Odo może ich zawiadomić), prowadzą do kryjówki, zostawiają broń.",
+    "refs": [
+      { "src": "graal2", "page": 137, "pageEnd": 139 }
+    ],
+    "see": ["graal2-serrac", "graal2-bn-enguerrand", "graal2-profil-pacholkowie-nowicjusz", "graal2-profil-pacholkowie-weteran"]
+  },
+  {
+    "id": "graal2-objawy-zla-kurhan",
+    "title": "Objawy zła 5a: kurhan – wejście i kwatery",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "grobowce", "kultyści", "skradanie"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "spostrzegawczość -20; skradanie +10/+30; krzyk 2 akcje; magia: dodatkowa kość mocy z odrzuceniem najniższej, wszystkie liczą się do Przekleństwa Tzeentcha/Gniewu Bożego" },
+    "summary": "Kurhan ok. 25 × 20 m, wysoki do 5 m.\n**1. Polana:** dwóch zwierzoludzi w krzakach (Trudny (−20) Test Percepcji, inaczej zaskoczenie); strzelają, jeden szarżuje, drugi dmie w róg (wewnątrz nie słychać). W 3. rundzie uciekają; jeśli któryś wbiegnie, kultyści czekają.\n**Skradanie:** w głównej sali Skradanie: Przeciętny (+20), gdzie indziej Łatwy (+40) Test; alarm po trzech porażkach w osobnych rundach. Walka do 3 rund nie budzi podejrzeń (Test Inteligencji każdego kultysty). Krzyk ostrzegawczy to Akcja (w głównej sali bez kosztu).\n**2. Korytarz** ok. 6 × 2 m; broniony tylko przy drużynie ponad 6 osób (jeden strażnik).\n**Smród:** Test Odporności, porażka – 2 rundy wymiotów; w kurhanie −10 do wszystkich Testów. Za Talent Odporny na (Choroby), pracę w kanałach lub przy zwłokach +10.\n**Magia:** miejsce nasycone mocą Chaosu: rzucanie zaklęć i modlitw jest łatwiejsze, ale groźniejsze (MG: większa szansa na Manifestację lub Gniew Bogów).\n**3. Główna komnata** 6 × 10 m, kuchnia z paleniskiem; kucharz do zaskoczenia. Ostrzeżeni: dwóch w kurtach przed świątynią prowokuje, reszta zachodzi od tyłu.\n**4. Kwatery:** po dwóch, w jednej jeden. Zaskoczeni bez pancerza i broni (tracą rundę); ostrzeżeni krzykiem – z bronią; przez strażników – także w kurtach.",
+    "refs": [
+      { "src": "graal2", "page": 141, "pageEnd": 144 }
+    ],
+    "see": ["graal2-objawy-zla-krypty", "graal2-profil-zwierzoludzie-nowicjusz", "graal2-profil-zwierzoludzie-weteran", "graal2-profil-kultysci-nowicjusz", "graal2-profil-kultysci-weteran", "graal2-profil-upior-nowicjusz", "graal2-profil-upior-weteran"]
+  },
+  {
+    "id": "graal2-objawy-zla-krypty",
+    "title": "Objawy zła 5b: upiór, więzień i Świątynia Zepsucia",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "upiory", "nurgle", "choroby"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "spostrzegawczość -30; otwieranie Przeciętny lub Krzepa -10; choroby: Odporność 0 / -10 / -30" },
+    "summary": "**5. Komnata upiora:** drzwi na dwie sztaby i cztery bolce, nieotwierane od miesięcy (Bardzo Trudny (−30) Test Percepcji, przy uważnych oględzinach Wymagający (+0)). Uwolniony upiór rzuca się na kultystów; dopiero po nich na intruzów. Gdy BG wyjdą, nie ściga – w wejściu dziękuje skinieniem czaszki.\n**6. Komnata Enguerranda:** zamek (Wymagający (+0) Test Otwierania Zamków) lub Problematyczny (−10) Test Siły (hałas). Gobelin z pokłonem przed otyłym bóstwem 200 ecu, dwa świeczniki po 50 ecu (nawet ×3); nabywcą właściwie tylko inny kultysta.\n**7. Więzienie:** stary chłop **Yonec**, zdrowy, przeznaczony na ofiarę. Ostrzega, podaje liczbę kultystów, a na koniec: ostatniej ofierze przewodził sam **sir Enguerrand**.\n**8. Świątynia:** ośmioramienna gwiazda, stos trupów i „pochodnia z wymiocin”. Wejście: Test Odporności albo **Czerwonka** (krwawa biegunka); dotknięcie ołtarza: Problematyczny (−10) Test albo **zielona ospa**; dotknięcie pochodni: Bardzo Trudny (−30) Test albo **zgnilizna Nurgla**. Najlepiej spalić (drewno z mebli lub lasu, rzucane zza drzwi nie zaraża).\nJeśli BG chcą zabić Yonca ze strachu przed zarazą, zdąży wyszeptać imię Enguerranda.",
+    "refs": [
+      { "src": "graal2", "page": 144, "pageEnd": 145 }
+    ],
+    "see": ["graal2-objawy-zla-kaplica", "graal2-profil-upior-nowicjusz", "graal2-profil-upior-weteran", "choroba-czerwonka"]
+  },
+  {
+    "id": "graal2-objawy-zla-kaplica",
+    "title": "Objawy zła 6: kaplica Graala i finał",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "demony", "święte miejsca"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "siewca zarazy (BSŚ s. 83-84) lub pomniejszy demon (KZ s. 242); PD ok. 125 + 5-30" },
+    "summary": "Bezimienny (przez zwiadowców na polanie lub za radą Odo) mówi, że Enguerrand po nieudanej obławie pojechał sam do kaplicy Graala przy zamku. BG mają go dopaść, a banici zajmą zbrojnych – w istocie Laustic nie chce bez dowodów podnosić ręki na rycerza ani mieszać w to chłopów.\n\n**Kaplica** 6 × 12 m, kopuła, okno-lilia, witraż Pani. Enguerrand czyta z księgi (Język (Demoniczny)); na twarzy Pani wyrasta wrzód. Niepowstrzymany przywoła z witraża demona (siewca zarazy Nurgla albo inny pomniejszy demon – dobierz profil demona). Zaatakowany przerywa i walczy.\n\n**Po śmierci:** z jego ciała wyłania się wrzodowata bestia wywołująca strach; przez witraż wpada na białym koniu **Wieszczka Pani** i niszczy ją błyskawicą. Bezimienny pozdrawia ją w drzwiach.\n\n**Zakończenie:** sir Laustic (bez kaptura) ogłasza Enguerranda heretykiem, bierze poddanych w opiekę do decyzji księcia i radzi BG szybko odjechać (krewni, wspólnicy); rycerza zaprasza do swego zamku.\n**PD:** ok. 125 plus 5–30 za odgrywanie.",
+    "refs": [
+      { "src": "graal2", "page": 146, "pageEnd": 148 }
+    ],
+    "see": ["graal2-bn-enguerrand", "graal2-bn-laustic"]
+  },
+  {
+    "id": "graal2-bn-enguerrand",
+    "title": "Sir Enguerrand",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "kultyści", "nurgle", "rycerze"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Pan Serrac, przywódca kultu Nurgla (Owrzodzonego Władcy). Wysoki, silny, zwykle szczelnie ubrany; twarz i dłonie w śladach ospy. **Cnota dyscypliny** znosi modyfikatory trafienia za przewagę liczebną – honorowy pojedynek to zły pomysł.\n\n**Profesja:** rycerz Królestwa (po błędnym rycerzu); weterani: oficer.",
+    "refs": [
+      { "src": "graal2", "page": 147 }
+    ],
+    "see": ["graal2-objawy-zla-kaplica", "graal2-profil-enguerrand-nowicjusz", "graal2-profil-enguerrand-weteran"]
+  },
+  {
+    "id": "graal2-profil-enguerrand-nowicjusz",
+    "title": "Sir Enguerrand (nowicjusz) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "spoiler": true,
+    "tags": ["bn", "kultyści", "nurgle", "rycerze"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 58, US 31, K 44, Odp 50, Zr 38, Int 29, SW 39, Ogd 49; A 2, Żyw 16, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 58 | 31 | 44 | 50 | 38 | 38 | 38 | 29 | 39 | 49 | 17 |\n\n**Umiejętności:** Broń Biała (Dwuręczna) 83, Dowodzenie 64, Jeździectwo (Koń) 53, Wiedza (Heraldyka) 44, Wiedza (Strategia/Taktyka) 44, Opieka nad Zwierzętami 44, Plotkowanie 64, Język (Bitewny) 44, Percepcja 53, Sztuka Przetrwania 44, Tresura 44, Unik 53, Wiedza (Bretonia) 44, Wiedza (Imperium) 44, Wycena 44, Język (Mroczna Mowa) 44, Broń Biała (Kawaleryjska) 73\n\n**Talenty:** Cnota Dyscypliny, Błogosławieństwo (Pani Jeziora), Etykieta, Obieżyświat, Oburęczność, Silny Cios.\n**Zbroja:** kolczuga. **Uzbrojenie:** dwuręczny miecz (Broń +9).",
+    "refs": [
+      { "src": "graal2", "page": 147 }
+    ],
+    "see": ["graal2-bn-enguerrand", "graal2-cnota-dyscypliny", "graal2-profil-enguerrand-weteran"]
+  },
+  {
+    "id": "graal2-profil-enguerrand-weteran",
+    "title": "Sir Enguerrand (weteran) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "spoiler": true,
+    "tags": ["bn", "kultyści", "nurgle", "rycerze"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 63, US 31, K 44, Odp 50, Zr 43, Int 29, SW 39, Ogd 49; A 3, Żyw 19, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 63 | 31 | 44 | 50 | 43 | 43 | 43 | 29 | 39 | 49 | 17 |\n\n**Umiejętności:** Broń Biała (Dwuręczna) 98, Dowodzenie 69, Jeździectwo (Koń) 63, Wiedza (Heraldyka) 49, Wiedza (Strategia/Taktyka) 49, Opieka nad Zwierzętami 49, Plotkowanie 69, Język (Bitewny) 49, Percepcja 63, Sztuka Przetrwania 49, Tresura 49, Unik 73, Wiedza (Bretonia) 49, Wiedza (Imperium) 49, Wycena 49, Język (Mroczna Mowa) 49, Broń Biała (Kawaleryjska) 83\n\n**Talenty:** Cnota Dyscypliny, Błogosławieństwo (Pani Jeziora), Etykieta, Obieżyświat, Oburęczność, Silny Cios, Riposta.\n**Zbroja:** pełna płytowa. **Uzbrojenie:** dwuręczny miecz (Broń +9).",
+    "refs": [
+      { "src": "graal2", "page": 147 }
+    ],
+    "see": ["graal2-bn-enguerrand", "graal2-cnota-dyscypliny", "graal2-profil-enguerrand-nowicjusz"]
+  },
+  {
+    "id": "graal2-bn-laustic",
+    "title": "Sir Laustic, Bezimienny",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "banici", "rycerze", "sekrety"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Szlachcic z miejscowego rodu, który jako herszt Zakapturzonych zwalcza okrutnego sąsiada; banici nie znają jego tożsamości. Honorowy, pewny, że władza należy do szlachty; słucha rad, ale ostatnie słowo ma on. Tyran to dla niego plama na rycerstwie bardziej niż krzywda chłopów. W kryjówce używa topora, w finale miecza – wskazówka. Zobaczoną twarz rozpozna test Int. Zawsze w otoczeniu kilkunastu banitów (poza portem).\n\n**Profesja:** Bezimienny (wcześniej: błędny rycerz, rycerz Królestwa).",
+    "refs": [
+      { "src": "graal2", "page": 140, "pageEnd": 141 }
+    ],
+    "see": ["graal2-profesja-bezimienny", "graal2-profil-laustic"]
+  },
+  {
+    "id": "graal2-profil-laustic",
+    "title": "Sir Laustic, Bezimienny – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "spoiler": true,
+    "tags": ["bn", "banici", "rycerze", "sekrety"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 59, US 57, K 46, Odp 48, Zr 42, Int 29, SW 43, Ogd 57; A 3, Żyw 17, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 59 | 57 | 46 | 48 | 42 | 42 | 42 | 29 | 43 | 57 | 16 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 94, Broń Zasięgowa (Łuk) 82, Dowodzenie 82, Jeździectwo (Koń) 67, Wiedza (Heraldyka) 49, Wiedza (Strategia/Taktyka) 54, Opieka nad Zwierzętami 49, Plotkowanie 77, Charyzma 77, Język (Bitewny) 49, Percepcja 67, Sztuka Przetrwania 49, Tresura 49, Unik 67, Wiedza (Bretonia) 59, Wycena 49, Język (Reikspiel) 49, Broń Biała (Dwuręczna) 79, Broń Biała (Kawaleryjska) 79\n\n**Talenty:** Błogosławieństwo (Pani Jeziora), Cnota Empatii, Etykieta, Obieżyświat, Waleczne Serce, Mówca, Silny Cios.\n**Cechy:** Strach (1).\n**Zbroja:** kolczuga. **Uzbrojenie:** topór (Broń +8), tarcza, łuk, 12 strzał. **Wyposażenie:** banda, płaszcz z kapturem, ukryte włości i ekwipunek rycerza.",
+    "refs": [
+      { "src": "graal2", "page": 140, "pageEnd": 141 }
+    ],
+    "see": ["graal2-bn-laustic", "graal2-cnota-sprawiedliwosci"]
+  },
+  {
+    "id": "graal2-profil-pacholkowie-nowicjusz",
+    "title": "Pachołkowie sir Enguerranda (nowicjusz) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "wojsko"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 34, US 32, K 31, Odp 33, Zr 30, Int 29, SW 28, Ogd 30; A 1, Żyw 10, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "Nowicjusze: pachołek; weterani: zbrojny (po pachołku). Większość nie należy do kultu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 34 | 32 | 31 | 33 | 30 | 30 | 30 | 29 | 28 | 30 | 11 |\n\n**Umiejętności:** Broń Biała (Drzewcowa) 49, Hazard 39, Mocna Głowa 43, Plotkowanie 45, Percepcja 40, Unik 40, Wiedza (Bretonia) 39, Wycena 39, Zastraszanie 41, Broń Biała (Bijatyka) 44, Broń Biała (Dwuręczna) 44\n\n**Talenty:** Ogłuszenie, Silny Cios.\n**Zbroja:** skórzana kurta i skórzany czepiec. **Uzbrojenie:** halabarda (Broń +7).",
+    "refs": [
+      { "src": "graal2", "page": 139 }
+    ],
+    "see": ["graal2-objawy-zla-serrac", "graal2-profil-pacholkowie-weteran"]
+  },
+  {
+    "id": "graal2-profil-pacholkowie-weteran",
+    "title": "Pachołkowie sir Enguerranda (weteran) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "wojsko"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 54, US 32, K 41, Odp 43, Zr 40, Int 29, SW 38, Ogd 30; A 2, Żyw 14, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "Nowicjusze: pachołek; weterani: zbrojny (po pachołku). Większość nie należy do kultu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 54 | 32 | 41 | 43 | 40 | 40 | 40 | 29 | 38 | 30 | 15 |\n\n**Umiejętności:** Broń Biała (Drzewcowa) 79, Hazard 44, Mocna Głowa 58, Plotkowanie 50, Percepcja 55, Unik 60, Wiedza (Bretonia) 44, Wycena 44, Zastraszanie 56, Broń Biała (Bijatyka) 69, Broń Biała (Dwuręczna) 69\n\n**Talenty:** Ogłuszenie, Silny Cios.\n**Zbroja:** kolczuga, czepiec i nogawice kolcze. **Uzbrojenie:** halabarda (Broń +8).",
+    "refs": [
+      { "src": "graal2", "page": 139 }
+    ],
+    "see": ["graal2-objawy-zla-serrac", "graal2-profil-pacholkowie-nowicjusz"]
+  },
+  {
+    "id": "graal2-profil-zwierzoludzie-nowicjusz",
+    "title": "Zwierzoludzie strzegący kurhanu (nowicjusz) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "zwierzoludzie"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 30, US 21, K 31, Odp 35, Zr 30, Int 24, SW 24, Ogd 20; A 1, Żyw 10, Sz 5, Mag 0, PO 0, PP 0" },
+    "summary": "Ropiejące wrzody, kaszel – nie zarażają.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 21 | 31 | 35 | 20 | 30 | 25 | 24 | 24 | 20 | 11 |\n\n**Umiejętności:** Skradanie 30, Percepcja 20, Sztuka Przetrwania 24, Tropienie 20, Język (Mroczna Mowa) 24\n\n**Cechy:** Broń +7 (włócznia), Mutacja.\n**Talenty:** Obieżyświat, Wyczulony Zmysł.\n**Mutacje:** potworny wygląd, zwierzęce odnóża. **Mieszkaniec lasów:** +20 do Skradania w lesie (ukrywanie +10).\n**Wyposażenie:** tarcza, łuk, 12 strzał.",
+    "refs": [
+      { "src": "graal2", "page": 142 }
+    ],
+    "see": ["graal2-objawy-zla-kurhan", "stwor-gory", "graal2-profil-zwierzoludzie-weteran"]
+  },
+  {
+    "id": "graal2-profil-zwierzoludzie-weteran",
+    "title": "Zwierzoludzie strzegący kurhanu (weteran) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "zwierzoludzie"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 40, US 25, K 35, Odp 44, Zr 35, Int 26, SW 25, Ogd 25; A 1, Żyw 12, Sz 5, Mag 0, PO 0, PP 0" },
+    "summary": "Ropiejące wrzody, kaszel – nie zarażają.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 25 | 35 | 44 | 25 | 35 | 30 | 26 | 25 | 25 | 13 |\n\n**Umiejętności:** Skradanie 35, Percepcja 25, Sztuka Przetrwania 26, Tropienie 25, Język (Mroczna Mowa) 26, Zastraszanie 35\n\n**Cechy:** Broń +7 (włócznia), Mutacja, Rogi +6, Pancerz (1).\n**Talenty:** Obieżyświat, Wyczulony Zmysł, Groźny.\n**Mutacje:** potworny wygląd, zwierzęce odnóża, rogi. **Mieszkaniec lasów:** +20 do Skradania w lesie (ukrywanie +10).\n**Wyposażenie:** tarcza, łuk, 12 strzał.",
+    "refs": [
+      { "src": "graal2", "page": 142 }
+    ],
+    "see": ["graal2-objawy-zla-kurhan", "stwor-gory", "graal2-profil-zwierzoludzie-nowicjusz"]
+  },
+  {
+    "id": "graal2-profil-kultysci-nowicjusz",
+    "title": "Kultyści Owrzodzonego Władcy (nowicjusz) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "kultyści", "nurgle", "mutacje"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 25, US 25, K 25, Odp 25, Zr 25, Int 25, SW 25, Ogd 3; A 1, Żyw 10, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "Mutacje wyglądają jak choroba, ale nie zarażają.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 25 | 5 | 8 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 40, Opieka nad Zwierzętami 35, Skradanie 35, Percepcja 35, Sztuka Przetrwania 35, Język (Mroczna Mowa) 35\n\n**Talenty:** Chodu!.\n**Odór i wrzody:** przeciwnicy w promieniu 2 m mają −5 do WW (Ogłada już uwzględnia wrzody).\n**Zbroja:** brak albo skórzana kurta, gdy ostrzeżeni. **Uzbrojenie:** pałka lub topór (Broń +6).",
+    "refs": [
+      { "src": "graal2", "page": 143 }
+    ],
+    "see": ["graal2-objawy-zla-kurhan", "graal2-profil-kultysci-weteran"]
+  },
+  {
+    "id": "graal2-profil-kultysci-weteran",
+    "title": "Kultyści Owrzodzonego Władcy (weteran) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "kultyści", "nurgle", "mutacje"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 41, US 38, K 31, Odp 31, Zr 36, Int 31, SW 31, Ogd 8; A 1, Żyw 15, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "Mutacje wyglądają jak choroba, ale nie zarażają.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 41 | 38 | 31 | 31 | 36 | 36 | 36 | 31 | 31 | 8 | 12 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 56, Opieka nad Zwierzętami 41, Skradanie 46, Percepcja 46, Sztuka Przetrwania 41, Język (Mroczna Mowa) 41, Unik 46\n\n**Talenty:** Chodu!, Morderczy Atak.\n**Odór i wrzody:** przeciwnicy w promieniu 2 m mają −5 do WW (Ogłada już uwzględnia wrzody).\n**Zbroja:** brak albo skórzana kurta, gdy ostrzeżeni. **Uzbrojenie:** pałka lub topór (Broń +7).",
+    "refs": [
+      { "src": "graal2", "page": 143 }
+    ],
+    "see": ["graal2-objawy-zla-kurhan", "graal2-profil-kultysci-nowicjusz"]
+  },
+  {
+    "id": "graal2-profil-upior-nowicjusz",
+    "title": "Upiór z kurhanu (nowicjusz) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "upiory", "nieumarli"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 40, US 35, K 45, Odp 45, Zr 30, Int 25, SW 35, Ogd 20; A 1, Żyw 15 (10), Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "Pochowany tu wojownik, więziony przez kultystów na rozkaz Enguerranda; chce zemsty.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 35 | 45 | 45 | 20 | 30 | 25 | 25 | 35 | 20 | 15 |\n\n**Umiejętności:** Percepcja 20, Język (Klasyczny) 25\n\n**Cechy:** Ożywieniec, Strach (2), Widzenie w Ciemności, Pancerz (3).\n**Upiorna broń:** magiczna, Broń +10; przy Trafieniu Krytycznym dwa rzuty w tabeli i wyższy wynik; w cudzych rękach zwykła broń jednoręczna. **Wyposażenie:** tarcza.\n**Więzy kultu:** po zabiciu pozostałych kultystów upiór słabnie – Żywotność niższa o jedną trzecią.",
+    "refs": [
+      { "src": "graal2", "page": 144 }
+    ],
+    "see": ["graal2-objawy-zla-krypty", "stwor-widma-z-kurhanu", "graal2-profil-upior-weteran"]
+  },
+  {
+    "id": "graal2-profil-upior-weteran",
+    "title": "Upiór z kurhanu (weteran) – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "upiory", "nieumarli"],
+    "places": ["ksiestwo-languille"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 60, US 35, K 51, Odp 51, Zr 30, Int 25, SW 35, Ogd 20; A 2, Żyw 15 (12), Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "Pochowany tu wojownik, więziony przez kultystów na rozkaz Enguerranda; chce zemsty.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 60 | 35 | 51 | 51 | 20 | 30 | 25 | 25 | 35 | 20 | 18 |\n\n**Umiejętności:** Percepcja 20, Język (Klasyczny) 25\n\n**Cechy:** Ożywieniec, Strach (2), Widzenie w Ciemności, Pancerz (3).\n**Upiorna broń:** magiczna, Broń +11; przy Trafieniu Krytycznym dwa rzuty w tabeli i wyższy wynik; w cudzych rękach zwykła broń jednoręczna. **Wyposażenie:** tarcza.\n**Więzy kultu:** po zabiciu pozostałych kultystów upiór słabnie – Żywotność niższa o jedną piątą.",
+    "refs": [
+      { "src": "graal2", "page": 144 }
+    ],
+    "see": ["graal2-objawy-zla-krypty", "stwor-widma-z-kurhanu", "graal2-profil-upior-nowicjusz"]
+  },
+  {
+    "id": "graal2-profil-jacen",
+    "title": "Jacen, włóczykij z Mousillon – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "gotowe-postacie"],
+    "places": ["mousillon"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 30, US 31, K 31, Odp 32, Zr 29, Int 34, SW 28, Ogd 45; A 1, Żyw 12, Sz 3, Mag 0, PO 0, PP 3" },
+    "summary": "Gotowa postać do przygody „Objawy zła” (po rozwinięciach).\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 30 | 31 | 31 | 32 | 29 | 29 | 29 | 34 | 28 | 45 | 11 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 45, Występy (Gawędziarstwo) 55, Nawigacja 39, Plotkowanie 55, Język (Złodziejski) 44, Skradanie 39, Percepcja 39, Sztuka Przetrwania 44, Targowanie 55, Wiedza (Bretonia) 44, Wiedza (Estalia) 44\n\n**Talenty:** Obieżyświat, Odporność Psychiczna, Strzelec Wyborowy, Włóczykij, Wyczucie Kierunku.\n**Zasady:** +10 do Wiedzy o Mousillon; Szybkość obniżona przez źle zrośniętą nogę (uwzględnione).\n**Ekwipunek:** pałka (Broń +7), sztylet, plecak, koc, namiot, bukłak, prowiant na tydzień, miska i sztućce, ubranie, płaszcz, 11 ecu.\n**Historia:** siódme dziecko z przeklętego księstwa, wyprawiony przez matkę w głodzie; gawędziarz, kłusownik, kobieciarz.",
+    "refs": [
+      { "src": "graal2", "page": 149 }
+    ],
+    "see": ["graal2-objawy-zla"]
+  },
+  {
+    "id": "graal2-profil-suidbert",
+    "title": "Suidbert, kanciarz z Brionne – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "gotowe-postacie"],
+    "places": ["brionne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 33, US 29, K 36, Odp 28, Zr 34, Int 41, SW 38, Ogd 33; A 1, Żyw 11, Sz 4, Mag 0, PO 0, PP 3" },
+    "summary": "Gotowa postać do przygody „Objawy zła” (po rozwinięciach).\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 33 | 29 | 36 | 28 | 34 | 34 | 34 | 41 | 38 | 33 | 10 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 48, Charyzma 43, Hazard 51, Występy (Aktorstwo) 43, Występy (Śpiew) 43, Plotkowanie 43, Percepcja 44, Targowanie 43, Wiedza (Bretonia) 51, Wycena 51, Język (Reikspiel) 51\n\n**Talenty:** Gadanina, Błyskotliwość, Przestępca, Mówca, Szósty Zmysł.\n**Zasady:** +10 do Wiedzy o Brionne.\n**Ekwipunek:** pałka (Broń +7), sztylet, plecak, koc, miska i sztućce, ubranie, płaszcz, talia kart, 16 ecu.\n**Historia:** nie przepracował uczciwie dnia; żyje ze śpiewu, aktorstwa i kart.",
+    "refs": [
+      { "src": "graal2", "page": 149 }
+    ],
+    "see": ["graal2-objawy-zla"]
+  },
+  {
+    "id": "graal2-profil-rademund",
+    "title": "Rademund (Mathilde), błędny rycerz z Lyonesse – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "gotowe-postacie", "sekrety"],
+    "places": ["lyonesse"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 35, US 31, K 37, Odp 37, Zr 31, Int 32, SW 36, Ogd 30; A 1, Żyw 11, Sz 4, Mag 0, PO 0, PP 2" },
+    "summary": "Gotowa postać do przygody „Objawy zła” (po rozwinięciach).\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | 31 | 37 | 37 | 31 | 31 | 31 | 32 | 36 | 30 | 12 |\n\n**Umiejętności:** Broń Biała (Kawaleryjska) 50, Jeździectwo (Koń) 41, Wiedza (Heraldyka) 42, Opieka nad Zwierzętami 42, Plotkowanie 40, Sztuka Przetrwania 42, Tresura 42, Unik 41, Wiedza (Bretonia) 42, Wiedza (Imperium) 42, Język (Reikspiel) 42\n\n**Talenty:** Błogosławieństwo (Pani Jeziora), Etykieta, Intrygant, Obieżyświat, Silny Cios, Szczęście.\n**Zasady:** +10 do Wiedzy o Lyonesse.\n**Zbroja:** hełm i czepiec kolczy, skórzana kurta, kaftan kolczy. **Uzbrojenie:** kopia, tarcza, miecz (Broń +7), sztylet. **Ekwipunek:** koń z siodłem, plecak, koc, miska i sztućce, ubranie, płaszcz, talia kart, 11 ecu.\n**Sekret:** Mathilde uciekła z domu na wojnę w Burzy Chaosu z koniem i zbroją ojca; wydziedziczona, żyje jako mężczyzna.",
+    "refs": [
+      { "src": "graal2", "page": 150 }
+    ],
+    "see": ["graal2-objawy-zla"]
+  },
+  {
+    "id": "graal2-profil-theudis",
+    "title": "Theudis, rzezimieszek z Couronne – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "gotowe-postacie"],
+    "places": ["couronne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 40, US 29, K 31, Odp 32, Zr 36, Int 28, SW 34, Ogd 27; A 2, Żyw 11, Sz 4, Mag 0, PO 0, PP 3" },
+    "summary": "Gotowa postać do przygody „Objawy zła” (po rozwinięciach).\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 29 | 31 | 32 | 36 | 36 | 36 | 28 | 34 | 27 | 12 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 60, Jeździectwo (Koń) 46, Plotkowanie 37, Targowanie 37, Unik 46, Wiedza (Bretonia) 38, Zastraszanie 41, Broń Biała (Bijatyka) 50\n\n**Talenty:** Groźny, Morderczy Atak, Ogłuszenie, Rozbrojenie, Silny Cios, Woltyżerka.\n**Zasady:** +10 do Wiedzy o Couronne.\n**Zbroja:** kaftan kolczy, skórzana kurta. **Uzbrojenie:** pałka (Broń +7), sztylet, tarcza. **Ekwipunek:** koń z siodłem, plecak, koc, miska i sztućce, ubranie, płaszcz, talia kart, 11 ecu.\n**Historia:** osiłek do wynajęcia z zaułków Couronne, szorstki i prostolinijny.",
+    "refs": [
+      { "src": "graal2", "page": 150 }
+    ],
+    "see": ["graal2-objawy-zla"]
   }
 ]

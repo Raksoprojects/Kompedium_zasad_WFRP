@@ -12,5 +12,224 @@
       { "src": "graal2", "page": 123 }
     ],
     "see": ["postac-imiona"]
+  },
+  {
+    "id": "graal2-cechy-ksiestw",
+    "title": "Charakter mieszkańców czternastu księstw",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["kultura", "geografia"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "opcjonalna tabela umiejętności i zdolności początkowych według księstwa (s. 121-123)" },
+    "summary": "Co wyróżnia mieszkańców poszczególnych księstw (opis kulturowy, przy tworzeniu postaci do odegrania, nie jako zasada):\n- **Akwitania:** plotki i opanowanie. **L’Anguille:** plotki lub handel, wycena towarów lub żeglarstwo.\n- **Artois:** leśnicy z Ardenu; bywa, że leśnik nie wie nawet, że Bretonią włada król.\n- **Bastonne:** odwaga. **Bordeleaux:** mocne głowy i plotki. **Brionne:** muzyka i śpiew.\n- **Carcassonne:** miecz rodowy u szlachty lub wrodzona wojowniczość. **Couronne:** jazda konna i woltyżerka; młodzi często mają własnego konia.\n- **Gisoreux:** perswazja albo sztuka przetrwania. **Lyonesse:** intrygi. **Montfort:** twardziele.\n- **Mousillon:** odporność psychiczna. **Parravon:** obieżyświaty lub szósty zmysł. **Quenelles:** zapiekła nienawiść.",
+    "refs": [
+      { "src": "graal2", "page": 121, "pageEnd": 123 }
+    ],
+    "see": ["graal2-miecz-rodowy"]
+  },
+  {
+    "id": "graal2-profesja-bledny-rycerz",
+    "title": "Błędny rycerz (profesja podstawowa)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "rycerze"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "summary": "Świeżo pasowany rycerz bez mistrza: uczy się w walce i na szlaku – potwory, zbójcy, pojedynki; bywa i za granicą. Tylko bretoński szlachcic (mężczyzna); kobiety i chłopi mogą się podszywać, ryzykując.\n\nW 4 ed.: poziom **Rycerz Błędny** ścieżki Rycerza Bretonnii.",
+    "refs": [
+      { "src": "graal2", "page": 124, "pageEnd": 125 }
+    ],
+    "see": ["profesja-nacje-rycerz-bretonnii", "graal2-profesja-rycerz-krolestwa", "graal2-profesja-rycerz-graala"]
+  },
+  {
+    "id": "graal2-profesja-pacholek",
+    "title": "Pachołek (profesja podstawowa)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "wojsko", "kultura"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "profesja 2 ed.; w 4 ed. istnieje odpowiednik – bez mechaniki" },
+    "summary": "Chłopski piechur wybrany przez pana na przeszkolenie – lepiej niż zwykłe pospolite ruszenie, lecz z lichym sprzętem i żołdem; wielu dezerteruje. Kobiety nie (chyba że udają mężczyzn).\n\nW 4 ed.: ścieżka Zbrojnego (poziom **Pospolite Ruszenie**).",
+    "refs": [
+      { "src": "graal2", "page": 125 }
+    ],
+    "see": ["graal2-profesja-zbrojny", "profesja-nacje-zbrojny"]
+  },
+  {
+    "id": "graal2-profesja-pasterz-carcassonne",
+    "title": "Pasterz z Carcassonne (profesja podstawowa)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "góry", "zielonoskórzy"],
+    "places": ["carcassonne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "profesja 2 ed.; w 4 ed. istnieje odpowiednik – bez mechaniki" },
+    "summary": "Pierwsza linia przeciw orkom i goblinom: wypasa stada, zbiera informacje, opóźnia wroga, ostrzega pana. Utrata owcy to powód do kpin, więc ryzykuje dla jednej sztuki. Mężczyźni i kobiety; czasem ukrywający się zubożały szlachcic.\n\nW 4 ed.: użyj profesji **Pasterza**; na wyposażeniu bretoński bosak (jak kij).",
+    "refs": [
+      { "src": "graal2", "page": 125, "pageEnd": 126 }
+    ],
+    "see": ["profesja-supp-pasterz", "graal2-pasterze-najemni"]
+  },
+  {
+    "id": "graal2-profesja-pielgrzym-graala",
+    "title": "Pielgrzym Graala (profesja podstawowa)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "pielgrzymki", "kultura", "rycerze"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "profesja 2 ed.; w 4 ed. istnieje odpowiednik – bez mechaniki" },
+    "summary": "Prosty wyznawca Pani idący za rycerzem Graala: rzeczy przez niego wyrzucone to relikwie, pomaga mu nawet w walce, więc rzadko dożywa starości. Gdy rycerz ginie, pielgrzymi zabierają relikwie, a zbrojne ciało niosą w bój jako **Relikwiarz Graala**. Nie dla kobiet i szlachty (chyba że udają).\n\nW 4 ed.: ścieżka **Pielgrzyma Graala**.",
+    "refs": [
+      { "src": "graal2", "page": 126 }
+    ],
+    "see": ["profesja-nacje-pielgrzym-graala", "graal2-profesja-pielgrzym-bitewny"]
+  },
+  {
+    "id": "graal2-profesja-rozjemca",
+    "title": "Rozjemca (ścieżka)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "sądy", "kultura"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)", "Oryginał 2 ed.": "profesje 2 ed. ze schematami rozwoju (s. 126 i dalsze)", "Klasa": "Mieszczanie", "Rasy": "człowiek (bretoński chłop)", "Ścieżka": "Pośrednik (Brąz 1) → Rozjemca (Brąz 3) → Starszy Wioskowy (Srebro 1) → Sędzia Doliny (Srebro 3)", "Zarabianie": "Charyzma" },
+    "summary": "Chłopski mediator: załatwia waśnie między sąsiadami i wsiami (z rzecznikami lub rozjemcami drugiej strony, na neutralnym gruncie), zanim usłyszy o nich pan, którego „sprawiedliwość” to chłosta, konfiskaty lub śmierć. Często pasterz (pretekst do wypraw poza wieś); zwykle mężczyzna, czasem np. zielarka. Tylko chłopi.\n\n**Starszy wioskowy:** Szanowany chłop sądzący po cichu zamiast szlachty: słucha stron i świadków, orzeka odszkodowanie lub pracę dla poszkodowanego; przy najcięższych zbrodniach aranżuje „wypadek” (inaczej nie da się wytłumaczyć śmierci poddanego). Wyroku nikt nie podważy. Tylko chłopi z nieformalnym zwierzchnictwem nad wsią; kobiety rzadko.\n\n**1. Pośrednik** – Brąz 1\n- **Cechy:** Inteligencja, Siła Woli, Ogłada\n- **Umiejętności:** *Charyzma*, Hazard, Mocna Głowa, Opanowanie, Opieka nad Zwierzętami, Plotkowanie, Targowanie, Wiedza (Lokalna)\n- **Talenty:** Gadanina, Towarzyski, Błyskotliwość, Obieżyświat\n- **Wyposażenie:** owieczka albo świnia\n\n**2. Rozjemca** – Brąz 3\n- **Cechy:** Zwinność\n- **Umiejętności:** Percepcja, Wiedza (Bretonia), Wycena, Zastraszanie, Intuicja, Przekupstwo\n- **Talenty:** Charyzmatyczny, Mówca, Żyłka Handlowa, Przekonujący\n- **Wyposażenie:** kostur, dobre ubranie, owieczka albo świnia\n\n**3. Starszy Wioskowy** – Srebro 1\n- **Cechy:** Inicjatywa\n- **Umiejętności:** Dowodzenie, Wiedza (Prawo), Leczenie, Sztuka Przetrwania\n- **Talenty:** Groźny, Krasomówstwo, Żelazna Wola, Posłuch u Zwierząt\n- **Wyposażenie:** laska starszego, dom w wiosce\n\n**4. Sędzia Doliny** – Srebro 3\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Wiedza (Heraldyka), Język (Klasyczny)\n- **Talenty:** Władcza Postura, Inspirujący, Niewzruszony, Intrygant\n- **Wyposażenie:** posłańcy, sieć zaufanych ludzi w okolicznych wsiach\n\n*Poziomy 1 i 4 ułożone przy konwersji; statusy oraz część Umiejętności i Talentów również.*\n\n**Wejście:** chłop, kanciarz, łowca, pachołek, zakapturzony. **Wyjścia:** demagog, kanciarz, majordomus, urzędnik, zakapturzony.\n\nCechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej. *Kursywą* – Umiejętność Zarabiania.",
+    "refs": [
+      { "src": "graal2", "page": 126, "pageEnd": 127 }
+    ],
+    "see": ["graal2-profesja-starszy-wioskowy"]
+  },
+  {
+    "id": "graal2-profesja-zakapturzony",
+    "title": "Zakapturzony (ścieżka)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "banici", "rewolucja"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)", "Oryginał 2 ed.": "profesje 2 ed. ze schematami rozwoju (s. 127 i dalsze)", "Klasa": "Łotry", "Rasy": "człowiek (bretoński chłop)", "Ścieżka": "Zbieg (Brąz 1) → Zakapturzony (Brąz 2) → Herszt Zakapturzonych (Brąz 4) → Bezimienny (Srebro 2)", "Zarabianie": "Skradanie (Wieś)" },
+    "summary": "Banita w płaszczu z głębokim kapturem, który walczy o sprawiedliwość i godne życie chłopów, a nie dla łupu; chłopi go kryją i wielbią, dla szlachty to zwykły zbój do powieszenia. Dołączają nawet wywłaszczeni rycerze – do „Wesołej Kompanii”. Kobiety nie (chyba że udają).\n\n**Bezimienny:** Herszt Zakapturzonych, przydomek na cześć bohatera chłopskich opowieści; w legendach renegat odkupujący zbrodnie albo rycerz Graala pod kapturem. Kodeks lojalności chroni przed spiskiem zastępcy, ale zakazuje łupić wsie w głodzie – niektórzy z tego rezygnują z przywództwa. Zachęca zdolnych do własnych band; karmi, chroni i sądzi swoich. Kobiety nie (chyba że udają).\n\n**1. Zbieg** – Brąz 1\n- **Cechy:** Zwinność, Inicjatywa, Ogłada\n- **Umiejętności:** Atletyka, Broń Biała (Podstawowa), *Skradanie (Wieś)*, Percepcja, Plotkowanie, Sztuka Przetrwania, Unik, Wspinaczka\n- **Talenty:** Chodu!, Włóczykij, Przestępca, Twardziel\n- **Wyposażenie:** skórzany kaftan, łuk, płaszcz z kapturem\n\n**2. Zakapturzony** – Brąz 2\n- **Cechy:** Umiejętności Strzeleckie\n- **Umiejętności:** Broń Zasięgowa (Łuk), Charyzma, Język (Łowców), Opieka nad Zwierzętami, Wiedza (Lokalna), Zastawianie Pułapek\n- **Talenty:** Strzelec Wyborowy, Obieżyświat, Traper, Ogłuszenie\n- **Wyposażenie:** długi łuk, 10 strzał, tarcza, skórzany kaftan\n\n**3. Herszt Zakapturzonych** – Brąz 4\n- **Cechy:** Siła Woli\n- **Umiejętności:** Dowodzenie, Intuicja, Sekretne Znaki (Zwiadowców), Tropienie\n- **Talenty:** Szybkie Przeładowanie, Groźny, Niezwykle Odporny, Mówca\n- **Wyposażenie:** kaftan kolczy, banda Zakapturzonych\n\n**4. Bezimienny** – Srebro 2\n- **Cechy:** Walka Wręcz\n- **Umiejętności:** Wiedza (Strategia/Taktyka), Język (Bitewny)\n- **Talenty:** Strzał w Dziesiątkę, Strzał Przebijający, Straszny, Inspirujący\n- **Wyposażenie:** koszulka kolcza, maska lub płaszcz z kapturem, kryjówka\n\n*Poziomy 1 i 3 ułożone przy konwersji; statusy i część wyposażenia również.*\n\n**Wejście:** banita, chłop, łowca, pasterz, pielgrzym Graala, rozjemca i inni. **Wyjścia:** banita, demagog, rozjemca, weteran, włóczykij, zwiadowca, starszy wioskowy.\n\nCechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej. *Kursywą* – Umiejętność Zarabiania.",
+    "refs": [
+      { "src": "graal2", "page": 127 }
+    ],
+    "see": ["profesja-nacje-rozbojnik", "graal2-profesja-bezimienny", "profesja-banita"]
+  },
+  {
+    "id": "graal2-profesja-bezimienny",
+    "title": "Bezimienny (profesja zaawansowana)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "banici", "przywództwo"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "summary": "Herszt Zakapturzonych, przydomek na cześć bohatera chłopskich opowieści; w legendach renegat odkupujący zbrodnie albo rycerz Graala pod kapturem. Kodeks lojalności chroni przed spiskiem zastępcy, ale zakazuje łupić wsie w głodzie – niektórzy z tego rezygnują z przywództwa. Zachęca zdolnych do własnych band; karmi, chroni i sądzi swoich. Kobiety nie (chyba że udają).\n\nW tej konwersji: poziom 4 ścieżki **Zakapturzonego**.",
+    "refs": [
+      { "src": "graal2", "page": 127, "pageEnd": 128 }
+    ],
+    "see": ["graal2-profesja-zakapturzony"]
+  },
+  {
+    "id": "graal2-profesja-budowniczy",
+    "title": "Budowniczy (profesja zaawansowana)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "fortyfikacje", "inżynieria"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed. (jeden etap)", "Oryginał 2 ed.": "profesja 2 ed. ze schematem rozwoju (s. 128)" },
+    "summary": "Chłop-inżynier od umocnień i machin (balisty, tarany, wieże, trebusze); rycerze się na tym nie znają, więc to jedno z najważniejszych stanowisk plebejusza, z wpływami na dworze – i cel przekupstwa w wojnach panów. Szczyt: zamek królewski w Couronne. Tylko chłopi opiekujący się fortyfikacjami; kobiety nie (chyba że udają).\n\n**Cechy do rozwoju:** Umiejętności Strzeleckie, Siła, Wytrzymałość, Inicjatywa, Zwinność, Zręczność, Inteligencja, Siła Woli, Ogłada.\n**Umiejętności:** Wiedza (Inżynieria), Wiedza (Strategia/Taktyka), Plotkowanie, Rzemiosło (Kamieniarstwo), Rzemiosło (Stolarstwo), Percepcja, Broń Zasięgowa (machiny), Targowanie, Wiedza (Bretonia), Wycena.\n**Talenty:** Szybki Refleks.\n**Wyposażenie:** narzędzia kamieniarza i stolarza.\n**Profesje wstępne:** chłop, pachołek, rzemieślnik. **Wyjściowe:** majordomus, szpieg, zbrojny.",
+    "refs": [
+      { "src": "graal2", "page": 128 }
+    ]
+  },
+  {
+    "id": "graal2-profesja-pielgrzym-bitewny",
+    "title": "Pielgrzym bitewny (profesja zaawansowana)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "pielgrzymki", "walka"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "profesja 2 ed.; w 4 ed. istnieje odpowiednik – bez mechaniki" },
+    "summary": "Fanatyk zahartowany latami u boku rycerza Graala, przywódca pielgrzymów Graala (rycerze nie zniżają się do rozkazów ani rozmów z pospólstwem); porządek bywa zaprowadzany siłą, a słuchanie weteranów zwiększa szanse przeżycia. Nie dla kobiet i szlachty (chyba że udają).\n\nW 4 ed.: poziom **Pielgrzym Bojowy** ścieżki Pielgrzyma Graala.",
+    "refs": [
+      { "src": "graal2", "page": 128, "pageEnd": 129 }
+    ],
+    "see": ["graal2-profesja-pielgrzym-graala", "profesja-nacje-pielgrzym-graala"]
+  },
+  {
+    "id": "graal2-profesja-rycerz-graala",
+    "title": "Rycerz bretoński (ścieżka z „Rycerzy Graala”)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "rycerze"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed. (ścieżka 4-poziomowa)", "Oryginał 2 ed.": "profesje 2 ed. ze schematami rozwoju (s. 129 i dalsze)", "Klasa": "Wojownicy", "Rasy": "człowiek (bretoński szlachcic)", "Ścieżka": "Błędny Rycerz (Złoto 1) → Rycerz Królestwa (Złoto 3) → Rycerz Próby (Srebro 3) → Rycerz Graala (Złoto 10)", "Zarabianie": "Broń Biała (Kawaleryjska)" },
+    "summary": "Kwiat rycerstwa; tylko oni mogą zostać królem, z nich większość książąt, inni są np. pustelnikami przy kaplicach. Po wypiciu z Graala ciało lśni kilka dni (blask może wracać przy wielkim męstwie). Tylko bretoński szlachcic-mężczyzna, który pił z Graala; Pani nie da się oszukać przebraniem.\n\n**1. Błędny Rycerz** – Złoto 1\n- **Cechy:** Walka Wręcz, Siła, Zwinność\n- **Umiejętności:** Broń Biała (Podstawowa), *Broń Biała (Kawaleryjska)*, Jeździectwo (Koń), Opieka nad Zwierzętami, Sztuka Przetrwania, Tresura (Koń), Unik, Wiedza (Heraldyka)\n- **Talenty:** Cnota Rycerska, Etykieta (Szlachta), Obieżyświat, Silny Cios\n- **Wyposażenie:** kaftan i czepiec kolczy, skórzana kurta, hełm, kopia, tarcza, lekki koń bojowy z siodłem i uprzężą\n\n**2. Rycerz Królestwa** – Złoto 3\n- **Cechy:** Wytrzymałość\n- **Umiejętności:** Broń Biała (Dwuręczna), Dowodzenie, Język (Bitewny), Percepcja, Wiedza (Strategia/Taktyka), Wiedza (Teologia)\n- **Talenty:** Cnota Rycerska, Tarczownik, Urodzony w Siodle, Waleczne Serce\n- **Wyposażenie:** zbroja płytowa, tarcza, kopia, medalion lub sztandar Pani, rumak z siodłem i uprzężą, urząd na dworze lub lenno\n\n**3. Rycerz Próby** – Srebro 3\n- **Cechy:** Siła Woli\n- **Umiejętności:** Charyzma, Język (Dowolny), Odporność, Wiedza (Dowolna)\n- **Talenty:** Cnota Wyprawy, Morderczy Atak, Niezwykle Odporny, Urodzony Wojownik\n- **Wyposażenie:** zbroja płytowa, broń dwuręczna (kopia odłożona), medalion lub sztandar Pani, rumak\n\n**4. Rycerz Graala** – Złoto 10\n- **Cechy:** Ogłada\n- **Umiejętności:** Modlitwa, Opanowanie\n- **Talenty:** Cnota Graala, Czysta Dusza, Szczęście, Szósty Zmysł\n- **Wyposażenie:** zbroja płytowa, tarcza, medalion lub sztandar Pani, rumak z siodłem i uprzężą\n\n*Statusy oraz część Umiejętności i Talentów poziomów 2–4 dobrane przy konwersji.*\n\n**Wejście:** giermek, szlachcic. **Wyjścia:** arystokrata, dworzanin, odkrywca, oficer, urzędnik, zakapturzony. Osobna, fanowska ścieżka 4 ed.: Rycerz Bretonnii.\n\nCechy: 1. poziom – trzy do rozwoju od startu, kolejne poziomy dodają po jednej. *Kursywą* – Umiejętność Zarabiania.",
+    "refs": [
+      { "src": "graal2", "page": 129, "pageEnd": 130 }
+    ],
+    "see": ["profesja-nacje-rycerz-bretonnii", "graal2-profesja-rycerz-proby", "graal2-cnoty-zasady"]
+  },
+  {
+    "id": "graal2-profesja-rycerz-krolestwa",
+    "title": "Rycerz Królestwa (profesja zaawansowana)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "rycerze", "szlachta"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "summary": "Trzon armii i szlachty: po błędnej wędrówce ma ziemię od seniora, urząd lub miejsce na dworze; winien wierność zwierzchnikowi, królowi i krajowi. Tylko bretoński szlachcic-mężczyzna (podszywanie ryzykowne).\n\nW 4 ed.: poziom **Rycerz Królestwa** ścieżki Rycerza Bretonnii.",
+    "refs": [
+      { "src": "graal2", "page": 130 }
+    ],
+    "see": ["profesja-nacje-rycerz-bretonnii", "graal2-profesja-bledny-rycerz", "graal2-profesja-rycerz-graala"]
+  },
+  {
+    "id": "graal2-profesja-rycerz-proby",
+    "title": "Rycerz Próby (profesja zaawansowana)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "rycerze", "pielgrzymki"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "summary": "Szuka Graala śladem Ludwika Pochopnego: próba wytrwałości i honoru, tropienie wrogów po bezdrożach, czasem daleko za granicą. **Wyrzeka się kopii** (symbol służby; na wyprawie nie obowiązuje poddaństwo feudalne). Tylko bretoński szlachcic-mężczyzna.\n\nW 4 ed.: poziom **Rycerz Wyprawy** ścieżki Rycerza Bretonnii.",
+    "refs": [
+      { "src": "graal2", "page": 130 }
+    ],
+    "see": ["profesja-nacje-rycerz-bretonnii", "graal2-profesja-rycerz-graala"]
+  },
+  {
+    "id": "graal2-profesja-starszy-wioskowy",
+    "title": "Starszy wioskowy (profesja zaawansowana)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "sądy", "kultura"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "summary": "Szanowany chłop sądzący po cichu zamiast szlachty: słucha stron i świadków, orzeka odszkodowanie lub pracę dla poszkodowanego; przy najcięższych zbrodniach aranżuje „wypadek” (inaczej nie da się wytłumaczyć śmierci poddanego). Wyroku nikt nie podważy. Tylko chłopi z nieformalnym zwierzchnictwem nad wsią; kobiety rzadko.\n\nW tej konwersji: poziom 3 ścieżki **Rozjemcy**.",
+    "refs": [
+      { "src": "graal2", "page": 131 }
+    ],
+    "see": ["graal2-profesja-rozjemca"]
+  },
+  {
+    "id": "graal2-profesja-zbrojny",
+    "title": "Zbrojny (profesja zaawansowana)",
+    "category": "profesje",
+    "kind": "lore",
+    "tags": ["profesje", "wojsko", "kultura"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "profesja 2 ed.; w 4 ed. istnieje odpowiednik – bez mechaniki" },
+    "summary": "Elita chłopskich wojowników: nadrabia sprzęt zapałem i umiejętnościami, czasem zwiad i tyły wroga lub szarża u boku pana jako ochrona. Mimo to pogardzany – niektórzy pod pozorem zwiadu dezerterują. Kobiety nie (chyba że udają).\n\nW 4 ed.: ścieżka **Zbrojnego**.",
+    "refs": [
+      { "src": "graal2", "page": 131 }
+    ],
+    "see": ["profesja-nacje-zbrojny", "graal2-profesja-pacholek"]
   }
 ]

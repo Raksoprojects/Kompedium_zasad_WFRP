@@ -581,5 +581,289 @@
     "refs": [
       { "src": "graal2", "page": 107 }
     ]
+  },
+  {
+    "id": "graal2-gangrena-stop",
+    "title": "Gangrena stóp (zaraza z Brionne)",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroby"],
+    "places": ["brionne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "8 dni; Sz 1, -30 do Cech Głównych stojąc; codzienny test Odporności od +30; kuracja -10" },
+    "summary": "**Objawy:** pęcherze na podeszwach; następnego dnia pękają, sączy się cuchnąca brązowa ropa, chodzenie boli, stopy gniją (objaw **Gangrena**). Atakuje tylko stopy (bez nóg – pełna odporność).\n**Czas trwania:** 8 dni.\n**Efekty:** Szybkość spada do 1; stojąc lub chodząc −30 do wszystkich Cech. Codziennie Test **Odporności**: pierwszego dnia Łatwy (+40), każdego następnego o stopień trudniejszy; dowolna porażka – jedna stopa zaczyna gnić i trzeba ją amputować.\n**Kuracja:** maść z dwudziestu utartych wijów bagiennych (Problematyczny, −10) albo amputacja stopy.\n**Odkrycie leku:** zbadać kilkunastu chorych i zdać Test **Leczenia** o trudności kuracji; grozi zarażenie.",
+    "refs": [
+      { "src": "graal2", "page": 84 }
+    ],
+    "see": ["objaw-gangrena"]
+  },
+  {
+    "id": "graal2-goraczka-wymiotna",
+    "title": "Gorączka wymiotna (zaraza z Brionne)",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroby"],
+    "places": ["brionne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "10 dni; -20 do Cech Głównych; porażka codziennego testu Odporności: -5 Odporności; kuracja +0" },
+    "summary": "**Objawy:** **Gorączka**, częste wymioty jaskrawoczerwoną wydzieliną (jaśniejszą od krwi). Po trzech dniach dreszcze mimo gorączki; chory przytomny, domaga się ciepła.\n**Czas trwania:** 10 dni.\n**Efekty:** −20 do wszystkich Cech. Codziennie Test **Odporności**; porażka – wymioty przez większość dnia i utrata 5 punktów Wytrzymałości.\n**Kuracja (Wymagający, +0):** okruch lodu z górskiego lodowca w usta i zimne okłady.\n**Odkrycie leku:** zbadać kilkunastu chorych i zdać Test **Leczenia**; grozi zarażenie. Zdobycie składników może być przygodą.",
+    "refs": [
+      { "src": "graal2", "page": 84 }
+    ],
+    "see": ["objaw-goraczka"]
+  },
+  {
+    "id": "graal2-bn-thiemar",
+    "title": "Thiemar, zwany Pięknym",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "artyści", "muzyka", "rewolucja"],
+    "places": ["brionne"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Minstrel sławny już poza Brionne, odrzuca służbę u magnatów – „wciąż odbywa wędrówkę” jak błędny rycerz (rycerzy to złości). **Sekrety:** dziecko chłopów ze wschodniego Brionne i **kobieta** (cudzoziemcy rozpoznają to z bliska: Przeciętny test spostrzegawczości; Bretończycy nawet nie podejrzewają). Wygnana ze wsi, chciała wstąpić do Zakapturzonych i szpiegować dwory jako pieśniarz; życie minstrela jej się spodobało, lecz nadal chce ukrócić samowolę szlachty – przyjmie nawet ryzykowną, słuszną propozycję.\n\n**Profesja:** bard (wcześniej cyrkowiec).",
+    "refs": [
+      { "src": "graal2", "page": 85, "pageEnd": 86 }
+    ],
+    "see": ["graal2-profil-thiemar"]
+  },
+  {
+    "id": "graal2-profil-thiemar",
+    "title": "Thiemar, zwany Pięknym – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "artyści", "muzyka", "rewolucja"],
+    "places": ["brionne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 33, US 37, K 30, Odp 33, Zr 36, Int 25, SW 32, Ogd 63; A 1, Żyw 14, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 33 | 37 | 30 | 33 | 36 | 36 | 36 | 25 | 32 | 63 | 12 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 53, Kuglarstwo (Brzuchomówstwo) 51, Kuglarstwo (Muzykowanie) 56, Występy (Śpiew) 88, Opieka nad Zwierzętami 40, Plotkowanie 83, Percepcja 51, Wiedza (Bretonia) 50, Wiedza (Jałowa Kraina) 40, Wycena 40, Język (Bretoński) 45\n\n**Talenty:** Czytanie/Pisanie, Etykieta, Krzepki, Naśladowca, Mówca. +10 do Testów Wiedzy o Brionne.\n**Zbroja:** brak. **Uzbrojenie:** sztylet (Broń +5).",
+    "refs": [
+      { "src": "graal2", "page": 85, "pageEnd": 86 }
+    ],
+    "see": ["graal2-bn-thiemar"]
+  },
+  {
+    "id": "graal2-miecz-rodowy",
+    "title": "Miecz rodowy (zdolność z Carcassonne)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["walka", "miecze", "szlachta", "rody"],
+    "places": ["carcassonne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+5 WW i +1 obrażeń rodowym mieczem, +10 do testów Strachu i Grozy", "Maksimum": "1", "Testy": "Strach, Groza" },
+    "summary": "**Zwyczaj:** każdy męski potomek szlachty dostaje w dniu narodzin miecz, którego dotyka przed wszystkim innym; wisi nad kołyską, potem nad łóżkiem, aż chłopiec zacznie naukę; później nie rozstaje się z nim nawet we śnie. Większość tutejszych rycerzy nie walczy inną bronią.\n\n**Talent (maks. 1):** walcząc rodowym mieczem +5 do **Walki Wręcz** i +1 do obrażeń; mając go przy sobie +10 do Testów **Strachu** i **Grozy**. Działa tylko dla właściciela i z tym orężem.\n\n**Kto może wybrać:** męski potomek szlacheckiego rodu z Carcassonne; kobieta tylko, jeśli od dziecka wychowywano ją jak chłopca (zwykle przez rycerza marzącego o synu). Nieszlachta – nie.",
+    "refs": [
+      { "src": "graal2", "page": 87, "pageEnd": 88 }
+    ]
+  },
+  {
+    "id": "graal2-zelazny-ork",
+    "title": "Żelazny ork",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zielonoskórzy", "potwory", "góry", "chaos"],
+    "places": ["carcassonne", "gory-irrana"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 45, US 20, K 51, Odp 53, Zr 34, Int 18, SW 32, Ogd 15; A 2, Żyw 14, Sz 5, Mag 0, PO 0, PP 0" },
+    "summary": "Spotykany wyłącznie przez Carcassończyków (reszta Bretonii ma to za wymysł dla dotacji i ulg). Jak czarny ork w płytówce, lecz płyty **wrastają w ciało** (poza głową); silniejszy, szybszy, agresywniejszy od czarnych orków, niezbyt bystry, zwykle pod ich rozkazami. Liczba szybko rośnie; rycerze mają ich za pomiot Chaosu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 45 | 20 | 51 | 53 | 24 | 34 | 29 | 18 | 32 | 15 | 18 |\n\n**Umiejętności:** Percepcja 24, Sztuka Przetrwania 18, Unik 44, Wiedza (Zielonoskórzy) 18, Zastraszanie 61, Język (Gobliński) 18\n\n**Cechy:** Broń +9, Pancerz (5) (bez głowy), Szał Bojowy, Widzenie w Ciemności.\n**Talenty:** Groźny, Krzepki, Morderczy Atak, Waleczne Serce, Ogłuszenie, Silny Cios.\n**Wielki siekacz:** w pierwszej rundzie Broń +11, później +10; dla nie-orka to broń dwuręczna.",
+    "refs": [
+      { "src": "graal2", "page": 86, "pageEnd": 87 }
+    ],
+    "see": ["stwor-orki"]
+  },
+  {
+    "id": "graal2-bn-gertruda",
+    "title": "Gertruda, pasterka z Carcassonne",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "góry", "podróż"],
+    "places": ["carcassonne"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Zaprawiona pasterka z południowego zachodu; wiele razy zwabiała orków nad przepaście, gdzie rycerze Huebalda zamykali im drogę. Rycerze nią gardzą, płaca marna. Chce wyjść za mąż, ale mężczyźni jej unikają – liczy, że pomoże złoto; o banitach jeszcze nie myśli. Pracuje jako przewodniczka: zapłata z góry plus udział w łupach, zawsze dotrzymuje słowa; przystojnego członka drużyny będzie uwodzić, a odtrącona nie daruje.\n\n**Profesja:** zwiadowczyni (wcześniej pasterka).",
+    "refs": [
+      { "src": "graal2", "page": 89, "pageEnd": 90 }
+    ],
+    "see": ["graal2-profil-gertruda"]
+  },
+  {
+    "id": "graal2-profil-gertruda",
+    "title": "Gertruda, pasterka z Carcassonne – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "góry", "podróż"],
+    "places": ["carcassonne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 40, US 54, K 32, Odp 24, Zr 51, Int 46, SW 32, Ogd 32; A 2, Żyw 14, Sz 5, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 54 | 32 | 24 | 51 | 51 | 51 | 46 | 32 | 32 | 10 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 60, Broń Zasięgowa (Łuk) 79, Nawigacja 66, Opieka nad Zwierzętami 61, Plotkowanie 47, Sekretne Znaki (Zwiadowców) 61, Skradanie 71, Percepcja 71, Unik 66, Wiedza (Bretonia) 66, Wiedza (Zielonoskórzy) 61, Wspinaczka 47, Zastawianie Pułapek 66\n\n**Talenty:** Bardzo Szybki, Chodu!, Celny Strzał, Szósty Zmysł, Urodzony Wojownik, Obieżyświat, Wyczucie Kierunku. +10 do Testów Wiedzy o Carcassonne.\n**Zbroja:** koszulka kolcza, skórzana kurta. **Uzbrojenie:** topór (Broń +7), długi łuk, 20 strzał.",
+    "refs": [
+      { "src": "graal2", "page": 89, "pageEnd": 90 }
+    ],
+    "see": ["graal2-bn-gertruda"]
+  },
+  {
+    "id": "graal2-hagranym",
+    "title": "Hagranym",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "zielonoskórzy", "góry", "potwory"],
+    "places": ["couronne", "gory-szare"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 43, US 0, K 54, Odp 52, Zr 37, Int 30, SW 33, Ogd 5; A 2, Żyw 20, Sz 8, Mag 0, PO 0, PP 0" },
+    "summary": "Mięsożerny „koń” orków z Gór Szarych – w rzeczywistości nie koń: inteligentny, sprytny, złośliwy, poluje też dla zabawy. Nie da się go oswoić ani rozmnożyć ludziom: atakuje ujeżdżaczy, niszczy stajnie. Orkowie myślą, że go ujarzmili; tylko nieliczni wodzowie wiedzą, że to hagranymy pozwalają się dosiadać, i milczą, by uniknąć buntu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 43 | - | 54 | 52 | 27 | 37 | 32 | 30 | 33 | 5 | 36 |\n\n**Umiejętności:** Percepcja 37, Unik 37, Wiedza (Zielonoskórzy) 30, Wspinaczka 64\n\n**Cechy:** Broń +10 (ostre kopyta), Ugryzienie +9, Rozmiar (Duży).\n**Talenty:** Silny Cios, Wyczulony Zmysł (Słuch).\n**Górski stwór:** wyrostki na kopytach i skoczność kozicy – pewnie po ścieżkach i stromych zboczach (nie po pionowych ścianach), pełne użycie Wspinaczki.",
+    "refs": [
+      { "src": "graal2", "page": 91 }
+    ],
+    "see": ["stwor-konie"]
+  },
+  {
+    "id": "graal2-bn-ronsard",
+    "title": "Ronsard, romantyczny rozbójnik",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "banici", "bandyci", "reputacja"],
+    "places": ["couronne"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Sławny poza Couronne: uprzejmy wobec ofiar, bierze tylko złoto i kosztowności, czasem pomaga przeciw orkom lub zbójom i potem prosi o „niewielką rekompensatę”; niektórzy szukają go celowo. Zbiegły od pańszczyzny zbir bez szlachetnych uczuć – dla żartu udał wielkodusznego pana, spodobała mu się sława kupiecka o nim. Żyje skromnie, planuje kolejne wyczyny; konkurentów i naśladowców na swoim terenie bezlitośnie usuwa.\n\n**Profesja:** rozbójnik (wcześniej banita).",
+    "refs": [
+      { "src": "graal2", "page": 94 }
+    ],
+    "see": ["graal2-profil-ronsard"]
+  },
+  {
+    "id": "graal2-profil-ronsard",
+    "title": "Ronsard, romantyczny rozbójnik – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "banici", "bandyci", "reputacja"],
+    "places": ["couronne"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 42, US 54, K 33, Odp 31, Zr 67, Int 33, SW 26, Ogd 47; A 2, Żyw 16, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 42 | 54 | 33 | 31 | 67 | 67 | 67 | 33 | 26 | 47 | 11 |\n\n**Umiejętności:** Broń Biała (Szermiercza) 67, Broń Zasięgowa (Prochowa) 74, Jeździectwo (Koń) 92, Opieka nad Zwierzętami 48, Plotkowanie 67, Pływanie 48, Charyzma 62, Skradanie 82, Percepcja 82, Tresura 48, Unik 82, Wiedza (Bretonia) 53, Wspinaczka 48\n\n**Talenty:** Artylerzysta, Bitewna Furia, Etykieta, Przestępca, Oburęczność, Ogłuszenie, Celny Strzał, Strzał w Dziesiątkę, Obieżyświat, Woltyżerka. +10 do Testów Wiedzy o Couronne.\n**Zbroja:** brak. **Uzbrojenie:** dwa pistolety, rapier (Broń +7).",
+    "refs": [
+      { "src": "graal2", "page": 94 }
+    ],
+    "see": ["graal2-bn-ronsard"]
+  },
+  {
+    "id": "graal2-bn-czarny-rodegang",
+    "title": "Czarny Rodegang",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "łowcy", "zwierzoludzie", "podróż"],
+    "places": ["gisoreux", "las-arden"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Z rodu koczowników Ardenu; przydomek od czarnych włosów porastających niemal całe ciało (kto szeptał o zwierzoludziach w rodzie, ten przedwcześnie zginął). Od widzianej w dzieciństwie rzezi wsi obsesyjnie tępi zwierzoludzi; najlepszy znawca ich taktyki, ostrzega koczowników i wsie. Poluje też na mutantów i bestie; przewodnik po wschodnim Ardenie, wie, kiedy się wycofać.\n\n**Profesja:** zwiadowca (wcześniej łowca).",
+    "refs": [
+      { "src": "graal2", "page": 98 }
+    ],
+    "see": ["graal2-profil-czarny-rodegang"]
+  },
+  {
+    "id": "graal2-profil-czarny-rodegang",
+    "title": "Czarny Rodegang – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "łowcy", "zwierzoludzie", "podróż"],
+    "places": ["gisoreux", "las-arden"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 31, US 62, K 29, Odp 36, Zr 55, Int 52, SW 36, Ogd 32; A 2, Żyw 17, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 31 | 62 | 29 | 36 | 55 | 55 | 55 | 52 | 36 | 32 | 11 |\n\n**Umiejętności:** Broń Biała (Podstawowa) 51, Broń Zasięgowa (Łuk) 87, Nawigacja 70, Opieka nad Zwierzętami 67, Plotkowanie 47, Sekretne Znaki (Łowców, Zwiadowców) 67, Skradanie 75, Percepcja 75, Sztuka Przetrwania 72, Tropienie 75, Wiedza (Bretonia) 72, Wiedza (Zwierzoludzie) 67, Zastawianie Pułapek 70\n\n**Talenty:** Szybkie Przeładowanie, Wyczulony Zmysł (Wzrok), Celny Strzał, Strzał w Dziesiątkę, Strzelec Wyborowy, Szybki Refleks, Twardziel, Obieżyświat, Wyczucie Kierunku. +10 do Testów Wiedzy o Gisoreux.\n**Zbroja:** kaftan kolczy, skórzana kurta. **Uzbrojenie:** topór (Broń +6), tarcza, długi łuk, 20 strzał.",
+    "refs": [
+      { "src": "graal2", "page": 98 }
+    ],
+    "see": ["graal2-bn-czarny-rodegang"]
+  },
+  {
+    "id": "graal2-bn-liudver",
+    "title": "Liudver z Barfleur",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "sądy", "intryga", "nieumarli"],
+    "places": ["lyonesse"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Stary, wątły, twardy wójt z północy Lyonesse, słynny ze sprawiedliwych sądów (zadośćuczynienie i kara). Jak każdy w Lyonesse gra o władzę: dawny łowca wampirów, zmusza skazanych i wrobionych do polowań na ożywieńców; chce skompromitować sąsiednich wójtów i zostać najważniejszym w okolicy. Przybyszów „na granicy prawa” zjednuje wskazówkami i pomocą w „wyroku”, obiecuje rządy w przejętych wsiach – czy dotrzyma?\n\n**Profesja:** starszy wioskowy (wcześniej: zakapturzony, zwiadowca, łowca wampirów, rozjemca).",
+    "refs": [
+      { "src": "graal2", "page": 102 }
+    ],
+    "see": ["graal2-profil-liudver"]
+  },
+  {
+    "id": "graal2-profil-liudver",
+    "title": "Liudver z Barfleur – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "sądy", "intryga", "nieumarli"],
+    "places": ["lyonesse"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 53, US 53, K 36, Odp 52, Zr 45, Int 52, SW 51, Ogd 59; A 2, Żyw 18, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 53 | 53 | 36 | 52 | 45 | 45 | 45 | 52 | 51 | 59 | 18 |\n\n**Umiejętności:** Broń Biała (Drzewcowa) 83, Broń Zasięgowa (Kusza) 78, Jeździectwo (Koń) 65, Wiedza (Nekromancja) 72, Nawigacja 65, Opieka nad Zwierzętami 72, Plotkowanie 84, Sekretne Znaki (Zwiadowców) 72, Język (Łowców) 72, Skradanie 75, Percepcja 75, Sztuka Przetrwania 72, Targowanie 79, Tropienie 70, Unik 75, Wiedza (Bretonia) 82, Wiedza (Imperium) 72, Wspinaczka 56, Wycena 72, Zastraszanie 56, Język (Klasyczny) 72, Język (Reikspiel) 72\n\n**Talenty:** Szybkie Przeładowanie, Charyzmatyczny, Szczur Tunelowy, Intrygant, Morderczy Atak, Obieżyświat, Odporność Psychiczna, Waleczne Serce, Mówca, Silny Cios, Strzał w Dziesiątkę, Strzał Przebijający, Strzelec Wyborowy, Wyczucie Kierunku, Żyłka Handlowa. +10 do Testów Wiedzy o Lyonesse.\n**Zbroja:** brak. **Uzbrojenie:** kostur (Broń +7).",
+    "refs": [
+      { "src": "graal2", "page": 102 }
+    ],
+    "see": ["graal2-bn-liudver"]
+  },
+  {
+    "id": "graal2-zaboczlek",
+    "title": "Żaboczłek (żaboludzie)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzoludzie", "potwory", "mutacje", "woda"],
+    "places": ["lyonesse", "las-arden"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 45, US 15, K 46, Odp 42, Zr 30, Int 27, SW 30, Ogd 20; A 1, Żyw 13, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "Odmiana zwierzoludzi z lyonesskiej części Ardenu: żabie pyski, szczypce zamiast rąk, skrzela; mocno różnią się między sobą. Atakują spod wody; nie współpracują ze zwykłymi zwierzoludźmi, lecz krwawo z nimi walczą.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 15 | 46 | 42 | 20 | 30 | 25 | 27 | 30 | 20 | 15 |\n\n**Umiejętności:** Pływanie 56, Skradanie 35, Percepcja 25, Sztuka Przetrwania 27, Zastraszanie 46, Język (Mroczna Mowa) 27\n\n**Cechy:** Broń +8 (szczypce; zaleta Precyzyjna), Mutacja, Ziemnowodny.\n**Talenty:** Obieżyświat, Wyczulony Zmysł.\n**Jak ryba w wodzie:** w wodzie i na jej powierzchni +20 do Skradania.\n**Mutacje Chaosu:** odrażający wygląd, skrzela, szczypce (obie ręce); 50% na dodatkową z tabeli mutacji 4 ed., po każdej kolejne 50%, aż rzut zawiedzie lub mutacje uniemożliwią życie.",
+    "refs": [
+      { "src": "graal2", "page": 99 }
+    ],
+    "see": ["stwor-gory"]
+  },
+  {
+    "id": "graal2-stukacz",
+    "title": "Stukacz",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["nieumarli", "górnictwo", "potwory"],
+    "places": ["montfort", "gory-szare"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 20, US 0, K 50, Odp 35, Zr 10, Int 10, SW 40, Ogd 5; A 1, Żyw 18, Sz 3, Mag 0, PO 0, PP 0" },
+    "summary": "Ożywiony trup górnika (zwłaszcza zabitego chciwością lub nieostrożnością), połamany i powykręcany, czasem ze strzępami ubrań i narzędziami. Bezrozumny; pędem lub kilofem i młotem atakuje **stemple**, by zawalić chodnik, często na większe grupy górników. Jeden łatwy do zabicia (nie zważa na atakujących), gromada w kilku miejscach groźna. Niszczy podporę w **3 rundy** (krasnoludzką w 6). Przesądni: to robota nekromantów, którzy chcą bogactw dla siebie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 20 | - | 50 | 35 | 5 | 10 | 5 | 10 | 40 | 5 | 15 |\n\n**Umiejętności:** Skradanie 20\n\n**Cechy:** Broń +9 (kilof lub młot), Ożywieniec, Strach (2), Widzenie w Ciemności.",
+    "refs": [
+      { "src": "graal2", "page": 105 }
+    ],
+    "see": ["stwor-zombi"]
+  },
+  {
+    "id": "graal2-bn-heinrich-jakersdorf",
+    "title": "Heinrich Jakersdorf",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "wojsko", "góry", "kultura"],
+    "places": ["montfort"],
+    "groups": [],
+    "facts": {  },
+    "summary": "Syn imigrantów z Imperium z Zewnętrznego Montfortu; po staroświatowemu głównie klnie. Jako piętnastolatek trafił do drużyny księcia, choć chciał być kupcem (dom w Montforcie i w Altdorfie). W pierwszej bitwie ocalił ciężko ranną chłopkę – od pięciu lat szczęśliwe małżeństwo. Dziś świeżo mianowany sierżant oddziału pościgowego ratującego wsie przed orkami, dumny i lojalny.\n\n**Profesja:** sierżant (wcześniej: pachołek, zbrojny).",
+    "refs": [
+      { "src": "graal2", "page": 107 }
+    ],
+    "see": ["graal2-profil-heinrich-jakersdorf"]
+  },
+  {
+    "id": "graal2-profil-heinrich-jakersdorf",
+    "title": "Heinrich Jakersdorf – profil",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "wojsko", "góry", "kultura"],
+    "places": ["montfort"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 64, US 48, K 46, Odp 45, Zr 46, Int 39, SW 36, Ogd 27; A 2, Żyw 19, Sz 4, Mag 0, PO 0, PP 0" },
+    "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 64 | 48 | 46 | 45 | 46 | 46 | 46 | 39 | 36 | 27 | 15 |\n\n**Umiejętności:** Broń Biała (Drzewcowa) 94, Broń Zasięgowa (Kusza) 73, Hazard 59, Jeździectwo (Koń) 66, Mocna Głowa 65, Opieka nad Zwierzętami 59, Plotkowanie 47, Język (Bitewny) 59, Skradanie 66, Percepcja 71, Sztuka Przetrwania 59, Unik 71, Wiedza (Bretonia) 64, Zastraszanie 66, Język (Bretoński) 59, Broń Biała (Bijatyka) 84, Broń Biała (Dwuręczna) 84, Broń Biała (Korbacz) 84\n\n**Talenty:** Bardzo Silny, Morderczy Atak, Niezwykle Odporny, Ogłuszenie, Silny Cios, Twardziel, Obieżyświat. +10 do Testów Wiedzy o Montforcie.\n**Zbroja:** koszulka, czepiec i nogawice kolcze. **Uzbrojenie:** halabarda (Broń +8), morgensztern, kusza, 10 bełtów, tarcza.",
+    "refs": [
+      { "src": "graal2", "page": 107 }
+    ],
+    "see": ["graal2-bn-heinrich-jakersdorf"]
   }
 ]

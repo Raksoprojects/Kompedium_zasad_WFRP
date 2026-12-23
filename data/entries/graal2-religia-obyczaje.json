@@ -270,5 +270,110 @@
       { "src": "graal2", "page": 50 }
     ],
     "see": ["graal2-panny-graala"]
+  },
+  {
+    "id": "graal2-panny-graala-mg",
+    "title": "Panny Graala w przygodzie – porady i mechanika",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": ["porady mg", "odgrywanie", "magia"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Tradycje Życia albo Zwierząt, później obie; Wieszczki także Niebios" },
+    "summary": "- **Nie dawaj ich graczom** – odarłoby je z tajemnicy. Doskonałe BN: mogą rozmawiać z każdym bez skandalu.\n- Zastosowania: rzadka boska opatrzność (nie nadużywać, nie w kulminacji), duchowe wsparcie, błogosławieństwo Pani, wieści i wizje z twarzami BG.\n- Panny nigdy nie ulegają Chaosowi ani mutacjom – ale **słudzy Chaosu się pod nie podszywają** (świetny przeciwnik).\n- Odgrywanie: nie przepraszają, nie tłumaczą, nic ich nie zaskakuje, wiedzą niemożliwe rzeczy.\n\n**Magia:** czarodziejki rzucają zaklęcia z więcej niż jednej Tradycji: na start **Życia albo Bestii**, z czasem także drugiej; Wieszczki dodatkowo **Niebios**.",
+    "refs": [
+      { "src": "graal2", "page": 46 }
+    ],
+    "see": ["graal2-panny-graala"]
+  },
+  {
+    "id": "graal2-blog-zasada",
+    "title": "Błogosławieństwa Pani Jeziora – zasady",
+    "category": "religia",
+    "kind": "zasada",
+    "tags": ["błogosławieństwa", "walka", "religia"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "wymagana cnota rycerskości; 12 rund modlitwy, 1 Punkt Szczęścia" },
+    "summary": "Tylko dla rycerzy z prawem do modlitwy do Pani (**Cnota Rycerska**, Talent **Błogosławieństwo (Pani Jeziora)**). Przed walką modlitwa (co najmniej **12 rund**), potem wydanie **1 Punktu Szczęścia** i wybór błogosławieństwa. MG: Pani może dać inne, lepiej pasujące (np. przeciw truciźnie zamiast przeciw magii).\n\nNaraz działa tylko jedno; trwa do końca walki lub odwrotu z pola bitwy. Powrót po ucieczce go nie przywraca – tchórzy Pani nie obdarza.\n\nLista: Łyk z Graala, Płaszcz Pani, Poświata Graala, Siła wiary, Waleczne serce.",
+    "refs": [
+      { "src": "graal2", "page": 47 }
+    ],
+    "see": ["graal2-cnota-rycerskosci", "profesja-nacje-rycerz-bretonnii"]
+  },
+  {
+    "id": "graal2-blog-lyk-z-graala",
+    "title": "Łyk z Graala (błogosławieństwo Pani Jeziora)",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["błogosławieństwa", "trucizny"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+20 do testów Odporności przeciw truciznom" },
+    "summary": "**+20** do wszystkich Testów **Odporności** przeciwko truciznom (do końca walki).",
+    "refs": [
+      { "src": "graal2", "page": 47 }
+    ],
+    "see": ["graal2-blog-zasada"]
+  },
+  {
+    "id": "graal2-blog-plaszcz-pani",
+    "title": "Płaszcz Pani (błogosławieństwo Pani Jeziora)",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["błogosławieństwa", "pancerz"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+1 PZ na każdej lokacji, maks. 6" },
+    "summary": "Dodatkowy **1 Punkt Pancerza** na każdej lokacji (do końca walki).",
+    "refs": [
+      { "src": "graal2", "page": 47 }
+    ],
+    "see": ["graal2-blog-zasada"]
+  },
+  {
+    "id": "graal2-blog-poswiata-graala",
+    "title": "Poświata Graala (błogosławieństwo Pani Jeziora)",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["błogosławieństwa", "magia"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+10 do testów SW przy odpieraniu wrogich zaklęć" },
+    "summary": "Delikatna poświata: **+10** do Testów opierania się wrogim zaklęciom (Opanowanie lub inny Test obronny).",
+    "refs": [
+      { "src": "graal2", "page": 47 }
+    ],
+    "see": ["graal2-blog-zasada"]
+  },
+  {
+    "id": "graal2-blog-sila-wiary",
+    "title": "Siła wiary (błogosławieństwo Pani Jeziora)",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["błogosławieństwa", "obrażenia"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "przy obrażeniach rzut dwiema kośćmi i wybór lepszej" },
+    "summary": "Broń rycerza zyskuje do końca walki zaletę **Druzgocząca** (przy obrażeniach można użyć kostki jedności zamiast PS).",
+    "refs": [
+      { "src": "graal2", "page": 47 }
+    ],
+    "see": ["graal2-blog-zasada"]
+  },
+  {
+    "id": "graal2-blog-waleczne-serce",
+    "title": "Waleczne serce (błogosławieństwo Pani Jeziora)",
+    "category": "religia",
+    "kind": "blogoslawienstwo",
+    "tags": ["błogosławieństwa", "strach"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+20 do testów Strachu" },
+    "summary": "**+20** do wszystkich Testów **Strachu** i **Grozy**, także wywołanych zaklęciami.",
+    "refs": [
+      { "src": "graal2", "page": 47 }
+    ],
+    "see": ["graal2-blog-zasada"]
   }
 ]

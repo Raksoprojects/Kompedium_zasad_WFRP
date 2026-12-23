@@ -155,7 +155,8 @@
     "summary": "Nieznany napastnik zakrada się do wioski, w której nocują Bohaterowie, wrzuca zapas trufli do zagrody ogarów i otwiera wrota. Ilu awanturników wyjdzie z tego cało?",
     "refs": [
       { "src": "graal2", "page": 13 }
-    ]
+    ],
+    "see": ["graal2-ogary-truflowe"]
   },
   {
     "id": "graal2-trunki",
@@ -208,5 +209,20 @@
     "refs": [
       { "src": "graal2", "page": 15 }
     ]
+  },
+  {
+    "id": "graal2-ogary-truflowe",
+    "title": "Bretoński ogar truflowy (bretoński ogar)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "grzyby", "dzicz", "zaczepki-przygod"],
+    "places": ["bretonnia"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "statystyki psa bojowego (KZ s. 244); po truflach trafienie krytyczne o wartości 7+ na samcu oznacza utratę męskości" },
+    "summary": "Wyjątkowo brzydki pies (pomarszczony pysk, odsłonięte kły); samce wyczuwają trufle z kilkudziesięciu metrów. Hodować mogą tylko chłopi z pozwoleniem pana; pies ma być stale pod kontrolą.\n\n**Zasady:** użyj profilu Psów z 4 ed. (z Cechami psa wyszkolonego do walki). Zjedzone trufle wywołują przymus „obrony suki” przed każdym samcem dowolnego gatunku: ciężka Rana Krytyczna (MG) zadana przeciwnikowi płci męskiej oznacza utratę męskości. Ochrona: modły do Pani Jeziora lub metalowy ochraniacz, najlepiej z kolcami.\n\n**Zbieranie trufli:** doświadczeni biorą dwa psy na mocnych łańcuchach z hakiem lub kołkiem; wbijają haki osobno – grzyby leżą na przecięciu linii napiętych łańcuchów. Początkujący z jednym psem odciągają go, gdy zacznie kopać (ryzykownie). Trufle moczy się w alkoholu (tania brandy), ręce i narzędzia myje.\n\n**Rozrywka panów:** nacieranie przestępców truflami i szczucie psami (upokarzające, rzadko groźne); grzyb ukryty w odzieży lub sok na skórze może zabić.",
+    "refs": [
+      { "src": "graal2", "page": 13 }
+    ],
+    "see": ["stwor-psy"]
   }
 ]
