@@ -4,300 +4,154 @@
     "title": "Bractwo Rozszczepionej Brody w podziemiach",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "krasnoludy",
-      "podziemia",
-      "przeciwnicy",
-      "sekrety"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "podziemia", "przeciwnicy", "sekrety"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Dla starszych Bractwa poszukiwacze skarbów to hieny cmentarne zakłócające spokój zmarłych. Regularnie wysyłają do ruin grupy uderzeniowe, które zabijają każdego nie-krasnoluda, zabierają łupy i tępią skaveny, orków i każdego, kto wejdzie w drogę. Niejedną drużynę uratowali przed hordą zielonoskórych, a zaraz potem obrócili broń przeciw niej.\n\n- Oddział: **1k10 wojowników i dowódca** starszy rangą.\n- Pospolite ubrania, broń i pancerze, po których nie poznać pochodzenia. Jedyny znak: brody zaczesane tak, by rozwidlały się na piersi.\n- Pod żadnym pozorem nie zdradzają istnienia organizacji. Nie biorą jeńców i walczą do śmierci.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 54
-      }
+      { "src": "azgal2", "page": 54 }
     ],
-    "see": [
-      "azgal2-bractwo-brody",
-      "azgal2-profil-wojownik-bractwa",
-      "azgal2-profil-dowodca-bractwa"
-    ],
-    "spoiler": true
+    "see": ["azgal2-bractwo-brody", "azgal2-profil-wojownik-bractwa", "azgal2-profil-dowodca-bractwa"]
   },
   {
     "id": "azgal2-niebezpieczenstwa-tabela",
     "title": "Ruiny – losowe niebezpieczeństwa",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "pułapki",
-      "podziemia"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["tabele losowe", "pułapki", "podziemia"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "| k100 | Niebezpieczeństwo |\n|---|---|\n| 01–06 | podtopienie (szlamiasty dół) |\n| 07–12 | przepaść |\n| 13–18 | skalna lawina |\n| 19–24 | spadające stalaktyty |\n| 25–30 | zawał |\n| 31–36 | rzeka lawy |\n| 37–42 | podziemna rzeka |\n| 43–48 | śliskie podłoże |\n| 49–54 | niestabilny korytarz |\n| 55–60 | trujący gaz |\n| 61–66 | gorąca para |\n| 67–72 | jamy i rozpadliny |\n| 73–78 | pułapki |\n| 79–84 | nadwyrężony most |\n| 85–00 | dziury |",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 54,
-        "pageEnd": 55
-      }
+      { "src": "azgal2", "page": 54, "pageEnd": 55 }
     ],
-    "see": [
-      "azgal2-niebezpieczenstwa-przepasci",
-      "azgal2-niebezpieczenstwa-zawaly",
-      "azgal2-niebezpieczenstwa-gaz",
-      "azgal2-niebezpieczenstwa-pulapki"
-    ]
+    "see": ["azgal2-niebezpieczenstwa-przepasci", "azgal2-niebezpieczenstwa-zawaly", "azgal2-niebezpieczenstwa-gaz", "azgal2-niebezpieczenstwa-pulapki"]
   },
   {
     "id": "azgal2-niebezpieczenstwa-przepasci",
     "title": "Niebezpieczeństwa ruin – doły, przepaście, rzeki i lawa",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "podziemia",
-      "pułapki",
-      "upadki",
-      "woda",
-      "pływanie"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["podziemia", "pułapki", "upadki", "woda", "pływanie"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "testy Zręczności/Krzepy Wymagające (−10) i Trudne (−20); test spostrzegawczości Trudny (−20)" },
     "summary": "- **Szlamiasty dół:** dostrzega go dopiero Trudny (−20) Test Percepcji. Na podtopionym terenie Test Atletyki, inaczej wpadasz i toniesz po 4 Rundach (po 2, gdy się szamoczesz). Trzeba się czegoś złapać albo dać wyciągnąć.\n- **Przepaść:** szeroka na 1k10×3 m. Czasem z głębin sterczą kolumny, po których można przejść: Problematyczny (−10) Test Atletyki. Inaczej skok.\n- **Rzeka lawy:** szeroka na 1k10×3 m, przeskakiwanie po unoszących się skałach to Trudny (−20) Test Siły (Atletyki); porażka oznacza śmierć.\n- **Podziemna rzeka:** rwąca i lodowata: Trudny (−20) Test Pływania.\n- **Śliskie podłoże** (wilgoć, otoczaki, glony): Problematyczny (−10) Test Atletyki albo upadek.\n- **Jamy i rozpadliny:** szerokie na 1k10×1,5 m, głębokie na około 40 m.\n- **Dziury:** średnica 1k10×1,5 m, głębokość 1k10 m; walka obok wymaga Testu Atletyki.\n- **Nadwyrężony most:** Test Percepcji ostrzega. Problematyczny (−10) Test Atletyki pozwala ominąć słabe miejsca; po porażce most się wali i każdy na nim testuje ponownie albo spada z wielkiej wysokości.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 54,
-        "pageEnd": 56
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "testy Zręczności/Krzepy Wymagające (−10) i Trudne (−20); test spostrzegawczości Trudny (−20)"
-    }
+      { "src": "azgal2", "page": 54, "pageEnd": 56 }
+    ]
   },
   {
     "id": "azgal2-niebezpieczenstwa-zawaly",
     "title": "Niebezpieczeństwa ruin – lawiny, stalaktyty, zawały",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "podziemia",
-      "pułapki",
-      "jaskinie"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["podziemia", "pułapki", "jaskinie"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "trafienia z Siłą 5 i 6 (bez pancerza); testy Zręczności Wymagający (−10), Krzepy Bardzo Trudny (−30)" },
     "summary": "- **Skalna lawina** (wywołana echem): Problematyczny (−10) Test Uniku albo trafienie o Obrażeniach +5.\n- **Spadające stalaktyty:** hałas lub wstrząs zrzuca 1k10; Test Uniku, każdy odłamek ma Obrażenia +5.\n- **Zawał:** Problematyczny (−10) Test Atletyki, by uciec. Porażka: trafienie o Obrażeniach +6 ignorujące Punkty Pancerza i zasypanie. Wygrzebanie się to Bardzo Trudny (−30) Test Siły; towarzysze mogą ratować (decyduje MG). Pozostawiony umiera po kilku dniach.\n- **Niestabilny korytarz:** Problematyczny (−10) Test Percepcji ostrzega. 25% szans, że runie przy przejściu, 60% podczas walki w pobliżu. Skutki jak zawału.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 54,
-        "pageEnd": 55
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "trafienia z Siłą 5 i 6 (bez pancerza); testy Zręczności Wymagający (−10), Krzepy Bardzo Trudny (−30)"
-    }
+      { "src": "azgal2", "page": 54, "pageEnd": 55 }
+    ]
   },
   {
     "id": "azgal2-niebezpieczenstwa-gaz",
     "title": "Niebezpieczeństwa ruin – trujący gaz i gorąca para",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "podziemia",
-      "trucizna",
-      "pułapki"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["podziemia", "trucizna", "pułapki"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "−10 Krzepy i Odporności; para: trafienie z Siłą 4 bez pancerza; testy Wymagający (−10)" },
     "summary": "**Trujący gaz**, często bezbarwny i bezwonny. Oddychający wykonują Test Odporności; po porażce rzut k10:\n\n| k10 | Skutek |\n|---|---|\n| 1–2 | nieprzytomność na 1k10 Rund |\n| 3–4 | utrata 4 Żywotności |\n| 5–6 | utrata 2 Żywotności |\n| 7–8 | nieprzytomność na 1k10 Rund i Problematyczny (−10) Test Odporności; porażka to śmierć |\n| 9–10 | −10 do Siły i Wytrzymałości na dzień |\n\n**Gorąca para** bucha ze ścian, sufitu i podłogi: Problematyczny (−10) Test Uniku albo trafienie o Obrażeniach +4 ignorujące Punkty Pancerza.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 55
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "−10 Krzepy i Odporności; para: trafienie z Siłą 4 bez pancerza; testy Wymagający (−10)"
-    }
+      { "src": "azgal2", "page": 55 }
+    ]
   },
   {
     "id": "azgal2-niebezpieczenstwa-pulapki",
     "title": "Niebezpieczeństwa ruin – pułapki mieszkańców",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "pułapki",
-      "podziemia",
-      "upadki"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["pułapki", "podziemia", "upadki"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "spostrzegawczość Wymagający (−10); test Zręczności" },
     "summary": "Inteligentni mieszkańcy polują na poszukiwaczy i chronią siedziby, najczęściej wilczymi dołami i wnykami. Zamaskowany dół dostrzega się Problematycznym (−10) Testem Percepcji. Ma około 3 m i nie da się z niego samemu wyjść. Wpadający może Problematycznym (−10) Testem Atletyki chwycić krawędź; inaczej obrażenia od upadku.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 56
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "spostrzegawczość Wymagający (−10); test Zręczności"
-    }
+      { "src": "azgal2", "page": 56 }
+    ]
   },
   {
     "id": "azgal2-lupy",
     "title": "Łupy w ruinach – szansa i pieniądze",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "skarby",
-      "pieniądze"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["tabele losowe", "skarby", "pieniądze"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Łupy zależą od **trudności zabicia** przeciwnika (z tabel spotkań). Dla każdego rodzaju rzuć k100; wynik równy lub niższy oznacza, że je ma. Zamiast monet może to być przedmiot tej wartości (np. złoty ząb dawnego bohatera). Większy łup: dodatkowe rzuty w kolumnie o tyle kategorii niższej.\n\n| Trudność zabicia | Pieniądze | Klejnoty | Skarby |\n|---|---|---|---|\n| Bardzo mała | 30% | – | – |\n| Mała | 35% | – | – |\n| Niewielka | 40% | 30% | – |\n| Przeciętna | 45% | 35% | – |\n| Znaczna | 50% | 40% | 30% |\n| Duża | 55% | 45% | 35% |\n| Bardzo duża | 60% | 50% | 40% |\n\n**Pieniądze** (p – pensy, s – szylingi, zk – korony; „10” to 1k10, „10/5” to 1k10/5):\n\n| k100 | B. mała | Mała | Niewielka | Przeciętna | Znaczna | Duża | B. duża |\n|---|---|---|---|---|---|---|---|\n| 01–05 | – | – | – | – | – | – | 1 p |\n| 06–10 | – | – | – | – | – | 1 p | 10/5 p |\n| 11–15 | – | – | – | – | 1 p | 10/5 p | 10/2 p |\n| 16–20 | – | – | – | 1 p | 10/5 p | 10/2 p | 10 p |\n| 21–25 | – | – | 1 p | 10/5 p | 10/2 p | 10 p | 2k10 p |\n| 26–30 | – | 1 p | 10/5 p | 10/2 p | 10 p | 2k10 p | 1 s |\n| 31–35 | 1 p | 10/5 p | 10/2 p | 10 p | 2k10 p | 1 s | 10/5 s |\n| 36–40 | 10/5 p | 10/2 p | 10 p | 2k10 p | 1 s | 10/5 s | 10/2 s |\n| 41–45 | 10/2 p | 10 p | 2k10 p | 1 s | 10/5 s | 10/2 s | 10 s |\n| 46–50 | 10 p | 2k10 p | 1 s | 10/5 s | 10/2 s | 10 s | 2k10 s |\n| 51–55 | 2k10 p | 1 s | 10/5 s | 10/2 s | 10 s | 2k10 s | 1 zk |\n| 56–60 | 1 s | 10/5 s | 10/2 s | 10 s | 2k10 s | 1 zk | 10/5 zk |\n| 61–65 | 10/5 s | 10/2 s | 10 s | 2k10 s | 1 zk | 10/5 zk | 10/2 zk |\n| 66–70 | 10/2 s | 10 s | 2k10 s | 1 zk | 10/5 zk | 10/2 zk | 10 zk |\n| 71–75 | 10 s | 2k10 s | 1 zk | 10/5 zk | 10/2 zk | 10 zk | 2k10 zk |\n| 76–80 | 2k10 s | 1 zk | 10/5 zk | 10/2 zk | 10 zk | 2k10 zk | 4k10 zk |\n| 81–85 | 1 zk | 10/5 zk | 10/2 zk | 10 zk | 2k10 zk | 4k10 zk | 8k10 zk |\n| 86–90 | 10/5 zk | 10/2 zk | 10 zk | 2k10 zk | 4k10 zk | 8k10 zk | 12k10 zk |\n| 91–95 | 10/2 zk | 10 zk | 2k10 zk | 4k10 zk | 8k10 zk | 12k10 zk | 16k10 zk |\n| 96–00 | 10 zk | 2k10 zk | 4k10 zk | 8k10 zk | 12k10 zk | 16k10 zk | 20k10 zk |",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 56,
-        "pageEnd": 57
-      }
+      { "src": "azgal2", "page": 56, "pageEnd": 57 }
     ],
-    "see": [
-      "azgal2-klejnoty",
-      "azgal2-skarby-tabela",
-      "azgal2-tabele-spotkan"
-    ]
+    "see": ["azgal2-klejnoty", "azgal2-skarby-tabela", "azgal2-tabele-spotkan"]
   },
   {
     "id": "azgal2-klejnoty",
     "title": "Łupy w ruinach – klejnoty i Kamienie Izril",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "skarby",
-      "tabele losowe"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["skarby", "tabele losowe"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "| k100 | Niewielka | Przeciętna | Znaczna | Duża | B. duża |\n|---|---|---|---|---|---|\n| 01–30 | – | – | – | – | – |\n| 31–35 | – | – | – | – | 1k10/5 zk |\n| 36–40 | – | – | – | 1k10/5 zk | 1k10/2 zk |\n| 41–45 | – | – | 1k10/5 zk | 1k10/2 zk | 1k10 zk |\n| 46–50 | – | 1k10/5 zk | 1k10/2 zk | 1k10 zk | 2k10 zk |\n| 51–55 | 1k10/5 zk | 1k10/2 zk | 1k10 zk | 2k10 zk | 3k10 zk |\n| 56–60 | 1k10/2 zk | 1k10 zk | 2k10 zk | 3k10 zk | 4k10 zk |\n| 61–65 | 1k10 zk | 2k10 zk | 3k10 zk | 4k10 zk | 5k10 zk |\n| 66–70 | 2k10 zk | 3k10 zk | 4k10 zk | 5k10 zk | 6k10 zk |\n| 71–75 | 3k10 zk | 4k10 zk | 5k10 zk | 6k10 zk | 7k10 zk |\n| 76–80 | 4k10 zk | 5k10 zk | 6k10 zk | 7k10 zk | 8k10 zk |\n| 81–85 | 5k10 zk | 6k10 zk | 7k10 zk | 8k10 zk | 9k10 zk |\n| 86–90 | 6k10 zk | 7k10 zk | 8k10 zk | 9k10 zk | 10k10 zk |\n| 91–95 | 7k10 zk | 8k10 zk | 9k10 zk | 10k10 zk | 15k10 zk |\n| 96–00 | 8k10 zk | 9k10 zk | 10k10 zk | 15k10 zk | Kamień Izril |\n\nStrażnicy u wyjść biorą 15% łupów od ludzi i niziołków, 30% od elfów.\n\n**Kamienie Izril** występowały tylko tutaj. Są dwa rodzaje: mieniące się zależnie od kąta światła i dużo rzadszy, jarzący się **żółty diament**. Warte 10k10×10 zk, oszlifowane nawet pięć razy więcej. Krasnoludy od razu je konfiskują.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 57,
-        "pageEnd": 59
-      }
+      { "src": "azgal2", "page": 57, "pageEnd": 59 }
     ],
-    "see": [
-      "azgal2-lupy",
-      "azgal2-ksiega-prawodawcow"
-    ]
+    "see": ["azgal2-lupy", "azgal2-ksiega-prawodawcow"]
   },
   {
     "id": "azgal2-skarby-tabela",
     "title": "Łupy w ruinach – skarby i ciekawostki",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "skarby",
-      "tabele losowe",
-      "krasnoludy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["skarby", "tabele losowe", "krasnoludy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "| k100 | Znaczna | Duża | Bardzo duża |\n|---|---|---|---|\n| 01–15 | – | – | fragment broni lub zbroi |\n| 16–20 | – | fragment | fragment |\n| 21–30 | – | fragment | ciekawostka |\n| 31–35 | fragment | fragment | ciekawostka |\n| 36–40 | fragment | ciekawostka | ciekawostka |\n| 41–50 | fragment | ciekawostka | pamiątka |\n| 51–55 | ciekawostka | ciekawostka | pamiątka |\n| 56–60 | ciekawostka | pamiątka | pamiątka |\n| 61–70 | ciekawostka | pamiątka | broń z gromrilu |\n| 71–75 | pamiątka | pamiątka | broń z gromrilu |\n| 76–85 | pamiątka | broń z gromrilu | pancerz z gromrilu |\n| 86–90 | pamiątka | pancerz z gromrilu | pancerz z gromrilu |\n| 91–95 | broń z gromrilu | pancerz z gromrilu | starodawna księga |\n| 96–00 | pancerz z gromrilu | starodawna księga | pełna zbroja z gromrilu |\n\n**Ciekawostki (k100):** 01–10 żerdź z zakrzywionym ostrzem do czyszczenia paznokci u stóp; 11–20 but z gromrilową podkówką; 21–30 naszyjnik z krasnoludzkich zębów; 31–40 tabliczka z 23 powodami, by nie przyjaźnić się z elfami; 41–50 drewniana proteza języka; 51–60 fiolka rtęci; 61–70 świstek z tajemniczą runą; 71–80 posążek krasnoluda; 81–90 pęk goblińskich skalpów; 91–00 kamienna skrzynka z resztkami organu, chyba serca.\n\n**Gromrilowa zbroja (k100):** 01–20 hełm, 21–60 napierśnik, 61–80 naramienniki, 81–00 nagolenniki.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 57,
-        "pageEnd": 59
-      }
+      { "src": "azgal2", "page": 57, "pageEnd": 59 }
     ],
-    "see": [
-      "azgal2-skarby-opis",
-      "azgal2-lupy"
-    ]
+    "see": ["azgal2-skarby-opis", "azgal2-lupy"]
   },
   {
     "id": "azgal2-skarby-opis",
     "title": "Dziedzictwo krasnoludów w łupach – co konfiskują strażnicy",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "skarby",
-      "gromril",
-      "runy",
-      "krasnoludy",
-      "prawo"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["skarby", "gromril", "runy", "krasnoludy", "prawo"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "broń z gromrilu S+1; pancerz 3 PZ; test Int Wymagający (−10)" },
     "summary": "Od monet i klejnotów krasnoludy biorą procent, lecz dziedzictwo kulturowe chcą odzyskać.\n\n- **Fragmenty broni i zbroi** (pod Fortecą Skalfa): 1–3 sztuki po krasnoludzkich bohaterach, każda warta dla kolekcjonera 1k10 zk; 20% szans, że strażnicy rozpoznają je i skonfiskują.\n- **Ciekawostki:** zwykle warte najwyżej kilka koron. Złośliwy MG może dać skarb skażony Chaosem, nawet odłamki spaczenia zgubione przez Szarego Proroka. Wyroby krasnoludów konfiskuje się w 50% przypadków, elfom zawsze.\n- **Pamiątki:** wazy, posążki, ozdobna broń, często z runą pamiątkową; cenne dla rodziny lub twórcy, warte 1k10×5 zk. Test Wiedzy (Runy) wskaże wykonawcę i kto ją odkupi.\n- **Broń z gromrilu:** zwykle topory i młoty, 30% dwuręczna. Obrażenia +1, najlepsza jakość, cztery razy droższa od najlepszej stalowej. Konfiskowana od razu.\n- **Pancerze z gromrilu:** każdy element 3 Punkty Pancerza; 90% na krasnoluda, 10% na człowieka. Pełne zbroje tylko krasnoludzkie i bezcenne. Konfiskowane od razu.\n- **Starodawne księgi** o magii runicznej, zwykle w khazalidzie, warte 1k10×10 zk. Miesiąc studiów i Problematyczny (−10) Test Inteligencji (trzeba znać język) daje Wiedzę (Runy) lub jej rozwinięcie.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 57,
-        "pageEnd": 59
-      }
+      { "src": "azgal2", "page": 57, "pageEnd": 59 }
     ],
-    "see": [
-      "azgal2-skarby-tabela"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "broń z gromrilu S+1; pancerz 3 PZ; test Int Wymagający (−10)"
-    }
+    "see": ["azgal2-skarby-tabela"]
   },
   {
     "id": "azgal2-przedmioty-runiczne-porada",
     "title": "Przedmioty runiczne jako łup – porada",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "runy",
-      "porady mg",
-      "skarby"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["runy", "porady mg", "skarby"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Po Starym Świecie krążą legendy o runicznych zbrojach bohaterów, na które nie starczyłby skarbiec króla. Jeśli w kampanii mają się pojawiać przedmioty runiczne, niech będzie to rzadko i niech każdy będzie wyjątkowy, np. broń legendarnego herosa w jego grobowcu.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 59
-      }
+      { "src": "azgal2", "page": 59 }
     ]
   }
 ]

@@ -4,394 +4,193 @@
     "title": "Karak Azgal – ożywieńcy w ruinach",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "nieumarli",
-      "duchy",
-      "podziemia",
-      "krasnoludy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["nieumarli", "duchy", "podziemia", "krasnoludy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Wojny ze skavenami i orkami, przybycie smoka i pokolenia martwych poszukiwaczy skarbów sprawiły, że ruiny roją się od ożywieńców. Większość to nieszkodliwe widziadła trzymane klątwami, niedokończonymi sprawami i niewygasłymi uczuciami; ich zawodzenie i przekleństwa niosą się po korytarzach. Rzadziej i znacznie groźniej można trafić na upiory i widma, a także na bezmyślne szkielety i zombie błąkające się po tunelach.\n\nTakie nagromadzenie przyciąga na dolne poziomy najgorszych gości: **nekromantów**, którzy z dala od łowców czarownic mogą bez przeszkód eksperymentować na trupach.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 78
-      }
+      { "src": "azgal2", "page": 78 }
     ],
-    "see": [
-      "azgal2-grobowiec-karamirow",
-      "azgal2-mauzoleum-kosci",
-      "azgal2-balkrag",
-      "stwor-duchy",
-      "stwor-szkielety"
-    ]
+    "see": ["azgal2-grobowiec-karamirow", "azgal2-mauzoleum-kosci", "azgal2-balkrag", "stwor-duchy", "stwor-szkielety"]
   },
   {
     "id": "azgal2-grobowiec-karamirow",
     "title": "Komnata upiorów – grobowiec rodu Karamirów",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "nieumarli",
-      "krasnoludy",
-      "podziemia",
-      "skarby",
-      "pułapki"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "krasnoludy", "podziemia", "skarby", "pułapki"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Karamir i synowie, Damin i Drongli, pochowali tragicznie zmarłe żony i przysięgli walczyć do śmierci. Padli na stosach wrogów, a jako upiory wciąż strzegą grobów. MG może umieścić tę lokację gdziekolwiek.\n\n1. **Brama** – korytarz 4 × 12 m. Płyta przed gnijącym trupem zatrzaskuje wrota (Trudny (−20) Test Percepcji); przy zwłokach z alków wychodzą Damin i Drongli.\n2. **Patriarcha** – bramę wyłamuje Problematyczny (−10) Test Siły. Na tronie pośród stosów czaszek siedzi Karamir. Atakuje dopiero zaatakowany albo gdy ktoś wynosi skarby. Zagadnięty w khazalidzie odpowiada (zawodząc i złorzecząc): nie zna podziemi, ale czuje, że obca wola nieumarłego zwołuje ożywieńców.\n3. **Komnata pogrzebowa** – złota urna (50 zk); w sarkofagach żon (Trudny (−20) Test Siły) dwa srebrne medaliony po 100 zk.\n4. **Duch Doraliny** – żony Karamira: naszyjnik 360 zk, pas ze złotych dysków 100 zk. Okradziona, powstaje; oddanie klejnotów ją uspokaja. Ze złodziejami rusza też Karamir.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 78,
-        "pageEnd": 80
-      }
+      { "src": "azgal2", "page": 78, "pageEnd": 80 }
     ],
-    "see": [
-      "azgal2-profil-rod-karamirow",
-      "azgal2-nieumarli-w-ruinach"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-rod-karamirow", "azgal2-nieumarli-w-ruinach"]
   },
   {
     "id": "azgal2-balkrag",
     "title": "Balkrag Grimgorson – udręczony Zabójca Demonów",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "nieumarli",
-      "krasnoludy",
-      "bn"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "krasnoludy", "bn"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Okryty hańbą Balkrag szukał śmierci tak długo, aż zabił demona sprowadzonego do Karak Azgal przez Krasnoludy Chaosu i sam zmarł od ran. Spoczął w Krypcie Bohaterów, ale licz Koros przywołał jego duszę i uwięził ją w szczątkach. Balkrag nie ugiął się: zabił strażników, uciekł i szuka sojuszników do zniszczenia licza.\n\nNiecałe półtora metra ożywionego szkieletu z resztkami ciała, pomarańczowym grzebieniem na czaszce i dwuręcznym toporem. Mamrocze do bogów, że nie może się nawet napić. Nie atakuje pierwszy; przed żywym krasnoludem klęka i przeprasza za swój stan, Zabójcy kiwa z uznaniem.\n\n**Jako przewodnik:** zna drogę do Mostu Smutków, ale Mauzoleum pamięta mgliście. Kusi skarbami licza, pomaga wyłącznie w walce z nim, nie dba o rabunek i złości się, gdy ktoś chce odpoczywać.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 83
-      }
+      { "src": "azgal2", "page": 83 }
     ],
-    "see": [
-      "azgal2-profil-balkrag",
-      "azgal2-koros",
-      "azgal2-mauzoleum-kosci"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-balkrag", "azgal2-koros", "azgal2-mauzoleum-kosci"]
   },
   {
     "id": "azgal2-mauzoleum-kosci",
     "title": "Mauzoleum Kości i Most Smutków",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "krasnoludy",
-      "podziemia",
-      "cmentarze",
-      "religia"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "podziemia", "cmentarze", "religia"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Pradawna krasnoludzka nekropolia głęboko pod miastem, miejsce spoczynku bohaterów i dostojników Karak Azgal. Po przejściu mostu nad **Czeluścią Przodków** rodziny oddawały zmarłych kapłanom Grungniego, którzy po ceremoniach opuszczali ciała do krypt.\n\n- **Most Smutków** – 8 m szerokości, środek runął podczas wstrząsów. Z przepaści bez dna dobiegają zawodzenia, według wierzeń echa dawno zmarłych. Bez latania nie przejść. Okolice patrolują krasnoludzkie zombie (10% szans na minutę na 1k10).\n- **Winda dostawcza** – szyb z czterema łańcuchami i kamienną platformą, sterowaną lewarem; wciąż działa i prowadzi prosto do Mauzoleum. Służyła kapłanom.\n\nDalej leżą dwa poziomy krypt i Wielka Sala Grungniego.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 81,
-        "pageEnd": 85
-      }
+      { "src": "azgal2", "page": 81, "pageEnd": 85 }
     ],
-    "see": [
-      "azgal2-mauzoleum-poziom-1",
-      "azgal2-mauzoleum-krypta-bohaterow",
-      "azgal2-wielka-sala-grungniego",
-      "azgal2-koros",
-      "stwor-zombi"
-    ],
-    "spoiler": true
+    "see": ["azgal2-mauzoleum-poziom-1", "azgal2-mauzoleum-krypta-bohaterow", "azgal2-wielka-sala-grungniego", "azgal2-koros", "stwor-zombi"]
   },
   {
     "id": "azgal2-koros",
     "title": "Koros-dar Nael – elfi licz z Mauzoleum Kości",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "nieumarli",
-      "elfy",
-      "bn",
-      "czarodzieje"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "elfy", "bn", "czarodzieje"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Elfi szlachcic i mag wojenny z czasów Wojny o Brodę. Krasnoludy wybiły jego oddział wraz z nauczycielem. Koros latami zgłębiał nekromancję, by go wskrzesić, a wskrzeszony mistrz wzgardził nim. Z poczucia winy i nienawiści uciekł, został liczem i wziął ucznia, Grimalda. Zapragnął armii z kości krasnoludzkich przodków, która zdobędzie Karak Azgal i ruszy na inne twierdze.\n\nDwa metry, skłębione siwe włosy, czerwone ślepia, wyschnięta blada skóra, bogate szaty i gracja szlachcica. Nie je i nie pije. Arogancki, rozkazywanie krasnoludzkim trupom sprawia mu radość; z nikim się nie sprzymierzy. Jest jednak pionkiem: za pomysłem z armią stoi Aluthra.\n\nNosi **Koronę Władzy** i dzierży **Kostur Mocy**. Sługami są widmo Volkin i nekromanta Grimald.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 81,
-        "pageEnd": 82
-      }
+      { "src": "azgal2", "page": 81, "pageEnd": 82 }
     ],
-    "see": [
-      "azgal2-profil-koros",
-      "azgal2-aluthra",
-      "azgal2-grimald-nekromanta",
-      "azgal2-korona-wladzy",
-      "azgal2-kostur-mocy",
-      "azgal2-mauzoleum-kosci"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-koros", "azgal2-aluthra", "azgal2-grimald-nekromanta", "azgal2-korona-wladzy", "azgal2-kostur-mocy", "azgal2-mauzoleum-kosci"]
   },
   {
     "id": "azgal2-aluthra",
     "title": "Aluthra – kultystka Slaanesha udająca brankę",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "kultyści",
-      "bn",
-      "czarodzieje",
-      "intryga"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["kultyści", "bn", "czarodzieje", "intryga"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Bretońska czarodziejka i wyznawczyni Slaanesha, która uciekła przed łowcami czarownic. Jako służka w zajeździe miała wizję krasnoludzkiej twierdzy kryjącej ogromną moc Chaosu. Grimald „porwał” ją do leża licza, co było częścią jej planu. Opowieścią o matrymonialnej ucieczce zwiodła ucznia, a mistrzowi podsunęła pomysł armii z kości przodków, tak że uznał go za własny. Armia ma wyrżnąć Karak Azgal i otworzyć jej drogę do ukrytego pod miastem źródła.\n\nCzarne włosy do ramion, pełne usta, blada cera, cienie pod oczami. Świetnie gra pokorną niewolnicę. Jeśli licz zawiedzie, zawsze znajdzie się bohater, który „wybawi damę z opresji”: wybierze najłatwiejszego do uwiedzenia, zostanie z drużyną, póki jej się to opłaca, i wymknie się szukać ołtarza Slaanesha.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 82,
-        "pageEnd": 84
-      }
+      { "src": "azgal2", "page": 82, "pageEnd": 84 }
     ],
-    "see": [
-      "azgal2-profil-aluthra",
-      "azgal2-koros",
-      "azgal2-grimald-nekromanta"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-aluthra", "azgal2-koros", "azgal2-grimald-nekromanta"]
   },
   {
     "id": "azgal2-grimald-nekromanta",
     "title": "Grimald – nekromanta, uczeń licza",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "nieumarli",
-      "bn",
-      "czarodzieje"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "bn", "czarodzieje"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Uczeń Korosa, który więcej czasu niż w katakumbach spędzał w okolicznych karczmach. Tam poznał Aluthrę, nie mógł przestać o niej myśleć i w końcu ją uprowadził. Obawia się, że zdolniejsza rywalka zabierze mu łaski mistrza, i umniejsza jej zasługi.\n\nW Mauzoleum prowadzi laboratorium i pilnuje niższych poziomów. Gdy zasadzka przy świątyni zawodzi, podnosi platformę windy, biegnie do Grobowców Robotników i ożywia kolejnych zmarłych; wciąga pogoń w labirynt nagrobków i zachodzi ją szkieletami od tyłu.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 82,
-        "pageEnd": 88
-      }
+      { "src": "azgal2", "page": 82, "pageEnd": 88 }
     ],
-    "see": [
-      "azgal2-profil-grimald",
-      "azgal2-koros",
-      "azgal2-aluthra",
-      "azgal2-mauzoleum-poziom-1"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-grimald", "azgal2-koros", "azgal2-aluthra", "azgal2-mauzoleum-poziom-1"]
   },
   {
     "id": "azgal2-mauzoleum-poziom-1",
     "title": "Mauzoleum Kości – poziom pierwszy, komnaty 1–11",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "nieumarli",
-      "podziemia",
-      "przygody",
-      "skarby"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "podziemia", "przygody", "skarby"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "- **1. Skład** z windą; w próchnie 15 zk (Trudny (−20) Test Percepcji). Po 2 Rundach od przyjazdu windy wchodzi 1k10 zombie.\n- **2. Służba:** duch sługi Kargała, tchórza z czaszką przebitą włócznią. Za pochowanie szczątków w katakumbach **+30 PD**; zna poziom aż po komnatę 11.\n- **3–4. Kwatery kapłanów,** zamienionych w upiory. Święty symbol Grungniego z gromrilu: 125 zk, wyznawcy dadzą trzy razy tyle.\n- **5–6. Przygotowanie i balsamowanie:** 1k10 ghuli. Za przesuwanym posągiem ukryte przejście.\n- **7. Świątynia:** 6-metrowy okaleczony Grungni i studnia 8 m. Ukryte drzwi i dźwignia windy (po Trudnym (−20) Teście Percepcji). Zasadzka: 1k10+2 szkieletów i 1k10 zombie spycha do szybu.\n- **8. Laboratorium:** dwie księgi nekromantyczne po 500 zk (sprzedaż grozi wizytą łowców czarownic).\n- **9. Kwatera Grimalda:** upiór na straży; skrzynia (Trudny (−20)): dwa diamenty po 100 zk i 150 starych krasnoludzkich złociszy wartych pięciokrotnie więcej u właściwego kupca.\n- **10–11. Kaplica i przedsionek** z platformą windy; za posągiem ukryte drzwi.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 85,
-        "pageEnd": 88
-      }
+      { "src": "azgal2", "page": 85, "pageEnd": 88 }
     ],
-    "see": [
-      "azgal2-mauzoleum-kosci",
-      "azgal2-grimald-nekromanta",
-      "stwor-ghule-z-krypt",
-      "stwor-szkielety"
-    ],
-    "spoiler": true
+    "see": ["azgal2-mauzoleum-kosci", "azgal2-grimald-nekromanta", "stwor-ghule-z-krypt", "stwor-szkielety"]
   },
   {
     "id": "azgal2-mauzoleum-grobowce",
     "title": "Mauzoleum Kości – grobowce robotników, zjaw i kupców (12–16)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "nieumarli",
-      "podziemia",
-      "skarby",
-      "duchy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "podziemia", "skarby", "duchy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "- **12. Grobowce Robotników:** hala wysoka na 20 m, galeryjki z niszami, głośne echo. Bieg wymaga Testu Atletyki, inaczej upadek. Dobre miejsce na poszukiwany relikt.\n- **13. Trup na skrzyżowaniu:** twarz zastygła w grozie (Problematyczny (−10) Test Strachu), 35 zk i dwie porcje leczniczej mikstury. Ciało zakrywa symbol Grungniego, który więzi zjawy z komnat 14–15.\n- **14–15. Komnata zjaw:** **Katanya i Elamina** kochały tego samego wojownika, Durkina. Katanya otruła rywalkę, a sama zginęła od nasłanego przez nią mordercy. Po śmierci obie, szepcząc niewidzialne, kuszą klejnotami i proszą o zniszczenie drugiej. Gdy jedna znika, druga zaczyna się śmiać, a za upomnienie się o nagrodę próbuje zabić.\n- **16. Sala Kupców:** trzy rzędy nisz z galeryjkami, 1k10 szkieletów i 1k10 zombie.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 88,
-        "pageEnd": 89
-      }
+      { "src": "azgal2", "page": 88, "pageEnd": 89 }
     ],
-    "see": [
-      "azgal2-profil-elamina-katanya",
-      "azgal2-mauzoleum-poziom-1"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-elamina-katanya", "azgal2-mauzoleum-poziom-1"]
   },
   {
     "id": "azgal2-mauzoleum-krypta-bohaterow",
     "title": "Krypta Bohaterów Karak Azgal (17)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "nieumarli",
-      "krasnoludy",
-      "podziemia",
-      "skarby",
-      "artefakty"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "krasnoludy", "podziemia", "skarby", "artefakty"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Mozaiki wojowników licz pomazał skrzepłą krwią obelgami w alfabecie elfów. Przy pierwszych drzwiach widmo **Volkin** każe zawrócić, potem pięć upiorów atakuje, lecz nie ściga poza kryptę.\n\n- **Dwalik Kragninson** – osłonił ucieczkę Borgrina, syna thana. Jego pęknięty topór magia zrosła (szczątki warte 250 zk); urna 30 zk.\n- **Nori Fimdorson „Niedźwiedź”** – pokonał króla ogrów Galmaga; złoty pas 100 zk.\n- **Zargona Zarkrisdotr** – z dwoma toporami ocaliła 110 dzieci przed szczurogrami; nosi amulety od ich rodziców.\n- **Balkrag** – pusta.\n- **Golengil Drongdorson** – kowal run, twórca młota **Gniew Grungniego**, który Koros wykradł i ukrył. Pierścienie 150 i 60 zk, narzędzia kowalskie najlepszej jakości (zamek Bardzo Trudny (−30)).\n- **Athranbor Thorikson „Pogromca Orków”** – dowódca Żelaznego Bractwa, pochowany w płytówce z mistrzowską runą gromrilu. Jej zabranie ściągnie na złodzieja krasnoludy i rabusiów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 89,
-        "pageEnd": 92
-      }
+      { "src": "azgal2", "page": 89, "pageEnd": 92 }
     ],
-    "see": [
-      "azgal2-profil-bohaterowie-krypty",
-      "azgal2-profil-volkin",
-      "azgal2-profil-balkrag",
-      "azgal2-zbroja-athranbora"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-bohaterowie-krypty", "azgal2-profil-volkin", "azgal2-profil-balkrag", "azgal2-zbroja-athranbora"]
   },
   {
     "id": "azgal2-wielka-sala-grungniego",
     "title": "Wielka Sala Grungniego i Komnata Smutku",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "krasnoludy",
-      "religia",
-      "podziemia",
-      "cmentarze"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "religia", "podziemia", "cmentarze"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Sto metrów w dół prowadzą schody szerokie na 2 m. Potem **Komnata Smutku**, gdzie rodziny żegnały zmarłych: płaskorzeźby Grungniego jako stwórcy, górnika i rzemieślnika zawodzą, póki istnieje licz (Test Siły Woli albo ucieczka). Gromrilowe wrota z modlitwą otwiera trzykrotne uderzenie wiszącym nad nimi młotem w wyryte kowadło.\n\n**Wielka Sala** ma około 250 × 200 m i 35 m wysokości, rzeźbione kolumny, kapliczki i mauzolea najznamienitszych. Licz okaleczył posągi, ale żadnego nie zdołał zniszczyć.\n\n- **Posąg Grimnira** – dziesięć razy wypisano na cokole „TCHÓRZ”.\n- **Posąg Valayi** – kobieta z dzieckiem, nietknięta. Modlący się krasnolud otrzymuje wizję trzech części **Laski Valayi**.\n- **Posąg Grungniego** – wyjątkowo z kosturem; u jego stóp części łączą się w Laskę.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 92,
-        "pageEnd": 93
-      }
+      { "src": "azgal2", "page": 92, "pageEnd": 93 }
     ],
-    "see": [
-      "azgal2-laska-valayi",
-      "azgal2-mauzoleum-krolow",
-      "azgal2-kryjowka-licza"
-    ],
-    "spoiler": true
+    "see": ["azgal2-laska-valayi", "azgal2-mauzoleum-krolow", "azgal2-kryjowka-licza"]
   },
   {
     "id": "azgal2-mauzoleum-krolow",
     "title": "Groby władców Karak Azgal w Wielkiej Sali",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "krasnoludy",
-      "historia",
-      "skarby",
-      "artefakty",
-      "cmentarze"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "historia", "skarby", "artefakty", "cmentarze"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "- **Król Faragund Mężny** i ośmiu następców. Wymówione imię Valayi unosi płytę: **Medalion Karaz-a-Karak**.\n- **Ród Morgundson** – druga dynastia; drzwi z wizerunkiem różdżki otwiera lekkie pchnięcie. Zjawa króla Morgunda broni **Różdżki Valayi** (w grobie też pas 150 zk). Siedmiu następców: naszyjniki po 350 zk i po dwa pierścienie po 50 zk.\n- **Król Rorgrim** – zabił smoka Graautha, ostrze topora runęło z gadem w przepaść, a on umarł, ściskając drzewce. Bez świętych przedmiotów płyta to Bardzo Trudny (−30) Test Siły; trup krzyczy i nie puszcza (Problematyczny (−10) Test Grozy, potem siłowanie, Siła króla 58). Korona 45 zk.\n- **Królowa Belegrina Faragundsdotr** – jedyna władczyni, rządziła 75 lat. Ciało bez śladu rozkładu, w dłoniach posążek Valayi.\n- **Świątynia Grimnira** – pamięci poległych w obcych stronach.\n\n**Rabowanie grobów** to jedna z najcięższych zbrodni. Cokolwiek prócz Różdżki wyniesione z krypt ściąga klątwę Grungniego: −5 do wszystkich Testów, aż do zwrotu lub pokuty.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 94,
-        "pageEnd": 97
-      }
+      { "src": "azgal2", "page": 94, "pageEnd": 97 }
     ],
-    "see": [
-      "azgal2-laska-valayi",
-      "azgal2-posazek-valayi",
-      "azgal2-profil-morgund",
-      "azgal2-wielka-sala-grungniego"
-    ],
-    "spoiler": true
+    "see": ["azgal2-laska-valayi", "azgal2-posazek-valayi", "azgal2-profil-morgund", "azgal2-wielka-sala-grungniego"]
   },
   {
     "id": "azgal2-kryjowka-licza",
     "title": "Kryjówka licza Korosa",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "nieumarli",
-      "skarby",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "skarby", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Niska, pokraczna budowla wzniesiona przez szkielety i zombie, bo Koros nie zniósłby mieszkania w krasnoludzkiej. Drzwi otwarte (kto okradłby nekromantę?), ale pilnują ich dwa upiory. W środku szlacheckie wygody: łóżko, biurko, dywan.\n\n- Pod łóżkiem skarbczyk (klucz u Korosa albo Trudny (−20) Test Otwierania Zamków): trzy złote naszyjniki po 90 zk i 150 zk w monetach.\n- Na ścianie **magiczny topór**: +10 do Testów Broni Białej.\n\nZepchnięty do obrony licz rzuca tu wszystkie siły, czary i podstępy. Aluthra gra porwaną dziewczynę, nie walczy i wypatruje, kogo uwieść.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 97
-      }
+      { "src": "azgal2", "page": 97 }
     ],
-    "see": [
-      "azgal2-koros",
-      "azgal2-aluthra",
-      "azgal2-wielka-sala-grungniego"
-    ],
-    "spoiler": true
+    "see": ["azgal2-koros", "azgal2-aluthra", "azgal2-wielka-sala-grungniego"]
   }
 ]

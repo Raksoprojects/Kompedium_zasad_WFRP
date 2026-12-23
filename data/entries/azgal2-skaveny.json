@@ -4,378 +4,181 @@
     "title": "Spaczeniowe znaleziska w jaskiniach skavenów",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "skaveni",
-      "spaczeń",
-      "mutacje"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["skaveni", "spaczeń", "mutacje"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wymagający (−10) test Odporności dziennie, porażka = mutacja" },
     "summary": "Kryjówki skavenów pod Karak Azgal pełne są dziwnej broni i urządzeń z rudy nasyconej spaczeniem. Dla przedstawiciela innej rasy samo trzymanie ich przy sobie jest groźne.\n\n- Za **każdy dzień** noszenia spaczonego przedmiotu: Problematyczny (−10) Test Odporności.\n- Porażka: ciało zaczyna się zmieniać (mutacja według tabel Zepsucia z podstawki).",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 61
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "Wymagający (−10) test Odporności dziennie, porażka = mutacja"
-    }
+      { "src": "azgal2", "page": 61 }
+    ]
   },
   {
     "id": "azgal2-klany-vechaire-skreet",
     "title": "Karak Azgal – skaveńskie klany Vechaire i Skreet",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "skaveni",
-      "polityka",
-      "podziemia"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "polityka", "podziemia"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "W ludziach powierzchni mało kto wierzy w skaveny, tymczasem pod Karak Azgal działa wiele klanów. Kopią tunele dosłownie wszędzie, więc potrafią wyskoczyć znikąd: po klejnoty, niewolników albo spaczeń. Walczą ze sobą, chyba że Szary Prorok zmusi je do współpracy.\n\nDwa najważniejsze:\n\n- **Klan Vechaire** – prowadzi go sędziwy Szary Prorok Farquan, fanatyk Rogatego Szczura składający mu ofiary z jeńców. Ma prawie dwa razy więcej klanbraci niż rywale i własną magię. Leże ukrył w sieci krętych korytarzy i niskich (poniżej metra) przejść, z których łatwo zajść intruzów od tyłu.\n- **Klan Skreet** – założył go inżynier z klanu Skryre, który odszedł od Farquana. Siedzi w starych krasnoludzkich kuźniach na szóstym poziomie, jest mały, ale świetnie ufortyfikowany i straszliwie uzbrojony.\n\nOba klany nienawidzą się: Farquan nie wróci do Skavenblight, dopóki Skreet mu się sprzeciwia, a boi się jego wynalazków.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 60,
-        "pageEnd": 61
-      }
+      { "src": "azgal2", "page": 60, "pageEnd": 61 }
     ],
-    "see": [
-      "azgal2-farquan",
-      "azgal2-skreet",
-      "azgal2-leze-vechaire",
-      "azgal2-kuznie-skreeta",
-      "stwor-klanbracia"
-    ],
-    "spoiler": true
+    "see": ["azgal2-farquan", "azgal2-skreet", "azgal2-leze-vechaire", "azgal2-kuznie-skreeta", "stwor-klanbracia"]
   },
   {
     "id": "azgal2-farquan",
     "title": "Szary Prorok Farquan – przywódca klanu Vechaire",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "skaveni",
-      "bn",
-      "czarodzieje"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "bn", "czarodzieje"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "kawałek spaczenia: +3 do rzutu na poziom mocy, dublet liczy się jak triplet, triplet jak cztery jednakowe" },
     "summary": "Farquan pochodzi ze Skavenblight. Piął się szybko, aż nastąpił na ogon niewłaściwym szczurom, które „wyróżniły” go misją w Karak Azgal. Usunął słabego miejscowego wodza, przeniósł leże i wzniósł w nim świątynię Rogatego Szczura. Rada Trzynastu pozwoli mu wrócić dopiero, gdy z mizernej osady zrobi potężne miasto, w czym przeszkadza mu zdrada Skreeta.\n\nJest bardzo stary i ledwo chodzi. Zmuszony do walki dosiada **Skarla**, specjalnie wyhodowanego olbrzymiego szczurzego zębacza z siodłem z czarnej skóry. Dowodzi z tyłu, unika otwartego starcia, woli pułapki i zasadzki. Regularnie posyła klanbraci po ofiary dla Szczurzego Demona żyjącego pod jego komnatą, który wzmacnia jego czary.\n\nPrzy sobie ma:\n\n- **Całun Rogatego Szczura**,\n- **Symbol Rogatego Szczura** – srebrny medalion,\n- **sześć kawałków spaczenia** – zjedzony daje +1 PS następnego czaru, ale każdy dublet przy rzucaniu traktuje się ostrzej (jak poważniejszy przejaw Chaosu).",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 61,
-        "pageEnd": 62
-      }
+      { "src": "azgal2", "page": 61, "pageEnd": 62 }
     ],
-    "see": [
-      "azgal2-profil-farquan",
-      "azgal2-calun-rogatego-szczura",
-      "azgal2-symbol-rogatego-szczura",
-      "azgal2-szczurzy-demon",
-      "azgal2-klany-vechaire-skreet"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "kawałek spaczenia: +3 do rzutu na poziom mocy, dublet liczy się jak triplet, triplet jak cztery jednakowe"
-    },
-    "spoiler": true
+    "see": ["azgal2-profil-farquan", "azgal2-calun-rogatego-szczura", "azgal2-symbol-rogatego-szczura", "azgal2-szczurzy-demon", "azgal2-klany-vechaire-skreet"]
   },
   {
     "id": "azgal2-skreet",
     "title": "Inżynier Skreet – renegat z klanu Skryre",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "skaveni",
-      "bn",
-      "inżynieria"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "bn", "inżynieria"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Skreet był doradcą Farquana. Dowiedział się, że orczy wódz Gorgal ma kamień nasycony spaczeniem; Prorok odmówił ataku (nie mógł znieść, że sam na to nie wpadł), więc inżynier poszedł do orków sam. Obiecał im za kamień niszczycielską broń, po czym zabrał zwolenników, zapasy i spaczeń i osiadł w krasnoludzkiej kuźni.\n\nWybuchowy paranoik: nieposłusznych wrzuca do jeziora lawy, spodziewa się zamachu ze strony Farquana i napaści orków. Siłę zwiększają mu igły strzykawek w nadgarstkach, połączone z małym generatorem spaczeniowym na plecach.\n\nUzbrojenie: spaczeniowa kolczuga (+2 PZ; inna rasa zakładająca ją musi zdać Trudny (−20) Test SW albo mutuje), dwa przerobione pistolety spaczeniowe i Włócznia spaczeniowych gromów. Osaczony, używa piekielnej machiny na sobie.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 70,
-        "pageEnd": 72
-      }
+      { "src": "azgal2", "page": 70, "pageEnd": 72 }
     ],
-    "see": [
-      "azgal2-profil-skreet",
-      "azgal2-profil-skreet-przemieniony",
-      "azgal2-piekielna-machina",
-      "azgal2-wlocznia-gromow",
-      "azgal2-orkowie-wymiana"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-skreet", "azgal2-profil-skreet-przemieniony", "azgal2-piekielna-machina", "azgal2-wlocznia-gromow", "azgal2-orkowie-wymiana"]
   },
   {
     "id": "azgal2-leze-vechaire",
     "title": "Leże klanu Vechaire – podejścia i pułapki",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "skaveni",
-      "podziemia",
-      "pułapki"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "podziemia", "pułapki"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Skaveny reagują na intruzów z głową: ściągają posiłki i zastawiają zasadzki. Do leża prowadzą:\n\n- **A. Sztolnia** – komin wysoki na co najmniej 40 m z drabinkami; bez sprzętu wspinaczka jest Trudna (−20). Kończy się 6 m nad posadzką, gdzie czeka 1k10+3 klanbraci. Pod kominem zapadnia głęboka na 12 m (dostrzeżenie Trudne (−20), wyjście Bardzo Trudne (−30)).\n- **B. Granitowy głaz** – udaje sztolnię krasnoludzkiej kopalni, ale znawca górnictwa lub kamieniarstwa widzi, że nic tu nie wydobywano. Dźwignię znajdzie Trudny (−20) Test Percepcji; otwarcie alarmuje dalsze jaskinie.\n- **C. Kapliczka Grungniego** – stalagmit w kształcie krasnoluda (Przeciętny (+20) Test Percepcji; rozpoznanie: teologia lub wiedza o krasnoludach). Kamienna skrzynka (zamek Trudny (−20), 5 minut pracy) jest pusta i ma magiczny alarm: Prorok i 1k10+3 klanbraci wychodzą dwoma ukrytymi tunelami. Dźwignia w stalagmicie (Trudny (−20)) otwiera przejście do leża.\n- **D. Podziemna rzeka** – droga niemal samobójcza (pływanie lub wiosłowanie Bardzo Trudne (−30)).",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 63,
-        "pageEnd": 64
-      }
+      { "src": "azgal2", "page": 63, "pageEnd": 64 }
     ],
-    "see": [
-      "azgal2-leze-vechaire-jaskinie",
-      "azgal2-klany-vechaire-skreet"
-    ],
-    "spoiler": true
+    "see": ["azgal2-leze-vechaire-jaskinie", "azgal2-klany-vechaire-skreet"]
   },
   {
     "id": "azgal2-leze-vechaire-jaskinie",
     "title": "Leże klanu Vechaire – od strażnicy po grzybiarnię (komnaty 1–7)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "skaveni",
-      "podziemia",
-      "przygody",
-      "skarby"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "podziemia", "przygody", "skarby"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "1. **Strażnica** – za kratami 1–3 szczurogry, po dwóch poganiaczy na każdego; jeden ucieka ostrzec resztę.\n2. **Jaskinia Proroka** – wędrowny prorok i 1k10+3 klanbraci; pod matą cztery klejnoty po 50 zk (przeszukanie Problematyczne (−10)).\n3. **Ciury** – zawsze 2k10 skavenów najniższej kasty; kto przeżyje, awansuje.\n4. **Jaskinia-pułapka** – sześć korytarzy, z których skaveny próbują wziąć intruzów żywcem.\n5. **Grzybiarnia** – można zebrać 1k10 porcji grzybów; 25% szans na skrytobójcę Eshin.\n6. **Leże szczurów** – 2k10 olbrzymich szczurów przyzywanych gwizdkami; w śmieciach (Problematyczny (−10) Test Percepcji) 1k10 klejnotów po 1k10 zk.\n7. **Wejście do głównego leża** – 6-metrowa kopuła z ukrytym przejściem na półce 3 m nad ziemią (Problematyczny (−10)). Tu skaveny dają ostatni bój: dwóch czcicieli zarazy ciska kulami trującego wichru, po rozwianiu się gazu rusza reszta.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 64,
-        "pageEnd": 66
-      }
+      { "src": "azgal2", "page": 64, "pageEnd": 66 }
     ],
-    "see": [
-      "azgal2-leze-vechaire-laboratorium",
-      "azgal2-profil-wedrowny-prorok",
-      "azgal2-gorczyca",
-      "stwor-szczurogry",
-      "bron-under-kula-trujacego-wichru"
-    ],
-    "spoiler": true
+    "see": ["azgal2-leze-vechaire-laboratorium", "azgal2-profil-wedrowny-prorok", "azgal2-gorczyca", "stwor-szczurogry", "bron-under-kula-trujacego-wichru"]
   },
   {
     "id": "azgal2-leze-vechaire-laboratorium",
     "title": "Leże klanu Vechaire – poganiacze, klanbracia i czciciele zarazy (komnaty 8–15)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "skaveni",
-      "podziemia",
-      "przygody",
-      "skarby"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "podziemia", "przygody", "skarby"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "8. **Laboratorium poganiaczy** – kajdany, 4-metrowa studnia, nisze za sztabami; 50% szans na dwóch poganiaczy operujących szczurogra. W klatkach cztery szczurogry i osiem szczurzych zębaczy. Cały klan ma ich odpowiednio pięć i dziesięć oraz 20–30 olbrzymich szczurów.\n9. **Leże poganiaczy** – 15 poganiaczy, słup do ćwiczeń biczem. Alkowa wodza Thrakka: szkatuła (Trudny (−20)) z 20 zk, dwoma klejnotami po 10 zk i biczem z kościaną rękojeścią (ok. 25 zk).\n10–11. **Klanbracia** – 60 skavenów, po około 30 w jaskini; przeszukanie daje łącznie 50 zk.\n12. **Laboratorium klanu Pestilens** – cztery kadzie zielonej cieczy, dwa tuziny pustych kul, diamentowe wiertło (15 zk); 50% szans na pięciu czcicieli zarazy.\n13. **Leże czcicieli** – kapliczka z kości, 1k10 kapłanów (w klanie jest ich dziesięciu).\n14. **Podziemna rzeka** – blade ryby i 1k10 klanbraci.\n15. **Straż Proroka** – 15 strażników, pięciu przy ogniu; na krzyk przybywają w 2 Rundy.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 67,
-        "pageEnd": 69
-      }
+      { "src": "azgal2", "page": 67, "pageEnd": 69 }
     ],
-    "see": [
-      "azgal2-leze-vechaire-proroka",
-      "azgal2-profil-thrakk",
-      "azgal2-szczurzy-zebacz",
-      "szczur2-typ-poganiacze",
-      "szczur2-typ-czciciele-zarazy"
-    ],
-    "spoiler": true
+    "see": ["azgal2-leze-vechaire-proroka", "azgal2-profil-thrakk", "azgal2-szczurzy-zebacz", "szczur2-typ-poganiacze", "szczur2-typ-czciciele-zarazy"]
   },
   {
     "id": "azgal2-leze-vechaire-proroka",
     "title": "Komnaty Farquana, skarbiec i pieczara Szczurzego Demona (16–19)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "skaveni",
-      "demony",
-      "skarby",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "demony", "skarby", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "16. **Komnaty Szarego Proroka** – księgi, biurko, mata, kapliczka i dół ofiarny; strzeże ich Skarl. Pisk Proroka alarmuje straż (komnata 15). Przegrywając, Farquan rzuca się do dołu. Ukryte drzwi: Bardzo Trudny (−30) Test Percepcji.\n17. **Klatka ofiarna** – 1k10−1 jeńców; jedyny klucz ma Prorok (otwarcie zamka Problematyczne (−10)). Dobre miejsce na spotkanie ważnego BN.\n18. **Skarbiec** – cztery skrzynie (zamki Bardzo Trudne (−30)) z 55, 120, 51 i 105 zk; w skrytce w podłodze (Trudny (−20)) szkatułka z 2k10 klejnotami po 2k10 zk. To tu najpewniej leżą artefakty i pamiątki rodowe, których szukają bohaterowie.\n19. **Leże Szczurzego Demona** – 15-metrowy szyb; demon żywi się ofiarami i wzmacnia magię Proroka. Upadek rozdziela drużynę.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 69,
-        "pageEnd": 70
-      }
+      { "src": "azgal2", "page": 69, "pageEnd": 70 }
     ],
-    "see": [
-      "azgal2-farquan",
-      "azgal2-szczurzy-demon",
-      "azgal2-leze-vechaire-laboratorium"
-    ],
-    "spoiler": true
+    "see": ["azgal2-farquan", "azgal2-szczurzy-demon", "azgal2-leze-vechaire-laboratorium"]
   },
   {
     "id": "azgal2-kuznie-skreeta",
     "title": "Kuźnie klanu Skreet – wejście i przeprawa nad lawą",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "skaveni",
-      "podziemia",
-      "pułapki",
-      "krasnoludy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "podziemia", "pułapki", "krasnoludy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Dawna brama krasnoludzkich kuźni na szóstym poziomie została zawalona.\n\n- **Fałszywa świątynia** – skaveny przytaszczyły posąg Grungniego (Przeciętny (+20) Test Wiedzy) i rozrzuciły gruz. Za statuą ukryte drzwi (Problematyczny (−10) Test Percepcji); przed nimi płyta wystrzeliwująca strzałki zatrute mandragorą (wykrycie i unik Problematyczne (−10), rozbrojenie zamkiem (−10)).\n- **Sztolnie transportowe** – cztery kominy, tory i jeden sprawny wagonik (ruszenie Przeciętne (+20) Test Siły); zaklinowaną bramę wyważa Trudny (−20) Test Siły. W prawej sztolni działa jedyna winda; wspinaczka innym szybem jest Problematyczna (−10). W bocznej jaskini skaveny trzymają wyleczoną, ale okaleczoną mantykorę, niezdolną latać i powolną; karmią ją jeńcami.\n- **Rzeka lawy** – jaskinia 45 × 70 m, skalne kolumny 10 m nad lawą i chybotliwe mostki. Pięciu strażników i dwa szybkostrzały; skakanie po śliskim kamieniu to Problematyczny (−10) Test Atletyki, a po porażce ratuje tylko drugi taki Test Siły.\n- **Komnata ognia** – chroniona runami przed żarem, z 10-metrowymi posągami Grungniego. Czterech harcowników z miotaczami spaczognia pilnuje mostu zza barykad.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 72,
-        "pageEnd": 75
-      }
+      { "src": "azgal2", "page": 72, "pageEnd": 75 }
     ],
-    "see": [
-      "azgal2-kuznie-skreeta-komnaty",
-      "azgal2-orkowie-wymiana",
-      "azgal2-skreet",
-      "stwor-mantikory",
-      "bron-under-szybkostrzal",
-      "bron-under-miotacz-spaczognia",
-      "przedmiot-korzen-mandragory"
-    ],
-    "spoiler": true
+    "see": ["azgal2-kuznie-skreeta-komnaty", "azgal2-orkowie-wymiana", "azgal2-skreet", "stwor-mantikory", "bron-under-szybkostrzal", "bron-under-miotacz-spaczognia", "przedmiot-korzen-mandragory"]
   },
   {
     "id": "azgal2-orkowie-wymiana",
     "title": "Spaczeń za pistolety – wymiana skavenów z orkami",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "skaveni",
-      "zielonoskórzy",
-      "przygody",
-      "intryga"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "zielonoskórzy", "przygody", "intryga"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Bohaterowie wchodzą do komnaty ognia akurat w chwili pierwszej wymiany. Orki Gorgala przywiozły spaczeń; czeka na nie **Grott**, skrytobójca Eshin i zastępca Skreeta, z pięcioma harcownikami i dwuosobową obsługą miotacza.\n\nPułapka w pułapce: pistolety dla orków mają wybuchnąć przy pierwszym strzale. Skreet liczy, że Gorgal sam je wypróbuje, zginie, a plemię pogrąży się w walce o władzę.\n\n- **Bez interwencji** obie strony rozchodzą się zadowolone, pewne, że oszukały przeciwnika.\n- **Po ataku** orki chwytają broń, porzucają spaczeń i uciekają w tunele. Miotacz ostrzeliwuje nacierających, Grott i trzech harcowników ich powstrzymują, dwaj odciągają wózek do piekielnej machiny. W razie potrzeby przybywa sam Skreet z pistoletami, a ostatecznie biegnie do machiny.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 75
-      }
+      { "src": "azgal2", "page": 75 }
     ],
-    "see": [
-      "azgal2-skreet",
-      "azgal2-profil-grott",
-      "azgal2-piekielna-machina",
-      "azgal2-kuznie-skreeta",
-      "stwor-orki"
-    ],
-    "spoiler": true
+    "see": ["azgal2-skreet", "azgal2-profil-grott", "azgal2-piekielna-machina", "azgal2-kuznie-skreeta", "stwor-orki"]
   },
   {
     "id": "azgal2-kuznie-skreeta-komnaty",
     "title": "Kuźnie klanu Skreet – komnaty 1–5 i 7–10",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "skaveni",
-      "podziemia",
-      "skarby",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "podziemia", "skarby", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "wybuch kadzi: Siła 8" },
     "summary": "1. **Koszary harcowników** – 10 strażników (zwykle 5 odpoczywa); w smrodzie piżma (Problematyczny (−10) Test Percepcji) 1k10 klejnotów po 1k10 zk.\n2. **Skład amunicji** – zapas na sześć załadowań i drugi szybkostrzał; podłączenie taśmy to Trudny (−20) Test Wiedzy (Inżynieria).\n4. **Kwatera Grotta** – zamek Problematyczny (−10); 5 słojów korzenia mandragory i 10 pojemników krasnoludzkiej gorczycy. Skrzynia z zatrutą igłą (wykrycie, unik i zamek Trudne (−20)): naszyjnik 24 zk, pierścień 120 zk, dwa surowe diamenty po 250 zk i księga w queekish o sposobach zadawania śmierci (dla kolekcjonera 750 zk).\n5. **Koszary** – przeszukanie (Problematyczne (−10)) daje drobiazgi za 250 zk.\n7. **Zbrojownia** i 8. **Spaczeniowe kuźnie** – w każdej 50% szans na dwóch mechaników, którzy po 1 Rundzie walki uciekają. Potrącona kadź z paliwem (albo czar ognia lub błyskawic obok) wybucha: trafienie o Obrażeniach +8, bez ochrony pancerza.\n9. **Koszary klanbraci** – 15 skavenów; kamienie za 75 zk.\n10. **Komnata Skreeta** – zamek Trudny (−20); czysto, mozaika młota i kowadła. Notatki o machinie (queekish; Trudny (−20) Wiedza (Inżynieria)). Skrzynia (Trudny (−20)): 500 krasnoludzkich sztabek złota po 5 zk, naszyjnik za 180 zk i młot Starniego.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 74,
-        "pageEnd": 78
-      }
+      { "src": "azgal2", "page": 74, "pageEnd": 78 }
     ],
-    "see": [
-      "azgal2-kuznie-skreeta",
-      "azgal2-piekielna-machina",
-      "azgal2-mlot-starniego",
-      "azgal2-gorczyca",
-      "przedmiot-korzen-mandragory"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "wybuch kadzi: Siła 8"
-    },
-    "spoiler": true
+    "see": ["azgal2-kuznie-skreeta", "azgal2-piekielna-machina", "azgal2-mlot-starniego", "azgal2-gorczyca", "przedmiot-korzen-mandragory"]
   },
   {
     "id": "azgal2-piekielna-machina",
     "title": "Piekielna machina Skreeta",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "skaveni",
-      "spaczeń",
-      "inżynieria",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["skaveni", "spaczeń", "inżynieria", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "łuk elektryczny Siła 5; eksplozja Siła 8; klatka Wt 8, Żyw 15; kable Wt 3, Żyw 3" },
     "summary": "Komnata bez północnej ściany, otwarta na rzekę lawy; zamek Trudny (−20). Upał utrudnia **wszystkie Testy o jeden stopień**. Kule, kable i metalowa klatka to urządzenie, którym Skreet chce stworzyć superskavena, wzmacniając go spaczeniem. Dotąd wszystkie obiekty zginęły. Pracuje tu pięciu harcowników; 50% szans, że zastaną też samego inżyniera.\n\nDotknięcie łuków elektrycznych wokół klatki to trafienie o Obrażeniach +5, ignorujące pancerz.\n\n- **Klatka:** Wytrzymałość 8, Żywotność 15.\n- **Kable:** Wytrzymałość 3, Żywotność 3.\n\nPo zniszczeniu któregoś elementu machina eksploduje po 2 Rundach: każdy w komnacie otrzymuje trafienie o Obrażeniach +8, bez ochrony pancerza.\n\nOsaczony Skreet wskakuje do klatki i pociąga dźwignię. Jeśli nic nie przerwie procesu, po 2 Rundach wyjdzie ponad trzymetrowy potwór ze zniszczonym umysłem, pragnący tylko krwi, także własnych pobratymców.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 76
-      }
+      { "src": "azgal2", "page": 76 }
     ],
-    "see": [
-      "azgal2-skreet",
-      "azgal2-profil-skreet-przemieniony",
-      "azgal2-kuznie-skreeta-komnaty"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "łuk elektryczny Siła 5; eksplozja Siła 8; klatka Wt 8, Żyw 15; kable Wt 3, Żyw 3"
-    },
-    "spoiler": true
+    "see": ["azgal2-skreet", "azgal2-profil-skreet-przemieniony", "azgal2-kuznie-skreeta-komnaty"]
   }
 ]

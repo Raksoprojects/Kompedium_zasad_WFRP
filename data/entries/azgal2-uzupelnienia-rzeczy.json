@@ -4,112 +4,58 @@
     "title": "„Sędzia” – runiczny młot than Furagruma",
     "category": "wyposazenie",
     "kind": "artefakt",
-    "tags": [
-      "krasnoludy",
-      "artefakty",
-      "runy",
-      "broń"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["krasnoludy", "artefakty", "runy", "broń"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "gromrilowy młot dwuręczny, cecha ogłuszający, +1 do zadanych obrażeń" },
     "summary": "Potężny dwuręczny młot z gromrilu pokryty zawiłymi inskrypcjami ze złotymi wykończeniami, oznaka władzy dowódcy Prawodawców.\n\n| Broń | Grupa | Zasięg | Obrażenia | Zalety i Wady |\n|---|---|---|---|---|\n| Sędzia | Dwuręczna | Średni | +BS+6 | Ogłuszająca, Druzgocząca, Powolna |\n\nPo udanym trafieniu zadaje o **1 Ranę więcej**, niż wynika z rzutu.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 9,
-        "pageEnd": 10
-      }
+      { "src": "azgal2", "page": 9, "pageEnd": 10 }
     ],
-    "see": [
-      "azgal2-furagrum"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "gromrilowy młot dwuręczny, cecha ogłuszający, +1 do zadanych obrażeń"
-    }
+    "see": ["azgal2-furagrum"]
   },
   {
     "id": "azgal2-zelazny-pierscien",
     "title": "Żelazny Pierścień (pierścień Thraima Młota)",
     "category": "wyposazenie",
     "kind": "artefakt",
-    "tags": [
-      "krasnoludy",
-      "artefakty",
-      "runy",
-      "magiczne"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "artefakty", "runy", "magiczne"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
     "summary": "Wbrew nazwie skromny pierścień z białego złota, wykuty przez Thraima Młota dla syna Morgina. Dziś nosi go Dimitri Markow.\n\n- **Runa ochronna:** +1 Punkt Pancerza na ręce, na której jest noszony.\n- Potomkowie klanu Thraima wynagrodzą tego, kto go zwróci.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 35
-      }
+      { "src": "azgal2", "page": 35 }
     ],
-    "see": [
-      "azgal2-profil-markow"
-    ],
-    "spoiler": true,
-    "facts": {
-      "Edycja": "Konwersja z 2 ed."
-    }
+    "see": ["azgal2-profil-markow"]
   },
   {
     "id": "azgal2-gleboki-haust",
     "title": "Głęboki haust (zielony proszek)",
     "category": "wyposazenie",
     "kind": "przedmiot",
-    "tags": [
-      "używki",
-      "alchemia",
-      "handel"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["używki", "alchemia", "handel"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+5 do spostrzegawczości i Inicjatywy, 3 dawki po 2k10 rund" },
     "summary": "Zielony proszek ze Składziku towarów Grondelli, który wyostrza zmysły.\n\n- **+5 do Percepcji i Inicjatywy.**\n- W porcji zwykle trzy dawki; każda działa **2k10 Rund**.\n\nCena nie jest podana.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 24
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "+5 do spostrzegawczości i Inicjatywy, 3 dawki po 2k10 rund"
-    }
+      { "src": "azgal2", "page": 24 }
+    ]
   },
   {
     "id": "azgal2-czarny-helm",
     "title": "Czarny hełm",
     "category": "wyposazenie",
     "kind": "przedmiot",
-    "tags": [
-      "krasnoludy",
-      "pancerz",
-      "handel"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["krasnoludy", "pancerz", "handel"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "PZ 3 na głowie, 300 zk" },
     "summary": "Gromrilowy hełm ze Składziku towarów Grondelli, za **300 zk**.\n\n- **3 Punkty Pancerza** na głowie.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 24
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "PZ 3 na głowie, 300 zk"
-    }
+      { "src": "azgal2", "page": 24 }
+    ]
   }
 ]

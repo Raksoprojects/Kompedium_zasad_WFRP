@@ -4,220 +4,111 @@
     "title": "Wyjąca czaszka",
     "category": "bestiariusz",
     "kind": "stworzenie",
-    "tags": [
-      "nieumarli",
-      "potwory",
-      "demony"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["nieumarli", "potwory", "demony"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 33, US 0, K 36, Odp 41, Zr 59, Int 10, SW 10, Ogd 5; A 1, Żyw 12, S 3, Wt 4, Sz 7; test SW Prosty (+10), Strach i 1 pkt Żyw" },
     "summary": "Krasnoludzki czerep napełniony przez licza nekromancką mocą. Lata i atakuje zębami z przeraźliwym skowytem. Na drugim poziomie Mauzoleum Koros ma ich dziesięć i nęka nimi intruzów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 33 | - | 36 | 41 | 49 | 59 | 54 | 10 | 10 | 5 | 12 |\n\n**Cechy:** Broń +7, Latanie (70), Ożywieniec, Widzenie w Ciemności\n\n**Przeraźliwe wycie:** cel ataku wykonuje Przeciętny (+20) Test Siły Woli; porażka poddaje go Strachowi i odbiera 1 Ranę.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 93
-      }
+      { "src": "azgal2", "page": 93 }
     ],
-    "see": [
-      "azgal2-koros",
-      "azgal2-wielka-sala-grungniego"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "WW 33, US 0, K 36, Odp 41, Zr 59, Int 10, SW 10, Ogd 5; A 1, Żyw 12, S 3, Wt 4, Sz 7; test SW Prosty (+10), Strach i 1 pkt Żyw"
-    },
-    "spoiler": true
+    "see": ["azgal2-koros", "azgal2-wielka-sala-grungniego"]
   },
   {
     "id": "azgal2-kostur-mocy",
     "title": "Kostur Mocy (laska licza Korosa)",
     "category": "wyposazenie",
     "kind": "artefakt",
-    "tags": [
-      "magia",
-      "artefakty",
-      "nieumarli",
-      "broń"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["magia", "artefakty", "nieumarli", "broń"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "obrażenia S+2; +2 do poziomu mocy; test SW albo 1 Punkt Obłędu; wartość 5000 zk" },
     "summary": "Laska z czystego gromrilu wysadzana najprzedniejszymi klejnotami, którą Koros tworzył przez dziesięciolecia. Sam kruszec i kamienie są warte około **5000 zk**.\n\n- W walce: broń drzewcowa, Obrażenia +BS+4, magiczna.\n- Zaklęcia nekromanckie noszącego: **+2 PS** przy udanym rzucaniu.\n- Czarodziej, który nie para się mroczną magią, za każdym użyciem wykonuje Test Siły Woli; porażka daje 1 Punkt Zepsucia.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 81
-      }
+      { "src": "azgal2", "page": 81 }
     ],
-    "see": [
-      "azgal2-koros",
-      "azgal2-korona-wladzy"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "obrażenia S+2; +2 do poziomu mocy; test SW albo 1 Punkt Obłędu; wartość 5000 zk"
-    },
-    "spoiler": true
+    "see": ["azgal2-koros", "azgal2-korona-wladzy"]
   },
   {
     "id": "azgal2-korona-wladzy",
     "title": "Korona Władzy",
     "category": "wyposazenie",
     "kind": "artefakt",
-    "tags": [
-      "magia",
-      "artefakty",
-      "nieumarli",
-      "skarby"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["magia", "artefakty", "nieumarli", "skarby"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test SW albo 2 Punkty Obłędu" },
     "summary": "Złota, wysadzana klejnotami korona licza Korosa, warta **1000 zk** samym złotem i robotą.\n\n- Podwaja liczbę nieumarłych, nad którymi noszący może jednocześnie panować.\n- Zwiększa zasięg kontroli do **8 km**.\n- Pozwala patrzeć oczami ożywieńców, słyszeć ich uszami i mówić ich ustami.\n- Czarodziej nieobeznany z mroczną magią, który po nią sięga, wykonuje Test Siły Woli; porażka daje 2 Punkty Zepsucia.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 81
-      }
+      { "src": "azgal2", "page": 81 }
     ],
-    "see": [
-      "azgal2-koros",
-      "azgal2-kostur-mocy"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "test SW albo 2 Punkty Obłędu"
-    },
-    "spoiler": true
+    "see": ["azgal2-koros", "azgal2-kostur-mocy"]
   },
   {
     "id": "azgal2-rozdzka-valayi",
     "title": "Różdżka Valayi",
     "category": "wyposazenie",
     "kind": "artefakt",
-    "tags": [
-      "krasnoludy",
-      "artefakty",
-      "kapłani",
-      "leczenie"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "artefakty", "kapłani", "leczenie"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "leczenie jak czar krew ziemi (Tradycja Życia); ochrona jak tarcza Myrmidii z +2 PZ" },
     "summary": "Prosty srebrny pręt z jedną runą, symbolem Valayi. Dar z Karaz-a-Karak o mocy leczniczej i ochronnej, który król Morgund zabrał do grobu zamiast oddać potomkom; dlatego jego zjawa cierpi niełaskę bogini.\n\nŻeby korzystać z mocy, trzeba przy wzięciu do ręki zdać Trudny (−20) Test Siły Woli.\n\n- **„Ulecz mnie, Valayo”** (w khazalidzie) i Problematyczny (−10) Test SW: rany noszącego się goją (MG: odzyskuje wszystkie Żywotność).\n- **„Uchroń mnie, Valayo”** i Trudny (−20) Test SW: drużyna zyskuje magiczną osłonę, **+2 PP** na wszystkich lokacjach, jak przy czarze ochronnym.\n- Dublet na nieudanym Teście sprowadza Gniew Bogów.\n\nRóżdżka jest jedną z trzech części Laski Valayi i jako jedyna rzecz z królewskich krypt nie ściąga klątwy.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 95
-      }
+      { "src": "azgal2", "page": 95 }
     ],
-    "see": [
-      "azgal2-laska-valayi",
-      "azgal2-mauzoleum-krolow"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "leczenie jak czar krew ziemi (Tradycja Życia); ochrona jak tarcza Myrmidii z +2 PZ"
-    },
-    "spoiler": true
+    "see": ["azgal2-laska-valayi", "azgal2-mauzoleum-krolow"]
   },
   {
     "id": "azgal2-laska-valayi",
     "title": "Laska Valayi",
     "category": "wyposazenie",
     "kind": "artefakt",
-    "tags": [
-      "krasnoludy",
-      "artefakty",
-      "nieumarli",
-      "kapłani"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "artefakty", "nieumarli", "kapłani"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
     "summary": "Powstaje, gdy u stóp posągu Grungniego z kosturem złoży się **Medalion Karaz-a-Karak**, **Różdżkę Valayi** i **drzewce topora króla Rorgrima**. Samo wzięcie jej do ręki to Trudny (−20) Test Siły Woli.\n\n- **Niszczenie nieumarłych:** wezwanie imienia bogini i Trudny (−20) Test SW; z medalionu wybucha kula światła niszcząca **1k10+2** szkieletów, zombie lub duchów w promieniu 24 m.\n- Ma też obie moce Różdżki.\n- Każdy ożywieniec w promieniu 24 m wykonuje Test Strachu (nie dotyczy Nieustraszonych).\n- Dublet na nieudanym Teście sprowadza Gniew Bogów.\n\nKrasnolud, który pomodli się przed posągiem Valayi, w wizji widzi siebie z Laską i jest prowadzony do jej części.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 96
-      }
+      { "src": "azgal2", "page": 96 }
     ],
-    "see": [
-      "azgal2-rozdzka-valayi",
-      "azgal2-wielka-sala-grungniego",
-      "azgal2-mauzoleum-krolow"
-    ],
-    "spoiler": true,
-    "facts": {
-      "Edycja": "Konwersja z 2 ed."
-    }
+    "see": ["azgal2-rozdzka-valayi", "azgal2-wielka-sala-grungniego", "azgal2-mauzoleum-krolow"]
   },
   {
     "id": "azgal2-posazek-valayi",
     "title": "Posążek Valayi z grobu królowej Belegriny",
     "category": "wyposazenie",
     "kind": "artefakt",
-    "tags": [
-      "krasnoludy",
-      "artefakty",
-      "magiczne",
-      "magia"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "artefakty", "magiczne", "magia"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
     "summary": "Figurka bogini spoczywająca w dłoniach królowej. Kto jej dotknie, musi zdać Problematyczny (−10) Test Siły Woli, inaczej nie zmusi się, by ją podnieść.\n\n- Noszący jest **niewrażliwy na czary nekromancji**. Bogini chce, by pomogła w walce z liczem.\n- Po zniszczeniu licza musi wrócić do grobu. Inaczej złodziej ma −5 do wszystkich Testów, póki jej nie zwróci.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 97
-      }
+      { "src": "azgal2", "page": 97 }
     ],
-    "see": [
-      "azgal2-mauzoleum-krolow",
-      "azgal2-koros"
-    ],
-    "spoiler": true,
-    "facts": {
-      "Edycja": "Konwersja z 2 ed."
-    }
+    "see": ["azgal2-mauzoleum-krolow", "azgal2-koros"]
   },
   {
     "id": "azgal2-zbroja-athranbora",
     "title": "Zbroja Athranbora Pogromcy Orków",
     "category": "wyposazenie",
     "kind": "artefakt",
-    "tags": [
-      "krasnoludy",
-      "artefakty",
-      "runy",
-      "pancerz"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "artefakty", "runy", "pancerz"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "7 PZ na wszystkich lokacjach" },
     "summary": "Gromrilowa pełna płytówka dowódcy Żelaznego Bractwa z mistrzowską runą gromrilu, pochowana z nim w Krypcie Bohaterów.\n\n- **5 Punktów Pancerza** na wszystkich lokacjach.\n\nWyniesienie i sprzedaż zbroi to materiał na wiele przygód. Krasnolud, który ją włoży, ściągnie morderców i złodziei, a krasnoludy z Karak Azgal nie wybaczą przybyszowi przywłaszczenia pamiątki.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 91
-      }
+      { "src": "azgal2", "page": 91 }
     ],
-    "see": [
-      "azgal2-mauzoleum-krypta-bohaterow"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "7 PZ na wszystkich lokacjach"
-    },
-    "spoiler": true
+    "see": ["azgal2-mauzoleum-krypta-bohaterow"]
   }
 ]

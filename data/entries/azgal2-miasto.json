@@ -4,399 +4,198 @@
     "title": "Karak Izril – upadek Miasta Klejnotów",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "historia",
-      "krasnoludy",
-      "skarby"
-    ],
-    "places": [
-      "karak-azgal",
-      "gory-krainca-swiata"
-    ],
+    "tags": ["historia", "krasnoludy", "skarby"],
+    "places": ["karak-azgal", "gory-krainca-swiata"],
     "groups": [],
     "summary": "**Karak Izril**, Miasto Klejnotów, to dawna nazwa Karak Azgal. Jego złoża kamieni szlachetnych dorównywały tym z Karaz-a-Karak. Krasnoludzkie twierdze Gór Krańca Świata ciągnęły się wtedy od Karak Vlag (dzisiejszy Kislev) po Karak Zorn na południu.\n\n- Początkiem końca był upadek **Karaku Osiem Szczytów**, który strzegł północnej drogi. Krasnoludy zostawiły północne przełęcze prawie niestrzeżone, bo uważały tę twierdzę za niezdobytą. Orkowie i gobliny przeszli podziemnymi drogami i obległy miasto.\n- Jednocześnie uderzyły **skaveny**, które od lat drążyły tunele pod twierdzą.\n- Wojownicy zginęli do ostatniego w najgłębszych sztolniach. W tym czasie mistrz run **Gromobrody** i inżynierowie ukryli kosztowności w tajnej komorze w głębi góry. **Runy Ukrycia** sprawiają, że drzwi znajdzie i otworzy tylko krasnolud. Najeźdźcy nie znaleźli niczego.\n- Gromobrody przysiągł wrócić. Wpisując stratę do Księgi Krzywd, przemianował miasto na **Karak Azgal**, Szczyt Skarbów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 3
-      }
+      { "src": "azgal2", "page": 3 }
     ],
-    "see": [
-      "dpg-karaz-ankor",
-      "azgal2-historia-smocza-skala"
-    ]
+    "see": ["dpg-karaz-ankor", "azgal2-historia-smocza-skala"]
   },
   {
     "id": "azgal2-historia-smocza-skala",
     "title": "Smocza Skała – smok Graug i Skalf Smokobójca",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "historia",
-      "krasnoludy",
-      "smoki",
-      "skarby"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["historia", "krasnoludy", "smoki", "skarby"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Po upadku twierdzy zajął ją smok **Graug Straszliwy**. Smoczym zmysłem do bogactw odnalazł ukrytą komorę i urządził w niej leże. Od tego czasu górę zwie się **Smoczą Skałą**.\n\nPrzez lata ciągnęli tu śmiałkowie. Krasnoludzka **gildia złotników** opłacała liczne wyprawy po zagrabione klejnoty. Wyprawy zawodziły i było ich coraz mniej. Dopiero krasnolud **Skalf** odnalazł leże, zabił Grauga i odrąbał mu łeb. Ogłosił, że skarby należą odtąd do niego.\n\nZa smoczy skarb Skalf odbudował miasto. Rządzą nim jego potomkowie, a symbolem klanu jest smok stojący na tylnych łapach. Twierdza jest solidna i dobrze obwarowana, ale to blady cień dawnego Karak Izril. Krasnoludy są za słabe, by rozprawić się z hordami wokół i w podziemiach. Dlatego wpuszczają do ruin obcych i pobierają od nich myto.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 3,
-        "pageEnd": 4
-      }
+      { "src": "azgal2", "page": 3, "pageEnd": 4 }
     ],
-    "see": [
-      "azgal2-historia-karak-izril",
-      "azgal2-forteca-skalfa",
-      "azgal2-martwe-wrota"
-    ]
+    "see": ["azgal2-historia-karak-izril", "azgal2-forteca-skalfa", "azgal2-martwe-wrota"]
   },
   {
     "id": "azgal2-wiedza-o-karak-azgal",
     "title": "Co wiadomo o Karak Azgal (testy wiedzy)",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "krasnoludy",
-      "plotki",
-      "testy",
-      "porady mg"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["krasnoludy", "plotki", "testy", "porady mg"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wiedza (krasnoludy) Przeciętny; Wiedza (Złe Ziemie) −20; Nauka (historia) −20; Wiedza (Księstwa Graniczne) −20; Plotkowanie −30" },
     "summary": "Test, który mówi, co Bohaterowie wiedzą o położeniu Smoczej Skały. Informacje się kumulują.\n\n| Umiejętność | Trudność |\n|---|---|\n| Wiedza (krasnoludy) | Wymagający (+0) |\n| Wiedza (Złe Ziemie) | Trudny (−20) |\n| Wiedza (Historia) | Trudny (−20) |\n| Wiedza (Księstwa Graniczne) | Trudny (−20) |\n| Plotkowanie | Bardzo Trudny (−30) |\n\n| PS | Informacja |\n|---|---|\n| 1 | Karak Azgal to stara warownia krasnoludów, od niedawna znów zasiedlona. Mówi się, że w ruinach leżą nieprzebrane bogactwa. |\n| 2 | Leży w Górach Krańca Świata, na południe od Karaku Osiem Szczytów. Było tu legowisko smoka Grauga, którego przyciągnęły klejnoty. Skalf zabił smoka i odbudował fortecę. |\n| 3 | Trzeba iść Starym Traktem Krasnoludzkim przez Przełęcz Czarnego Ognia na Złe Ziemie. Zanim droga skręci na wschód ku Przełęczy Śmierci, należy z niej zejść i ruszyć na południe wzdłuż gór. |",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 4,
-        "pageEnd": 5
-      }
+      { "src": "azgal2", "page": 4, "pageEnd": 5 }
     ],
-    "see": [
-      "azgal2-droga-do-karak-azgal"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "Wiedza (krasnoludy) Przeciętny; Wiedza (Złe Ziemie) −20; Nauka (historia) −20; Wiedza (Księstwa Graniczne) −20; Plotkowanie −30"
-    }
+    "see": ["azgal2-droga-do-karak-azgal"]
   },
   {
     "id": "azgal2-droga-do-karak-azgal",
     "title": "Droga do Karak Azgal",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "podróż",
-      "góry",
-      "bandyci",
-      "karawany",
-      "drogi"
-    ],
-    "places": [
-      "karak-azgal",
-      "gory-krainca-swiata",
-      "przelecz-czarnego-ognia"
-    ],
+    "tags": ["podróż", "góry", "bandyci", "karawany", "drogi"],
+    "places": ["karak-azgal", "gory-krainca-swiata", "przelecz-czarnego-ognia"],
     "groups": [],
     "summary": "Karak Azgal leży w Górach Krańca Świata, na południe od Karaku Osiem Szczytów, daleko za Księstwami Granicznymi. Z Imperium jedzie się **Starym Traktem Krasnoludzkim** przez Przełęcz Czarnego Ognia i Złe Ziemie, na południe od Księstw Granicznych. Ostatni etap jest najgorszy: trzeba porzucić trakt i przeprawić się przez góry, omijając **orków z Czarnej Skały**.\n\nZagrożenia po drodze:\n- orcze klany i goblińskie plemiona na Przełęczy Czarnego Ognia, zapuszczające się na Złe Ziemie;\n- bandyci z Księstw Granicznych, czatujący na karawany przy trakcie wzdłuż Rzeki Czaszek;\n- trolle i ogry na przełęczy, zwłaszcza przy granicy ze Złymi Ziemiami;\n- plotki o armii ogrów, która zbiera się na tych pustkowiach.\n\nBiżuteria i klejnoty spod Smoczej Skały opłacają ryzyko, więc przewodnicy karawan chętnie najmują dodatkowych strażników.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 5
-      }
+      { "src": "azgal2", "page": 5 }
     ],
-    "see": [
-      "azgal2-wiedza-o-karak-azgal",
-      "azgal2-okolica"
-    ]
+    "see": ["azgal2-wiedza-o-karak-azgal", "azgal2-okolica"]
   },
   {
     "id": "azgal2-powody-przybycia",
     "title": "Po co jechać do Karak Azgal (motywacje Bohaterów)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "porady mg",
-      "zaczepki-przygod",
-      "motywacja",
-      "kampania"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["porady mg", "zaczepki-przygod", "motywacja", "kampania"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "- **Sława i bogactwo:** Skalf odzyskał skarb, lecz wiele klejnotów i góry złota wciąż leżą w sztolniach. Inni chcą zasłynąć jako pogromcy potworów.\n- **Miasto rozpusty:** Martwe Wrota kuszą hazardem (karty, kości, walki gladiatorów, „pule śmierci”, czyli zakłady, która drużyna w podziemiach zginie pierwsza), trunkami od krasnoludzkich piw po obłożone wysokim cłem elfie wina, rzadkimi miksturami, używkami dla czarodziejów i uczonych oraz truciznami z zaułków, zapleczy karczm i niektórych świątyń.\n- **Bezpieczna przystań:** nie działa tu prawo innych krain, a krasnoludy pilnują głównie myta i podatków. Idealna kryjówka przed stróżami prawa. Łowca nagród będzie miał trudno, choć i on może się tu obłowić.\n- **Półświatek:** kradzieże, oszustwa, sutenerstwo, własna szajka albo przejęta gospoda, bez schodzenia pod ziemię.\n- **Za przodków:** krasnolud mści urazy na orkach, goblinach i skavenach, a przy okazji zarabia.\n- **Straż karawany:** kupiec płaci za dotarcie do legendarnego miasta.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 4,
-        "pageEnd": 5
-      }
+      { "src": "azgal2", "page": 4, "pageEnd": 5 }
     ],
-    "see": [
-      "azgal2-droga-do-karak-azgal"
-    ],
-    "spoiler": true
+    "see": ["azgal2-droga-do-karak-azgal"]
   },
   {
     "id": "azgal2-zagrozenia-karak-azgal",
     "title": "Co zagraża Karak Azgal (przegląd kampanii)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "porady mg",
-      "kampania",
-      "intryga",
-      "krasnoludy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["porady mg", "kampania", "intryga", "krasnoludy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Niebezpieczeństwo grozi miastu z zewnątrz, spod ziemi, a najbardziej od wewnątrz.\n- **Martwe Wrota:** ruderowisko rozrosło się do rozmiarów miasta. To siedlisko zbrodni, wstyd i utrapienie krasnoludów.\n- **Podziemia:** nocne gobliny, orkowie, koszmarne istoty, **skaveny** realizujące tajemny plan oraz szalony **nekromanta**, który zbiera armię ożywieńców.\n- **Bestia:** w najgłębszych otchłaniach czai się twór Chaosu. Wie o nim garstka krasnoludów. Jeśli wyjdzie na powierzchnię, zagrozi nawet Imperium.\n- **Krasnoludy:** część potomków władców uważa przyzwolenie na rabunek za świętokradztwo i zabija w korytarzach każdego intruza.\n- **Rada miasta:** frakcje walczą o kontrolę nad nielicznymi odzyskanymi i uruchomionymi kopalniami.\n- **Nowa religia** (kult Gorlaza) sieje ferment i nadweręża moralność krasnoludów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 6
-      }
+      { "src": "azgal2", "page": 6 }
     ],
-    "see": [
-      "azgal2-bractwo-brody",
-      "azgal2-kult-gorlaza-tajemnica"
-    ],
-    "spoiler": true
+    "see": ["azgal2-bractwo-brody", "azgal2-kult-gorlaza-tajemnica"]
   },
   {
     "id": "azgal2-okolica",
     "title": "Karak Azgal – położenie, przełęcze i rogatki",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "góry",
-      "miasta",
-      "podatki",
-      "straż",
-      "fortyfikacje"
-    ],
-    "places": [
-      "karak-azgal",
-      "gory-krainca-swiata",
-      "karak-azul"
-    ],
+    "tags": ["góry", "miasta", "podatki", "straż", "fortyfikacje"],
+    "places": ["karak-azgal", "gory-krainca-swiata", "karak-azul"],
     "groups": [],
     "summary": "Miasto leży na płaskowyżu w Górach Krańca Świata, ponad 1500 m n.p.m. Góry wokół są tak strome, że trudno je przejść nawet pieszo. Prowadzą tu dwie drogi:\n- **Przełęcz Smoczego Łba:** na wschód do Karak Azul, niedawno odbudowana, uczęszczana i pilnie strzeżona;\n- **Przełęcz Smoczego Ogona:** w stronę Złych Ziem. Tędy przybywa najwięcej podróżnych.\n\nOba trakty zamykają **rogatki** z dziesięciometrowymi wieżami, nieco ponad kilometr od miasta. Każdej broni 20 krasnoludów pod sierżantem. Na wieży stoi działo i kadzie z olejem do podpalenia. W każdym garnizonie czeka goniec, który w razie szturmu zaalarmuje twierdzę. Na rogatkach pobiera się myto, a kto nie płaci, nie przejdzie.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 7,
-        "pageEnd": 8
-      }
+      { "src": "azgal2", "page": 7, "pageEnd": 8 }
     ],
-    "see": [
-      "azgal2-oplaty-i-podatki",
-      "azgal2-forteca-skalfa",
-      "azgal2-droga-do-karak-azgal"
-    ]
+    "see": ["azgal2-oplaty-i-podatki", "azgal2-forteca-skalfa", "azgal2-droga-do-karak-azgal"]
   },
   {
     "id": "azgal2-prawo",
     "title": "Prawo w Karak Azgal",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "prawo",
-      "sąd i kara",
-      "krasnoludy",
-      "miasto"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["prawo", "sąd i kara", "krasnoludy", "miasto"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Krasnoludy rządzą i nikt nie przebywa w mieście bez ich zgody. W praktyce wystarczy płacić za wejście do ruin i wyjście z nich, oddawać przedmioty uznane za „dziedzictwo kulturowe” i płacić podatek od skarbów. Wtedy władze nie wtrącają się w cudze sprawy. Głębsze kruczki zapisano w Wielkiej Księdze Prawodawców.\n\n- Sądów w zwykłym rozumieniu nie ma. **Prawodawcy** wydają wyroki na miejscu. Apelacja do władcy rzadko zmienia wyrok.\n- Poważne sprawy (zabójstwo krasnoluda, występek przeciw wpływowej rodzinie lub bogaczowi) trafiają przed **Wielką Radę**, a wyrok wydaje władca. O zwołaniu Rady decyduje dowódca Prawodawców.\n- Więźniowie siedzą w lochach pod Fortecą Skalfa. Zwykle odsiadują całą karę, bo apelacja trwa dłużej niż wyrok. Prośby o pośpiech tylko ją spowalniają.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 8
-      }
+      { "src": "azgal2", "page": 8 }
     ],
-    "see": [
-      "azgal2-prawodawcy",
-      "azgal2-ksiega-prawodawcow",
-      "azgal2-rady-miasta"
-    ]
+    "see": ["azgal2-prawodawcy", "azgal2-ksiega-prawodawcow", "azgal2-rady-miasta"]
   },
   {
     "id": "azgal2-prawodawcy",
     "title": "Prawodawcy („Trójbrodzi”)",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "prawo",
-      "straż",
-      "krasnoludy",
-      "przemyt"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["prawo", "straż", "krasnoludy", "przemyt"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Urzędnicy wybierani przez władców spośród najbardziej szanowanych i zaprawionych w boju Długobrodych. Każdy jest sędzią, trybunałem i katem w jednej osobie, a jego wykładnia prawa jest ostateczna. Chodzą trójkami, stąd przydomek.\n\n- Uzbrojenie: dwuręczny topór, dwa nabite pistolety i pełna płyta ze smokiem, herbem klanu Skalfa.\n- Pilnują wejść do ruin, zbioru podatków i opłat, szukają nielegalnych zejść, tropią przemytników i konfiskują niezgłoszone znaleziska.\n- Kto ma taki przedmiot bez dokumentu, trafia od razu do aresztu. Prawodawcy często zatrzymują i przeszukują przechodniów na ulicy.\n- W Fortecy Skalfa dbają też pilnie o porządek. W Martwych Wrotach ograniczają się do walki z przemytnikami skarbów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 8
-      }
+      { "src": "azgal2", "page": 8 }
     ],
-    "see": [
-      "azgal2-prawo",
-      "azgal2-furagrum",
-      "azgal2-profil-prawodawca"
-    ]
+    "see": ["azgal2-prawo", "azgal2-furagrum", "azgal2-profil-prawodawca"]
   },
   {
     "id": "azgal2-ksiega-prawodawcow",
     "title": "Wielka Księga Prawodawców – konfiskata i podatek od skarbów",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "prawo",
-      "podatki",
-      "skarby",
-      "sąd i kara",
-      "księgi"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["prawo", "podatki", "skarby", "sąd i kara", "księgi"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Test Nauki (prawo) Bardzo Trudny (−30)" },
     "summary": "Ponad tysiąc stron zawiłego prawa w Fortecy Skalfa. Lektura pod okiem opiekuna kosztuje **1 zk za godzinę**. Po każdej godzinie zrozumienie fragmentu wymaga udanego Bardzo Trudnego (−30) Testu Wiedzy (Prawo). Przykładowe przepisy (rozdz. XII):\n\n- Wszystko, co wynoszone z ruin i w oczach Prawodawców wartościowe, trzeba zgłosić przy wyjściu. To oni oceniają, co podlega zgłoszeniu i ile jest warte.\n- Niezgłoszenie: konfiskata i/lub więzienie, co najmniej 3 dni. Mogą użyć siły, także śmiertelnej.\n- Pisemny **glejt** na wyniesienie zwalnia z tych przepisów, chyba że jest fałszywy. Fałszerz dostaje do 10 batów na Placu Kamiennym i co najmniej 3 dni więzienia.\n- **Artefakty krasnoludzkie** trzeba oddać od razu, inaczej 5 dni więzienia lub więcej. Krasnolud, który wykaże prawo dziedziczne, zatrzymuje je bez kary.\n- Podatek: klejnoty, rudy, biżuteria i monety 10% wartości na miejscu; w Dzień Poboru (dzień zabicia smoka) 12%.\n- Dopłaty: elfy co najmniej +3% (za krzywdy przodków); szczególnie cenne szlifowane klejnoty +5%; w święta +2%; najczystsza ruda +2%.\n- Prawodawca może podnieść opłatę komuś, kto się opiera lub utrudnia czynności.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 10,
-        "pageEnd": 11
-      }
+      { "src": "azgal2", "page": 10, "pageEnd": 11 }
     ],
-    "see": [
-      "azgal2-prawo",
-      "azgal2-oplaty-i-podatki"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "Test Nauki (prawo) Bardzo Trudny (−30)"
-    }
+    "see": ["azgal2-prawo", "azgal2-oplaty-i-podatki"]
   },
   {
     "id": "azgal2-oplaty-i-podatki",
     "title": "Karak Azgal – opłaty i podatki",
     "category": "zakupy",
     "kind": "tabela",
-    "tags": [
-      "podatki",
-      "ceny",
-      "miasto",
-      "prawo"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["podatki", "ceny", "miasto", "prawo"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "| Opłata | Wysokość | Za co |\n|---|---|---|\n| Myto | 10 s (elf 1 zk, krasnolud 2 s, wóz 10 s) | Przejście przez rogatkę wschodnią lub zachodnią |\n| Licencja odkrywcy | 5 zk | Legalne wejście do ruin; wygasa po wyjściu |\n| Podatek od hazardu | 5% wygranej | Poborca siedzi w większości kasyn, pilnuje głównie dużych wygranych |\n| Podatek od skarbów | zwykle 10–20% | Każdy wartościowy przedmiot z ruin idzie do wyceny |\n| Podatek od zgonu | 20% dobytku | Po zmarłym, który nie był krasnoludem |\n| Roczna danina | 15% | Od każdej własności w mieście |\n\nLista nie jest pełna: MG może wymyślać kolejne myta i dziesięciny.\n\nW tekście na s. 7 myto wynosi 5 s od osoby, w tabeli na s. 12 – 10 s.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 7,
-        "pageEnd": 12
-      }
+      { "src": "azgal2", "page": 7, "pageEnd": 12 }
     ],
-    "see": [
-      "azgal2-ksiega-prawodawcow",
-      "azgal2-ceny"
-    ]
+    "see": ["azgal2-ksiega-prawodawcow", "azgal2-ceny"]
   },
   {
     "id": "azgal2-ceny",
     "title": "Karak Azgal – wyższe ceny",
     "category": "zakupy",
     "kind": "tabela",
-    "tags": [
-      "ceny",
-      "handel",
-      "dostępność"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["ceny", "handel", "dostępność"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Popyt i trudny transport podnoszą ceny z cennika (zaokrąglaj w górę).\n\n| Kategoria | Dopłata |\n|---|---|\n| Amunicja | +15% |\n| Broń biała, broń strzelecka | +10% |\n| Ekwipunek specjalny, instrumenty, jedzenie | +25% |\n| Narzędzia | bez zmian |\n| Oświetlenie, pojemniki i sakwy, usługi | +10% |\n| Pojazdy, wierzchowce, trzoda; zbroje skórzane | +20% |\n| Surowce | +30% |\n| Transport | +75% |\n| Ubrania, zakwaterowanie, zbroje kolcze i płytowe | +15% |",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 11,
-        "pageEnd": 12
-      }
+      { "src": "azgal2", "page": 11, "pageEnd": 12 }
     ],
-    "see": [
-      "azgal2-handel"
-    ]
+    "see": ["azgal2-handel"]
   },
   {
     "id": "azgal2-handel",
     "title": "Handel i gildie w Karak Azgal",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "handel",
-      "karawany",
-      "gildie",
-      "krasnoludy"
-    ],
-    "places": [
-      "karak-azgal",
-      "karak-azul",
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["handel", "karawany", "gildie", "krasnoludy"],
+    "places": ["karak-azgal", "karak-azul", "ksiestwa-graniczne"],
     "groups": [],
     "summary": "- W górach jest dużo zwierzyny, ale brak jadalnych roślin. Zboże i żywność idą z Księstw Granicznych i Złych Ziem, a dostawy nękają bandyci i orkowie. Ceny są więc wysokie, ale karawany przynoszą duże zyski.\n- **Karak Azul** dostarcza rudy metali, siarkę i złoto w zamian za gromril i klejnoty. Zbrojmistrze, kowale i rusznikarze mogą przebierać w metalach i gatunkach prochu, a broń łatwo uzupełnić. Ceny uzbrojenia są wyższe niż gdzie indziej i wciąż rosną.\n- Każdą gałąź rzemiosła i handlu kontroluje **gildia**, zwykle tylko dla krasnoludów (wyjątki dla szczególnie utalentowanych). Trzy najpotężniejsze to gildie kowali, złotników i kowali run, z siedzibami w Fortecy Skalfa.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 11,
-        "pageEnd": 12
-      }
+      { "src": "azgal2", "page": 11, "pageEnd": 12 }
     ],
-    "see": [
-      "azgal2-ceny",
-      "azgal2-gildia-zlotnikow"
-    ]
+    "see": ["azgal2-ceny", "azgal2-gildia-zlotnikow"]
   },
   {
     "id": "azgal2-pieniadze",
     "title": "Monety Karak Azgal i dawne pieniądze z ruin",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "pieniądze",
-      "krasnoludy",
-      "przemyt"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["pieniądze", "krasnoludy", "przemyt"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Władca ma własną mennicę. Kurs jak w Imperium (1 zk = 20 s = 240 p).\n- Złota korona ze smokiem klanu Skalfa to **złoty smok**, potocznie **złocisz**.\n- Srebrny szyling (**srebrnik**) ma zmienny awers, zwykle z którymś z ważnych budynków miasta.\n- Miedziany pens (**miedziak**) ma twarz Skalfa, a na rewersie jego runiczny topór.\n\nMonety z ruin, z czasów świetności miasta, są z tych samych kruszców, lecz lepszej próby: warte o 10–20% więcej niż nominał. Krasnoludy wymieniają je jak zwykłe, bo uważają je za swoje. Na czarnym rynku przemycone monety idą za dobrą cenę.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 12
-      }
+      { "src": "azgal2", "page": 12 }
     ]
   },
   {
@@ -404,248 +203,125 @@
     "title": "Religie i święta w Karak Azgal",
     "category": "religia",
     "kind": "lore",
-    "tags": [
-      "religia",
-      "święta",
-      "krasnoludy",
-      "kulty"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["religia", "święta", "krasnoludy", "kulty"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Krasnoludy czczą **Grungniego**, **Grimnira** i **Valayę** w Wielkiej Świątyni Przodków. W twierdzy pełno kaplic, posągów Grungniego i znaków Valayi strzegących domów. Obrzędom przewodzi arcykapłanka Valayi **Balkina Furlisdotr**, członkini Wielkiej Rady.\n\nCztery święta mają tu własny sens:\n- **Pierwszy Kufel:** opowieści o Karak Izril i chwale dawnych dni.\n- **Saga**, zwana tu **Dniem Imienia:** żałoba po upadku miasta. Pamięć Gromobrodego czci konkurs rzemieślników, a władca przyznaje najlepszemu dziełu **Medal Grungniego**, najwyższe odznaczenie dla rękodzielnika.\n- **Drugi Szpunt:** radosne święto Skalfa Smokobójcy, wieczorem pokaz sztucznych ogni.\n- **Ostatnia Beczka:** święto nadziei, podsumowanie roku i plany.\n\nLudzkie wiary mają pełną tolerancję, póki nie szkodzą handlowi i nie obrażają krasnoludzkiego panteonu. W Fortecy stoją świątynie **Myrmidii** i **Shallyi** oraz mała kaplica **Sigmara** (jedna sala z posągiem i jeden kapłan). Martwe Wrota mają tylko świątynię **Morra**. Silny, choć nieoficjalny, jest tam kult **Ranalda**: krasnoludom się nie podoba, ale go nie zakazują. W dzielnicy Świątynnej działa też chram **Gorlaza**.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 10,
-        "pageEnd": 11
-      }
+      { "src": "azgal2", "page": 10, "pageEnd": 11 }
     ],
-    "see": [
-      "azgal2-swiatynia-przodkow",
-      "azgal2-swiatynia-myrmidii",
-      "azgal2-swiatynia-shallyi",
-      "azgal2-swiatynia-gorlaza"
-    ]
+    "see": ["azgal2-swiatynia-przodkow", "azgal2-swiatynia-myrmidii", "azgal2-swiatynia-shallyi", "azgal2-swiatynia-gorlaza"]
   },
   {
     "id": "azgal2-forteca-skalfa",
     "title": "Forteca Skalfa",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "miasta",
-      "krasnoludy",
-      "fortyfikacje",
-      "miasto"
-    ],
-    "places": [
-      "forteca-skalfa",
-      "karak-azul"
-    ],
+    "tags": ["miasta", "krasnoludy", "fortyfikacje", "miasto"],
+    "places": ["forteca-skalfa", "karak-azul"],
     "groups": [],
     "summary": "Krasnoludzkie miasto nad dwiema przełęczami: na wschód droga do Karak Azul, na zachodzie Martwe Wrota i trakt na Złe Ziemie. Skalf wzniósł je ze smoczego skarbu i nadał mu kształt przywodzący na myśl rodowy herb.\n\n- **Mieszkańcy:** około 5–6 tysięcy; 80% krasnoludów, 15% ludzi, 5% niziołków. W dzień przybywają jeszcze ludzie z Martwych Wrót.\n- **Dzielnice:** Bastion, Złoty Kwartał, Dzielnica Świątynna i Dzielnica Przybyszów.\n- **Ulice** z równo dopasowanej kostki. Ścieki płyną kamiennymi rynsztokami do naturalnych jaskiń pod miastem, a czysta woda metalowymi rurami.\n- **Domy** z białego lub szarego kamienia, zwykle 1–2 piętra. Kamienne, często rzeźbione drzwi otwierają się od lekkiego pchnięcia.\n- Znaki w runach khazalidu, pod spodem często drobny podpis w staroświatowym.\n\nZabudowa wypełniła już cały obszar w murach.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 13,
-        "pageEnd": 14
-      }
+      { "src": "azgal2", "page": 13, "pageEnd": 14 }
     ],
-    "see": [
-      "azgal2-fortyfikacje",
-      "azgal2-dzielnica-swiatynna",
-      "azgal2-bastion",
-      "azgal2-rady-miasta"
-    ]
+    "see": ["azgal2-fortyfikacje", "azgal2-dzielnica-swiatynna", "azgal2-bastion", "azgal2-rady-miasta"]
   },
   {
     "id": "azgal2-fortyfikacje",
     "title": "Forteca Skalfa – mury i Smocza Brama",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "fortyfikacje",
-      "oblężenie",
-      "krasnoludy"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["fortyfikacje", "oblężenie", "krasnoludy"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "- Mur wysoki na prawie 7 m otacza cały płaskowyż. Są tylko dwie bramy: wschodnia i zachodnia.\n- Wieże w kształcie smoka stojącego na tylnych łapach, połączone kładkami i przedpiersiami. Na każdej działo i beczki wrzącego oleju.\n- Do bramy zachodniej od Martwych Wrót prowadzi wykuta w klifie kręta serpentyna w kształcie **smoczego ogona**, z łuskami i kolcami. Sama **Smocza Brama** to gadzia paszcza, a wieże po bokach przypominają złożone skrzydła.\n- Serpentyna to jedyne dojście: daje obrońcom czyste pole ostrzału i hamuje wroga. Przy bramie są magazyny łatwopalnego oleju.\n- Krasnoludy nie dbają o Martwe Wrota: w razie ataku zostawią ich mieszkańców na pastwę najeźdźców.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 14
-      }
+      { "src": "azgal2", "page": 14 }
     ],
-    "see": [
-      "azgal2-forteca-skalfa"
-    ]
+    "see": ["azgal2-forteca-skalfa"]
   },
   {
     "id": "azgal2-dzielnica-swiatynna",
     "title": "Dzielnica Świątynna",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "miasto",
-      "religia",
-      "miejsca"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["miasto", "religia", "miejsca"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Jedna z najstarszych części miasta, zbudowana tuż po Bastionie, na południe od bramy zachodniej. Mieści Wielką Świątynię Przodków, świątynie Myrmidii, Shallyi i Gorlaza, drobne kapliczki pomniejszych bóstw i sklepiki z ziołami i lekami. Reszta domów to rezydencje bogaczy, którzy bez szlacheckiego rodowodu nie mogą mieszkać w Bastionie.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 14
-      }
+      { "src": "azgal2", "page": 14 }
     ],
-    "see": [
-      "azgal2-swiatynia-przodkow",
-      "azgal2-swiatynia-myrmidii",
-      "azgal2-swiatynia-shallyi",
-      "azgal2-swiatynia-gorlaza"
-    ]
+    "see": ["azgal2-swiatynia-przodkow", "azgal2-swiatynia-myrmidii", "azgal2-swiatynia-shallyi", "azgal2-swiatynia-gorlaza"]
   },
   {
     "id": "azgal2-swiatynia-przodkow",
     "title": "Wielka Świątynia Przodków",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "religia",
-      "krasnoludy",
-      "święte miejsca"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["religia", "krasnoludy", "święte miejsca"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Zbudowana na rozkaz Skalfa przez sławnego architekta **Rorana Gundorsona** dla całego panteonu, przodków i poległych obrońców.\n- Wielka rotunda z ośmioma wieżyczkami. Witraże opowiadają upadek Karak Izril.\n- Osiem par drzwi i osiem naw między kamiennymi ławami. Bez kolumn, sklepienie na łukach.\n- Pośrodku ołtarz w kształcie kowadła, wokół trzy równe posągi bogów. Mozaiki: górnictwo, piwowarstwo, szlifierstwo, kuźnia, kamieniarstwo, walka.\n- Otwarta od świtu do zmierzchu, w święta całą dobę. Każde z trzech bóstw ma osobną ceremonię, a siódmego dnia tygodnia modli się do całej trójki.\n- Mieszkają tu arcykapłanka **Balkina Furlisdotr**, 5 kapłanów i 10 akolitów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 14
-      }
+      { "src": "azgal2", "page": 14 }
     ],
-    "see": [
-      "azgal2-balkina",
-      "azgal2-religie"
-    ]
+    "see": ["azgal2-balkina", "azgal2-religie"]
   },
   {
     "id": "azgal2-sztolnia-swiatyni",
     "title": "Tajne zejście pod Świątynią Przodków",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "podziemia",
-      "sekrety",
-      "runy",
-      "zaczepki-przygod"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "spoiler": true,
+    "tags": ["podziemia", "sekrety", "runy", "zaczepki-przygod"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "W podziemiach Świątyni Przodków jest **stumetrowa sztolnia** do ruin, przykryta prawie półtonowym głazem. Wie o niej i zna runiczne hasło, które go unosi, tylko arcykapłanka Balkina. Korzysta z niej rzadko, w najwyższej potrzebie: by odzyskać ważny artefakt albo pomóc komuś uwięzionemu na dole. To gotowy sposób, by wysłać Bohaterów do ruin z pominięciem opłat i Prawodawców.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 14
-      }
+      { "src": "azgal2", "page": 14 }
     ],
-    "see": [
-      "azgal2-swiatynia-przodkow",
-      "azgal2-balkina"
-    ],
-    "spoiler": true
+    "see": ["azgal2-swiatynia-przodkow", "azgal2-balkina"]
   },
   {
     "id": "azgal2-balkina",
     "title": "Arcykapłanka Balkina Furlisdotr",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "krasnoludy",
-      "kapłani",
-      "bn",
-      "religia"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["krasnoludy", "kapłani", "bn", "religia"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Krasnoludzka matrona w pełni oddana kultowi Valayi. Mimo sędziwego wieku ma kruczoczarne włosy i silne, sprawne ciało. Zasiada w Wielkiej Radzie i należy do najbardziej wpływowych osób w mieście. Uważa, że krasnoludy powinny mieć rozsądny plan odzyskania podziemi, a nie tylko bogacić się na cudzej pracy. Uważnie obserwuje **Bractwo Rozszczepionej Brody**, ale nie wie, czy je poprzeć. Przewodniczy głównym obrzędom Świątyni Przodków.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 14,
-        "pageEnd": 15
-      }
+      { "src": "azgal2", "page": 14, "pageEnd": 15 }
     ],
-    "see": [
-      "azgal2-profil-balkina",
-      "azgal2-swiatynia-przodkow",
-      "azgal2-bractwo-brody"
-    ]
+    "see": ["azgal2-profil-balkina", "azgal2-swiatynia-przodkow", "azgal2-bractwo-brody"]
   },
   {
     "id": "azgal2-swiatynia-myrmidii",
     "title": "Świątynia Myrmidii i szkoła Gaetano Rivery",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "religia",
-      "myrmidia",
-      "doświadczenie",
-      "gry"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["religia", "myrmidia", "doświadczenie", "gry"],
+    "places": ["forteca-skalfa"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Test Int Prosty (+10); 100 PD" },
     "summary": "Niski, dwupiętrowy budynek w kształcie litery L, z tarczami z insygniami wojsk całego Starego Świata. Przed frontem arena ćwiczebna pod groźnym posągiem bogini z włócznią. W zachodnim skrzydle sanktuarium (tylko za dnia; modli się na baczność przed złotą tarczą i włócznią), we wschodnim sala treningowa dla kapłanów i wybranych, na piętrze kwatery kapłana i 3 akolitów.\n\n**Gaetano Rivera** z Tilei, wybraniec boży, były najemnik: arogancki, wybuchowy i zdumiewająco sprawny.\n- **Lekcje:** 2 tygodnie, 25 zk, jeden uczeń naraz. Pod koniec każdego tygodnia Przeciętny (+20) Test Inteligencji. Sukces: 100 PD do wydania na Cechę związaną z walką lub pokrewną Umiejętność. Udany trening można odbyć tylko raz.\n- **Turniej ku czci Myrmidii:** 15. dnia miesiąca, wpisowe 1 zk, walki każdy z każdym na pięści do ogłuszenia. Zwycięzca bierze połowę wpisowego, reszta idzie na świątynię.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 15,
-        "pageEnd": 16
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "Test Int Prosty (+10); 100 PD"
-    }
+      { "src": "azgal2", "page": 15, "pageEnd": 16 }
+    ]
   },
   {
     "id": "azgal2-swiatynia-shallyi",
     "title": "Świątynia Shallyi i Łzy Shallyi",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "religia",
-      "shallya",
-      "leczenie",
-      "odtrutki"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["religia", "shallya", "leczenie", "odtrutki"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Długi, parterowo-piętrowy budynek z ogrodem, pełen chorych i umierających. Północ to sanktuarium, południe to lazaret. Nad recepcją przy wschodnim wejściu wisi na łańcuchu żeliwna gołębica. W ogrodzie stoi fontanna **Łzy Shallyi**.\n\n- **Hildegarda Grunwald** („Pani Hilda”), arcykapłanka z Altdorfu: piękna kobieta w średnim wieku, granatowe oczy, długie jasne włosy. Smuci ją hulaszcze życie awanturników i próbuje ich z niego zawracać. Ma 7 akolitów, kapłana i medyka, śpiących w zachodnim skrzydle.\n- Opieka jest doskonała. Opłata zależy od zamożności pacjenta. Orientacyjnie: odtrutka 11 zk, mikstura lecznicza 5 zk, woda z Łez Shallyi 15 zk; bogaci płacą więcej, biedni i chorzy dużo mniej.\n- Dostęp do ogrodu jest ograniczony. Zaczerpnięcie wody wymaga zgody arcykapłanki i ofiary. Kapłanki nie gwarantują ozdrowienia, bo bogini pomaga tylko godnym. Woda **naprawdę** jest błogosławiona, choć często działa sama wiara. O skutku decyduje MG: niegodnemu zostaje dziwny, metaliczny posmak.\n- Niektórzy pytają, czy za cudowną wodą nie kryje się coś złowieszczego.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 16,
-        "pageEnd": 17
-      }
+      { "src": "azgal2", "page": 16, "pageEnd": 17 }
     ]
   },
   {
@@ -653,172 +329,86 @@
     "title": "Świątynia Gorlaza Złotego",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "religia",
-      "kulty",
-      "skarby",
-      "bank"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["religia", "kulty", "skarby", "bank"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Chram „nowo odnalezionego” krasnoludzkiego boga bogactwa **Gorlaza Złotego**. Kult założył uczony **Hegakin Rokrison**, a wsparł go **Elgrom Smokobójca**, uważany za potomka Skalfa. Obaj zdobyli w 20 lat dużą pozycję.\n\n- Odnowiony gmach z białego piaskowca, ze spadzistym dachem, kolumnami, dwuskrzydłowymi wrotami i ponad trzymetrowym posągiem boga z monetą w uniesionych dłoniach.\n- Kazania: bogaćcie się, bo złoto i klejnoty przywrócą blask krasnoludzkim dziełom. Wierni pielgrzymują do ruin po skarby „ku chwale Gorlaza” i chronią je przed obcymi.\n- Świątynia prowadzi **bank**: przechowuje gotówkę i skarby za prowizję 5% od krasnoludów, 7% od ludzi i niziołków, 12% od elfów.\n- Wyznawcy noszą złote pierścienie i bawią się na całonocnych balach. Wśród nich są coraz ważniejsi ludzie z otoczenia króla, nawet mistrz gildii złotników.\n- Przywódców strzeże 20 krasnoludów w płytach z monetą Gorlaza na piersi, zawsze 10 na służbie.\n- Wielu złodziei marzy o skarbcu. Ci nieliczni, którzy pokonali zabezpieczenia, nie wrócili.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 17,
-        "pageEnd": 18
-      }
+      { "src": "azgal2", "page": 17, "pageEnd": 18 }
     ],
-    "see": [
-      "azgal2-kult-gorlaza-tajemnica"
-    ]
+    "see": ["azgal2-kult-gorlaza-tajemnica"]
   },
   {
     "id": "azgal2-kult-gorlaza-tajemnica",
     "title": "Tajemnica kultu Gorlaza (Slaanesh)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "kulty",
-      "slaanesh",
-      "chaos",
-      "mutacje",
-      "zaczepki-przygod"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "spoiler": true,
+    "tags": ["kulty", "slaanesh", "chaos", "mutacje", "zaczepki-przygod"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "**Gorlaz nie istnieje. To Slaanesh.**\n\nHegakin, wygnaniec z rodu, który szukał prawdy poza nakazami Grungniego, znalazł w ruinach pod fortecą kaplicę, której nie zbudowały krasnoludy. Dotknął lepkiego ołtarza i stał się niewolnikiem Slaanesha. Żeby ukryć mutacje, wymyślił boga złota. Kazał pod Srebrną Fontanną, a nocami mordował poszukiwaczy skarbów, by mieć na szaty i sprzęt liturgiczny. Krasnoludy się śmiały, dopóki nie dołączył Elgrom. Po roku i on dotknął ołtarza.\n\n- Tylko **4 z 20** strażników zna prawdę. Reszta nie uwierzy nawet w niezbite dowody i będzie walczyć do śmierci.\n- Na balach dwóch wtajemniczonych strażników sprowadza ofiarę do katakumb pod świątynią. Oszołomionej narkotykiem wstrzykują płynne złoto pod paznokieć. Ból ofiary daje rozkosz kapłanowi, który zostaje z nią związany.\n- Datki Elgrom trzyma w sekretnej skrytce w podziemiach: odnalezienie to Trudny (−20) Test Percepcji, otwarcie bez klucza Elgroma to Bardzo Trudny (−30) Test Otwierania Zamków. W środku klejnoty i złoto warte 300 zk.\n- Cel Elgroma: przeciągnąć tylu możnych, by obrali go władcą Karak Azgal.\n- Mutacje obu kapłanów coraz trudniej ukryć i przybywa podejrzliwych oczu.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 17,
-        "pageEnd": 18
-      }
+      { "src": "azgal2", "page": 17, "pageEnd": 18 }
     ],
-    "see": [
-      "azgal2-swiatynia-gorlaza",
-      "azgal2-hegakin",
-      "azgal2-elgrom",
-      "azgal2-swiatynia-slaanesha"
-    ],
-    "spoiler": true
+    "see": ["azgal2-swiatynia-gorlaza", "azgal2-hegakin", "azgal2-elgrom", "azgal2-swiatynia-slaanesha"]
   },
   {
     "id": "azgal2-hegakin",
     "title": "Hegakin Rokrison",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "krasnoludy",
-      "kultyści",
-      "slaanesh",
-      "bn",
-      "uczeni"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "kultyści", "slaanesh", "bn", "uczeni"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Uczony wygnany z rodu, założyciel kultu Gorlaza, a w istocie sługa Slaanesha. Ledwie metr wzrostu, za sprawą mutacji bardzo chudy, ze stwardniałą skórą ciasno przylegającą do kości. Długa broda i włosy, binokle, ciężkie bogate szaty. **Tchórz**: w obliczu zagrożenia ucieka. Nosi pierścień Gorlaza.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 17,
-        "pageEnd": 19
-      }
+      { "src": "azgal2", "page": 17, "pageEnd": 19 }
     ],
-    "see": [
-      "azgal2-profil-hegakin",
-      "azgal2-elgrom",
-      "azgal2-kult-gorlaza-tajemnica"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-hegakin", "azgal2-elgrom", "azgal2-kult-gorlaza-tajemnica"]
   },
   {
     "id": "azgal2-elgrom",
     "title": "Elgrom Smokobójca",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "krasnoludy",
-      "kultyści",
-      "slaanesh",
-      "bn",
-      "intryga"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "kultyści", "slaanesh", "bn", "intryga"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Krewny Skalfa z bocznej linii, którego zawsze omijały zaszczyty. Z zazdrości mści się na szlachcie. Najpierw namówił sojuszników do wielkiej inwestycji w kopalnię na bezwartościowej żyle i zdefraudował większość pieniędzy; nikt tego nie odkrył. Kult Gorlaza uznał za okazję do upokorzenia możnych. Czuł się oszukany, gdy Hegakin wyjawił prawdę, ale obietnice Slaanesha go kupiły.\n\n- Mutacje: **skrzydła, kolczasty ogon, regeneracja**. Ukrywa je pod ciężkimi szatami z głębokim kapturem. Pod wszystkie paznokcie wstrzyknął sobie złoto.\n- Zaatakowany wzywa strażników świątyni. Gdy to nie wystarcza, walczy rapierem i ogonem, a w razie potrzeby rozwija skrzydła, atakuje z góry albo ucieka.\n- Pierścień Gorlaza i klucz do świątynnego skarbca ma przy sobie.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 19
-      }
+      { "src": "azgal2", "page": 19 }
     ],
-    "see": [
-      "azgal2-profil-elgrom",
-      "azgal2-hegakin",
-      "azgal2-kult-gorlaza-tajemnica"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-elgrom", "azgal2-hegakin", "azgal2-kult-gorlaza-tajemnica"]
   },
   {
     "id": "azgal2-rady-miasta",
     "title": "Wielka i Mała Rada",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "polityka",
-      "krasnoludy",
-      "instytucje"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["polityka", "krasnoludy", "instytucje"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "- **Wielka Rada:** przewodniczy król **Thorgin Smokobójca**; zasiadają w niej arcykapłanka Balkina Furlisdotr i than Furagrum Kazorson. Sądzi sprawy karne skierowane przez Prawodawców i rozstrzyga petycje na zamkniętych naradach.\n- **Mała Rada:** przywódcy pięciu rodów szlacheckich i mistrzowie gildii. Zbiera się co dwa tygodnie w Komnatach Rady i raz na miesiąc przedstawia Wielkiej Radzie petycje. Obrady są jawne, ale rzadko ktoś ich słucha, zwłaszcza spoza krasnoludów.\n\nObcy z Martwych Wrót i nieliczni z Fortecy nie mają żadnego wpływu na losy miasta.\n\nKról występuje w książce także jako **Thordin**.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 18
-      }
+      { "src": "azgal2", "page": 18 }
     ],
-    "see": [
-      "azgal2-prawo",
-      "azgal2-bastion"
-    ]
+    "see": ["azgal2-prawo", "azgal2-bastion"]
   },
   {
     "id": "azgal2-bastion",
     "title": "Bastion",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "miasto",
-      "krasnoludy",
-      "rody",
-      "straż"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["miasto", "krasnoludy", "rody", "straż"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Skalf postawił kasztel dokładnie tam, gdzie wyszedł spod ziemi po zabiciu Grauga. Twierdza stoi na wschód od Smoczej Bramy, a na północ od nich leży Bastion: rezydencje szlacheckich rodów. To najbezpieczniejsza dzielnica, gęsto patrolowana przez Prawodawców. Siedziby ma tu pięć najważniejszych klanów, reszta domów należy do mniej znaczących, ale bogatych rodów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 19
-      }
+      { "src": "azgal2", "page": 19 }
     ],
-    "see": [
-      "azgal2-forteca-skalfa",
-      "azgal2-rady-miasta"
-    ]
+    "see": ["azgal2-forteca-skalfa", "azgal2-rady-miasta"]
   }
 ]

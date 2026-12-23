@@ -4,48 +4,26 @@
     "title": "Górnictwo w ruinach – szukanie złóż",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "górnictwo",
-      "skarby",
-      "podziemia",
-      "krasnoludy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["górnictwo", "skarby", "podziemia", "krasnoludy"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test rzemiosła (górnictwo), potem Bardzo Trudny (−30)" },
     "summary": "Karak Azgal słynęło z bogactwa złóż, ale po upadku kopalnie ogołocono. Nowe żyły leżą najpłycej na **trzecim poziomie** (dwa pierwsze wyczyściły pokolenia górników).\n\n1. **Wybór miejsca:** 1k10 dni badania ruin i skał, potem Test Rzemiosła (Górnictwo). Porażka: szukaj gdzie indziej od nowa.\n2. **Poszukiwanie:** 1k10 dni przeszukiwania obszaru, potem Bardzo Trudny (−30) Test Rzemiosła (Górnictwo). Sukces to pokłady kamieni szlachetnych; po porażce można próbować następnego dnia.\n3. **Wydobycie:** 2k10 dni na dotarcie do złoża i usunięcie skał.\n4. **Wywóz:** krasnoludy pilnują wynoszenia większych ilości kamieni; po wykryciu konfiskują dobra i przejmują wydobycie.\n\nRodzaj i ilość kamieni ustala MG. Trzeba też liczyć się z mieszkańcami podziemi.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 44
-      }
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "test rzemiosła (górnictwo), potem Bardzo Trudny (−30)"
-    }
+      { "src": "azgal2", "page": 44 }
+    ]
   },
   {
     "id": "azgal2-tunele-istot",
     "title": "Ruiny – tunele drążone przez potwory",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "podziemia",
-      "ruiny",
-      "jaskinie"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["podziemia", "ruiny", "jaskinie"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Jaskinie i tunele kopane przez skaveny, orków, gobliny i bestie są ciasne, kręte, przecinają się bez planu i omijają twardą skałę. Kopano je rękami, pazurami lub prymitywnymi narzędziami w miękkiej ziemi, często ku złożom. **Nawet lekkie drżenie może je zawalić:** pamiętaj o tym, gdy Bohaterowie czołgają się lub walczą w takim korytarzu.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 44
-      }
+      { "src": "azgal2", "page": 44 }
     ]
   },
   {
@@ -53,21 +31,12 @@
     "title": "Mapa Karak Azgal i rzeka lawy",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "podziemia",
-      "mapy",
-      "porady mg"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["podziemia", "mapy", "porady mg"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Mapa ruin to przekrój przez zbocze góry: kropkowane linie to pionowe sztolnie i schody między poziomami (ponad dziesięć poziomów). Nieopodal miasta płynie **rzeka lawy**. Ruiny są tak rozległe, że wielu części nie zbadano; mapa jest wzornikiem do własnych lokacji, który można dowolnie zmieniać.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 44
-      }
+      { "src": "azgal2", "page": 44 }
     ]
   },
   {
@@ -75,219 +44,111 @@
     "title": "Projektowanie własnych lokacji w Karak Azgal",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "porady mg",
-      "podziemia",
-      "kampania"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["porady mg", "podziemia", "kampania"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "1. **Gdzie są podziemia?** Od tego zależą istoty, zabudowa i nastrój. Płytko: solidna krasnoludzka robota, groźniejsze potwory dawno wybite; zostały szczury, snotlingi, nietoperze, pająki i czasem patrol orków lub nocnych goblinów.\n2. **Wielkość:** przy pierwszej przygodzie mało pomieszczeń. Rozrysuj na papierze w kratkę (1 kratka = 2×2 m). Sale krasnoludów mają proste ściany, wyrobiska to centralna sztolnia z odnogami (środkowy tunel przystosowany do transportu urobku), jaskinie są nieregularne i łukowate.\n3. **Połączenia:** szyby, krzyżujące się i biegnące nad sobą tunele, goblińskie korytarzyki wkute w krasnoludzkie chodniki.\n4. **Wystrój:** drzwi, bramy, posągi, sadzawki, fontanny, kapliczki, gruz. Gruz spowalnia, strzaskane kolumny osłaniają przed łucznikami. Szczegóły budują nastrój, ale nadmiar gubi graczy.\n5. **Logika:** potwory i otoczenie muszą do siebie pasować. Orki nie żyją „drzwi w drzwi” z mantikorą i zombi: plemię zajmuje kilka jaskiń, wódz największą ze skarbem, wojownicy czczą bożków, stoją straże. Siłacze, knuje, zębacze czy wywern wodza dodają smaku.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 44,
-        "pageEnd": 46
-      }
+      { "src": "azgal2", "page": 44, "pageEnd": 46 }
     ],
-    "see": [
-      "azgal2-tabele-spotkan"
-    ]
+    "see": ["azgal2-tabele-spotkan"]
   },
   {
     "id": "azgal2-poziom-pierwszy",
     "title": "Pierwszy poziom ruin",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "podziemia",
-      "ruiny"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["podziemia", "ruiny"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Tętni życiem i jest dla łowców skarbów bardzo niebezpieczny: mieszkańcy podziemi nauczyli się, że wyprawy to źródło jedzenia, niewolników i łupów. Na miejsce zabitych potworów przychodzą nowe.\n\n- **Pod Martwymi Wrotami:** dawna kopalnia, głównie jaskinie i chodniki z krasnoludzkimi komnatami. Złoża wyczerpane, zostały ślady kilofów.\n- **Pod Fortecą Skalfa:** głównie jaskinie i krasnoludzkie komnaty. Dla nie-krasnoludów jedyne legalne wejście to Studnia Zambora; Świątynia Przodków i gildia górników mają własne zejścia.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 45
-      }
+      { "src": "azgal2", "page": 45 }
     ],
-    "see": [
-      "azgal2-studnia-zambora",
-      "azgal2-palac-umarlych"
-    ]
+    "see": ["azgal2-studnia-zambora", "azgal2-palac-umarlych"]
   },
   {
     "id": "azgal2-tabele-spotkan",
     "title": "Spotkania w ruinach – liczba i istoty niezwykłe",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "przeciwnicy",
-      "podziemia"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["tabele losowe", "przeciwnicy", "podziemia"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Rzuć k100 na liczbę, potem na rodzaj w tabeli pasującej do rejonu (obok zielonoskórych raczej orki niż skaveny, przy cmentarzysku widma i ożywieńcy). Dla dwóch wrogich grup wybierz drugą z innej tabeli.\n\n| k100 | Liczba |\n|---|---|\n| 01–30 | pojedyncza istota |\n| 31–50 | pojedyncza, towarzysze obozują obok (wylosuj grupę, spotyka się jednego) |\n| 51–70 | grupa |\n| 71–80 | dwie sprzymierzone grupy (dwa rzuty w jednej tabeli) |\n| 81–90 | dwie wrogie grupy |\n| 91–98 | niezwykłe istoty |\n| 99 | rzuć dwa razy (przerzuć 99–00) |\n| 00 | rzuć trzy razy (przerzuć 99–00) |\n\n**Istoty niezwykłe**\n\n| k100 | Istota | Grupa | Trudność zabicia |\n|---|---|---|---|\n| 01–05 | Krwiopuszcz Khorna | 1k10/2 | duża |\n| 06–10 | Pająk jaskiniowy | – | bardzo duża |\n| 11–15 | Demonetka Slaanesha | 1k10/2 | duża |\n| 16–20 | Smoczy ogr | 01–50: 2; 51–70: 3 siłaczy (3 rozw.); 71–90: 4 (6 rozw.); 91–00: 5 (12 rozw.) | duża |\n| 21–60 | Olbrzymie szczury | 1k10, 2k10, 3k10, 4k10 (po 20%: 01–80); 81–90: 5k10; 91–00: 10k10 | mała |\n| 61–80 | Olbrzymi pająk | 01–30: 2; 31–50: 3; 51–70: 4; 71–80: 5; 81–90: 8; 91–00: 1k10+5 | duża |\n| 81–85 | Strachulec Tzeentcha | 1k10/2 | duża |\n| 86 | Hydra | – | bardzo duża |\n| 87–90 | Zębacz olbrzymi | – | bardzo duża |\n| 91–95 | Siewca zarazy Nurgla | 1k10/2 | duża |\n| 96–98 | Czerw skalny | – | bardzo duża |\n| 99–00 | Wywern nielot | – | bardzo duża |\n\n„Rozw.” to liczba rozwinięć z 2 ed.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 45,
-        "pageEnd": 47
-      }
+      { "src": "azgal2", "page": 45, "pageEnd": 47 }
     ],
-    "see": [
-      "azgal2-tabela-zielonoskorzy",
-      "azgal2-tabela-intruzi",
-      "azgal2-tabela-nieumarli",
-      "azgal2-tabela-skaveny",
-      "azgal2-pajak-jaskiniowy",
-      "azgal2-zebacz-olbrzymi",
-      "azgal2-czerw-skalny",
-      "azgal2-wywern-nielot"
-    ]
+    "see": ["azgal2-tabela-zielonoskorzy", "azgal2-tabela-intruzi", "azgal2-tabela-nieumarli", "azgal2-tabela-skaveny", "azgal2-pajak-jaskiniowy", "azgal2-zebacz-olbrzymi", "azgal2-czerw-skalny", "azgal2-wywern-nielot"]
   },
   {
     "id": "azgal2-tabela-zielonoskorzy",
     "title": "Spotkania w ruinach – zielonoskórzy",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "zielonoskórzy",
-      "przeciwnicy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["tabele losowe", "zielonoskórzy", "przeciwnicy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "| k100 | Istota (trudność) | Grupa (rzut k100) |\n|---|---|---|\n| 01–05 | Czarny ork (znaczna) | 01–20: 1k10; 21–40: +1k10/5 siłaczy (3 rozw.); 41–60: 1k10+2 i 1k10/5 siłaczy (6 rozw.); 61–80: 1k10+5, 1k10/2 siłaczy (6 rozw.), 1 wódz (3 rozw.); 81–00: 1k10+5, 1k10 siłaczy (6 rozw.), 1 wódz (6 rozw.) |\n| 06–20 | Ork (przeciętna) | 01–20: 1k10; 21–40: 1k10 i 1k10/5 czarnych orków; 41–60: 1k10+2 i 1k10/5 czarnych; 61–80: 1k10+5, 1k10/2 siłaczy (3 rozw.), 1 siłacz czarnych orków (3 rozw.); 81–00: 2k10, 1k10 siłaczy (3 rozw.), 1 siłacz czarnych (6 rozw.) |\n| 21–30 | Olbrzymi szczur (mała) | 1k10, 2k10, 3k10, 4k10 (po 20%: 01–80); 81–90: 5k10; 91–00: 10k10 |\n| 31–40 | Olbrzymi pająk (duża) | 01–30: 2; 31–50: 3; 51–70: 4; 71–80: 5; 81–90: 8; 91–00: 1k10+5 |\n| 41–60 | Nocny goblin (mała/niewielka) | 01–10: 1k10/2; 11–20: 1k10+1; 21–30: 1k10/2 + 1k10/5 fanatyków; 31–40: 1k10+2 + 1k10/5 fan.; 41–50: 1k10+2, 1k10/5 knujów (3), 1k10/5+1 fan.; 51–60: 1k10+3, 1k10/5+2 knujów (3), 1k10/5+1 fan.; 61–70: 1k10+6, 1k10/2 knujów (6), 1k10/+2 fan.; 71–80: 2k10, 1k10/2+1 knujów (6), 1k10/2+1 fan.; 81–90: 2k10+5, 1k10 knujów (6), 1k10/2+2 fan.; 91–00: 3k10, 1k10 knujów (12), 1k10 fan. |\n| 61–70 | Fanatyk nocnych goblinów (niewielka) | 2k10 |\n| 71–80 | Zębacz (znaczna) | 01–30: 1k10/5+1; 31–60: 1k10/2; 61–90: 1k10/2 i 1k10 poganiaczy; 91–00: 1k10 |\n| 81–95 | Snotling (bardzo mała) | 1k10 do 5k10 (po 20%) |\n| 96–00 | Wąż kameleon (przeciętna) | 1k10/2 |\n\nW nawiasach po knujach: rozwinięcia z 2 ed.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 47,
-        "pageEnd": 48
-      }
+      { "src": "azgal2", "page": 47, "pageEnd": 48 }
     ],
-    "see": [
-      "azgal2-tabele-spotkan",
-      "azgal2-waz-kameleon"
-    ]
+    "see": ["azgal2-tabele-spotkan", "azgal2-waz-kameleon"]
   },
   {
     "id": "azgal2-tabela-intruzi",
     "title": "Spotkania w ruinach – intruzi",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "przeciwnicy",
-      "mutanci"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["tabele losowe", "przeciwnicy", "mutanci"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "| k100 | Istota | Grupa | Trudność zabicia |\n|---|---|---|---|\n| 01–10 | Mantikora | – | przeciętna |\n| 11–30 | Mutant | 01–20: 1k10; 21–40: 1k10+5; 41–60: 2k10; 61–80: 2k10+5; 81–00: 3k10 | niewielka |\n| 31–35 | Ogr | 1k10/5 | duża |\n| 36–45 | Troll | 01–33: 1k10/5; 34–66: 1k10/5+1; 67–99: 1k10/5 siłaczy (6 rozw.); 00: 1k10/5 siłaczy (12 rozw.) | duża |\n| 46–65 | Drużyna awanturników | czworo | różna |\n| 66–85 | Oprych z Martwych Wrót (zbir) | 1k10/2 | różna |\n| 86–95 | Kislevski najemnik Markowa | – | znaczna |\n| 96–00 | Bractwo Rozszczepionej Brody | – | duża |",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 48
-      }
+      { "src": "azgal2", "page": 48 }
     ],
-    "see": [
-      "azgal2-awanturnicy",
-      "azgal2-bractwo-brody",
-      "azgal2-profil-najemnik-markowa",
-      "azgal2-tabele-spotkan"
-    ]
+    "see": ["azgal2-awanturnicy", "azgal2-bractwo-brody", "azgal2-profil-najemnik-markowa", "azgal2-tabele-spotkan"]
   },
   {
     "id": "azgal2-tabela-nieumarli",
     "title": "Spotkania w ruinach – zjawy, padlinożercy i ożywieńcy",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "nieumarli",
-      "przeciwnicy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["tabele losowe", "nieumarli", "przeciwnicy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "| k100 | Istota (trudność) | Grupa |\n|---|---|---|\n| 01–05 | Upiorna płaczka (znaczna) | 01–40: 2; 41–50: 1k10/2; 51–70: 1k10/2+1; 71–90: 1k10/2+2; 91–00: 1k10/2+3 |\n| 06–25 | Ghul (przeciętna) | 01–30: 1k10/2+2; 31–60: 1k10/2+3; 61–00: 1k10/2+4 |\n| 26–40 | Olbrzymi szczur (mała) | 1k10 do 4k10 (po 20%); 81–90: 5k10; 91–00: 10k10 |\n| 41–50 | Olbrzymi pająk (duża) | 01–30: 2; 31–50: 3; 51–70: 4; 71–80: 5; 81–90: 8; 91–00: 1k10+5 |\n| 51–60 | Szkielet (niewielka) | 01–20: 1k10/5+2; 21–40: 1k10/2+2; 41–60: 1k10+2; 61–80: 1k10+5; 81–90: 2k10; 91–00: 3k10 |\n| 61–65 | Duch (przeciętna) | 1k10/5+2 |\n| 66–70 | Poltergeist (niewielka) | 1k10/5+3 |\n| 71 | Zjawa (duża) | 1k10/5 |\n| 72–77 | Upiór (znaczna) | 01–33: 1k10/2; 34–66: 1k10/2+2; 67–99: 1k10/2+4; 00: 1k10+4 |\n| 78–88 | Widmo (duża) | 01–33: 1k10/5; 34–66: 1k10/5+1; 67–99: 1k10/5+2; 00: 1k10/5+3 |\n| 89–00 | Zombi (mała) | 01–20: 1k10; 21–40: 1k10+5; 41–60: 2k10; 61–80: 2k10+5; 81–00: 3k10 |",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 48,
-        "pageEnd": 49
-      }
+      { "src": "azgal2", "page": 48, "pageEnd": 49 }
     ],
-    "see": [
-      "azgal2-tabele-spotkan"
-    ]
+    "see": ["azgal2-tabele-spotkan"]
   },
   {
     "id": "azgal2-tabela-skaveny",
     "title": "Spotkania w ruinach – skaveni",
     "category": "lore",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "skaveni",
-      "przeciwnicy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["tabele losowe", "skaveni", "przeciwnicy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "| k100 | Istota (trudność) | Grupa |\n|---|---|---|\n| 01–40 | Olbrzymi szczur (mała) | 1k10 do 4k10 (po 20%); 81–90: 5k10; 91–00: 10k10 |\n| 41–80 | Klanbrat (niewielka) | 01–30: 1k10/5; 31–50: 1k10/2; 51–80: 1k10; 81–00: 1k10+5 |\n| 81–86 | Posłaniec nocy klanu Eshin (przeciętna) | 01–30: 1k10/5; 31–50: 1k10/2; 51–80: 1k10 i 1k10/2 knujów (3 rozw.); 81–00: 1k10+5 i 1k10/2 knujów (6 rozw.) |\n| 87–91 | Poganiacz klanu Moulder (mała/duża) | 01–30: 1k10/5; 31–50: 1k10/5 i 1 szczurogr; 51–80: 1k10/2 i 1k10/5 szczurogrów; 81–00: 1k10 i 1k10/5 szczurogrów |\n| 92–95 | Harcownik klanu Skryre (niewielka) | 01–30: 1k10/2; 31–50: 1k10; 51–80: 1k10 knujów (3 rozw.); 81–00: 1k10+5 knujów (6 rozw.) |\n| 96–00 | Czciciel zarazy klanu Pestilens (przeciętna) | 01–30: 1k10/5; 31–50: 1k10/2; 51–80: 1k10 i szaman (3 rozw.); 81–00: 1k10+5 i szaman (9 rozw.) |\n\nSzaman Pestilens to zwykły szaman, ale czaruje z Tradycji Ognia zamiast Duchów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 49,
-        "pageEnd": 50
-      }
+      { "src": "azgal2", "page": 49, "pageEnd": 50 }
     ],
-    "see": [
-      "azgal2-tabele-spotkan"
-    ]
+    "see": ["azgal2-tabele-spotkan"]
   },
   {
     "id": "azgal2-awanturnicy",
     "title": "Drużyna awanturników spotykana w ruinach",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "bn",
-      "łowcy",
-      "zaczepki-przygod"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["bn", "łowcy", "zaczepki-przygod"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Czworo poszukiwaczy skarbów, przyjaznych lub wrogich zależnie od okoliczności; przy samotnym spotkaniu wybierz jedno z nich.\n\n- **Gimnir Okamirson**, krasnoludzki Zabójca: ciąży na nim hańba. W czasie orczego najazdu zawahał się i przez to zginęli jego rodzina, ukochani i wielu niewinnych. Na samą myśl wpada we wściekłość popychającą do samobójczych czynów.\n- **Istilam Morska Mgła**, elfi czarodziej z Marienburga, czwarty syn drobnego kupca. Uczył się u wędrownego Mistrza Wiedzy, po jego śmierci ruszył z Kurtem zgłębiać **Chamon**.\n- **Kurt Steiner** z Altdorfu, przezwany „Lewak” od potężnego lewego sierpowego, były gladiator o paskudnym charakterze.\n- **Wulf Altmann:** jako 9-latek ukradł świnię, jako 11-latek konia, dwa lata później serce i cnotę córki gospodarza Brauna. Jako banita uciekł do Drakwaldu, gdzie zaprzyjaźnił się z Gimnirem; potem dołączyli do Kurta i Istilama.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 52,
-        "pageEnd": 53
-      }
+      { "src": "azgal2", "page": 52, "pageEnd": 53 }
     ],
-    "see": [
-      "azgal2-profil-gimnir",
-      "azgal2-profil-istilam",
-      "azgal2-profil-kurt",
-      "azgal2-profil-wulf"
-    ]
+    "see": ["azgal2-profil-gimnir", "azgal2-profil-istilam", "azgal2-profil-kurt", "azgal2-profil-wulf"]
   }
 ]

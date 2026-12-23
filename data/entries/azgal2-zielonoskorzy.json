@@ -4,328 +4,163 @@
     "title": "Karak Azgal – zielonoskórzy pod twierdzą",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "zielonoskórzy",
-      "polityka"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["zielonoskórzy", "polityka"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "To zielonoskórzy walnie przyczynili się do upadku miasta, a krasnoludy nigdy im tego nie wybaczą: kupcy z Fortecy Skalfa wciąż sowicie płacą za głowy orków i goblinów wyniesione z głębin. Mimo to w podziemiach aż się od nich roi.\n\nWiększość tworzy małe bandy pod wodzem lub szamanem, które urządzają podjazdy i napadają na poszukiwaczy. Dwie najważniejsze:\n\n- **Plemię Czarnego Kła** – orki w dawnej faktorii klanu Skorrun; od sąsiednich trolli rzecznych dzieli je tylko kruchy spokój.\n- **Żółte Ślepia** – nocne gobliny z trzeciego poziomu ruin, ze stadami jaskiniowych zębaczy.\n\nW głębinach żyje też wiele plemion nocnych goblinów bez przywódcy, które trwają dzięki łutowi szczęścia, póki drapieżnik ich nie pożre lub nie zniewoli.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 98,
-        "pageEnd": 110
-      }
+      { "src": "azgal2", "page": 98, "pageEnd": 110 }
     ],
-    "see": [
-      "azgal2-czarny-kiel",
-      "azgal2-zolte-slepia",
-      "stwor-gobliny"
-    ]
+    "see": ["azgal2-czarny-kiel", "azgal2-zolte-slepia", "stwor-gobliny"]
   },
   {
     "id": "azgal2-czarny-kiel",
     "title": "Plemię Czarnego Kła – orki w faktorii Skorrun",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "zielonoskórzy",
-      "polityka",
-      "spaczeń"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["zielonoskórzy", "polityka", "spaczeń"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Powstało przed dziesięcioleciami na Złych Ziemiach, gdy kilka band zjednoczył wódz Urgok o zepsutych, czarnych kłach. Z szacunku wojownicy czernią własne do dziś. Żądny skarbów Urgok poprowadził ich do Smoczej Skały.\n\nObecny wódz, **Gorgal Żelazna Stopa**, nie dba o łupy, tylko o walkę. Jego wojownicy odkryli jaskinię pełną spaczenia, a bystry szaman **Wingnot** namówił go do handlu ze skavenami z klanu Skreet: kamień za potężną broń. Gorgal chce ją wypróbować na twórcach, a potem uderzyć na miasto na powierzchni. Na razie wysyła oddziały, by sprawdzały czujność krasnoludów.\n\nSiedzibą jest ufortyfikowana faktoria krasnoludzkiego klanu kupieckiego Skorrun ze źródłem czystej wody.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 98,
-        "pageEnd": 99
-      }
+      { "src": "azgal2", "page": 98, "pageEnd": 99 }
     ],
-    "see": [
-      "azgal2-profil-gorgal",
-      "azgal2-profil-wingnot",
-      "azgal2-siedziba-czarnego-kla",
-      "azgal2-orkowie-wymiana",
-      "azgal2-skreet"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-gorgal", "azgal2-profil-wingnot", "azgal2-siedziba-czarnego-kla", "azgal2-orkowie-wymiana", "azgal2-skreet"]
   },
   {
     "id": "azgal2-siedziba-czarnego-kla",
     "title": "Siedziba Czarnego Kła – schody, świątynia i kwatery (A–5)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "zielonoskórzy",
-      "podziemia",
-      "skarby",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["zielonoskórzy", "podziemia", "skarby", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "- **A. Wielkie schody** (14 m) nad przepaścią, czterech strażników i beczki z kamieniami. Beczka: Problematyczny (−10) Test Uniku albo trafienie o Obrażeniach +3, potem drugi Test lub upadek w przepaść (ostatnia szansa: Test Siły); stoczenie po stopniach: Trudny (−20).\n- **B. Winda** – orki wspinają się po linach; na dole dwa zębacze, drzwi zaryglowane (Trudny (−20) Test Siły).\n- **1. Świątynia** dawnej Valayi z błotnymi figurami Gorka i Morka. 50% szans na Wingnota przy ofierze; tu jego czary dostają **+1 PS**.\n- **2. Komnata szamana** (zamek Problematyczny (−10)): „Sztuka splatania Eteru” Klausa Schwarzhelma (300 zk; tydzień nauki i Test Inteligencji: +5 do Splatania i Wykrywania), skarbczyk z 10 klejnotami po 1k10×5 zk i 85 zk.\n- **3–4. Uczniowie i strzelcy** – klejnoty za 66 zk, monety 15 i 25 zk.\n- **5. „Wielkie chopy”** – 12 najsilniejszych orków, 14 klejnotów po 1k10×5 zk.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 99,
-        "pageEnd": 103
-      }
+      { "src": "azgal2", "page": 99, "pageEnd": 103 }
     ],
-    "see": [
-      "azgal2-czarny-kiel",
-      "azgal2-siedziba-czarnego-kla-glebiny",
-      "stwor-orki",
-      "stwor-zebacze-jaskiniowe"
-    ],
-    "spoiler": true
+    "see": ["azgal2-czarny-kiel", "azgal2-siedziba-czarnego-kla-glebiny", "stwor-orki", "stwor-zebacze-jaskiniowe"]
   },
   {
     "id": "azgal2-siedziba-czarnego-kla-glebiny",
     "title": "Siedziba Czarnego Kła – spaczeń, sala biesiadna i więzienie (6–18)",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "zielonoskórzy",
-      "spaczeń",
-      "skarby",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["zielonoskórzy", "spaczeń", "skarby", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "- **6. Spaczeniowa jaskinia** lśni zielono; dwa zębacze łaszą się tylko do Wingnota. Zabrany odłamek: co dzień Test Odporności albo mutacja.\n- **7–10. Zbrojownia, goblińscy słudzy, zejście do wody** (malunek ostrzega przed trollami) i **zagroda** zębaczy.\n- **11. Wielka Sala** z głowami ogra, człowieka, krasnoluda, trolla i elfa nad tronem. Po udanej wymianie Gorgal próbuje pistolet na kucharzu, broń urywa mu ramię, plemię pogrąża się w anarchii, a po tygodniu nowy wódz uderza na skaveny.\n- **12–15. Chłodnia** z runami mrozu (dwa zamarznięte trupy), kuchnia, koszary 30 wojowników.\n- **16–17. Komnata wodza i skarbiec** (tajne przejście, Trudny (−20) Test Percepcji): nieoszlifowane klejnoty po 1k10 zk i skrzynie z krasnoludzką biżuterią za 400 zk.\n- **18. Więzienie** – 10 jeńców (4 krasnoludów, 4 ludzi, elf, niziołek): sojusznicy, nowe postacie albo nagroda od rodzin.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 103,
-        "pageEnd": 107
-      }
+      { "src": "azgal2", "page": 103, "pageEnd": 107 }
     ],
-    "see": [
-      "azgal2-czarny-kiel",
-      "azgal2-profil-gorgal",
-      "azgal2-siedziba-czarnego-kla",
-      "azgal2-czarny-staw"
-    ],
-    "spoiler": true
+    "see": ["azgal2-czarny-kiel", "azgal2-profil-gorgal", "azgal2-siedziba-czarnego-kla", "azgal2-czarny-staw"]
   },
   {
     "id": "azgal2-czarny-staw",
     "title": "Czarny Staw – zbiornik Skorrunów i trolle rzeczne",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "zielonoskórzy",
-      "trolle",
-      "woda",
-      "krasnoludy",
-      "podziemia"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["zielonoskórzy", "trolle", "woda", "krasnoludy", "podziemia"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Ród Skorrun powiększył podziemne jezioro w wielki zbiornik wody na czas oblężenia: zatamował strumienie, poszerzył jaskinię, zostawił kolumny i ponownie ją zalał. Po upadku miasta straże znikły i zagnieździło się tu plemię trolli rzecznych.\n\nWoda ma 7 m głębokości i jest lodowata. Z nabrzeża (schody, dwa pomosty, koślawa, ale sprawna łódź orków) płynie się na dwie wyspy z pięcioma i siedmioma trollami (25% szans spotkania w wodzie).\n\n**Ugma**, wódz o niezwykłej jak na trolla bystrości (wpływ spaczenia), odmówił Gorgalowi wojowania. Lubi zaskoczyć ofiarę przemową w jej języku i namawia śmiałków, by „wyzwolili” trolle od orków, choć orki nie mają nad nimi władzy.\n\n**Skarby:** 200 zk, 5 pereł po 40 zk, 500 starych krasnoludzkich złociszy, 2 spinele po 250 zk, 500 s.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 107,
-        "pageEnd": 110
-      }
+      { "src": "azgal2", "page": 107, "pageEnd": 110 }
     ],
-    "see": [
-      "azgal2-profil-ugma",
-      "azgal2-czarny-kiel",
-      "stwor-trolle"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-ugma", "azgal2-czarny-kiel", "stwor-trolle"]
   },
   {
     "id": "azgal2-zolte-slepia",
     "title": "Żółte Ślepia – plemię nocnych goblinów",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "zielonoskórzy",
-      "polityka"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["zielonoskórzy", "polityka"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Bystry szaman **Zgrzytak** znalazł plemieniu kryjówkę na trzecim poziomie ruin: wielką, porosłą grzybami jaskinię, gdzie nie brak wody i jedzenia. Po drodze gobliny schwytały i oswoiły stada jaskiniowych zębaczy, z którymi wyprawiają się po skarby.\n\nWejścia pilnuje zębacz olbrzymi **Bijak**; od jego wielkich żółtych oczu plemię wzięło nazwę i znak malowany na ubraniach i tarczach. Liczy 60+1k10 nocnych goblinów. Zgrzytak nie ma wielkich ambicji, choć chętnie powiększyłby skarbiec, i wysyła łowców po świeże mięso dla Bijaka.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 110
-      }
+      { "src": "azgal2", "page": 110 }
     ],
-    "see": [
-      "azgal2-profil-zgrzytak",
-      "azgal2-profil-bijak",
-      "azgal2-siedziba-zoltych-slepi"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-zgrzytak", "azgal2-profil-bijak", "azgal2-siedziba-zoltych-slepi"]
   },
   {
     "id": "azgal2-siedziba-zoltych-slepi",
     "title": "Siedziba Żółtych Ślepi – wejścia i jaskinie",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "zielonoskórzy",
-      "pułapki",
-      "skarby",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["zielonoskórzy", "pułapki", "skarby", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "- **Rampa:** stroma (bieg wymaga Problematycznego (−10) Testu Atletyki); na dole siedmiu strażników, dwóch fanatyków po grzybkach i sieci.\n- **Sztolnia:** 40 m (wspinaczka Problematyczna (−10)), wylot 15 m nad podłogą; cztery zębacze czekają, aż intruzi zejdą.\n- **Skakuny, snotlingi** (50–60 niewolników), **leże** i **zagroda** z 10 zębaczami, które gobliny wypuszczają na wroga. Poganiacze mają długie szturchacze (+25 do kierowania zębaczem).\n- **Grzybiarnia:** grzybki Szalonego Kapelusznika i krasnoludzka gorczyca, po 2k10 porcji (rozpoznanie: Problematyczny (−10) Test). W walce każdy wyraźnie chybiony cios trąca purchawkę: chmura 3 m, Test Odporności albo utrata przytomności na 1k10 Rund.\n- **Legowisko Bijaka** (zamek Problematyczny (−10)).\n- **Komnata Zgrzytaka:** pod futrami skrytka (Problematyczny (−10)): 150 zk, 310 s, 2 złote bransolety, 100 starych koron, rubin 500 zk, diament 250 zk.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 110,
-        "pageEnd": 115
-      }
+      { "src": "azgal2", "page": 110, "pageEnd": 115 }
     ],
-    "see": [
-      "azgal2-zolte-slepia",
-      "azgal2-kostur-gorka",
-      "azgal2-gorczyca",
-      "stwor-gobliny",
-      "stwor-snotlingi",
-      "stwor-zebacze-jaskiniowe"
-    ],
-    "spoiler": true
+    "see": ["azgal2-zolte-slepia", "azgal2-kostur-gorka", "azgal2-gorczyca", "stwor-gobliny", "stwor-snotlingi", "stwor-zebacze-jaskiniowe"]
   },
   {
     "id": "azgal2-bestia-pogrzebanie",
     "title": "Bestia Chaosu i pogrzebana żyła gromrilu",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "krasnoludy",
-      "historia",
-      "potwory",
-      "legendy"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "historia", "potwory", "legendy"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Krasnoludy kopały coraz głębiej, aż na dnie najgłębszego szybu znalazły fantastycznie bogate złoże gromrilu, a potem bestię: trzy głowy, sześć macek, skóra twarda jak stal. Wojownicy wysłani przeciw niej nie wracali, a potwór zaczął nawiedzać dolne poziomy miasta.\n\nOcalił je desperacki plan: oddział samobójców zwabił bestię w głąb, a górnicy wysadzili zejście, grzebiąc potwora razem z rudą. Kolejne wyprawy po gromril nie wróciły.\n\nDziś prawie nikt o potworze nie pamięta. Starszyzna klanów patrzy przez palce na wydobycie, wiedząc, że zew gromrilu ktoś w końcu usłucha. Legendę można sobie przypomnieć Trudnym (−20) Testem Wiedzy o krasnoludach; wypytanie o nią to Bardzo Trudny (−30) Test Plotkowania.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 116,
-        "pageEnd": 118
-      }
+      { "src": "azgal2", "page": 116, "pageEnd": 118 }
     ],
-    "see": [
-      "azgal2-leze-bestii",
-      "azgal2-bestia-chaosu",
-      "azgal2-swiatynia-slaanesha"
-    ],
-    "spoiler": true
+    "see": ["azgal2-leze-bestii", "azgal2-bestia-chaosu", "azgal2-swiatynia-slaanesha"]
   },
   {
     "id": "azgal2-leze-bestii",
     "title": "Leże Bestii Chaosu",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "potwory",
-      "podziemia",
-      "skarby",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["potwory", "podziemia", "skarby", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Naturalne jaskinie poniżej najniższych poziomów miasta przy dwóch żyłach gromrilu. Korytarz długi na 200 m jest zbyt wąski, by Bestia nim wypełzła.\n\nWejście prowadzi do groty o średnicy 24 m, 7 m poniżej otworu: ostre głazy, stalaktyty, świecące porosty i grzyby, na kamieniach ślady szponów. Odchodzi stąd pięć korytarzy po ponad 12 m szerokości. Bestia krąży nieustannie, a śpi tylko przy gromrilu; zaatakowana walczy do śmierci.\n\n**Nagroda:** kto zabije potwora i po cichu wydobędzie rudę, zostanie niewyobrażalnie bogaty. Można też umówić się z krasnoludami na jednorazową sowitą zapłatę. Hojny MG dorzuca skarby z tabel dla bardzo trudnych przeciwników, po losowaniu na każdego bohatera.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 118
-      }
+      { "src": "azgal2", "page": 118 }
     ],
-    "see": [
-      "azgal2-bestia-chaosu",
-      "azgal2-bestia-pogrzebanie"
-    ],
-    "spoiler": true
+    "see": ["azgal2-bestia-chaosu", "azgal2-bestia-pogrzebanie"]
   },
   {
     "id": "azgal2-swiatynia-slaanesha",
     "title": "Świątynia Slaanesha w głębinach",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "kulty",
-      "magia chaosu",
-      "krasnoludy",
-      "spaczeń",
-      "przygody"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "spoiler": true,
+    "tags": ["kulty", "magia chaosu", "krasnoludy", "spaczeń", "przygody"],
+    "places": ["karak-azgal"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test SW Wymagający (−10) i Bardzo Trudny (−30); 2 Punkty Obłędu; ołtarz Wt 5, Żyw 25" },
     "summary": "Źródło zepsucia sączącego się na wyższe poziomy. Trzej górnicy opętani gorączką gromrilu zbudowali kaplicę Księcia Chaosu, złożyli w ofierze wielu krewniaków i w tej samej chwili zawalili zejście, grzebiąc rudę, Bestię i siebie. Zjadali się nawzajem, aż Chaos zlepił ich w **plugastwo**. Po wiekach wstrząsy otworzyły tunele, a dręczony snami Hegakin dotknął ołtarza. Tak narodził się kult Gorlaza Złotego.\n\nO świątyni wiedzą Hegakin i Elgrom (50% szans, że jeden z nich tu jest, 20%, że obaj); szuka jej Aluthra.\n\n- **Korytarz** cuchnie i pokrywa go zakrzepła krew. Plugastwo atakuje obcych; bryłka gromrilu je przekupuje.\n- **Ołtarz:** klęczący krasnolud wśród żył spaczenia. W promieniu 4 m Problematyczny (−10) Test SW albo podejście; potem Bardzo Trudny (−30), inaczej dotyk: mutacja, 2 Punkty Zepsucia i służba Slaaneshowi.\n- Ołtarz (Wytrzymałość 5, Żywotność 25) tryska krwią (Test Grozy); po zniszczeniu spaczeń gaśnie.\n\n**Uwaga dla MG:** kto nie chce drużyny mutantów, niech nie pozwala jej tu trafić.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 118,
-        "pageEnd": 119
-      }
+      { "src": "azgal2", "page": 118, "pageEnd": 119 }
     ],
-    "see": [
-      "azgal2-plugastwo-slaanesha",
-      "azgal2-sztylet-ofiarny",
-      "azgal2-bestia-pogrzebanie"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "test SW Wymagający (−10) i Bardzo Trudny (−30); 2 Punkty Obłędu; ołtarz Wt 5, Żyw 25"
-    },
-    "spoiler": true
+    "see": ["azgal2-plugastwo-slaanesha", "azgal2-sztylet-ofiarny", "azgal2-bestia-pogrzebanie"]
   },
   {
     "id": "azgal2-licencja",
     "title": "Karak Azgal – licencja poszukiwacza (tekst dla graczy)",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "prawo",
-      "podatki",
-      "prowadzenie gry"
-    ],
-    "places": [
-      "karak-azgal"
-    ],
+    "tags": ["prawo", "podatki", "prowadzenie gry"],
+    "places": ["karak-azgal"],
     "groups": [],
     "summary": "Handout do wręczenia graczom. Treść dokumentu w skrócie:\n\n- Po uiszczeniu opłat okaziciel ma przywilej, nadany przez władcę miasta i dowódcę Prawodawców, szukania skarbów w Karak Azgal zgodnie z prawem.\n- Licencję trzeba bez zwłoki okazać po wyjściu z ruin; odmowa to konfiskata wszystkiego, co się wynosi, i nie krócej niż dzień w areszcie.\n- Nie można jej przekazać innej osobie.\n- Nie zwalnia z żadnych podatków, myt, opłat ani taryf od wynoszonych kosztowności.\n- Posługujący się fałszywą licencją są ścigani z całą surowością, a konsekwencje zapisano w Wielkiej Księdze Prawodawców.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 120
-      }
+      { "src": "azgal2", "page": 120 }
     ],
-    "see": [
-      "azgal2-oplaty-i-podatki"
-    ]
+    "see": ["azgal2-oplaty-i-podatki"]
   }
 ]

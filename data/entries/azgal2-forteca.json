@@ -4,160 +4,83 @@
     "title": "Forteca Skalfa – kasztel władcy",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "krasnoludy",
-      "prawo",
-      "więzienie",
-      "sąd i kara"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["krasnoludy", "prawo", "więzienie", "sąd i kara"],
+    "places": ["forteca-skalfa"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test Nauki (prawo) Wymagający (−10)" },
     "summary": "Najwyższy budynek miasta (prawie 40 m), z własnym siedmiometrowym murem, bramami na wschód i zachód i dziewięciometrowym posągiem skrzydlatego smoka na szczycie. Należy do klanu Skalfa, który mieszka na górnych piętrach. Na parterze są Komnaty Rady i kwatera Prawodawców, w podziemiach więzienie. Jest tu też zejście do ruin, dostępne tylko za specjalnym pozwoleniem władcy.\n\n- Za dnia wstęp wolny dla załatwiających sprawy. Nocą bramy zamknięte, przy każdej 2 Prawodawców. Na dziedzińce nie wolno wnosić broni.\n- **Odwiedziny więźnia:** raz dziennie przez godzinę, 5 zk.\n- **Apelacja** od wyroku Prawodawców: 10 zk i udany Problematyczny (−10) Test Wiedzy (Prawo). Porażka to odrzucenie z uchybień formalnych. Po sukcesie dowódca Prawodawców przedstawia ją władcy w ciągu 1–3 tygodni (zależnie od PS). Władca zwykle ją odrzuca, bo Prawodawcy nie lubią niebezpiecznych precedensów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 20
-      }
+      { "src": "azgal2", "page": 20 }
     ],
-    "see": [
-      "azgal2-prawo",
-      "azgal2-ksiega-prawodawcow"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "test Nauki (prawo) Wymagający (−10)"
-    }
+    "see": ["azgal2-prawo", "azgal2-ksiega-prawodawcow"]
   },
   {
     "id": "azgal2-srebrna-fontanna-pomnik",
     "title": "Srebrna Fontanna i pomnik Skalfa",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "miasto",
-      "miejsca",
-      "plotki"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["miasto", "miejsca", "plotki"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "- **Srebrna Fontanna:** krasnoludzka rzeźba trzech ryb wyskakujących z jeziora, zasilana podziemnym źródłem. Często płomiennie kazi tu **Elgrom Smokobójca** z kultu Gorlaza, przeciągając możnych na swoją wiarę.\n- **Pomnik Skalfa Smokobójcy:** na dziewięciometrowym granitowym piedestale niemal dwa razy wyższy posąg bohatera z uniesionym toporem w jednej ręce i smoczym łbem w drugiej. Wieczorami czekają tu najbardziej znane i najdroższe kurtyzany. Dom schadzek jest po drugiej stronie ulicy, w „Nagrodzie Górnika”.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 20
-      }
+      { "src": "azgal2", "page": 20 }
     ],
-    "see": [
-      "azgal2-swiatynia-gorlaza",
-      "azgal2-nagroda-gornika"
-    ]
+    "see": ["azgal2-swiatynia-gorlaza", "azgal2-nagroda-gornika"]
   },
   {
     "id": "azgal2-klan-norgunson",
     "title": "Klan Norgunson i jego kopalnia",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "krasnoludy",
-      "rody",
-      "górnictwo",
-      "skaveni",
-      "zlecenia"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["krasnoludy", "rody", "górnictwo", "skaveni", "zlecenia"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Górniczy ród. Siedziba to charakterystyczny trzypiętrowy budynek z czerwonego marmuru z tarczą: oskard uderzający w kamień. Klan ma jedną z dwóch czynnych kopalń, pół kilometra na wschód od murów, bardzo dochodową (klejnoty i ruda żelaza).\n\n- Głowa: **Futin Norgunson**, potężny stuletni krasnolud z brodą owijaną w warkoczykach wokół ciała. Słynie z chutliwości: 30 legalnych potomków i co najmniej 10 nieślubnych. Mimo to ma mocną pozycję w Małej Radzie i szacunek w gildii górników.\n- Praca w kopalni płaci do **85 s tygodniowo**, bo skaveny, gobliny i gorsze istoty wdarły się do sztolni i wycinają nawet całe brygady. Napady są częstsze, niż klan przyznaje.\n- Brygadziści po cichu najmują „speców od mokrej roboty”. Klan płaci **10 s za ogon lub łeb** złego stwora wyniesiony z głębin, bo przestój kosztuje fortunę.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 20,
-        "pageEnd": 21
-      }
+      { "src": "azgal2", "page": 20, "pageEnd": 21 }
     ],
-    "see": [
-      "azgal2-gildia-gornikow"
-    ]
+    "see": ["azgal2-gildia-gornikow"]
   },
   {
     "id": "azgal2-klan-durgarson",
     "title": "Klan Durgarson",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "krasnoludy",
-      "rody",
-      "slaanesh"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["krasnoludy", "rody", "slaanesh"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Potomkowie jednego z najbliższych przyjaciół Skalfa, od początku uprzywilejowani. Dwupiętrowa siedziba z pielęgnowanym ogrodem na dachu; herb: kufer z wysypującymi się monetami.\n\nPlotka mówi o górach złota pod pałacem. W rzeczywistości ród popadł w lenistwo i dekadencję, a z majątku zostało kilka tysięcy zk, które topnieją przez zachcianki nestora.\n\nGłowa rodu, **Droglik Durgarson**, to opasły żarłok i pijak, noszony w lektyce, bo nie ustoi na nogach. Rzadko bywa w Małej Radzie. Niedawno nawrócił się na wiarę Gorlaza, a Elgrom kusi go coraz egzotyczniejszym jadłem i napitkiem i popycha ku Slaaneshowi.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 21
-      }
+      { "src": "azgal2", "page": 21 }
     ],
-    "see": [
-      "azgal2-kult-gorlaza-tajemnica",
-      "azgal2-elgrom"
-    ]
+    "see": ["azgal2-kult-gorlaza-tajemnica", "azgal2-elgrom"]
   },
   {
     "id": "azgal2-klan-rorganson",
     "title": "Klan Rorganson",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "krasnoludy",
-      "rody",
-      "wojsko"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["krasnoludy", "rody", "wojsko"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Ród wojowników, z którego pochodzi większość oficerów Karak Azgal. Trzypiętrowa siedziba z szarego gładkiego kamienia; herb: topór bojowy, powtórzony na blankach. Głowa rodu, kapitan **Kragdin Rorganson**, dowodzi obroną miasta i zasiada w Małej Radzie.\n\nWiększość członków chce odbudowy miasta krasnoludzkimi rękami i gardzi poleganiem na obcych, od których jedynie pobiera się podatki. Spora część klanu należy do **Bractwa Rozszczepionej Brody**.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 21
-      }
+      { "src": "azgal2", "page": 21 }
     ],
-    "see": [
-      "azgal2-kragdin",
-      "azgal2-bractwo-brody",
-      "azgal2-koszary"
-    ]
+    "see": ["azgal2-kragdin", "azgal2-bractwo-brody", "azgal2-koszary"]
   },
   {
     "id": "azgal2-klan-voragosdotr",
     "title": "Klan Voragosdotr",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "krasnoludy",
-      "rody",
-      "górnictwo",
-      "skarby"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["krasnoludy", "rody", "górnictwo", "skarby"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Ród, w którym **rządzą kobiety**. Dwupiętrowa siedziba w Bastionie. Majątek pochodzi z kopalni klejnotów, odkrytej wkrótce po odzyskaniu miasta, kilometr na wschód od murów. Strzegą jej najemni strażnicy rodu; nikt spoza klanu nie może tam wejść ani pracować (także jako ochrona). Złoża są uboższe niż dawne z Karak Izril, ale dają klanowi pozycję potentata na rynku klejnotów.\n\nMatrona **Faralina Voragosdotr** to starsza krasnoludka wzrostu poniżej metra, o błyskotliwym umyśle i harcie ducha. Regularnie bywa w Małej Radzie i należy do najtrzeźwiej myślących i najbardziej współczujących szlachciców.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 21
-      }
+      { "src": "azgal2", "page": 21 }
     ]
   },
   {
@@ -165,303 +88,154 @@
     "title": "Klan Damirson",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "krasnoludy",
-      "rody",
-      "runy"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["krasnoludy", "rody", "runy"],
+    "places": ["forteca-skalfa"],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test Nauki (runy) Wymagający (−10)" },
     "summary": "Słynni rzemieślnicy i kowale run, przybyli sto lat temu z Karaz-a-Karak; władca przyjął ich z otwartymi ramionami. Nigdy nie wyjawili, czemu się przenieśli. Niska siedziba z białego kamienia pokrytego runami: udany Problematyczny (−10) Test Wiedzy (Runy) ujawnia, że to znaki ochronne domostwa. Herb: młot nad kowadłem i osiem gwiazd Valayi.\n\nGłowa rodu, sędziwy kowal run **Rorantok Damirson**, łysy, z brodą w grubych warkoczach spiętych złotymi obręczami, prawie nie rozstaje się z gromrilowym napierśnikiem. W Małej Radzie zwykle milczy.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 21
-      }
+      { "src": "azgal2", "page": 21 }
     ],
-    "see": [
-      "azgal2-tajemnica-damirsonow"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "test Nauki (runy) Wymagający (−10)"
-    }
+    "see": ["azgal2-tajemnica-damirsonow"]
   },
   {
     "id": "azgal2-tajemnica-damirsonow",
     "title": "Tajemnica klanu Damirson",
     "category": "mg",
     "kind": "przygoda",
-    "tags": [
-      "chaos",
-      "rody",
-      "sekrety",
-      "zaczepki-przygod"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "spoiler": true,
+    "tags": ["chaos", "rody", "sekrety", "zaczepki-przygod"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Damirsonowie opuścili Karaz-a-Karak w skandalu, oskarżeni o czczenie bogów Chaosu. Jeden z kowali run został opętany przez **Khorna** i w morderczym szale zabił wielu pobratymców, zanim go powstrzymano. Zhańbiony ród znalazł schronienie dopiero w Karak Azgal.\n\nJeśli prawda o kulcie Gorlaza wyjdzie na jaw, Damirsonowie mocno poprą Bohaterów.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 21
-      }
+      { "src": "azgal2", "page": 21 }
     ],
-    "see": [
-      "azgal2-klan-damirson",
-      "azgal2-kult-gorlaza-tajemnica"
-    ],
-    "spoiler": true
+    "see": ["azgal2-klan-damirson", "azgal2-kult-gorlaza-tajemnica"]
   },
   {
     "id": "azgal2-nagroda-gornika",
     "title": "Karczma „Nagroda Górnika” i Balarika",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "karczmy",
-      "krasnoludy",
-      "plotki",
-      "bn"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["karczmy", "krasnoludy", "plotki", "bn"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Najstarsza karczma w mieście, zbudowana tuż po zabiciu smoka. Przysadzisty budynek z kamiennym gankiem i szyldem z oskardem i samorodkami. Piwo, dobre jadło, opowieści o odkryciach i żarty o elfach i goblinach. Po drugiej stronie pomnika Skalfa działa tu też dom schadzek.\n\nProwadzi ją **Balarika Kragellasdotr**, prawie półtorametrowa krasnoludka z warkoczami do kolan. Nie umie powstrzymać się od podsłuchiwania i żaden sekret jej nie umknie. Handel informacjami daje jej więcej niż karczma. Może być dla Bohaterów niewyczerpanym źródłem wieści albo celem zlecenia na „uciszenie wścibskiego babska”.\n\nW walce szybko się poddaje, by zyskać na czasie; broni się słowami. Jest bardzo mściwa i potrafi po długim czasie nająć skrytobójców. W skrytce w pokoju trzyma 500 zk.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 21,
-        "pageEnd": 22
-      }
+      { "src": "azgal2", "page": 21, "pageEnd": 22 }
     ],
-    "see": [
-      "azgal2-profil-balarika"
-    ]
+    "see": ["azgal2-profil-balarika"]
   },
   {
     "id": "azgal2-dzielnica-przybyszow",
     "title": "Dzielnica Przybyszów",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "miasto",
-      "złodzieje",
-      "hazard",
-      "handel"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["miasto", "złodzieje", "hazard", "handel"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Zaczynała jako pustka zasiedlana przez krasnoludzkich imigrantów, potem przyszli ludzie i niziołki. Domy są krasnoludzkie i kamienne, bo bez zgody gildii kamieniarzy nic w Fortecy nie powstanie.\n\nStragany, kupcy przysięgający, że mają wszystko, sutenerzy, naganiacze z „pewnymi” zakładami i złodzieje. Codziennie kręcą się tu dziesiątki awanturników po karczmach, szulerniach i kramach, a mało kto ma dość woli, by zejść do ruin. Okolica Studni Zambora to najgroźniejsza część Fortecy, choć i tak dużo spokojniejsza niż zaułki Martwych Wrót.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 22
-      }
+      { "src": "azgal2", "page": 22 }
     ],
-    "see": [
-      "azgal2-studnia-zambora",
-      "azgal2-kram-todta",
-      "azgal2-zloty-kufel",
-      "azgal2-sklad-grondelli",
-      "azgal2-targ-harloka",
-      "azgal2-belkoczaca-fontanna"
-    ]
+    "see": ["azgal2-studnia-zambora", "azgal2-kram-todta", "azgal2-zloty-kufel", "azgal2-sklad-grondelli", "azgal2-targ-harloka", "azgal2-belkoczaca-fontanna"]
   },
   {
     "id": "azgal2-studnia-zambora",
     "title": "Studnia Zambora – wejście do ruin",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "podziemia",
-      "prawo",
-      "podatki",
-      "straż"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["podziemia", "prawo", "podatki", "straż"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Krasnolud **Zambor** postawił dom tam, gdzie później odkryto zejście do podziemnego miasta. Władca odkupił działkę, zburzył dom i postawił nad sztolnią budynek Prawodawców. To tędy schodzi większość poszukiwaczy skarbów.\n\n- Otwarte całą dobę. 6 Prawodawców: 3 na zewnątrz wpuszcza tylko opłaconych, 3 dokładnie przeszukuje wracających, by nie wynieśli dziedzictwa krasnoludów.\n- Furagrum nadzoruje ich od późnego ranka do wczesnego popołudnia.\n- Po wykupieniu licencji i opłat Bohaterowie schodzą spiralnymi schodami ponad 30 m w dół.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 22
-      }
+      { "src": "azgal2", "page": 22 }
     ],
-    "see": [
-      "azgal2-oplaty-i-podatki",
-      "azgal2-ksiega-prawodawcow",
-      "azgal2-furagrum",
-      "azgal2-profil-prawodawca"
-    ]
+    "see": ["azgal2-oplaty-i-podatki", "azgal2-ksiega-prawodawcow", "azgal2-furagrum", "azgal2-profil-prawodawca"]
   },
   {
     "id": "azgal2-kram-todta",
     "title": "Magiczny kram Todta Muellera",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "oszustwo",
-      "handel",
-      "przedmioty"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["oszustwo", "handel", "przedmioty"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Imperialny szarlatan **Todt Mueller** sprzedaje „talizmany” na szczęście i zbił majątek na naiwnych. Nigdy nie obiecuje jednoznacznie, że działają, a drogie i egzotyczne sprzedaje tylko tym, którym nie wróży powrotu z ruin. Kram to zbieranina śmieci: skrzynki fiolek z kolorowymi płynami, figurki, dziwadła. Ma też zwykły ekwipunek podróżny. Po kilku tanich drobiazgach wciąga klienta w rozmowę i wybiera, który „magiczny” specjał mu wcisnąć:\n\n| Towar | Cena | Obietnica i prawda |\n|---|---|---|\n| Leczniczy Likwor | 5 zk | ma chronić przed truciznami i jadami i na ból głowy; to słodzona woda |\n| Kępka futra wilka z Middenheim | 15 zk | powodzenie w walce i szczęście |\n| Drzazga z Ghal Maraza | 50 zk | relikwia „tylko jedna”, nie dla byle kogo |\n\nGdy tylko ktoś chce się z nim porachować, ucieka i liczy, że kiedyś się wytłumaczy.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 23
-      }
+      { "src": "azgal2", "page": 23 }
     ],
-    "see": [
-      "azgal2-profil-todt"
-    ]
+    "see": ["azgal2-profil-todt"]
   },
   {
     "id": "azgal2-zloty-kufel",
     "title": "„Złoty Kufel” i Pula Śmierci",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "karczmy",
-      "hazard",
-      "gry karczemne",
-      "złodzieje"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["karczmy", "hazard", "gry karczemne", "złodzieje"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Otwarta całą dobę karczma i szulernia: niemal każda gra w kości i karty oraz dowolne zakłady. Na parterze sala gier z długim kontuarem, na piętrze pokoje; na ścianach szyldy z kuflem, kośćmi i kartami. Jest też wyszynk i ladacznice.\n\n**Pula Śmierci:** obstawia się drużynę, która nie wróci z ruin. Wygrywa się, gdy słuch o niej zginie co najmniej tydzień przed wyznaczonym terminem wypłaty. Pula rośnie z każdym dniem, gdy przybywa zakładów lub któraś drużyna wraca. Wpisowe 2 zk, kasyno bierze 10% wygranej. Bywalcy za kilka pensów oceniają szanse. Drużyny dostają przezwiska: „Zagubieni Chłoptasie”, „Bohaterowie Hansa”, „Silni-lecz-Szaleni”, „Czterej Pancerni”.\n\nWłaścicielem jest krasnoludzki książę złodziei **Harlok Balgorson**. Hazard i usługi są legalne, paserstwo i przemyt skarbów surowo karane.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 23,
-        "pageEnd": 24
-      }
+      { "src": "azgal2", "page": 23, "pageEnd": 24 }
     ],
-    "see": [
-      "azgal2-targ-harloka",
-      "azgal2-harlok"
-    ]
+    "see": ["azgal2-targ-harloka", "azgal2-harlok"]
   },
   {
     "id": "azgal2-targ-harloka",
     "title": "Targ czarnorynkowy Harloka",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "paserstwo",
-      "przemyt",
-      "nielegalne"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["paserstwo", "przemyt", "nielegalne"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Niepozorny stary magazyn obok „Złotego Kufla” to centrum handlu łupami, kradzionym i przemytem. Wśród pudeł i beczek za biurkiem siedzi pracownik, który wyprasza każdego bez hasła. Harlok zmienia hasło codziennie i tylko on je podaje. Magazynu pilnuje 3–5 strażników.\n\n- Skupuje kradzione najwyżej za **połowę** wartości, a rzeczy z ruin za **40%**.\n- Sprzedaje znacznie drożej niż normalnie; asortyment według MG.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 24
-      }
+      { "src": "azgal2", "page": 24 }
     ],
-    "see": [
-      "azgal2-harlok",
-      "azgal2-zloty-kufel",
-      "azgal2-profil-straznik-harloka"
-    ]
+    "see": ["azgal2-harlok", "azgal2-zloty-kufel", "azgal2-profil-straznik-harloka"]
   },
   {
     "id": "azgal2-harlok",
     "title": "Harlok Balgorson",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "złodzieje",
-      "krasnoludy",
-      "bn",
-      "paserstwo"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["złodzieje", "krasnoludy", "bn", "paserstwo"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Krasnoludzki książę złodziei (dawniej ochroniarz, reketer, paser). Właściciel „Złotego Kufla” i czarnorynkowego magazynu.\n\nMa układ z **Dimitrem Markowem** z Martwych Wrót: nie rości pretensji do towarów, które Kislevczyk zdobywa przez nielegalne zejścia. Nienawidzą się szczerze, a nie mogą bez siebie robić interesów. Jeśli Harlok znajdzie sposób, by pozbyć się Markowa bez konsekwencji, spróbuje, więc rozgląda się za zdolnymi śmiałkami.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 23,
-        "pageEnd": 24
-      }
+      { "src": "azgal2", "page": 23, "pageEnd": 24 }
     ],
-    "see": [
-      "azgal2-profil-harlok",
-      "azgal2-zloty-kufel",
-      "azgal2-targ-harloka",
-      "azgal2-markow"
-    ]
+    "see": ["azgal2-profil-harlok", "azgal2-zloty-kufel", "azgal2-targ-harloka", "azgal2-markow"]
   },
   {
     "id": "azgal2-sklad-grondelli",
     "title": "Składzik towarów Grondelli",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "handel",
-      "wyposażenie",
-      "przemyt",
-      "rzemiosło"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["handel", "wyposażenie", "przemyt", "rzemiosło"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Sklep tuż przy Studni Zambora z bronią i ekwipunkiem do ruin: dość drogo, ale solidnie. **Grondella Harkansdotr**, urodzona w Karak Azgal, krasnoludka przy kości o gęstych czarnych włosach, ubrana skromnie i gustownie (głównie w skóry). Jej syn **Korgan**, muskularny, z krótką czarną brodą, kuje większość broni w kuźni na zapleczu.\n\n- **Pogrzeb na wypadek śmierci:** za 10 zk, gdy klient nie wróci w wyznaczonym czasie, Grondella zamawia ceremonię w wybranej świątyni i listownie zawiadamia rodzinę i przyjaciół. Inni kupcy to skopiowali, ale tylko ona naprawdę dotrzymuje słowa.\n- **Towar spod lady** (od Harloka) trzyma w pokoiku za kuźnią i pokazuje tylko tym, których uzna za dyskretnych, np. proszek „Głęboki haust”, jad mantikory i czarny hełm z gromrilu.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 24
-      }
+      { "src": "azgal2", "page": 24 }
     ],
-    "see": [
-      "azgal2-gleboki-haust",
-      "zbroj2-jad-mantikory",
-      "azgal2-czarny-helm"
-    ]
+    "see": ["azgal2-gleboki-haust", "zbroj2-jad-mantikory", "azgal2-czarny-helm"]
   },
   {
     "id": "azgal2-belkoczaca-fontanna",
     "title": "Bełkocząca Fontanna",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "miasto",
-      "agitacja",
-      "plotki"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["miasto", "agitacja", "plotki"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Marmurowy smok na dwustopniowym postumencie plujący wodą do sadzawki, ku czci Skalfa. Dawniej Smocza Fontanna, przemianowana przez tłum podżegaczy, kaznodziejów i szaleńców. Za dnia przemawia co najmniej dwóch. Większość ich wyśmiewa, ale zdarzają się tacy, którzy mówią ważne prawdy.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 25
-      }
+      { "src": "azgal2", "page": 25 }
     ]
   },
   {
@@ -469,270 +243,142 @@
     "title": "Złoty Kwartał i Kamienny Plac",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "handel",
-      "gildie",
-      "skarby",
-      "miasto"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["handel", "gildie", "skarby", "miasto"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Zachodnia część twierdzy, na północ od Dzielnicy Przybyszów: rezydencje kupców i członków gildii, złote posągi i pozłacane dachy. Tu kupuje się najlepsze wyroby mistrzów, także kamienie, broń i pancerze w licznych sklepach i warsztatach złotniczych. Spokojniej niż u przybyszów, ale tłoczno.\n\n**Kamienny Plac** (dawny skład budulca, nigdy niezabudowany) to targ: żywność i futra od łowców, klejnoty, broń, granit i marmur z kamieniołomów, urobek z kopalń. Handlarze codziennie stają gdzie indziej, więc drugiej okazji może nie być. Można tu sprzedać skarby z ruin, a za **2 zk** kupić licencję na własny kram. Najchętniej idą klejnoty i rudy. Wokół placu stoją siedziby gildii złotników, górników i kamieniarzy.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 25
-      }
+      { "src": "azgal2", "page": 25 }
     ],
-    "see": [
-      "azgal2-gildia-kamieniarzy",
-      "azgal2-gildia-zlotnikow",
-      "azgal2-gildia-gornikow"
-    ]
+    "see": ["azgal2-gildia-kamieniarzy", "azgal2-gildia-zlotnikow", "azgal2-gildia-gornikow"]
   },
   {
     "id": "azgal2-gildia-kamieniarzy",
     "title": "Gildia kamieniarzy",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "gildie",
-      "krasnoludy",
-      "polityka"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["gildie", "krasnoludy", "polityka"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Dwupiętrowy marmurowy budynek przy Kamiennym Placu. Gdy miasto rosło, gildia zdobyła ogromne wpływy. Dziś mistrz **Krorag Foragonson** przekonuje Wielką Radę, by zburzyć Martwe Wrota i odbudować je z kamienia po krasnoludzku. Szanse są marne, ale zabiega o przychylność Małej Rady. Zarador Svenginson kusi go tym, że kult Gorlaza da mu środki i wpływy.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 25
-      }
+      { "src": "azgal2", "page": 25 }
     ],
-    "see": [
-      "azgal2-gildia-zlotnikow"
-    ]
+    "see": ["azgal2-gildia-zlotnikow"]
   },
   {
     "id": "azgal2-gildia-zlotnikow",
     "title": "Gildia złotników",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "gildie",
-      "krasnoludy",
-      "defraudanci",
-      "zlecenia"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["gildie", "krasnoludy", "defraudanci", "zlecenia"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Gmach wysadzany klejnotami, z witrażami o pracy rzemieślników. Kontroluje cały wyrób biżuterii i obróbkę kamieni w Karak Azgal.\n\nMistrz **Zarador Svenginson** niedawno przystał do wyznawców Gorlaza i wydaje na to prawie cały czas i pieniądze. Część członków irytuje, że świątynia żyje z pracy gildii. Mogą wynająć Bohaterów, by znaleźli dowody defraudacji mistrza.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 25
-      }
+      { "src": "azgal2", "page": 25 }
     ],
-    "see": [
-      "azgal2-swiatynia-gorlaza"
-    ]
+    "see": ["azgal2-swiatynia-gorlaza"]
   },
   {
     "id": "azgal2-gildia-gornikow",
     "title": "Gildia górników",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "gildie",
-      "górnictwo",
-      "krasnoludy"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["gildie", "górnictwo", "krasnoludy"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Prosty dwupiętrowy budynek. Większość kopalń jest zamknięta lub zbyt niebezpieczna; jedyne czynne wydobycie kontroluje klan Norgunson i tylko dzięki niemu gildia w ogóle działa. Mistrz **Molatok Nokinson**, rzeczowy i rozważny, dba o pozycję i przyszłość cechu.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 25,
-        "pageEnd": 26
-      }
+      { "src": "azgal2", "page": 25, "pageEnd": 26 }
     ],
-    "see": [
-      "azgal2-klan-norgunson",
-      "azgal2-bractwo-brody"
-    ]
+    "see": ["azgal2-klan-norgunson", "azgal2-bractwo-brody"]
   },
   {
     "id": "azgal2-bractwo-brody",
     "title": "Bractwo Rozszczepionej Brody",
     "category": "lore",
     "kind": "organizacja",
-    "tags": [
-      "krasnoludy",
-      "kulty",
-      "podziemia",
-      "sekrety"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "kulty", "podziemia", "sekrety"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Tajne sprzysiężenie krasnoludów, dla których tylu obcych, pogoń za zyskiem i zaprzedanie ideałów są nie do przyjęcia. Przeszukiwanie ruin przez cudzoziemców uważają za profanację. Cel: zakończyć wyprawy nie-krasnoludów i odzyskać Karak Azgal własnymi siłami.\n\n- Przywódcami są m.in. mistrz gildii górników **Molatok Nokinson** i kapitan **Kragdin Rorganson**, który wysyła na misje najzaufańszych podwładnych.\n- Molatok zaprojektował **tajne zejście** pod siedzibą gildii górników. Bractwo atakuje stamtąd bez pardonu obce wyprawy i konfiskuje łupy.\n- Należy do niego spora część klanu Rorganson. Arcykapłanka Balkina obserwuje je i jeszcze nie wie, czy popierać.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 25,
-        "pageEnd": 26
-      }
+      { "src": "azgal2", "page": 25, "pageEnd": 26 }
     ],
-    "see": [
-      "azgal2-kragdin",
-      "azgal2-molatok",
-      "azgal2-klan-rorganson"
-    ],
-    "spoiler": true
+    "see": ["azgal2-kragdin", "azgal2-molatok", "azgal2-klan-rorganson"]
   },
   {
     "id": "azgal2-molatok",
     "title": "Molatok Nokinson",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "krasnoludy",
-      "gildie",
-      "bn"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "gildie", "bn"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Mistrz gildii górników (dawniej rzemieślnik i mistrz rzemiosła), rzeczowy i ostrożny, a po cichu jeden z przywódców Bractwa Rozszczepionej Brody.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 25,
-        "pageEnd": 26
-      }
+      { "src": "azgal2", "page": 25, "pageEnd": 26 }
     ],
-    "see": [
-      "azgal2-profil-molatok",
-      "azgal2-bractwo-brody",
-      "azgal2-gildia-gornikow"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-molatok", "azgal2-bractwo-brody", "azgal2-gildia-gornikow"]
   },
   {
     "id": "azgal2-smocze-oko",
     "title": "„Smocze Oko” i walki kogutów",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "karczmy",
-      "hazard",
-      "alkohol"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["karczmy", "hazard", "alkohol"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Jedna z najstarszych karczm; na szyldzie smocza głowa puszcza oko. Wspólna sala, kontuar i prywatne alkierze za ciężkimi kotarami. Bywają tu bogaci kupcy i głowy rodów.\n\nPiwo **Bugmana** po 2 s za kufel, paszteciki mięsne, dziczyzna, świeże grzyby. Ludziom podaje się nawet elfie wina, choć niechętnie. Co wieczór w piwnicy **walki kogutów** z kursami na ptaki. Często zagląda tu Furagrum i obstawia.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 26
-      }
+      { "src": "azgal2", "page": 26 }
     ],
-    "see": [
-      "azgal2-furagrum"
-    ]
+    "see": ["azgal2-furagrum"]
   },
   {
     "id": "azgal2-koszary",
     "title": "Koszary i wojsko Karak Azgal",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "wojsko",
-      "straż",
-      "krasnoludy"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "tags": ["wojsko", "straż", "krasnoludy"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Duży teren między Kamiennym Placem a bramą wschodnią, z placem ćwiczeń walki wręcz i strzelania. Garnizon to około **200 krasnoludów** strzegących murów i bram. Muszą trzymać się koszar i być w gotowości na wypadek zagrożenia z podziemi. Służba trwa **10 lat**, jest ciężka, ale zaszczytna.\n\nDowódca, kapitan **Kragdin Rorganson**, odpowiada tylko przed Wielką Radą i w razie zagrożenia może powołać **500 rekrutów**.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 26
-      }
+      { "src": "azgal2", "page": 26 }
     ],
-    "see": [
-      "azgal2-kragdin",
-      "azgal2-klan-rorganson"
-    ]
+    "see": ["azgal2-kragdin", "azgal2-klan-rorganson"]
   },
   {
     "id": "azgal2-kragdin",
     "title": "Kapitan Kragdin Rorganson",
     "category": "lore",
     "kind": "bn",
-    "tags": [
-      "krasnoludy",
-      "wojsko",
-      "bn"
-    ],
-    "places": [
-      "forteca-skalfa"
-    ],
+    "spoiler": true,
+    "tags": ["krasnoludy", "wojsko", "bn"],
+    "places": ["forteca-skalfa"],
     "groups": [],
     "summary": "Szlachcic z rodu wojskowych, dowódca wojsk Karak Azgal i członek Małej Rady. Nosi ciężką płytę i dwuręczny topór z gromrilu. Potajemnie należy do Bractwa Rozszczepionej Brody i jest jednym z twórców planu napadów na obce wyprawy.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 26
-      }
+      { "src": "azgal2", "page": 26 }
     ],
-    "see": [
-      "azgal2-profil-kragdin",
-      "azgal2-bractwo-brody",
-      "azgal2-koszary"
-    ],
-    "spoiler": true
+    "see": ["azgal2-profil-kragdin", "azgal2-bractwo-brody", "azgal2-koszary"]
   },
   {
     "id": "azgal2-martwe-wrota",
     "title": "Martwe Wrota",
     "category": "lore",
     "kind": "miejsce",
-    "tags": [
-      "miasta",
-      "przestępczość",
-      "hazard"
-    ],
-    "places": [
-      "martwe-wrota"
-    ],
+    "tags": ["miasta", "przestępczość", "hazard"],
+    "places": ["martwe-wrota"],
     "groups": [],
     "summary": "Ludzka osada u stóp Smoczej Skały, pierwszy przystanek przybyszów ze Szlaku Smoczego Ogona, którzy dziwią się, widząc ją pod krasnoludzkim miastem. Krasnoludy tolerują ją jako zło konieczne: Forteca jest za mała, a złodziei nie chce się w domu, lecz im więcej poszukiwaczy, tym większe podatki. Z czasem same zaczęły wspierać rozwój osady, by trzymać męty z dala od Twierdzy.\n\n- Drewniane, pośpiesznie sklecone chałupy, walące się ruiny, kocie łby i błoto. **Bez murów i wież.**\n- Żyje dniem i nocą. **Kamienna Droga** łączy Szlak Smoczego Ogona ze **Smoczymi Schodami** do bramy; przy niej najważniejsze tawerny i jaskinie hazardu.\n- Wędrowców obstępują handlarze ziół i talizmanów, naganiacze na kości, walki gladiatorów i kuglarzy, kobiety lekkich obyczajów. Alkohol i narkotyki podsycają przemoc.\n- **Mieszkańcy:** około 7 tys. stałych: 10% ludzi, 10% elfów, 20% niziołków, reszta krasnoludów. Liczba zależy od sezonu, handlu i napływu poszukiwaczy.\n- **Prawodawcy** pilnują tylko danin, wejść do ruin, przemytu i złodziei. Potrafią zignorować bójkę i przeszukać przechodnia z wypchanym workiem.\n- Jedyne legalne zejście: **Pałac Umarłych** na Kopcu, na południe od „Lodowej Dziewicy”. Alejką Ślepego Zaułka idzie się na cmentarz, gdzie grabarze natrafili na sztolnię; krasnoludy przejęły ją, usunęły groby i postawiły posterunek.",
     "refs": [
-      {
-        "src": "azgal2",
-        "page": 27,
-        "pageEnd": 28
-      }
+      { "src": "azgal2", "page": 27, "pageEnd": 28 }
     ],
-    "see": [
-      "azgal2-forteca-skalfa",
-      "azgal2-prawodawcy"
-    ]
+    "see": ["azgal2-forteca-skalfa", "azgal2-prawodawcy"]
   }
 ]
