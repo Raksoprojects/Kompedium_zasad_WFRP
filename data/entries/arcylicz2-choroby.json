@@ -1,0 +1,50 @@
+[
+  {
+    "id": "arcylicz2-klatwa-krolow-katakumb",
+    "title": "Klątwa Królów Katakumb (choroba)",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": false,
+    "tags": ["grobowce"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Int i SW o połowę; po 7 dniach test SW." },
+    "summary": "Choroba z proszku rozsypywanego w kryptach przez khemryjskich kapłanów; bywa też na wyniesionych skarbach. Mogła stać za szaleństwem królestwa Ankenata I i za epidemią w Nuln po wystawie skarbów króla Ankamuna urządzonej przez Hansa der Kartura (ponad sto szalonych, odkrywcę wygnano).\n\n**Czas trwania:** 7 dni.\n\n**Objawy:** silne urojenia – chory wierzy, że przeklął go Król Katakumb i zabiją go jego słudzy; każdy zdaje się wrogiem. **Inteligencja i Siła Woli o połowę.** Wielu atakuje, by nikt ich nie wydał.\n\n**Przesilenie:** po 7 dniach Test **Siły Woli**. Porażka o 1 PS: chory atakuje każdego, aż sam zginie; o 2 PS lub więcej: próbuje się zabić.",
+    "refs": [
+      { "src": "arcylicz2", "page": 124, "pageEnd": 125 }
+    ],
+    "see": ["arcylicz2-oddech-smierci-choroba", "arcylicz2-klatwy-grobowcow"]
+  },
+  {
+    "id": "arcylicz2-oddech-smierci-choroba",
+    "title": "Oddech Śmierci (choroba)",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": false,
+    "tags": ["grobowce"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "1k10+2 dni; test Odp co rundę; −10 do rzutu na poziom mocy; test Odp Wymagający (−10) albo śmierć." },
+    "summary": "Pył z zapieczętowanych krypt. Częsty w Khemri i Arabii; w Starym Świecie bywa mylony ze zwykłym przeziębieniem.\n\n**Czas trwania:** 1k10+2 dni. **Zaraźliwy** dla osób przebywających przy chorym.\n\n**Objawy:** po dniu zatkany nos i ból w piersi. Męczące czynności (walka, bieg) wymagają co rundę Testu **Odporności**; porażka – tylko kaszel i łapanie tchu. Kaszel nasila się z dnia na dzień: −10 do Testów rzucania i splatania zaklęć, a czynności wymagające skupienia (np. zamki) przerywa atak kaszlu (30%). W końcu plwocina z krwią.\n\n**Przesilenie:** w apogeum Problematyczny (−10) Test **Odporności** albo śmierć w konwulsyjnym ataku (pękający kręgosłup).\n\n**Po wyzdrowieniu** co roku w rocznicę tydzień napadów kaszlu.",
+    "refs": [
+      { "src": "arcylicz2", "page": 125 }
+    ],
+    "see": ["arcylicz2-przygoda-iv6-uczta-i-krypta"]
+  },
+  {
+    "id": "arcylicz2-potworny-glod",
+    "title": "Potworny głód (choroba)",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": false,
+    "tags": ["grobowce"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Co tydzień test Odp albo −1k10 Odp." },
+    "summary": "Wylęga się w długo leżących, źle przygotowanych zwłokach i zastałym powietrzu krypt; znana z Kisleva i Sylwanii. Epidemię w Erengradzie, z tysiącami ofiar, miał powstrzymać Wielki Teogonista Lothar Uzdrowiciel – legendy mówią o oczyszczającym niebiańskim płomieniu od Sigmara.\n\n**Czas trwania:** stały.\n\n**Objawy:** po tygodniu ofiara chudnie, metabolizm przyspiesza, pochłania własne tkanki; głodu nie da się zaspokoić, nie może spać, milknie i myśli tylko o jedzeniu. Chorych bywa bierze się za ghule i zabija.\n\n**Przebieg:** co tydzień Test **Odporności** albo −1k10 Wytrzymałości. Śmierć, gdy Wytrzymałość spadnie do 0.",
+    "refs": [
+      { "src": "arcylicz2", "page": 125, "pageEnd": 126 }
+    ],
+    "see": ["arcylicz2-klatwa-krolow-katakumb"]
+  }
+]
