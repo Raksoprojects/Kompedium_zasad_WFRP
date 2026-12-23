@@ -1,0 +1,49 @@
+[
+  {
+    "id": "tt2-zolta-smierc",
+    "title": "Żółta Śmierć (zaraza Groffa)",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": true,
+    "tags": ["choroby", "nurgle", "chaos"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "7 dni; codziennie test Odporności, porażka −5 do każdej Cechy Głównej; śmierć przy Odporności 0" },
+    "summary": "Choroba stworzona przez kultystę Nurgla. Wysoka gorączka, straszne pragnienie i zarazem zatrzymany mocz; skóra żółknie, pot cuchnie uryną, na końcu mózg „się gotuje”.\n- **Zakażenie:** zjedzenie zepsutego mięsa (test Odporności); zacięcie zakażonym ostrzem lub otwarcie kociołka z pleśnią: Przeciętny (+20) Test Odporności.\n- **Czas trwania:** 7 dni.\n- Codziennie Test **Odporności**. Porażka: **−5 do każdej Cechy**. Wytrzymałość spada do 0: śmierć.\n- **Odmiana zakaźna („Żółta Zaraza”):** zakażeni mięsem na wiecu są nosicielami; kto dotknie potu chorego, testuje Odporność albo choruje.",
+    "refs": [
+      { "src": "tt2", "page": 117, "pageEnd": 121 }
+    ]
+  },
+  {
+    "id": "tt2-dzwoneczki-ruprechta",
+    "title": "Dzwoneczki Ruprechta",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": true,
+    "tags": ["choroby", "nurgle", "chaos"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "35 dni; +10 SW / −10 spostrzegawczość, co 7 dni o 10 więcej; potem głuchota" },
+    "summary": "Zaraza psująca słuch: głosy brzmią skrzekliwie, w uszach dzwoni, na końcu słychać już tylko dzwonienie.\n- **Zakażenie:** wymiana płynów ustrojowych (np. pocałunek po nacięciu języka).\n- **Czas trwania:** 35 dni.\n- **+10** do testów SW przeciw temu, co działa przez słuch (w przygodzie pełna odporność na urok Karla); **−10** do testów Percepcji opartych na słuchu. Co 7 dni oba modyfikatory rosną o 10.\n- Niewyleczona przed końcem: **trwała głuchota**, usuwalna tylko magią.\n- Co 5 dni rzut k10: 1–5 nic; 6 smród sera i zgniłych ziemniaków; 7 ciągły katar; 8 wysypka na twarzy; 9 nietrzymanie moczu; 10 gazy.",
+    "refs": [
+      { "src": "tt2", "page": 122 }
+    ],
+    "see": ["tt2-r4-pomocnicy-jana"]
+  },
+  {
+    "id": "tt2-czyraki-laski",
+    "title": "Czyraki Łaski",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": true,
+    "tags": ["choroby", "nurgle", "trucizny"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test Zręczności, test Odporności, test Zręczności +30 przy posiłku; śmierć po 5 rundach od naruszenia" },
+    "summary": "Czyrak na wardze lub w ustach kultysty Nurgla, noszony jako narzędzie samobójstwa.\n- **Przegryzienie:** gwałtowne wymioty krwią, ropa z oczu i nosa, śmierć. Stojący w promieniu 1 m testują **Zwinność**, inaczej zostają opryskani; opryskani testują **Odporność**, a po porażce w ciągu doby wyrasta im czyrak.\n- **Naruszony czyrak** zabija po 5 rundach i rozsiewa zarazę.\n- Znika sam po **7 dniach**; do tego czasu przy każdym posiłku Łatwy (+40) Test Zwinności, by go nie przegryźć.\n- Kapłanka Shallyi może go usunąć czarem leczącym chorobę.",
+    "refs": [
+      { "src": "tt2", "page": 122 }
+    ],
+    "see": ["tt2-r4-pomocnicy-jana"]
+  }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "id": "tt2-kietchdorf",
+    "title": "Kietchdorf – wieś na drodze do Wolfenburga",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["miejsca", "karczmy", "dzicz"],
+    "places": ["kietchdorf", "drakwald"],
+    "groups": [],
+    "summary": "Niegdyś postój dla podróżnych między Wolfenburgiem a Middenlandem. W czasie Najazdu Chaosu mieszkańcy uciekli do Middenheim, teraz wracają do zaniedbanych, zaśmieconych domów i próbują zacząć od nowa. Pod koniec 2522 KI wieś trapi **zaraza**: drżące pęcherze cieknące zieloną wydzieliną; przybysze omijają ją łukiem, posłano po siostry Shallyi.\n- **„Obieżyświat”:** sklep z gwiżdżącym wędrowcem na szyldzie. Starszy, mrukliwy **Uli Ghets** sprzedaje wszystko z 20% upustem, bo nie ma kupujących; brak rzeczy łatwo psujących się.\n- **„Ramię i Młot”:** kuźnia przygnębionego **Timma Backera**, któremu zwierzoludzie porwali żonę i syna; proste naprawy, brak materiału.\n- **„Wodopój”:** jedyna czynna tawerna i zarazem ratusz; właściciel **Gerhard Dietrich**, za barem Niklas Petersen. Gerhard winą obarcza zwierzoludzi i kultystów.",
+    "refs": [
+      { "src": "tt2", "page": 149, "pageEnd": 150 }
+    ]
+  },
+  {
+    "id": "tt2-ruhrhoff",
+    "title": "Ruhrhoff – zniszczone miasteczko na skraju Drakwaldu",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["miejsca", "ruiny", "choroby"],
+    "places": ["ruhrhoff", "hochland"],
+    "groups": [],
+    "summary": "Mała osada w Hochlandzie, ok. 560 km na północny wschód od Altdorfu i 110 km na południowy zachód od Wolfenburga; brak jej na większości map.\n- Po Najeździe Chaosu większość domów spalono, resztę zabito deskami; na drzwiach **żółte znaki zarazy**.\n- W gruzach grzebią włóczykije i śmieciarze, którzy uciekają przed obcymi. Drogi spękane, ziemia wypalona.\n- Ktoś szukający osady może znać ją dzięki Trudnemu (−20) testowi Wiedzy (Imperium) albo (Geografia: Problematyczny, −10); test Rzemiosła (Kartografia) jest Trudny. Miejscowi z Altdorfu: Bardzo Trudny (−30) test Plotkowania i kilka testów Nawigacji w drodze.",
+    "refs": [
+      { "src": "tt2", "page": 144, "pageEnd": 151 }
+    ]
+  },
+  {
+    "id": "tt2-devin-schausmann",
+    "title": "Devin Schausmann – tropiciel z Drakwaldu",
+    "category": "lore",
+    "kind": "bn",
+    "spoiler": false,
+    "tags": ["bn", "łowcy", "podróż", "las"],
+    "places": ["drakwald", "altdorf"],
+    "groups": [],
+    "summary": "Po trzydziestce, krótkie brązowe włosy, piwne oczy, paskudna blizna od włóczni. Jego wieś spalili zwierzoludzie; od tamtej pory żyje w drodze. Był zwiadowcą kupców, polował w różnych stronach Imperium i zna Kislev.\n- **Przewodnik:** 3 zk za tydzień (udane targowanie: 2 zk); do Ruhrhoff razem z zapasami wychodzi ok. 8 zk. Znajduje go Problematyczny (−10) test Plotkowania w Altdorfie.\n- Ma konia **Borisa**, namiot i obrok, kaftan kolczy, miecz i tarczę; w sakiewce ledwie 12 s.",
+    "refs": [
+      { "src": "tt2", "page": 144, "pageEnd": 145 }
+    ]
+  },
+  {
+    "id": "tt2-spotkania-drakwald",
+    "title": "Spotkania w Drakwaldzie (k100)",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["las", "podróż", "dzicz", "tabele losowe", "potwory"],
+    "places": ["drakwald"],
+    "groups": [],
+    "summary": "Szansa **5% dziennie**, rosnąca co dzień; po spotkaniu 30% na drugie nocą i powrót do 5%.\n\n| k100 | Spotkanie | Treść |\n|---|---|---|\n| 01–10 | Ciała | 1k10+2 nagich trupów na gałęziach; kto zostaje dłużej, losuje znów |\n| 11–15 | Troll | otyły, na polanie z kopcem kości; 10%: troll Chaosu |\n| 16–25 | Polana | przeszukanie: drobiazgi, czasem zakopany zbiornik wody |\n| 26–30 | Gobliny | zasadzka z łukami; po 2 na BG, 10% że z orkiem |\n| 31–40 | Zbóje | po 1 na BG; czasem właśnie kogoś napadają |\n| 41–45 | Głaz zborny | imiona i modlitwy zwierzoludzi; 10% demoniczny chochlik |\n| 46–50 | Mutanci | po 3 na BG, chcą wody i jedzenia |\n| 51–60 | Zwierzoludzie | ok. 1 na BG |\n| 61–65 | Mutanci | jak wyżej |\n| 66–75 | Łowcy | Anden, Rupert i Trent; test Charyzmy: droga, a przy PS 2+ eskorta i marsz 2× szybszy |\n| 76–80 | Ruiny | schronienie albo leże zwierzoludzi lub mutantów |\n| 81–85 | Orkowie | po 1 na postać |\n| 86–95 | Ludzie Todbringera | tuzin rycerzy Zakonu Pantery |\n| 96–00 | Dwa spotkania | rzuć dwa razy |\n\n**Pantery:** Problematyczny (−10) test Charyzmy (z Devinem Przeciętny, +20) przekonuje ich; porażka to próba aresztu (ok. 2 tygodnie, do wstawiennictwa zleceniodawcy). Opór: po stracie pięciu ludzi odjeżdżają i rozpuszczają plotki o sojusznikach Chaosu (−20 do testów Ogłady w okolicy).",
+    "refs": [
+      { "src": "tt2", "page": 146, "pageEnd": 149 }
+    ]
+  },
+  {
+    "id": "tt2-r5-zarys",
+    "title": "Tysiąc Tronów – Rozdział V „Metamorfoza Villa Hahn”: tło i przebieg",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "kampania", "prowadzenie gry", "śledztwo"],
+    "places": ["altdorf", "villa-hahn"],
+    "groups": [],
+    "summary": "**Tło:** Krucjata ukrywa zniknięcie Karla, a jego aura słabnie. Tobias torturami wydobył z Ansela, gdzie leży **Naszyjnik Niezłomnej Lojalności** (Ruhrhoff), zabrał go i wiezie chłopca do **Villa Hahn**, by w świątyni związać go z Ruprechtem. Zostawił BG kultystów w zasadzce. Lamie też jadą tym tropem i czekają, aż BG zaprowadzą je do celu.\n\n**Przebieg:** ustalenie położenia Ruhrhoff, przeprawa przez Drakwald, zarażony Kietchdorf, dom Vormanów, posiadłość Hahnów, labirynt i Świątynia Zarazy.\n\n**Wyzwalacze:** dziennik przepadł, ale BG wiedzą, że Tobias rusza do rodzinnych stron Ansela.\n\n**Samodzielnie:** rozdział można grać osobno (nawiedzony dwór, zaginieni poszukiwacze przygód); Karla zastępuje wtedy chłopiec z Kietchdorfu.",
+    "refs": [
+      { "src": "tt2", "page": 143, "pageEnd": 146 }
+    ],
+    "see": ["tt2-ruprecht", "tt2-r5-hahnowie"]
+  },
+  {
+    "id": "tt2-r5-podroz",
+    "title": "Tysiąc Tronów – wyprawa przez Drakwald",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "podróż", "las", "przetrwanie"],
+    "places": ["drakwald", "delberz"],
+    "groups": [],
+    "summary": "- Drogą ok. 30 km dziennie (forsownym marszem 38), **na przełaj lasem ok. 19 km** – niemal miesiąc. Konie niewiele pomagają; rzeka skróciłaby podróż o połowę.\n- **Forsowny marsz:** co dzień test Odporności; porażka to kumulatywne −10 do cech i ok. 1,5 km mniej. Przy −30 dzień odpoczynku albo −1 Żywotności dziennie; utracone tak punkty wracają po dniu odpoczynku za każdy.\n- Postoje: Ahlenhof, Feuerfahl, Schmiedorf, **Delberz** (winnice, pełne ceny, bez targów) i **Untergard** (ruiny z mutantami porywającymi ludzi dla spaczonego bożka; Trudny (−20) test Wiedzy lub Problematyczny (−10) Plotkowania).\n- Pieniędzy dołoży lord Frederick lub zleceniodawca.",
+    "refs": [
+      { "src": "tt2", "page": 144, "pageEnd": 145 }
+    ],
+    "see": ["sigmar2-middenland-delberz", "sigmar2-middenland-untergard", "tt2-devin-schausmann", "tt2-spotkania-drakwald"]
+  },
+  {
+    "id": "tt2-r5-kietchdorf",
+    "title": "Tysiąc Tronów – zaraza w Kietchdorfie i plotki o Hahnach",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "śledztwo", "plotki", "choroby"],
+    "places": ["kietchdorf"],
+    "groups": [],
+    "summary": "Wieś jest trzy dni przed Ruhrhoff. Chorzy nie zwracają uwagi nawet na listy gończe za BG (ale −10 do testów Charyzmy). Prawda: **kultyści Nurgla zatruwają nocą studnię** fluidami spętanego siewcy zarazy, licząc, że wieśniacy poproszą Nurgla o łaskę.\n- **Vormanowie** (test Plotkowania, po poziomach): rodzina z Ruhrhoff; piętrowa chata na północnym skraju; ktoś widział tam niedawno ludzi, a przy PS 3 dziwnie ubraną kobietę (lamie).\n- **Ruprecht:** syn Luciusa Hahna; posiadłość ok. 6 km na zachód od Wolfenburga, omijana; chłopak „oszalał i wybił rodzinę”.\n- **Gerhard Dietrich** milknie na pytania o chłopca: cztery miesiące temu zaginął mu 19-letni syn **Johann** (rodowy sygnet). Prosi o poszukanie go.\n- **Kowal Backer:** jeśli wśród trupów w lesie byli jego bliscy (test Inteligencji) i usłyszy prawdę, w nocy się wiesza.\n- Łatwy (+40) test Plotkowania po drodze: ktoś widział nerwowego mężczyznę z zakapturzonym chłopcem.",
+    "refs": [
+      { "src": "tt2", "page": 149, "pageEnd": 151 }
+    ],
+    "see": ["tt2-kietchdorf", "tt2-johann-dietrich", "tt2-organizacja-wieczna-choroba"]
+  },
+  {
+    "id": "tt2-r5-dom-vormanow",
+    "title": "Tysiąc Tronów – dom Vormanów w Ruhrhoff",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "walka", "ruiny", "strach"],
+    "places": ["ruhrhoff"],
+    "groups": [],
+    "summary": "- Ślady prowadzą do piwnicy (Przeciętny (+20) test Tropienia; Trudny (−20): szło tędy więcej niż dwóch).\n- Piętro: 15% szans na zawalenie podłogi za każdego tam stojącego (1k10+1 obrażeń).\n- **Piwnica:** zaschnięta krew i szczątki ukochanej Ansela (test SW albo wymioty). Jasny ślad w kurzu po zabranym naszyjniku.\n- **Zasadzka:** kultyści Wiecznej Choroby, po jednym na BG i jeden więcej. W ciasnocie −10 dla broni dwuręcznej i dystansowej, ruch o połowę, co turę test Zwinności albo potknięcie.\n- Przy kultyście notatka z opisem BG. Ich tropem jest odtąd Villa Hahn (we wsi usłyszą o posiadłości, niekoniecznie o świątyni).",
+    "refs": [
+      { "src": "tt2", "page": 151, "pageEnd": 152 }
+    ],
+    "see": ["tt2-ruhrhoff", "tt2-organizacja-wieczna-choroba"]
+  },
+  {
+    "id": "tt2-r5-villa-teren",
+    "title": "Tysiąc Tronów – Villa Hahn: brama, ogród i zabudowania",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "strach", "chaos"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "Most po drodze jest zerwany; bród w zakażonej wodzie to test Odporności (zielona ospa), obejście kosztuje dzień. Posiadłość to cuchnące bagno, ściany w oleistym nalocie, okna zamurowane. Przy każdym wejściu w nowy obszar 10% szans na **olbrzymie wilki** (po jednym na osobę).\n- **Sadzawka:** maź po dotknięciu zagnieżdża w brzuchu **nurglinga**; po kilku dniach wychodzi (1–3 punkty Stresu lub Zepsucia) i traktuje ofiarę jak matkę.\n- **Stajnie:** szkielet „Pięknotki”, bryczka Tobiasa z rozszarpanym koniem i pusta **dziecięca trumna** ze śladami zadrapań.\n- **Ptaszarnia:** tuzin wściekłych gawronów nad gnijącym trupem, który po szturchnięciu pęka (test SW albo 1 punkt Stresu); po otwarciu klatki atakują 1k5 rund.\n- **Staw:** tuzin nurglingów atakuje z odległości 4 m.\n- **Domek zarządcy:** ruina.\n- **Lamie** (Theodora, Sofia, tuzin sług) czają się w lesie za labiryntem.",
+    "refs": [
+      { "src": "tt2", "page": 153, "pageEnd": 162 }
+    ],
+    "see": ["spaczenie2-nurgling"]
+  },
+  {
+    "id": "tt2-r5-villa-parter",
+    "title": "Tysiąc Tronów – Villa Hahn: parter posiadłości",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "eksploracja", "sekrety", "strach"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "Dwupiętrowy dom, niegdyś dwanaście sypialni i biblioteka; ikony bogów zastąpiły tańczące demony. Drzwi frontowe uchylone, tylne: Trudny (−20) test Siły lub Problematyczny (−10) Otwierania zamków. Co 10 minut test Odporności albo −10 od kaszlu.\n- **Hol:** schody, zbroje wymazane ekskrementami. **Biblioteka:** dzieje Wolfenburga i rodu Hahnów, drzewo genealogiczne, portrety.\n- **Gabinet Luciusa:** księgi rachunkowe; w zamkniętej szufladzie (dwa testy otwierania) **rejestr przemytu** z inicjałami i ostrzegawczy list Fredericka Geistena.\n- **Spiżarnia:** w gnijących workach **Pieczęć Much**. **Kuchnia:** muchy, krew, tasaki.\n- **Jadalnia:** duch **Irmelli Hahn**, zamordowanej przez męża, zawodzi i mamrocze; znika na zawsze po zniszczeniu robaka w piwnicy.",
+    "refs": [
+      { "src": "tt2", "page": 154, "pageEnd": 156 }
+    ],
+    "see": ["tt2-pieczec-much"]
+  },
+  {
+    "id": "tt2-r5-villa-lucius",
+    "title": "Tysiąc Tronów – Villa Hahn: piwnica na wino",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "strach", "potwory", "sekrety"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "Smród wina i rozkładu, dywan czarnych żuków, rzędy stojaków. Przeszukanie: butelka tileańskiego trunku (10 zk); poziom sukcesu: **Pieczęć Much**.\n- W cieniu mówi **Lucius Hahn**, poruszający się jak marionetka: na plecach ma wbitego sześcioma odnóżami **robaka z Chaosu**, który nim steruje i się nim żywi (Problematyczny (−10) test Percepcji).\n- Człowiek i insekt walczą o ciało: chętnie rozmawia, zna świątynię w labiryncie i historię syna, ale powtarza: „Uwiodłem swego syna”, „Nie chciałem jej zabić”, „Uwolnijcie mnie”.\n- **Walka:** ciało jest pancerzem insekta (trafienia od przodu ranią Luciusa); od tyłu można bić bezpośrednio w robaka. Po śmierci insekta nosiciel wkrótce umiera. Nie ściga poza piwnicę.",
+    "refs": [
+      { "src": "tt2", "page": 158, "pageEnd": 160 }
+    ],
+    "see": ["tt2-lucius-hahn"]
+  },
+  {
+    "id": "tt2-r5-villa-pietro",
+    "title": "Tysiąc Tronów – Villa Hahn: sypialnie i Genevieve",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "walka", "strach", "mutanci"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "- **Sypialnia Ericha:** małżeńska; dziennik o rodzinie, z wyrwanymi stronami i wpisami innej ręki.\n- **Sypialnia Genevieve:** płacz dziewczynki, kości i **Pomiot Chaosu Nurgla**, którym stali się jej rodzice (paralizujące macki, chmara much, lęk przed ogniem). Genevieve – mutantka, dawno dorosła, wygląda na 13 lat – karmi go ofiarami; nosi Pieczęć Much, roznosi zgniliznę. Po walce rzuca się z zębami.\n- **Gregor Schlossberger**, paser z Wolfenburga, który wpadł w jej pułapkę, może pomóc i zostać towarzyszem.\n- **Kapliczka** Handricha zbezczeszczona.\n- **Sypialnia Ruprechta:** w zamkniętej garderobie rozrzucone skrzynie i dwa dzienniki, o młodości i wyjeździe.",
+    "refs": [
+      { "src": "tt2", "page": 160, "pageEnd": 162 }
+    ],
+    "see": ["tt2-gregor-schlossberger"]
+  },
+  {
+    "id": "tt2-r5-villa-ogrod",
+    "title": "Tysiąc Tronów – Villa Hahn: altana, ogród i szklarnia",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "potwory", "chaos"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "- **Altana:** z odległości 3 m atakuje co najmniej jeden **rój zielonych szerszeni** na BG; zbliżanie się ściąga kolejne. Nic cennego.\n- **Ogród:** Przeciętny (+20) test Percepcji ujawnia nabrzmiały czerwony owoc. Test SW albo chęć zerwania: ciernie chwytają ramię, owoc pęka (kwas, 1k10+2), a po nieudanym teście Odporności dłoń jest niesprawna przez godzinę.\n- **Szklarnia:** kultyści hodują grzyby i zgniłe rośliny; co minutę 20% szans na oprysk (unik, potem test Odporności albo choroba). Pod drugim stołem (przeszukanie) **Pieczęć Much**.",
+    "refs": [
+      { "src": "tt2", "page": 163, "pageEnd": 164 }
+    ],
+    "see": ["tt2-roj-zielonych-szerszeni", "tt2-pieczec-much"]
+  },
+  {
+    "id": "tt2-r5-labirynt",
+    "title": "Tysiąc Tronów – labirynt żywopłotów",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "magia", "pułapki"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "Żywopłoty 3,6 m z cierniami (otarcie rani) i żółtymi kwiatami; poruszony pyłek oślepia na 1k5 rund w promieniu 2 m (Trudny (−20) test Odporności; −30 do walki). Ścieżki same się zmieniają, ruch o połowę, wycinanie nic nie daje; rzucanie zaklęć dodaje **kość Chaosu** (w 4 ed.: zwiększone ryzyko manifestacji).\n- Z **Pieczęcią Much** (wystarczy jedna) dojście jest bezpieczne.\n- Bez niej: trzy udane Bardzo Trudne (−30) testy Tropienia, cztery Nawigacji albo dwa Trudne (−20) wyczuwania magii; porażka to rzut k10:\n\n| k10 | Zagrożenie |\n|---|---|\n| 1–2 | powrót do wejścia |\n| 3 | ślepy zaułek |\n| 4–5 | grupa kultystów (po jednym na postać) |\n| 6 | BG wychodzą z innej strony niż weszli |\n| 7–8 | błękitne grzyby: test Odporności albo zgnilizna Nurgla; kto zje, halucynacje i Stres |\n| 9 | posąg wojownika Nurgla z halabardą |\n| 10 | zwłoki łowcy czarownic (w wątku „W służbie Sigmarowi” – zleceniodawcy) |",
+    "refs": [
+      { "src": "tt2", "page": 164, "pageEnd": 165 }
+    ],
+    "see": ["tt2-pieczec-much"]
+  },
+  {
+    "id": "tt2-r5-swiatynia",
+    "title": "Tysiąc Tronów – Świątynia Zarazy",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "podziemia", "nurgle", "choroby"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "W środku labiryntu **pagórek żywego ciała** (0,6 m wysoki), który rozwiera się dla noszących Pieczęć i wypuszcza kultystów. Bez właściwego „masażu” trzeba się przerąbać (test SW albo 1 punkt Stresu; test Odporności albo **brunatna ospa**). Ściany z sinego kamienia sączą lepki śluz (w walce Łatwy (+40) test Zwinności albo −10 na 1k10 minut).\n1. Hol z pryczami; modły wymalowane żółtą kredą.\n2. Biblioteka: historia kultu Nurgla i **Libram Pandemie** Hadreda sprzed 150 lat: setki chorób i leków, każda strona z próbką (test Odporności za stronę).\n3. Refektarz. 4. Kuchnia z ludzkimi szczątkami (ryzyko zgnilizny).\n5. Komnata głównego kapłana (Johanna): notatki modlitw bez mocy magicznej.\n6. Klatki na ofiary; obłąkany więzień krzyczy i może zaalarmować kaplicę. Dzwoneczki w uszach utrudniają kultystom słuch.\n7. Kaplica Zarazy.",
+    "refs": [
+      { "src": "tt2", "page": 165, "pageEnd": 166 }
+    ],
+    "see": ["tt2-brunatna-ospa", "tt2-pieczec-much"]
+  },
+  {
+    "id": "tt2-r5-final",
+    "title": "Tysiąc Tronów – finał w Kaplicy Zarazy",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "walka", "chaos", "wampiry"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "Dziewięciu kultystów klęczy wokół oktagramu; **Johann** opuszcza Naszyjnik na szyję Karla, obok **Tobias**, teraz jawnie akolita Nurgla. Niezwarzeni kultyści pozwalają przerwać rytuał atakiem.\n- Po ok. trzech rundach wchodzi **Sofia** z tuzinem sług: chłopiec „będzie wybrańcem Nocy”.\n- **Prowadzenie:** opisuj bitwę frakcji zamiast ją rozgrywać; w każdej rundzie ginie co najmniej jeden sługa którejś strony.\n- Tobias ucieka z chłopcem tunelem za ołtarzem, jeśli BG go zignorują; bez Tropienia 30% szans na zgubienie się.\n- Po śmierci Tobiasa z ciała wyrywa się jego **organ Chaosu** i próbuje uciec, a lamie w zamieszaniu sięgają po chłopca.\n- Uratowany Karl rzuca się w ramiona najbliższego mu BG i prosi o powrót do „rodziny”, Krucjaty, czekającej w Wolfenburgu.\n- Pierścień Dietrichów na dłoni kapłana zdradza, że był to Johann.",
+    "refs": [
+      { "src": "tt2", "page": 166, "pageEnd": 170 }
+    ],
+    "see": ["tt2-johann-dietrich", "tt2-sofia", "tt2-naszyjnik-niezlomnej-lojalnosci"]
+  },
+  {
+    "id": "tt2-r5-nastepstwa",
+    "title": "Tysiąc Tronów – po Villa Hahn: los naszyjnika",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "artefakty", "zaczepki-przygod"],
+    "places": ["villa-hahn", "wolfenburg"],
+    "groups": [],
+    "summary": "- Własny rytuał BG kończy się fatalnie. Rozsądniej oddać naszyjnik kapłanom Sigmara lub Ulryka w Wolfenburgu (BG usłyszą, że nie są pierwszymi właścicielami) albo władzom.\n- Zachowany przez BG może skraść Ruprecht lub ktoś gorszy.\n- Zniszczenie artefaktu to osobna wyprawa: młot z gromrilu w ręku krasnoludzkiego arcymistrza run, magia elfiego czarodzieja i tym podobne.\n- Porzucony trafi do kultysty, który zdobędzie władzę nad ważnym politykiem.\n- Zostawiony w kaplicy w końcu znajdzie go kultysta.",
+    "refs": [
+      { "src": "tt2", "page": 170 }
+    ],
+    "see": ["tt2-naszyjnik-niezlomnej-lojalnosci"]
+  },
+  {
+    "id": "tt2-r5-hahnowie",
+    "title": "Tysiąc Tronów – historia rodu Hahnów i Świątyni Zarazy",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["przygody", "sekrety", "historia", "rody"],
+    "places": ["villa-hahn", "wolfenburg"],
+    "groups": [],
+    "summary": "- **Lucius Hahn**, robotnik z Wolfenburga o wielkich ambicjach, szantażem (przemyt) wymusił na kupcu **Drallu** rękę córki **Irmelli**, wszedł w interes i zbudował pod miastem Villa Hahn.\n- Synowie: **Erich**, ulubieniec ojca, i cztery lata młodszy **Ruprecht**, gburowaty, z darem magii. Ojciec wstydził się go, bał i odmówił Kolegiów.\n- Ruprecht uczył się sam u wiedźm i z ksiąg, aż w ładunku ojca znalazł traktat o czarnoksięstwie. Zwrócił uwagę Nurgla i dostał zadanie: zbudować Świątynię dla wojny, która da Chaosowi świat.\n- Przemyt i obietnica ocalenia przed wojną ściągnęły mu wyznawców z Wolfenburga; dom spadł w plagę, mutacje i zbrodnie.\n- Potem uciekł na północ (zapewne ku Krainie Trolli), zostawiając świątynię Johannowi.",
+    "refs": [
+      { "src": "tt2", "page": 157, "pageEnd": 165 }
+    ],
+    "see": ["tt2-ruprecht", "tt2-lucius-hahn"]
+  },
+  {
+    "id": "tt2-organizacja-wieczna-choroba",
+    "title": "Wieczna Choroba – kult Nurgla Ruprechta",
+    "category": "lore",
+    "kind": "organizacja",
+    "spoiler": true,
+    "tags": ["kulty", "nurgle", "chaos", "kultyści"],
+    "places": ["villa-hahn", "wolfenburg"],
+    "groups": [],
+    "summary": "Pomniejszy kult Nurgla założony przez **Ruprechta** przy budowie Świątyni Zarazy; porywał ofiary do rytuałów. Po Najeździe większość odeszła, garstka strzeże świątyni i działa śmiało, bo brakuje strażników.\n- Znak: trzy kręgi wokół muchy; w ciała wtopiona trwale **Pieczęć Much**.\n- Wszyscy to mutanci (kolczaste języki, szczurze głowy, słoniowate nogi, korpus na ciele skolopendry, ciało z kryształu itp.), ślepo wierni.\n- Atakują, gdy BG hałasują lub błądzą; zwykle jeden na postać.",
+    "refs": [
+      { "src": "tt2", "page": 151, "pageEnd": 169 }
+    ],
+    "see": ["tt2-ruprecht"]
+  },
+  {
+    "id": "tt2-lucius-hahn",
+    "title": "Lucius Hahn – nosiciel robaka",
+    "category": "lore",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "mutanci", "nurgle", "rody"],
+    "places": ["villa-hahn"],
+    "groups": [],
+    "summary": "Ojciec Ruprechta, ambitny przemytnik, który z robotnika stał się panem posiadłości. Zamordował żonę **Irmellę**, gdy dom opanowały insekty. Dziś ukrywa się w piwnicy na wino jako żywa spiżarnia i marionetka wielkiego insekta z długimi czułkami i jęzorem, wbitego w plecy. Między bełkotem a przytomnością opowiada historię swego życia jak cudzą i prosi o uwolnienie.",
+    "refs": [
+      { "src": "tt2", "page": 157, "pageEnd": 160 }
+    ],
+    "see": ["tt2-ruprecht"]
+  },
+  {
+    "id": "tt2-johann-dietrich",
+    "title": "Johann Dietrich – kapłan Świątyni Zarazy",
+    "category": "lore",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "kultyści", "nurgle", "mutanci"],
+    "places": ["kietchdorf", "villa-hahn"],
+    "groups": [],
+    "summary": "19-letni były cyrkowiec, syn karczmarza **Gerharda** z Kietchdorfu; wcale nie został porwany. Zwiedziony siłą i wpływami kultu, dzięki mutacjom i talentowi szybko został akolitą, a po ucieczce Ruprechta opiekunem świątyni. Nosi zielone szaty w wymiocinach, żyły ma pełne gryzących owadów i potrafi zwymiotować kwasem. Rodowy sygnet Dietrichów na prawej dłoni pozwala go rozpoznać.",
+    "refs": [
+      { "src": "tt2", "page": 150, "pageEnd": 168 }
+    ],
+    "see": ["tt2-organizacja-wieczna-choroba"]
+  },
+  {
+    "id": "tt2-gregor-schlossberger",
+    "title": "Gregor Schlossberger – paser z Wolfenburga",
+    "category": "lore",
+    "kind": "bn",
+    "spoiler": true,
+    "tags": ["bn", "przestępcy", "łotry"],
+    "places": ["wolfenburg", "villa-hahn"],
+    "groups": [],
+    "summary": "Łowca skarbów (były śmieciarz), ponad 1,8 m, proste czarne włosy, zielona opaska na głowie. Woli okradać trupy i nieuważnych niż ruiny z potworami. Wolfenburg uznał za wyczyszczony i ruszył po łatwy łup do Villa Hahn, gdzie wpadł w pułapkę Genevieve. Może zostać towarzyszem lub bohaterem zastępczym, podobnie jak Nils.",
+    "refs": [
+      { "src": "tt2", "page": 161 }
+    ]
+  }
+]

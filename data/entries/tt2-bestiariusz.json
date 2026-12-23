@@ -1,0 +1,78 @@
+[
+  {
+    "id": "tt2-nektar-bagiennych-kwiatow",
+    "title": "Nektar bagiennych kwiatów (usypiający)",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "spoiler": false,
+    "tags": ["bagna", "trucizny", "zioła"],
+    "places": ["jalowa-kraina"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test Odporności (modyfikator −10 w gorszym przypadku); utrata przytomności k10×30 minut" },
+    "summary": "Aromatyczny nektar kwiatów z Przeklętych Bagien. Kwiaty wydają śpiewne dźwięki, a ich woń usypia: kto nie zda testu **Odporności** (Problematyczny, −10, przy bezpośrednim wdychaniu), traci przytomność na **k10 × 30 minut**.\n- Nie uzależnia. Zebrany nektar zachowuje świeżość **dwa tygodnie**.",
+    "refs": [
+      { "src": "tt2", "page": 30 }
+    ]
+  },
+  {
+    "id": "tt2-stworzenie-biczownik",
+    "title": "Biczownik bagienny",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "spoiler": false,
+    "tags": ["potwory", "bagna", "zasadzki"],
+    "places": ["jalowa-kraina"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 0, US 33, K 10, Odp 12, Zr 24; A 1, Żyw 7, Sz 0, organ biczowy k10+1" },
+    "summary": "Małe, mięsożerne stworzenie porośnięte czułymi włoskami, żyjące w wilgotnych szczelinach. Gdy wyczuje ruch powietrza, wyrzuca długi, cienki organ przypominający piłę, wyrywa kawałek ciała i trawi go. Nie mylić ze stworem ze szczeliny o tej samej nazwie.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 0 | - | 33 | 10 | 20 | 14 | 24 | 19 | - | - | - | 7 |\n\n**Umiejętności:** Skradanie (Bagna) 39\n**Cechy:** Rozmiar (Mały), Broń +3 (organ biczowy, zasięg 3 m, testowany US), Skryty, Niewrażliwość na Psychologię, Twardziel\n\n- **Bezrozumny:** nie wykonuje testów Int, SW ani Ogd.\n- **Nieruchomy:** porusza się niezauważalnie wolno; w walce nie może się przemieszczać.\n- **Wyczucie ruchu:** instynktownie uderza w każdego w promieniu 3 m, zawsze z zaskoczenia. Zauważenie włosia: Przeciętny (+20) Test Percepcji.\n- Wszystkie trafienia liczą się jako w korpus.",
+    "refs": [
+      { "src": "tt2", "page": 31 }
+    ]
+  },
+  {
+    "id": "tt2-stworzenie-olbrzymia-pijawka",
+    "title": "Olbrzymia pijawka bagienna",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "spoiler": false,
+    "tags": ["potwory", "bagna", "choroby"],
+    "places": ["jalowa-kraina"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 33, K 21, Odp 21, Zr 30, Int 11, SW 14; A 1, Żyw 5, Sz 1 (pływanie 4), ugryzienie k10+2" },
+    "summary": "Spłaszczony, ciemny, śliski stwór długości do pół metra z zębatym otworem gębowym. Czai się w błocie i mule.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 33 | - | 21 | 21 | 20 | 30 | 25 | 11 | 14 | - | 5 |\n\n**Umiejętności:** Pływanie 41, Percepcja 21, Skradanie (Bagna) 40\n**Cechy:** Rozmiar (Mały), Broń +4 (ugryzienie), Ziemnowodny, Skryty (Szybkość pływania 4)\n\n- **Zasadzka:** po udanym ukryciu +30 do następnego ataku.\n- **Wgryzienie:** jeśli ugryzienie odbierze choć 1 Ranę, pijawka przywiera i przestaje atakować; co Rundę zadaje 1 Ranę ignorującą Wt i pancerz; w każdej Rundzie 10% szans, że nasycona odpadnie. Ataki w nią mają 50% szans trafić ofiarę.\n- **Odczepienie:** sól lub ogień. Zabita wgryziona zostawia zęby; ich usunięcie zadaje k10+1 (Trudny (−20) Test Leczenia pozwala uniknąć).\n- **Siewca zarazy:** kto stracił przez nią choć 1 Ranę, wykonuje test Odporności albo łapie **gorączkę bagienną**: po k5 dniach −10 do wszystkich testów i strata 1 Rany dziennie (nie można ich leczyć w czasie choroby); codzienny test Odporności, dwa udane z rzędu kończą chorobę.",
+    "refs": [
+      { "src": "tt2", "page": 31, "pageEnd": 32 }
+    ],
+    "see": ["zslp-wydarzenia-w-dziczy"]
+  },
+  {
+    "id": "tt2-stworzenie-jaszczur-albinos",
+    "title": "Ściekowy jaszczur albinos",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "spoiler": false,
+    "tags": ["potwory", "podziemia", "gady"],
+    "places": ["marienburg-doodkanaal"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 30, US 0, K 53, Odp 36, Zr 32, Int 10, SW 22, Ogd 2; A 2, Żyw 12, Sz 4, PZ 1, ugryzienie k10+5" },
+    "summary": "Jaszczurka wielkości dużego psa o mlecznobiałych łuskach, czerwonych ślepiach i paszczy pełnej zębów; trafiła do tuneli pod Trupim Kanałem i urosła z niewiadomych przyczyn.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 30 | - | 53 | 36 | 22 | 32 | 27 | 10 | 22 | 5 | 13 |\n\n**Umiejętności:** Pływanie 53, Percepcja 20\n**Cechy:** Broń +9 (ugryzienie), Pancerz 1, Strach (1), Ziemnowodny\n\n- **Wyostrzone zmysły:** +20 do testów Percepcji opartych na węchu i słuchu.\n- W 2 ed. atakuje dwa razy: w 4 ed. można dać Broń Białą (Bijatyka) 40.",
+    "refs": [
+      { "src": "tt2", "page": 47 }
+    ]
+  },
+  {
+    "id": "tt2-stworzenie-bestia-ruprechta",
+    "title": "Bestia Ruprechta (ślimaczy potwór Nurgla)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "spoiler": true,
+    "tags": ["potwory", "nurgle", "trucizny"],
+    "places": ["marienburg-doodkanaal"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 23, US 0, K 35, Odp 61, Zr 10, Int 5, SW 12; A 3, Żyw 20, Sz 3, macki k10+3" },
+    "summary": "Ślimakopodobny potwór wielkości konia bojowego, bez oczu, z paszczą otoczoną plątaniną macek, pokryty czyrakami i cuchnący zgnilizną. Stworzył go magią Ruprecht do strzeżenia kryjówki; słuchał tylko jego, dziś błąka się po korytarzach. Wyczuwa ruch i miota mackami na oślep. (W książce „bestia Nurgla”, to inna istota niż demoniczna Bestia Nurgla.)\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 33 | - | 35 | 61 | 5 | 10 | 5 | 5 | 12 | 5 | 32 |\n\n**Umiejętności:** Pływanie 35, Percepcja 25\n**Cechy:** Rozmiar (Duży), Broń +7, Macki 3, Groza (2), Niewrażliwość na Psychologię, Ziemnowodny\n\n- **Paraliżujące macki:** kto straci od nich choć 1 Ranę, co Rundę wykonuje Przeciętny (+20) Test Odporności; porażka daje narastające −10 do wszystkich testów i −1 do Szybkości. Trzy udane z rzędu zwalczają truciznę; przy Szybkości 0 ofiara jest sparaliżowana (mija po k5 godzinach). Kolejne trafienia nie wymagają nowych testów i się nie kumulują.\n- **Połknięcie:** sparaliżowaną ofiarę obok siebie może jako podwójną akcję połknąć żywcem (śmierć).",
+    "refs": [
+      { "src": "tt2", "page": 49 }
+    ]
+  }
+]
