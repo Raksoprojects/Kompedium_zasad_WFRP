@@ -4,207 +4,104 @@
     "title": "Generator Księstw Granicznych – kolejność tworzenia regionu",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "geografia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "geografia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "*Renegade Crowns* to zestaw tabel, którymi MG buduje własny fragment Księstw Granicznych. Zasady nie zależą od edycji. Kroki wykonuje się w podanej kolejności.\n\n1. **Teren** – mapa w kratkę i Tabela 1–1.\n2. **Ruiny** – liczba, rodzaj, zagrożenie, przeznaczenie, przyczyna upadku i wiek (Tabele 1–3 do 1–8).\n3. **Książęta** – typ, rasa, doświadczenie, charakter, dwór, tytuł i włości (Tabele 2–1 do 2–11).\n4. **Stosunki między książętami** (Tabele 2–12 do 2–22).\n5. **Osady** – miasta, wioski, zagrody i ich cechy (Tabele 3–1 do 3–7).\n6. **Zagrożenia** – leża Chaosu, zielonoskórych, potworów i nieumarłych (Tabele 4–1 do 4–12).\n\n**Potrzebne:** 2k10, papier w kratkę, notatnik, ołówki (najlepiej kolorowe) i gumka. Pierwsza mapa 20×20 to 400 kratek i większość dnia pracy; mapa 40×40 jest cztery razy większa, nie dwa. Większe mapy nie są zalecane na początek.\n\n**Kratka** ma bok 4 mil. Wioska w środku kratki wraz z ośmioma sąsiednimi to obszar, który mieszkańcy obejdą tam i z powrotem w jeden dzień; kratka z wioską zawiera większość ich pól i lasów.\n\n**Położenie regionu** można ustalić na końcu: góry przy krawędzi mapy wskazują sąsiedztwo Sklepień (The Vaults), a wybrzeże morskie – brzeg Czarnej Zatoki.\n\n**Zasada tabel:** służą tam, gdzie brakuje pomysłu. Lepszy pomysł ma pierwszeństwo przed rzutem, niechciany wynik można przerzucić, a wynik, który coś inspiruje, pozwala pominąć podtabele. Każdy wynik warto od razu zapisać i nanieść na mapę.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 4,
-        "pageEnd": 6
-      }
+      { "src": "crowns2", "page": 4, "pageEnd": 6 }
     ],
-    "see": [
-      "crowns2-tabela-teren",
-      "crowns2-tabela-teren-specjalny",
-      "crowns2-tabela-liczba-ruin",
-      "crowns2-tabela-typ-ksiecia",
-      "crowns2-tabela-stosunki",
-      "crowns2-tabela-liczba-wiosek",
-      "crowns2-tabela-liczba-lez",
-      "crowns2-tabele-nazw-imperialne",
-      "crowns2-masserschloss"
-    ]
+    "see": ["crowns2-tabela-teren", "crowns2-tabela-teren-specjalny", "crowns2-tabela-liczba-ruin", "crowns2-tabela-typ-ksiecia", "crowns2-tabela-stosunki", "crowns2-tabela-liczba-wiosek", "crowns2-tabela-liczba-lez", "crowns2-tabele-nazw-imperialne", "crowns2-masserschloss"]
   },
   {
     "id": "crowns2-rysowanie-mapy",
     "title": "Teren Księstw Granicznych – jak generować i nanosić na mapę",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "geografia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "geografia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Procedura do Tabeli 1–1 (generator krainy):\n\n1. Rzuć na Tabelę 1–1, dodając bieżącą premię.\n2. Wynik do 100: jeśli to rzeka (rzut zakończony zerem), dorysuj ją w sensownym miejscu; w przeciwnym razie rzuć wskazane kości na rozległość terenu w kratkach i umieść go na mapie.\n3. Po każdym wyniku innym niż cecha specjalna dodaj +10 do premii (kumuluje się: po trzech takich wynikach czwarty rzut ma +30).\n4. Wynik 101 lub więcej: rzuć na Tabelę 1–2 (cecha specjalna), umieść ją i wyzeruj premię.\n5. Powtarzaj, aż mapa się zapełni.\n\n**Kształt i położenie** terenu wybiera MG. Kratki jednego obszaru muszą stykać się bokami. Bez lepszego pomysłu warto wypełniać mapę od jednego boku do drugiego. Nadwyżkę można uciąć albo rozlać na sąsiedni obszar – wielkie góry, bagna czy pustkowia tuż za granicą mogą być ważnym elementem kampanii.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 6,
-        "pageEnd": 6
-      }
+      { "src": "crowns2", "page": 6, "pageEnd": 6 }
     ],
-    "see": [
-      "crowns2-tabela-teren",
-      "crowns2-tabela-teren-specjalny",
-      "crowns2-teren-rodzaje",
-      "crowns2-teren-roslinnosc",
-      "crowns2-teren-cechy-specjalne"
-    ]
+    "see": ["crowns2-tabela-teren", "crowns2-tabela-teren-specjalny", "crowns2-teren-rodzaje", "crowns2-teren-roslinnosc", "crowns2-teren-cechy-specjalne"]
   },
   {
     "id": "crowns2-tabela-teren",
     "title": "Tabela 1–1: teren w Księstwach Granicznych",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "geografia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "geografia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Rzut k100 powiększony o bieżącą premię (+10 za każdy kolejny wynik inny niż cecha specjalna). Liczba po nazwie to rozległość w kratkach (kratka 4×4 mile). Rzeka nie ma rozmiaru.\n\n| Rzut | Teren | Rzut | Teren |\n|---|---|---|---|\n| 01 | jałowe równiny, k100 kratek | 51 | jałowe równiny, k100 kratek |\n| 02 | zaroślowe równiny, k100 kratek | 52 | zaroślowe równiny, k100 kratek |\n| 03 | leśne równiny, k100 kratek | 53 | trawiaste równiny, k100 kratek |\n| 04 | jałowe wzgórza, k100 kratek | 54 | jałowe wzgórza, k100 kratek |\n| 05 | zaroślowe wzgórza, k100 kratek | 55 | zaroślowe wzgórza, k100 kratek |\n| 06 | trawiaste wzgórza, k100 kratek | 56 | leśne wzgórza, k100 kratek |\n| 07 | jałowe góry, k100 kratek | 57 | leśne góry, k100 kratek |\n| 08 | jałowe bagna, k100 kratek | 58 | trawiaste bagna, k100 kratek |\n| 09 | jałowe pustkowia, k100 kratek | 59 | trawiaste pustkowia, k100 kratek |\n| 10 | **rzeka** | 60 | **rzeka** |\n| 11 | jałowe równiny, k100 kratek | 61 | jałowe równiny, k100 kratek |\n| 12 | zaroślowe równiny, k100 kratek | 62 | zaroślowe równiny, k100 kratek |\n| 13 | trawiaste równiny, k100 kratek | 63 | leśne równiny, k100 kratek |\n| 14 | jałowe wzgórza, k100 kratek | 64 | jałowe wzgórza, k100 kratek |\n| 15 | zaroślowe wzgórza, k100 kratek | 65 | zaroślowe wzgórza, k100 kratek |\n| 16 | leśne wzgórza, k100 kratek | 66 | trawiaste wzgórza, k100 kratek |\n| 17 | zaroślowe góry, k100 kratek | 67 | jałowe góry, k100 kratek |\n| 18 | zaroślowe bagna, k100 kratek | 68 | bagna, k100 kratek |\n| 19 | zaroślowe pustkowia, k100 kratek | 69 | jałowe pustkowia, k100 kratek |\n| 20 | **rzeka** | 70 | **rzeka** |\n| 21 | jałowe równiny, k100 kratek | 71 | pustynne równiny, k100 kratek |\n| 22 | zaroślowe równiny, k100 kratek | 72 | zaroślowe równiny, k100 kratek |\n| 23 | leśne równiny, k100 kratek | 73 | trawiaste równiny, k100 kratek |\n| 24 | jałowe wzgórza, k100 kratek | 74 | jałowe wzgórza, k100 kratek |\n| 25 | zaroślowe wzgórza, k100 kratek | 75 | zaroślowe wzgórza, k100 kratek |\n| 26 | trawiaste wzgórza, k100 kratek | 76 | leśne wzgórza, k100 kratek |\n| 27 | leśne góry, k100 kratek | 77 | trawiaste góry, k100 kratek |\n| 28 | trawiaste bagna, k100 kratek | 78 | leśne bagna, k100 kratek |\n| 29 | trawiaste pustkowia, k100 kratek | 79 | leśne pustkowia, k100 kratek |\n| 30 | **rzeka** | 80 | **rzeka** |\n| 31 | jałowe równiny, k100 kratek | 81 | leśne równiny, 1k10×20 kratek |\n| 32 | zaroślowe równiny, k100 kratek | 82 | zaroślowe równiny, 1k10×20 kratek |\n| 33 | trawiaste równiny, k100 kratek | 83 | jałowe równiny, 1k10×20 kratek |\n| 34 | jałowe wzgórza, k100 kratek | 84 | trawiaste wzgórza, 1k10×20 kratek |\n| 35 | zaroślowe wzgórza, k100 kratek | 85 | zaroślowe wzgórza, 1k10×20 kratek |\n| 36 | leśne wzgórza, k100 kratek | 86 | jałowe wzgórza, 1k10×20 kratek |\n| 37 | jałowe góry, k100 kratek | 87 | zaroślowe góry, 1k10×20 kratek |\n| 38 | jałowe bagna, k100 kratek | 88 | zaroślowe bagna, 1k10×20 kratek |\n| 39 | jałowe pustkowia, k100 kratek | 89 | zaroślowe pustkowia, 1k10×20 kratek |\n| 40 | **rzeka** | 90 | **rzeka** |\n| 41 | jałowe równiny, k100 kratek | 91 | trawiaste równiny, 1k10×50 kratek |\n| 42 | zaroślowe równiny, k100 kratek | 92 | zaroślowe równiny, 1k10×50 kratek |\n| 43 | leśne równiny, k100 kratek | 93 | jałowe równiny, 1k10×50 kratek |\n| 44 | jałowe wzgórza, k100 kratek | 94 | leśne wzgórza, 1k10×50 kratek |\n| 45 | zaroślowe wzgórza, k100 kratek | 95 | zaroślowe wzgórza, 1k10×50 kratek |\n| 46 | trawiaste wzgórza, k100 kratek | 96 | jałowe wzgórza, 1k10×50 kratek |\n| 47 | zaroślowe góry, k100 kratek | 97 | jałowe góry, 1k10×50 kratek |\n| 48 | zaroślowe bagna, k100 kratek | 98 | zaroślowe bagna, 1k10×50 kratek |\n| 49 | zaroślowe pustkowia, k100 kratek | 99 | jałowe pustkowia, 1k10×50 kratek |\n| 50 | **rzeka** | 100 | **rzeka** |\n| 101+ | cecha specjalna (Tabela 1–2) |  |  |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 7,
-        "pageEnd": 7
-      }
+      { "src": "crowns2", "page": 7, "pageEnd": 7 }
     ],
-    "see": [
-      "crowns2-rysowanie-mapy",
-      "crowns2-tabela-teren-specjalny",
-      "crowns2-teren-rodzaje",
-      "crowns2-teren-roslinnosc"
-    ]
+    "see": ["crowns2-rysowanie-mapy", "crowns2-tabela-teren-specjalny", "crowns2-teren-rodzaje", "crowns2-teren-roslinnosc"]
   },
   {
     "id": "crowns2-tabela-teren-specjalny",
     "title": "Tabela 1–2: cechy specjalne terenu",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "geografia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "geografia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Rzut 1k10, gdy na Tabeli 1–1 wypadnie 101 lub więcej. Po tym rzucie premia do Tabeli 1–1 wraca do zera. Cecha zajmuje zwykle jedną kratkę.\n\n| 1k10 | Cecha |\n|---|---|\n| 1 | jaskinie (k100 kratek) |\n| 2 | urwisko |\n| 3 | żyzna dolina |\n| 4 | gejzer |\n| 5 | samotna góra |\n| 6 | sadzawka |\n| 7 | skalna wyniosłość (tor) |\n| 8 | wulkan |\n| 9 | wodospad |\n| 10 | wir wodny |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 8,
-        "pageEnd": 8
-      }
+      { "src": "crowns2", "page": 8, "pageEnd": 8 }
     ],
-    "see": [
-      "crowns2-tabela-teren",
-      "crowns2-teren-cechy-specjalne"
-    ]
+    "see": ["crowns2-tabela-teren", "crowns2-teren-cechy-specjalne"]
   },
   {
     "id": "crowns2-teren-rodzaje",
     "title": "Rodzaje terenu w Księstwach Granicznych",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "geografia",
-      "dzicz",
-      "podróż"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["geografia", "dzicz", "podróż"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "**Pustkowia** (badlands) – najmniej gościnne ziemie księstw: skały, urwiska, kaniony, rozpadliny i labirynty, mało gleby. Kopce buchają lawą lub parą, ziemia drży, a niektóre miejsca nawiedzają trzęsienia. Gdy już spadnie deszcz, gwałtowne powodzie zmywają wszelkie ślady życia. Podróż jest trudna, omijają je nawet zielonoskórzy. Trudno tu o miejsce obronne, dojazd i żywność; osiedlają się niemal wyłącznie ci, dla których liczy się odosobnienie.\n\n**Wzgórza** – łagodne stoki, na szczytach rosną drzewa, da się wejść bez sprzętu. Uprawa jest trudna, wypas znakomity: stada można przegonić w bezpieczne miejsce, a wierzchołki dają naturalną obronę. Wzgórza i równiny mieszczą większość ludności księstw.\n\n**Góry** – wysokie szczyty, strome zbocza, prawie bez rolnictwa i bardzo trudne do przejścia. Wysokie doliny pozwalają uprawiać ziemię i łatwo ich bronić przed dużymi oddziałami. Szczyty bywają ośnieżone cały rok. Żyją tu małe społeczności, ale i potwory.\n\n**Równiny** – nadają się pod uprawę i drogi. Osadę na płaskim trudniej obronić, więc mocne mury to konieczność, a zboże, łatwe do spalenia, jest stale pilnowane.\n\n**Rzeki** płyną przez inne tereny, zwykle z gór na równiny, ale mogą też przecinać góry głębokim korytem. Często giną w bagnach, które zasilają; niektóre płyną przez nie i co wiosnę je zalewają. Rzeka to wygodna granica, a jeszcze lepszy szlak handlowy, jeśli książę panuje nad oboma brzegami.\n\n**Bagna** – podmokłe niziny, gdzie twarde ścieżki trudno odróżnić od głębokiej stojącej wody. Powietrze jest niezdrowe, ludzi mało, potworom pasuje.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 7,
-        "pageEnd": 8
-      }
+      { "src": "crowns2", "page": 7, "pageEnd": 8 }
     ],
-    "see": [
-      "crowns2-teren-roslinnosc",
-      "crowns2-tabela-teren"
-    ]
+    "see": ["crowns2-teren-roslinnosc", "crowns2-tabela-teren"]
   },
   {
     "id": "crowns2-teren-roslinnosc",
     "title": "Roślinność Księstw Granicznych",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "geografia",
-      "dzicz",
-      "las"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["geografia", "dzicz", "las"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Cztery główne typy, spotykane na każdym rodzaju terenu. Wyjątek: szczyty gór nigdy nie są zalesione, choć niższe stoki często tak.\n\n**Jałowy** – prawie nic nie rośnie: z braku deszczu, z powodu litej skały albo zatrutej gleby. Bardzo zły do osiedlenia, nawet potwory wolą inne miejsca. Część pustyń stanowi barierę, mniejsze da się łatwo przejść.\n\n**Trawiasty** – otwarty, z nielicznymi kępami drzew, daleka widoczność. Trawiaste wzgórza są idealne do wypasu, trawiaste równiny najłatwiej zamienić w pola.\n\n**Leśny** – ciemny, łatwo w nim zabłądzić; cenne źródło drewna dla wiosek na skraju i dom zwierzoludzi oraz gorszych stworzeń.\n\n**Zarośla** – niskie, twarde krzewy: marna pasza, za małe na drewno, ciężkie do wykarczowania. Osady ich unikają, potwory miewają tu leża i łupią gdzie indziej.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 8,
-        "pageEnd": 9
-      }
+      { "src": "crowns2", "page": 8, "pageEnd": 9 }
     ],
-    "see": [
-      "crowns2-teren-rodzaje",
-      "crowns2-tabela-teren"
-    ]
+    "see": ["crowns2-teren-rodzaje", "crowns2-tabela-teren"]
   },
   {
     "id": "crowns2-teren-cechy-specjalne",
     "title": "Osobliwe formacje terenu w Księstwach Granicznych",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "geografia",
-      "jaskinie",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["geografia", "jaskinie", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Opisy wyników Tabeli 1–2. Niektóre miejsca są piękne, lecz okoliczne niebezpieczeństwa odstraszają gości.\n\n- **Jaskinie** – wejście do rozległego podziemnego systemu; przejścia bywają ciasne, ale zdeterminowany badacz obejdzie całość.\n- **Urwisko** – skarpa wysoka na co najmniej 200 stóp (początkowo 200 + 1k10×50 stóp), obniżająca się w miarę ciągnięcia przez mapę. Ścieżek jest kilka, poza nimi potrzebny sprzęt wspinaczkowy. Biegnie zwykle na granicy typów terenu, rzadko przez góry.\n- **Żyzna dolina** – spłachetek dużo żyźniejszy od otoczenia (także suchy grunt na bagnie czy gładkie miejsce na pustkowiu). Niemal zawsze zamieszkana: osady umieszcza się najpierw tutaj.\n- **Gejzer** – woda pod ciśnieniem, gorąca lub zimna, czysta albo skażona siarką i gorzej. Zawsze jest źródłem rzeki.\n- **Samotna góra** – często wygasły wulkan; krater bywa tak duży, że mieści miasto.\n- **Sadzawka** – duży zbiornik stojącej wody bez widocznego dopływu i odpływu: słodka, cuchnąca lub skażona. Zwykle nie dzieli kratki z rzeką.\n- **Skalna wyniosłość** – strome zbocza, jedna łatwa ścieżka i płaski szczyt: naturalna twierdza, prawie zawsze zamieszkana. Osady trafiają tu po zapełnieniu żyznych dolin.\n- **Wulkan** – czynny; sączy lawę albo długo dymi i gwałtownie wybucha. Sąsiednie kratki mogą być żyznymi dolinami zagrożonymi erupcją.\n- **Wodospad** – wymaga rzeki i nagłej różnicy wysokości (urwisko lub zapadnięcie się rzeki pod ziemię); w razie potrzeby można je dorysować.\n- **Wir** – czyni fragment rzeki lub morza nieżeglownym. Jeśli w regionie nie ma wody, trzeba ją dodać.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 9,
-        "pageEnd": 9
-      }
+      { "src": "crowns2", "page": 9, "pageEnd": 9 }
     ],
-    "see": [
-      "crowns2-tabela-teren-specjalny",
-      "crowns2-teren-rodzaje"
-    ]
+    "see": ["crowns2-tabela-teren-specjalny", "crowns2-teren-rodzaje"]
   }
 ]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "poradnik2-proces-losowy",
+    "title": "Proces sądowy w fazach – tabele zdarzeń k10 (zasada opcjonalna)",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["zasady opcjonalne", "prawo", "sąd i kara", "tabele losowe"],
+    "places": ["imperium"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Proces rozgrywa się fazami; w każdej MG rzuca k10 na zdarzenie (można przesunąć wynik zgodnie z Nastawieniem sędziego). **Obrona przegrywająca dwie z trzech głównych faz (1–3) idzie do wyroku; wygrywająca dwie – uniewinnienie.**\n\n**Faza 1 – mowy wstępne** (przeciwstawna Wiedza (Prawo)). 1: stronniczy sędzia, Nastawienie Chłodne; 2: przestarzałe prawo, obrona musi wygrać dwa razy; 3: archaiczny precedens, dodatkowy test Charyzmy; 4: niecierpliwy sędzia, przegrana obrona → ordalia; 5–6: zwykła procedura; 7: luka prawna, wygrana obrona może wnieść kontroskarżenie; 8: niezwykłe okoliczności, blef (bez modyfikatorów) zamiast Wiedzy; 9: nowe przepisy, oskarżyciel przegrywa automatycznie (2 PS); 10: przyjazny sędzia (Uprzejme).\n\n**Faza 2 – świadkowie** (przeciwstawna Percepcja). 1: niespodziewany świadek, dwie wygrane; 2: świadek lub adwokat obrony rezygnuje, −10; 3: nowy dowód, dodatkowy blef; 4: po wygranej fazie 1 zamiast Percepcji Zastraszanie; 5–6: zwykła procedura; 7: nerwowy świadek, obrona może użyć Zastraszania bez modyfikatorów; 8: przekupiony świadek oskarżenia – oskarżyciel przegrywa (2 PS); 9: dowód winy bezużyteczny, +10; 10: miejscowy zwyczaj, wygrana otwiera ordalia lub kontroskarżenie.\n\n**Po fazach 1 i 2:** obie wygrane – uniewinnienie albo kontroskarżenie (2C); wygrana 1, przegrana 2 – ordalia (2A); przegrana 1, wygrana 2 – mowy końcowe (3); obie przegrane – przesłuchanie i tortury (2B).\n\n**Faza 3 – mowy końcowe** (przeciwstawna Charyzma). 1: domniemanie winy, dwie wygrane; 2: kolejne oskarżenie, proces od fazy 1 w ciągu k10 dni (areszt lub zakaz opuszczania miasta); 3: krzyżowy ogień, najpierw wygrana Percepcja, inaczej tortury; 4: areszt k10 dni i wyrok; 5–6: zwykła procedura; 7: sędzia się waha, k10 dni bez opuszczania miasta, potem wyrok; 8: przegrana obrona może wybrać ordalia; 9: apelacja, przerzut po przegranej; 10: przegrana obrona może żądać pojedynku (wolno wystawić szampierza).",
+    "refs": [
+      { "src": "poradnik2", "page": 72, "pageEnd": 73 }
+    ],
+    "see": ["poradnik2-proces-ordalia-tortury", "poradnik2-proces-wyrok", "sigmar2-pr-proces", "zslp-proces-sadowy"]
+  },
+  {
+    "id": "poradnik2-proces-ordalia-tortury",
+    "title": "Ordalia, tortury i kontroskarżenie (tabele k10)",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["sąd i kara", "przesłuchanie", "pojedynki", "tabele losowe"],
+    "places": ["imperium"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Trudności przeliczone na 4 ed.; „Ż” – utrata Żywotności.\n\n**Ordalia (2A)** – wygrana kończy proces, przegrana prowadzi do wyroku.\n\n| k10 | Próba | Uniewinnienie, gdy |\n|---|---|---|\n| 1 | bólu (−k10 Ż) | udany Test Odporności Problematyczny (−10) |\n| 2–3 | oręża – walka z oskarżycielem (wolno szampierza) | zwycięstwo |\n| 4–5 | ognia – boso po węglach (trafienie 2, −1 Szybkość do wyleczenia) | udany Test SW |\n| 6–7 | wody – wrzucenie do wody | Przeciętny (+20) Test Pływania |\n| 8–10 | młota – obaj trzymają młot nad głową | wygrany przeciwstawny Test S |\n\n**Przesłuchanie i tortury (2B)** – trzy razy, chyba że nieudany Test SW i przyznanie się (→ wyrok). Przetrwanie – powrót do fazy 1.\n\n| k10 | Tortura | Obrażenia i Test SW |\n|---|---|---|\n| 1 | żelazna korona | −k10 Ż; nieudany Test Odporności: także −k10 Int; SW Bardzo Trudny (−30) |\n| 2 | żelazna dziewica | −k10 Ż; SW Trudny (−20) |\n| 3 | przypalanie stóp | −k10/2 Ż, −1 Szybkość; SW Problematyczny (−10) |\n| 4 | łamanie kołem lub rozciąganie końmi | nieudany Trudny (−20) Test S: −k10 Ż, potem SW Wymagający (+0) |\n| 5 | obcęgi i noże | −k10/2 Ż; SW Wymagający (+0) |\n| 6 | żelazna rękawica | −2 Ż; SW Przeciętny (+20) |\n| 7 | wyrywanie zębów | ząb i −1 Ż; SW Przeciętny (+20) |\n| 8 | tortura wodna | SW Łatwy (+40) |\n| 9–10 | samo przesłuchanie z groźbą tortur | – |\n\n**Kontroskarżenie (2C)**: 1 – absurdalne przepisy: powrót do fazy 1, Test Wiedzy (Prawo), by utrzymać wynik; 2 – niecierpliwy sędzia: nieudana Charyzma → ordalia, udana → rzut ponownie; 3–4 – wniosek odrzucony: faza 1, bez kolejnych kontroskarżeń; 5–6 – pojedynek z oskarżycielem rozstrzyga proces; 7–8 – otwarta dyskusja: wygrana Wiedza (Prawo) skazuje BN-a, przegrana → faza 1; 9 – zeznanie: udane przepytywanie skazuje BN-a, porażka kończy proces bez rozstrzygnięcia; 10 – tortury BN-a (−2k10 Ż, trzy udane Testy SW, by nie wyznać; wtedy faza 1).",
+    "refs": [
+      { "src": "poradnik2", "page": 73, "pageEnd": 74 }
+    ],
+    "see": ["poradnik2-proces-losowy"]
+  },
+  {
+    "id": "poradnik2-proces-wyrok",
+    "title": "Wyroki i modyfikatory rozprawy (tabele)",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["sąd i kara", "prawo", "tabele losowe"],
+    "places": ["imperium"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "**Modyfikatory testów w fazach procesu**\n\n| Mod. | Faza 1 | Faza 2 | Faza 3 |\n|---|---|---|---|\n| +30 | oskarżony cytuje miejscowy precedens na swoją korzyść | świadek oskarżenia to przestępca, przyjezdny lub włóczęga | oskarżyciel oskarżany o Chaos lub szpiegostwo |\n| +20 | tydzień studiował przepisy | brak świadków oskarżenia | oskarżony wyższej klasy niż oskarżyciel |\n| +10 | członek gildii lub świątyni prowadzącej proces | brak dowodów winy | lubiany lub sławny w okolicy |\n| +0 | bez szczególnych okoliczności | | |\n| −10 | niepiśmienny | brak świadków obrony | był już skazany |\n| −20 | stawiał opór przy aresztowaniu | niezaprzeczalne dowody | podejrzewany o konszachty z Chaosem |\n| −30 | złapany na gorącym uczynku | wielu wiarygodnych świadków | podejrzewany o kult lub szpiegostwo |\n\n**Faza 4 – wyrok** (k10 + modyfikator wagi czynu i Nastawienie sędziego): wykroczenie (drobna kradzież, zniewaga, bluźnierstwo, wandalizm) **+4**; przestępstwo (kradzież, morderstwo, podpalenie, drobna herezja, przemyt) **0**; zbrodnia (czczenie Chaosu, zdrada stanu, wielokrotne morderstwa) **−4**.\n\n| k10 | Wyrok |\n|---|---|\n| 1 (i mniej) | egzekucja – ratuje tylko Punkt Przeznaczenia |\n| 2 | okaleczenie |\n| 3 | loch: od k10 lat do dożywocia |\n| 4 | wygnanie (tylko miejscowi; cudzoziemiec rzuca ponownie) |\n| 5–6 | dyby lub klatka na k10 dni |\n| 7–8 | chłosta k10×10 batów (−1 Żywotności za każde 10) |\n| 9–10+ | grzywna 5–50 zk dla ofiary, gildii lub sądu |",
+    "refs": [
+      { "src": "poradnik2", "page": 74, "pageEnd": 75 }
+    ],
+    "see": ["poradnik2-proces-losowy"]
+  }
+]

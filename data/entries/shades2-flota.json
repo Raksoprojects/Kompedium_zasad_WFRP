@@ -1,0 +1,241 @@
+[
+  {
+    "id": "shades2-flota",
+    "title": "Flota Imperialna (Imperial Navy)",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["okręty", "morze", "wojsko", "instytucje"],
+    "places": ["imperium"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "Największa i najsilniejsza flota Starego Świata, ale mocno spętana. Na północy nowa, dobrze opłacana i wyszkolona flota Nordlandu żyje pod ciągłym zagrożeniem łupieżców z Norski, piratów i groźnych wód. Na południu stara flota Reiklandu jest znacznie większa, lecz głównie rzeczna, z kapitanami bez doświadczenia morskiego: traktaty i horrendalne cła Marienburga rzadko przepuszczają jej okręty na morze. Zatrudnia ogromne rzesze i utrzymuje całe osady; to jedno z nielicznych miejsc, gdzie szlachta i pospólstwo nie tylko się ocierają, ale często mieszają.\n\n**Zadania:** obrona wybrzeży i szlaków, przewóz armii i milicji (mnożnik siły), blokady portów, eskorta konwojów, odkrywanie dalekich ziem, przewóz dostojników i zdobywanie obcych statków (jeden z najbardziej dochodowych interesów świata).\n\n**Dzisiaj dwie floty:**\n- **Druga Flota Imperium (Nordlandzka, Północna)** z **Dietershafen** – mniejsza, ale wyszkolona i doświadczona;\n- **Pierwsza Flota Imperium (Reiklandzka)** z **Reiksportu** w Altdorfie – dużo większa, lecz większość okrętów rzadko widzi morze.\n\nNordlandczycy widzą w Reiklandczykach fircyków bawiących się w statki z pijanymi załogami na łajbach; Reiklandczycy w Nordlandczykach ledwie cywilizowanych parweniuszy bez tradycji. „W nie lubią się” to grube niedomówienie. Oficjalne cele (ochrona wód, kontrola obcych statków, transport wojsk) upraszczają sprawę: flota północna przysięga **Wielkiemu Baronowi Gausserowi**, nie Karlowi Franzowi; a młodzi szlachcice służą dla łupów i pryzów, nie z lojalności – marynarzowi wystarczyć ma żołd (i kańczug bosmana).\n\n> „W flocie Reiklandu są szlachcice i marynarze, ale marynarze niezbyt szlachetni, a szlachcice z pewnością żadni marynarze.” – Lord **Yrkel von Hargelfels**, admirał floty Nordlandu",
+    "refs": [
+      { "src": "shades2", "page": 73, "pageEnd": 76 }
+    ],
+    "see": ["shades2-flota-historia", "shades2-flota-oficerowie", "shades2-flota-zaloga", "shades2-flota-sekrety", "profesja-supp-marynarz-floty-wojennej"]
+  },
+  {
+    "id": "shades2-flota-historia-dawna",
+    "title": "Flota Imperialna – historia: od Strażników Wybrzeża do trzeciego tysiąclecia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "historia"],
+    "places": ["imperium", "marienburg", "nordland", "middenland"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "- Ponad 2000 lat temu pierwsze okręty wojenne powstały przeciw Norsom, którzy bezkarnie łupili wybrzeża przez Morze Szponów. Diukowie i hrabiowie kazali nadbrzeżnym baronom „zbudować każdemu okręt do przewozu ludzi” w ramach powinności lennych.\n- **632 KI:** Norsowie łupią Marienburg; Cesarz z baronem Westerlandu ustanawiają **Strażników Wybrzeża (Keepers of the Coast)**: okręty, załogi, patrole, ogniska sygnałowe, ewakuacje, forty. W połowie VIII w. stała flota na zachodzie i północy (krasnoludzka saga o „czternastu Strażnikach” i łodziach jak stos kłód po trollu).\n- **765 KI:** traktaty z Sarlami, Skaelingami i Bjornlingami na **Althingu w Traktatsey** kończą wojny. Po trzech pokoleniach urząd Strażnika to honor („nigdy nie widziałem morza i nie zmarnuję życia na żeglugę” – 827 KI).\n- **1109 KI:** drugie złupienie Marienburga; tylko Czarna Zaraza (1111) sprawiła, że Norsowie nie zatrzymali miasta. Przez dwa stulecia flota ledwie żyje; Nordland najeżdżany i osiedlany. Stali przybysze z Norski nauczyli jednak budować „smoki”.\n- **1360–1547 KI (dwóch, potem trzech cesarzy):** floty Nordlandu, Ostlandu, Middenlandu, Reiklandu i Westerlandu zyskują znaczenie; na okrętach katapulty, balisty i cenieni łucznicy. Altdorf stawia wielkie mosty na Reiku i Talabeku, by floty Talabheim i Nuln nie przeszły obok stolicy.\n- Przez setki lat konstrukcje się nie zmieniają (żagle rejowe i wiosła). Wyjątkiem **Marienburg**: Tileańczycy przynieśli proch i sztukę szkutniczą; w połowie XVI w. westerlandzkie statki mają działa dziobowe. Krasnoludy oburzone kiepskim odlewem; cesarz potępił, Marienburg zignorował i opanował wybrzeża, zatapiając statki Nordlandu i Ostlandu oraz przejmując handel z Kislevem i Norską.\n- Koniec II tysiąclecia: na północ od Marienburga flot nie ma, Altdorf i Carroburg mają wiele okrętów na Reiku, lecz mniej niż Marienburg (też łupiony przez Norsów w 1360 i 1850). **2000 KI:** flota marienburska „odkryła” Ulthuan; wysokie elfy odpędziły ją i do **traktatu marienburskiego 2150 KI** topiły każdy statek poza widokiem brzegów Starego Świata.",
+    "refs": [
+      { "src": "shades2", "page": 73, "pageEnd": 75 }
+    ],
+    "see": ["shades2-flota-historia", "shades2-flota-okrety"]
+  },
+  {
+    "id": "shades2-flota-historia",
+    "title": "Flota Imperialna – historia: Marienburg, secesja i dwie floty",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "historia", "polityka"],
+    "places": ["imperium", "marienburg", "altdorf", "nordland"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "- III tysiąclecie: wojny wampirze i domowe; Marienburg buduje flotę, by trzymać Nordland i Ostland z dala od morza; flota Altdorfu drobna (przewóz wojsk, rzeczne forty). **2251 KI:** Marienburg zatapia całą flotę carroburską w sporze Cesarza Wilka z baronem Westerlandu.\n- Za Magnusa Pobożnego Marienburg to potęga morska z traktatami z wysokimi elfami, Tileą, Estalią i Bretonią. Baron Westerlandu ginie bez dziedzica pod Kislevem; Magnus oddaje rządy **Dyrektoriatowi** bogatych mieszczan, a starą flotę Reiklandu (stare galery i zmęczone karaki) przemianowuje na **Pierwszą Flotę Imperium**, lepszą marienburską na **Drugą**.\n- Druga Flota tępi piratów na Manaanspoorcie i do 2378 KI czyści wody; Dyrektoriat proponuje ją utrzymywać, a spłukany Cesarz się zgadza; Dyrektoriat sprzedaje okręty kupcom.\n- **2429 KI:** Marienburg kupuje niepodległość od **Dietera IV** (opróżnił skarbiec w Marchiach); Dieter obalony, **Wilhelm III** wypowiada wojnę. Najemnicy, flota, wysokie elfy i resztki armii Westerlandu rozbijają wojska cesarskie na **Bagnach Grootscher** pod Siert (jesień 2429). Cesarz uznaje niepodległość Jałowej Krainy słownie, nie ratyfikuje; granica w Siert.\n- Bez wielkiego portu Altdorf buduje w **Reiksporcie**; szkutnicy z całego świata. Za Karla Franza I (przełom XXVI w.) Pierwsza Flota mocno urosła; traktaty jego ojca pozwalają znów wypływać, ale za drogim cłem.\n- **2512 KI:** po dekadzie płacenia Karl Franz układa się z Wielkim Baronem **Gausserem** i baronem **Köhlerem** z Dietershafen; ponad dziesięć lat później Nordland ma własną, szybko rosnącą **Drugą Flotę**.",
+    "refs": [
+      { "src": "shades2", "page": 75, "pageEnd": 76 }
+    ],
+    "see": ["shades2-flota", "shades2-flota-historia-dawna"]
+  },
+  {
+    "id": "shades2-flota-okrety",
+    "title": "Flota Imperialna – okręty i klasy",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "woda"],
+    "places": ["imperium"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "Admiralicja nadaje okrętom klasę 1–6 (1 = najwięcej dział):\n\n| Klasa | Działa |\n| --- | --- |\n| 1. | 100 i więcej |\n| 2. | 80 i więcej |\n| 3., 4., 5. | 18 i więcej |\n| 6. | 4 i więcej |\n\nCzęść to przerobione statki kupieckie lub zdobycze, część budowana od zera. Typy:\n- **Galera wojenna** – najpowszechniejsza w Reiklandzie: 3.–4. klasy, rzeczna, choć dzielna na morzu, płytkie zanurzenie i rząd wioseł.\n- **Wilczy okręt (Wolfship)** – najpowszechniejszy w Nordlandzie: duży 2.–3. klasy, przybrzeżny, potężny taran i szeroki pokład wioślarski.\n- **Wielki Okręt (Great Ship)** – wspólny obu flotom: 1. klasy, ogromny, bogato rzeźbiony i malowany.",
+    "refs": [
+      { "src": "shades2", "page": 75 }
+    ],
+    "see": ["shades2-flota", "iwr-lodzie-zasady"]
+  },
+  {
+    "id": "shades2-flota-oficerowie",
+    "title": "Flota Imperialna – oficerowie z patentu: Lordowie Morscy, admirałowie, kapitanowie",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "szlachta", "instytucje"],
+    "places": ["imperium"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "Ściśle: na górze **oficerowie z patentu** (szlachta, której Elektor powierzył dowództwo), pod nimi **oficerowie mianowani (warrant)**, na dole **marynarze**. Patent to list przekazujący część władzy Elektora; tylko szlachta Imperium, z prawem do własnej kajuty i służby; bywa dziedziczny.\n\n- **Imperialny Lord Morski** – dowódca floty; dwaj: sędziwy **Adalmann von Hopfberg** (Pierwsza) i młody **Ludolf Köhler** (Druga; podobno figurant swego ojca, barona Ludolfa Köhlera z Dietershafen). Formalnie podlegają tylko swemu Elektorowi. (Profesja: Mistrz Gildii.)\n- **Admirał** – eskadra od 2 (zwykle 3–12) okrętów aż po flotę; pełna władza nad kapitanami, rozkazy od Lorda Morskiego. Przy dużej liczbie okrętów mianuje (rzadko na stałe) wiceadmirała dowodzącego czołem i kontradmirała tyłami. Na północy patent admiralski zwykle czasowy (na czas zadania), na południu dożywotni.\n- **Admiralicja Reiklandu** (od 2495 KI): 12 admirałów mianowanych przez Lorda Morskiego, spisują prawo morskie i patenty, siedziba w **Domu Admiralskim** w Reiksporcie. W Nordlandzie Köhler załatwia wszystko sam.\n- **Oficerowie flagowi** (Lord Morski i admirał) mają prawo do własnej flagi.\n- **Kapitan** – ranga ustanowiona przez księcia Altdorfu w 2235 KI, by odróżnić dowódcę dużej karaki (700 i więcej ludzi) od małej; Magnus (2307 KI) uczynił ją patentową, a potem przyznawano ją każdemu szlachcicowi dowodzącemu okrętem wojennym. Reiklandcy kapitanowie zwykle nie znają się na okręcie i liczą na oficerów mianowanych (ciekawi ich tytuł i pryzy); nordlandcy muszą umieć prowadzić okręt, więc to głównie wydziedziczeni młodzi szlachcice. Kapitanowie wielkich okrętów żądają wyższych rang (Cesarz ignoruje).\n- **Porucznik** – po kwartale okrętu, pokładzie albo jako zastępca. Większość to młodzi szlachcice bez morskiego doświadczenia, intryganci i pochlebcy; kompetentny jest rozchwytywany. (Profesje: Dworzanin, Oficer.)\n\n*W 4 ed. drogę oficera floty opisuje profesja Marynarz Floty Wojennej (dodatek fanowski).*",
+    "refs": [
+      { "src": "shades2", "page": 76, "pageEnd": 78 }
+    ],
+    "see": ["shades2-flota", "profesja-supp-marynarz-floty-wojennej", "shades2-flota-zaloga"]
+  },
+  {
+    "id": "shades2-flota-zaloga",
+    "title": "Flota Imperialna – oficerowie mianowani, marynarze i żołnierze okrętowi",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "instytucje"],
+    "places": ["imperium"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "**Patent mianowany (warrant)** to list Lorda lub Admiralicji dla uzdolnionych plebejuszy: przywileje (służący), lepsza płaca. W flocie północnej o pozycji decyduje praktyczna waga roli (**szyper** stoi przed porucznikiem, starsi z mesy są jak oficerowie z patentu); południowa szlachta wolałaby umrzeć niż słuchać plebejusza czy jeść z nim.\n\n- **Mesa (wardroom):** magistrowie, szyprowie (zwykle doświadczeni dowódcy statków; na północy zastępcy kapitana), chirurdzy, kapłani, płatnicy (zaopatrzenie).\n- **Oficerowie stali** (często przypisani do jednego okrętu): **bosman** (takielunek, żagle, kotwice, dyscyplina i chłosta – postrach załogi), **cieśla** (trzyma okręt na wodzie, z wielką ekipą), **puszkarz** (działa, proch, puszkarze i zbrojmistrz; ognia nie rozkazuje – to porucznicy).\n- **Niżsi** (kapitan awansuje i degraduje wedle kaprysu): zbrojmistrz, kucharz (zwykle stary lub kaleki, karmi źle), kalfaciarz (pakuły w szwach, pod cieślą), mistrz broni (dawny żołnierz okrętowy: porządek i abordaż), powroźnik i żaglomistrz (pod bosmanem).\n- **Marynarze** – dół i większość: drużyny pod sternikami, każda ma działo, żagle lub liny.\n- **Żołnierze okrętowi (marines)** – abordaż, desanty, gaszenie, warta, szkolenie z bronią; struktura jak w armii. Marynarze mają ich za tępych leniów, a brankę zwykle robią właśnie oni: bójki w długich rejsach to stała troska oficerów.\n\n**Morze to nie tylko okręty:** Reiksport, rosnące Dietershafen, przystanie i misje marynarskie wzdłuż Reiku i północnego brzegu zatrudniają tysiące ludzi: urzędników, karczmarzy, dokerów, rzemieślników, rybaków, kapłanów.",
+    "refs": [
+      { "src": "shades2", "page": 78, "pageEnd": 80 }
+    ],
+    "see": ["shades2-flota-oficerowie", "shades2-flota-misje"]
+  },
+  {
+    "id": "shades2-flota-kaplani",
+    "title": "Flota Imperialna – kapłani i magistrowie na morzu, obyczaje",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "kulty", "przesądy", "kolegia magii"],
+    "places": ["imperium"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "Marynarze są przesądni i przebłagiwanie bogów uważają za konieczność. Najwięcej we flocie przedstawicieli **Manana, Sigmara i Ulryka**. Na północy na większości okrętów jest kapłan Manana (mądry kapitan słucha przedstawiciela kapryśnego boga morza); często też ulrykanie dla bojowego ducha żołnierzy, choć ich pijaństwa nie wszyscy lubią. Na rzecznej flocie z Altdorfu mananici są rzadkością, za to sigmaryci: w każdy Festag w południe dzwon zwołuje na modły.\n\n**Magistrzy:** wielu uważa maga na pokładzie za pecha, a kto widział ich w akcji, woli go mieć. Najlepiej czują się Szarzy i Jadeitowi, części są Niebiańscy (świetni nawigatorzy, bywają szyprami); Płomienni boją się wody, ale wrodzony upór sadza zielonych na twarzy piromantów na rufach.\n\n**Obyczaje:**\n- Okręt wywieszający czerwone proporce „**pokazuje pazury**” (pazury Białego Wilka Ulryka) – pierwszy znak walki.\n- Opowieści o kobietach udających mężczyzn są trudne do utrzymania w ciasnocie; częściej oficerowie przemycają żony i kochanki – tak często, że Admiralicja Reiklandu wydała prawa o tym, jak je traktować, gdy mąż zginie.",
+    "refs": [
+      { "src": "shades2", "page": 79, "pageEnd": 80 }
+    ],
+    "see": ["shades2-flota-zaloga", "kult-mannana-opis"]
+  },
+  {
+    "id": "shades2-flota-sygnaly",
+    "title": "Flota Imperialna – flagi, gwizdki i żarty z rekrutów",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "sekretne znaki", "obyczaje"],
+    "places": ["imperium"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "- **Flagi i proporce** na dystans: 26 kwadratowych flag to litery, 10 trójkątnych to cyfry, a kombinacje mają stałe znaczenie (np. „P” – wracać, wypływamy; „OF” – pożar przy prochowni, odpływać). Flota północna ma też semafor dwiema flagami „O”.\n- **Bandery** (ensigns) mówią o prowincji, komu służy okręt i czy na pokładzie jest Lord Morski lub admirał (stąd „okręt flagowy”).\n- **Gwizdki** na bliskie odległości: każdy oficer ma swój jako znak władzy; bosman i sternicy podają nimi rytm pracy (spóźniony dostaje baty), a sygnały ostrzegają o wejściu kapitana czy alarmie bojowym.\n- **Nowinki:** flota altdorfska testuje wynalazki Gildii Inżynierów na życzenie Karla Franza: „Ultraoko Dalekiej Wymiany” to lustra, bezużyteczne w chmurny dzień; „Wielki Aparat Ogniowy Mnogich Znaczeń” wystrzeliwał kolorowe race prosto w takielunek. Na razie flagi.\n\n**Żarty flotylli północnej** z rekrutów: „przynieś zielonego oleju do latarni na sterburcie”, „weź od płatnika długie czekanie”, „potrzebuję klucza do lewego wachtowego”, „ten jest do niczego, przynieś wiosło leworęczne”.",
+    "refs": [
+      { "src": "shades2", "page": 81, "pageEnd": 81 }
+    ],
+    "see": ["shades2-flota"]
+  },
+  {
+    "id": "shades2-flota-werbunek",
+    "title": "Flota Imperialna – zaciąg i przymusowy pobór",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "prawo", "zarabianie"],
+    "places": ["imperium", "altdorf"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "Wbrew obrazowi branki w biednych dzielnicach prawo morskie pozwala brać przymusem tylko ludzi „**o żeglarskich nawykach, w wieku 15–50 lat**” (nikt nie chce nowicjuszy), więc bierze się głównie marynarzy kupieckich, czasem cudzoziemców. Czasem przez pomyłkę na pokładzie ląduje rzeźnik czy szczurołap – wtedy za późno na skargi. Większość to **ochotnicy** skuszeni stałą płacą i przygodą: przeważnie nieżonaci w wieku 18–30 lat. Flota jest ogromnym pracodawcą i stale werbuje; na statkach bywa ponad tysiąc ludzi ze wszystkich warstw.",
+    "refs": [
+      { "src": "shades2", "page": 82, "pageEnd": 82 }
+    ],
+    "see": ["shades2-flota-pryzy", "shades2-flota-zaloga"]
+  },
+  {
+    "id": "shades2-flota-pryzy",
+    "title": "Flota Imperialna – obowiązki, korzyści i pryzy",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "zarabianie", "skarby", "pomiędzy przygodami"],
+    "places": ["imperium"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "Główny obowiązek to robić swoje: miesiące w morzu albo praca w zapleczu (karczmarz, szkutnik, sukiennik, prawnik), dla nielicznych szpiegowanie wrogów.\n\n**Korzyści:** rekrut zostaje umyty, odwszony i ubrany, po podpisaniu umowy ma zagwarantowany żołd i wikt; sieć **misji marynarskich** wzdłuż Reiku daje tanie jedzenie, nocleg i rozrywkę. Najważniejsze są **pryzy**: legalnie zdobyty statek z ładunkiem sprzedaje się w porcie:\n\n| Udział | Kto |\n| --- | --- |\n| 1/8 | Admiralicja |\n| 1/4 | kapitan |\n| 1/8 | szyper i porucznicy |\n| 1/8 | oficerowie mianowani |\n| 1/8 | podoficerowie |\n| 1/4 | marynarze i żołnierze okrętowi |\n\n„**Unerschrocken**” na wodach bretońskich w początkach lat 2500. zdobył w trzy lata 53 pryzy: każdy z załogi zyskał prawie 20 lat żołdu, a kapitan lord **Reichen von Telland** przeszedł w stan spoczynku w wieku 26 lat z trzema pałacami w Altdorfie, jednym w Nuln i dobrami w Talabeklandzie. **Za nielegalne zajęcie płaci kapitan** – łatwo zostać nędzarzem.",
+    "refs": [
+      { "src": "shades2", "page": 82, "pageEnd": 82 }
+    ],
+    "see": ["shades2-flota", "shades2-flota-werbunek"]
+  },
+  {
+    "id": "shades2-flota-sekrety",
+    "title": "Flota Imperialna – sekrety: czterej Lordowie Morscy (Middenland i Ostland)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "sekrety", "polityka", "intryga"],
+    "places": ["middenland", "ostland", "carroburg"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "**Sekrety dla MG.** Imperium ogłasza dwóch Lordów Morskich; naprawdę jest ich czterech – dwóch nowych bez błogosławieństwa Cesarza.\n\n**Middenland (Carroburg).** Sprowadzając szkutników do Reiklandu (gildia protestowała), Karl Franz zostawił wielu miejscowych bez pracy; przygarnął ich diuk **Leopold von Bildhofen** z Carroburga. Dziś tętni tam stocznia: kilka wilczych okrętów i prawie tuzin galer, wbrew dawnym traktatom. Bildhofen buduje potęgę rywalizującą z Wielkim Diukiem **Borisem Todbringerem**, który po najeździe Chaosu ma pilniejsze sprawy. Marienburg, któremu zajęto już kupców jako pryzy, nie wysyła okrętów (boi się odwetu Altdorfu), tylko nakłada sankcje i śle dyplomatów. Cesarza cisną kupcy i Marienburg, a beczkę prochu dodatkowo podpala **flota nordlandzka popierająca Carroburg**: Bildhofenowie mają już własnego Lorda Morskiego, szkolonego na północy.\n\n**Ostland.** Po splądrowaniu prowincji przez Chaos (Norsowie przewozili ludzi okrętami) Elektor **Valmir von Raukov** przeniósł tymczasowo stolicę do **Salkalten** (Wolfenburg się odbudowuje) i chciał floty. Traktaty z Marienburgiem i Kislevem to zabraniają, więc stary przyjaciel Karl Franz odradził. Rozjuszony Raukov i tak buduje (uchodźcy z Erengradu: szkutnicy, inżynierowie, marynarze) i **sam ogłosił się Imperialnym Lordem Morskim**. Marienburg i Nordland jeszcze o nim nie wiedzą, a gdy się dowiedzą, raczej go nie poprą.",
+    "refs": [
+      { "src": "shades2", "page": 82, "pageEnd": 83 }
+    ],
+    "see": ["shades2-flota-gausser", "shades2-flota"]
+  },
+  {
+    "id": "shades2-flota-gausser",
+    "title": "Plan Gaussera: zajęcie Marienburga flotą z Dietershafen",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["polityka", "intryga", "sekrety", "okręty"],
+    "places": ["nordland", "marienburg"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "Marienburg od secesji bogaci się, ma dobre stosunki z sąsiadami, flotę i stałą armię. Wielki Baron **Theoderic Gausser** z Nordlandu ma słabą pozycję: długi u burmistrzów Salzenmundu, intrygi dynastii **Nikse**, zachłanni Todbringerowie (wypady „na zwierzoludzi” przez granicę) i Imperium, które ledwie widzi w Nordlandzie wielką prowincję. Planuje więc **inwazję** i to niedługo: skupić uwagę Middenlandu i Marienburga na Carroburgu i jego flocie, podsycać wojnę, a gdy wszystkich oślepi dym, uderzyć flotą z Dietershafen i armią na Marienburg. Sukces dałby łupy (koniec długów), tytuł **Księcia Marienburga** (księstwo Salzenmundu wróciłoby do Nikse jako sojuszników) i sławę zbawcy, który odzyskał Jałową Krainę. Bildhofenowie dotąd idą jego tropem, flota północna przeszła oczekiwania, ale atak to gra o wszystko.",
+    "refs": [
+      { "src": "shades2", "page": 83 }
+    ],
+    "see": ["shades2-flota-sekrety", "iwrn-kwestia-nordlandu"]
+  },
+  {
+    "id": "shades2-flota-sojusznicy",
+    "title": "Flota Imperialna – sojusznicy i wrogowie",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["okręty", "morze", "wojsko", "handel", "polityka"],
+    "places": ["nordland", "ostland", "reikland"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "**Sojusznicy:** armie Reiklandu i Nordlandu (dobre stosunki z wieloma pułkownikami), ale najgoręcej **kupcy**: okręty wojenne ograniczają straty od piratów. Przez dekadę porty północy – **Dietershafen, Sieverhof, Stielstand, Salkalten** – spuchły dzięki flocie północnej, która jest tam bardzo mile widziana.\n\n**Wrogowie:** floty i kupcy innych narodów (norskie długie łodzie, elfie smocze okręty, zielonoskóre wraki, tileańskie galeony); piraci – dziś najsłynniejsi z **zatoki Strandräuber** przy Ostlandzie, nękający szlaki do Erengradu i rozbijający zdobyte statki; potwory morskie.",
+    "refs": [
+      { "src": "shades2", "page": 84, "pageEnd": 84 }
+    ],
+    "see": ["shades2-flota"]
+  },
+  {
+    "id": "shades2-flota-von-siert",
+    "title": "Admirał Haimreik von Siert – łowca Marienburga",
+    "category": "lore",
+    "kind": "bn",
+    "tags": ["bn", "okręty", "polityka"],
+    "places": ["reikland", "altdorf", "marienburg"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "**Mentor postaci** dla marynarzy, którzy nie muszą wychodzić w morze: wysyła ludzi po całym Imperium i do Jałowej Krainy, werbuje z każdego środowiska i awansuje zasłużonych.\n\nKsięstwo Siert leży za granicą Jałowej Krainy: po klęsce na Bagnach Grootscher przed niemal stu laty kupcy wzięli je wraz z innymi siedzibami rodów. Haimreik się z tym nie godzi. Wychował się w Altdorfie wśród wygnanej szlachty westerlandzkiej, po śmierci matki wychowali go słudzy (ojciec **Otto** został „poszukiwaczem przygód”). Rówieśnicy tylko się przechwalali, on postanowił działać; ojciec, skrycie dumny, kupił mu patent na wilczym okręcie **Vorhaben**. Był fatalnym kapitanem, ale otoczył się zdolnymi ludźmi; przez trzy dekady odbudowywał i unowocześniał flotę altdorfską, w **2506 KI** został admirałem, nie widziawszy otwartego morza. Ulokował się w misji marynarskiej w **Oberseert** na skraju Bagien Grootscher (Zachodnia Marchia Reiklandu, 5 mil od Siert), śle agentów w dół Reiku i kieruje znaczącym ruchem na rzecz obalenia Marienburga.\n\n**Charakter:** pewny, że każdy rozsądny obywatel go poprze; przekonuje, przymila się, zmusza; bez wstydu rekwiruje zasoby floty i łamie zwyczaje, więc Admiralicja go nie lubi. **Wygląd:** długie siwiejące jasne włosy pod ozdobnym trójgraniastym kapeluszem z herbem Siert (wspięty ogar) i czerwono-złotymi piórami, gęste jasne wąsy, błękitne oczy, płaszcz marynarski z medalami na sercu; obraża się, gdy ktoś nie okazuje należnej czci.\n\n> „Wszyscy mówią o baronii Westerlandu i czy Gausser może rościć sobie księstwo Marienburga, wygodnie zapominając o reszcie z nas.”",
+    "refs": [
+      { "src": "shades2", "page": 84, "pageEnd": 85 }
+    ],
+    "see": ["shades2-flota-von-siert-profil", "shades2-flota"]
+  },
+  {
+    "id": "shades2-flota-misje",
+    "title": "Misje marynarskie i „Kamienna Fregata” w Essel",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miejsca", "rzeki", "karczmy", "okręty"],
+    "places": ["reikland"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "Misje wzdłuż Reiku to domy zbiórek marynarzy z tanim jedzeniem, piciem i noclegiem. **Kamienna Fregata (Stone Frigate)** w **Essel** (diukostwo Gorland w Reiklandzie; można przenieść gdziekolwiek nad rzekę) to dwupiętrowy kamienny gmach w morskich płaskorzeźbach z wizerunkami Manana, z dwiema wieżami i ozdobnymi działkami; wejścia (szerokie dla marynarzy, mniejsze dla oficerów) pilnują żołnierze okrętowi z halabardami (zmiana co 4 godziny). Stoi nad wielkim portem rzecznym obok chylącej się kapitanerii i gospody **„Dziadek Reik”** dla kupców. Wnętrze wysokie, z lampami olejnymi; przeciw „złemu powietrzu” podłogi szoruje się codziennie; meble proste, mnóstwo zastosowań dla beczek.\n\nKomendant **kapitan Allard von Mordenland** stracił wzrok od odłamków w starciu z Tileańczykami siedem lat temu: opaska na oczach, dwaj słudzy prowadzą go i pilnują nienagannego stroju; pogodny i jowialny, lecz nie znosi brudu. (Jak większość kapitanów i admirałów w misjach: na morzu służyć już nie może.)",
+    "refs": [
+      { "src": "shades2", "page": 85, "pageEnd": 86 }
+    ],
+    "see": ["shades2-flota-misje-pomieszczenia", "shades2-flota-zaloga"]
+  },
+  {
+    "id": "shades2-flota-misje-pomieszczenia",
+    "title": "Kamienna Fregata – pomieszczenia i obsada",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["miejsca", "karczmy", "okręty", "alkohol"],
+    "places": ["reikland"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "1. **Mesa** – za korytarzem wielka sala z barem przed okienkiem kuchni; co wieczór odsuwa się stoły, wchodzą muzycy, śpiew, tańce, picie. Wejść może każdy z marynarzem (cywile podejrzani, kobiety zawsze mile widziane). Prowadzi ją **Ivonne Bader**, surowa, z ciasnym kokiem; mąż służy na „Unerschrocken”, zaginionym od siedmiu miesięcy.\n2. **Kwatery marynarzy** – proste prycze i skrzynie z pół beczek za grosze; szorowane rano, o ósmym dzwonie wszyscy wychodzą.\n3. **Kuchnia** – żony marynarzy, chłopcy i kalecy weterani; kucharz sternik **Augenlos**: jedno oko, dwa palce, jedna noga, więcej opowieści niż Imperium kiełbas, ogromna drewniana łycha na wścibskie palce.\n4. **Szorownia** – nowych rozbierają, golą i myją przed wejściem na okręt (strach przed chorobami); kto chce nocować w kwaterach, ma skorzystać z wanien.\n5. **Schody admiralskie** – od oficerskiego klubu z drogimi trunkami; 273 portrety reiklandzkich admirałów, od kilku cali do niemal 20 stóp.\n6. **Kajuty oficerskie** – około dwudziestu darmowych, wygodnych pokoi; przy tłoku pierwszeństwo wyższych.\n7. **Wardroom** – boazeria, stoły obite błękitną skórą, fotele z drewna z Lustrii, żyrandol na 30 świec z pozłacanego brązu z klejnotami; we flocie południowej oficerowie mianowani nie wchodzą (mają klub na dole).\n8. **Sterówka** – komnata kapitana z resztkami koła sterowego „**Bösestern**”; dwaj bardzo opiekuńczy lokaje: **Ebner Jednoręki** i **Ancel Holzzapfen**.",
+    "refs": [
+      { "src": "shades2", "page": 85, "pageEnd": 87 }
+    ],
+    "see": ["shades2-flota-misje"]
+  },
+  {
+    "id": "shades2-flota-zaczepki",
+    "title": "Przygody z Flotą Imperialną – zaczepki",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "porady mg", "okręty", "morze"],
+    "places": ["imperium", "carroburg"],
+    "groups": ["organizacje", "wodniacy"],
+    "summary": "**Jak użyć:** okręt ma więcej ludzi niż niejedno miasteczko, więc to świetne tło kampanii (frakcje, klasy, kulty Chaosu), a co sesję inny port, wyspa czy gorąca Arabia; można dorzucić wrogów rzadkich na lądzie (mroczne elfy, jaszczuroludzie). Do trwającej kampanii wprowadza się ją przez postacie i wydarzenia:\n\n- **Nielegalne pryzy.** W Carroburgu stoi zdobyty estalijski kupiec pod miejscową banderą (podobno z dużym ładunkiem złota – pożyczką marienburskiego banku dla estalijskiego królestwa). Ktoś „z Altdorfu” prosi o sabotaż, by okręt nie zasilił floty carroburskiej, i obiecuje ucieczkę i pieniądze. Prawda? Agent Gaussera siejący niezgodę? A może tylko osobista uraza do Bildhofenów?\n- **Po morzach Chaosu.** Seria zabójstw w dokach, listy gończe, nagrody od bogatych rodzin, groźba zamieszek. Sprawcę łatwo znaleźć – marynarza z galery „**Żal Sigmara**”, który łamanym reikspielem mówi, że oszalał od czegoś widzianego w morzu. Kłopot: widziała to cała ponad trzystuosobowa załoga, a okręt płynie do Altdorfu.\n- **Samotny wilk.** Po trzech latach wraca wielki wilczy okręt, a na pokładzie nikogo. Posłani przez komendanta misji nie wracają; ignorując panikę, ogłasza hojną nagrodę. Chce czegoś z ładowni, zanim przyjedzie Admiralicja z magistrami. Czy się w to mieszać?",
+    "refs": [
+      { "src": "shades2", "page": 87, "pageEnd": 87 }
+    ],
+    "see": ["shades2-flota"]
+  }
+]

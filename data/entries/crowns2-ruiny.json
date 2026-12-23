@@ -4,211 +4,104 @@
     "title": "Ruiny Księstw Granicznych – generowanie i historia regionu",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "historia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "historia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Ruin w księstwach bywa więcej niż zamieszkanych osad. Świeże dają tylko schronienie i budulec, stare mogą kryć skarby, potwory i siły uśpione od tysiącleci. Książęta przeważnie zostawiają je w spokoju, ale nie potrafią powstrzymać szaleńców i poszukiwaczy przygód.\n\n**Kroki** (dla każdej ruiny):\n1. Liczba ruin – Tabela 1–3 (lepiej wybrać). Dużo ruin to region niebezpieczny, z polityką zależną od awanturników; mało – gra o środowisko, zielonoskórych i sąsiadów.\n2. Rodzaj – Tabela 1–4.\n3. Zagrożenie – Tabela 1–5 (kolumna rodzaju ruiny). Coś czai się tam od lat lub tysiącleci i może je uwolnić dopiero przybycie drużyny.\n4. Pierwotne przeznaczenie – Tabela 1–7.\n5. Przyczyna upadku – Tabela 1–8 (można wybrać albo pominąć).\n6. Wiek – Tabela 1–6 (wybierany, nie losowany) i zarys historii łączącej ruiny.\n\nRuina mieści się w jednej kratce, a jej rozmiar ustala MG.\n\n**Historia regionu.** Wiek ruin i przyczyny upadku dają kręgosłup dziejów. Przykład: krasnoludzka twierdza zniszczona zarazą może stać się „Płonącą Ospą” z 35 roku KI, która wyludniła region na wiek; świątynia Chaosu i zniszczona magią placówka Khemri to podstawa wojny Królów Nieumarłych z Mrocznymi Potęgami. Ostatnie 50 lat powstaje w kolejnych rozdziałach.\n\n**Umieszczanie na mapie:** zgodnie z historią (ruina po erupcji przy wulkanie, trzy krasnoludzkie w jednym paśmie), a resztę rozrzucić tak, by gracze musieli zwiedzić cały region.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 9,
-        "pageEnd": 18
-      }
+      { "src": "crowns2", "page": 9, "pageEnd": 18 }
     ],
-    "see": [
-      "crowns2-tabela-liczba-ruin",
-      "crowns2-tabela-rodzaj-ruin",
-      "crowns2-tabela-zagrozenia-ruin",
-      "crowns2-tabela-wiek-ruin",
-      "crowns2-tabela-przeznaczenie-ruin",
-      "crowns2-tabela-upadek-ruin",
-      "crowns2-procedura-generowania"
-    ]
+    "see": ["crowns2-tabela-liczba-ruin", "crowns2-tabela-rodzaj-ruin", "crowns2-tabela-zagrozenia-ruin", "crowns2-tabela-wiek-ruin", "crowns2-tabela-przeznaczenie-ruin", "crowns2-tabela-upadek-ruin", "crowns2-procedura-generowania"]
   },
   {
     "id": "crowns2-tabela-liczba-ruin",
     "title": "Tabela 1–3: liczba ruin (i książąt)",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "historia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "historia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Rzut k100. Tym samym rzutem można ustalić liczbę książąt w regionie (s. 19).\n\n| k100 | Liczba |\n|---|---|\n| 01–10 | 1 |\n| 11–22 | 2 |\n| 23–34 | 3 |\n| 35–47 | 4 |\n| 48–60 | 5 |\n| 61–72 | 6 |\n| 73–83 | 7 |\n| 84–92 | 8 |\n| 93–98 | 9 |\n| 99–100 | 10 |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 10,
-        "pageEnd": 10
-      }
+      { "src": "crowns2", "page": 10, "pageEnd": 10 }
     ],
-    "see": [
-      "crowns2-ruiny-procedura",
-      "crowns2-tabela-rodzaj-ruin",
-      "crowns2-tabela-typ-ksiecia"
-    ]
+    "see": ["crowns2-ruiny-procedura", "crowns2-tabela-rodzaj-ruin", "crowns2-tabela-typ-ksiecia"]
   },
   {
     "id": "crowns2-tabela-rodzaj-ruin",
     "title": "Tabela 1–4: rodzaj ruin",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "historia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "historia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "| k100 | Rodzaj |\n|---|---|\n| 01–20 | arabskie |\n| 21–30 | kultów Chaosu |\n| 31–45 | krasnoludzkie |\n| 46–65 | z Khemri |\n| 66–90 | niedawne ludzkie |\n| 91–100 | osobliwości |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 10,
-        "pageEnd": 10
-      }
+      { "src": "crowns2", "page": 10, "pageEnd": 10 }
     ],
-    "see": [
-      "crowns2-ruiny-arabskie",
-      "crowns2-ruiny-chaosu",
-      "crowns2-ruiny-krasnoludzkie",
-      "crowns2-ruiny-khemri",
-      "crowns2-ruiny-ludzkie",
-      "crowns2-ruiny-osobliwosci"
-    ]
+    "see": ["crowns2-ruiny-arabskie", "crowns2-ruiny-chaosu", "crowns2-ruiny-krasnoludzkie", "crowns2-ruiny-khemri", "crowns2-ruiny-ludzkie", "crowns2-ruiny-osobliwosci"]
   },
   {
     "id": "crowns2-tabela-zagrozenia-ruin",
     "title": "Tabela 1–5: pradawne zagrożenia w ruinach",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "historia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "historia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Rzut k100 w kolumnie właściwej dla rodzaju ruiny.\n\n| Zagrożenie | arabskie | Chaosu | krasnoludzkie | Khemri | ludzkie | osobliwości |\n|---|---|---|---|---|---|---|\n| demon | 01–25 | 01–20 | 01–05 | 01–15 | 01–15 | 01–15 |\n| zwyrodniałe plemię | 26–55 | 21–25 | — | 16–40 | 16–40 | 16–30 |\n| golem | — | 26–35 | 06–30 | — | — | 31–45 |\n| zaraza | 56–75 | 36–50 | 31–55 | 41–50 | 41–60 | 46–60 |\n| rój | 76–85 | 51–65 | 56–75 | 51–60 | 61–70 | 61–75 |\n| nieumarli | 86–95 | 66–85 | — | 61–85 | 71–85 | 76–80 |\n| broń | — | 86–95 | 76–95 | 86–95 | 86–95 | 81–95 |\n| brak | 96–100 | 96–100 | 96–100 | 96–100 | 96–100 | 96–100 |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 11,
-        "pageEnd": 11
-      }
+      { "src": "crowns2", "page": 11, "pageEnd": 11 }
     ],
-    "see": [
-      "crowns2-zagrozenie-demon",
-      "crowns2-zagrozenie-plemie",
-      "crowns2-zagrozenie-golem",
-      "crowns2-zagrozenie-zaraza",
-      "crowns2-zagrozenie-roj",
-      "crowns2-zagrozenie-nieumarli",
-      "crowns2-zagrozenie-bron"
-    ]
+    "see": ["crowns2-zagrozenie-demon", "crowns2-zagrozenie-plemie", "crowns2-zagrozenie-golem", "crowns2-zagrozenie-zaraza", "crowns2-zagrozenie-roj", "crowns2-zagrozenie-nieumarli", "crowns2-zagrozenie-bron"]
   },
   {
     "id": "crowns2-tabela-wiek-ruin",
     "title": "Tabela 1–6: wiek ruin",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "historia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "historia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "To nie jest tabela do rzucania: dokładny wiek wybiera MG tak, by powstała spójna historia.\n\n| Okres | Lat temu | Spotykane rodzaje |\n|---|---|---|\n| Świt Dziejów | 5000–3000 | krasnoludzkie, osobliwości |\n| Pradawne Wojny | 3000–1500 | Chaosu, krasnoludzkie, Khemri, osobliwości |\n| Czasy historyczne | 1500–300 | arabskie, Chaosu, krasnoludzkie, Khemri, osobliwości |\n| Dawne | 300–100 | arabskie, Chaosu, krasnoludzkie, niedawne ludzkie, osobliwości |\n| Niedawne | 100–0 | Chaosu, niedawne ludzkie, osobliwości |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 16,
-        "pageEnd": 16
-      }
+      { "src": "crowns2", "page": 16, "pageEnd": 16 }
     ],
-    "see": [
-      "crowns2-ruiny-procedura",
-      "crowns2-tabela-rodzaj-ruin"
-    ]
+    "see": ["crowns2-ruiny-procedura", "crowns2-tabela-rodzaj-ruin"]
   },
   {
     "id": "crowns2-tabela-przeznaczenie-ruin",
     "title": "Tabela 1–7: pierwotne przeznaczenie ruin",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "historia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "historia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Rzut k100. Przy ruinach bardzo starych lub tajemniczych rzuć dwa razy i połącz cechy – bohaterowie nie zdołają łatwo stwierdzić, czym miejsce było.\n\n| Przeznaczenie | arabskie | Chaosu | krasnoludzkie | Khemri | niedawne ludzkie |\n|---|---|---|---|---|---|\n| forteca | 01–30 | 01–20 | 01–25 | 01–20 | 01–20 |\n| placówka | 31–60 | 21–25 | 26–60 | 21–50 | 21–50 |\n| osada | 61–70 | 26–30 | 61–80 | 51–60 | 51–75 |\n| świątynia | 71–90 | 31–80 | 81–90 | 61–70 | 76–90 |\n| grobowiec | 91–100 | 81–100 | 91–100 | 71–100 | 91–100 |\n\n- **Forteca** – warownia dla wojska: spartańskie kwatery, imponujące umocnienia, zaopatrywana z zewnątrz. Budowana, by trudno ją było zburzyć, więc często przetrwała jako ruina.\n- **Placówka** – posterunek na wrogiej ziemi (kolonizacja lub ochrona szlaku): dobrze umocniona, ale samowystarczalna, z wygodniejszymi kwaterami dla rodzin.\n- **Osada** – od zagrody po miasto; dostęp liczył się równie mocno jak obrona, domy bywają duże.\n- **Świątynia** – co najmniej sala modlitewna, większe mają cele kapłanów; mogą łączyć cechy grobowca, placówki lub fortecy. Budowane solidnie.\n- **Grobowiec** – dom zmarłych, czasem z kaplicami i bogatymi darami. Staje się ruiną w chwili ukończenia, chyba że mieszkają w nim nieumarli.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 16,
-        "pageEnd": 16
-      }
+      { "src": "crowns2", "page": 16, "pageEnd": 16 }
     ],
-    "see": [
-      "crowns2-ruiny-procedura",
-      "crowns2-tabela-rodzaj-ruin"
-    ]
+    "see": ["crowns2-ruiny-procedura", "crowns2-tabela-rodzaj-ruin"]
   },
   {
     "id": "crowns2-tabela-upadek-ruin",
     "title": "Tabela 1–8: przyczyna upadku ruin",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "historia"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "historia"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Rzut 1k10. Wynik można wybrać lub pominąć, gdy przyczyna wynika z wcześniejszych rzutów (np. zaraza jako zagrożenie).\n\n| 1k10 | Przyczyna | Co po niej zostało |\n|---|---|---|\n| 1 | wojna domowa | walki frakcji bez wroga z zewnątrz (w małej ruinie raczej burda); szczątki wyglądają na tę samą „stronę”, część kosztowności mogła zostać |\n| 2 | zagadka | brak zwłok, ruchomości porzucone jak w użyciu albo starannie schowane, jakby wszyscy mieli wrócić |\n| 3 | głód | pochowani zmarli, możliwy kanibalizm, porządek bez paniki, puste spiżarnie, część kosztowności wywieziona |\n| 4 | magia | ewidentne ślady (ludzie w kamień, budynki w szkło); bez śladów to „zagadka” |\n| 5 | atak zbrojny | zniszczenia i szczątki stron; obrońcy mogli wygrać i odejść z kosztownościami, przegrać i zostać złupieni albo obie strony wyginęły |\n| 6 | powolny upadek | zasoby nie starczały, ludność topniała; zanik umiejętności lub chów wsobny – najczęstsze źródło zwyrodniałych plemion |\n| 7 | klęska żywiołowa | powódź, trzęsienie, pożar, erupcja, meteoryt; nagle, majątek pod gruzami lub spalony |\n| 8 | zaraza | przy szybkiej, zakaźnej chorobie panika i ślady jak po wojnie domowej, lecz ciała bez ran; zaraza może wciąż czekać |\n| 9 | celowe opuszczenie | zabrane wszystko, co dało się wynieść (po długim upadku – nie wszystko); w grobowcach skarby złożono celowo |\n| 10 | utrata zasobu | nagła: wyczerpana kopalnia, utracona woda, zamulona rzeka; potem miasto widmo |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 17,
-        "pageEnd": 18
-      }
+      { "src": "crowns2", "page": 17, "pageEnd": 18 }
     ],
-    "see": [
-      "crowns2-ruiny-procedura",
-      "crowns2-zagrozenie-zaraza",
-      "crowns2-zagrozenie-plemie"
-    ]
+    "see": ["crowns2-ruiny-procedura", "crowns2-zagrozenie-zaraza", "crowns2-zagrozenie-plemie"]
   }
 ]

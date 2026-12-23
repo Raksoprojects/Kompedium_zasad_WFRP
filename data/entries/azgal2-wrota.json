@@ -1,0 +1,995 @@
+[
+  {
+    "id": "azgal2-jablecznik",
+    "title": "Karczma „Jabłecznik”",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "karczmy",
+      "niziołki",
+      "jedzenie"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Przy wjeździe do osady; na szyldzie długi nos założycielki **Katelli Jabłecznej** („Knajpa Długonosej Kate”). Słynie z jedzenia (ciasta, sery, rosół, 37 rodzajów kiełbas), piwa i jabłecznika. Jej wnukowie **Bobb i Lob** zaganiają gości z ulicy.\n\n- Parter: sala jadalna z kontuarem, sceną i podwyższeniem dla muzyków; piętro: pokoje. Na ścianach trofea i niziołkowi bohaterowie oraz kucharze.\n- Kto wypije 20 szklaneczek jabłecznika, może wyryć motto lub inicjały na wiszącej nad barem drewnianej kiełbasie.\n- Prowadzą ją **Jasper i Farlotta**; zawsze co najmniej 2 ochroniarzy. Pracują tu siostry Bobba i Loba oraz grający na lutni wuj Benny.\n- Na tyłach, za liną, gra się w **rzutki z przeszkodami**; Jasper prawie nie ma sobie równych.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 28,
+        "pageEnd": 30
+      }
+    ],
+    "see": [
+      "azgal2-rzutki",
+      "azgal2-jasper"
+    ]
+  },
+  {
+    "id": "azgal2-rzutki",
+    "title": "Rzutki z przeszkodami (gra z „Jabłecznika”)",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "gry karczemne",
+      "hazard",
+      "niziołki"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Trzeba trafić rzutką w tarczę w jak najdziwniejszy sposób, który potem muszą powtórzyć rywale. Publiczność podsuwa pomysły i obstawia; karczma bierze 5% zakładów. Gra kończy się zwykle, gdy ktoś zrani rzutką siebie lub gościa. Ród Jabłeczników twierdzi, że ją wymyślił.\n\n**Rzut:** Test Broni Zasięgowej (Rzucana) albo US o trudności zależnej od wyzwania. Sam sukces to zewnętrzny krąg, +1 PS środkowy, +2 PS wewnętrzny, +3 PS sam środek (natychmiastowe zwycięstwo). Porażka to trafienie w ścianę, 2 PS porażki lub więcej to trafienie w losowego gościa lub zawodnika.\n\n| k100 | Wyzwanie | Trudność |\n|---|---|---|\n| 01–10 | łaskotanie piórkiem | Problematyczny (−10) |\n| 11–20 | popijanie piwa | Problematyczny (−10) |\n| 21–30 | picie pomyj z wiadra | Trudny (−20) |\n| 31–40 | zawiązane oczy i trzy obroty | Bardzo Trudny (−30) |\n| 41–50 | podrzucanie na płachcie | Bardzo Trudny (−30) |\n| 51–60 | rzut drugą ręką | Trudny (−20) |\n| 61–70 | wąchanie pach Staruszka Petera | Problematyczny (−10) |\n| 71–80 | wąchanie bielizny Babuni Sławy | Bardzo Trudny (−30) |\n| 81–90 | obrzucanie zgniłymi owocami | Trudny (−20) |\n| 91–00 | trzymanie małego, zajadłego psa | Trudny (−20) |\n\nNiegrający siedzą z dala od tarczy. W każdej rozgrywce 1 szansa na 10, że rzutka trafi w ścianę obok Bohaterów: rzucający testuje US, sukces oznacza trafienie losowego Bohatera (Obrażenia +1).",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 28
+      }
+    ],
+    "see": [
+      "azgal2-jablecznik"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "trafienie: test US Prosty (+10); trudności Wymagający (−10), Trudny (−20), Bardzo Trudny (−30); trafienie Bohatera z Siłą 1"
+    }
+  },
+  {
+    "id": "azgal2-jasper",
+    "title": "Jasper Jabłeczny",
+    "category": "lore",
+    "kind": "bn",
+    "tags": [
+      "niziołki",
+      "karczmy",
+      "bn"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Niziołek, właściciel „Jabłecznika”. Za młodu polował w okolicznych wzgórzach i słynął jako doskonały strzelec. Po śmierci ojca musiał przejąć rodzinny interes, którego nigdy nie chciał. Uwielbia rzutki, bo może popisać się okiem. Czarne włosy siwieją, brzuszek się zaokrągla, ale wciąż jest zwinny.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 29,
+        "pageEnd": 30
+      }
+    ],
+    "see": [
+      "azgal2-jablecznik",
+      "azgal2-profil-jasper"
+    ]
+  },
+  {
+    "id": "azgal2-krwawa-jama",
+    "title": "„Krwawa Jama” – walki gladiatorów",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "gladiatorzy",
+      "arena",
+      "hazard",
+      "miejsca"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Wykopany dół o średnicy 15 m i głębokości 3,5 m, ściany wzmocnione kamieniem, nad nim drewniane ławy dla 300 widzów. Co wieczór o zmierzchu walki o prawo wyzwania mistrza; w każdy dzień świąteczny mistrz (**Buurf Żelazna Piącha**) walczy ze zwycięzcą tygodnia. Zarządza **Bruno Widmann**, ochronę dają ludzie Markowa.\n\n- Wstęp: 5 s w tygodniu, 10 s w święta. Jama pobiera też procent od zakładów. Naganiacze za drobną opłatą załatwiają dobre miejsce, przed walkami grają kuglarze.\n- **Bohater może zostać gladiatorem:** Bruno (dom 2a) ocenia kandydata. Płaca 30 s za wieczór, ale Bruno zatrzymuje połowę jako zaliczkę na pogrzeb (nie zwraca jej, nawet gdy gladiator przeżyje). Wojownicy sami na siebie stawiają.\n- Kto pokona mistrza, broni tytułu raz w tygodniu za 100 s za walkę.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 30
+      }
+    ],
+    "see": [
+      "azgal2-bruno",
+      "azgal2-buurf",
+      "azgal2-markow"
+    ]
+  },
+  {
+    "id": "azgal2-bruno",
+    "title": "Bruno Widmann",
+    "category": "lore",
+    "kind": "bn",
+    "tags": [
+      "gladiatorzy",
+      "bn",
+      "przestępczość"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Przybył 10 lat temu jako jedyny ocalały z wyprawy kupieckiej z Nuln i nie chciał wracać w niesławie. Ujrzał w bezładnych walkach gladiatorów żyłę złota i namówił do interesu **Dimitra Markowa**. Dziś wszystkie walki są pod ich nadzorem, a naganiacze reklamują je też w Fortecy.\n\nGruby, ponad 180 cm, drogie ubrania, rzednące włosy pod kapeluszem. Oddaje Markowowi większość dochodów, a i tak boi się o życie: dwóch „ochroniarzy” od Markowa nie spuszcza go z oka. Zapłaci ogromne pieniądze, jeśli będzie pewien, że Bohaterowie pozbędą się Dimitra na zawsze. W skrytce w domu ma 500 zk.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 30,
+        "pageEnd": 31
+      }
+    ],
+    "see": [
+      "azgal2-profil-bruno",
+      "azgal2-krwawa-jama",
+      "azgal2-markow"
+    ]
+  },
+  {
+    "id": "azgal2-buurf",
+    "title": "Buurf Żelazna Piącha (Dwalin Skinelasson)",
+    "category": "lore",
+    "kind": "bn",
+    "tags": [
+      "krasnoludy",
+      "gladiatorzy",
+      "alkohol",
+      "bn"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Mistrz areny. „Buurf” to pseudonim wymyślony przez Bruna; naprawdę to **Dwalin Skinelasson** z Altdorfu. Przybył szukać brata, który rok wcześniej ruszył na południe z awanturnikami, i dowiedział się o jego śmierci. Gniew i żal wyładowuje na arenie.\n\nNa arenie nie okazuje słabości. Poza nią pije, wmawiając sobie, że zagłusza krzyki zabitych; naprawdę dręczy go śmierć brata. Bruno i Dimitri ułatwiają mu upijanie się do nieprzytomności. Kilka głębszych przed walką nie szkodzi jego umiejętnościom. Mieszka w „Lodowej Dziewicy”.\n\n**Zaczepka:** ktoś znudzony jego zwycięstwami chce go podtruć przed walką, albo ktoś chce go wyrwać z nałogu i łap wyzyskiwaczy.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 31
+      }
+    ],
+    "see": [
+      "azgal2-profil-buurf",
+      "azgal2-krwawa-jama"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-sklad-tobaro",
+    "title": "Skład towarów Tobaro i maść Grosso",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "handel",
+      "leczenie",
+      "maści"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Sklep **Gaetano i Marii Grosso** z Tobaro: suchy prowiant, ekwipunek wędrowca, latarnie, pochodnie (bez broni i pancerzy). Przybyli lata temu po „interes życia”, nie dorobili się, i Maria przypomina to mężowi kilka razy dziennie. Kłócą się po tileańsku przy klientach: ona drwi z jego łysiny, on z jej tuszy. Godzą ich tylko pieniądze.\n\nIch specjał to **maść Grosso** (5 zk za tubkę na 2 użycia; na zapleczu 2k10 tubek). Składniki przyjeżdżają z Tilei raz w miesiącu.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 31,
+        "pageEnd": 32
+      }
+    ],
+    "see": [
+      "azgal2-masc-grosso",
+      "azgal2-tajemnica-masci"
+    ]
+  },
+  {
+    "id": "azgal2-masc-grosso",
+    "title": "Maść Grosso",
+    "category": "wyposazenie",
+    "kind": "przedmiot",
+    "tags": [
+      "maści",
+      "leczenie",
+      "rany"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Leczniczy specyfik ze sklepu Grossów w Martwych Wrotach. Rany posmarowane maścią goją się nadzwyczaj szybko: ranny **natychmiast odzyskuje 1k10+2 Żywotności**, nawet gdy jest ciężko ranny. Tubka starcza na 2 użycia.\n\nSamodzielne przyrządzenie (po poznaniu przepisu) wymaga udanego Bardzo Trudnego (−30) Testu Rzemiosła (Aptekarstwo); porażka daje bezużyteczną maź.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 31
+      }
+    ],
+    "see": [
+      "azgal2-sklad-tobaro",
+      "azgal2-tajemnica-masci"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Cena": "5 zk (tubka, 2 użycia)",
+      "Obciążenie": "0",
+      "Oryginał 2 ed.": "+1k10+2 Żywotności; test rzemiosła (aptekarstwo) Bardzo Trudny (−30); 5 zk"
+    }
+  },
+  {
+    "id": "azgal2-tajemnica-masci",
+    "title": "Sekret maści Grosso",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "zaczepki-przygod",
+      "sekrety",
+      "karawany"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Przepis: mandragora i wilcze ziele zmieszane z moczem (lepiej nie pytać czyim), a smród zabija mięta z ogródka Marii za sklepem. Grossowie zdradzą go tylko pod groźbą śmierci, a i wtedy podadzą złe proporcje, bo od tajemnicy zależy ich byt. Zdeterminowani Bohaterowie mogą przechwycić lub śledzić karawanę ze składnikami z Tilei. Nie ułatwiaj eksperymentów.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 31,
+        "pageEnd": 32
+      }
+    ],
+    "see": [
+      "azgal2-sklad-tobaro",
+      "azgal2-masc-grosso"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-krysztalowy-palac",
+    "title": "„Kryształowy Pałac”",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "karczmy",
+      "rozrywka",
+      "muzyka"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Jedna z najbardziej zatłoczonych karczm: dwa piętra z balkonem na całej szerokości, dwóch strażników przy wejściu i bilet za **2 s**. Otwarta od 14 do 4 rano. Naganiacz z tubą zachwala tancerki, krasnoludzkie piwo, muzykę i występy żonglera z pochodniami.\n\nWielka sala z kryształowym żyrandolem na linie, scena, długi bar ze wszystkimi trunkami, wygodne krzesła, strażnik w każdym rogu. Muzycy i damy do towarzystwa starają się zatrzymać gości na cały wieczór. Właściciel: **Dieter Langmans**.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 32,
+        "pageEnd": 33
+      }
+    ],
+    "see": [
+      "azgal2-palac-przykrywka"
+    ]
+  },
+  {
+    "id": "azgal2-palac-przykrywka",
+    "title": "Kryształowa Sala – złodzieje z „Kryształowego Pałacu”",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "ranald",
+      "złodzieje",
+      "trucizny",
+      "zaczepki-przygod"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Karczma to przykrywka **złodziejskiego kultu Ranalda**. Dieter wybiera z tłumu bogatego albo pijanego gościa, a ktoś z obsługi proponuje mu „coś specjalnego” na górze, w Kryształowej Sali z oknami na wszystkie strony. Tam podaje mu napar z **grzybków Szalonego Kapelusznika** (szmuglowanych z ruin): ekstaza, po około 10 minutach kamienny sen. Złodzieje biorą wszystko, nawet ubranie, a dwóch zbirów wynosi ofiarę tylnymi schodami do dalekiego zaułka.\n\n- Skutek uboczny: **luki w pamięci**. Czasem napar zabija.\n- Rozpoznanie objawów: Problematyczny (−10) Test Rzemiosła (Aptekarstwo) lub Leczenia.\n- Grożenie Dieterowi, zabicie go lub skompromitowanie ściąga na Bohaterów zemstę kultu.\n\n**Zaczepki:** ofiara chce wiedzieć, co ją spotkało; w zaułku leżą nagie, obrabowane zwłoki; okradziony przyjaciel chce zemsty.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 32,
+        "pageEnd": 33
+      }
+    ],
+    "see": [
+      "azgal2-krysztalowy-palac",
+      "azgal2-kult-ranalda",
+      "azgal2-dieter"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "test rzemiosła (aptekarstwo) lub leczenia Wymagający (−10)"
+    },
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-dieter",
+    "title": "Dieter Langmans",
+    "category": "lore",
+    "kind": "bn",
+    "tags": [
+      "ranald",
+      "złodzieje",
+      "bn"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Właściciel „Kryształowego Pałacu” i jeden z najważniejszych członków złodziejskiego kultu Ranalda (mistrz cieni; dawniej złodziej, szarlatan, włamywacz). Drobny, silny, proste brązowe włosy; w Pałacu w najlepszych szatach i biżuterii, z mieczem w ozdobnej pochwie. Wspólnie z arcykapłanem Cosmirem prowadzi kult.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 33
+      }
+    ],
+    "see": [
+      "azgal2-profil-dieter",
+      "azgal2-cosmir",
+      "azgal2-krysztalowy-palac"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-lodowa-dziewica",
+    "title": "„Lodowa Dziewica” i Wyścig Szczurów",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "karczmy",
+      "hazard",
+      "szczury",
+      "gry"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Zajazd na skrzyżowaniu Kamiennej Drogi i Alei Ślepego Zaułka, centrum Martwych Wrót: stajnie na podwórzu, dwa piętra, a większość to kasyno. Ogromny szyld na dachu (czarnowłosa piękność w bloku lodu) widać spoza miasta. Przy drzwiach kislevscy wojownicy z zakrzywionymi mieczami i w butach obszywanych futrem.\n\n- Stoły ciągną się ponad 20 m: wszystkie gry w kości i karty, ruletka, bukmacher od walk gladiatorów i Puli Śmierci. Porządku pilnują co najmniej 4 Kislevczycy.\n- **Wyścig Szczurów:** pod szklaną taflą (1×2 m) drewniany labirynt z czterema rampami w środku. Obstawia się, który z dwóch szczurów wyjdzie pierwszy i którą rampą. Wypłata 4:1.\n\nWłaściciel: **Dimitri Markow**.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 33,
+        "pageEnd": 34
+      }
+    ],
+    "see": [
+      "azgal2-wyscig-szczurow",
+      "azgal2-markow",
+      "azgal2-lodowa-piwnice"
+    ]
+  },
+  {
+    "id": "azgal2-wyscig-szczurow",
+    "title": "Wyścig Szczurów jest ustawiany",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "hazard",
+      "oszustwo",
+      "szczury"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Gdy na jednego szczura lub zwycięską kombinację postawiono za dużo, pracownik na sygnał zakrada się przez dziurę w podłodze (przejdzie tylko niziołek) i podkłada mięso przy nieobstawionym wyjściu.\n\nWykrycie oszustwa: Bardzo Trudny (−30) Test Percepcji; kto ma Umiejętność Hazard, testuje jako Trudny (−20). Awanturników Kislevczycy szybko wyprowadzają, w razie potrzeby wzywając posiłki.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 33,
+        "pageEnd": 34
+      }
+    ],
+    "see": [
+      "azgal2-lodowa-dziewica"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "test spostrzegawczości Bardzo Trudny (−30), z hazardem Trudny (−20)"
+    },
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-lodowa-piwnice",
+    "title": "Nielegalne zejście pod „Lodową Dziewicą”",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "podziemia",
+      "przemyt",
+      "nielegalne",
+      "skarby",
+      "zlecenia"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Pod piwnicami karczmy Markow ma **tajne zejście do ruin**, wykute przez wynajętych górników. Działa dzięki układom: **Furagrum** udaje, że o nim nie wie (Markow anuluje mu długi i daje działkę od wynoszonych skarbów), a układ z Harlokiem pozwala Markowowi zatrzymywać łupy.\n\n- Droga: naturalne schody, potem 25-metrowa sztolnia z żelaznymi obręczami, zakryta głazem ponad 100 kg. Powracający stukają w głaz umówionym sposobem.\n- W piwnicach stacjonuje **20 kislevskich najemników i 1k10 zbirów**. Skarbczyk Markowa: 1000 zk w monetach i 2000 zk w klejnotach.\n- Markow ostrożnie dobiera ludzi. Zaufanym zleca wyprawy po krasnoludzkie kosztowności na czarny rynek. Kto odda wszystkie artefakty i 5% wartości skarbów, może wracać tą drogą.\n- Szantażystę czeka szybka i bardzo bolesna śmierć.\n- Tędy zbiry Markowa po cichu usuwają świadków i przeciwników.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 34,
+        "pageEnd": 35
+      }
+    ],
+    "see": [
+      "azgal2-markow",
+      "azgal2-furagrum",
+      "azgal2-lodowa-dziewica"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-markow",
+    "title": "Dimitri Markow – herszt półświatka",
+    "category": "lore",
+    "kind": "bn",
+    "tags": [
+      "przestępcy",
+      "gangi",
+      "bn"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Kislevczyk, który nie znał rodziców i wychował się na ulicach. Siłą i charakterem wybił się jako opryszek i założył gang wymuszający haracze; gdy zwrócił uwagę hersztów, uciekł na południe. W Karak Azgal działał po cichu: został najlepszym złodziejem, poznał układy, zamordował imperialnego herszta **Adolphusa Grimma** i przejął jego szajkę. Kupił „Lodową Dziewicę” i zrobił z niej kasyno, oberżę i bazę.\n\nJego ludzie rzucili drobne kradzieże na rzecz wymuszeń, ustawianych zakładów i haraczy, napadają też na wracających z ruin i karawany. Do mokrej roboty najmuje przyjezdnych. Kontroluje „Krwawą Jamę” i Bruna. Jest w konflikcie z kultem Ranalda, który uważa go za odstępcę. Nie tęskni za ojczyzną. Nosi **Żelazny Pierścień** Thraima Młota.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 34,
+        "pageEnd": 35
+      }
+    ],
+    "see": [
+      "azgal2-profil-markow",
+      "azgal2-zelazny-pierscien",
+      "azgal2-lodowa-piwnice",
+      "azgal2-harlok"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-kult-ranalda",
+    "title": "Kult Ranalda w Martwych Wrotach",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": [
+      "ranald",
+      "złodzieje",
+      "kulty"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Kult pomaga złodziejom i pilnuje, by płacili patronowi. Liczy 4 akolitów, 2 kapłanów i arcykapłana **Cosmira Knorrena**; stale towarzyszy im 1k10 złodziei.\n\n- **Kryjówka** często się zmienia (na mapie oznaczono jeszcze 5 możliwych). Przykład: zwykły dwupiętrowy dom. Znaki bezpiecznej przystani zauważy ktoś ze Znajomością Sekretnych Znaków (Złodzieje) lub Wiedzą (Teologia): Problematyczny (−10) Test Percepcji. Za obrazem czarnego kota (Problematyczny (−10) Test Percepcji) jest szyb z drabiną, na dole drzwi z ukrytą zasuwą (Problematyczny (−10) Test Sekretnych Znaków albo Bardzo Trudny (−30) Percepcji). Za nimi kapliczka, sienniki, stół z winem, suszoną wołowiną i chlebem; za gościnę płaci się drobną ofiarę do skrzyni.\n- 50% szans, że w kryjówce nocuje kapłan lub akolita.\n- **Przystąpienie:** 10 zk, potem 10% z każdego łupu. Daje schronienie, obronę przed stróżami prawa, pomoc wiernych i tańszy ekwipunek.\n- Znak: medalion z „<”, który zakręcony na stole zmienia się w „X”, symbol Ranalda.\n- Chroni swoich, a śmierć mści szantażem i skrytobójstwem, rzadko otwartym atakiem. Niezrzeszonym złodziejom wysyła ostrzeżenie, a za drugim razem przykrości.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 36,
+        "pageEnd": 37
+      }
+    ],
+    "see": [
+      "azgal2-cosmir",
+      "azgal2-dieter",
+      "azgal2-cennik-ranalda",
+      "azgal2-markow"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "testy Wymagające (−10); przeszukiwanie Bardzo Trudny (−30)"
+    },
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-cennik-ranalda",
+    "title": "Kult Ranalda – towary i ceny dla członków",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": [
+      "ranald",
+      "ceny",
+      "cennik",
+      "złodzieje"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "| Towar | Cena | Towar | Cena |\n|---|---|---|---|\n| Krótki łuk | 5 zk | Lewak | 3 zk |\n| Rapier | 15 zk | Nóż/gwiazdka do rzucania | 3 zk |\n| Sieć | 2 zk | Strzały (5) | 1 s |\n| Sztylet | 15 s | Bukłak skórzany | 10 s |\n| Hubka i krzesiwo | 1 zk | Kaptur lub maska | 10 s |\n| Kołek | 3 s | Mikstura lecznicza | 4 zk |\n| Lina, 20 m | 10 s | Łom | 5 s |\n| Obciążone kości* | 5 zk | Odtrutki | 2 zk |\n| Płaszcz | 3 zk | Relikwia Ranalda | 4 zk |\n| Sakiewka | 4 s | Sakwa | 1 zk |\n| Szpadel | 1 zk | Napar leczniczy | 5 p |\n| Worek | 1 zk | Wytrych najlepszej jakości | 90 zk |\n| Zamek dobrej jakości | 9 zk | Zestaw do charakteryzacji | 5 zk |\n| Znaczone karty* | 10 zk | Czarny lotos | 25 zk |\n| Grzybki Szalonego Kapelusznika | 20 zk | Jad mantikory | 60 zk |\n| Korzeń mandragory | 20 zk | Ślina chimery | 140 zk |\n\n*Ułatwia Test Hazardu o jeden stopień.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 34
+      }
+    ],
+    "see": [
+      "azgal2-kult-ranalda"
+    ]
+  },
+  {
+    "id": "azgal2-cosmir",
+    "title": "Cosmir Knorren, arcykapłan Ranalda",
+    "category": "lore",
+    "kind": "bn",
+    "tags": [
+      "ranald",
+      "kapłani",
+      "bn",
+      "złodzieje"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Urodzony w Martwych Wrotach, sierota od 4. roku życia, żył z kradzieży. Uratował go kapłan Ranalda, a Cosmir uznał, że bóg go szukał, i przyjął święcenia. Ma 50 lat, zwany „staruszkiem”, lecz gibki i silny. Łysy, długa broda, krzaczaste brwi, błękitne oczy, pobłogosławiona skórzana zbroja ze znakami „X”.\n\nPrzyjazny i troskliwy wobec wiernych. W przebraniu mieszczanina krąży po mieście, poznaje zaułki i wypatruje złodziei spoza kultu. Prowadzi kult z Dieterem.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 36,
+        "pageEnd": 37
+      }
+    ],
+    "see": [
+      "azgal2-profil-cosmir",
+      "azgal2-kult-ranalda",
+      "azgal2-skarbiec-ranalda"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-skarbiec-ranalda",
+    "title": "Skarbiec kultu Ranalda",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "ranald",
+      "skarby",
+      "włamywacze"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "W jednej z kryjówek kultu stoi sejf, który otwierają tylko dwa klucze: jeden ma Cosmir, drugi Dieter, więc żaden sam nie wyjmie majątku. Zawartość: **3000 zk w monetach i 2000 zk w klejnotach**.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 37
+      }
+    ],
+    "see": [
+      "azgal2-cosmir",
+      "azgal2-dieter",
+      "azgal2-kult-ranalda"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-klatka-dla-ptakow",
+    "title": "Teatr „Klatka dla Ptaków”",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "teatr",
+      "hazard",
+      "ranald",
+      "rozrywka"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Otworzył go 10 lat temu Estalijczyk **Rodrigo Jose Eusebio**; lubią go szulerzy i kochankowie. Szyld: ptak w złotej klatce. Okrągła sala ze sceną i klatkami egzotycznych ptaków pod sufitem.\n\n- Za dnia przedstawienia od tancerek po zaklinaczy węży. Bilet 5 p; ciemne piwo, a kieliszek wina estalijskiego, tileańskiego lub bretońskiego 1 zk.\n- Wieczorem w opuszczonej złotej klatce **walki kogutów** z kursami na tablicy. Obstawienie to Test Hazardu, im wyższa stawka, tym trudniejszy (np. 4:1 to Bardzo Trudny (−30), nigdy trudniej).\n- Złodzieje Ranalda dyskretnie wypatrują tu ofiar (Rodrigo nic nie wie). Czujny Bohater to zauważy, a rozzłoszczeni złodzieje mogą zacząć nękać drużynę.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 37
+      }
+    ],
+    "see": [
+      "azgal2-kult-ranalda"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "test hazardu, najwyżej Bardzo Trudny (−30)"
+    }
+  },
+  {
+    "id": "azgal2-sklep-siegfrieda",
+    "title": "Opancerzenie i uzbrojenie Siegfrieda",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "kowalstwo",
+      "broń",
+      "pancerze",
+      "handel"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Kuźnia i sklep u stóp Kopca, na końcu Alei Ślepego Zaułka: dobra broń i zbroje. Właściciel **Siegfried Hegenheimer**, potężny Norsmen, porzucił karierę awanturnika dla kuźni. Za dnia na ścianie wisi przykuty łańcuchem topór z diamentem w rękojeści; na noc bierze go do domu.\n\nMrukliwy, ale po udanym Problematycznym (−10) Teście Ogłady opowie, jak tym toporem zabił demona, a dobrym słuchaczom pokaże dziennik z opisami potworów. To świetne źródło wiedzy o ruinach i miastach na powierzchni; walczył chyba z każdym potworem Starego Świata.\n\nZaufanej osobie może wykuć **norsmeński topór** (około miesiąca, 500 zk).",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 37,
+        "pageEnd": 38
+      }
+    ],
+    "see": [
+      "azgal2-topor-norsmenski",
+      "azgal2-siegfried",
+      "azgal2-skarby-siegfrieda"
+    ]
+  },
+  {
+    "id": "azgal2-topor-norsmenski",
+    "title": "Norsmeński topór",
+    "category": "wyposazenie",
+    "kind": "bron",
+    "tags": [
+      "broń",
+      "broń biała",
+      "rzemiosło"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Dwuręczny topór kuty według sekretu przekazanego Siegfriedowi przez ojca, wyważony lepiej niż imperialne. Najlepsza jakość, Zaleta **Druzgocząca** i **bez Wady** typowej dla broni dwuręcznej (nie jest Powolny). Obrażenia i Zasięg jak Topór dwuręczny z podstawki. Siegfried wykuwa go tylko zaufanym, około miesiąca, za 500 zk.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 38
+      }
+    ],
+    "see": [
+      "azgal2-sklep-siegfrieda"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Cena": "500 zk",
+      "Obciążenie": "3",
+      "Oryginał 2 ed.": "broń dwuręczna najlepszej jakości, druzgoczący, bez cechy powolny; 500 zk, miesiąc pracy"
+    }
+  },
+  {
+    "id": "azgal2-siegfried",
+    "title": "Siegfried Hegenheimer",
+    "category": "lore",
+    "kind": "bn",
+    "tags": [
+      "kowalstwo",
+      "bn",
+      "łowcy"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Norsmen, weteran niezliczonych walk z potworami, dziś kowal i płatnerz w Martwych Wrotach. Małomówny, lecz lojalny wobec przyjaciół i niebezpieczny dla wrogów.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 37,
+        "pageEnd": 38
+      }
+    ],
+    "see": [
+      "azgal2-profil-siegfried",
+      "azgal2-sklep-siegfrieda"
+    ]
+  },
+  {
+    "id": "azgal2-skarby-siegfrieda",
+    "title": "Topór i dziennik Siegfrieda",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "włamywacze",
+      "skarby",
+      "zaczepki-przygod"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "- **Dziennik** w szkatułce, klucz przy Siegfriedzie: Bardzo Trudny (−30) Test Otwierania Zamków. Odpowiedni nabywca zapłaci 500 zk.\n- **Topór** przykuty łańcuchem (Trudny (−20) Test Otwierania Zamków, klucz przy kowalu), wart **1000 zk** przez diament i norsmeńską robotę. W dzień kowal ma go na oku, w nocy przy sobie na piętrze.\n\nPo kradzieży Siegfried zamyka sklep i rusza tropem. To przeciwnik, którego nie wolno lekceważyć.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 38
+      }
+    ],
+    "see": [
+      "azgal2-sklep-siegfrieda",
+      "azgal2-profil-siegfried"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "otwieranie zamków Bardzo Trudny (−30) i Trudny (−20)"
+    },
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-cmentarz-morra",
+    "title": "Cmentarz na Kopcu i świątynia Morra",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "religia",
+      "cmentarze",
+      "miejsca"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Na początku trupy z Martwych Wrót wrzucano do dołu na szczycie wzgórza, bo krasnoludy nie pozwalały grzebać obcych w katakumbach Fortecy. Przywiedziony wizją kapłan Morra **Baldred Staark** wzniósł na masowym grobie czworoboczną świątynię z kopułą i kryptami. Służył do śmierci w zagadkowych okolicznościach; jego grobowiec, **krypta Staarka**, przyciąga pielgrzymów.\n\n- Obmycie zwłok i pochówek na cmentarzu: 3 zk. Pochówek w kryptach: 10 zk.\n- Kapłan i 4 akolitów. Kultowi przewodzi **Rufus Grunewald** z Altdorfu, przybyły 10 lat temu.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 38
+      }
+    ],
+    "see": [
+      "azgal2-rufus",
+      "azgal2-sekret-rufusa"
+    ]
+  },
+  {
+    "id": "azgal2-sekret-rufusa",
+    "title": "Rufus Grunewald i skrytobójcy ze świątyni Morra",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "skrytobójcy",
+      "intryga",
+      "zemsta",
+      "zaczepki-przygod"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Brat Rufusa uległ mutacji i spłonął na stosie łowców czarownic, a kapłan Morra **Baldred** odmówił mu pochówku w poświęconej ziemi. Rufus przysiągł zemstę, latami zabijał za pieniądze, aż odnalazł Baldreda w Karak Azgal. Ten go nie poznał i przyjął na pomocnika. Po latach Rufus zamęczył go, przypominając mu jego winę. Od 10 lat żaden akolita nic nie podejrzewa.\n\n- Pogłoski o gwałtownej śmierci Baldreda: Bardzo Trudny (−30) Test Plotkowania (imię Rufusa w nich nie pada).\n- Pod przykrywką świątyni Rufus ma **szajkę skrytobójców** (jeszcze 2 zabójców): w ich mniemaniu posyła Morrowi więcej dusz. Plotka o niej: Trudny (−20) Test Plotkowania. Kontakt przez kult Ranalda lub półświatek.\n- Cennik: zwykły człowiek 25 zk; BN po najwyżej dwóch profesjach 50 zk; doświadczeni 100 zk; osoba znana 250 zk; ktoś u władzy i znany w całym mieście co najmniej 500 zk (rzadko przyjmuje).\n- Boi się, że krasnoludy rozpracują szajkę. Drogę ucieczki zapewnił mu Markow.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 38,
+        "pageEnd": 39
+      }
+    ],
+    "see": [
+      "azgal2-rufus",
+      "azgal2-cmentarz-morra",
+      "azgal2-markow"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "plotkowanie Bardzo Trudny (−30), Trudny (−20)"
+    },
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-rufus",
+    "title": "Rufus Grunewald",
+    "category": "lore",
+    "kind": "bn",
+    "tags": [
+      "kapłani",
+      "skrytobójcy",
+      "bn"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Kapłan Morra z Altdorfu kierujący świątynią na Kopcu. Dawniej rzezimieszek, zwadźca i skrytobójca. Nosi czarny płaszcz, maskę i kaptur.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 38,
+        "pageEnd": 39
+      }
+    ],
+    "see": [
+      "azgal2-profil-rufus",
+      "azgal2-sekret-rufusa"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-palac-umarlych",
+    "title": "Pałac Umarłych – zejście do ruin",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "podziemia",
+      "straż",
+      "podatki"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Gdy grabarze na Kopcu trafili na sztolnię, krasnoludy zajęły budynek, otoczyły go kamiennym murem z bramą i pobierają opłaty za zejście, na tych samych zasadach co przy Studni Zambora. Sztolnia szeroka na 3 m schodzi prawie 20 m w dół. Czynna całą dobę, zwykle co najmniej 3 Prawodawców. Zejście można zablokować metalowymi sztabami, by nic niechcianego nie wyszło spod ziemi.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 28,
+        "pageEnd": 39
+      }
+    ],
+    "see": [
+      "azgal2-studnia-zambora",
+      "azgal2-cmentarz-morra"
+    ]
+  },
+  {
+    "id": "azgal2-sciana-bohaterow",
+    "title": "Ściana Bohaterów",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "miejsca",
+      "pamięć",
+      "obyczaje"
+    ],
+    "places": [
+      "martwe-wrota"
+    ],
+    "groups": [],
+    "summary": "Mur 15 m długi i prawie 2 m wysoki przy Alei Ślepego Zaułka, z imionami poszukiwaczy, którzy nie wrócili. Przedsiębiorczy krasnolud **Gotki Skarginson** zaczepia schodzących i za **2 zk z góry** obiecuje wykuć ich imiona, jeśli nie wrócą w 2 tygodnie. Notuje je z przydomkami w rodzaju „Ludwik Potężny” czy „Bertold Odważny”.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 39
+      }
+    ]
+  },
+  {
+    "id": "azgal2-ruiny-budowa",
+    "title": "Ruiny Karak Azgal – jak zbudowana jest twierdza",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "krasnoludy",
+      "podziemia",
+      "historia",
+      "ruiny"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Ludzie w mieście tyle słyszą o dawnej chwale, że bajania o bogactwach Smoczej Skały krążą po całym Starym Świecie. Karak Izril miał układ typowy dla krasnoludzkich siedzib:\n\n1. **Szczyt:** lądowiska żyrokopterów, punkty obserwacyjne nad dolinami, kwatery i spiżarnie straży; wejście stromymi stopniami na wietrze.\n2. **Umocnienia i faktorie:** mury, wieże z balistami, place targowe i gospody dla obcych. Kupców witano, ale dalej nie wpuszczano.\n3. **Serce pod ziemią:** korytarze łączące domy (kilka izb, sala wspólna, spiżarnia; miejsce było najcenniejsze) ze świątyniami, salami biesiadnymi i budynkami publicznymi.\n4. **Katakumby** zasłużonych.\n5. **Kuźnie:** wielkie sale dla kilkudziesięciu kowali.\n\nSztolnie transportowe (często pionowe) ze schodami i windami na ciężary łączą poziomy; sale zwykle wsparte na kolumnach. Szukając złóż, kopano najpierw tunel próbny, od którego rozchodziły się mniejsze.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 40,
+        "pageEnd": 42
+      }
+    ],
+    "see": [
+      "azgal2-otoczenie-budowle",
+      "azgal2-otoczenie-kopalnie",
+      "azgal2-otoczenie-jaskinie"
+    ]
+  },
+  {
+    "id": "azgal2-ruiny-przeglad",
+    "title": "Ruiny pod Smoczą Skałą – co gdzie jest",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "podziemia",
+      "porady mg",
+      "kampania",
+      "mapy"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Ruiny są ogromne i nawet krasnoludy nie znają wszystkich korytarzy.\n- **Skaveny:** dwie grupy. Jedną włada Szary Prorok szukający źródła mocy bijącej z głębin, drugą paranoiczny inżynier klanu Skryre, który buduje maszynę o znanym tylko sobie celu.\n- **Cmentarzysko:** potężny elfi licz zajął katakumby i obudził przodków krasnoludów. Pokonać go można tylko potężnym artefaktem, który da zmarłym spokój.\n- **Zielonoskórzy:** orkowie z wodzem, który znalazł jaskinię spaczonych kamieni, oraz nocne gobliny szamana.\n- **Bestia Chaosu** na najniższych poziomach, w leżu z rzekomo największym skarbem w Karak Azgal. Żaden śmiałek nie wrócił.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 41
+      }
+    ],
+    "see": [
+      "azgal2-historia-smocza-skala"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-otoczenie-budowle",
+    "title": "Ruiny – krasnoludzkie budowle",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "ruiny",
+      "krasnoludy",
+      "podziemia"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Mimo wstrząsów, wiatru i wody większość sal i korytarzy trzyma się świetnie. Między blokami nie widać spoin. Drzwi są z kamienia, z klamką pośrodku. Duże sale wspierają łuki i grube kolumny. Każda miała cel: magazyny, kuźnie, komnaty pogrzebowe. Im głębiej, tym mniej nietkniętych budowli: głównie resztki domów, porzucone kuźnie i grobowce.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 42,
+        "pageEnd": 43
+      }
+    ]
+  },
+  {
+    "id": "azgal2-otoczenie-kopalnie",
+    "title": "Ruiny – krasnoludzkie kopalnie",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "górnictwo",
+      "podziemia",
+      "walka",
+      "ruiny"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Tunele starannie zabezpieczone: kamienne kolumny i stemple (zdobione runami i podpisami) zawali tylko najsilniejsze trzęsienie.\n- **Szerokie i wysokie:** sklepienie bywa poza zasięgiem światła. Szyny po wagonikach pozwalają szybko jechać na górę.\n- **Niskie:** krasnolud idzie swobodnie, człowiek musi się garbić.\n- **Próbne:** nawet krasnolud się czołga. Wszystkie testy, także walki, są **o dwa stopnie trudniejsze**, a z broni dystansowej działają tylko kusze i broń prochowa.\n\nZłoża wciąż są, ale trzeba je wydobyć i wywieźć.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 43
+      }
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "trudność testów +2 stopnie"
+    }
+  },
+  {
+    "id": "azgal2-otoczenie-jaskinie",
+    "title": "Ruiny – naturalne jaskinie",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": [
+      "jaskinie",
+      "podziemia"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Wiele tuneli i sal to poszerzone przez krasnoludy jaskinie, o których na powierzchni nikt nie wie. Od szczelin, przez które ledwie przeciśnie się niziołek, po pieczary, których nie ogarnia wzrok. Zwykle chłodne, miejscami zadziwiająco barwne.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 43
+      }
+    ]
+  }
+]

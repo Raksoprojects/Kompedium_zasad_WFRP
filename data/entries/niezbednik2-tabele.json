@@ -1,0 +1,30 @@
+[
+  {
+    "id": "niezbednik2-wrozba-losu",
+    "title": "Wróżba losu z dziesiątych urodzin (k100)",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": ["tabele losowe", "wróżbiarstwo", "przesądy", "przeznaczenie"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Wróżbici i jasnowidze są w Imperium części; nie wróżą bogactwa ani zdrowia, lecz śmierć, zgubę i pomór – i sprawdza się to częściej. Większość ludzi poznaje swój los w dziesiąte urodziny.\n\n| k100 | Przepowiednia |\n|---|---|\n| 01–03 | Zguba twa nadejdzie w mroku. |\n| 04–06 | Strzeż się zwierza z pól. I czerwonej bestii. |\n| 07–09 | Słowo pisane twą zgubę przypieczętuje. |\n| 10–12 | Umrzesz, gdy tchu ci zbraknie. |\n| 13 | Trzy razy po trzy i raz jeszcze trzy – to znak twej śmierci. |\n| 14–16 | Duszę twą pożre Bestia Mosiężna. |\n| 17–22 | W strawie twej ptaka nie ujrzysz, ani ryby ościstej. |\n| 23–28 | Zemsta bogów dosięgnie cię! |\n| 29–34 | W łożu umrzesz, choć nie w swoim. |\n| 35–38 | Blask Morrslieba poprowadzi cię do bram umarłych. |\n| 39–44 | Zgubą twą woda będzie. Strzeż się wody! |\n| 45–48 | Dobroć twa złem podszyta. Męstwo twe to śmiech głupca. |\n| 49–53 | Nie wahaj się, by tajemnicę na skraju przepaści poznać. |\n| 54–58 | Zguba twa z góry na cię spadnie. |\n| 59–65 | Ciało twe pożre mroczny pomór. |\n| 66–68 | Kres wieszczą płomienie przed okiem ukryte. |\n| 69–72 | Duma twym losem. Próżność kresem. |\n| 73–75 | I spożywać będziesz jadło z misy zepsucia. |\n| 76–78 | Losem twym zaćmiony wzrok. |\n| 79–85 | Kto mieczem wojuje, po ostrzu jego krew spłynie. |\n| 86–88 | Umrzesz po trzykroć przeklęty. |\n| 89–92 | Srebrne ostrze powita cię na progu śmierci. |\n| 93–95 | Strzeż się zieleni… |\n| 96–97 | Nie zaznasz łaski Ranalda. |\n| 98–99 | Czas poznasz, gdy posłańca Morra dojrzysz. |\n| 00 | Bogowie skrywają swe zamiary wobec ciebie… |",
+    "refs": [
+      { "src": "niezbednik2", "page": 10 }
+    ],
+    "see": ["ekran-wrozby-losu"]
+  },
+  {
+    "id": "niezbednik2-miejsce-urodzenia",
+    "title": "Miejsce urodzenia człowieka z Imperium (k100 + k100)",
+    "category": "postac",
+    "kind": "tabela",
+    "tags": ["tabele losowe", "tło postaci", "tworzenie bn", "miasta"],
+    "places": ["imperium"],
+    "groups": [],
+    "summary": "Pierwszy rzut: prowincja. Drugi: miejscowość (★ stolica, m – miasto, w – wioska).\n\n| k100 | Prowincja | Miejsce urodzenia (drugi rzut) |\n|---|---|---|\n| 01–10 | Averland | 01–25 Averheim★, 26–35 Grenzstadt (m), 36–45 Hochsleben (m), 46–54 Loningbruck (m), 55–63 Wuppertal (m), 64–72 Agbeiten (w), 73–81 Braundorf (w), 82–91 Kotzenheim (w), 92–00 Zecher (w) |\n| 11–20 | Hochland | 01–25 Hergig★, 26–38 Breder (m), 39–51 Krudenwald (m), 52–64 Bergendorf (w), 65–77 Esk (w), 78–90 Gruyden (w), 91–00 Koerin (w) |\n| 21–30 | Middenland | 01–25 Middenheim★, 26–37 Delberz (m), 38–49 Grimminhagen (m), 50–60 Norderingen (m), 61–70 Holzbeck (w), 71–80 Immelscheld (w), 81–90 Pritzstock (w), 91–00 Sokh (w) |\n| 31–40 | Nordland | 01–25 Salzenmund★, 26–38 Beeckerhoven (m), 39–51 Dietershafen (m), 52–64 Grafenrich (w), 65–77 Luftberg (w), 78–90 Oldenlitz (w), 91–00 Wilhelmskoog (w) |\n| 41–50 | Ostermark | 01–25 Bechafen★, 26–38 Eisental (m), 39–51 Remer (m), 52–64 Bissendorf (w), 65–77 Dorna (w), 78–90 Fortenhaf (w), 91–00 Heffengen (w) |\n| 51–60 | Ostland | 01–25 Wolfenburg★, 26–38 Ferlangen (m), 39–51 Vandegart (m), 52–64 Boven (w), 65–77 Lubrecht (w), 78–90 Smallhof (w), 91–00 Zundap (w) |\n| 61–70 | Reikland | 01–25 Altdorf★, 26–40 Nuln (m), 41–50 Bögenhafen (m), 51–60 Grünburg (m), 61–70 Halheim (w), 71–80 Misthausen (w), 81–90 Teufelfeuer (w), 91–00 Weissbruck (w) |\n| 71–80 | Stirland | 01–25 Wurtbad★, 26–38 Drakenhof (m), 39–51 Waldenhof (m), 52–64 Eschedorf (w), 65–77 Furtzhausen (w), 78–90 Schwartzhafen (w), 91–00 Wurstheim (w) |\n| 81–90 | Talabekland | 01–25 Talabheim★, 26–38 Bek (m), 39–51 Kemperbad (m), 52–64 Garndorf (w), 65–77 Rangenhof (w), 78–90 Wellenborn (w), 91–00 Zurin (w) |\n| 91–00 | Wissenland | 01–25 Wissenburg★, 26–38 Grissenwald (m), 39–51 Pfeildorf (m), 52–64 Ambosstein (w), 65–77 Konigsdorf (w), 78–90 Segeldorf (w), 91–00 Steingart (w) |",
+    "refs": [
+      { "src": "niezbednik2", "page": 11 }
+    ],
+    "see": ["ecm-dane-osobowe"]
+  }
+]

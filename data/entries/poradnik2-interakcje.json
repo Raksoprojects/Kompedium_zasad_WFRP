@@ -1,0 +1,77 @@
+[
+  {
+    "id": "poradnik2-nastawienie",
+    "title": "Nastawienie BN-ów do drużyny – skala od Wrogiego do Sojuszniczego (zasada opcjonalna)",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["zasady opcjonalne", "odgrywanie", "charyzma", "prowadzenie gry"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Dla procesów, debat, negocjacji i ważnych BN-ów; zwykłe rozmowy rozstrzyga się zwykłymi testami.\n\n| Wynik | Nastawienie | Modyfikator* |\n|---|---|---|\n| −3 | Wrogie | −30 |\n| −2 | Nieprzyjazne | −20 |\n| −1 | Chłodne | −10 |\n| 0 | Neutralne | +0 |\n| +1 | Uprzejme | +10 |\n| +2 | Przyjazne | +20 |\n| +3 | Sojusznicze | +30 |\n\n\\* do testów Charyzmy i Plotkowania (przekonywanie, blef, plotki, przepytywanie) wobec tego BN-a.\n\n- Na start zwykle **Neutralne**. Przyjazne – dawni znajomi lub osoby bardzo naiwne; Sojusznicze – ta sama sprawa polityczna, zakon rycerski; Nieprzyjazne – po złych plotkach, u paranoików i przestępców; Wrogie – tylko krwiożercze potwory i nieprzejednani wrogowie.\n- Nie ustalaj go każdemu przechodniowi.\n- **Nastawienie grupowe** (cała wieś): zmieniają je rozmowy, oszczerstwa, powoływanie się na ważnych ludzi, ujawnione czyny bohaterskie lub podłe.\n- Wynik testu może je zmienić. Jeśli BN zna drużynę od dawna, wraca do poziomu wyjściowego o 1 stopień na k10 dni; większość przygodnych BN-ów urazy lub sympatii nie „odrabia”.\n\n**Skutki złej porażki** (dobiera MG): ośmieszenie, oszczerstwo, oficjalna skarga, oszustwo, zdrada, ucieczka, atak.",
+    "refs": [
+      { "src": "poradnik2", "page": 65, "pageEnd": 67 }
+    ],
+    "see": ["poradnik2-interakcje-przekonywanie", "poradnik2-interakcje-plotki-zastraszanie"]
+  },
+  {
+    "id": "poradnik2-interakcje-przekonywanie",
+    "title": "Tabela reakcji – przekonywanie i blef (PS a zmiana Nastawienia)",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["charyzma", "odgrywanie", "zasady opcjonalne"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Po teście Charyzmy (z modyfikatorem Nastawienia) odczytaj wiersz. Liczba w kolumnie „Nast.” to zmiana Nastawienia BN-a.\n\n| Wynik | Nast. | Przekonywanie | Nast. | Blef |\n|---|---|---|---|---|\n| sukces 3+ PS | +1 | **Ja to zrobię** – spełnia prośbę i oferuje dalszą pomoc | 0 | **Przynęta chwyciła** – wierzy bezkrytycznie |\n| sukces 0–2 PS | 0 | **Niech będzie** – pomaga | 0 | **Prawda jest względna** – wierzy, jeśli przegra przeciwstawny Test SW |\n| porażka 0–2 PS | 0 | **Wątpię** – odmawia, ale wysłucha lepszej propozycji | 0 | **Podejrzliwość** – nie nabiera się |\n| porażka 3–5 PS | 0 | **Absolutnie nie** – głuchy na argumenty | −1 | **Kłamstwo** – może ośmieszyć, oszukać, obmówić |\n| porażka 6+ PS | −1 | **Masz mnie za głupca?** – znieważony; poniżej Neutralnego może szkodzić | −2 | **Zdrada** – nie wierzy w nic, może zaatakować lub zdradzić |",
+    "refs": [
+      { "src": "poradnik2", "page": 68 }
+    ],
+    "see": ["poradnik2-nastawienie", "lf3-umiejetnosci-spoleczne"]
+  },
+  {
+    "id": "poradnik2-interakcje-plotki-zastraszanie",
+    "title": "Tabele reakcji – plotkowanie, przepytywanie, zastraszanie i przerażanie",
+    "category": "testy",
+    "kind": "tabela",
+    "tags": ["plotkowanie", "zastraszanie", "odgrywanie", "zasady opcjonalne"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Liczba w nawiasie to zmiana Nastawienia.\n\n| Wynik | Plotkowanie (zbieranie wieści) | Przepytywanie (konkretna osoba) |\n|---|---|---|\n| sukces 3+ PS | (+1) najświeższe plotki i nowy kontakt | (0) odpowie szczegółowo na wszystko, co wie |\n| sukces 0–2 PS | (0) k10/2 nowinek | (0) odpowie na k10/2 pytań |\n| porażka 0–2 PS | (0) jedna plotka, fałszywa przy Nastawieniu Neutralnym lub niższym | (0) jedna odpowiedź na odczepnego |\n| porażka 3–5 PS | (0) nic; ktoś może donieść władzom lub wrogom | (−1) zero odpowiedzi; ucieka lub ośmiesza |\n| porażka 6+ PS | (−1) miejscowi mogą wyrzucić, zaatakować, donieść | (−1) zero; może oszukać, obmówić, zaatakować |\n\n| Wynik | Zastraszanie (żądanie) | Przerażanie (pokaz siły) |\n|---|---|---|\n| sukces 3+ PS | (0) spełnia wszystkie żądania; o dalsze – przeciwstawny Test SW | (+1) **panika**: tylu BN-ów, ile PS; nieudany Test SW – ucieka |\n| sukces 0–2 PS | (0) spełnia, chyba że wygra przeciwstawny Test SW | (0) jeden BN plus po jednym za PS wykonuje Test Strachu |\n| porażka 0–2 PS | (−1) obrażony, może ośmieszyć | (0) niewzruszony, może kpić |\n| porażka 3–5 PS | (−2) odmawia; ucieczka, oszczerstwo, czasem atak | (−1) arogancja, oszczerstwo lub atak |\n| porażka 6+ PS | (−3) ucieka, zdradza lub atakuje | (−2) może zdradzić i zaatakować z zaskoczenia |\n\nZastraszać można siłą (S) albo manipulacją (Ogd); przerażać tylko siłą.",
+    "refs": [
+      { "src": "poradnik2", "page": 69 }
+    ],
+    "see": ["poradnik2-nastawienie", "umiejetnosc-zastraszanie"]
+  },
+  {
+    "id": "poradnik2-interakcje-akcje",
+    "title": "Akcje interakcyjne – argumentacja, uwodzenie, plotki, znajomości, płomienna przemowa, złośliwość (opcjonalne)",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["zasady opcjonalne", "charyzma", "intryga", "przerzut"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Sztuczki w rozmowie; wymagają dobrego odegrania i porządnego pomysłu. „Użycie alternatywne” kosztuje Punkt Szczęścia.\n\n| Akcja | Test i efekt | PS | Wymagania | Porażka |\n|---|---|---|---|---|\n| **Argumentacja** | przeciwstawny Test Int: ignorujesz ujemne modyfikatory do przekonywania i przepytywania tego BN-a | 1 | określony temat i argumenty | ośmieszenie, BN unika |\n| **Uwodzenie** | przeciwstawny Ogd vs SW: Nastawienie +1, tylko wobec uwodzącego | 2 | Ogd 35+, ubranie dobrej jakości lub udane Występy; płeć atrakcyjna dla BN | ośmieszenie lub zbyt silne przywiązanie BN |\n| **Plotki** (oczernianie) | przed testem Plotkowania: udany – k10/2 miejscowych sprawdzi pomówienie | 1 | imię ofiary, plotka prawdopodobna | dalsze plotki i blefy tu −1 PS |\n| **Znajomości** | udany Test Wiedzy o regionie: Nastawienie grupy k10 osób +1 | 2 | dwa nazwiska szanowanych osób i relacja (może zmyślona) | blefy wobec niedowiarków −20 |\n| **Płomienna przemowa** | przeciwstawny SW vs Int: +10 do Zastraszania, blefu i Dowodzenia w tym spotkaniu | 1 | realny hak, którego BN naprawdę się boi | kpina albo ucieczka BN |\n| **Złośliwość** | przeciwstawny SW vs SW: SW celu o połowę przeciw twojej manipulacji | 1 | trafna, adekwatna obelga | dowolna przykra reakcja |\n\n**Użycia alternatywne** (po wydaniu Punktu Szczęścia): po udanym przekonywaniu Test Int zamienia je w całkowity sukces; po nieudanym teście rozmowy Test Ogd (uwodzenie) daje zwykły sukces; po zwykłej porażce blefu Test Ogd pozwala zrzucić winę na kogoś (plotki); po udanym blefie Test Wiedzy daje sukces całkowity (znajomości); po zwykłej porażce przerażania Test SW zamienia ją w sukces.",
+    "refs": [
+      { "src": "poradnik2", "page": 67, "pageEnd": 70 }
+    ],
+    "see": ["poradnik2-nastawienie"]
+  },
+  {
+    "id": "poradnik2-szantaz",
+    "title": "Szantaż – jak ciężka tajemnica za jak poważne żądanie",
+    "category": "testy",
+    "kind": "zasada",
+    "tags": ["przestępstwo", "przekupstwo", "intryga", "zasady opcjonalne"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Uzupełnienie tabeli przekupstwa: co musisz wiedzieć o ofierze, by zmusić ją do czynu danej wagi.\n\n| Żądanie (łapówka) | Wystarczający hak |\n|---|---|\n| Bierność – przymknąć oko (1 zk) | wstydliwa tajemnica: romans, zły nawyk, hazard |\n| Wykroczenie – zostawić bramę, zdradzić zwyczaje (4 zk) | ukrywana przeszłość przestępcza, pomoc mutantom |\n| Przestępstwo – okraść pracodawcę, wpuścić w zakazane miejsce (20 zk) | świeża zbrodnia, ukryta mutacja Chaosu |\n| Poważne przestępstwo – ukraść bardzo cenną rzecz, wydać tajemnicę (40 zk) | niedawna ciężka zbrodnia, liczne mutacje |\n| Zbrodnia – tajemnice państwa, spisek na życie (80 zk) | potworne czyny, czczenie Chaosu |\n\n- Hak odpowiadający wadze żądania: Test Zastraszania **Przeciętny (+20)**; każdy poziom poważniejsze żądanie – o stopień 10 trudniej, lżejsze – o 10 łatwiej (maks. ±30).\n- **Łapówka:** równa wadze żądania +20 do przekonywania, o kategorię mniejsza +10, o kategorię większa +30, mniejsza o dwie – nic, większa o dwie lub więcej – automatyczny sukces.",
+    "refs": [
+      { "src": "poradnik2", "page": 72 }
+    ],
+    "see": ["lf3-umiejetnosci-spoleczne", "zslp-przekupstwo"]
+  }
+]

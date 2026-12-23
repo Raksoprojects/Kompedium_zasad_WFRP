@@ -1,0 +1,47 @@
+[
+  {
+    "id": "shades2-cud-sen-przewodni",
+    "title": "Sen Przewodni (cud – Morr)",
+    "category": "religia",
+    "kind": "cud",
+    "tags": ["cuda", "sny", "wizje", "kult morra", "modlitwa"],
+    "places": [],
+    "groups": ["kult-morra"],
+    "facts": { "Bóg": "Morr", "Zasięg": "Ty", "Cel": "Ty", "Czas": "Natychmiast", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Poziom mocy 15; czas rzucania 1 minuta; czas trwania natychmiastowy; zasięg: ty; składnik: laska kadzidła (+2); talent Extra Spell (Guiding Dream), wymaga Magii Kapłańskiej (Morr)" },
+    "summary": "Zsyłasz na siebie sen o działaniu, którego chce od ciebie Morr. Sen jest jasny, lecz niepełny: nie mówi dlaczego. Zwykle widzisz siebie, jak coś robisz w określonym miejscu i czasie; znasz nazwę miejsca, drogę tam i dokładną datę, choćby nie wynikały z obrazu. Nie masz wpływu na treść i nic nie gwarantuje, że przeżyjesz, by to wykonać.\n\nPowtórzone modlitwy niemal zawsze dają ten sam sen, aż wykonasz polecenie albo minie czas. **Zignorowanie snu łamie przykazania kultu** (skoro o niego prosiłeś, idź za nim).\n\n*W 2 ed.: rzucanie 1 minutę, składnik: kadzidło. Cud i talent „dodatkowy czar” pochodzą z Księgi Zbawienia (Tome of Salvation); w 4 ed. przyjęto jako Cud Morra do wykupienia jak inne cuda.*",
+    "refs": [
+      { "src": "shades2", "page": 34 }
+    ],
+    "see": ["shades2-sniacy-czlonkostwo", "cud-wojzb-przeblysk-przyszlosci", "cud-wojzb-senne-poselstwo"]
+  },
+  {
+    "id": "shades2-talent-morryckie-sny",
+    "title": "Morryckie Sny (talent)",
+    "category": "talenty",
+    "kind": "talent",
+    "tags": ["talenty", "sny", "wizje", "kult morra"],
+    "places": [],
+    "groups": ["kult-morra"],
+    "facts": { "Maksimum": "1", "Testy": "–", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Talent Morrian Dreams: 100 PD, dla każdej postaci w dowolnym momencie" },
+    "summary": "Śnisz prorocze sny, zwykle o jednym motywie (nieumarli, Chaos, zielonoskórzy). Ostrzegają przed zagrożeniami, którym ty i towarzysze możecie stawić czoło. Często brak szczegółów, ale wystarczy, by trafić na właściwe miejsce we właściwym czasie; bardzo rzadko dają też pierwszą wskazówkę, jak sobie poradzić. Reszta należy do was.\n\nSny nie przychodzą stale, bywają o czym innym i nie masz nad nimi żadnej władzy. Treść i chwilę wybiera MG.\n\nMożna wykupić **w dowolnej chwili, niezależnie od profesji** (za 100 PD). Ludzie mają śniącego za dotkniętego przez Morra, albo po prostu dotkniętego.",
+    "refs": [
+      { "src": "shades2", "page": 35 }
+    ],
+    "see": ["shades2-sniacy", "shades2-cud-sen-przewodni"]
+  },
+  {
+    "id": "shades2-zaklecie-sen-zwodniczy",
+    "title": "Zwodniczy Sen (Nekromancja)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "nekromancja", "sny"],
+    "places": [],
+    "groups": ["magowie", "nieumarli"],
+    "facts": { "Tradycja": "Nekromancja", "PZ": "7", "Zasięg": "5 mil", "Cel": "1 istota", "Czas": "Natychmiast", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Poziom mocy 15; czas rzucania 1 minuta; czas natychmiastowy; zasięg 5 mil; składnik: laska kadzidła (+2); talent Extra Spell (Deceiving Dream), wymaga Magii Czarnoksięskiej (Nekromancja)" },
+    "summary": "Cel, którego musiałeś widzieć choć raz, przy najbliższym śnie śni o nieumarłych. Ustalasz ogólną treść, nie szczegóły: cel może w śnie coś robić i kojarzyć to z wybranym miejscem i czasem. Można tak po prostu nasyłać koszmary (o nieumarłych śni się rzadko), ale zwykle zwodzi się ludzi fałszywie proroczym snem.\n\n*Wymaga Magii Tajemnej (Nekromancja); w 2 ed. osobny talent „dodatkowy czar”. Składnik: laska kadzidła.*",
+    "refs": [
+      { "src": "shades2", "page": 37 }
+    ],
+    "see": ["shades2-sniacy-sojusznicy"]
+  }
+]

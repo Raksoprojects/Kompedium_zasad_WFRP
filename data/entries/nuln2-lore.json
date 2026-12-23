@@ -1,0 +1,168 @@
+[
+  {
+    "id": "nuln2-ogloszenia-deutz",
+    "title": "Szukanie pracy w Nuln – ogłoszenia na drzewie Deutza (tabela k100)",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["nuln", "zaczepki-przygod"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Na starym wiązie zwanym **Deutzem** wiszą kartki z ogłoszeniami. Wylosuj ogłoszenie (k100).\n\n| k100 | Ogłoszenie |\n|---|---|\n| 01 | Wyblakła kartka: „Axel Erichson przegapił…”, mowa o Middenheim i o wieczorach w Rechoczącym Niedźwiedziu (powiązanie z przygodą „Kiełbasy, kobiety i śpiew” ze „Splądrowanych krypt”). |\n| 02–10 | Nabór do kanalarzy. |\n| 11–20 | Potrzebni szczurołapi. Zbiórka między dziewiątą a południem w „Marynowanym Buraku”, portowej spelunce, w której roi się od szczurów. |\n| 21–30 | Poszukiwani kosztujący potrawy. Informacje po południu przy Wysokiej Bramie, 1 ZK tygodniowo. Jedzenie bywa zatrute. |\n| 31–40 | Ogr ze złotem banku zszedł do kanałów, nagroda 100 ZK. To żart. |\n| 41–50 | Strażnicy do Ogrodów Morra, potrzeba dwóch, 6 pensów za noc. Ludzie długo tam nie wytrzymują. |\n| 51–60 | „Jeśli umiesz to przeczytać… spotkaj się z Markusem w Powrocie Zbója”. Markus to rzeczny pirat, który piśmiennych sprzedaje na targach niewolników w Miragliano. |\n| 61–70 | Kapitan Schöler czeka przed wieczorem w dokach: naprawa zęz po ataku piratów na południe od Marienburga, 2 pensy dziennie. |\n| 71–80 | Nagroda za szczurze ogony: 1 pens za sztukę, 1 szyling za ogon WIELKIEGO szczura. Przyjmuje strażnica w Neuestadt rano i po południu. Ogonów krowich nie przyjmują. |\n| 81–90 | Fanatyk religijny: „Sigmar twoim zbawcą”. |\n| 91–00 | Pilnie potrzebna pomoc, wieczorem w gospodzie „Zuchwały Krasnolud”. Początek pobocznej przygody (np. o Karak Azgal albo o intrydze kultu Nurgle'a). |",
+    "refs": [
+      { "src": "nuln2", "page": 22 }
+    ],
+    "see": ["nuln2-dzielnica-targowa"]
+  },
+  {
+    "id": "nuln2-kawa",
+    "title": "Kawa w Nuln",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["nuln", "handel"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Kawę sprowadza się z Arabii. W Nuln jest oznaką statusu arystokracji. Za najlepszą uchodzi ta wybrana z odchodów fretki qahwa. Kilogram kosztuje w Nuln 60 ZK, w Tilei około 30 ZK.",
+    "refs": [
+      { "src": "nuln2", "page": 20 }
+    ]
+  },
+  {
+    "id": "nuln2-kominiarze",
+    "title": "Kominiarze w Nuln",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["nuln"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Nuln pali głównie węglem drzewnym z Kemperbadu i Grissenwaldu, więc kominów do czyszczenia nie brakuje. Kominiarzami są przeważnie zwinne dzieci, niziołki i bardzo chudzi mężczyźni, którzy mieszczą się w przewodach.",
+    "refs": [
+      { "src": "nuln2", "page": 12 }
+    ],
+    "see": ["profesja-supp-kominiarz"]
+  },
+  {
+    "id": "nuln2-liniowce-reik",
+    "title": "Liniowce rzeczne: Imperator Wilhelm, Luitpold i Magnus",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["nuln", "podróż", "handel"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Luksusowe liniowce rzeczne to środek podróży elit Imperium.\n\n| Statek | Trasa |\n|---|---|\n| Imperator Wilhelm | Altdorf–Nuln (Reik) |\n| Imperator Luitpold | Altdorf–Bechafen (Talabek) |\n| Imperator Magnus | Altdorf–Marienburg (Reik) |\n\n**Imperator Wilhelm** zbudowano w stoczni w Altdorfie w 2510 r. Uchodzi za najwygodniejszą i najbezpieczniejszą jednostkę na szlaku. Płynie dniem i nocą, więc do Nuln dociera w niespełna pięć dni. Lądem z Altdorfu jest niecałe 400 km przez gęsty las, co z bagażem i zbroją zajmuje co najmniej 6 dni. Spóźnialscy mogą nadgonić drogę barkami z nadrzecznych miasteczek.\n\nKuglarz, który przekona kapitana o swoich umiejętnościach, dostaje zniżkę za występy każdego wieczoru.",
+    "refs": [
+      { "src": "nuln2", "page": 49, "pageEnd": 55 }
+    ],
+    "see": ["nuln2-liniowce-cennik", "nuln2-liniowce-zasady"]
+  },
+  {
+    "id": "nuln2-liniowce-zasady",
+    "title": "Zasady przewozu na liniowcu rzecznym",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["podróż", "prawo"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Na statku obowiązuje prawo Imperium i regulamin kapitana. Kapitan jest zarazem sędzią i ławą przysięgłych i przekazuje winnych władzom. Za zaprószenie ognia albo herezję można od razu wylecieć za burtę, bez względu na to, czy się umie pływać.\n\n- **Broń i zbroje** oddaje się skarbnikowi okrętowemu za żeton (można zachować krótki miecz lub sztylet). Przy odbiorze wypada dać 1–3 pensy napiwku od sztuki.\n- **Magia**, także przedmioty magiczne, tylko za zgodą kapitana. Winni siedzą pod kluczem i wysiadają w najbliższym porcie. Dotyczy to pomniejszych magików; arcymaga ani Magistra Kolegium nikt nie odważy się zamknąć.\n- **Zachowanie:** zakaz obrażania i narażania zdrowia innych gości.\n- **Religia:** co noc po kolacji kapitan odprawia obrzęd ku czci Taala. Kto stale go unika, do końca rejsu ma Testy Ogłady o dwa stopnie trudniejsze (najwyżej Bardzo Trudne, −30).\n- **Występy:** bez ognia i zwierząt, bez obrażania Imperatora, arystokracji i większości kultów.",
+    "refs": [
+      { "src": "nuln2", "page": 49, "pageEnd": 50 }
+    ],
+    "see": ["nuln2-liniowce-reik"]
+  },
+  {
+    "id": "nuln2-liniowce-zycie",
+    "title": "Życie na pokładzie Imperatora Wilhelma",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["nuln", "podróż"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Czas umilają karty, rzutki, turnieje walki do pierwszej krwi (o prywatnym pojedynku trzeba zawiadomić kapitana i bosmana), a wieczorami komedianci, bardowie i wierszokleci, którzy płyną za tańsze bilety.\n\nŚniadanie godzinę po wschodzie słońca, obiad w południe, kolacja godzinę po zachodzie. Salon jest zarazem jadalnią i zamyka się na 20 minut przed i po posiłku. Jedzenie można zamówić do kajuty; oczekuje się co najmniej 5 pensów napiwku. Od południa do północy salon sprzedaje przekąski, wódkę, wino i piwo, dobrej jakości, trzy razy drożej niż zwykle.\n\nZałoga dba o wygodę, a kapitan regularnie obchodzi statek i przy okazji pilnuje regulaminu.",
+    "refs": [
+      { "src": "nuln2", "page": 50 }
+    ],
+    "see": ["nuln2-liniowce-reik", "nuln2-liniowce-cennik"]
+  },
+  {
+    "id": "nuln2-liniowce-cennik",
+    "title": "Cennik kajut na Imperatorze Wilhelmie",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["podróż", "handel"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "| Kajuta | Altdorf–Nuln | za 15 km |\n|---|---|---|\n| Luksusowa | 250 ZK | tylko cała trasa |\n| Pasażerska | 75 ZK | 2 ZK |\n| Dla służby | 50 ZK | 1 ZK |\n\nGórny pokład ma 8 kajut luksusowych i 14 trzykojowych dla służby, dolny 16 dwukojowych pasażerskich. W cenie są trzy posiłki dziennie dla pasażerów i służby (dla gości luksusowych najlepszej jakości); przekąski i napoje dolicza się do rachunku.\n\nZniżki (do 10%) daje się za niebezpieczeństwa w drodze, złą obsługę, ścisk po sprzedaniu zbyt wielu biletów albo pomoc załodze. Dodatkową rozkładaną koję (25% ceny biletu) można zamówić tylko, gdy wszystkie kajuty tej klasy są zajęte.",
+    "refs": [
+      { "src": "nuln2", "page": 53 }
+    ],
+    "see": ["nuln2-liniowce-reik"]
+  },
+  {
+    "id": "nuln2-nuln-doznania",
+    "title": "Nuln dla zmysłów: tłok, smród, hałas i sadza",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["nuln", "miasta"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Nuln, drugie co do wielkości miasto Imperium, liczy ponad 85 tys. mieszkańców. Codziennie przebywa w nim około 40 tys. przyjezdnych, a drugie tyle żyje wokół miasta w gospodarstwach i posiadłościach, które je żywią. Szlaki handlowe prowadzą tu z Arabii, Kisleva, Tilei, a nawet Estalii.\n\n**Widoki.** Ciasna zabudowa, setki zaułków, powozy i tłum. Stare, klasyczne budowle sąsiadują z późniejszymi stylami, bo miasto wielokrotnie płonęło i było oblegane. Nawet z okien Starego Miasta widać zatłoczone Nowe Miasto i dymy biedoty.\n\n**Zapachy.** Cuchnie, choć mniej niż w Altdorfie, bo większość kanalizacji odprowadza ścieki do Reiku. Nowe Miasto ma jednak tylko kilka studzienek i nieczystości lądują na ulicy, co ściąga szczury i zarazy. Odlewnie na południowym brzegu spowijają okolicę dymem i sadzą.\n\n**Odgłosy.** Od świtu kucie żelaza, beczki na nabrzeżu i krzyki. Gwar cichnie z szacunku, gdy Szkoła Inżynierii albo Akademia Artylerii oddaje salwy ku czci Imperatora. W Tygodniu Czarnego Prochu dochodzą fajerwerki, a po zmroku obie uczelnie rywalizują na pokazy. Testy Percepcji oparte na słuchu są wtedy trudniejsze.\n\n**Smaki.** Powietrze jest kwaśne, a woda zatruta ściekami i odpadami z kuźni. Jada się dużo parówek (wieprzowina „wzbogacana” wołowiną, psami i szczurami), biały chleb z podmiejskich młynów, ryż, potrawy zbożowe i pumpernikiel; miejscowe wina niemal dorównują bretońskim. Biedota w dole rzeki żyje cienkimi polewkami i rozwodnionym winem, stąd epidemie.\n\n**Dotyk.** Domy są z kamienia z Gór Szarych, w biednych dzielnicach z drewna. Wszystko pokrywa tłusta sadza, którą znajduje się w kieszeniach, potrawach i włosach; tylko arystokratów stać na stałe czyszczenie murów.",
+    "refs": [
+      { "src": "nuln2", "page": 63, "pageEnd": 65 }
+    ],
+    "see": ["nuln2-losowe-widoki"]
+  },
+  {
+    "id": "nuln2-losowe-widoki",
+    "title": "Losowe widoki, zapachy i odgłosy Nuln (tabele)",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["nuln", "miasta", "zaczepki-przygod"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "| k10 | Widok |\n|---|---|\n| 1 | Biczownik wieści tłumowi rychły koniec świata. |\n| 2 | Ulicznicy osaczają cudzoziemca i żądają datków. |\n| 3 | Sześciu łowców czarownic pędzi ulicą, tratując tych, którzy nie ustąpią. |\n| 4 | Wędrowna menażeria z akrobatami zaprasza na wieczorny występ. |\n| 5 | Brudny pies wlecze bezimienne zwłoki w zaułek. |\n| 6 | Herold ogłasza wieści. |\n| 7 | Podżegacz rozdaje ulotki: obalić Hrabinę, wyzwolić Wissenland spod Nuln albo wypędzić obcych. |\n| 8 | Procesja kapłanów Vereny z wozem-sceną i moralitetem o sprawiedliwości. |\n| 9 | Nad głowami (albo w tłumie) wybucha fajerwerk. |\n| 10 | Ktoś z piętra wylewa pomyje albo coś gorszego. |\n\n| k10 | Zapach |\n|---|---|\n| 1 | Niemyte ciała |\n| 2 | Zwierzęce odchody |\n| 3 | Mocz lub wymiociny |\n| 4 | Śmieci lub ścieki |\n| 5 | Siarka |\n| 6 | Zgniłe ryby, mięso lub warzywa |\n| 7 | Jedzenie |\n| 8 | Perfumy lub chemikalia |\n| 9 | Węgiel lub palone drewno |\n\nW źródle tabela zapachów ma tylko 9 pozycji (przy 10 przerzuć).\n\n| k10 | Odgłos |\n|---|---|\n| 1 | Mały fajerwerk |\n| 2 | Gwar tłumu |\n| 3 | Głośna eksplozja |\n| 4 | Dziki śmiech lub wrzask |\n| 5 | Salwa z dział |\n| 6 | Pijani żacy |\n| 7 | Kłótnia dwóch mężczyzn |\n| 8 | Zachwalający kupiec |\n| 9 | Chlust pomyj |\n| 10 | Skrzypiące zawiasy lub osie |",
+    "refs": [
+      { "src": "nuln2", "page": 63, "pageEnd": 65 }
+    ],
+    "see": ["nuln2-nuln-doznania"]
+  },
+  {
+    "id": "nuln2-cechy-bn",
+    "title": "Cechy osobowości i wyglądu postaci niezależnych (tabela k100)",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["bn"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "| k100 | Cecha charakteru | Zaleta | Wada |\n|---|---|---|---|\n| 01–05 | agresywny | gładkie dłonie | szorstkie dłonie |\n| 06–10 | arogancki | taktowny | kulawy |\n| 11–15 | głupkowaty | przyjemny zapach | cuchnie |\n| 16–20 | gruboskórny | zgrabny nos | długi nos |\n| 21–25 | hojny | gładka skóra | pokryty krostami |\n| 26–30 | krzepki | miły głos | donośny głos |\n| 31–35 | lekceważący | błyszczący wzrok | owrzodzony |\n| 36–40 | naiwny | kulturalny | nadęty |\n| 41–45 | nerwowy | czysty | brudne paznokcie |\n| 46–50 | niemądry | dobrze ubrany | otyły |\n| 51–55 | niepoczytalny | pociągający | odpychający |\n| 56–60 | oszołomiony | zaraźliwy śmiech | niepokojący śmiech |\n| 61–65 | pobożny | szczupły | ospowaty |\n| 66–70 | ponury | atrakcyjny | szpetny |\n| 71–75 | poważny | ogorzała cera | przekrwione oczy |\n| 76–80 | przewrotny | piękny uśmiech | szczerbaty |\n| 81–85 | rozgniewany | miły uśmiech | tik nerwowy |\n| 86–90 | rozmowny | zadbany | nieświeży oddech |\n| 91–95 | współczujący | długie, gładkie włosy | bez nosa |\n| 96–00 | wyrachowany | bogaty | zezowaty |",
+    "refs": [
+      { "src": "nuln2", "page": 57 }
+    ]
+  },
+  {
+    "id": "nuln2-zelazna-wieza-widzenia",
+    "title": "Widzenie w Żelaznej Wieży",
+    "category": "lore",
+    "kind": "zasada",
+    "tags": ["nuln", "prawo"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Żelazna Wieża więzi kultystów, buntowników, morderców i więźniów politycznych. Widzenie wymaga **przepustki** z administracji świątyni Vereny, podpisanej przez arcykapłana (datek 1 ZK), ważnej na jedną wizytę.\n\nStrażnicy prowadzą gościa tak zawiłą drogą, że traci orientację. Strażnik otwiera celę i stoi w drzwiach z mieczem; więzień nie wychodzi, rozmowa trwa kilkanaście minut i nie może być prywatna. Korytarze oświetlają kopcące pochodnie, a ciszę przerywają tylko wrzaski torturowanych i szalonych.",
+    "refs": [
+      { "src": "nuln2", "page": 73, "pageEnd": 74 }
+    ],
+    "see": ["nuln2-zelazna-wieza", "nuln2-swiatynia-vereny"]
+  },
+  {
+    "id": "nuln2-kanaly-mieszkancy",
+    "title": "Kanały Nuln: budowa, mieszkańcy i znaleziska",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["nuln", "podziemia", "skaveni"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Kanały wykuły w zamierzchłych czasach krasnoludy. Należą do najznakomitszych w Imperium: ciosane bloki, kolumny, płaskorzeźby i posągi bardziej przypominają twierdzę niż ściek; ludzkie naprawy im nie dorównują. **Kanały główne** mają 3–5 m szerokości i wysokości oraz chodniki po obu stronach, **boczne** 2–4 m i chodnik z jednej strony. Na skrzyżowaniach są bogato zdobione **sale ściekowe** z gargulcami i mostkami; najsłynniejsza to „Świątynia”. Tunele otwierają się wprost do Reiku, więc może nimi niepostrzeżenie wejść do miasta duży oddział wroga. Po ostatnim ataku strażników kanałów mocno ubyło.\n\n**Kto tu mieszka:** ghule (1k10/2; polują na bezdomnych i rannych), olbrzymie szczury (2k10), mutanci (1k10), nocne gobliny (1k10, ich osady jeszcze nie odkryto), skaveńscy klanbracia (1k10+2), niedobitki po inwazji. Podobno jakiś szalony skaven znów wyhodował szczurogry.\n\n| k100 | Znalezisko |\n|---|---|\n| 01–10 | Skaveńska kula trującego wichru; stara, gaz już uleciał |\n| 11–20 | Kawałek ciała dziwnej istoty |\n| 21–30 | Drewniane koło |\n| 31–40 | Odcięta ludzka głowa z rozłupaną czaszką i wyjedzonym mózgiem |\n| 41–50 | Sakiewka z 1k10 pensów |\n| 51–60 | Pęknięty symbol religijny |\n| 61–70 | Odcięta dłoń ściskająca talizman szczęścia |\n| 71–80 | Martwe zwierzę |\n| 81–90 | Zakrwawiony miecz, topór lub sztylet |\n| 91–00 | Podarte ubranie |",
+    "refs": [
+      { "src": "nuln2", "page": 90, "pageEnd": 91 }
+    ],
+    "see": ["nuln2-podziemia-kanaly", "nuln2-kanalarze"]
+  }
+]

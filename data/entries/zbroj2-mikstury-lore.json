@@ -4,59 +4,28 @@
     "title": "Mikstury – kto i jak je warzy",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "mikstury",
-      "aptekarstwo",
-      "aptekarze"
-    ],
+    "tags": ["mikstury", "aptekarstwo", "aptekarze"],
     "places": [],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test rzemiosła (aptekarstwo), k10 godzin" },
     "summary": "Mikstury wymagają znajomości ziół lub receptur alchemicznych, narzędzi aptekarskich i składników za **połowę ceny gotowego specyfiku**; warzenie trwa k10 godzin i wymaga Testu Rzemiosła (Aptekarz). Znachorzy i cyrulicy mają lek na niemal każdą chorobę – nie zawsze działający zgodnie z zamierzeniem.\n\nNa zarazy cyrulicy przystawiają pijawki, puszczają krew, wycinają bąble, nacierają chorych octem i sokiem z kapusty, palą ogień, by „zdusić wyziewy”. Epidemie uchodzą za karę bogów lub dzieło mitycznych skavenów (zwłaszcza w Tilei).",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 70
-      }
+      { "src": "zbroj2", "page": 70 }
     ],
-    "see": [
-      "zbroj2-trucizny-lore",
-      "wm-warzenie-mikstur"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "test rzemiosła (aptekarstwo), k10 godzin"
-    }
+    "see": ["zbroj2-trucizny-lore", "wm-warzenie-mikstur"]
   },
   {
     "id": "zbroj2-trucizny-lore",
     "title": "Trucizny, truciciele i obrona przed nimi",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "trucizna",
-      "skrytobójstwo",
-      "dwór i intryga"
-    ],
-    "places": [
-      "arabia",
-      "estalia",
-      "ksiestwa-graniczne",
-      "kataj"
-    ],
+    "tags": ["trucizna", "skrytobójstwo", "dwór i intryga"],
+    "places": ["arabia", "estalia", "ksiestwa-graniczne", "kataj"],
     "groups": [],
     "summary": "Truciznami posługują się skrytobójcy i bezwzględni arystokraci; boją się ich nawet najpotężniejsi władcy, więc trzymają testerów potraw, czarodziejów wykrywających jad i kapłanów dbających o zdrowie.\n\n**Trucizny złożone** (dwie lub więcej) – ofiara może odeprzeć jedną, a reszta i tak ją zniszczy. Przygotowanie ma trudność najtrudniejszego składnika, o stopień wyższą za każdy dodatkowy. Arabski traktat podaje przepis: szczur zakłuty przez skorpiona, unurzany w ołowiu i ludzkich odchodach, starty w moździerzu i wsypany do wina.\n\n**Historia arszeniku:** górnicy z Księstw Granicznych znaleźli czerwony kryształ, który na świetle rozsypał się w proszek. Arabski alchemik odkrył, że roztarty nocą daje biały proszek bez smaku i zapachu – i zginął. Potem w całym Starym Świecie zaczęli umierać możni bez śladu trucizny; związek wykryto dopiero po schwytaniu skrytobójcy po nieudanym zamachu na estalijskiego władcę. Plotka mówi, że kupcy przywożą arszenik z Kataju.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 72,
-        "pageEnd": 73
-      }
+      { "src": "zbroj2", "page": 72, "pageEnd": 73 }
     ],
-    "see": [
-      "zbroj2-arszenik",
-      "zbroj2-bezoar",
-      "zbroj2-szklo-miragliano",
-      "zbroj2-zestaw-odtrutek"
-    ]
+    "see": ["zbroj2-arszenik", "zbroj2-bezoar", "zbroj2-szklo-miragliano", "zbroj2-zestaw-odtrutek"]
   }
 ]

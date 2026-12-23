@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ulthuan2-zaklecie-miecz-mistrza-miecza",
+    "title": "Miecz Mistrza Miecza (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza", "magiczna broń"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "5", "Zasięg": "Ty", "Cel": "Ty", "Czas": "1 minuta", "Składnik": "miniaturowy srebrny miecz", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Swordmaster of Hoeth; poziom mocy 7, rzucanie: akcja podwójna, czas 1 minuta (6 rund), składnik +1" },
+    "summary": "Przywołujesz eteryczny, migotliwy miecz z płonącego białego światła. Musisz mieć wolną rękę i trzymać go przez cały czas trwania zaklęcia – wypuszczony natychmiast znika.\n\n- Liczy się jako **broń magiczna** (Broń Biała (Podstawowa), Obrażenia +BS+4).\n- Trafienia **ignorują Punkty Pancerza** z niemagicznego pancerza.\n- Po zadaniu **Rany Krytycznej** rzuć dwa razy w tabeli i wybierz groźniejszy wynik.",
+    "refs": [
+      { "src": "ulthuan2", "page": 4 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha", "ulthuan2-wyznawcy-hoetha"]
+  },
+  {
+    "id": "ulthuan2-zaklecie-aura-uniewaznienia",
+    "title": "Aura Unieważnienia (Hoeth)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["elfy", "wysoka magia", "kapłani", "wiedza", "odporność na magię"],
+    "places": [],
+    "groups": ["wysokie-elfy"],
+    "facts": { "Tradycja": "Wysoka Magia – magia Hoetha", "PZ": "8", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Bonus z Siły Woli ÷ 2 (w górę) w minutach", "Składnik": "srebrny symbol Hoetha", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Aura of Nullification; poziom mocy 20, rzucanie: akcja podwójna, czas: minuty równe Magii, składnik +2" },
+    "summary": "Dotknięta istota staje się bardzo odporna na zaklęcia i efekty podobne do zaklęć:\n\n- wobec zaklęć, które zwykle **pozwalają na test obronny**, jest **całkowicie odporna**;\n- wobec zaklęć, które na żaden test nie pozwalają, może wykonać **Wymagający (+0) Test Siły Woli**, by uniknąć ich efektu.\n\nAura działa tylko na zaklęcia rzucane **na** cel. Sam może czarować bez przeszkód, ale opiera się także zaklęciom pomocnym, które ktoś na niego rzuca.",
+    "refs": [
+      { "src": "ulthuan2", "page": 6 }
+    ],
+    "see": ["hpg-kaplani-zasady", "profesja-hpg-mistrz-wiedzy-hoetha", "ulthuan2-wyznawcy-hoetha"]
+  }
+]

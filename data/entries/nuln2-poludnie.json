@@ -1,0 +1,58 @@
+[
+  {
+    "id": "nuln2-smrodliwa",
+    "title": "Smrodliwa – dzielnica za rzeką",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["nuln", "miasta", "przestępczość", "rzemiosło"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "- Hrabina kazała przenieść za rzekę wszystkie cuchnące zajęcia (garbarzy, farbiarzy, rzeźnie); przymusowa przeprowadzka trwała dwa lata i wielu zrujnowała.\n- Wiecznie wiszące brązowe opary, woń krwi, śmierci i barwników. Towary idą przez Wielki Most lub wodą na targi Nowego Miasta.\n- Nie ma co ukraść, więc **straż nigdy tu nie patroluje** – dlatego swoje siedziby założyło tu wiele rodzin przestępczych.",
+    "refs": [
+      { "src": "nuln2", "page": 29 }
+    ],
+    "see": ["nuln2-plac-przemyslowy", "nuln2-rodziny-przestepcze"]
+  },
+  {
+    "id": "nuln2-plac-przemyslowy",
+    "title": "Plac Przemysłowy",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["nuln", "rzemiosło", "miejsca", "artyleria"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Kuźnie, fabryki i odlewnie, gdzie przetapia się rudę i leje ją do form; stąd większość surowca dla zbrojeń. Robotnicy z całego miasta spędzają przy piecach cały dzień. Praca ciężka i niebezpieczna (zdarzają się wypadki śmiertelne), ale płaca dość wysoka, by nikt się tym nie przejmował.",
+    "refs": [
+      { "src": "nuln2", "page": 29, "pageEnd": 30 }
+    ],
+    "see": ["nuln2-warsztaty-artyleryjskie", "nuln2-odlewnia-richthofenow", "nuln2-smrodliwa"]
+  },
+  {
+    "id": "nuln2-warsztaty-artyleryjskie",
+    "title": "Warsztaty artyleryjskie Nuln",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["nuln", "artyleria", "rzemiosło"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "Akademia i Szkoła Inżynierii produkują działa, ale **większość eksportowanych armat** powstaje w **sześciu warsztatach** na Placu Przemysłowym: dwa należą do Odlewni Richthofenów, dwa do Hrabiny, a udziały w dwóch dzieli kilka wpływowych rodów. Układ jednakowy: pół budynku to magazyn (koła, śruby, smary z odlewni), pół – formy i linie montażowe.",
+    "refs": [
+      { "src": "nuln2", "page": 30 }
+    ],
+    "see": ["nuln2-plac-przemyslowy", "nuln2-akademia-artylerii"]
+  },
+  {
+    "id": "nuln2-odlewnia-richthofenow",
+    "title": "Odlewnia Richthofenów i Karl Richthofen",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["nuln", "rzemiosło", "artyleria", "bn"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "- Największa odlewnia: ponad **połowa zapotrzebowania Akademii Artylerii**. **300 pracowników**, czternastogodzinne zmiany, sześć dni w tygodniu. Ginie co najmniej jedna osoba tygodniowo, a lista chętnych jest długa.\n- **Karl Richthofen** odziedziczył fortunę i odlewnię około pięciu lat temu. W czasie wojny na północy rozrósł interes, konkurentów wyeliminował lub podporządkował i przejął wszystkie zamówienia. Bezwzględny; słowa „niemożliwe” nie przyjmuje.",
+    "refs": [
+      { "src": "nuln2", "page": 30 }
+    ],
+    "see": ["nuln2-warsztaty-artyleryjskie"]
+  }
+]

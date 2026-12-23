@@ -4,259 +4,126 @@
     "title": "Taran – oblężniczy i podręczny",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "oblężenie",
-      "siła",
-      "drabina"
-    ],
+    "tags": ["oblężenie", "siła", "drabina"],
     "places": [],
     "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "+5 do testu Krzepy, +5 za każdą dodatkową osobę" },
     "summary": "Jedna z najstarszych machin: ciężka platforma na kołach do wyważania wrót. Pierwotnie zwykły pień niesiony przez wojowników; dziś głowica z metalu w kształcie łba barana, smoka lub wilka wisi na łańcuchach pod dachem z tarcz i mokrych skór (przeciw ogniowi).\n\n**Taran z pnia** (dla drużyny): pień co najmniej 2 m długości i 30 cm średnicy; na każde 2 m długości po jednej osobie z każdej strony. Daje +5 do Testu Siły przy wyważaniu wrót i drzwi oraz +5 za każdą osobę ponad pierwszą (razem najwyżej +30). Wrota wzmocnione lub okute mogą wymagać trudniejszego Testu (decyzja MG).",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 49,
-        "pageEnd": 50
-      }
+      { "src": "zbroj2", "page": 49, "pageEnd": 50 }
     ],
-    "see": [
-      "ai2-machiny-wojenne",
-      "pb-konstrukcje"
-    ],
-    "facts": {
-      "Edycja": "Konwersja z 2 ed.",
-      "Oryginał 2 ed.": "+5 do testu Krzepy, +5 za każdą dodatkową osobę"
-    }
+    "see": ["ai2-machiny-wojenne", "pb-konstrukcje"]
   },
   {
     "id": "zbroj2-bron-palna-lore",
     "title": "Broń palna – rusznice, garłacze, pistolety i muszkiety",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "broń prochowa",
-      "proch",
-      "inżynieria"
-    ],
-    "places": [
-      "imperium",
-      "tilea",
-      "estalia",
-      "bretonnia",
-      "arabia",
-      "hochland"
-    ],
+    "tags": ["broń prochowa", "proch", "inżynieria"],
+    "places": ["imperium", "tilea", "estalia", "bretonnia", "arabia", "hochland"],
     "groups": [],
     "summary": "Broń prochowa niewiele ustępuje „mechanicznej” (wielolufowej i eksperymentalnej) siłą i celnością, a jest tańsza i łatwiejsza do zdobycia. Huk wystrzałów przeraża słabo wyszkolonych rekrutów, ale broń wymaga starannej konserwacji, a proch, kule i sama broń są bardzo drogie.\n\n- **Rusznica (arkebuz):** podstawowa broń palna Starego Świata, coraz popularniejsza w Imperium, Tilei, Estalii i Bretonii. Zawodna, często się zacina. Zwykle potrzebuje podpórki lub forkietu; najlepsze egzemplarze mają zamki lontowe, a nawet kołowe.\n- **Pistolet:** precyzyjna krótka broń ze skałkowym zamkiem, często używana do pojedynków.\n- **Garłacz:** nieco większy od rusznicy; przyjmie gwoździe, tłuczone szkło, kamyki i wszystko, co zmieści się w lufie.\n- **Muszkiet:** długolufa odmiana rusznicy wymyślona w Arabii, rzadka w Starym Świecie; stać na nią szlachtę i zamożnych kupców-kolekcjonerów.\n- **Muszkiet hochlandzki:** wymyślony dla łowców z Hochlandu, najdoskonalsza i najrzadsza broń palna Imperium. Sposób jego budowy to pilnie strzeżona tajemnica hochlandzkich inżynierów; właściciele rzadko go odsprzedają.\n- **Broń wielostrzałowa** (sześciolufowe rusznice i pistolety) należy niemal wyłącznie do inżynierów imperialnych.\n- **Kacza stopa:** cztery lufy obok siebie, odpalane jednocześnie z jednej panewki; do strzelania w tłum.\n\nNajlepsza broń palna pochodzi od **krasnoludzkich rusznikarzy** lub inżynierów-balistyków z **Nuln**: bogato rzeźbione łoża i kolby, czasem okucia luf w kształcie zwierzęcych paszcz lub płomieni.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 43,
-        "pageEnd": 45
-      }
+      { "src": "zbroj2", "page": 43, "pageEnd": 45 }
     ],
-    "see": [
-      "bron-rusznica",
-      "bron-pistolet",
-      "bron-pb-garlacz",
-      "bron-pb-muszkiet-hochlandzki",
-      "zbroj2-muszkiet-arabski",
-      "zbroj2-proch-amunicja"
-    ]
+    "see": ["bron-rusznica", "bron-pistolet", "bron-pb-garlacz", "bron-pb-muszkiet-hochlandzki", "zbroj2-muszkiet-arabski", "zbroj2-proch-amunicja"]
   },
   {
     "id": "zbroj2-proch-amunicja",
     "title": "Kule i proch – przechowywanie i jakość",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "proch",
-      "amunicja",
-      "jakość wykonania"
-    ],
+    "tags": ["proch", "amunicja", "jakość wykonania"],
     "places": [],
     "groups": [],
     "summary": "- **Kule** nosi się w naoliwionych woreczkach po dziesięć. Najlepsze są stalowe, kiepskie z ołowiu, kamionki lub wypalanej gliny.\n- **Proch** sprzedaje się w małych rożkach zatkanych woskowym korkiem przeciw wilgoci; porcja to jeden strzał, a mieszankę trzeba precyzyjnie odmierzyć. Zamoczony proch jest bezużyteczny.\n- **Proch najlepszej jakości** rzadziej zawodzi, a zamoczony i wysuszony daje się jeszcze użyć jak przeciętny.\n- **Proch dobrej jakości** po zawilgnięciu i wysuszeniu zachowuje się jak kiepski: większe ryzyko niewypału i zacięcia.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 44
-      }
+      { "src": "zbroj2", "page": 44 }
     ],
-    "see": [
-      "bron-rusznica",
-      "zbroj2-bron-palna-lore"
-    ]
+    "see": ["bron-rusznica", "zbroj2-bron-palna-lore"]
   },
   {
     "id": "zbroj2-ladunki-wybuchowe",
     "title": "Granaty, miny i ładunki zapalające",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "materiały wybuchowe",
-      "oblężenie",
-      "ogień"
-    ],
+    "tags": ["materiały wybuchowe", "oblężenie", "ogień"],
     "places": [],
     "groups": [],
     "summary": "- **Granat:** ceramiczna, gliniana lub cienkościenna metalowa puszka z prochem, zatkana korkiem lub woskiem z lontem. Częściej używają ich obrońcy niż oblegający.\n- **Mina:** większy granat podkładany pod mur; potrafi zrobić wyłom lub zawalić basztę.\n- **Lont** sprzedaje się w odcinkach palących się jedną rundę; długość przycina się do planowanego czasu wybuchu.\n- **Ładunek zapalający:** szklana lub ceramiczna kula, flaszka albo puszka z cieczą łatwopalną (olej skalny, nafta, rzadkie mieszanki alchemiczne), zatkana nasączoną szmatą służącą za zapalnik.\n\nBezpieczne używanie wymaga osobnego wyszkolenia, odmierzenia lontu i oceny odległości. Niecelny rzut bywa groźny dla miotacza: ładunek może upaść mu pod nogi albo wybuchnąć w ręku.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 45,
-        "pageEnd": 46
-      }
+      { "src": "zbroj2", "page": 45, "pageEnd": 46 }
     ],
-    "see": [
-      "bron-nacje-bomba-zarowa"
-    ]
+    "see": ["bron-nacje-bomba-zarowa"]
   },
   {
     "id": "zbroj2-pojedynki-strzeleckie",
     "title": "Pojedynki na pistolety",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "pojedynki",
-      "broń prochowa",
-      "szlachta",
-      "obyczaje"
-    ],
-    "places": [
-      "imperium"
-    ],
+    "tags": ["pojedynki", "broń prochowa", "szlachta", "obyczaje"],
+    "places": ["imperium"],
     "groups": [],
     "summary": "Spory honorowe arystokraci rozstrzygają zwykle bronią białą, lecz ostatnio nastała **moda na pistolety**. Pojedynek odbywa się o świcie; przeciwnicy strzelają do siebie z dziesięciu kroków. Przez mały dystans i zawodność broni często giną obaj, a niemal zawsze któryś wychodzi okaleczony lub oszpecony wybuchem prochu.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 46
-      }
+      { "src": "zbroj2", "page": 46 }
     ],
-    "see": [
-      "bron-pistolet",
-      "zbroj2-pojedynki-rycerskie"
-    ]
+    "see": ["bron-pistolet", "zbroj2-pojedynki-rycerskie"]
   },
   {
     "id": "zbroj2-historia-wojen",
     "title": "Historia uzbrojenia i machin oblężniczych",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "historia",
-      "wojna",
-      "oblężenie",
-      "inżynieria"
-    ],
-    "places": [
-      "imperium",
-      "nuln",
-      "altdorf"
-    ],
-    "groups": [
-      "krasnoludy"
-    ],
+    "tags": ["historia", "wojna", "oblężenie", "inżynieria"],
+    "places": ["imperium", "nuln", "altdorf"],
+    "groups": ["krasnoludy"],
     "summary": "Od kamieni i kijów przez kamienne toporki, włócznie i proce, potem brąz i żelazo. **Krasnoludy dały Staremu Światu gromril**, a ludzie zaczęli masowo wyrabiać broń ze stali. Łuki łowców ustąpiły kuszom i długim łukom, a proch zwiastuje nową erę wojen.\n\nMachiny są odpowiedzią na coraz potężniejsze fortyfikacje: drewniane palisady odchodzą w zapomnienie, miasta otaczają grube kamienne mury. Zamiast taranów coraz częściej używa się świdrów i min, prymitywne bombardy ustąpiły katapultom i balistom, a trebusze Bretończyków biją je zasięgiem i ciężarem pocisków. Największy strach budzą imperialne działa.\n\nW Imperium trwa zacięta, szlachetna rywalizacja: **Imperialna Akademia Artylerii w Nuln** udoskonala działa i armaty, a **Akademia Inżynierii w Altdorfie** projektuje machiny kołowe do szybkiego transportu dział. Pomagają im krasnoludzcy mistrzowie, którzy dawno temu wynaleźli proch.\n\n**Porada dla MG:** przygody rzadko pozwalają na wielkie bitwy, a BG nie zdobędą machin na własność. Mogą natomiast tropić gobliny, które ukradły balistę, albo bronić górskiej przełęczy przed trollami starym trebuszem.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 48
-      }
+      { "src": "zbroj2", "page": 48 }
     ],
-    "see": [
-      "pb-maszyny-oblezicze",
-      "zbroj2-dzialo",
-      "zbroj2-balista-lore",
-      "zbroj2-katapulty"
-    ]
+    "see": ["pb-maszyny-oblezicze", "zbroj2-dzialo", "zbroj2-balista-lore", "zbroj2-katapulty"]
   },
   {
     "id": "zbroj2-balista-lore",
     "title": "Balista – budowa, dzieje i tileański zwyczaj",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "oblężenie",
-      "artyleria",
-      "historia"
-    ],
-    "places": [
-      "tilea"
-    ],
+    "tags": ["oblężenie", "artyleria", "historia"],
+    "places": ["tilea"],
     "groups": [],
     "summary": "Przypomina wielką kuszę i miota strzały długości włóczni. Ramię z twardego drewna, cięciwy **ze splecionych ludzkich włosów** lub mocno skręconych ścięgien; naciąga się je korbami. Celna, lecz ustępuje zasięgiem katapultom.\n\nRozwój: **łuk oblężniczy** (wielki łuk na podpórce, wymyślony w Tilei niemal tysiąc lat temu; jego zmniejszona forma przetrwała jako ręczna kusza), potem **arkbalista** na trójnogu, miotająca krótkie włócznie przebijające tarcze, wrota i palisady, wreszcie nowoczesna **balista** i mniejszy, precyzyjny **skorpion**.\n\nTileańczycy wciąż wysoko cenią balisty: w polu i na basztach w czasie oblężeń. **W czasie wojen kobiety z Tilei zapuszczają i obcinają włosy, by ofiarować je na budowę nowej balisty.**\n\nObsługa jest prosta: jedna osoba celuje, co najmniej dwie naciągają cięciwę i kładą bełt. Świetnie broni odcinka muru lub baszty, ale długo się ją ładuje, więc czasem lepsze są ciężkie kusze.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 49
-      }
+      { "src": "zbroj2", "page": 49 }
     ],
-    "see": [
-      "pb-maszyny-oblezicze",
-      "zbroj2-luk-oblezniczy",
-      "zbroj2-arkbalista",
-      "zbroj2-skorpion",
-      "zbroj2-historia-wojen"
-    ]
+    "see": ["pb-maszyny-oblezicze", "zbroj2-luk-oblezniczy", "zbroj2-arkbalista", "zbroj2-skorpion", "zbroj2-historia-wojen"]
   },
   {
     "id": "zbroj2-dzialo",
     "title": "Działa i armaty – dzieje i użycie",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "artyleria",
-      "broń prochowa",
-      "historia"
-    ],
-    "places": [
-      "imperium",
-      "nuln"
-    ],
-    "groups": [
-      "krasnoludy"
-    ],
+    "tags": ["artyleria", "broń prochowa", "historia"],
+    "places": ["imperium", "nuln"],
+    "groups": ["krasnoludy"],
     "summary": "Lufy z brązu lub żelaza na drewnianych lawetach, często kołowych; ładowane od przodu, odpalane przez otwór zapałowy z tyłu. Działa były pierwowzorem ręcznej broni palnej. Dziś to podstawa oddziałów artylerii: kruszą mury, łamią natarcia, przebijają pancerze wielkich potworów. Bywają też groźne dla swoich: eksplozje rozrywają obsługę, a niecelny ogień dziesiątkuje oddziały osłaniające armaty.\n\nPierwsze pojawiły się niecałe pięć wieków temu jako projekty krasnoludzkie, przerobione przez inżynierów z Akademii Artylerii. Odlewano je z brązu lub żelaza okutego obręczami i były jeszcze niebezpieczniejsze niż dziś. Najpierw strzelały pociskami w formie strzał, potem kulami z kamienia i ołowiu; obecnie także szrapnelowymi i wybuchającymi. Początkowo mocowano je na stałe w żelaznych uchwytach na murach; ruchoma laweta bardzo wzmocniła siłę armii Imperium. Działa odegrały kluczową rolę w bitwach Burzy Chaosu.\n\nNa działo stać zwykle tylko wielkie miasta, a obsługa musi być liczna i wyszkolona – trudno wierzyć, by kiedykolwiek trafiło w ręce BG.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 50
-      }
+      { "src": "zbroj2", "page": 50 }
     ],
-    "see": [
-      "pb-maszyny-oblezicze",
-      "dpg-artyleria",
-      "zbroj2-historia-wojen"
-    ]
+    "see": ["pb-maszyny-oblezicze", "dpg-artyleria", "zbroj2-historia-wojen"]
   },
   {
     "id": "zbroj2-katapulty",
     "title": "Katapulty – manganela, onager i trebusz",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "artyleria",
-      "oblężenie",
-      "historia"
-    ],
-    "places": [
-      "tilea",
-      "bretonnia"
-    ],
+    "tags": ["artyleria", "oblężenie", "historia"],
+    "places": ["tilea", "bretonnia"],
     "groups": [],
     "summary": "Katapulta to każda machina, która inaczej niż balista **przerzuca pociski** (głazy, kotły z płonącym olejem) nad przeszkodami. Wymyślono je przeciw coraz grubszym murom; po raz pierwszy użyto ich w wojnach tileańskich miast-państw. Można je zbudować na polu bitwy z drewna i lin, dlatego weszły do użytku przed działami. Dziś działa i lawety zmniejszają ich przydatność w ataku.\n\n- **Katapulta właściwa** (dźwignia naciągana linami): **manganela** z czaszą lub kubłem na końcu ramienia oraz **onager** z ramieniem zakończonym procą, co bardzo zwiększa zasięg i siłę.\n- **Trebusz** (Bretonia): wielka proca z układem przeciwwag, wzorowana na tileańskim onagrze.\n\nIm większa machina, tym cięższe pociski i większe zniszczenia.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 50
-      }
+      { "src": "zbroj2", "page": 50 }
     ],
-    "see": [
-      "ai2-machiny-wojenne",
-      "pb-maszyny-oblezicze",
-      "zbroj2-historia-wojen"
-    ]
+    "see": ["ai2-machiny-wojenne", "pb-maszyny-oblezicze", "zbroj2-historia-wojen"]
   }
 ]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "azgal2-kostur-gorka",
+    "title": "Kostur Gorka",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "tags": [
+      "magia",
+      "artefakty",
+      "zielonoskórzy",
+      "magiczne"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Kostur Zgrzytaka, szamana Żółtych Ślepi.\n\n- **Raz w walce** noszący może przerzucić wynik Testu Splatania Magii albo Testu rzucania zaklęcia.\n- Działa także wtedy, gdy pierwotny wynik oznaczał Manifestację (przejaw gniewu Chaosu).",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 115
+      }
+    ],
+    "see": [
+      "azgal2-zolte-slepia",
+      "azgal2-profil-zgrzytak"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "przerzut testu splatania lub poziomu mocy raz na walkę, także przy Przekleństwie Tzeentcha"
+    },
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-sztylet-ofiarny",
+    "title": "Sztylet ofiarny ze świątyni Slaanesha",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "tags": [
+      "magia",
+      "artefakty",
+      "przeklęte przedmioty",
+      "broń"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Leży wśród kości przy ołtarzu, pokryty zakrzepłą krwią (znalezienie: Test Percepcji).\n\n- **Raz dziennie**, wbity w serce bezbronnej ofiary, daje właścicielowi **+1 PS** przy następnym czarze Chaosu.\n- Po każdym takim użyciu czarodziej wykonuje Problematyczny (−10) Test Siły Woli; porażka oznacza 1 Punkt Zepsucia.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 119
+      }
+    ],
+    "see": [
+      "azgal2-swiatynia-slaanesha"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "+1 do poziomu mocy; test SW Wymagający (−10) albo 1 Punkt Obłędu"
+    },
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-bestia-chaosu",
+    "title": "Bestia Chaosu spod Karak Azgal",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": [
+      "potwory",
+      "chaos",
+      "legendy"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Dwadzieścia metrów czarnej, metalicznej skóry. Chodzi na czterech łapach, ma kolczasty ogon i trzy głowy (rogatego kozła, jadowitego węża i trolla) oraz sześć macek zakończonych paszczami. Jak na swój rozmiar porusza się błyskawicznie. Pożąda gromrilu i śpi tylko w jego pobliżu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 67 | - | 72 | 62 | 30 | 40 | 35 | 5 | 65 | 5 | 200 |\n\n**Umiejętności:** Unik 50, Percepcja 40\n**Cechy:** Broń +11, Demoniczny (8+), Groza (2), Macki (6× +11), Odporność na Magię (2), Atak Ogonem (+11), Pancerz (3), Rogi (+12), Rozmiar (Monstrualny), Widzenie w Ciemności, Zwierzęcy\n**Talenty:** Żelazna Wola\n\n- **Jadowity łeb:** kto zostanie ukąszony, wykonuje Test Odporności; porażka to dodatkowe 5 Ran ignorujących Wytrzymałość i Pancerz.\n- **Miażdżący uścisk:** trzy macki z jednego boku mogą pochwycić ofiarę (z obu boków: dwie ofiary), by walić nią o ziemię z Obrażeniami +7 albo cisnąć o 1k10 m (Problematyczny (−10) Test Uniku, by nie ucierpieć).",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 116,
+        "pageEnd": 117
+      }
+    ],
+    "see": [
+      "azgal2-leze-bestii",
+      "azgal2-bestia-pogrzebanie"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "WW 67, US 0, K 72, Odp 62, Zr 40, Int 5, SW 65, Ogd 5; A 5, Żyw 43, S 7, Wt 6(8), Sz 5; łuski (3), demoniczna aura, odporność na magię, przerażający; pomiot Chaosu"
+    },
+    "spoiler": true
+  },
+  {
+    "id": "azgal2-plugastwo-slaanesha",
+    "title": "Plugastwo Slaanesha",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": [
+      "potwory",
+      "chaos",
+      "mutanci",
+      "krasnoludy"
+    ],
+    "places": [
+      "karak-azgal"
+    ],
+    "groups": [],
+    "summary": "Trzej krasnoludzcy górnicy zlepieni w jedną bezkształtną masę: sześć nóg, sześć rąk, trzy twarze i ciało w ranach po kęsach, którymi sam się żywił. Oszalałe, cuchnące, z przyssawkami, pod metaliczną skórą. Łaknie świeżego mięsa.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | - | 46 | 41 | 15 | 25 | 20 | 18 | 12 | 13 | 26 |\n\n**Umiejętności:** Percepcja 35, Wspinaczka 66\n**Cechy:** Broń +8 (trzy pary szczęk), Groza (2), Pancerz (2), Regeneracja, Rozmiar (Duży), Szał Bojowy, Widzenie w Ciemności\n**Talenty:** Nieustraszony, Wyczulony Zmysł (Słuch)\n\n- **Odór:** przeciwnicy w promieniu 2 m mają −10 do Testów ataku.\n- **Regeneracja** nie działa na rany od ognia i przypalone.",
+    "refs": [
+      {
+        "src": "azgal2",
+        "page": 119
+      }
+    ],
+    "see": [
+      "azgal2-swiatynia-slaanesha"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "WW 40, US 0, K 46, Odp 41, Zr 25, Int 18, SW 12, Ogd 13; A 3, Żyw 19, S 4, Wt 4, Sz 5; PZ 2; regeneracja k10"
+    },
+    "spoiler": true
+  }
+]

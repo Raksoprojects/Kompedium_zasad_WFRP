@@ -4,529 +4,284 @@
     "title": "Zagrożenia Księstw Granicznych – leża potworów",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Niektórzy uczeni twierdzą, że potworów jest tu tyle, co wszędzie, lecz brak władzy je ośmiela; ci, którzy tu byli, wiedzą, że bez zorganizowanych łowów jest ich znacznie więcej i są śmielsze.\n\n**Leże** to baza od jednego do ponad tysiąca stworzeń: od jaskini dwóch wywern po osadę 800 orków. Bywa ruchome (nomadzi): znacznik na mapie to środek zasięgu, a spotkać je można wszędzie. Nawet osiadłe stworzenia wychodzą poza leże. Nastawienie: obrona terytorium, rajdy albo podbój.\n\n**Styl kampanii – liczba leż** (wybiera MG):\n- **mało** – polityka, wojny, zdrady i zepsucie;\n- **średnio** – równowaga potworów i polityki;\n- **dużo** – kampania o potworach; sojuszem może być „jedna głowa, dwie ręce, dwie nogi, nie zielony, bez futra = przyjaciel”.\n\n**Kroki:** Tabela 4–1 (liczba leż), dla każdego Tabela 4–2 (rodzaj), potem tabele 4–3 do 4–12 (mieszkańcy), na końcu rozmieszczenie.\n\n- **Chaos** – jawni słudzy Mrocznych Potęg (ukryte kulty to cechy osad);\n- **zielonoskórzy** – orkowie, gobliny, snotlingi i krewni;\n- **nieumarli** – od zombi po wampira łaknącego władzy;\n- **potwory** – nieliczne, lecz potężne osobniki.\n\nProfile większości stworzeń: Bestiariusz i inne źródła w Kompendium.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 56,
-        "pageEnd": 57
-      }
+      { "src": "crowns2", "page": 56, "pageEnd": 57 }
     ],
-    "see": [
-      "crowns2-tabela-liczba-lez",
-      "crowns2-tabela-typy-lez",
-      "crowns2-tabela-liczebnosc-chaosu",
-      "crowns2-tabela-liczebnosc-zielonoskorych",
-      "crowns2-tabela-typ-potwora",
-      "crowns2-tabela-klasa-nieumarlych",
-      "crowns2-rozmieszczanie-lez"
-    ]
+    "see": ["crowns2-tabela-liczba-lez", "crowns2-tabela-typy-lez", "crowns2-tabela-liczebnosc-chaosu", "crowns2-tabela-liczebnosc-zielonoskorych", "crowns2-tabela-typ-potwora", "crowns2-tabela-klasa-nieumarlych", "crowns2-rozmieszczanie-lez"]
   },
   {
     "id": "crowns2-tabela-liczba-lez",
     "title": "Tabela 4–1: liczba leż",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Kolumnę (mało, średnio, dużo) wybiera się zgodnie ze stylem kampanii.\n\n| 1k10 | Mało | Średnio | Dużo |\n|---|---|---|---|\n| 1 | 1 | 5 | 10 |\n| 2–3 | 2 | 6 | 12 |\n| 4–6 | 3 | 8 | 15 |\n| 7–8 | 4 | 10 | 18 |\n| 9 | 5 | 11 | 20 |\n| 10 | 6 | 12 | 22 |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 57,
-        "pageEnd": 58
-      }
+      { "src": "crowns2", "page": 57, "pageEnd": 58 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-tabela-typy-lez"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-tabela-typy-lez"]
   },
   {
     "id": "crowns2-tabela-typy-lez",
     "title": "Tabela 4–2: rodzaj leża",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "| 1k10 | Rodzaj |\n|---|---|\n| 1–2 | Chaos |\n| 3–7 | zielonoskórzy |\n| 8 | potwór |\n| 9–10 | nieumarli |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 57,
-        "pageEnd": 58
-      }
+      { "src": "crowns2", "page": 57, "pageEnd": 58 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-tabela-liczebnosc-chaosu",
-      "crowns2-tabela-liczebnosc-zielonoskorych",
-      "crowns2-tabela-typ-potwora",
-      "crowns2-tabela-klasa-nieumarlych"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-tabela-liczebnosc-chaosu", "crowns2-tabela-liczebnosc-zielonoskorych", "crowns2-tabela-typ-potwora", "crowns2-tabela-klasa-nieumarlych"]
   },
   {
     "id": "crowns2-tabela-liczebnosc-chaosu",
     "title": "Tabele 4–3, 4–4 i 4–5: leża Chaosu",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Kolejno: liczba (z niej modyfikatory), przywódca, świta. Nastawienie leża wynika z przywódcy.\n\n**4–3: liczebność**\n\n| 1k10 | Liczba | do 4–4 | do 4–5 |\n|---|---|---|---|\n| 1 | 1 | — | bez rzutu |\n| 2 | 5 | +5 | — |\n| 3 | 10 | +10 | +1 |\n| 4 | 20 | +15 | +2 |\n| 5 | 30 | +20 | +3 |\n| 6 | 50 | +20 | +4 |\n| 7 | 75 | +20 | +4 |\n| 8 | 100 | +20 | +4 |\n| 9 | 150 | +20 | +4 |\n| 10 | 200 | +20 | +4 |\n\n**4–4: przywódca** (k100 + modyfikator)\n\n| Wynik | Przywódca |\n|---|---|\n| 01–05 | demon |\n| 06–10 | wojownik Chaosu |\n| 11 | minotaur |\n| 12–35 | mutant |\n| 36–65 | gor (zwierzoczłek) |\n| 66–100 | bestigor (zwierzoczłek) |\n| 101–105 | wojownik Chaosu |\n| 106–110 | minotaur |\n| 111–120 | demon |\n\n**4–5: świta** (1k10 + modyfikator, kolumna przywódcy)\n\n| Wynik | zwierzoczłek | demon | wojownik Chaosu | minotaur | mutant |\n|---|---|---|---|---|---|\n| 1–2 | zwierzoludzie | demony | wojownicy Chaosu | minotaury | mutanci |\n| 3 | zwierzoludzie i mutanci | mutanci | wojownicy Chaosu | zwierzoludzie | mutanci i zwierzoludzie |\n| 4 | zwierzoludzie | mutanci | zwierzoludzie | zwierzoludzie | mutanci |\n| 5+ | zwierzoludzie i mutanci | zwierzoludzie i mutanci | zwierzoludzie | zwierzoludzie | mutanci |\n\nPrzy 6 lub więcej na Tabeli 4–3 świta zawsze wypada z ostatniego wiersza.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 57,
-        "pageEnd": 58
-      }
+      { "src": "crowns2", "page": 57, "pageEnd": 58 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-chaos-zwierzoludzie",
-      "crowns2-chaos-wojownicy",
-      "crowns2-chaos-demony",
-      "crowns2-chaos-minotaury",
-      "crowns2-chaos-mutanci"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-chaos-zwierzoludzie", "crowns2-chaos-wojownicy", "crowns2-chaos-demony", "crowns2-chaos-minotaury", "crowns2-chaos-mutanci"]
   },
   {
     "id": "crowns2-chaos-zwierzoludzie",
     "title": "Leża zwierzoludzi na pograniczu",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "chaos",
-      "kampania"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["chaos", "kampania"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Najliczniejsze stworzenia Chaosu w księstwach. Większość band prowadzi zwierzoczłek i pozwala dołączyć kilku mutantom, którzy stoją najniżej, lecz mogą żyć i jeść, póki są przydatni – to i tak lepiej niż w cywilizowanym świecie. Zawsze chcą łupić okolicę; rządzenie ich nie interesuje, są zbyt agresywni, by siedzieć u siebie. Mała grupa to banda rozbójnicza i stałe zagrożenie, duża – mała armia.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 58,
-        "pageEnd": 58
-      }
+      { "src": "crowns2", "page": 58, "pageEnd": 58 }
     ],
-    "see": [
-      "crowns2-tabela-liczebnosc-chaosu"
-    ]
+    "see": ["crowns2-tabela-liczebnosc-chaosu"]
   },
   {
     "id": "crowns2-chaos-wojownicy",
     "title": "Wojownicy Chaosu na pograniczu",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "chaos"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["chaos"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Elitarni wojownicy Chaosu, niegdyś ludzie, jawnie i agresywnie szerzący władzę swych bogów. Rodzą się głównie na dalekiej północy; wielu w księstwach to rozbitkowie armii Archaona po Burzy Chaosu.\n\nChcą łupić albo rządzić. Większość łupi, często szalenie, ginąc z radością za pana. Żądni władzy są groźniejsi, bo planują i zawierają sojusze, subtelniej niż zwierzoludzie. Słudzy Khorne'a i Nurgle'a raczej łupią, Slaanesha i Tzeentcha raczej rządzą (są wyjątki). Losowo: 1k10, 1–7 łupieżca, 8–10 kandydat na władcę. Około połowy można zrobić czarnoksiężnikami Chaosu.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 58,
-        "pageEnd": 59
-      }
+      { "src": "crowns2", "page": 58, "pageEnd": 59 }
     ],
-    "see": [
-      "crowns2-tabela-liczebnosc-chaosu"
-    ]
+    "see": ["crowns2-tabela-liczebnosc-chaosu"]
   },
   {
     "id": "crowns2-chaos-demony",
     "title": "Demony na pograniczu",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "demony",
-      "chaos",
-      "kampania"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["demony", "chaos", "kampania"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Czysta esencja Chaosu; myślą inaczej niż śmiertelnicy, ale da się uogólnić według boga:\n\n- **Khorne** – niemal zawsze łupią; nie chcą rządzić, chcą składać trupy w ofierze.\n- **Tzeentch** – zwykle rządzą, zmieniając wszystkich w mutantów i pomioty; bywają strażnikami miejsca – często pułapka kusząca wiedzą, która psuje badacza.\n- **Slaanesh** – dążą do władzy, by zmuszać poddanych do coraz bardziej wyniszczającej rozkoszy, aż zostaną bełkoczące łupiny.\n- **Nurgle** – łupią, lecz po cichu: roznoszą choroby zamiast śmierci w boju i cieszą się upadkiem całych osad.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 59,
-        "pageEnd": 59
-      }
+      { "src": "crowns2", "page": 59, "pageEnd": 59 }
     ],
-    "see": [
-      "crowns2-tabela-liczebnosc-chaosu"
-    ]
+    "see": ["crowns2-tabela-liczebnosc-chaosu"]
   },
   {
     "id": "crowns2-chaos-minotaury",
     "title": "Minotaury na pograniczu",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "chaos",
-      "kampania"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["chaos", "kampania"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Potężna odmiana zwierzoludzi, którą Mroczni Bogowie zwykle stawiają na straży miejsca. Grupy pod wodzą zwierzoczłeka mają zwykle podobny cel. Zawsze trochę łupią (przechodnie nie zaspokajają ich żądzy krwi), ale zbyt gorliwe rajdy ściągną odwet zagrażający strzeżonemu miejscu – a utrzymanie tej równowagi nie jest ich mocną stroną.\n\nStrzegą zwykle świątyni Chaosu lub grobowca jego sługi, czasem czegoś, co bardzo pomogłoby w walce z zielonoskórymi. Sprytniejsi puszczają plotki o skarbie, by zwabić awanturników; nikt ich tu nie opłakuje. Około 20% takich przywódców to Doombulle (byczy władcy z darami Mrocznych Potęg).",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 59,
-        "pageEnd": 59
-      }
+      { "src": "crowns2", "page": 59, "pageEnd": 59 }
     ],
-    "see": [
-      "crowns2-tabela-liczebnosc-chaosu"
-    ]
+    "see": ["crowns2-tabela-liczebnosc-chaosu"]
   },
   {
     "id": "crowns2-chaos-mutanci",
     "title": "Bandy mutantów na pograniczu",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "mutanci",
-      "chaos"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["mutanci", "chaos"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Byli ludzie (niektórzy urodzili się jako mutanci, to wyjątki), więc motywacje mają tak różne jak ludzie.\n\n- Sami w małej grupie bronią zwykle miejsca, gdzie mogą w spokoju czcić swoich bogów (trudno o to u czcicieli Khorne'a, który żąda krwi). Zdarzają się grupy wrogie Mrocznym Potęgom – trzymają się na uboczu, bo wszyscy chcą ich zabić.\n- W bandach mieszanych ze zwierzoludźmi zwykle łupią; silny mutant może jednak trzymać zwierzoludzi w ryzach i skierować gdzie indziej.\n- Panowanie nad tymi, którzy nimi gardzą, to częste marzenie; mało kto ma ku temu zdolności, lecz częściej niż inne stwory Chaosu mają dość zdrowego umysłu. Widać to dopiero w dużej bandzie; małe bronią się, rosnąc w siłę, albo po prostu rabują.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 59,
-        "pageEnd": 60
-      }
+      { "src": "crowns2", "page": 59, "pageEnd": 60 }
     ],
-    "see": [
-      "crowns2-tabela-liczebnosc-chaosu"
-    ]
+    "see": ["crowns2-tabela-liczebnosc-chaosu"]
   },
   {
     "id": "crowns2-tabela-liczebnosc-zielonoskorych",
     "title": "Tabela 4–6: liczebność zielonoskórych",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Dla każdej grupy rzuć osobno po 1k10. Przywódca pochodzi z grupy najbardziej na prawo, której wynik jest różny od zera (zwykle orkowie). Gdy wszędzie wypadnie 0, losuj od nowa.\n\n| 1k10 | snotlingi | gobliny | trolle | zwykli orkowie | czarni orkowie |\n|---|---|---|---|---|---|\n| 1 | 0 | 0 | 0 | 0 | 0 |\n| 2 | 10 | 5 | 0 | 5 | 0 |\n| 3 | 25 | 10 | 0 | 10 | 0 |\n| 4 | 100 | 25 | 0 | 25 | 1 |\n| 5 | 150 | 50 | 0 | 50 | 2 |\n| 6 | 250 | 100 | 1 | 100 | 5 |\n| 7 | 500 | 250 | 2 | 250 | 10 |\n| 8 | 750 | 500 | 5 | 500 | 20 |\n| 9 | 1000 | 750 | 10 | 750 | 30 |\n| 10 | 1000 | 1000 | 20 | 1000 | 50 |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 60,
-        "pageEnd": 61
-      }
+      { "src": "crowns2", "page": 60, "pageEnd": 61 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-zielonoskorzy-pogranicza"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-zielonoskorzy-pogranicza"]
   },
   {
     "id": "crowns2-zielonoskorzy-pogranicza",
     "title": "Zielonoskórzy w Księstwach Granicznych",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "dzicz",
-      "kampania"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["dzicz", "kampania"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Najliczniejsze potwory regionu – więcej ich niż wszystkich innych razem, co przypomina, że te ziemie wyrywano im krok po kroku i że ziemie za Krwawą Rzeką wciąż są ich. Są wszystkie rodzaje; hobgobliny to rzadcy przybysze (poza tabelami). Orkowie dominują, choć słabszych ras jest pewnie więcej.\n\n- Leże niemal zawsze łupi – innego usposobienia nie mają.\n- Bandy do 100 często wędrują (50%); do tuzina – zawsze, bo w miejscu coś by je wybiło.\n- Nieliczne próbują tworzyć państwa za sprawą konkretnego wodza; żadne nie przetrwało jego upadku. Nieliczni tu hobgobliny są najbardziej skłonne tworzyć księstwa – żadne nie przetrwało dłużej niż kilka miesięcy, co i tak jest lepszym wynikiem niż u ludzi.\n- Największe leża dorównują największym miastom. Powyżej 1000 mieszkańców (choćby głównie snotlingów) rzuć na Tabelę 1–2, by wyznaczyć obszar ich rajdów, umieść go między księstwami, a niewygodne wioski przesuń na skraj (pełne uchodźców). Mniejsze grupy rozmieszcza się zwykłym trybem.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 60,
-        "pageEnd": 60
-      }
+      { "src": "crowns2", "page": 60, "pageEnd": 60 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-tabela-liczebnosc-zielonoskorych"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-tabela-liczebnosc-zielonoskorych"]
   },
   {
     "id": "crowns2-tabela-typ-potwora",
     "title": "Tabela 4–7: rodzaj potwora",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "| 1k10 | Potwór |\n|---|---|\n| 1–2 | olbrzym |\n| 3 | wielki orzeł |\n| 4 | gryf |\n| 5–6 | hipogryf |\n| 7 | hydra |\n| 8 | dżabbersmok (jabberwock) |\n| 9 | mantykora |\n| 10 | wywerna |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 60,
-        "pageEnd": 61
-      }
+      { "src": "crowns2", "page": 60, "pageEnd": 61 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-potwory-pogranicza",
-      "crowns2-tabela-nastawienie-potwora"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-potwory-pogranicza", "crowns2-tabela-nastawienie-potwora"]
   },
   {
     "id": "crowns2-potwory-pogranicza",
     "title": "Potwory Księstw Granicznych – zwyczaje",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "potwory",
-      "kampania"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["potwory", "kampania"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "- **Olbrzymy** – czasem samotne, zwykle w małych grupach (1k10/2). Rzadko wrogie, ale często łupią osady, by się najeść. Można z nich zrobić sojuszników – to wymaga cierpliwości, a miejscowi nie wiedzą, że warto.\n- **Wielkie orły** – zwykle rodzina (1k10/3, w górę). Dość inteligentne, by wiązać się ze społecznościami, choć większość żyje na uboczu; budzą szacunek z lękiem, nie odrazę.\n- **Gryfy** – samotne (zbyt agresywne na stado), niewiele mądrzejsze od zwierząt. Porywają bydło i ludzi; nieliczne trzymają się na uboczu, zwykle po starciu z awanturnikami. Jedno sprzedane pisklę lub jajo ustawia chłopa na całe życie.\n- **Hipogryfy** – zachowują się jak gryfy.\n- **Hydry** – też głupie, lecz mniej bezmyślnie agresywne; wieś może je przekupywać, by ją zostawiły, ale rzadko na długo, bo hydra robi się chciwa. Zawsze samotne.\n- **Dżabbersmok** – nisza hipogryfa.\n- **Mantykory** – jak hydry; nie mając z kim rozmawiać, wolą zabić drugą mantykorę, więc leżą prawie zawsze same.\n- **Wywerny** – ulubione wierzchowce orczych czempionów, bystrzejsze (niewiele głupsze od niektórych ludzi). Zwykle samotne lub łupią na oślep; kilka ma trwałe układy z ludźmi, dopóki coś z zewnątrz ich nie zmieni. Czasem żyją parami (9–10 na 1k10: dwie).",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 60,
-        "pageEnd": 62
-      }
+      { "src": "crowns2", "page": 60, "pageEnd": 62 }
     ],
-    "see": [
-      "crowns2-tabela-typ-potwora",
-      "crowns2-tabela-nastawienie-potwora"
-    ]
+    "see": ["crowns2-tabela-typ-potwora", "crowns2-tabela-nastawienie-potwora"]
   },
   {
     "id": "crowns2-tabela-nastawienie-potwora",
     "title": "Tabela 4–8: nastawienie potwora",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "1k10 w kolumnie gatunku.\n\n| Nastawienie | olbrzym | wielki orzeł | gryf | hipogryf | hydra | dżabbersmok | mantykora | wywerna |\n|---|---|---|---|---|---|---|---|---|\n| strażnik | 1 | 1–2 | — | — | 1 | — | 1 | 1 |\n| łupieżca | 2–8 | 3–4 | 1–7 | 1–7 | 2–6 | 1–7 | 2–7 | 2–7 |\n| samotnik | 9–10 | 5–9 | 8–10 | 8–10 | 7–9 | 8–10 | 8–9 | 8–9 |\n| haracz | — | 10 | — | — | 10 | — | 10 | 10 |\n\n- **Strażnik** – pilnuje czegoś (skarbu, zagrożenia, rzeczy symbolicznej); odpędza lub zabija przybyszów, nie wypuszcza się w świat. Zwykle wciąga bohaterów plotka o skarbie; bywa, że potwór sam ich szuka, uznając, że zniszczą strzeżone zło albo zdołają użyć broni – a ma własne plany.\n- **Łupieżca** – porywa jedzenie i skarby (bydło, także ludzi); głupie na oślep, mądrzejsze z jakąś strategią przetrwania.\n- **Samotnik** – atakuje tylko na swoim terytorium, więc łatwo go omijać, dopóki ktoś czegoś tam nie zapragnie (złoto, przełęcz).\n- **Haracz** – żąda daniny za spokój: kilku sztuk bydła na miesiąc lub dziewczyny co rok. Gdy bierze mało i przepędza innych, mieszkańcy są zadowoleni; gdy żąda ludzi i nie broni, szukają śmiałków; pośrednio – spory we wsi (rodzina następnej ofiary kontra reszta).",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 60,
-        "pageEnd": 62
-      }
+      { "src": "crowns2", "page": 60, "pageEnd": 62 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-tabela-typ-potwora"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-tabela-typ-potwora"]
   },
   {
     "id": "crowns2-nieumarli-pogranicza",
     "title": "Nieumarli w Księstwach Granicznych",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "duchy"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["duchy"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Obecni, choć nie tak powszechni jak np. w Sylvanii. Część wiąże się z pradawnymi ruinami, inni są od nich niezależni i sami stanowią wątek fabularny. Dzielą się na trzy klasy (Tabela 4–9):\n\n- **Martwi Lordowie** – inteligentni i o silnej woli, rozkazują innym: mumie i wampiry. Prawie zawsze mają sługi (najprościej dodać hordę z Tabeli 4–12; możliwi też słudzy żywi i zielonoskórzy). Nie czekają na bohaterów, mają własne plany, które okolicy mogą nie dotyczyć. Można im wylosować cele i osobowość jak książętom, a nastawienie – z kolumny wywerny w Tabeli 4–8.\n- **Samotne Grozy** – pojedynczy nieumarli dręczący okolicę; nie są bezmyślni, ale namiętności nie pozwalają im planować jak lordom. Proste przygody: zabij potwora – co przy niebezpieczeństwach podróży i tak nie sprowadzi się do jednej walki.\n- **Wlokące się Hordy** – bezmyślni; snują się, atakują każdego i idą dalej. Kiedyś sterował nimi nekromanta lub potężny nieumarły, a teraz trzyma ich jakaś trwała magia; bez niej wielu wróciłoby do bycia zwłokami, więc przy dużej hordzie najlepiej zniszczyć źródło. Małe hordy lepiej wybić zawczasu: jeden zombi to łatwa zdobycz, setka to całkiem inna sprawa – duża horda potrafi zmieść wieś.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 62,
-        "pageEnd": 64
-      }
+      { "src": "crowns2", "page": 62, "pageEnd": 64 }
     ],
-    "see": [
-      "crowns2-tabela-klasa-nieumarlych",
-      "crowns2-tabela-hordy",
-      "crowns2-klatwa-hordy"
-    ]
+    "see": ["crowns2-tabela-klasa-nieumarlych", "crowns2-tabela-hordy", "crowns2-klatwa-hordy"]
   },
   {
     "id": "crowns2-tabela-klasa-nieumarlych",
     "title": "Tabele 4–9 do 4–11: nieumarli",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "**4–9: klasa**\n\n| 1k10 | Klasa |\n|---|---|\n| 1–2 | Martwy Lord |\n| 3–5 | Samotna Groza |\n| 6–10 | Wlokąca się Horda |\n\n**4–10: Martwy Lord**\n\n| 1k10 | Lord |\n|---|---|\n| 1–4 | mumia |\n| 5 | wampir (Krwawy Smok) |\n| 6 | wampir (wygnany von Carstein) |\n| 7–8 | wampir (Nekrarcha) |\n| 9–10 | wampir (Strigoi) |\n\n**4–11: Samotna Groza**\n\n| 1k10 | Groza |\n|---|---|\n| 1 | Upiorna Płaczka (banshee) |\n| 2–3 | widmo (spectre) |\n| 4–7 | upiór kurhanowy (wight) |\n| 8–10 | zjawa (wraith) |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 63,
-        "pageEnd": 63
-      }
+      { "src": "crowns2", "page": 63, "pageEnd": 63 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-nieumarli-pogranicza",
-      "crowns2-tabela-hordy"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-nieumarli-pogranicza", "crowns2-tabela-hordy"]
   },
   {
     "id": "crowns2-tabela-hordy",
     "title": "Tabela 4–12: Wlokące się Hordy",
     "category": "mg",
     "kind": "tabela",
-    "tags": [
-      "tabele losowe",
-      "prowadzenie gry",
-      "dzicz"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["tabele losowe", "prowadzenie gry", "dzicz"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Rzut 1k10 z górnego wiersza wskazuje kolumnę startową. Następnie rzuć na nią, dodaj te stwory, i przechodź kolejno w prawo (po ostatniej wracając na początek), aż każda kolumna zostanie wylosowana raz. Modyfikatory się kumulują. Skutek: zwykle jeden rodzaj dominuje.\n\nKolumna startowa: 1–2 upiorne wilki, 3–5 szkielety, 6–7 wampirze nietoperze, 8–10 zombi.\n\n| Wynik | upiorne wilki | szkielety | wampirze nietoperze | zombi | do następnego rzutu |\n|---|---|---|---|---|---|\n| 1 lub mniej | 0 | 0 | 0 | 0 | +3 |\n| 2 | 2 | 3 | 1 | 4 | +2 |\n| 3 | 4 | 6 | 2 | 8 | +1 |\n| 4 | 10 | 15 | 5 | 20 | — |\n| 5 | 15 | 22 | 8 | 30 | — |\n| 6 | 20 | 30 | 10 | 40 | — |\n| 7 | 30 | 40 | 20 | 50 | — |\n| 8 | 50 | 60 | 40 | 75 | −1 |\n| 9 | 70 | 80 | 50 | 90 | −2 |\n| 10+ | 100 | 120 | 75 | 125 | −3 |",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 63,
-        "pageEnd": 64
-      }
+      { "src": "crowns2", "page": 63, "pageEnd": 64 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-nieumarli-pogranicza",
-      "crowns2-klatwa-hordy"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-nieumarli-pogranicza", "crowns2-klatwa-hordy"]
   },
   {
     "id": "crowns2-klatwa-hordy",
     "title": "Klątwa Wlokącej się Hordy",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "prowadzenie gry"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["prowadzenie gry"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Niektórym hordom towarzyszy klątwa: odpowiednie istoty, które zabiją, powstają i dołączają do nich jako nieumarli. Rzadka, częstsza u dużych hord (bo klątwa sprawia, że rosną).\n\nLosowo: **1k10 + 1 za każde pełne 25 członków; 10 lub więcej – horda niesie klątwę.** Pochodzenie nieznane; większość obwinia Mroczne Potęgi. Pewien uczony zauważył, że to nie ich styl – zaraz potem łowcy czarownic zaprosili go do długiej, wręcz bolesnej rozmowy o „stylu” Chaosu i nikt więcej nie zgłaszał wątpliwości.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 64,
-        "pageEnd": 64
-      }
+      { "src": "crowns2", "page": 64, "pageEnd": 64 }
     ],
-    "see": [
-      "crowns2-tabela-hordy"
-    ]
+    "see": ["crowns2-tabela-hordy"]
   },
   {
     "id": "crowns2-rozmieszczanie-lez",
     "title": "Rozmieszczanie leż i start kampanii",
     "category": "mg",
     "kind": "zasada",
-    "tags": [
-      "prowadzenie gry",
-      "kampania"
-    ],
-    "places": [
-      "ksiestwa-graniczne"
-    ],
+    "tags": ["prowadzenie gry", "kampania"],
+    "places": ["ksiestwa-graniczne"],
     "groups": [],
-    "facts": {},
+    "facts": {  },
     "summary": "Duże grupy zielonoskórych mają już miejsce; resztę rozmieszcza się bez tabel, na oko.\n\n1. Leże związane z osadą (haracz, rajdy) stawiaj 1–2 kratki od niej; łupieżcy mogą być 3–4 dalej. Naprawdę odległe są tylko leża samotników.\n2. Nie wybieraj dużego miasta księstwa (to wojna z księciem); raczej pozwól bohaterom mieć zaszczyt rozprawienia się. Potwór rządzący osadą musi być poza księstwami – w razie potrzeby przesuń granicę (i tak powinny istnieć wolne osady).\n3. Samotników umieść w trudnym terenie, co najmniej kilka kratek od osad – hydry o sto jardów nikt nie zignoruje.\n\n**Po wygenerowaniu** zdecyduj, jak i gdzie zaczyna się kampania (od dworu ambitnego księcia po górniczą wieś po napadzie nieumarłych). Plany na później można snuć, choć gracze je wykoleją; mogą jednak natchnąć do zmian (np. dużo leż nieumarłych – w jednej ruinie pradawny nekromanta jako sprawca i finał; dużo krasnoludzkich ruin – odbicie regionu dla twierdzy z krasnoludzkim księciem). Wylosowane elementy inspirują, a niepasujące można zmienić lub przerzucić. Potem czas na pierwszą przygodę.",
     "refs": [
-      {
-        "src": "crowns2",
-        "page": 64,
-        "pageEnd": 64
-      }
+      { "src": "crowns2", "page": 64, "pageEnd": 64 }
     ],
-    "see": [
-      "crowns2-zagrozenia-procedura",
-      "crowns2-kampania-etapy"
-    ]
+    "see": ["crowns2-zagrozenia-procedura", "crowns2-kampania-etapy"]
   }
 ]

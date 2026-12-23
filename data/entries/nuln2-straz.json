@@ -1,0 +1,72 @@
+[
+  {
+    "id": "nuln2-straz-elitarna",
+    "title": "Nuln – prawo i elitarna straż Hrabiny",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["nuln", "straż", "prawo", "wojsko"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "- Armia świetnie wyszkolona, ale ulice niebezpieczne: garnizon szykuje się na wojnę i nie umie pilnować porządku. Miasto polega na ochotnikach w straży miejskiej i desperatach wśród strażników kanałów. Większość szlachty trzyma własnych ochroniarzy.\n- **Elitarni strażnicy:** weterani osobiście wybierani przez Wysokiego Konstabla, związani świętą przysięgą obrony władczyni do śmierci. Pilnują pałacu, Imperialnej Akademii Artylerii, Żelaznej Wieży i Wyższej Szkoły Inżynierii (tam tuzin w bramie). Najlepsi żołnierze trafiają do pałacu i Akademii.",
+    "refs": [
+      { "src": "nuln2", "page": 15, "pageEnd": 26 }
+    ],
+    "see": ["nuln2-straz-miejska", "nuln2-elitarny-straznik-profil"]
+  },
+  {
+    "id": "nuln2-tajna-policja",
+    "title": "Nuln – tajna policja: Fritz von Halstadt i Hieronimus Ostwald",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["nuln", "szpiegostwo", "mutanci", "skaveni", "śledztwo"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "- Ambitny urzędnik **Fritz von Halstadt** („młot na mutantów”), wsparty przez rycerzy Białego Wilka, rozpoczął krucjatę przeciw mutantom i kultystom. Założył tajną policję z informatorów i szemranych typów oraz teczki na każdego wpływowego obywatela, z dowodami prawdziwymi i sfabrykowanymi.\n- Zamordowano go i spalono mu dom. Plotka wini wrogów, mutantów, mitycznych szczuroludzi – albo parę włóczęgów widzianych w okolicy: krasnoludzkiego Zabójcę Trolli i jasnowłosego młodzieńca.\n- Akta przejął były sekretarz Hrabiny **Hieronimus Ostwald**. Rządzi łagodniej, lecz ma obsesję na punkcie skavenów i każe patrolować kanały.\n- Dziś nikt nie wie, czy tajna policja istnieje: Ostwald nadal stoi na czele departamentu, ale nie wiadomo, kogo (i czy kogokolwiek) zatrudnia.",
+    "refs": [
+      { "src": "nuln2", "page": 15 }
+    ],
+    "see": ["nuln2-podziemna-droga"]
+  },
+  {
+    "id": "nuln2-straz-miejska",
+    "title": "Nuln – straż miejska i kordegardy",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["nuln", "straż", "przestępstwo", "więzienie"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "- Najpilniej patrolowany jest bogaty **Aldig**: karze się tam każde wykroczenie, a podejrzanie wyglądających aresztuje „zapobiegawczo” i pyta dopiero w kordegardzie. Im dalej od pałacu, tym mniej patroli; w dzielnicę nędzy mało kto się zapuszcza.\n- **Patrol:** k10 strażników, w tym kapral (strażnik z 6 rozwinięciami).\n- W Burzy Chaosu prawie cała straż wyruszyła na północ; pozostali pilnowali dróg, lasów i tłumili zamieszki na wsi. Po wojnie patrole wracają powoli i są niepełne.\n- **Kordegarda** w każdej dzielnicy: dwupiętrowy kamienny budynek z kratami – koszary, areszt i sąd od drobnych przestępstw. Bicie dzwonów ściąga patrole: w alarmie co 10 minut wraca jeden, aż do k10/2 z ogólnej liczby.\n- **Cele** są ohydne: spleśniała słoma, cuchnący siennik, przepełnione wiadro z robactwem. Uwięzieni BG mogą wykonywać **Wymagający (+0) Test Odporności**, by uniknąć zarażenia (chorobę wybiera MG).",
+    "refs": [
+      { "src": "nuln2", "page": 15, "pageEnd": 17 }
+    ],
+    "see": ["nuln2-kanalarze"]
+  },
+  {
+    "id": "nuln2-kanalarze",
+    "title": "Nuln – kanalarze (strażnicy kanałów)",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["nuln", "straż", "podziemia", "skaveni", "mutanci"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "- Osobna, przeszkolona grupa straży; patrole po **6–8**. Krasnoludzkie kanały są większe i stabilniejsze niż np. w Middenheim.\n- Pilność ściąga na nich uwagę: w zakamarkach siedzą gobliny, mutanci i skaveni, którzy co jakiś czas wychodzą na powierzchnię mordować albo po jedzenie.\n- Plotka: rodziny, którym urodzi się dziecko-mutant, oddają je czasem na **„Nocny Rynek”**, do miasta mutantów głęboko pod ulicami.\n- Po ataku skavenów miasto podwoiło wysiłki, ale brakuje ludzi, więc rekrutom nie stawia się wymagań.\n- Najskuteczniejsi w dziejach formacji byli krasnolud i młodzieniec, którzy zniknęli, podejrzani o udział w zabójstwie szefa tajnej policji.",
+    "refs": [
+      { "src": "nuln2", "page": 17 }
+    ],
+    "see": ["nuln2-podziemia-kanaly", "nuln2-kanalarz-profil"]
+  },
+  {
+    "id": "nuln2-garnizon",
+    "title": "Nuln – garnizon i obronność",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["nuln", "wojsko", "fortyfikacje", "artyleria"],
+    "places": ["nuln"],
+    "groups": [],
+    "summary": "- **5 tys. żołnierzy**, w tym **300 weteranów**; czarne mundury i żółte pióropusze. Imperium obsadza nimi zwykle artylerię.\n- Obecnie miasto jest słabo bronione – oddziały dopiero wracają z kampanii przeciw Archaonowi.\n- Całe miasto otacza mur wysoki na **20 m**. W czasie wojny w poprzek Reiku podnosi się ogromne łańcuchy, a balisty i armaty na murach biją w nadciągające armie. Nad wszystkim góruje surowy, forteczny pałac Hrabiny na Nulneńskim Wzgórzu.\n- Nuln to ostatnie miejsce, gdzie można przekroczyć Reik: **Wielkim Mostem Nulneńskim**.",
+    "refs": [
+      { "src": "nuln2", "page": 17 }
+    ],
+    "see": ["nuln2-miasto-polozenie"]
+  }
+]

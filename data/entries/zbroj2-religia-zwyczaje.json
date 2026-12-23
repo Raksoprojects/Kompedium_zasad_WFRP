@@ -4,120 +4,55 @@
     "title": "Amulety, czosnek, pieczęcie i zwoje – ludowa ochrona",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "przesądy",
-      "religia",
-      "wojsko"
-    ],
-    "places": [
-      "imperium"
-    ],
+    "tags": ["przesądy", "religia", "wojsko"],
+    "places": ["imperium"],
     "groups": [],
     "summary": "- **Amulety:** kość towarzysza lub przodka, przestrzelone monety i karty strzelców, naszyjniki z kłów i pazurów pokonanych bestii. Zwykle mają znaczenie tylko dla właściciela; „absolutnie skuteczne” amulety od szarlatanów nie mają mocy.\n- **Czosnek:** warkocze na drzwiach i oknach mają odstraszać zło i duchy – pamięć Wojen z Wampirami, zwłaszcza na wsi.\n- **Pieczęć czystości:** modlitwa lub symbol boga odciśnięty w wosku na napierśniku czy hełmie; kogo nie stać na płytę, nosi ją na ryngrafie z runami.\n- **Zwoje:** modlitwy, psalmy, świadectwa pokuty lub śluby noszone na ubraniu, pancerzu czy broni. Na północy żołnierze noszą pod koszulą pergamin nasączony octem i pobłogosławiony przez kapłankę Shallyi przeciw wiatrom i chorobom. Mocy nie mają, ale krzepią.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 74,
-        "pageEnd": 75
-      }
+      { "src": "zbroj2", "page": 74, "pageEnd": 75 }
     ],
-    "see": [
-      "zbroj2-talizman-szczescia",
-      "zbroj2-ropuszy-kamien"
-    ]
+    "see": ["zbroj2-talizman-szczescia", "zbroj2-ropuszy-kamien"]
   },
   {
     "id": "zbroj2-symbole-zolnierskie",
     "title": "Symbole bogów na zbrojach i w codzienności żołnierzy",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "religia",
-      "bogowie",
-      "heraldyka",
-      "wojsko"
-    ],
-    "places": [
-      "imperium",
-      "talabekland"
-    ],
-    "groups": [
-      "kult-sigmara",
-      "kult-ulryka",
-      "kult-morra",
-      "kult-myrmidii",
-      "kult-mannana",
-      "kult-ranalda",
-      "kult-shallyi",
-      "kult-taala",
-      "kult-vereny"
-    ],
+    "tags": ["religia", "bogowie", "heraldyka", "wojsko"],
+    "places": ["imperium", "talabekland"],
+    "groups": ["kult-sigmara", "kult-ulryka", "kult-morra", "kult-myrmidii", "kult-mannana", "kult-ranalda", "kult-shallyi", "kult-taala", "kult-vereny"],
     "summary": "- **Sigmar:** młot (także znak sojuszu z krasnoludami; ponoć straszy orków i gobliny) i **kometa o dwóch ogonach** – często jako pióra po obu stronach hełmu.\n- **Ulryk:** pasy z wilczej skóry, naszyjniki z kłów, futro na pancerzu, stylizowane **„U”** na hełmach i broni.\n- **Morr:** jego znaki mają straszyć wroga – czaszki na tarczach i hełmach; zasłużone regimenty trzymają czaszki bohaterów i pokonanych potworów jak relikwie, czasem złocone. Świece oświetlają bramę Ogrodów Morra; kruka pospólstwo łączy z nekromancją. Wojownicy przyszywają **dwie monety** dla kapłanów Morra, by zapewnić sobie pochówek i nie zostać ożywionym.\n- **Myrmidia:** włócznia za okrągłą tarczą, orły, przyłbice w kształcie orlego dzioba; czczą ją głównie oficerowie i szermierze.\n- **Manann:** trójząb i fala na pancerzach i banderach żeglarzy; w głębi lądu rzadko wzywany.\n- **Ranald:** chyba najczęściej wzywany na polu bitwy – królicza łapka, karta lub kości noszone nawet na wierzchu.\n- **Shallya:** skrawek modlitwy w bandażu, srebrne serce lub gołębica przykładane do rany; weterani tatuują serce przebite mieczem z mottem.\n- **Taal:** wyznawcy z Talabeklandu noszą na hełmach rogi, na ubraniach rogatą czaszkę lub poskręcane drzewo; kawałki rogu wszywają w kołnierze.\n- **Verena:** waga, kobieta z przesłoniętymi oczami lub miecz ostrzem w dół zdradzają **korpus inżynieryjny**; w nagłej potrzebie wzywają ją chyba tylko uczeni.\n\nŻołnierze często modlą się też do bogów przodków, niezwiązanych z wojną.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 76,
-        "pageEnd": 77
-      }
+      { "src": "zbroj2", "page": 76, "pageEnd": 77 }
     ],
-    "see": [
-      "zbroj2-amulety-lore",
-      "zbroj2-znaki-wojenne"
-    ]
+    "see": ["zbroj2-amulety-lore", "zbroj2-znaki-wojenne"]
   },
   {
     "id": "zbroj2-przybory-religijne-lore",
     "title": "Przybory kultowe – kadzidła, misy, różańce",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "religia",
-      "obyczaje"
-    ],
+    "tags": ["religia", "obyczaje"],
     "places": [],
-    "groups": [
-      "kult-sigmara",
-      "kult-morra"
-    ],
+    "groups": ["kult-sigmara", "kult-morra"],
     "summary": "- **Kadzidło** (patyk lub bryłka, pali się ok. pół godziny) towarzyszy modlitwom i odpędza złe duchy, a przy okazji maskuje smród. Z **kadzielnic** korzystają zwłaszcza kapłani Morra i biczownicy.\n- **Misy** z brązu lub miedzi z runami, wielkie na trójnogach, płoną w święta.\n- **Relikwiarz** noszony na szyi chroni kość świętego, strzęp szaty Sigmara (lub imitację) albo drzazgę z drzewca jego sztandaru.\n- **Różaniec** odmierza czas modlitwy; ważny zwłaszcza dla sigmarytów (z młotem lub kometą), używają go też kapłani Morra i Shallyi.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 77,
-        "pageEnd": 78
-      }
+      { "src": "zbroj2", "page": 77, "pageEnd": 78 }
     ],
-    "see": [
-      "zbroj2-relikwiarz-i-przybory",
-      "zbroj2-kropidlo"
-    ]
+    "see": ["zbroj2-relikwiarz-i-przybory", "zbroj2-kropidlo"]
   },
   {
     "id": "zbroj2-okaleczeni-i-ozdoby",
     "title": "Kalecy, protezy i zdobienia ciała",
     "category": "lore",
     "kind": "lore",
-    "tags": [
-      "protezy",
-      "obyczaje",
-      "miasto"
-    ],
-    "places": [
-      "imperium",
-      "sartosa"
-    ],
+    "tags": ["protezy", "obyczaje", "miasto"],
+    "places": ["imperium", "sartosa"],
     "groups": [],
     "summary": "Ulice miast Imperium pełne są okaleczonych: weteranów o kulach, żebraków-kuternogów, ludzi ze śladami ospy, bez uszu, oczu czy palców. Imperialni medycy mają ogromne doświadczenie w amputacjach.\n\n- **Opaski na oko** weteranów noszą herby regimentów i dowódców.\n- **„Pozłacany nos”** wziął nazwę od pierwszej protezy krasnoludzkiego kowala **Skalta** (proch i świeca za blisko siebie); dziś robi się je z drewna, porcelany lub żelaza.\n- **Używane zęby** trafiają do tanich protez.\n- **Haki** miewają noże, uchwyty na pochodnie, łyżki i grzebienie.\n- **Kolczyki** lubią piraci z Sartosy, **tatuaże** – żeglarze, żołnierze, krasnoludy i przestępcy.",
     "refs": [
-      {
-        "src": "zbroj2",
-        "page": 78,
-        "pageEnd": 79
-      }
+      { "src": "zbroj2", "page": 78, "pageEnd": 79 }
     ],
-    "see": [
-      "zbroj2-protezy-dodatkowe",
-      "cennik-protezy"
-    ]
+    "see": ["zbroj2-protezy-dodatkowe", "cennik-protezy"]
   }
 ]

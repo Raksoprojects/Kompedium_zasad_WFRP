@@ -1,0 +1,49 @@
+[
+  {
+    "id": "nuln2-puchar-gniewu",
+    "title": "Puchar Gniewu",
+    "category": "magia",
+    "kind": "artefakt",
+    "spoiler": true,
+    "tags": ["chaos", "demony"],
+    "places": ["nuln"],
+    "groups": ["khorne"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "ukłucie: Trudny (-20) Test SW albo 2 Punkty Obłędu; +10 do WW, K i Odp; jako broń +20 WW, Siła Broni S+2; 4 Żyw za zabicie; fala co 1k10/2 ciosów, 10 m; sny: Wymagający (-10) Test SW" },
+    "summary": "Srebrne naczynie w kształcie tileańskiego pucharu do wina: szeroka podstawa, krótka nóżka w postaci małego demona dźwigającego czarkę, z ogonem owiniętym wokół nóg i kolcem. Gładka czara ma ledwo widoczny zarys inskrypcji; napełniona świeżą krwią ciemnieje, płoną na niej runy Khorne'a, a krew bulgocze i cuchnie śmiercią. Uwięziony w środku odłamek demona jest świadomy i broni się przed zniszczeniem.\n\n**Ukłucie.** Każdy, kto weźmie puchar w rękę, prędzej czy później skaleczy się o kolec. Wtedy **Trudny (−20) Test Siły Woli** albo 2 Punkty Zepsucia; jeśli prowadzi to do choroby umysłu, jest nią bluźnierczy szał.\n\n**Właściciel** ma +10 do Testów Walki Wręcz, Siły i Wytrzymałości.\n\n**Jako broń** (maczuga): +20 do Testów Walki Wręcz, Obrażenia Broń +6 liczone od Siły władającego. Walka pucharem wpędza w Szał Bojowy bez odróżniania wroga od przyjaciela. Zabicie towarzysza w szale: 1 Punkt Zepsucia. Każda śmierć od ciosu pucharu przywraca władającemu 4 punkty Żywotności.\n\n**Fala.** Po każdych 1k10/2 ciosach wszyscy w promieniu 10 m wykonują Test Siły Woli albo wpadają w Szał Bojowy do chwili zabicia istoty rozumnej; zabójca dostaje Punkt Zepsucia.\n\n**Sny.** Właściciel wykonuje **Problematyczny (−10) Test Siły Woli**. Porażka: budzi się w szale, który mija dopiero po zabiciu kogoś. Sukces: przesypia noc wśród koszmarów i budzi się niewyspany.",
+    "refs": [
+      { "src": "nuln2", "page": 35, "pageEnd": 36 }
+    ],
+    "see": ["nuln2-przygoda-xathrodox", "nuln2-przygoda-golem", "nuln2-oczyszczenie-naczynia"]
+  },
+  {
+    "id": "nuln2-rozdzka-wypedzenia",
+    "title": "Różdżka Wypędzenia",
+    "category": "magia",
+    "kind": "artefakt",
+    "spoiler": true,
+    "tags": ["demony", "chaos", "sigmar"],
+    "places": ["nuln"],
+    "groups": ["kult-sigmara"],
+    "summary": "Ciężka ołowiana różdżka zdobiona wijącymi się runami.\n\n**Historia.** Znaleziono ją w ruinach Praag po przepędzeniu hord Chaosu przez Magnusa. Łowcy czarownic chcieli niszczyć wszystkie znaleziska, ale gdy różdżka dotknęła demonicznego miecza, ten rozpadł się w pył, więc kapłani uznali ją za dar Sigmara. Trafiła do świątynnego skarbca w Nuln i poszła w zapomnienie, aż młody Cohl wykradł ją magią.\n\n**Moc.** Dotknięcie wypędza esencję demona z przedmiotu lub opętanej osoby do Domeny Chaosu. **Demona nie niszczy**, wbrew powszechnej opinii. Xathrodox właśnie tego chce: wypędzony z Pucharu Gniewu połączyłby rozerwaną jaźń i wrócił. Cohl o tym nie wie.",
+    "refs": [
+      { "src": "nuln2", "page": 93 }
+    ],
+    "see": ["nuln2-przygoda-azyl", "nuln2-puchar-gniewu"]
+  },
+  {
+    "id": "nuln2-oczyszczenie-naczynia",
+    "title": "Oczyszczenie zbezczeszczonego naczynia (rytuał)",
+    "category": "magia",
+    "kind": "rytual",
+    "spoiler": true,
+    "tags": ["rytuały", "demony", "czarowanie"],
+    "places": ["nuln"],
+    "groups": ["magowie"],
+    "facts": { "PZ": "7", "Rodzaj": "magia tajemna", "PD": "300", "Składniki": "oczyszczany artefakt; osiem srebrnych strzał; wypaczone lustro", "Warunki": "od świtu do świtu, pod otwartym niebem", "Konsekwencje": "1 punkt Żywotności za każdy brakujący PS", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Magia 3, PD 300, poziom mocy 18, czas 24 godziny; pierwszy Test SW Bardzo Łatwy (+30)" },
+    "summary": "**Rytuał tajemny. PD: 300. PZ: 7.** Język magiczny.\n\n**Składniki:** oczyszczany artefakt; osiem srebrnych strzał ułożonych wokół i wycelowanych w niego; wypaczone lustro, które trzeba rozbić o zachodzie słońca w trakcie rytuału.\n**Warunki:** początek o świcie, koniec o świcie następnego dnia (24 godziny), pod otwartym niebem, tak by słońce padało wprost na artefakt.\n**Konsekwencje:** przy niepowodzeniu czarodziej traci 1 punkt Żywotności za każdy brakujący PS; przerwanie rytuału nie rani.\n\n**Działanie:** niszczy duszę demona uwięzioną w przedmiocie materialnym. Nie działa na wolne demony, mutantów, zwierzoludzi ani kultystów i nie szkodzi magicznym przedmiotom, w których nie zaklęto demona.\n\n**Próby woli.** Umysł czarodzieja styka się z więźniem, który dręczy go wizjami. Co trzy godziny Test Siły Woli: pierwszy **Łatwy (+40)**, każdy następny o stopień trudniejszy, dwa ostatnie **Bardzo Trudne (−30)**. Jeśli zebrane Punkty Zepsucia i obłęd przekroczą wytrzymałość czarodzieja, choroba umysłu ujawni się dopiero po rytuale.\n\nPo udanym rytuale pierwsze promienie wschodzącego słońca niszczą istotę, a naczynie starzeje się o kilkaset lat, koroduje albo rozsypuje w pył.",
+    "refs": [
+      { "src": "nuln2", "page": 42 }
+    ],
+    "see": ["nuln2-puchar-gniewu", "nuln2-przygoda-zakonczenie", "nuln2-bn-gabrielle-profil"]
+  }
+]

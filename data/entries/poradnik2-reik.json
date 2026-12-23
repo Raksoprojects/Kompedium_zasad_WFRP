@@ -1,0 +1,138 @@
+[
+  {
+    "id": "poradnik2-reik-krolowa-rzek",
+    "title": "Reik – królowa rzek",
+    "category": "lore",
+    "kind": "miejsce",
+    "tags": ["rzeka", "handel", "podróż wodna", "geografia"],
+    "places": ["rzeka-reik", "altdorf", "marienburg"],
+    "groups": [],
+    "summary": "Reik zbiera wody prawie połowy świata; wypływa z południa Gór Krańca Świata, niesie barki wraz z prądem ku rzece Talabek i Altdorfowi, który przecinają kanały; tu leży **Reiksport** (Port Reiklandzki), największy system doków w Imperium. Za Reiksportem rzeka rozlewa się na szerokość ok. kilometra, potem się zwęża i przyspiesza. Po kolejnych 400 km, bogatsza o setki barek i dobra dwóch państw, dociera do **Marienburga**, największego portu Starego Świata.\n\nLądowe szlaki są wolne i niebezpieczne, więc wody Reiku są zatłoczone, a większość osad stoi blisko brzegu. W dorzeczu spotyka się wszystkie rasy, ale też orki, gobliny, trolle, ogry i sługi Chaosu.\n\nZapiski przy opisie: „legendy Reiku obiecują każdemu, kto na nim żyje, szczęśliwe życie” – stąd bogactwo opowieści o rzece.",
+    "refs": [
+      { "src": "poradnik2", "page": 20 }
+    ],
+    "see": ["miejsce-reik"]
+  },
+  {
+    "id": "poradnik2-reik-dokerzy",
+    "title": "Robotnicy portowi i sztauerzy – gangi, gildie, czapki w barwach",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["kultura", "gildie", "przestępczość", "rzeka"],
+    "places": ["marienburg", "rzeka-reik", "nuln"],
+    "groups": [],
+    "summary": "Od keji Stirlandu po Suiddock w Marienburgu są robotnicy czekający na ładunek. Praca tylko gdy statki dobijają – większość żyje w skrajnym ubóstwie, czekając w tawernach, pije i kradnie. W wielkich portach działają **sztauerzy**: gangi 6–12 ludzi (często krewni); bezpieczeństwo zależy od kompetencji gangu, szczególnie w ciasnych ładowniach – źle ułożony ładunek przewraca statek albo miażdży ludzi. Mocują paki „sztauerowymi powrozami” (specjalne węzły). Wynoszą z doków gorzej płatni tragarze. **Brygadziści** współpracują z armatorami; armatorzy najmują też bednarzy, **łomiarzy** (otwierają skrzynie dla celników) i skrybów znaczących skrzynie.\n\nW dużych miastach gangi łączą się w gildie, często bliższe reketerom. Wielkomiejskie są silniejsze; **Gildia Dokerów i Woźniców z Marienburga** ma wyłączność na port i ponoć jednym skinieniem mistrza zablokuje cały transport wodny.\n\n**Specjaliści** („ładowacze” ryb, mięsa, drewna); najsłynniejsi umorusani **nosiciele węgla z Nuln** – rubaszne pieśni i przekonanie, że nie ma luku, którego nie da się odetkać. Szmaciane **czapki w barwach gangu** chronią od pogody i odróżniają konkurencję; nabrzeży bronią, o bójkę łatwo. Brygadzista (płacony od tempa pracy, bezlitosny) zwołuje ludzi gwizdkiem.\n\nW 4 ed. profesja **Doker** jest w podręczniku.",
+    "refs": [
+      { "src": "poradnik2", "page": 21, "pageEnd": 23 }
+    ],
+    "see": ["profesja-doker"]
+  },
+  {
+    "id": "poradnik2-reik-przewoznicy",
+    "title": "Przewozy pasażerskie na Reiku i straż rzeczna",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["rzeka", "podróż wodna", "przestępstwo", "gildie"],
+    "places": ["rzeka-reik", "averland"],
+    "groups": [],
+    "summary": "Statki pasażerskie są dużo szybsze i bezpieczniejsze od powozu. Na długich trasach bogaci dostają kajuty w przerobionych ładowniach, pospólstwo płócienne namioty na pokładzie; tłumy chłopów płyną „do lepszego życia”. Wolni przewoźnicy ostro konkurują z kompaniami – załogi potrafią obrabować klientów rywali lub wrzucić ich za burtę.\n\nMorderstwa na rzekach sprawiły, że niektórzy władcy powołali **straż rzeczną**: niezależne gildie z regulaminami; za ich przestrzeganie administracja imperialna daje prawo ścigania piratów i przestępców. Reik patrolują **cztery gildie** o nieskazitelnej opinii, ale ich eskorta jest droga; drobni kupcy i biedacy wybierają tanie, niezrzeszone promy lub barki handlowe. Łódź pasażerska ma 3–8 flisaków, gildie często dodają 1–2 żołnierzy okrętowych. Cena eskorty – górne widełki.\n\n**Barka pasażerska** (przerobiona z towarowej): ok. 1 m² ładowni na koję, kabina to kilka m² i kilka koi; można przebudować najwyżej połowę długości.",
+    "refs": [
+      { "src": "poradnik2", "page": 21, "pageEnd": 22 }
+    ]
+  },
+  {
+    "id": "poradnik2-reik-piraci",
+    "title": "Piraci rzeczni na Reiku",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["przestępczość", "rzeka", "podróż wodna", "bandyci"],
+    "places": ["rzeka-reik", "averland"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "przebudowane łodzie pirackie: +1 Szybkości kosztem części Żywotności" },
+    "summary": "Mimo straży piraci się mnożą. Jedni mają przebudowane, bardzo szybkie łodzie (szybsze kosztem części wytrzymałości kadłuba), inni wabią w pułapki. Prawie wszyscy z desperacji i na krótko, w załogach 5–10, wolą zastraszać niż mordować. Są też okrutni zabójcy: gangi 20+ ludzi, kilka łodzi, czasem działo lub balista; z zimną krwią zabijają, kto stanie im na drodze do ładowni. Kompanie płacą im „**protekcję**” – oznakowane jednostki są bezpieczne, a niekiedy piraci niszczą na zlecenie barki konkretnego rywala.\n\nGdy straty rosną, straż lub wojsko rozbija bandę. Wyjątek: słabo patrolowany **Averland** (wojsko pilnuje bydła i koni) – tam bandy trwają latami, m.in. **Czarne Byki** z rogami na łodziach, którym statki płacą każdy haracz.\n\n**Zaczepka:** bandą dowodzi ponoć estalijski szlachcic **Don** (motto na wrakach: *Złoto lub śmierć!*), grasujący na szlaku Altdorf–Marienburg od ponad dwóch lat. Kupcy z Jałowej Krainy naciskają na strażników Reiklandu. Plotki: to potomek arystokraty z Altdorfu; albo nie istnieje i jest tylko szyldem dla kilku niezwiązanych band.\n\nZałogi: flisacy, żołnierze okrętowi, piraci; wodzem bosman, rzadziej kapitan, w dużych załogach kilku weteranów.",
+    "refs": [
+      { "src": "poradnik2", "page": 22, "pageEnd": 25 }
+    ]
+  },
+  {
+    "id": "poradnik2-reik-patrole",
+    "title": "Patrole rzeczne – zadania, korupcja, łodzie patrolowe",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["rzeka", "prawo", "przekupstwo"],
+    "places": ["rzeka-reik"],
+    "groups": [],
+    "summary": "W większości nadrzecznych wsi i karczm są przystanie dla patroli. Zatrudniają ich szlachta, gildie kupieckie i prywatni przedsiębiorcy. Strażnicy szukają kontrabandy i nękają też uczciwe barki; dawno nauczyli się, że uprzejmość i zaufanie nie popłacają. Służba trwa miesiącami na zbyt rozległych wodach, więc ścigają piratów, morderców i złodziei barek; drobne wykroczenia załatwia łapówka. Zdarzają się rekwizycje legalnych ładunków i zmyślone grzywny; broń palna i prawo jej użycia kuszą do piractwa. Większość jednak pracuje uczciwie. Patrolują aż po Kislev.\n\nPrzy większym zagrożeniu (flota piracka, plemię zielonoskórych, rzeczne trolle) wzywają garnizon lub ochotników, w ostateczności **strażników dróg** – obie służby toczą spory o kompetencje, zwłaszcza gdy zbieg ucieka z łodzi w las.\n\n**Łodzie:** patrolowa (zwykła rzeczna z taranem-cięgaczem i 5 wiosłami do pościgu); **kuter patrolowy** (dubas z czterema garłaczami na obrotnicach, parą wioseł na każde 2 m burty i dwiema szalupami).",
+    "refs": [
+      { "src": "poradnik2", "page": 23, "pageEnd": 25 }
+    ]
+  },
+  {
+    "id": "poradnik2-reik-strzyganie",
+    "title": "Strzyganie na Reiku – pochodzenie, barki, uprzedzenia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["strzyganie", "wampiry", "uprzedzenia", "kultura"],
+    "places": ["rzeka-reik"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "barki strzygańskie: mniejsza Wytrzymałość, o połowę mniejsza Żywotność" },
+    "summary": "Ludzkim imperium **Strigos** władały wampiry, a mimo to upadło pod naporem zielonoskórych. Uciekinierzy spotkali się z nienawiścią innych ludów, ale nie mieli dokąd odejść. Ich potomkowie – **Strzyganie** – po latach nadal są znienawidzeni: piesze karawany, małe łodzie i rozpadające się barki z dala od portów.\n\nSprzedają przejezdnym talizmany i relikwie. Są pogrążeni w przeszłości; wierzą, że prastarzy wampirzy władcy Strigos kiedyś wrócą i ich wyzwolą. Pogłoski o darze wróżenia (dziś herezja) i czci dla wampirów szybko się rozchodzą i szkodzą tym, którzy chcą żyć własnym życiem. Gdy brak innego winnego, obwinia się Strzyganów; łowcy czarownic oskarżają ich o przewożenie nieumarłych na gnijących barkach – nim dowiodą niewinności, z łodzi zostaje wrak.\n\n**Barki strzygańskie:** kwadratowy żagiel, zwykle w opłakanym stanie (mniejsza Wytrzymałość, o połowę mniejsza żywotność).\n\n**Cecha kulturowa:** piętno poddaństwa wobec wampirów – kara do testów Ogłady wobec innych mieszkańców Starego Świata; umiejętności: Mocna Głowa, Pływanie, Wiedza (Imperium lub Strzyganie), Wioślarstwo/Żeglarstwo, języki staroświatowy lub strzygański.",
+    "refs": [
+      { "src": "poradnik2", "page": 25, "pageEnd": 26 }
+    ]
+  },
+  {
+    "id": "poradnik2-reik-barki",
+    "title": "Barki i flisacy – dubas, reikaak, załogi i obyczaje",
+    "category": "lore",
+    "kind": "tabela",
+    "tags": ["rzeka", "podróż wodna", "cennik", "handel"],
+    "places": ["rzeka-reik", "marienburg"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "ładowność 18-metrowej barki: 20 tys. punktów Obciążenia (+4 tys. za metr; reikaak powyżej 24 m: +6 tys. za metr)" },
+    "summary": "Wszystko, co pływa po Reiku, pospólstwo nazywa **barkami**; załogi to **flisacy**. Są nieufni wobec innych żeglarzy jak wobec piratów. Niektórzy trzymają na pokładzie psy – plotka głosi, że mają też zniechęcać strażników do grzebania w lukach (flisacy zaprzeczają). Załoga handlowa to 2–6 flisaków lub przemytników, zwykle jedna rodzina; czasem żołnierze okrętowi; dorabiają na kupcach i pasażerach.\n\n- **Dubas** – prosto ścięta rufa i kwadratowy żagiel jak u Norsmenów; 3 flisaków, 5 przy żegludze dzień i noc.\n- **Reikaak** – nowy typ wzorowany na smukłych statkach Wysokich Elfów: wąski dziób i rufa, ożaglowanie gaflowe, zwrotniejszy, lżejszy, szybszy, wystarczą 2 osoby (tani w utrzymaniu). Pewnie wyprze dubasy; większość nowych barek z Marienburga to reikaaki. Największy, **„Emmentje”**, ma 32 m i należy do marienburskiego rodu **van de Kuyper**.\n\n| Łódź (18 m) | Cena | Dostępność |\n|---|---|---|\n| Dubas | 900 zk (+ za każdy metr ponad) | rzadka |\n| Reikaak | 1 800 zk (+100 zk za metr) | znikoma (rzadka w Marienburgu) |\n\n**Inne spotkania:** łodzie rybackie, jachty, przemytnicy; do Reiksportu wchodzą statki morskie – wilcze szkunery Imperialnej Floty, Bretończycy, Ulthuan, krasnoludzkie parostatki.",
+    "refs": [
+      { "src": "poradnik2", "page": 26, "pageEnd": 27 }
+    ]
+  },
+  {
+    "id": "poradnik2-reik-norny",
+    "title": "Legenda o Norn – skąd cuchnące stawy wiedźm, czarownic i harpii",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["legendy", "czarownice", "przesądy", "woda"],
+    "places": [],
+    "groups": [],
+    "summary": "Opowieść z zapisków Azluhra (wersja ludowa, nie kanon). Gdy po upadku niebios ziemia jeszcze drżała, zstąpiły trzy siostry, **Norny**: **wiedźma** dźwigała brzemię przeszłości, **czarownica** teraźniejszości, **harpia** przyszłości. Każda ważyła i mierzyła wydarzenia. By ulżyć sobie, rodziły coraz liczniejsze córki, aż rozgniewały bogów pychą.\n\nCórki przeklęto potrójnie: **jasnowidzenie bez mocy ingerencji**; **wieczna samotność** przy nieustannej tęsknocie (wiele oszalało, inne słuchają już tylko siebie); **wieczne życie na progu śmierci** – ich ciała powoli gniją i dlatego woda w ich stawach jest mętna i cuchnąca.",
+    "refs": [
+      { "src": "poradnik2", "page": 26 }
+    ]
+  },
+  {
+    "id": "poradnik2-reik-rady-matki-switu",
+    "title": "Rady Matki Świtu – przesądy i zagadki (zapiski Azluhra)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["przesądy", "legendy", "zaczepki-przygod"],
+    "places": [],
+    "groups": [],
+    "summary": "Nie wiadomo, kim była **Matka Świtu**. Przysłowia i przesądy z zapisków – gotowe do włożenia w usta BN-ów:\n\n- Nie zostawiaj na noc mleka na ganku, jeśli nie chcesz obudzić się w czyrakach.\n- Gdy słońce oświetli leśną polanę, dwa i pół dnia za tobą.\n- Drzwi otwieraj zawsze do siebie, by nie zapraszać duchów.\n- Myśl dwa razy więcej od innych, mów połowę tego, co oni, i nie przestawaj słuchać, inaczej będziesz pusty i samotny.\n- Upiorne zjawy ukoi stukanie albo kapanie wody na palenisko.\n- **Przełęczy Szarego Szponu** nie znajdzie się bez zardzewiałego młota i sakwy zepsutego ziarna.\n- Najdłuższy dzień roku poświęć nauce i zadumie; praca w nim odbierze siły nazajutrz.\n- Nie wolno umierać w najdłuższą noc roku – kto wtedy odejdzie, będzie błąkał się wiecznie.\n- **Seliph i Kalish** urodzili się tego samego dnia, umarli w różnych stuleciach; złącz ich oczy w jeden wzór, a pojawi się krąg wrót (zaczepka-zagadka).",
+    "refs": [
+      { "src": "poradnik2", "page": 28 }
+    ]
+  },
+  {
+    "id": "poradnik2-reik-woda-choroby",
+    "title": "Woda w rzekach i robaki Reiku",
+    "category": "choroby",
+    "kind": "choroba",
+    "tags": ["choroba", "woda", "rzeka"],
+    "places": ["rzeka-reik", "ostermark"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "−5 Odp za każde 30 dni; −5 Zr, −10 Ogd (widoczny); po 8 dniach co godzinę test; pęknięcie 1 Żyw; −20 WW/US/Zr (−10 w wodzie)" },
+    "summary": "Wartki Reik zwykle nie niesie groźnych zanieczyszczeń; wolne dopływy i woda poniżej osad – owszem. **Choroba smrodliwych wiatrów** (biegunka) z takiej wody: szansa zarażenia **5%**, po ulewach **10%**, po powodzi **20%**; przy samym pływaniu test Odporności jest Przeciętny (+20).\n\n**Robaki Reiku** – w każdym, najmniejszym akwenie. Każdy łyk z niepewnego źródła (także pływanie w skażonej wodzie) to **5%** szans na larwę. Po połknięciu larwa usiłuje się zagnieździć (test Odporności); rośnie i ułatwia zarażenie innymi chorobami. Po ok. **90 dniach** (dorosły robak do 120 cm) tworzy się wielki pęcherz; po **8 dniach** (wtedy chorobę można wyleczyć) pęka z ostrym, palącym bólem. Chorzy moczą go w zimnej wodzie, a robak wypluwa potomstwo – tak się rozprzestrzenia i umiera.\n\n**W 4 ed. (skrót):** za każde pełne 30 dni od zarażenia −10 do testów Odporności przeciw innym chorobom. Od pojawienia się pęcherza (losuj lokację jak przy trafieniu) −10 do testów Zr, w widocznym miejscu −10 do Ogłady. Po 8 dniach co godzinę test Odporności; porażka – pęcherz pęka, 1 Żywotności (ignoruje Punkty Pancerza i Bonus z Wytrzymałości), −20 do WW, US i Zr (−10, gdy pęcherz w wodzie). Po śmierci robaka kary mijają o 5 dziennie.\n\n*Ludowy sposób z Ostermarku:* sześć razy zawirować wodę w ustach przed przełknięciem. *Z Nordlandu:* po prostu nie pić wody, gdy na niebie świeci Morrslieb.",
+    "refs": [
+      { "src": "poradnik2", "page": 29 }
+    ]
+  }
+]
