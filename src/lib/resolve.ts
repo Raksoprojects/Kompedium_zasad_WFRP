@@ -89,18 +89,31 @@ export type SectionId = "4ed" | "starsze" | "bn";
 
 /** Zakładki list i wyników: zasady i wiedza 4 ed. oddzielone od starszych edycji i od statystyk BN. */
 export const SECTIONS: { id: SectionId; label: string; icon: string; desc: string }[] = [
-  { id: "4ed", label: "4 ed.", icon: "📗", desc: "Zasady, wiedza i porady z 4 edycji oraz zasady domowe" },
-  { id: "starsze", label: "Starsze edycje", icon: "📜", desc: "Treść z 1–3 edycji, której nie ma w 4 ed.; mechanika przeliczona albo oznaczona do przeliczenia" },
+  { id: "4ed", label: "4 ed. i wiedza o świecie", icon: "📗", desc: "Zasady 4 edycji, zasady domowe oraz wiedza i porady ze wszystkich edycji (edycja podana przy źródle)" },
+  { id: "starsze", label: "Mechanika starszych edycji", icon: "📜", desc: "Profesje, zaklęcia, istoty, przedmioty i zasady z 1–3 edycji, których nie ma w 4 ed.; przeliczone albo oznaczone do przeliczenia" },
   { id: "bn", label: "Statystyki BN", icon: "👤", desc: "Bohaterowie niezależni z profilem cech (wszystkie edycje)" }
 ];
 
 /** Tabela profilu cech (kolumna WW). */
 const STAT_TABLE = /\|\s*WW\s*\|/;
 
+/** Formy opisowe: wiedza o świecie nie zależy od edycji zasad. */
+const LORE_KINDS = new Set(["miejsce", "lore", "organizacja", "kult", "rasa", "bn", "przygoda", "wydarzenie"]);
+/** Formy, które bez zasad starszej edycji są zwykłym opisem lub poradą (tabela pomysłów, legenda o artefakcie). */
+const NEUTRAL_KINDS = new Set(["zasada", "tabela", "artefakt", "przedmiot"]);
+/** Fakt „Edycja” mówiący, że wpis zawiera zasady starszej edycji (przeliczone lub nie). */
+const OLD_RULES = /konwersj|zasady z|efekt z/i;
+
+/** Czy wpis to mechanika ze starszej edycji (a nie sama wiedza o świecie lub porada). */
+export function isOldRules(e: Entry, data: Pick<DataIndex, "sources">): boolean {
+  if (!editionOf(e, data) || LORE_KINDS.has(e.kind ?? "")) return false;
+  return !NEUTRAL_KINDS.has(e.kind ?? "zasada") || OLD_RULES.test(String(e.facts?.["Edycja"] ?? ""));
+}
+
 /** Zakładka wpisu. Statystyki BN mają pierwszeństwo przed edycją, stworzenia zostają w swojej edycji. */
 export function sectionOf(e: Entry, data: Pick<DataIndex, "sources">): SectionId {
   if (e.kind === "profil-bn" || (e.kind === "bn" && STAT_TABLE.test(e.summary))) return "bn";
-  return editionOf(e, data) ? "starsze" : "4ed";
+  return isOldRules(e, data) ? "starsze" : "4ed";
 }
 
 /** Podział na zakładki z zachowaniem kolejności; w statystykach BN najpierw 4 ed. */

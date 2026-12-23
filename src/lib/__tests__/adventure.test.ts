@@ -58,9 +58,15 @@ describe("zakładki edycji i statystyk BN", () => {
     expect(sectionOf(e("core", "bn"), d)).toBe("4ed");
     expect(sectionOf({ ...e("core", "stworzenie"), summary: stat }, d)).toBe("4ed");
   });
+  it("wiedza o świecie i porady ze starszych edycji są w głównej zakładce, mechanika osobno", () => {
+    for (const k of ["lore", "miejsce", "organizacja", "przygoda", "bn"]) expect(sectionOf(e("k2", k), d)).toBe("4ed");
+    expect(sectionOf(e("k2", "tabela"), d)).toBe("4ed");
+    expect(sectionOf({ ...e("k2", "tabela"), facts: { Edycja: "Konwersja z 2 ed." } }, d)).toBe("starsze");
+    expect(sectionOf({ ...e("k2"), facts: { Edycja: "2 ed. – do konwersji na 4 ed." } }, d)).toBe("starsze");
+  });
   it("domyślnie pokazuje 4 ed., a bez niej pierwszą niepustą", () => {
-    expect(firstSection(bySection([e("k2", "lore"), e("core", "lore")], d))).toBe("4ed");
-    expect(firstSection(bySection([e("k2", "lore")], d))).toBe("starsze");
+    expect(firstSection(bySection([e("k2", "talent"), e("core", "lore")], d))).toBe("4ed");
+    expect(firstSection(bySection([e("k2", "talent")], d))).toBe("starsze");
   });
   it("starsza edycja nie wypiera 4 ed., nawet fanowskiej", () => {
     const a = { ...e("k2", "talent"), id: "a" };

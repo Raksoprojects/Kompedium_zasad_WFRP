@@ -89,12 +89,12 @@
     "kind": "stworzenie",
     "tags": ["walka", "spaczeń"],
     "groups": ["skaveni"],
-    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 30, US 35, K 30, Odp 32, Zr 44, Int 30, SW 28, Ogd 15; A 1, Żyw 10, Sz 5" },
-    "summary": "Inżynierowie klanu Skryre łączą magię i tajemną technologię, tworząc dziwne i groźne bronie zasilane spaczeniem. Harcownicy noszą część tych urządzeń w bój i wspierają oddziały klanbraci.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 35 | 30 | 32 | 34 | 44 | 39 | 30 | 28 | 15 | 11 |\n\n**Cechy:** Broń +7, Pancerz (1), Widzenie w Ciemności\n**Opcjonalne:** Strzelanie\n**Talenty:** Artylerzysta, Szybkie Przeładowanie, Szczur Tunelowy\n**Umiejętności:** Rzemiosło (Inżynieria), Wiedza (Skaveny), Percepcja, Skradanie, Sztuka Przetrwania, Wspinaczka, Pływanie, Język (Queekish)\n**Wyposażenie:** broń jednoręczna, muszkiet spaczeniowy albo 2 pistolety spaczeniowe, skórzany kaftan\n\n**Broń spaczeniowa:** pistolet strzela jak pistolet, muszkiet jak hochlandzka rusznica, ale ładunkami spaczenia i z obrażeniami +1 wobec zwykłych.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 30, US 35, K 30, Odp 32, Zr 44, Int 30, SW 28, Ogd 15; A 1, Żyw 10, Sz 5; broń spaczeniowa: Siła 5" },
+    "summary": "Inżynierowie klanu Skryre łączą magię i tajemną technologię, tworząc dziwne i groźne bronie zasilane spaczeniem. Harcownicy noszą część tych urządzeń w bój i wspierają oddziały klanbraci.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 35 | 30 | 32 | 34 | 44 | 39 | 30 | 28 | 15 | 11 |\n\n**Cechy:** Broń +7, Pancerz (1), Widzenie w Ciemności\n**Opcjonalne:** Strzelanie\n**Talenty:** Artylerzysta, Szybkie Przeładowanie, Szczur Tunelowy\n**Umiejętności:** Rzemiosło (Inżynieria), Wiedza (Skaveny), Percepcja, Skradanie, Sztuka Przetrwania, Wspinaczka, Pływanie, Język (Queekish)\n**Wyposażenie:** broń jednoręczna, muszkiet spaczeniowy albo 2 pistolety spaczeniowe, skórzany kaftan\n\n**Broń spaczeniowa:** pistolet strzela jak zwykły pistolet, muszkiet jak hochlandzka rusznica, ale z **Obrażeniami +2**. Pociski ze spaczenia mają dodatkowo:\n- Zaletę **Spaczeniowa** (*Rogaty Szczur*): ataki są magiczne, a trafienie zadające Rany wystawia cel na **Pomniejsze Źródło Spaczenia**,\n- truciznę: zraniony cel wykonuje **Wymagający (+0) Test Odporności** albo otrzymuje Stan **Zatrucie** (jak Cecha **Jad**).\n\nGotowe profile tej broni z 4 ed. są w *Rogatym Szczurze*.",
     "refs": [
       { "src": "bestie2", "page": 100, "pageEnd": 101 }
     ],
-    "see": ["bestie2-skaveny-klany", "rs-oddzialy-skavenow"]
+    "see": ["bestie2-skaveny-klany", "rs-oddzialy-skavenow", "rs-bron-spaczeniowa", "cecha-stworzenia-jad"]
   },
   {
     "id": "bestie2-poslaniec-nocy",

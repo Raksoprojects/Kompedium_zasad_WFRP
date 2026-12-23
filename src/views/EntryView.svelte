@@ -164,7 +164,7 @@
         {@const s = srcOf(r)}
         <li>
           {#if s}<TierBadge tier={s.tier} />{/if}
-          <b>{s?.title ?? r.src}</b>, {pages(r)}
+          <b>{s?.title ?? r.src}</b>{s ? `, ${s.edition.replace(/^(\d)ed$/, "$1 ed.")}` : ""}, {pages(r)}
           <div class="muted small path">Sources/{s?.file}</div>
         </li>
       {:else}

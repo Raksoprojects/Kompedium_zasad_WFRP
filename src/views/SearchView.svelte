@@ -17,7 +17,7 @@
   const sections = $derived(bySection(entries.filter((e) => !adventureOf(e, data)), data));
   const general = $derived(sections["4ed"]);
   const others = $derived([
-    { title: "📜 Ze starszych edycji", list: sections.starsze },
+    { title: "📜 Mechanika starszych edycji", list: sections.starsze },
     { title: "👤 Statystyki BN", list: sections.bn }
   ]);
   const byAdventure = $derived.by(() => {
@@ -67,11 +67,11 @@
   <button class="btn primary">Szukaj</button>
 </form>
 
-<h2 class="sec">Zasady i wiedza 4 ed. <span class="muted small">({general.length})</span></h2>
+<h2 class="sec">Zasady 4 ed. i wiedza o świecie <span class="muted small">({general.length})</span></h2>
 {#if general.length}
   <div class="grid list">{#each general as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
 {:else}
-  <p class="muted">Brak trafień w 4 ed.</p>
+  <p class="muted">Brak trafień w zasadach 4 ed. i wiedzy o świecie.</p>
 {/if}
 
 {#each others as o (o.title)}

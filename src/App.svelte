@@ -47,7 +47,7 @@
   );
   const conflictCount = $derived(app.data?.entries.filter((e) => e.conflict).length ?? 0);
   const quick = $derived(app.data?.categories.filter((c) => c.quick) ?? []);
-  /** Liczba wpisów 4 ed. w kategorii (starsze edycje i statystyki BN są w osobnych zakładkach). */
+  /** Liczba wpisów głównej zakładki kategorii (mechanika starszych edycji i statystyki BN są osobno). */
   const catCount = $derived.by(() => {
     const n: Record<string, number> = {};
     const d = app.data;

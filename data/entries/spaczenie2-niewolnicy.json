@@ -1,0 +1,281 @@
+[
+  {
+    "id": "spaczenie2-nagrody-zdobywanie",
+    "title": "Nagrody Chaosu – kiedy je przyznawać i jaka jest cena",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "zepsucie", "porady mg", "mutacje", "zasady opcjonalne"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Nagrody Chaosu to łaska bogów dla wybrańców. Bogowie są kapryśni: za setkę trupów mogą nie dać nic, a za kilku mieszczan obsypać darami. MG wybiera metodę:\n\n- **Rytm:** 1 Nagroda co 4–6 sesji; działanie wbrew oczekiwaniom patrona karze się mutacją.\n- **Zamiast Punktu Przeznaczenia:** Nagroda za każdym razem, gdy postać miałaby go dostać.\n- **Za czyny:** tylko po wyjątkowych dokonaniach zgodnych z naturą boga (Khorne: rzeź niewinnych; Tzeentch: zawiła intryga; Slaanesh: wodzenie na pokuszenie; Nurgle: rozsiewanie zarazy).\n- **Cel z góry:** bóg wyznacza trudne zadanie, a przygoda daje szansę je wykonać.\n- **Los:** co miesiąc k10. Wynik równy liczbie boga (6 Slaanesh, 7 Nurgle, 8 Khorne, 9 Tzeentch) daje Nagrodę. Liczba boga przeciwnego (Khorne–Slaanesh, Nurgle–Tzeentch) oznacza karę: mutację. Nie zdradzaj tego graczowi z góry.\n\n**Cena:** każda Nagroda to 1 Punkt Zepsucia (50% szans na 2) oraz dodatkowy 1 za każdy poziom Magii z 2 ed. (w 4 ed.: za każdy Poziom ścieżki czarującego). Test Siły Woli: każdy PS zmniejsza liczbę punktów o 1.\n\nMG zawsze kieruje się rozsądkiem przy powtórzonych wynikach.",
+    "refs": [
+      { "src": "spaczenie2", "page": 206, "pageEnd": 207 }
+    ],
+    "see": ["spaczenie2-nagrody-tabela", "talent-wojch-oko-bogow", "wojch-grajac-chaosem"]
+  },
+  {
+    "id": "spaczenie2-nagrody-tabela",
+    "title": "Tabela Nagród Chaosu (k100) i ich efekty",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "mutacje", "tabele losowe", "magiczna broń"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "| k100 | Nagroda |\n|---|---|\n| 01 | Wywyższenie |\n| 02–40 | Mutacja Chaosu |\n| 41–42 | Szał Bojowy |\n| 43–47 | Oręż Chaosu |\n| 48–52 | Zbroja Chaosu |\n| 53–57 | Rumak Chaosu |\n| 58–59 | Pomiot Chaosu |\n| 60–69 | Potęga Chaosu |\n| 70 | Demoniczny oręż (tylko wywyższeni; inni: mutacja) |\n| 71 | Demoniczny wierzchowiec |\n| 72–91 | Boski dar (tabela boga) |\n| 92–97 | Wilczarze Chaosu |\n| 98–00 | Boski osąd |\n\n- **Wywyższenie:** wielki demon pożera duszę i przejmuje ciało; patrz Demon wywyższony.\n- **Mutacja:** z tabeli boga, a bez patrona z tabeli ogólnej.\n- **Szał:** Talent Szał Bojowy; każde takie trafienie daje też +k10 S i +k10 Wt.\n- **Oręż:** w k10 dni ukryta kapliczka z bronią boga; kolejny raz: nowa właściwość.\n- **Zbroja:** zbroja Chaosu; kolejny raz: nowe moce.\n- **Rumak:** patrz osobny wpis; kolejny raz: mutacja rumaka.\n- **Pomiot / Wilczarze:** przybywają Wojownikowi 1, Rycerzowi i Złowróżowi (k10+2)/3, Ulubieńcowi i Tkaczowi k10/2, Wybrańcowi i Duszołapowi k10, wywyższonym i Kataklizatorowi k10+5.\n- **Potęga:** k10 punktów do podziału między Cechy, najwyżej połowa w jedną.\n- **Demoniczny oręż:** wręczają go niewidomi kultyści; kolejny raz: Boski dar.\n- **Wierzchowiec:** k10: 1–7 zwykły demoniczny, 8–10 bestia boga (Khorne moloch, Nurgle bestia, Slaanesh rumak, Tzeentch dysk); dawnego rumaka oddaj podwładnemu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 207, "pageEnd": 210 }
+    ],
+    "see": ["spaczenie2-nagrody-zdobywanie", "spaczenie2-rumak-chaosu", "spaczenie2-boski-osad", "spaczenie2-dary-khorne-1", "spaczenie2-dary-nurgle-1", "spaczenie2-dary-slaanesh-1", "spaczenie2-dary-tzeentch-1"]
+  },
+  {
+    "id": "spaczenie2-boski-osad",
+    "title": "Boski osąd i wyniesienie na księcia demonów",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "demony", "mutacje"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "demony"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "**Boski osąd** (Nagroda 98–00). Bóg ocenia sługę; liczą się Dary i Nagrody (bez mutacji) oraz mutacje.\n\n- **6 lub więcej Darów/Nagród i nie więcej niż 5 mutacji:** wyniesienie na **księcia demonów**. Postać odchodzi do Domeny Chaosu. Gracz tworzy nową: dodatkowy Punkt Przeznaczenia, 3 darmowe rozwinięcia i dwa użycia łaski Shallyi (dawnej zasady usuwania zepsucia).\n- **6 lub więcej mutacji:** zbyt zniekształcony, zostaje pomiotem Chaosu (+k10/2 mutacji). Nowa postać.\n- **Inaczej:** bóg jest zadowolony: zbroja Chaosu i demoniczny oręż (mając je: nowe właściwości). Czarnoksiężnik może zamiast tego wziąć +1 poziom Ataków (w 4 ed. +5 Broni Białej) i Żywotności.\n\n**Książę demonów.** To ta sama istota, którą był śmiertelnik, choć zwykle jaźń ginie i postać znika w Eterze; rzadko (np. podczas Inwazji Chaosu) zostaje w świecie. Rośnie niemal dwukrotnie (podwój Żywotność), dostaje Cechę Demoniczny i Grozę (2) oraz mutacje Ogon, Rogi i Skrzydła. Może wykupić +20 S, +20 Wt i +20 do Zręczności i Zwinności niezależnie od wcześniejszych rozwinięć. Wygląd książąt nie naśladuje ich bogów. Traci świtę, nie dostaje już Nagród; zachowuje tylko przywołanych demonicznych chowańców.\n\n**Różnica wobec 4 ed.:** „Wojownicy Chaosu” mają własne zasady Wywyższonego Bohatera i Pomiotu (ponad 8 + BWt mutacji fizycznych).",
+    "refs": [
+      { "src": "spaczenie2", "page": 210, "pageEnd": 211 }
+    ],
+    "see": ["spaczenie2-nagrody-tabela", "spaczenie2-demon-wywyzszony", "wojch-grajac-chaosem"]
+  },
+  {
+    "id": "spaczenie2-demon-wywyzszony",
+    "title": "Demon wywyższony – przemiana wybrańca opętanego przez wielkiego demona",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["profesje", "demony", "chaos", "mutacje"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "demony"],
+    "facts": { "Edycja": "Konwersja z 2 ed. (jeden etap)", "Oryginał 2 ed.": "WW +50, K +40, Odp +40, Zr +30, Int +30, SW +40, Ogd +20; A +4 (Khorne +6), Żyw +15, Mag +4 (bez Khorne’a)" },
+    "summary": "Wybraniec uznany za godnego staje się nosicielem wielkiego demona: dusza zostaje rozszarpana i pożarta, ciało przejmuje demon, który musi nauczyć się nim władać. Dlatego to osobna profesja. Postać natychmiast porzuca dawną. Lepiej, żeby gracz zrobił nową (dodatkowe rozwinięcie i łaska), a wywyższony był potężnym przeciwnikiem, najlepiej o twarzy dawnego przyjaciela.\n\n**Rozwinięcia:** WW +50, S +40, Wt +40, I, Zw i Zr +30, Int +30, SW +40, Ogd +20; Broń Biała +10 i Wściekły Atak 2; Żywotność +15; magia na Poziomie 4 (nie Khorne).\n\n**Umiejętności:** Dowodzenie, Język (Demoniczny i cztery inne), Wiedza (Demonologia), Percepcja, Zastraszanie (także za torturowanie), Unik. Nurgle: Rzemiosło (Truciciel); Slaanesh: Charyzma; Tzeentch: Intuicja.\n\n**Khorne:** Broń, Broń Biała (trzy), Cecha Demoniczny, Groźny, Krzepki, Latanie (2 × Sz), Morderczy Atak, Waleczne Serce, Odporność na magię, ogłuszanie, Groza (2), Silny Cios, widzenie w ciemności, Wyczulony Zmysł.\n\n**Nurgle, Slaanesh, Tzeentch:** Broń, Magia Chaosu, Magia Tajemna (tradycja i dwie dalsze), Cecha Demoniczny, Groźny, Latanie (2 × Sz), Nieustraszony, Groza (2), widzenie w ciemności, Wyczulony Zmysł, Percepcja Magiczna.\n\nSłuży wielkim demonom i najpotężniejszym wybrańcom, np. Archaonowi.",
+    "refs": [
+      { "src": "spaczenie2", "page": 207, "pageEnd": 208 }
+    ],
+    "see": ["spaczenie2-nagrody-tabela", "spaczenie2-boski-osad", "profesja-wojch-wywyzszony-bohater"]
+  },
+  {
+    "id": "spaczenie2-rumak-chaosu",
+    "title": "Rumak Chaosu – opis z Księgi Spaczenia",
+    "category": "bestiariusz",
+    "kind": "lore",
+    "tags": ["wierzchowce", "mutacje", "chaos", "walka konna"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos"],
+    "summary": "Ohydnie zmutowany wierzchowiec, ledwo przypominający dawne zwierzę; wyłania się z mgły lub ciemności i klęka przed wybrańcem, składając nieme ślubowanie. Mając już demonicznego wierzchowca, wybraniec oddaje rumaka podwładnemu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 208, "pageEnd": 209 }
+    ],
+    "see": ["bestie2-rumak-chaosu", "spaczenie2-nagrody-tabela"]
+  },
+  {
+    "id": "spaczenie2-dary-khorne-1",
+    "title": "Dary Khorne’a – tabela i oblicza (cz. 1)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "mutacje", "tabele losowe"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "khorne"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Khorne ceni rzeź; dary dostają posępni mordercy. „Podwładny” oznacza: powtórzony efekt przechodzi na jednego z towarzyszy.\n\n| k100 | Dar | k100 | Dar |\n|---|---|---|---|\n| 01–03 | Oblicze Khorne’a | 33–36 | Odór nienawiści |\n| 04–06 | Oblicze Krwiopijcy | 37–40 | Jad |\n| 07–10 | Oblicze krwiopuszcza | 41–45 | Regeneracja |\n| 11–15 | Oblicze ogara Chaosu | 46–55 | Szał Bojowy |\n| 16–20 | Oblicze molocha | 56–70 | Mieszaniec |\n| 21–25 | Skóra Khorne’a | 71–80 | Zatracenie ducha |\n| 26–28 | Obroża Khorne’a | 81–90 | Siła Khorne’a |\n| 29–31 | Dłoń Khorne’a | 91–97 | Żywa broń |\n| 32 | Piętno Khorne’a | 98–99 | Demoniczne imię |\n| | | 00 | Mutacja Chaosu |\n\n- **Oblicze Khorne’a:** demon po długiej walce zdziera twarz; zostaje krwawy pysk bestii, a w głosie krzyki ofiar. Groza (2).\n- **Krwiopijcy:** twarz pęka i przybiera rysy Krwiopijcy. Strach (2).\n- **Krwiopuszcza:** niewidzialne ostrza rzeźbią pysk. Strach (1) i mutacja Kły jadowe (liczy się do limitu).\n- **Ogara:** wybraniec pożera resztki dawnej twarzy. Mutacja Kły jadowe (liczy się).\n- **Molocha:** płyty pancerza zrastają się z twarzą w hełm z czarnymi rogami. Broń (rogi) i +2 Punkty Pancerza na głowie.\nKażde powtórzone oblicze przechodzi na podwładnego.",
+    "refs": [
+      { "src": "spaczenie2", "page": 210, "pageEnd": 211 }
+    ],
+    "see": ["spaczenie2-dary-khorne-2", "spaczenie2-nagrody-tabela", "talent-wojch-znak-khorne-a"]
+  },
+  {
+    "id": "spaczenie2-dary-khorne-2",
+    "title": "Dary Khorne’a – ciało i dusza (cz. 2)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "mutacje", "szał bojowy"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "khorne"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "- **Skóra:** k10: 1–4 czerwona, 5–8 czarna, 9–10 mosiężna (+k10 Wt). Powtórka: podwładny.\n- **Obroża:** artefakt z Zbrojowni Chaosu; kolejną można oddać podwładnemu.\n- **Dłoń:** rozgrzana, czerwona; atakuje jak broń (Broń +BS+3); powtórka: +1 Obrażeń.\n- **Piętno:** mutacja poza limitem i zbroja Chaosu (mając ją: +1 PP na losowej lokacji). Magia spada do zera. +10 w kontaktach z wyznawcami Khorne’a. Kolejny raz bóg zdziera piętno i daje mutację, następny raz przywraca.\n- **Odór nienawiści:** Szał Bojowy; w szale ciecz z ciała wprawia w szał wszystkich w pobliżu (k10 rund biją najbliższego, poza wybrańcem).\n- **Jad:** mutacja Kły jadowe (liczy się).\n- **Regeneracja:** mutacja Regeneracja.\n- **Szał:** Talent Szał Bojowy.\n- **Mieszaniec:** walka z ogarem Chaosu zlewa ich w jedno; twarz jak w Obliczu ogara; Cechy uśrednij z ogarem.\n- **Zatracenie ducha:** Int, SW i Ogd −2k10 (osobno). Cecha równa 0: pomiot Chaosu.\n- **Siła Khorne’a:** WW, US i S +k10 (osobno), za każdym razem.\n- **Żywa broń:** dłoń zrasta się z orężem, także Chaosu; rozbroić można tylko z ręką. Każda powtórka: dodatkowa kość przy teście Inicjatywy (wybierz lepszą).\n- **Demoniczne imię:** trójczłonowe; powtórka: kolejny człon.\n- **Mutacja:** tabela mutacji Khorne’a.",
+    "refs": [
+      { "src": "spaczenie2", "page": 211, "pageEnd": 212 }
+    ],
+    "see": ["spaczenie2-dary-khorne-1", "talent-wojch-znak-khorne-a"]
+  },
+  {
+    "id": "spaczenie2-dary-nurgle-1",
+    "title": "Dary Nurgle’a – tabela i oblicza (cz. 1)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "nurgle", "mutacje", "tabele losowe"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "nurgle"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "| k100 | Dar | k100 | Dar |\n|---|---|---|---|\n| 01–06 | Oblicze Nurgle’a | 51–57 | Skóra Nurgle’a |\n| 07–15 | Żabi język | 58–63 | Mieszaniec |\n| 16–20 | Oblicze siewcy zarazy | 64–71 | Żywiciel nurglingów |\n| 21–24 | Oblicze bestii Nurgle’a | 72–78 | Chowaniec |\n| 25–30 | Wór łajna | 79–84 | Ślimaczy śluz |\n| 31–38 | Zgnilizna Nurgle’a | 85–93 | Piętno Nurgle’a |\n| 39–44 | Rogi Nurgle’a | 94–97 | Demoniczne imię |\n| 45–50 | Nosiciel zarazy | 98–00 | Mutacja Chaosu |\n\nPowtórzone oblicze przechodzi na podwładnego.\n\n- **Oblicze Nurgle’a:** rój much składa jaja pod skórą; spuchnięta zielonkawa głowa i cieknący język. Groza (2).\n- **Żabi język:** macka z rybim pyskiem; atak o Obrażeniach +1; powtórka +1.\n- **Siewcy zarazy:** wosk z uszu odsłania oblicze demona z rogiem. Broń (róg) i Strach (1).\n- **Bestii Nurgle’a:** kłąb języków i macek zamiast twarzy. Broń (macki), Strach (1); trafiony zdaje test Odporności albo na k10 rund jest sparaliżowany (Bezbronny Cel).\n- **Wór łajna:** jelita puchną, sylwetka jak Nurgle. +10 Wt, −10 Zr i Zw; kolejne tyle przy powtórce.\n- **Zgnilizna:** mutacja Siewca zarazy (poza limitem); powtórka: inna choroba.",
+    "refs": [
+      { "src": "spaczenie2", "page": 213 }
+    ],
+    "see": ["spaczenie2-dary-nurgle-2", "spaczenie2-nagrody-tabela", "talent-wojch-znak-nurgle-a"]
+  },
+  {
+    "id": "spaczenie2-dary-nurgle-2",
+    "title": "Dary Nurgle’a – zarazy, piętno i orszak much (cz. 2)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "nurgle", "mutacje", "choroby"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "nurgle"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "- **Rogi:** mutacja Rogi (poza limitem), powtórka: dłuższe.\n- **Nosiciel zarazy:** choroba dla wybrańca i wszystkich w 150 m: k100 01–16 Drżączka kostna, 17–32 Febra, 33–48 Szara gorączka, 49–64 Wrzodzienica, 65–80 Zgnilizna oczna, 81–96 Zielona ospa, 97–00 choroba z podręcznika. Trafiony wręcz: Problematyczny (−10) test Odporności albo zakażenie. Wybraniec codziennie testuje Odporność; porażka: skutki choroby. Nie da się jej wyleczyć i zwykle go zabija – dla Nurgle’a to błogosławieństwo. Powtórka: kolejna choroba.\n- **Skóra:** zielona, pękająca, rany nie goją się same (tylko magia lub mikstury). Chmary much: przeciwnik −10 do WW; powtórka: dalsze −10.\n- **Mieszaniec:** macki na głowie, odwłok czerwia; dostaje Oblicze bestii Nurgle’a, Cechy uśrednij z bestią.\n- **Żywiciel nurglingów:** k10 nurglingów w zbroi i włosach, w walce rzucają się na przeciwnika i powalają; powtórka: +k10.\n- **Chowaniec:** nurgling z odchodów; powtórka: kolejny.\n- **Śluz:** dotyk śladu: test Odporności albo zgnilizna Nurgle’a; wysycha po k10 dni; powtórka: podwładny.\n- **Piętno:** mutacja, waga +50%, wzrost +k10×2 cm, Wt +2k10, +10 w kontaktach z wyznawcami Nurgle’a. Kolejny raz: mutacja zamiast piętna, potem znów piętno.\n- **Demoniczne imię:** trójczłonowe; powtórka: człon więcej.\n- **Mutacja:** tabela mutacji Nurgle’a.",
+    "refs": [
+      { "src": "spaczenie2", "page": 214 }
+    ],
+    "see": ["spaczenie2-dary-nurgle-1", "talent-wojch-znak-nurgle-a"]
+  },
+  {
+    "id": "spaczenie2-dary-slaanesh-1",
+    "title": "Dary Slaanesha – tabela, oblicza i przemiany (cz. 1)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "slaanesh", "mutacje", "tabele losowe"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "slaanesh"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "| k100 | Dar | k100 | Dar |\n|---|---|---|---|\n| 01–03 | Oblicze Slaanesha | 56–65 | Czarująca osobowość |\n| 04–08 | Oblicze Strażnika Tajemnic | 66–73 | Chowaniec |\n| 09–14 | Oblicze demonetki | 74–81 | Mieszaniec |\n| 15–20 | Oblicze stwora Slaanesha | 82–86 | Rogi Slaanesha |\n| 21–25 | Sadomasochizm | 87–91 | Piżmo |\n| 26–35 | Szczypce kraba | 92–96 | Kolczasty ogon |\n| 36–50 | Piersi | 97 | Piętno Slaanesha |\n| 51–55 | Chwytny język | 98 | Demoniczne imię |\n| | | 99–00 | Mutacja Chaosu |\n\nPowtórzone oblicze przechodzi na podwładnego.\n\n- **Oblicze Slaanesha:** wybraniec sam zdziera skórę, odsłaniając „piękno”. Groza (2).\n- **Strażnika Tajemnic:** czaszka wielkiego demona z rogami i kłami. Broń i Strach (2).\n- **Demonetki:** demonetka przykleja mu swoją twarz; blada, ze szmaragdowymi oczami, często na ćwiekach. Tylko znak łaski.\n- **Stwora:** owady zmiękczają czaszkę; długi język: trafiony nie odnosi obrażeń, lecz test Odporności albo k10 godzin jak pod zaklęciem oszołomienia.\n- **Sadomasochizm:** po zadaniu lub odniesieniu obrażeń +10 S, Wt i SW na k10 rund (nie sumuje się); powtórka: +10 więcej.\n- **Szczypce:** chitynowa dłoń (Broń); powtórka: mutacja Slaanesha.\n- **Piersi:** sączący się płyn; kto wypije, ma Sadomasochizm na k10 rund.",
+    "refs": [
+      { "src": "spaczenie2", "page": 215 }
+    ],
+    "see": ["spaczenie2-dary-slaanesh-2", "spaczenie2-nagrody-tabela", "talent-wojch-znak-slaanesha"]
+  },
+  {
+    "id": "spaczenie2-dary-slaanesh-2",
+    "title": "Dary Slaanesha – język, piżmo, chowaniec i piętno (cz. 2)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "slaanesh", "mutacje", "chowańce"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "slaanesh"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "- **Chwytny język:** atak na 6 m (test US). Trafiony: test Zręczności albo Pochwycenie. Co rundę akcją przeciągasz go (test S, 1 m za PS). Powtórka: +10 do testów S w chwycie.\n- **Czarująca osobowość:** SW i Ogd +k10 (osobno), za każdym razem.\n- **Chowaniec:** wybraniec (każdej płci) rodzi muzę, sukuba lub inkuba płci przeciwnej; powtórka: kolejny.\n- **Mieszaniec:** hybryda ze stworem Slaanesha, lśniące futro, Strach (1), Cechy uśrednij ze stworem.\n- **Rogi:** mutacja Rogi (poza limitem).\n- **Piżmo:** istota w 8 m zdaje test SW albo podchodzi do wybrańca i trwa przy nim, czekając na nagrodę lub karę (+20 do testów chwytu przeciw powstrzymującym). Jedna osoba naraz, od najbliższych. Co rundę Problematyczny (−10) test SW, by się wyrwać. Powtórka: +2 m.\n- **Kolczasty ogon:** Broń (ogon).\n- **Piętno:** mutacja poza limitem, SW +2k10, +10 w kontaktach z wyznawcami Slaanesha. Kolejny raz: mutacja zamiast piętna, potem znów piętno.\n- **Demoniczne imię:** trójczłonowe; powtórka: człon więcej.\n- **Mutacja:** tabela mutacji Slaanesha.",
+    "refs": [
+      { "src": "spaczenie2", "page": 216 }
+    ],
+    "see": ["spaczenie2-dary-slaanesh-1", "talent-wojch-znak-slaanesha"]
+  },
+  {
+    "id": "spaczenie2-dary-tzeentch-1",
+    "title": "Dary Tzeentcha – tabela, oblicza i kończyny (cz. 1)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "tzeentch", "mutacje", "tabele losowe"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "tzeentch"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "| k100 | Dar | k100 | Dar |\n|---|---|---|---|\n| 01–06 | Oblicze Tzeentcha | 55–58 | Artefakt |\n| 07–15 | Oblicze Pana Przemian | 59–62 | Chowaniec |\n| 16–22 | Oblicze strachulca | 63–69 | Skrzydła |\n| 23–27 | Pośmiertne rozmnożenie | 70–77 | Przemiana |\n| 28–33 | Dłoń Tzeentcha | 78–84 | Przerażające spojrzenie |\n| 34–39 | Ognista ręka | 85–93 | Piętno Tzeentcha |\n| 40–44 | Dar magii | 94–97 | Demoniczne imię |\n| 45–50 | Kaprys Tzeentcha | 98–00 | Mutacja Chaosu |\n| 51–54 | Mieszaniec | | |\n\n- **Oblicze Tzeentcha:** głowa zapada się w tułów; wędrujące oczka i usta. Strach (2).\n- **Pana Przemian:** zakrzywiony dziób i barwny pióropusz. Broń i Strach (2).\n- **Strachulca:** błękitna lub różowa, wykrzywiona twarz. Strach (1). Powtórzone oblicza: podwładny.\n- **Pośmiertne rozmnożenie:** dodatkowe stawy, kolor strachulca. Po śmierci w walce z ciała powstają 2 błękitne strachulce, walczące aż zginą lub pokonają zabójcę; powtórka: o jeden więcej.\n- **Dłoń:** palce walczą między sobą, odrastają z przyssawkami; dłoń nic nie trzyma, ale atakuje (Broń). Powtórka: druga dłoń.\n- **Ognista ręka:** trąba z zębatą paszczą (Broń); kula ognia na 12 m: test US, trafienie to 3 trafienia o Obrażeniach +3; zawsze może zapalić przedmioty.",
+    "refs": [
+      { "src": "spaczenie2", "page": 216, "pageEnd": 217 }
+    ],
+    "see": ["spaczenie2-dary-tzeentch-2", "spaczenie2-nagrody-tabela", "talent-wojch-znak-tzeentcha"]
+  },
+  {
+    "id": "spaczenie2-dary-tzeentch-2",
+    "title": "Dary Tzeentcha – magia, przemiany i piętno (cz. 2)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "tzeentch", "mutacje", "magia chaosu", "artefakty"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "tzeentch"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "- **Dar magii:** +1 poziom magii; można wykupić Magię Chaosu (Tzeentch), Magię Tajemną i Magię Prostą po 100 PD, nawet spoza profesji. Po 5. poziomie wybraniec wybucha w kuli pomarańczowego ognia.\n- **Kaprys:** mutacja; każda Cecha: k10 1–5 +k10, 6–10 −k10. Cecha na 0: pomiot.\n- **Mieszaniec:** k10: 1–4 Ognista ręka; 5–8 dodatkowa ognista kończyna; 9 fałd skóry zamiast nóg i lewitacja (Latanie z jego Szybkością); 10 pomiot.\n- **Artefakt:** zaklęcie (k10: 1–4 Magia Prosta, 5–7 Tajemna, 8–10 Tradycja/Dziedzina), rzucane jak przez czarującego 3. poziomu, zawsze trzema kośćmi.\n- **Chowaniec:** pod skórą rośnie mały błękitny strachulec.\n- **Skrzydła:** Latanie z normalną Szybkością.\n- **Przemiana:** wylosuj na nowo początkowe Cechy; rozwinięcia, Umiejętności i Talenty zostają.\n- **Przerażające spojrzenie:** w walce wręcz przeciwnik zdaje test SW albo −10 do trafienia wybrańca; powtórka: test o stopień trudniejszy (do Bardzo Trudnego).\n- **Piętno:** k10/2 mutacji poza limitem, +1 poziom magii i Magia Chaosu (Tzeentch), a mając ją: przedmiot magiczny, którego nie wolno porzucić. Za 100 PD „pancerz wiary”, +10 w kontaktach z wyznawcami. Kolejny raz: mutacja zamiast piętna, potem znów piętno.\n- **Imię:** trójczłonowe.\n- **Mutacja:** k10 liczba: 1–3 jedna, 4–6 dwie, 7–9 trzy, 10 cztery.",
+    "refs": [
+      { "src": "spaczenie2", "page": 217, "pageEnd": 218 }
+    ],
+    "see": ["spaczenie2-dary-tzeentch-1", "talent-wojch-znak-tzeentcha"]
+  },
+  {
+    "id": "spaczenie2-orszak",
+    "title": "Orszak wybrańca – skąd biorą się podwładni (k10, k100)",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "tabele losowe", "przeciwnicy", "porady mg"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Potęga przyciąga słabszych. Jedni wybrańcy zabijają przybyszów, inni budują ich lojalność i wiążą ich los ze swoim. Świtę trzeba karmić i zbroić. Za **każde 2 Dary** rzuć k10: 1–3 nic, 4–9 jeden rzut w tabeli, 10 dwa rzuty.\n\n| k100 | Podwładni |\n|---|---|\n| 01–02 | człowiek złowróż (20%: drugi) |\n| 03 | czarownik (lub czarnoksiężnik Chaosu) |\n| 04–08 | k10 goblinów |\n| 09–10 | 30%: harpia |\n| 11–15 | 20%: k10/2 hobgoblinów |\n| 16–20 | k10/5 grabieżców Krasnoludów Chaosu (20%: +k10/5; 10%: inżynier; 10%: zaklinacz) |\n| 21–40 | k10 mutantów (50%: k10 kultystów, każdy k10/5 mutacji) |\n| 41–42 | 30%: minotaur |\n| 43–47 | 10%: k10/2 kultystów Mrocznych Elfów |\n| 48–52 | k10 mutantów |\n| 53–54 | 40%: ogr Chaosu |\n| 55–59 | k10 orków (50%: k10/2 czarnych orków) |\n| 60 | 25%: troll Chaosu |\n| 61–65 | k10 wilków z mutacją (20%: ogar Chaosu na czele) |\n| 66–68 | k10 grabieżców norskich lub kurgańskich i wojownik Chaosu (20%: +k10/5; 10%: +k10/2) |\n| 69–99 | k10 gorów i rykowiec lub ungor (20%: bestigor; 10%: centigor) |\n| 00 | 50% pomniejszy demon, 50% inny potwór |\n\nKażdy podwładny ma jedno rozwinięcie swojej profesji. Zamiast brakujących istot można użyć mutanta.",
+    "refs": [
+      { "src": "spaczenie2", "page": 218, "pageEnd": 219 }
+    ],
+    "see": ["spaczenie2-orszak-dary", "spaczenie2-nagrody-tabela"]
+  },
+  {
+    "id": "spaczenie2-wybrancy-chaosu",
+    "title": "Wybrańcy Chaosu i wybrańcy czterech bogów",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "nurgle", "slaanesh", "tzeentch", "kultura"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos", "khorne", "nurgle", "slaanesh", "tzeentch"],
+    "summary": "**Wybrańcy Chaosu** zaprzedali dusze Mrocznym Bogom, licząc na nadludzką moc i wyniesienie do rangi nieśmiertelnych sług. Najczęściej to ludzie, ale bywają też zwierzoludzie, Mroczne Elfy, a nawet krasnoludy. Nie zawsze są wojownikami: łaska może przyjść jako dar magii. Bogowie nie patrzą na urodzenie ani majątek, tylko na czyny.\n\nZaprzedanie się to akt woli, zwykle deklaracja oddania duszy i ciała konkretnemu bogu. Nie każdy kultysta, nawet oddający życie, zostaje zauważony: trzeba niezwykłego czynu lub wielkiego zła. Zauważony dostaje **Piętno Chaosu** i mutację, która równie dobrze może być utrapieniem.\n\n- **Khorne:** wojownicy sprawdzeni w wielu bitwach, z dwuręcznymi mieczami i maczugami, w pancerzach zdobionych czaszkami i trofeami. Sam ich widok budzi strach.\n- **Nurgle:** toczone robactwem, puchnące od zarazy ciała, żółtawa skóra, roje much. Pancerz trzyma rozkładające się ciało w całości; wybraniec zostawia za sobą ślad śluzu.\n- **Slaanesh:** nie wyrzekają się rozkoszy, podkreślają piękno zmutowanych ciał. Rzadko ruszają do boju, częściej toną w trwających tygodniami orgiach, z których uczestnicy bywają wynoszeni martwi. Napastnik pochwycony żywcem staje się nową zabawką.\n- **Tzeentch:** zbroje w krzykliwych barwach ze złotem i błękitem, owadzie, zaokrąglone płyty, fantazyjne hełmy, pióropusze. Trudno znaleźć dwóch podobnych.",
+    "refs": [
+      { "src": "spaczenie2", "page": 200, "pageEnd": 201 }
+    ],
+    "see": ["spaczenie2-profesje-wybrancow", "spaczenie2-laska-bogow"]
+  },
+  {
+    "id": "spaczenie2-laska-bogow",
+    "title": "Łaska bogów Chaosu – droga na Północ (relacja łowcy czarownic)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "kultyści", "mutacje", "zepsucie", "odgrywanie", "pustkowia"],
+    "places": ["pustkowia-chaosu", "imperium", "kislev"],
+    "groups": ["chaos", "kultysci-chaosu", "mutanci"],
+    "summary": "Rozważania łowcy czarownic **Silusa Helbrechta** o tym, kim są wybrańcy.\n\n- Zakazany owoc kusi mieszkańca Imperium; po pierwszym kroku idzie dalej z niewiedzy i żądzy. To nie usprawiedliwienie, ale wyjaśnia, czemu Wewnętrzny Wróg jest tak groźny. Wybrańcy zapłacili za ambicje straszną cenę: ciałami.\n- Pochodzą z wielu ras i stanów, najczęściej z ludów Pustkowi i Północy, ale potencjalny wybraniec siedzi w każdym. „Widzę jego oblicze w oczach każdego kultysty palonego na stosie”. Każde uleganie zachciankom to krok do zatracenia.\n- U barbarzyńców Północy wyprawa to zaszczyt i naturalny etap dojrzewania wojownika. Brama Chaosu kształtuje ich myśli; przed wyruszeniem szamani okaleczają i mordują setki niewolników.\n- Na Południu bywa to zaskoczeniem: weteran porzuca rodzinę i rusza za Kislev. Głupcy zdzierający pancerze i broń z poległych kultystów „tylko zajęli miejsce wroga”.\n- Najczęściej idą **mutanci**, uciekając przed inkwizycją po sławę i bezkarność.\n- Na Pustkowiach nie ma przyjaźni ani honoru: codzienna wojna band i armii mutantów, aż jeden wódz zjednoczy plemiona i poprowadzi hordę na południe. Większość ginie albo traci rozum i kształt; nielicznych czeka przemiana w demona.\n- Człowiek usprawiedliwia czyny „mniejszym złem” i „lepszą sprawą”: tak rodzi się przyszły sługa Ciemności.",
+    "refs": [
+      { "src": "spaczenie2", "page": 204, "pageEnd": 205 }
+    ],
+    "see": ["spaczenie2-wybrancy-chaosu"]
+  },
+  {
+    "id": "spaczenie2-czarnoksieznicy-chaosu",
+    "title": "Czarnoksiężnicy Chaosu – kim są i jak rosną w potęgę",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["chaos", "magia chaosu", "czarownicy", "kultura", "mutacje"],
+    "places": ["pustkowia-chaosu", "norska"],
+    "groups": ["chaos"],
+    "summary": "**Czarnoksiężnicy Chaosu** czerpią surową moc Wiatrów i kują z niej zaklęcia niszczące ciała i umysły. Każde zaklęcie Dhar przybliża mutację i obłęd.\n\n- Wielu to szamani i czarownicy plemion Północy, eksperymentujący od dziecka. Są też renegaci z Imperium i Południa, zniechęceni ograniczeniami Kolegiów albo zafascynowani demonologią; idą na północ, ku źródłu mocy. Uczą się sami, metodą prób i błędów; wielu ginie, nieliczni zachowują rozum.\n- W odróżnieniu od innych adeptów Czarnej Magii czerpią moc **wprost od boga**. Czarnoksiężnikami mogą być więc tylko wyznawcy Nurgla, Slaanesha i Tzeentcha; Khorne brzydzi się magią. Podobną drogę mogą przejść elfie wiedźmy z Naggaroth (bez wymogu mutacji i Nagród).\n- **Złowróż:** początkujący, błądzący po omacku; często szuka mistrza w bandzie.\n- **Tkacz zagłady:** okiełznał talent i musi zaprzedać duszę jednemu bogu; doradza wodzom.\n- **Duszołap:** zniekształcony, niemal bez dawnej tożsamości; złowróże i tkacze służą mu i znoszą poniżenie za strzęp wiedzy.\n- **Kataklizator:** pusta skorupa ożywiana mocą Chaosu; przyzywa i zniewala najsilniejsze demony, a każdy wódz hordy zabiega o jego pomoc.",
+    "refs": [
+      { "src": "spaczenie2", "page": 203, "pageEnd": 206 }
+    ],
+    "see": ["profesja-wojch-czarnoksieznik-chaosu", "spaczenie2-profesje-wybrancow"]
+  },
+  {
+    "id": "spaczenie2-profesje-wybrancow",
+    "title": "Profesje wybrańców Chaosu z 2 ed. a ścieżki 4 ed. (próg Nagród)",
+    "category": "profesje",
+    "kind": "zasada",
+    "tags": ["profesje", "chaos", "mutacje", "talenty"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos"],
+    "summary": "Profesje wybrańców z 2 ed. mają w 4 ed. odpowiedniki w dodatku fanowskim „Wojownicy Chaosu”, więc nie tworzymy nowych ścieżek. Z 2 ed. można zachować **próg Nagród Chaosu**: do awansu nie wystarczą PD, trzeba łaski boga.\n\n| Profesja 2 ed. | Wymóg 2 ed. | Ścieżka 4 ed. |\n|---|---|---|\n| Wojownik Chaosu | co najmniej 1 mutacja | Wojownik Chaosu |\n| Rycerz Chaosu | 1 Nagroda | Rycerz Chaosu |\n| Ulubieniec Chaosu | 2 Nagrody | wyższe Poziomy ścieżek wojowników |\n| Wybraniec Chaosu | 3 Nagrody | Wybraniec Chaosu |\n| Wywyższony wybraniec | 4, w tym Piętno | Wywyższony Bohater |\n| Złowróż | co najmniej 1 mutacja | Czarnoksiężnik Chaosu |\n| Tkacz zagłady | 1 Nagroda | Czarnoksiężnik Chaosu |\n| Duszołap | 2 Nagrody | Czarnoksiężnik Chaosu |\n| Kataklizator | 3 Nagrody | Czarnoksiężnik Chaosu |\n\nTalent 2 ed. **wybraniec Chaosu**: przy każdej mutacji rzuć dwa razy i wybierz wynik.\n\n**Różnica wobec 4 ed.:** dodatek „Wojownicy Chaosu” wymaga przy awansie wielkiego aktu spaczenia i daje szansę mutacji po ukończeniu Poziomu; nie liczy Nagród.",
+    "refs": [
+      { "src": "spaczenie2", "page": 201, "pageEnd": 206 }
+    ],
+    "see": ["profesja-wojch-wojownik-chaosu", "profesja-wojch-rycerz-chaosu", "profesja-wojch-czarnoksieznik-chaosu", "profesja-wojch-wywyzszony-bohater", "wojch-grajac-chaosem", "spaczenie2-nagrody-zdobywanie", "spaczenie2-demon-wywyzszony"]
+  },
+  {
+    "id": "spaczenie2-orszak-dary",
+    "title": "Dary dla podwładnych i prowadzenie świty",
+    "category": "zepsucie",
+    "kind": "zasada",
+    "tags": ["chaos", "mutacje", "tabele losowe", "porady mg", "przygody"],
+    "places": ["pustkowia-chaosu"],
+    "groups": ["chaos"],
+    "summary": "Czyny wodza spływają na świtę. Powtórzony Dar można oddać towarzyszowi. Dodatkowo, gdy wybraniec dostaje Dar, Nagrodę lub mutację, wybrany przez MG podwładny może dostać oznakę łaski (k100):\n\n| k100 | Efekt |\n|---|---|\n| 01–80 | mutacja z tabeli boga patrona |\n| 81–85 | Potęga Chaosu: S i Wt +k10 (osobno) |\n| 86–90 | przemiana w pomiot Chaosu |\n| 91–95 | trzy dodatkowe rzuty w tej tabeli |\n| 96–00 | Łaska boga: rzut w tabeli Nagród Chaosu |\n\n**Podwładni w grze.** Duża świta może przytłoczyć graczy; lepiej, by MG sam decydował o jej zachowaniu, a w większych starciach skupił się na bohaterach.\n\n**Bohaterowie w orszaku.** Drużyna może służyć wybrańcowi (BG lub BN; z BN kampanię prowadzi się łatwiej). Uwaga na spory, że łaska spada niesprawiedliwie – taki właśnie jest Chaos. Można też grać wybrańcem na zmianę albo uczynić wszystkich jego doradcami.",
+    "refs": [
+      { "src": "spaczenie2", "page": 218, "pageEnd": 219 }
+    ],
+    "see": ["spaczenie2-orszak", "spaczenie2-nagrody-tabela"]
+  }
+]

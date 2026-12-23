@@ -1,0 +1,572 @@
+[
+  {
+    "id": "spaczenie2-plujka",
+    "title": "Plujka",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia Prosta (Chaos)", "PZ": "0", "Zasięg": "8 m", "Cel": "1", "Czas": "k10 Rund", "Składnik": "rzygowiny trolla", "Oryginał 2 ed.": "wymagany poziom mocy 3" },
+    "summary": "Cel zdaje test Odporności albo zaczyna pluć żółcią: −10 Ogłady w kontaktach towarzyskich.",
+    "refs": [
+      { "src": "spaczenie2", "page": 260 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-iskra",
+    "title": "Iskra",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia Prosta (Chaos)", "PZ": "0", "Zasięg": "8 m", "Cel": "miejsce", "Czas": "Natychmiast", "Składnik": "popiół z wypalonej pochodni", "Oryginał 2 ed.": "wymagany poziom mocy 4" },
+    "summary": "Pstryknięcie posyła iskrę we wskazane miejsce. Nie rani, ale na łatwopalnym materiale po k10 Rundach wznieca ogień.",
+    "refs": [
+      { "src": "spaczenie2", "page": 260 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-zamroczenie",
+    "title": "Zamroczenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia Prosta (Chaos)", "PZ": "0", "Zasięg": "dotyk", "Cel": "1", "Czas": "k10 Rund", "Składnik": "pączek czarnego lotosu", "Oryginał 2 ed.": "wymagany poziom mocy 4" },
+    "summary": "Cel zdaje test Siły Woli albo ma −20 do wszystkich testów.",
+    "refs": [
+      { "src": "spaczenie2", "page": 260 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-jasne-wejrzenie",
+    "title": "Jasne wejrzenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia Prosta (Chaos)", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Bonus z Siły Woli ÷ 2 (w górę) godzin", "Składnik": "oko skazańca po 3 dniach na szubienicy", "Oryginał 2 ed.": "wymagany poziom mocy 6" },
+    "summary": "Oczy błyszczą zielono i widzisz w ciemności. Mając już tę zdolność, podwajasz jej zasięg.",
+    "refs": [
+      { "src": "spaczenie2", "page": 260 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-laska-patrona",
+    "title": "Łaska mrocznego patrona",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia Prosta (Chaos)", "PZ": "0", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Bonus z Siły Woli minut", "Składnik": "pół litra krwi dziecka", "Oryginał 2 ed.": "wymagany poziom mocy 6" },
+    "summary": "Demoniczna moc spływa na ciebie: +10 do wybranej Cechy.",
+    "refs": [
+      { "src": "spaczenie2", "page": 260 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-wspinacz",
+    "title": "Wspinacz",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia powszechna (2 ed.)", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Bonus z Siły Woli minut", "Składnik": "kropla kleju", "Oryginał 2 ed.": "wymagany poziom mocy 7" },
+    "summary": "Dłonie i stopy lepią się do każdej powierzchni: +20 do testów Wspinaczki (kto jej nie ma, liczy się jak wyszkolony).",
+    "refs": [
+      { "src": "spaczenie2", "page": 261 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-wstrzas",
+    "title": "Wstrząs",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia powszechna (2 ed.)", "PZ": "5", "Zasięg": "Rzucający", "Cel": "promień 3 m", "Czas": "Natychmiast", "Składnik": "kawałek pokruszonej skały", "Oryginał 2 ed.": "wymagany poziom mocy 8" },
+    "summary": "Ziemia drży. Wszyscy w promieniu (poza tobą) zdają test Zwinności albo zyskują Stan Powalenie.",
+    "refs": [
+      { "src": "spaczenie2", "page": 261 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-peta",
+    "title": "Pęta",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia powszechna (2 ed.)", "PZ": "5", "Zasięg": "12 m", "Cel": "1", "Czas": "Bonus z Siły Woli minut", "Składnik": "kawałek liny", "Oryginał 2 ed.": "wymagany poziom mocy 10" },
+    "summary": "Niewidzialne więzy zmuszają cel do upuszczenia wszystkiego, co trzyma. Akcją może spróbować je rozerwać testem Siły.",
+    "refs": [
+      { "src": "spaczenie2", "page": 261 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-palec-bozy",
+    "title": "Palec boży",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia powszechna (2 ed.)", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Bonus z Siły Woli minut", "Składnik": "palec kapłana Sigmara", "Oryginał 2 ed.": "wymagany poziom mocy 13" },
+    "summary": "Otaczasz się zasłoną z Wiatrów: +10 do testów przeciw mutacji Chaosu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 261 }
+    ],
+    "see": ["spaczenie2-natura-magii", "zaklecie-magiczna-ochrona"]
+  },
+  {
+    "id": "spaczenie2-powstrzymanie-mutacji",
+    "title": "Powstrzymanie mutacji",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Magia powszechna (2 ed.)", "PZ": "7", "Zasięg": "dotyk", "Cel": "1 mutant", "Czas": "Bonus z Siły Woli godzin", "Składnik": "mikstura lecznicza", "Oryginał 2 ed.": "wymagany poziom mocy 15" },
+    "summary": "Na czas zaklęcia objawy mutacji znikają. Cel może się oprzeć testem Siły Woli. Nie działa na demony ani na niezmutowanych.",
+    "refs": [
+      { "src": "spaczenie2", "page": 261 }
+    ],
+    "see": ["spaczenie2-natura-magii", "zaklecie-grim-stlumienie-mutacji"]
+  },
+  {
+    "id": "spaczenie2-wizja-meki",
+    "title": "Wizja męki",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tradycja Chaosu (2 ed.)", "PZ": "5", "Zasięg": "24 m", "Cel": "1", "Czas": "1 Runda", "Składnik": "niewielka maska", "Oryginał 2 ed.": "wymagany poziom mocy 7" },
+    "summary": "Piekielne wizje: test Siły Woli albo Stan Oszołomienie; po otrząśnięciu drugi test SW, porażka to 1 Punkt Zepsucia.",
+    "refs": [
+      { "src": "spaczenie2", "page": 262 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-laska-chaosu",
+    "title": "Łaska Chaosu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tradycja Chaosu (2 ed.)", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "6 Rund", "Składnik": "amulet z symbolem boga Chaosu", "Oryginał 2 ed.": "wymagany poziom mocy 9" },
+    "summary": "+10 do WW, Wytrzymałości, Siły Woli albo Ogłady (wybierasz jedną).",
+    "refs": [
+      { "src": "spaczenie2", "page": 262 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-palaca-krew",
+    "title": "Paląca krew",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tradycja Chaosu (2 ed.)", "PZ": "6", "Zasięg": "24 m", "Cel": "1", "Czas": "Natychmiast", "Składnik": "fiolka krwi demona", "Oryginał 2 ed.": "wymagany poziom mocy 13" },
+    "summary": "Plujesz żrącą krwią: magiczny pocisk o Obrażeniach +4. Liczba trafień: Bonus z Siły Woli ÷ 2 (w górę).",
+    "refs": [
+      { "src": "spaczenie2", "page": 262 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-pokusa-chaosu",
+    "title": "Pokusa Chaosu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tradycja Chaosu (2 ed.)", "PZ": "7", "Zasięg": "24 m", "Cel": "1", "Czas": "1 Runda", "Składnik": "zbezczeszczony święty symbol", "Oryginał 2 ed.": "wymagany poziom mocy 16" },
+    "summary": "Cel zdaje test Siły Woli albo w następnej turze wypełnia twoje polecenia. Nie działa na ożywieńców.",
+    "refs": [
+      { "src": "spaczenie2", "page": 262 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-dotyk-chaosu",
+    "title": "Dotyk Chaosu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tradycja Chaosu (2 ed.)", "PZ": "8", "Zasięg": "dotyk", "Cel": "1", "Czas": "Natychmiast", "Składnik": "róg zwierzoczłeka", "Oryginał 2 ed.": "wymagany poziom mocy 20" },
+    "summary": "Cel zdaje test Siły Woli albo natychmiast mutuje (losowa mutacja Chaosu); potem drugi test SW, porażka: Stan Oszołomienie na 1 Rundę. Nie działa na ożywieńców.",
+    "refs": [
+      { "src": "spaczenie2", "page": 262 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-welon-zepsucia",
+    "title": "Welon zepsucia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tradycja Chaosu (2 ed.)", "PZ": "8", "Zasięg": "36 m", "Cel": "promień 5 m", "Czas": "do udanych testów SW", "Składnik": "miecz wybrańca Chaosu", "Oryginał 2 ed.": "wymagany poziom mocy 24" },
+    "summary": "Chmura zepsucia: test Siły Woli albo utrata 1 punktu Żywotności (ignoruje Bonus z Wytrzymałości i Punkty Pancerza). Rany gniją: co Rundę −1 punkt, aż do udanego testu SW. Kto straci 2 lub więcej, zdaje test Odporności albo mutuje (ożywieńcy nie).",
+    "refs": [
+      { "src": "spaczenie2", "page": 262 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-grupa-demonow",
+    "title": "Przyzwanie grupy demonów",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["magowie", "chaos"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tradycja Chaosu (2 ed.)", "PZ": "8", "Zasięg": "12 m", "Cel": "Bonus z Siły Woli ÷ 2 demonów", "Czas": "k10 minut", "Składnik": "bijące serca sześciu humanoidów", "Oryginał 2 ed.": "wymagany poziom mocy 25" },
+    "summary": "Jak Przyzwanie pomniejszego demona, lecz przybywa ich tyle, ile wynosi połowa Bonusu z SW (w górę). Wyznawca boga przywołuje jego demony; o kontrolę testujesz Siłę Woli.",
+    "refs": [
+      { "src": "spaczenie2", "page": 262, "pageEnd": 263 }
+    ],
+    "see": ["spaczenie2-natura-magii", "zaklecie-przyzwanie-pomniejszego-demona"]
+  },
+  {
+    "id": "spaczenie2-radosne-oblicze",
+    "title": "Radosne oblicze",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["nurgle", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Nurgla", "PZ": "2", "Zasięg": "dotyk", "Cel": "1", "Czas": "Bonus z Siły Woli godzin lub do utraty punktu Żywotności", "Składnik": "pępowina martwego noworodka", "Oryginał 2 ed.": "wymagany poziom mocy 6" },
+    "summary": "Macki z dłoni przywierają do twarzy i maskują choroby, ubytki i przebarwienia. Z bliska zdrowie wygląda sztucznie: za różowe policzki, za równe zęby, niepokojący blask oczu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 263 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-plugawy-poslaniec",
+    "title": "Plugawy posłaniec",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["nurgle", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Nurgla", "PZ": "5", "Zasięg": "bez ograniczeń", "Cel": "wybrana postać", "Czas": "do dostarczenia", "Składnik": "garść ludzkich odchodów", "Oryginał 2 ed.": "wymagany poziom mocy 8" },
+    "summary": "Rój much w kształcie żabiej głowy niesie wiadomość do 25 słów (ok. 10 km/h), szepcze ją i włazi w otwory ciała adresata. Za pierwszym razem adresat zdaje test Siły Woli albo dostaje 1 Punkt Zepsucia.",
+    "refs": [
+      { "src": "spaczenie2", "page": 263 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-mgla-zepsucia",
+    "title": "Mgła zepsucia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["nurgle", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Nurgla", "PZ": "7", "Zasięg": "Rzucający", "Cel": "promień 5 m", "Czas": "Bonus z Siły Woli minut", "Składnik": "łzy zmarłego dziecka", "Oryginał 2 ed.": "wymagany poziom mocy 18" },
+    "summary": "Zielona mgła wokół ciebie: wszyscy w zasięgu (poza tobą) mają −20 do wszystkich testów.",
+    "refs": [
+      { "src": "spaczenie2", "page": 264 }
+    ],
+    "see": ["spaczenie2-natura-magii", "zaklecie-grim-miazmat-zarazy"]
+  },
+  {
+    "id": "spaczenie2-zarazliwy-dech",
+    "title": "Zaraźliwy dech",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["nurgle", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Nurgla", "PZ": "8", "Zasięg": "24 m", "Cel": "wszystkie żywe istoty", "Czas": "Natychmiast", "Składnik": "mózg wybrańca Nurgla", "Oryginał 2 ed.": "wymagany poziom mocy 25" },
+    "summary": "Wszyscy w zasięgu zapadają na chorobę (k100): 01–16 Febra, 17–32 Zgnilizna oczna, 33–48 Wrzodzienica, 49–64 Drżączka kostna, 65–80 Szara gorączka, 81–96 Zielona ospa, 97–00 Zgnilizna Nurgla. Choroby przebiegają normalnie.",
+    "refs": [
+      { "src": "spaczenie2", "page": 264 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-jest-nas-legion",
+    "title": "Jest nas legion…",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["nurgle", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Nurgla", "PZ": "10", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Bonus z Siły Woli ÷ 2 godzin; można przerwać", "Składnik": "narząd zmarłego na zarazę", "Oryginał 2 ed.": "wymagany poziom mocy 26" },
+    "summary": "Twoje ciało staje się człekokształtną chmurą much; ekwipunek spada. Latasz z normalną Szybkością, nie ranią cię broń niemagiczna ani zaklęcia (poza rozproszeniem i obszarowymi). Przeciśniesz się przez każdą szczelinę. Przybranie postaci w zbyt ciasnym miejscu zabija.",
+    "refs": [
+      { "src": "spaczenie2", "page": 264 }
+    ],
+    "see": ["spaczenie2-natura-magii", "zaklecie-grim-chmura-much"]
+  },
+  {
+    "id": "spaczenie2-przyplyw-natchnienia",
+    "title": "Przypływ natchnienia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["slaanesh", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Slaanesha", "PZ": "6", "Zasięg": "obok", "Cel": "1", "Czas": "Bonus z Siły Woli ÷ 2 (w górę) dni", "Składnik": "likier migdałowy", "Oryginał 2 ed.": "wymagany poziom mocy 11" },
+    "summary": "Migdałowy oddech budzi myśli o własnym geniuszu i wstyd za dotychczasowe porażki. Cel otrzymuje do jednego testu premię +10 za każdy punkt połowy Bonus z Siły Woli rzucającego.",
+    "refs": [
+      { "src": "spaczenie2", "page": 265 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-maska-pozadania",
+    "title": "Maska pożądania",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["slaanesh", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Slaanesha", "PZ": "6", "Zasięg": "dotyk", "Cel": "1", "Czas": "Bonus z Siły Woli godzin", "Składnik": "język ladacznicy", "Oryginał 2 ed.": "wymagany poziom mocy 14" },
+    "summary": "Różowa mgiełka podnieca, usuwa skutki przejedzenia, upicia i niewyspania i maskuje ślady zmęczenia oraz przemocy (nie leczy). +10 do testów Ogłady.",
+    "refs": [
+      { "src": "spaczenie2", "page": 265 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-rozkoszny-bol",
+    "title": "Rozkoszny ból",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["slaanesh", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Slaanesha", "PZ": "7", "Zasięg": "12 m", "Cel": "1", "Czas": "Bonus z Siły Woli minut", "Składnik": "kropla potu kochanka", "Oryginał 2 ed.": "wymagany poziom mocy 16" },
+    "summary": "Ból staje się rozkoszą, rozkosz cierpieniem (test SW pozwala się oprzeć). W każdej Rundzie, w której cel zada lub odniesie obrażenia, ma na 1 Rundę +10 do WW i Wytrzymałości.",
+    "refs": [
+      { "src": "spaczenie2", "page": 265 }
+    ],
+    "see": ["spaczenie2-natura-magii", "zaklecie-grim-perfumy-slaanesha"]
+  },
+  {
+    "id": "spaczenie2-zloty-blask",
+    "title": "Złoty blask",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["slaanesh", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Slaanesha", "PZ": "8", "Zasięg": "24 m, linia wzroku", "Cel": "1", "Czas": "do 3 udanych testów SW z rzędu", "Składnik": "ćwierć litra moczu", "Oryginał 2 ed.": "wymagany poziom mocy 21" },
+    "summary": "Złoty promień wypełnia cel błogością. Co Rundę musi zdać test Siły Woli, by cokolwiek zrobić; porażka: stoi rozmarzony. Trzy kolejne sukcesy zrywają czar.",
+    "refs": [
+      { "src": "spaczenie2", "page": 266 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-zaklecie-marionetka",
+    "title": "Marionetka",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["slaanesh", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Slaanesha", "PZ": "8", "Zasięg": "linia wzroku", "Cel": "1", "Czas": "Bonus z Siły Woli godzin", "Składnik": "kukiełka przedstawiająca cel", "Oryginał 2 ed.": "wymagany poziom mocy 22" },
+    "summary": "Cel zdaje Problematyczny (−10) test Siły Woli albo jego oczy przybierają twoją barwę i spełnia telepatyczne rozkazy, także atak na towarzyszy; możesz mówić jego ustami. Musisz go widzieć i co Rundę poświęcić Akcję, inaczej się uwalnia. Rozkaz bliski samobójstwu pozwala na nowy test SW. Po wszystkim ofiara czuje się zbrukana: test SW albo 2 Punkty Zepsucia.",
+    "refs": [
+      { "src": "spaczenie2", "page": 266 }
+    ],
+    "see": ["spaczenie2-natura-magii", "zaklecie-grim-piesn-uwodzenia"]
+  },
+  {
+    "id": "spaczenie2-klatwa-rozrostu",
+    "title": "Klątwa rozrostu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["slaanesh", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Slaanesha", "PZ": "8", "Zasięg": "24 m", "Cel": "1", "Czas": "do rozproszenia, przerwania lub śmierci", "Składnik": "odcięta kończyna w worku ze 144 pająkami", "Oryginał 2 ed.": "wymagany poziom mocy 25" },
+    "summary": "Trudny (−20) test Siły Woli albo ciało celu rozrasta się; jest Bezbronnym Celem i nie działa. Co Rundę k10:\n- **1–3:** zwał mięsa na 2 m w losową stronę; na drodze test Zwinności albo Stan Powalenie i przygniecenie (wydostanie: Problematyczny test Zwinności, po minucie duszenie);\n- **4–6:** macka k10×2 m; test Zwinności albo trafienie o Obrażeniach +3;\n- **7–8:** bez efektu;\n- **9–10:** ciało przesuwa się o k10×2 m.\nSkutki są trwałe; rozproszenie magii usuwa też wyrosłe części.",
+    "refs": [
+      { "src": "spaczenie2", "page": 266 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-przestraszenie-zwierzecia",
+    "title": "Przestraszenie zwierzęcia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "2", "Zasięg": "12 m", "Cel": "1 zwierzę", "Czas": "Bonus z Siły Woli minut lub do śmierci", "Składnik": "mocz wilka", "Oryginał 2 ed.": "wymagany poziom mocy 6" },
+    "summary": "Zwierzę zdaje test Siły Woli albo (k10): 1–2 ucieka na oślep; 3–4 pada i dygocze; 5–6 wpada w szał (np. zrzuca jeźdźca); 7–8 popuszcza i cuchnie (w 4 m test Odporności albo −10 do testów; k10÷2 Rund, potem rzuć ponownie); 9–10 umiera ze strachu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 267 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-plomienie-przeznaczenia",
+    "title": "Płomienie przeznaczenia",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Bonus z Siły Woli minut", "Składnik": "kawałek meteorytu", "Oryginał 2 ed.": "wymagany poziom mocy 7" },
+    "summary": "W płomieniach widać przyszłość: dopóki trwają, możesz przerzucić dowolny test (jeden raz).",
+    "refs": [
+      { "src": "spaczenie2", "page": 268 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-plomien-szalenstwa",
+    "title": "Płomień szaleństwa",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "5", "Zasięg": "48 m", "Cel": "1", "Czas": "Natychmiast", "Składnik": "płyn mózgowy szaleńca", "Oryginał 2 ed.": "wymagany poziom mocy 10" },
+    "summary": "Karmazynowy płomień (magiczny pocisk). Cel bez Punktów Zepsucia dostaje k10÷2. Cel z punktami traci k10÷2 i otrzymuje trafienie o Obrażeniach +1 (ignoruje Bonus z Wytrzymałości i Punkty Pancerza). Gdy straci wszystkie, znikają też choroby umysłu.",
+    "refs": [
+      { "src": "spaczenie2", "page": 268 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-zmiekczenie",
+    "title": "Zmiękczenie",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "6", "Zasięg": "dotyk", "Cel": "1 przedmiot do 2 m³", "Czas": "Bonus z Siły Woli minut", "Składnik": "odrobina wosku", "Oryginał 2 ed.": "wymagany poziom mocy 11" },
+    "summary": "Pierwszy dotknięty przedmiot mięknie: stal się wygina, szkło formuje na zimno, kamień jest jak glina. Zmiękczona broń się łamie; pancerz traci wszystkie PP i trafienie go niszczy. Skomplikowany kształt wymaga testu Zręczności lub Rzemiosła.",
+    "refs": [
+      { "src": "spaczenie2", "page": 268 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-rozowy-plomien",
+    "title": "Różowy płomień Tzeentcha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "7", "Zasięg": "6 m", "Cel": "1", "Czas": "Natychmiast", "Składnik": "płonąca strzała", "Oryginał 2 ed.": "wymagany poziom mocy 15" },
+    "summary": "Różowe ogniki: dwa trafienia magicznym pociskiem o Obrażeniach +4, ignorujące Punkty Pancerza.",
+    "refs": [
+      { "src": "spaczenie2", "page": 268 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-blogoslawienstwo-tzeentcha",
+    "title": "Błogosławieństwo Tzeentcha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "7", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "1 dzień", "Składnik": "palec czarodzieja", "Oryginał 2 ed.": "wymagany poziom mocy 18" },
+    "summary": "Rzuć k10. Nieparzysty: natychmiastowa losowa mutacja. Parzysty: przez czas trwania możesz rzucać jedno wybrane zaklęcie dowolnej Tradycji lub Dziedziny.",
+    "refs": [
+      { "src": "spaczenie2", "page": 268 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-niewolnik-chaosu",
+    "title": "Niewolnik Chaosu",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "7", "Zasięg": "48 m", "Cel": "1 żywa istota", "Czas": "Bonus z Siły Woli Rund", "Składnik": "garść piasku", "Oryginał 2 ed.": "wymagany poziom mocy 18" },
+    "summary": "Twój duch przejmuje cel (test SW pozwala się oprzeć), a ciało leży w letargu. Rozkaz bliski samobójstwu daje nowy test. Po zakończeniu ofiara zdaje Problematyczny (−10) test SW albo mutuje.",
+    "refs": [
+      { "src": "spaczenie2", "page": 268 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  },
+  {
+    "id": "spaczenie2-przemiana-tzeentcha",
+    "title": "Przemiana Tzeentcha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "7", "Zasięg": "12 m", "Cel": "1", "Czas": "Bonus z Siły Woli Rund", "Składnik": "serce mutanta", "Oryginał 2 ed.": "wymagany poziom mocy 18" },
+    "summary": "Przeciętny (+20) test Siły Woli albo cel pada (Bezbronny Cel) i przechodzi przemianę. Co Rundę Przeciętny (+20) test Odporności; każda porażka to mutacja ujawniająca się po czarze.",
+    "refs": [
+      { "src": "spaczenie2", "page": 268, "pageEnd": 269 }
+    ],
+    "see": ["spaczenie2-natura-magii", "zaklecie-grim-nadanie-blogoslawienstwa-odmienca"]
+  },
+  {
+    "id": "spaczenie2-pozoga-tzeentcha",
+    "title": "Pożoga Tzeentcha",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "8", "Zasięg": "24 m", "Cel": "promień 5 m", "Czas": "Natychmiast", "Składnik": "ognisko z kości 13 mutantów", "Oryginał 2 ed.": "wymagany poziom mocy 25" },
+    "summary": "Fioletowa eksplozja: 4 trafienia o Obrażeniach +4. Zabici spopielają się; po 2 Rundach z każdego popiołu powstaje różowy strachulec, który atakuje najbliższych, nie słucha cię i po k10 Rundach wraca do domeny.",
+    "refs": [
+      { "src": "spaczenie2", "page": 269 }
+    ],
+    "see": ["spaczenie2-natura-magii", "stwor-iwr-rozowy-strachulec"]
+  },
+  {
+    "id": "spaczenie2-wygnanie-smiertelnika",
+    "title": "Wygnanie śmiertelnika",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["czarowanie", "magiczne", "chaos"],
+    "places": [],
+    "groups": ["tzeentch", "magowie"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Tradycja": "Tzeentcha", "PZ": "10", "Zasięg": "6 m", "Cel": "1", "Czas": "Natychmiast", "Składnik": "oczy czarodzieja", "Oryginał 2 ed.": "wymagany poziom mocy 30" },
+    "summary": "Bardzo Trudny (−30) test Siły Woli albo dusza zostaje wyrwana z ciała i rzucona demonom Domeny; ciało umiera.",
+    "refs": [
+      { "src": "spaczenie2", "page": 269 }
+    ],
+    "see": ["spaczenie2-natura-magii"]
+  }
+]

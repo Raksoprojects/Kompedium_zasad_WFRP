@@ -1,6 +1,6 @@
 <script lang="ts">
   import { app, effectiveFor, user } from "../lib/app.svelte";
-  import { adventureOf, editionNote, editionOf, entryTier } from "../lib/resolve";
+  import { adventureOf, editionNote, editionOf, entryTier, sectionOf } from "../lib/resolve";
   import type { Entry } from "../lib/types";
   import AdventureBadge from "./AdventureBadge.svelte";
   import TierBadge from "./TierBadge.svelte";
@@ -36,9 +36,9 @@
     {#if adventure}<AdventureBadge name={adventure} spoiler={entry.spoiler} />
     {:else if entry.spoiler}<span class="chip warn" title="Sekrety MG – treść ukryta">spoiler</span>{/if}
     {#if tier !== "starsze"}<TierBadge {tier} />{/if}
-    {#if edition}<span class="chip warn" title={editionNote(entry, edition)}>{edition}</span>{/if}
+    {#if edition && sectionOf(entry, data) !== "4ed"}<span class="chip warn" title={editionNote(entry, edition)}>{edition}</span>{/if}
     {#if entry.kind && entry.kind !== "zasada"}<span class="chip kind">{data.taxonomy.kinds[entry.kind]}</span>{/if}
-    {#if srcShort}<span class="muted small">{srcShort} s. {src?.page}</span>{/if}
+    {#if srcShort}<span class="muted small">{srcShort}{edition ? ` (${edition})` : ""} s. {src?.page}</span>{/if}
     {#if compact && cat}<span class="chip">{cat.icon} {cat.label}</span>{/if}
     {#if entry.status === "opcjonalne"}<span class="chip">opcjonalne</span>{/if}
     {#if variants > 1}<span class="chip" title="Warianty tej zasady">⚖️ {variants}</span>{/if}
