@@ -1,0 +1,251 @@
+[
+  {
+    "id": "middenheim2-kanaly",
+    "title": "Kanały Middenheim po oblężeniu – wymiary, kraty, patrole",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["podziemia", "straż", "przemyt"],
+    "places": ["middenheim-podziemia"],
+    "groups": [],
+    "summary": "Kanały rozchodzą się promieniście od centrum i opadają ku zboczu Fauschlagu, gdzie ściekami wychodzą na zewnątrz. Wyloty zamykają ciężkie kraty, w pierwszych dniach oblężenia wzmocnione magicznie. Patrolowali je strażnicy, krasnoludzcy wojownicy podziemni i oddziały za karę (patrole niepopularne: „ktoś musi, ale nie ja”).\n\n- **Wymiary:** nurt ok. 1,5 m szerokości i 90 cm głębokości, chodniki po obu stronach po 60 cm; łukowe sklepienie od 1,5 m nad chodnikiem do 2,4 m nad ściekiem.\n- **Ciasnota:** wzrost powyżej 180 cm: −20 do Testów związanych z walką; 150–180 cm: −10; niżsi bez kar. Bez kar także szkoleni do walki w tunelach (tarczownicy, Talent Szczur Tunelowy).\n- **Smród:** przy pierwszym wejściu Trudny (−20) Test Odporności (Problematyczny (−10) z zasłoniętą twarzą, bez Testu ze szmatką w pachnidłach); porażka: −20 do Testów Int i SW.",
+    "refs": [
+      { "src": "middenheim2", "page": 29 },
+      { "src": "middenheim2", "page": 39 }
+    ],
+    "see": ["middenheim-podziemne-miasto", "middenheim2-kanaly-zagrozenia", "rs-tabela-niebezpieczenstw"]
+  },
+  {
+    "id": "middenheim2-kanaly-zagrozenia",
+    "title": "Zagrożenia w kanałach Middenheim – spotkania, gaz, pleśń, znaleziska",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["podziemia", "pułapki", "tabele losowe", "porady mg"],
+    "places": ["middenheim-podziemia"],
+    "groups": [],
+    "summary": "**Istoty:** ghule (żerują na wyrzucanych zwłokach), mutanci, olbrzymie szczury przy wyjściach (atakują tylko osaczone lub odpędzane od jedzenia), skaveny (np. jeden klanbrat na BG; przegrywając uciekają), zwierzoludzie z oddziałów posłanych w podziemia, nieświadomi końca oblężenia.\n\n**Gaz:** śmierdzi mocniej niż reszta kanału. Krasnoludy i postacie z Talentem Szczur Tunelowy mogą rozpoznać (Test Int), że jest palny. Chmura ma 2k10 m; z odsłoniętym ogniem szansa wybuchu rośnie o 10 % z każdym metrem. Wybuch: każdy w zasięgu traci 1 Żywotność (bez Wt i PP) i Test Odporności albo głuchnie na 1k10 minut. Nie tłumacz graczom, co to było.\n\n**Pleśń:** nadepnięcie grzybni: chmura zarodników 1k10 m; Test Odporności albo −5 do Odporności na godzinę.\n\n**Znaleziska:** but bez sznurowadeł, miedziak, złamana łyżka, ludzka kość udowa ze śladami zębów, zgięty sztylet, złoty pierścionek (3 zk), buteleczka „Uniwersalny Tonik Profesora Eberharta”, skórzany hełm, pusty plecak, święty symbol Ulryka, łom, pęknięty kilof.",
+    "refs": [
+      { "src": "middenheim2", "page": 39, "pageEnd": 40 }
+    ],
+    "see": ["rs-tabela-niebezpieczenstw", "middenheim2-kanaly"]
+  },
+  {
+    "id": "middenheim2-gorne-tunele",
+    "title": "Górne tunele Middenheim – piwnice, katakumby, tunele przemytnicze",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["podziemia", "cmentarze", "przemyt", "skarby"],
+    "places": ["middenheim-podziemia"],
+    "groups": [],
+    "summary": "Z kanałami łączy się sieć tuneli; większość wejść zawalono, nie wiadomo, czy wszystkie.\n\n- **Piwnice:** w bogatych domach rozległe, z rodzinnymi kryptami i skarbcami; zamożne krasnoludy mają wielkie podziemne siedziby pod niepozornymi domkami. Od wieków piwnice i tunele służą do interesów z dala od władz; bywały tam świątynie kultów Chaosu.\n- **Tunele przemytnicze:** najtrudniejsze do obrony; po każdym odkryciu i aresztowaniach powstają nowe odnogi. W oblężeniu **władcy półświatka** wystawili własne oddziały (stracić mogli tyle co graf); teraz z zapałem odkopują korytarze i wracają do interesów.",
+    "refs": [
+      { "src": "middenheim2", "page": 29, "pageEnd": 30 }
+    ],
+    "see": ["middenheim-podziemne-miasto", "middenheim2-morrspark", "middenheim2-katakumby"]
+  },
+  {
+    "id": "middenheim2-katakumby",
+    "title": "Katakumby pod Morrsparkiem",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["podziemia", "cmentarze", "kult morra", "nekromancja", "sekrety"],
+    "places": ["middenheim-podziemia"],
+    "groups": ["kult-morra"],
+    "summary": "Nekropolia od wieków rośnie **w dół**. Wejście: ukryta zapadnia w kaplicy Morra, schody do labiryntu z kryptami i ossariami. Dawniej cmentarz krasnoludów („powrót do dobrej skały”); gdy zabrakło miejsca na górze, kult Morra uzyskał część dla innych ras. Kapłani boją się, że jeden nekromanta mógłby tam powołać armię, więc istnienie katakumb znają tylko **kapłani Morra, krasnoludy i władcy miasta**. W oblężeniu przeszukano je: czysto.",
+    "refs": [
+      { "src": "middenheim2", "page": 29 }
+    ],
+    "see": ["middenheim2-morrspark", "middenheim2-gorne-tunele"]
+  },
+  {
+    "id": "middenheim2-podziemny-palac",
+    "title": "Pałac Podziemny Todbringerów – krypty, mennica, skarbiec",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["podziemia", "skarby", "szlachta", "sekrety"],
+    "places": ["middenheim-podziemia"],
+    "groups": [],
+    "summary": "Pod Middenpalazem: krypty pokoleń Todbringerów i wcześniejszych grafów, mennica miejska i skarbiec (także prywatna fortuna grafa). Najlepsze pułapki i magiczne zabezpieczenia; rytuały magów **Kolegium Złota** nadały skale twardość diamentu. Mówi się o potężnych duchach ziemi atakujących intruzów, zanim podejdą.\n\n**Plotka o spiralnym tunelu** do stóp skały: istniał, lecz jeden z pierwszych grafów z rodu kazał go zasypać i zespolić ze skałą. Sam pomysł, że graf mógłby się wymykać, obrażał honor rodu; praktyczniej: nikt nie miał się tędy wkraść do komnat.",
+    "refs": [
+      { "src": "middenheim2", "page": 30 }
+    ],
+    "see": ["middenheim2-dzielnica-palast", "middenheim-podziemne-miasto"]
+  },
+  {
+    "id": "middenheim2-undgrin",
+    "title": "Undgrin – middenheimska Pod-droga (Karak Grazhyakh)",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["krasnoludy", "podziemia", "sekrety"],
+    "places": ["middenheim-podziemia"],
+    "groups": ["krasnoludy"],
+    "summary": "Podziemna siedziba krasnoludów Wieży Grungniego, starsza niż ludzkie miasto, do dziś konserwowana przez potomków. W khazalidzie **Undgrin** („Pod-droga”), w środku krasnoludzkiego osiedla. Wejścia: kaplica Grungniego i komnata rady Gildii Inżynierów. O łączącym je tunelu wie większość krasnoludów; prawdziwe rozmiary znają tylko miejscowe klany i najbliżsi przyjaciele. Nie twierdza, choć z dumą i ironią mówią na nią **Karak Grazhyakh**, „Twierdza Wieży”. Sięga głębiej niż tunele połączone z powierzchnią; w oblężeniu jedno z najbezpieczniejszych miejsc (wpuszczenie choć jednego wroga byłoby hańbą).",
+    "refs": [
+      { "src": "middenheim2", "page": 30, "pageEnd": 31 }
+    ],
+    "see": ["middenheim2-kaplica-grungniego", "middenheim2-gildia-inzynierow", "middenheim2-krasnoludy-fauschlag"]
+  },
+  {
+    "id": "middenheim2-operacja-przewaga",
+    "title": "Skaveny pod Middenheim w oblężeniu i „Operacja Przewaga”",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["skaveni", "oblężenie", "spaczeń", "sekrety", "zaczepki-przygod"],
+    "places": ["middenheim-podziemia"],
+    "groups": [],
+    "summary": "Skaveny gnieżdżą się pod miastem od niepamiętnych czasów; władze to ukrywają. Przy marszu na miasto walczyły u boku Chaosu, potem działały na własną rękę i zaciekle broniły jaskiń w **sercu Fauschlagu**. W końcu odcięto tunele, a szczuroludzie nie próbowali się przebijać, co niepokoi.\n\n- Przy zabitym Szarym Proroku znaleziono papiery o wielkim przedsięwzięciu: z queekish mniej więcej „**Operacja Przewaga**”. Bez szczegółów.\n- Wróżenie magiczne rozbija się o barierę zakłóceń (dużo spaczenia).\n- Z oddziału zwiadu wrócił jeden: obłąkany, mutujący tak szybko, że go zabito. Bredził o **Wielkiej Półkuli** w ogromnej pieczarze strzeżonej przez legiony skavenów.\n- Po wycofaniu Chaosu wysłano tam oddziały specjalne i poszukiwaczy przygód; żadna ekipa nie wróciła.",
+    "refs": [
+      { "src": "middenheim2", "page": 30 }
+    ],
+    "see": ["middenheim-podziemne-miasto", "middenheim2-pod-ziemia"]
+  },
+  {
+    "id": "middenheim2-pod-ziemia",
+    "title": "Pod skałą: zwierzoludzie, dzikie zwierzęta, orły i Warrenburg",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["zwierzoludzie", "zwierzęta", "łowiectwo", "dzicz", "plotki"],
+    "places": ["middenheim", "middenheim-podziemia"],
+    "groups": [],
+    "summary": "- W Ulricsbergu od dawna żyją **zwierzoludzie**; zanim Khazrak Jednooki posłał tam zwiadowców, byli za słabi, by zagrozić, więc traktowano ich niemal jak miejską faunę (Pantery wzięły głowę zwierzoczłeka na odznakę). Po oblężeniu nastroje się zmieniły: niezależne grupy patrolują podnóże.\n- Lasów wokół skały nigdy nie oczyszczono: kamienisty grunt i miejskie ścieki. Najbliższa osada, nędzny **Warrenburg** przy zachodnim wiadukcie, zmieciony w oblężeniu.\n- U podnóża wielkie koty i niedźwiedzie; na półkach **orły**, także największe (chwytane żywcem, zwłaszcza pisklęta, warte więcej niż zabite).\n- **Plotki o skarbach w głębinach** to w większości mity, czasem przynęta złodziei: medycy i inni płacą dużo za świeże zwłoki.\n- W głębi mogą czaić się demony, kultyści Nurgla (brak wody, głód i tłumy uchodźców to dla nich dar) i inni korzystający z nieobecności armii.",
+    "refs": [
+      { "src": "middenheim2", "page": 31, "pageEnd": 32 }
+    ],
+    "see": ["middenheim2-pomysly-przygod", "middenheim2-operacja-przewaga"]
+  },
+  {
+    "id": "middenheim2-wojna-gangow",
+    "title": "Wojna gangów po oblężeniu i półświatek Middenheim",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["gangi", "przestępczość", "plotki", "zaczepki-przygod"],
+    "places": ["middenheim"],
+    "groups": [],
+    "summary": "- Przesiedleńcy ze zburzonego Starego Kwartału wchodzą na teren gangów Ostwaldu. Obie strony werbują w obozie uchodźców w Grünparku i szykują decydujące starcie o to, kto będzie kierował światem przestępczym.\n- Neutralne miejsca rozmów: „Ostatnia Kropla” i „Schronienie Robotnika”.\n- Książęta zbrodni od dawna mają układy ze strażą i uważają interesy za ważniejsze niż godzina policyjna: nocą trójki i czwórki reketerów zbierają haracze. Niezaczepione ignorują obcych; świadek przestępstwa zyskuje potężnych wrogów.",
+    "refs": [
+      { "src": "middenheim2", "page": 19, "pageEnd": 20 },
+      { "src": "middenheim2", "page": 26 },
+      { "src": "middenheim2", "page": 80 }
+    ],
+    "see": ["middenheim2-ostwald", "middenheim2-grunpark", "middenheim2-schronienie", "middenheim2-ostatnia-kropla", "zslp-przestepczosc-zorganizowana"]
+  },
+  {
+    "id": "middenheim2-jadeitowe-berlo",
+    "title": "Powstanie Jadeitowego Berła (oblężenie Middenheim)",
+    "category": "lore",
+    "kind": "organizacja",
+    "spoiler": false,
+    "tags": ["slaanesh", "kulty", "historia", "demony"],
+    "places": ["middenheim-neumarkt"],
+    "groups": ["slaanesh", "kultysci-chaosu"],
+    "summary": "Sekta Slaanesha złożona z bogatych próżniaków; chcieli tylko spokojnie zaspokajać zachcianki, bez ambicji Purpurowej Dłoni. Gdy wojownicy **Styrkaara** atakowali południowy wiadukt, wódz skusił ich obietnicą niewyobrażalnych rozkoszy, by wyrżnęli obrońców od środka.\n\nW „Upadłym Rycerzu” przyzwali **demonetki**, by otworzyć bramę Południową. Kapłani sekty byli za słabi, demony rozbiegły się po dzielnicy Wschodniej, wprost na najsilniej broniony odcinek; magowie i kapłani Ulryka wycięli je w pień. Ocalałych kultystów stracono, lokal zrównano z ziemią.\n\n**Różnica wobec 4 ed.:** w Rogatym Szczurze Jadeitowe Berło nadal działa w mieście.",
+    "refs": [
+      { "src": "middenheim2", "page": 22 },
+      { "src": "middenheim2", "page": 57 }
+    ],
+    "see": ["bn-rs-jadeitowe-berlo", "middenheim2-upadly-rycerz", "spaczenie2-sybaryci"]
+  },
+  {
+    "id": "middenheim2-purpurowa-dlon",
+    "title": "Purpurowa Dłoń w Middenheim po zamachu – rozbite komórki",
+    "category": "lore",
+    "kind": "organizacja",
+    "spoiler": false,
+    "tags": ["tzeentch", "kulty", "kultyści"],
+    "places": ["middenheim"],
+    "groups": ["tzeentch", "kultysci-chaosu"],
+    "summary": "Kilka lat temu kult zdobył wpływy wśród urzędników i na dworze grafa i niemal go zabił. Po obławie uznano, że niedobitki uciekły. W rzeczywistości zostały rozproszone, zdezorganizowane komórki, które nie ujawniły się w oblężeniu i postawiły na przetrwanie (Tzeentch jest cierpliwy). Komórka nie zna innych: przesłuchaniem nie dojdzie się dalej.\n\n- Znaki: wytatuowany symbol Tzeentcha na wnętrzu jednej dłoni, purpurowa dłoń na drugiej.\n- Członkostwo bywa rodzinne (mentorzy z krewnych), przywódca komórki może nie wiedzieć, co stało się z wprowadzającym.",
+    "refs": [
+      { "src": "middenheim2", "page": 22 },
+      { "src": "middenheim2", "page": 57 },
+      { "src": "middenheim2", "page": 62 }
+    ],
+    "see": ["altdorf-kult-purpurowa-dlon", "iwr-dziewiecioro-oczu", "rs-wrogie-frakcje"]
+  },
+  {
+    "id": "middenheim2-karmazynowa-czaszka",
+    "title": "Karmazynowa Czaszka w Middenheim (2522) – Liebnitz i splugawione Bractwo",
+    "category": "lore",
+    "kind": "organizacja",
+    "spoiler": true,
+    "tags": ["chaos", "kulty", "kultyści", "ulryk"],
+    "places": ["middenheim"],
+    "groups": ["khorne", "kultysci-chaosu"],
+    "summary": "Uzupełnienie ogólnego opisu kultu, wersja z Popiołów.\n\n- Głową kultu w Middenheim jest **Klaus Liebnitz**, pełniący obowiązki arcykapłana Ulryka. Wie o tym tylko kilku kultystów.\n- Należy do niego kilku wysoko postawionych wyznawców Ulryka; część sądzi, że to wyjątkowo wojowniczy odłam kultu Boga-Wilka, nie kult Chaosu.\n- Kilka lat temu subtelny khornita wszedł do **Bractwa Topora**, grając na wojowniczości i niechęci do Sigmara. Najkrwawszych zwerbowano, pielęgnowano ich skłonności i poddano „tajemnej inicjacji”, którą nieświadomie oddali duszę Khornowi.\n- Kult korzysta ze skaveńskich agentów z klanu Eshin (informacje, kradzieże, zabójstwa).\n- Kryjówka przy bramie Północnej: piwnica gospody „Pod Mieczem i Korbaczem”. Znak: czerwona, zakrwawiona czaszka.\n- Liebnitz po przejściu na Chaos stracił moc kapłańską, co skrzętnie ukrywa.\n\n**Różnica wobec „Księgi Spaczenia”:** tam przywódcą kultu jest Borys Eicherman.",
+    "refs": [
+      { "src": "middenheim2", "page": 40 },
+      { "src": "middenheim2", "page": 59 }
+    ],
+    "see": ["spaczenie2-karmazynowa-czaszka", "middenheim2-bractwo-topora", "middenheim2-liebnitz"]
+  },
+  {
+    "id": "middenheim2-bractwo-topora",
+    "title": "Bractwo Topora – elitarne stowarzyszenie Gwardii Teutogenów",
+    "category": "religia",
+    "kind": "organizacja",
+    "spoiler": false,
+    "tags": ["ulryk", "wojsko", "zakony"],
+    "places": ["middenheim"],
+    "groups": ["kult-ulryka"],
+    "summary": "Elita w strukturach **Gwardii Teutogenów**, starsza niż narodziny Sigmara: kiedyś skupiała najlepszych teutogeńskich wojowników, po zjednoczeniu plemion została strażą teutogeńskich wodzów. Przyjmują tylko wojowników **czystej teutogeńskiej krwi**, sprawnych i bezwarunkowo wiernych Ulrykowi. Większość jest wroga Sigmarowi, więc Imperium patrzy na nich podejrzliwie; w Middenheim cieszą się powszechnym szacunkiem.\n\nZnak: wisior z wilczym łbem na skrzyżowanych toporach. Rozpoznanie: Bardzo Trudny (−30) Test Wiedzy (Imperium), dla ulrykanina Trudny (−20).",
+    "refs": [
+      { "src": "middenheim2", "page": 59 }
+    ],
+    "see": ["middenheim2-zakony", "middenheim2-karmazynowa-czaszka"]
+  },
+  {
+    "id": "middenheim2-ordo-fidelis",
+    "title": "Ordo Fidelis – pochówek Kroena i zwyczaje",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["łowcy czarownic", "sigmar", "sekrety"],
+    "places": ["middenheim"],
+    "groups": ["lowcy-czarownic", "kult-sigmara"],
+    "summary": "Uzupełnienie opisu zakonu.\n\n- Członkowie noszą niemagiczne amulety ze znakiem (skrzyżowane miecz i młot na tle komety, litery O i F); ten sam kładą na nagrobkach poległych.\n- Znak na nagrobku rozpozna się Bardzo Trudnym (−30) Testem Int albo Trudnym (−20) Testem Wiedzy (Teologia).\n- Upominają się o zwłoki towarzyszy bez podawania nazwisk, płacą złotem za pełny obrządek i zostają do końca.\n- Skonfiskowane przedmioty kultowe zgodnie z procedurą odnoszą dalej sami.\n- Na pytania odpowiadają wymijająco; nie przypisują sobie zasług i proszą, by o nich nie mówić. Nie wchodzą chętnie do świątyni Ulryka.",
+    "refs": [
+      { "src": "middenheim2", "page": 38 },
+      { "src": "middenheim2", "page": 52, "pageEnd": 55 }
+    ],
+    "see": ["spaczenie2-ordo-fidelis", "middenheim2-hoffer", "middenheim2-bauer"]
+  },
+  {
+    "id": "middenheim2-relacje-sigmar-ulryk",
+    "title": "Sigmaryci w Middenheim – pozycja Wielkiego Kanonika i groźba wojny religijnej",
+    "category": "religia",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["sigmar", "ulryk", "polityka", "religia"],
+    "places": ["middenheim"],
+    "groups": [],
+    "summary": "- Middenheim to centrum kultu Ulryka; głowa konkurencyjnej świątyni działa praktycznie na terytorium wroga. Stanowisko dostają tylko ci, którzy sprawdzili się niżej; w niektórych kręgach uchodzi za pierwsze po Wielkim Teogoniście.\n- Proces sigmaryty za kontakty z Chaosem to okazja, by uderzyć w cały kult.\n- Upadek świątyni Sigmara byłby sygnałem dla ulrykan w Middenlandzie i na północy, by zwrócić się przeciw sigmaryckim sąsiadom. Imperator i Wielki Teogonista musieliby zareagować: wojna domowa, gdy niedobitki Archaona wciąż grasują.",
+    "refs": [
+      { "src": "middenheim2", "page": 6 },
+      { "src": "middenheim2", "page": 68, "pageEnd": 69 }
+    ],
+    "see": ["middenheim2-stolz", "middenheim2-swiatynia-sigmara", "sigmar2-rel-ulryk-kryzys"]
+  },
+  {
+    "id": "middenheim2-pomysly-przygod",
+    "title": "Zaczepki przygód w Middenheim po oblężeniu (6 pomysłów)",
+    "category": "lore",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["zaczepki-przygod", "porady mg", "miasta"],
+    "places": ["middenheim"],
+    "groups": [],
+    "summary": "- **Rzeźnia Fleischera:** w ruinach kręcą się dziwne istoty. Co spotkało tych, którzy byli na tyle głupi, by zjeść odłamki pocisku z działa piekielnego?\n- **Konie dla „Biegnącego Wilka”:** ochrona wysłannika na północ i przeprowadzenie zwierząt przez ziemie pełne niedobitków.\n- **Gadająca maskotka Panter:** głowa zwierzoczłeka przemówiła, z kompleksu zakonnego uciekły trzy wielkie dziki, zaginęło trzech rycerzy. Mówią, że to szaman zaklął ich w zwierzęta; trzeba odnaleźć jego kości i połączyć głowę z tułowiem.\n- **Spiżarnia Fanamisa:** kilka dni drogi stąd stoi tabor imperialny, a elf zna niziołka od kwatermistrza. „Imperator nie zapłacze” po kilku delikatesach. (Najlepiej z niziołkiem w drużynie.)\n- **Skradzione księgi** z Collegium Theologica: książę złodziei, poniżony uczony czy mag-renegat? Uczelnia chce załatwić rzecz po cichu.\n- **Zaginiony Bretończyk:** giermek szuka rycerza, który bronił miasta; ciała nie ma. Zabrały go elfy z lasu czy łupieżcy Chaosu? Rodzina będzie wdzięczna, zwłaszcza jeśli wróci żywy.",
+    "refs": [
+      { "src": "middenheim2", "page": 32 }
+    ],
+    "see": ["middenheim2-rzeznia-fleischera", "middenheim2-zamkowa-skala", "middenheim2-zniwiarska-ges", "middenheim2-collegium"]
+  }
+]
