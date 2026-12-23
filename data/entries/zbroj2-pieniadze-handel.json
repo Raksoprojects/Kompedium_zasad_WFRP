@@ -1,0 +1,589 @@
+[
+  {
+    "id": "zbroj2-falszowanie-monet",
+    "title": "Warsztat fałszerza – sztance, surowiec i wprowadzanie monet do obiegu",
+    "category": "zakupy",
+    "kind": "zasada",
+    "tags": [
+      "fałszerstwo",
+      "pieniądze",
+      "przestępstwo",
+      "rzemiosło"
+    ],
+    "places": [
+      "imperium"
+    ],
+    "groups": [],
+    "summary": "Uzupełnienie zasad fałszerstwa 4 ed. o szczegóły warsztatowe. Fałszerstwa to poważny kłopot gospodarki Imperium, a źródła praktycznie nie da się wytropić. **Skrawkarze** spiłowują brzegi oficjalnych monet, inni przetapiają je z domieszkami; bierze się za to wielu metalurgów, złotników i kupców.\n\n- **Sztanca** jest najważniejsza. Dojście do kogoś, kto ją ma: **Bardzo Trudny (−30) Test Plotkowania** i łapówka. Zdolny rzemieślnik może ją wykonać sam: **Trudny (−20) Test Rzemiosła (Sztuka)**. Potrzebny też piec i warsztat metalurgiczny. Do wzoru obu stron często wynajmuje się pomocników; moneta bez właściwego awersu i rewersu jest rozpoznawana od razu.\n- **Surowiec:** z jednej prawdziwej monety wychodzi **do 4 fałszywek**; co najmniej czwarta część musi być właściwym kruszcem, by zgadzały się barwa i waga.\n- **Produkcja:** do **50 monet dziennie**, **Problematyczny (−10) Test Rzemiosła (Kowalstwo)**. Przy porażce od 50 (planu) odejmij różnicę między rzutem a zmodyfikowaną wartością testową.\n- **Obieg:** każda transakcja wymaga Testu Charyzmy. Ta sama moneta jest coraz bardziej ryzykowna: Przeciętny (+20), potem Wymagający (+0), Problematyczny (−10), Trudny (−20). Moneta z innym wzorem niż oryginał jest jeszcze trudniejsza do opchnięcia.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 9,
+        "pageEnd": 10
+      }
+    ],
+    "see": [
+      "zakupy-falszerstwo",
+      "sigmar2-zaw-falszerze"
+    ],
+    "facts": {
+      "Edycja": "Konwersja z 2 ed.",
+      "Oryginał 2 ed.": "plotkowanie −30, rzemiosło (sztuka) −20, kowalstwo −10; obieg: od +10, coraz trudniej do −20"
+    }
+  },
+  {
+    "id": "zbroj2-dochody",
+    "title": "Roczne dochody w Starym Świecie (tło, 2 ed.)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": [
+      "dochód",
+      "pieniądze",
+      "ekonomia"
+    ],
+    "places": [
+      "stary-swiat"
+    ],
+    "groups": [],
+    "summary": "Zwyczajowe stawki według starszej edycji, **przed lokalnymi podatkami**. Traktuj je jako tło (kto jest bogaty, kto biedny); zarobki Bohaterów w 4 ed. wynikają ze Statusu.\n\n| Zajęcie | Rocznie (zk) | Miesięcznie (s) | Tygodniowo (p) | Dziennie (p) |\n|---|---|---|---|---|\n| Chłop | 9–15 | 15–25 | 45–75 | 7–12 |\n| Bogaty chłop | 15–25 | 25–45 | 75–135 | 12–22 |\n| Karczmarz | 20–30 | 35–50 | 105–150 | 17–25 |\n| Miejski kramarz | 20–40 | 35–65 | 105–195 | 17–32 |\n| Najemnik | 20–50 | 35–80 | 105–240 | 17–40 |\n| Zdolny rzemieślnik | 25–80 | 40–135 | 120–400 | 20–66 |\n| Paser | 30–100 | 50–165 | 150–495 | 25–82 |\n| Medyk | 40–150 | 65–250 | 195–750 | 32–125 |\n| Mistrz rzemiosła | 150–500 | 250–835 | 750–2505 | 125–420 |\n| Szlachcic | 250–500 | 415–835 | 1245–2505 | 210–420 |\n| Arcymag | 300–800 | 500–1350 | 1500–4050 | 250–675 |\n| Arystokrata | 1000+ | 1700+ | 5100+ | 850+ |\n\nMonet w obiegu jest mało: większość transakcji (zwłaszcza na wsi i w biednych dzielnicach, gdzie tak płaci się też za pracę) to barter. Pieniądzem rozliczają się głównie kupcy, szlachta, rzemieślnicy i warstwy wyższe. Zamożność na wsi mierzy się zapasami żywności, odzieżą i domem.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 6,
+        "pageEnd": 7
+      }
+    ],
+    "see": [
+      "zakupy-koszty-utrzymania",
+      "zakupy-pieniadze"
+    ]
+  },
+  {
+    "id": "zbroj2-monety-imperium",
+    "title": "Monety Imperium – przezwiska i wizerunki prowincji",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "pieniądze",
+      "geografia"
+    ],
+    "places": [
+      "imperium",
+      "altdorf",
+      "hochland",
+      "kraina-zgromadzenia",
+      "middenheim",
+      "nuln",
+      "ostland",
+      "stirland",
+      "talabheim",
+      "wissenland",
+      "marienburg"
+    ],
+    "groups": [],
+    "summary": "Monety imperialne to najczęstszy pieniądz Starego Świata. Muszą trzymać wymogi wagi i kruszcu zapisane w dokumentach przechowywanych w Nuln, ale nawet jedna mennica bije różne wzory. Na awersie widnieje aktualny Elektor prowincji.\n\n**Przezwiska:** korony to „gelt” (Północ) lub „marki” (całe Imperium); szylingi to „błyszczyki” (ulicznicy, złodzieje) lub „szlam” (chłopi); pensy to „szrapnele” (żołnierze) lub „brzęki” (mieszczanie).\n\n- **Marienburg:** korony zwane **gilderami** biją gildie kupieckie, z popiersiem mistrza gildii; każda zmiana mistrza zmienia wzór.\n- **Altdorf:** zakapturzony kościotrup z kosą (triumf nad von Carsteinami, miasto dwukrotnie oblegane), czasem kroczący gryf (wierność Imperatorowi), najczęściej sam Imperator. Przezwiska „karły”, u złodziei „błyski”.\n- **Hochland:** róg myśliwski i łuk; na nowszych skrzyżowane łuk i muszkiet hochlandzki; na drobnych jeleń, niedźwiedź, gronostaj.\n- **Kraina Zgromadzenia:** pieniądz imperialny, ale własne srebrniki z kogutem.\n- **Middenheim:** biegnący wilk (cześć dla Ulryka), na szylingach czasem twierdza o czterech bramach lub klucz (pamięć strażników broniących miasta).\n- **Nuln:** wielki most albo działa; na koronach Imperator, na rewersie godło Akademii Artylerii.\n- **Ostland:** głowa byka (upór i solidność), czasem Smoczy Łuk, dziedziczny skarb władców.\n- **Stirland:** na srebrnych monetach bezimienna dziś wojownicza królowa z czasów Sigmara, poległa na Przełęczy Czarnego Ognia; jej syn był pierwszym Elektorem.\n- **Talabheim:** stylizowana rzeka Talabek (święta dla mieszkańców), na pensach poroże lub rogate drzewo (dawni bogowie), na koronach kometa o dwóch ogonach (miasto w kraterze, więź z Sigmarem).\n- **Wissenland:** słońce przejęte po dawnym Sollandzie, jako przestroga płynąca z jego upadku. Na południu mówi się o krainie, „gdzie nie docierają promienie słoneczne”.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 6,
+        "pageEnd": 8
+      }
+    ],
+    "see": [
+      "zakupy-pieniadze",
+      "zbroj2-monety-obce"
+    ]
+  },
+  {
+    "id": "zbroj2-monety-obce",
+    "title": "Monety innych krain i ras – Bretonia, Estalia, Kislev, Norska, Tilea, krasnoludy, elfy",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "pieniądze",
+      "geografia",
+      "kultura"
+    ],
+    "places": [
+      "bretonnia",
+      "estalia",
+      "kislev",
+      "norska",
+      "tilea",
+      "ksiestwa-graniczne",
+      "arabia",
+      "kataj",
+      "lustria"
+    ],
+    "groups": [
+      "krasnoludy",
+      "wysokie-elfy",
+      "lesne-elfy"
+    ],
+    "summary": "- **Bretonia:** proste, eleganckie. Złote **ecu** (wymiar korony) z Gilles’em le Breton, srebrny **denar** z jego herbem i datą śmierci, brązowy **pens** z herbem jednego z 14 rodów książęcych.\n- **Estalia:** wagowo jak imperialne. Złote **excelente** (zamek na wzgórzu, godło władcy królestwa), srebrny **real** (ryba, data emisji), miedziane **duro** (waga kupiecka, chorągiew Królestw).\n- **Kislev:** doskonałej jakości. Złoty **dukat** z nowym wzorem na każdą koronację (rewers zawsze z pałacem), srebrna **denga** z carycą Katarzyną, miedziane **pulo** (niedźwiedź i orzeł). Mówi się, że sztance pochodzą z krasnoludzkich twierdz. Trafiają się też stalowe monety z Kataju, cenione za osobliwość.\n- **Księstwa Graniczne:** brak własnej waluty, bierze się każdy pieniądz.\n- **Norska:** rzadko biją monety, używają złupionych. Srebrne **sceattas** (król i pierścień runów), brązowe **fennigi** (cztery runy: siła, odwaga, śmierć, zwycięstwo). Złoto przetapiają na biżuterię. Nie znają kursów, każda obca moneta jest im równa.\n- **Tilea:** każde miasto-państwo bije własne, o bardzo różnej jakości, stąd rzadko uznawane za granicą. Nazwy imperialne; korony z książętami, dożami lub mistrzami gildii i wagą kupiecką, na szylingach statek lub balista. Krasnoludzcy kupcy z zasady ich nie przyjmują (w twierdzach Tileańczycy płacą monetą imperialną lub kruszcem).\n- **Krasnoludy:** system imperialny, monety doskonałe i bogato zdobione. Na złotej **Księga Krzywd**, na pozostałych znaki klanów i data, czasem górskie szczyty. Zwą je od kruszcu: złocisze, srebrniki, miedziaki.\n- **Elfy:** biją monety do handlu z obcymi (między sobą wolą wymianę), bez motywów wojennych. Leśne: liście (dąb na złotych, klon na srebrnych, brzoza, leszczyna, drzewa owocowe na drobnych). Wysokie: wieże, zamki, świątynie, czasem smoki i pegazy; złote zwą się **suwerenami**.\n- **Arabia:** w Tilei, Estalii i Księstwach: złote ze skrzyżowanymi szablami, srebrne z rumakami, brązowe z półksiężycem.\n- **Kataj:** monety z dziwnymi stworami, niektóre z otworem do nizania na rzemyk.\n- **Lustria:** na rynki Południa trafiają samorodki złota o czerwonawym odcieniu, szybko przetapiane.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 6,
+        "pageEnd": 9
+      }
+    ],
+    "see": [
+      "zakupy-pieniadze",
+      "zbroj2-monety-imperium",
+      "zbroj2-kurs-wymiany"
+    ]
+  },
+  {
+    "id": "zbroj2-kurs-wymiany",
+    "title": "Kursy wymiany walut",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": [
+      "pieniądze",
+      "handel",
+      "ekonomia"
+    ],
+    "places": [
+      "stary-swiat"
+    ],
+    "groups": [],
+    "summary": "Obcy pieniądz bywa wart mniej: działają uprzedzenia, brak wykształcenia i mennice „zanieczyszczające” kruszec cyną i żelazem. Władcy ustalają własne kursy, co daje pole do spekulacji.\n\nWiersz to waluta, kolumna to kraina, w której się nią płaci.\n\n| Pieniądz | Bretonia | Estalia | Imperium | Kislev | Norska | Tilea | Krasnoludy | Elfy | Arabia |\n|---|---|---|---|---|---|---|---|---|---|\n| bretoński | – | +10% | +5% | +10% | +0% | −20% | −10% | +5% | +10% |\n| estalijski | −10% | – | −5% | −10% | +0% | −10% | −20% | +0% | +0% |\n| imperialny | −5% | +5% | – | +10% | +0% | −15% | −15% | +0% | +5% |\n| kislevski | −10% | +10% | −5% | – | +0% | +0% | −10% | −5% | −10% |\n| norsmeński | −30% | −10% | −20% | −5% | – | −5% | −20% | −10% | +0% |\n| tileański | −50% | −20% | −30% | −10% | +0% | – | nie przyjmują | −20% | −10% |\n| krasnoludzki | +20% | +40% | +30% | +40% | +0% | +50% | – | +0% | +20% |\n| elfi | −5% | +5% | +0% | +5% | +0% | +20% | +0% | – | +5% |\n| arabski | −10% | +0% | −5% | +10% | +0% | −10% | −20% | −5% | – |",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 9
+      }
+    ],
+    "see": [
+      "zbroj2-monety-obce",
+      "zakupy-pieniadze"
+    ]
+  },
+  {
+    "id": "zbroj2-barter-w-praktyce",
+    "title": "Barter w Starym Świecie – jak naprawdę się wymienia",
+    "category": "zakupy",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "ekonomia",
+      "pieniądze"
+    ],
+    "places": [
+      "stary-swiat"
+    ],
+    "groups": [],
+    "summary": "Barter rządzi na wsi, w biednych dzielnicach, wśród łowców, leśników, tropicieli, elfów i ludów mniej cywilizowanych. Młynarz bierze część ziarna za przemiał, rzeźnik część mięsa za rozbiór, garncarz daje komplet garnków za worek mąki. W dziczy dobra broń i mocne buty są warte więcej niż pękata sakiewka.\n\n- O wartości decyduje lokalna **podaż i popyt**, nie cennik. Kociołek służy latami, mięso raz, więc kociołek wart jest kilkanaście porcji; w czasie głodu garncarz i kowal oddadzą kilka kompletów garnków za jedną porcję.\n- Dla głodnego jedzenie jest niemal bezcenne, a miecz w mieście słynącym z broni prawie bezwartościowy.\n- **Usługi** też się wymienia: za dzień pracy przeciętny rzemieślnik liczy na pełne wyżywienie i nocleg, w dużym mieście z konkurencją nawet na jeden tylko posiłek dziennie.\n\nMechanikę wymiany według dostępności podaje 4 ed.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 10
+      }
+    ],
+    "see": [
+      "zakupy-wymiana",
+      "zbroj2-dochody"
+    ]
+  },
+  {
+    "id": "zbroj2-hierarchia-kupcow",
+    "title": "Kupcy Starego Świata – od domokrążcy do Wielkich Rodów",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "ekonomia",
+      "gildie",
+      "karawany"
+    ],
+    "places": [
+      "stary-swiat",
+      "imperium"
+    ],
+    "groups": [],
+    "summary": "Droga towaru: chłopi, łowcy i górnicy (np. z Gór Środkowych) dostarczają surowce, przetwarzają je rymarze, młynarze, rzeźnicy, kowale i płatnerze. Większość rzemieślników sprzedaje lokalnie, bo nie ma pieniędzy na transport; dalej wożą kupcy i gildie.\n\n- **Domokrążcy** – najniższy szczebel. Obchodzą na zmianę **6–12 wiosek**, mają i dobry towar, i szmelc. Najbiedniejsi nie wożą żywności (konserwacja kosztuje). Strażnik to rzadkość: kogo na niego stać, ten woli kupić lepszy transport niż własne nogi i wózek.\n- **Kupcy właściwi** – od początkujących po obwożących towar po całym kontynencie. Siedzibę mają w dużym mieście, bogatsi trzymają statki, barki lub karawany na Południe i do krasnoludzkich twierdz. W wielu miastach działają gildie kupieckie, wpływowe lokalnie.\n- **Wielkie Rody Kupieckie** – wpływami równają się książętom i królom. Potrafią zablokować dopływ surowców do miasta, by podbić ceny, albo zalać rynek tanim towarem, by zniszczyć konkurencję. Mają kantory w dużych miastach i przedstawicieli zbierających wieści o popycie i negocjujących z dostawcami. Zwykle najpierw opanowują rynek lokalny, potem idą dalej.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 11
+      }
+    ],
+    "see": [
+      "zbroj2-rod-agnew",
+      "zbroj2-rod-bacher",
+      "zbroj2-korbrel",
+      "zbroj2-von-kantor",
+      "zbroj2-klan-rumster",
+      "zbroj2-inne-rody",
+      "zbroj2-szlaki-handlowe",
+      "graal2-rody-kupieckie",
+      "hpg-rody-kupieckie"
+    ]
+  },
+  {
+    "id": "zbroj2-rod-agnew",
+    "title": "Ród Agnew – bretońscy potentaci winni",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "alkohol",
+      "rody",
+      "polityka"
+    ],
+    "places": [
+      "bretonnia",
+      "marienburg",
+      "jalowa-kraina"
+    ],
+    "groups": [],
+    "summary": "Jeden z najbardziej wpływowych rodów kupieckich Bretonii, gdzie klasa mieszczańska jest słaba, a handel trzyma szlachta. Słynie na cały Stary Świat z win i trunków; jego członkowie dokonali w gorzelnictwie i winiarstwie więcej niż na polu walki. Majątek zbił na eksporcie win z doliny **Morceaux**.\n\nZa te pieniądze **współfinansował secesję Marienburga**. Tłumaczył to obroną interesów Bretonii, a skutkiem był także wzrost wpływów rodu w Jałowej Krainie. Część szlachty potępia go za zajęcie niegodne rycerzy, choć mocno przyczynił się do rozwoju gospodarczego królestwa.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 11
+      }
+    ],
+    "see": [
+      "zbroj2-hierarchia-kupcow"
+    ]
+  },
+  {
+    "id": "zbroj2-rod-bacher",
+    "title": "Ród Bacher – główny dostawca żywności",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "jedzenie",
+      "rody",
+      "plotki",
+      "morze"
+    ],
+    "places": [
+      "marienburg"
+    ],
+    "groups": [],
+    "summary": "Zaczynał jako mała gildia pośrednicząca w handlu pieczywem pod Marienburgiem; dziś to główny dostawca żywności Starego Świata z siedzibą w Marienburgu i rozległymi koneksjami. Handluje z Bretonią, Imperium i pozostałymi krainami, konkuruje z mniejszymi rodami i gildiami z Imperium, a przewagę daje mu **wyłączność na import bretońskiej brandy**. Bandera statków: **konik polny na czerwonym tle**, widoczna niemal w każdym porcie.\n\n**Plotka:** ród potajemnie kieruje radą Marienburga. Większość mieszczan w to nie wierzy.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 11
+      }
+    ],
+    "see": [
+      "zbroj2-hierarchia-kupcow"
+    ]
+  },
+  {
+    "id": "zbroj2-korbrel",
+    "title": "Kosztowności Korbrela – gildia jubilerska",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "gildie",
+      "szlachta"
+    ],
+    "places": [
+      "imperium",
+      "altdorf"
+    ],
+    "groups": [],
+    "summary": "Duża gildia kupiecka obsługująca najbogatszych: biżuteria, klejnoty, kryształ, szkło, szlachetne metale, nawet wyroby z **rudy gromrilu** od krasnoludów. Nazwisko Korbrel znają wszyscy arystokraci, zwłaszcza dekadencka wyższa socjeta; na każdej uczcie u Imperatora jest ktoś z tego rodu.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 11
+      }
+    ],
+    "see": [
+      "zbroj2-hierarchia-kupcow"
+    ]
+  },
+  {
+    "id": "zbroj2-von-kantor",
+    "title": "Ród von Kantor – kruszce z Averheim",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "górnictwo",
+      "rody"
+    ],
+    "places": [
+      "averheim",
+      "averland",
+      "przelecz-czarnego-ognia",
+      "gory-krainca-swiata"
+    ],
+    "groups": [],
+    "summary": "Niewielka, prężna rodzina handlowa z **Averheim**, zaprawiona w walkach z orkami i potworami zza Przełęczy Czarnego Ognia. Wydobywa i wstępnie obrabia rudy z Gór Krańca Świata. Konkuruje z krasnoludami: ich tradycji przeciwstawia niemal niewolniczą pracę słabo opłacanych górników z okolicznych wsi. Trzyma obrót surowcami w mieście, ale większość transakcji zawiera na północy Imperium. Znak: góra o dwóch szczytach.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 11
+      }
+    ],
+    "see": [
+      "zbroj2-hierarchia-kupcow"
+    ]
+  },
+  {
+    "id": "zbroj2-klan-rumster",
+    "title": "Klan Rumster – niziołcze wypieki za pensa",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "jedzenie",
+      "niziołki",
+      "plotki"
+    ],
+    "places": [
+      "imperium"
+    ],
+    "groups": [
+      "niziolki"
+    ],
+    "summary": "Organizacja wyłącznie niziołków z szeroką siecią pośredników; rozprowadza słodycze i pieczywo po całym Imperium. Firmowe **„paszteciki za pensa”** i **„suchary podróżne”** są tanie i nieco podejrzane: dla cięcia kosztów bywa w nich nadpsute mięso i zanieczyszczona mąka.\n\n**Plotka:** farsz pasztecików i nadzienie naleśników kryją wiele dziwnych składników.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 11,
+        "pageEnd": 12
+      }
+    ],
+    "see": [
+      "zbroj2-hierarchia-kupcow"
+    ]
+  },
+  {
+    "id": "zbroj2-inne-rody",
+    "title": "Inne rody kupieckie – Zefir, Fabbricante, Steinhauer",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "rody",
+      "najemnicy",
+      "elfy"
+    ],
+    "places": [
+      "erengrad",
+      "marienburg",
+      "altdorf",
+      "tilea"
+    ],
+    "groups": [
+      "wysokie-elfy"
+    ],
+    "summary": "- **Zefir** – elfi ród kierujący sprzedażą elfich towarów w Erengradzie, Marienburgu i Altdorfie.\n- **Fabbricante** (Tilea) – negocjuje z władcami północy wynajem oddziałów najemnych i wolnych kompanii kondotierów.\n- **Steinhauer** – sprowadza rzadkie marmury na posadzki pałaców i zamków możnych.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 12
+      }
+    ],
+    "see": [
+      "zbroj2-hierarchia-kupcow"
+    ]
+  },
+  {
+    "id": "zbroj2-szlaki-handlowe",
+    "title": "Szlaki handlowe Starego Świata – rzeki, morza, trakty",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "podróż",
+      "rzeki",
+      "morze",
+      "karawany"
+    ],
+    "places": [
+      "stary-swiat",
+      "sartosa",
+      "srebrny-szlak",
+      "ind",
+      "kataj"
+    ],
+    "groups": [],
+    "summary": "- **Rzeki** (barki) – najbardziej opłacalne: szybsze od karawan i bezpieczniejsze od leśnych rozbójników i potworów.\n- **Morze** – równie szybkie, dużo groźniejsze: piraci z Sartosy, korsarze bretońscy i arabscy polują na nieuzbrojone statki tileańskie i bretońskie. Na Morzu Tileańskim i Wielkim Oceanie nawet szybkie statki nie zawsze uciekną flotyllom z ukrytych zatoczek.\n- **Ląd** – konwoje wozów z silną obstawą, zwłaszcza w lasach i górach. Kupcy starają się choć część drogi pokonać barką.\n- **Srebrny Szlak** – najsłynniejszy trakt do Indu i Kataju; długi, pełen niebezpieczeństw i hord hobgoblinów, ale udany powrót daje dostatek na całe życie.\n\nImperium jest największym producentem i konsumentem towarów oraz głównym rynkiem zbytu wielkich rodów; gospodarczo przewyższa Bretonię, Estalię i tileańskie republiki. Ważne porty to Marienburg i Erengrad.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 12
+      }
+    ],
+    "see": [
+      "sigmar2-rzeki-szlaki",
+      "zbroj2-hierarchia-kupcow",
+      "zbroj2-osrodki-handlu-imperium",
+      "zbroj2-osrodki-handlu-obce"
+    ]
+  },
+  {
+    "id": "zbroj2-osrodki-handlu-imperium",
+    "title": "Ośrodki handlu Imperium – Altdorf, Marienburg, Middenheim, Nuln, Reikland, Kraina Zgromadzenia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "ekonomia",
+      "miasta",
+      "geografia"
+    ],
+    "places": [
+      "altdorf",
+      "marienburg",
+      "middenheim",
+      "nuln",
+      "reikland",
+      "kraina-zgromadzenia",
+      "talabekland",
+      "hochland"
+    ],
+    "groups": [],
+    "summary": "Obraz po Burzy Chaosu.\n\n- **Altdorf:** dwór Imperatora, główny ośrodek kultu Sigmara. Pielgrzymi zostawiają majątek w gospodach, galeriach i muzeach (płacą nawet za spojrzenie na pałac przez bramę). U zbiegu Reiku i Talabeku – znakomity punkt przeładunkowy; żacy i uczeni ściągają do bibliotek z cennymi rękopisami.\n- **Marienburg:** niezależny, lecz mocno związany z Imperium. Największy port morski Starego Świata, przeładunek towarów z Estalii i Bretonii, zyski z ceł i magazynów; filie wielu gildii wpływają na politykę Jałowej Krainy. Siedziby mają tu też rody kupieckie Wysokich Elfów na uprzywilejowanej pozycji.\n- **Middenheim:** przez zniszczenia i napiętą sytuację religijną słaby rynek. Wsie dają ledwie tyle żywności, by wykarmić mieszkańców; trakt do Marienburga jest niebezpieczny i rzadko używany, a kupcy z Altdorfu wolą inne kierunki.\n- **Nuln:** skrzyżowanie szlaków, rosnące znaczenie. Od machin oblężniczych przeszło do broni i zbroi wszelkich typów. Uniwersytety utrzymują opłaty od karawan z Południa; słynie też winem i wyrobami metalowymi.\n- **Reikland:** główne zaplecze rolne, stosuje nowoczesne metody zbioru, wprowadzane po klęskach nieurodzaju.\n- **Kraina Zgromadzenia:** najlepsze mięso i wełna, świetne piwo i zboże wolne od szkodników; niziołki to znakomici rymarze i kuśnierze (skóry, futra), choć nie dorównują łowcom z Talabeklandu i Hochlandu.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 13
+      }
+    ],
+    "see": [
+      "zbroj2-szlaki-handlowe"
+    ]
+  },
+  {
+    "id": "zbroj2-osrodki-handlu-obce",
+    "title": "Handel poza Imperium – Arabia, Tilea, Bretonia, Kislev, Estalia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "handel",
+      "ekonomia",
+      "geografia"
+    ],
+    "places": [
+      "arabia",
+      "tilea",
+      "tobaro",
+      "bretonnia",
+      "bordeleaux",
+      "ksiestwo-languille",
+      "brionne",
+      "couronne",
+      "kislev",
+      "erengrad",
+      "norska",
+      "estalia",
+      "magritta"
+    ],
+    "groups": [],
+    "summary": "Kupców z Kisleva, Bretonii i Tilei w Imperium uważa się za uczciwych konkurentów. Arabów traktuje się wrogo („sami oszuści”).\n\n- **Arabia:** dzięki położeniu ma bezpośredni handel z Indem i Katajem: przyprawy, jedwab, porcelana. Arabowie to mistrzowie negocjacji; po odparciu ich najazdu przez Bretonię szukają wpływów w Estalii drogą handlu.\n- **Tilea:** największy rywal Imperium, targują się niemal tak dobrze jak Arabowie. Eksportuje zboże, bydło, kozy, owce, srebro; **Tobaro** to główny rynek kamieni szlachetnych. Duże wpływy daje wynajem wolnych kompanii kondotierów.\n- **Bretonia:** najlepsze rumaki i konie bojowe, szlifowane kamienie, złoto, biżuteria, wina i brandy. Wielkie porty: **Bordeleaux, L’Anguille, Brionne**; **Couronne** to pszenica, wino, mięso oraz handel przyprawami i jedwabiem z Południa.\n- **Kislev:** **Erengrad** ustępuje obrotami tylko Marienburgowi i szybko rośnie, przyciąga nawet Estalijczyków i Bretończyków. Wywozi z Norski drewno, smołę, ryby i kły morsów. Handel z Norsmenami wymaga odwagi, ale opłaca się przy oleju i tranie.\n- **Estalia:** pośredniczy w sprzedaży dalekich towarów do Bretonii i Imperium; flotylle dostarczają słynnych solonych śledzi. **Magritta**, odpierająca piratów, śle na północ płody rolne i srebro z Gór Abasko. Z Tilejczykami prawie nie handlują – z głęboko zakorzenionej niechęci.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 13
+      }
+    ],
+    "see": [
+      "zbroj2-szlaki-handlowe"
+    ]
+  },
+  {
+    "id": "zbroj2-surowce",
+    "title": "Surowce i półprodukty – ceny (tkaniny, skóry, barwniki, oleje, ziarno)",
+    "category": "zakupy",
+    "kind": "tabela",
+    "tags": [
+      "ceny",
+      "cennik",
+      "handel",
+      "jedzenie"
+    ],
+    "places": [
+      "stary-swiat"
+    ],
+    "groups": [],
+    "summary": "Ceny średnie ze starszej edycji (rozbieżne z dzisiejszymi mogą być; zależą od dostępności i jakości).\n\n| Tkanina (za m²) | Cena |\n|---|---|\n| aksamit | 2 zk |\n| jedwab katajski | 5 zk |\n| koronka | 3 zk |\n| len | 10 s |\n| płótno | 2 s |\n| samodział | 8 p |\n| wełna | 1 zk |\n\n| Skóra / futro (szt.) | Cena |\n|---|---|\n| białego lisa | 11 zk |\n| gronostajowe | 6 zk |\n| jelenia | 50 s |\n| końska | 2 zk |\n| kuny | 10 s |\n| lamparta | 14 zk |\n| lwa | 15 zk |\n| niedźwiedzia | 3 zk |\n| owcza | 4 zk |\n| rudego lisa | 9 zk |\n| sobolowe czarne | 7 zk |\n| świńska | 1 zk |\n| wilcza | 5 zk |\n| z norek | 5 zk |\n\n| Barwnik (10 dag) | Cena | Olej (litr) | Cena |\n|---|---|---|---|\n| błękit kobaltowy | 6 s | migdałowy | 27 s |\n| cynober | 12 s | oliwa | 13 s |\n| czerwień | 4 s | rzepakowy | 7 p |\n| ochra | 9 s | sezamowy | 27 s |\n| oranż | 3 s | słonecznikowy | 1 s |\n| purpura | 22 s | z orzechów laskowych | 5 s |\n| ultramaryna | 7 s | z orzechów tileańskich | 9 s |\n| zieleń | 6 s | | |\n| żółcień | 2 s | | |\n\n| Słodziwo (litr/kg) | Cena | Ziarno (kg) | Cena |\n|---|---|---|---|\n| cukier trzcinowy | 2 zk | ciecierzyca | 4 zk |\n| cukier | 12 s | gryka | 12 s |\n| miód | 10 s | jęczmień | 26 s |\n| | | owies | 16 s |\n| | | proso | 16 s |\n| | | pszenica | 2 zk |\n| | | ryż | 6 zk |\n| | | soczewica | 2 zk |\n| | | żyto | 16 s |\n\n| Mąka (kg) | Cena | Towar egzotyczny (10 dag) | Cena |\n|---|---|---|---|\n| gryczana | 26 s | chili | 15 zk |\n| jęczmienna | 52 s | czekolada | 15 zk |\n| pszenna | 4 zk | herbata | 9 s |\n| żytnia | 36 s | kawa | 7 zk |\n| | | tytoń | 2 zk |",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 14
+      }
+    ],
+    "see": [
+      "zakupy-dostepnosc"
+    ]
+  },
+  {
+    "id": "zbroj2-podatki-tlo",
+    "title": "Podatki w Starym Świecie – systemy i poborcy",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "podatki",
+      "polityka",
+      "prawo",
+      "ekonomia"
+    ],
+    "places": [
+      "stary-swiat",
+      "bretonnia",
+      "tilea",
+      "estalia",
+      "kislev",
+      "norska",
+      "imperium",
+      "stirland"
+    ],
+    "groups": [],
+    "summary": "Mimo wielu poborców podatki płaci tylko **połowa** mieszkańców Starego Świata – w miastach więcej, na wsi dużo mniej. Dawniej chłopi byli własnością panów i oddawali płody za ochronę; wzrost klasy mieszczańskiej to zmienił. Każdy nowy podatek od razu rodzi nową lukę. Swoje opłaty nakładają też gildie, organizacje handlowe, rady miejskie, a po swojemu gangi i gildie złodziei.\n\n- **Bretonia:** danina w pracy i płodach rolnych.\n- **Tilea:** synonim zawiłości i łapówkarstwa.\n- **Estalia:** jednolity system krajowy i regionalny.\n- **Kislev i Norska:** prymitywna konfiskata.\n- **Imperium:** wojna podjazdowa – urzędnicy mnożą podatki i kasują ulgi, obywatele wymykają się kosztom kolejnej wojny lub kaprysu Elektora.\n\nDopóki suma się zgadza, nikt nie pyta, jak ją zebrano. Gildie i miasta wynajmują zbrojnych poborców (wojowników i twardych negocjatorów). Działają też niezależne kompanie; najsłynniejsza, ze **Stirlandu**, złożona z weteranów i najemników, podobno zawsze zbiera należność, choćby na drodze stali żywi lub nieumarli.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 14
+      }
+    ],
+    "see": [
+      "zbroj2-podatki-rodzaje"
+    ]
+  },
+  {
+    "id": "zbroj2-podatki-rodzaje",
+    "title": "Rodzaje podatków – od rejestrowego po podatek od pasa (dla MG)",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "podatki",
+      "prawo",
+      "ekonomia",
+      "porady mg"
+    ],
+    "places": [
+      "stary-swiat",
+      "imperium",
+      "altdorf",
+      "kraina-zgromadzenia"
+    ],
+    "groups": [
+      "niziolki",
+      "wysokie-elfy"
+    ],
+    "summary": "MG wybiera, które obowiązują tam, gdzie trafia drużyna.\n\n- **Rejestrowy:** zwykle co 5 lat, przy spisie w większym mieście (ocena możliwości mobilizacyjnych): 1 s od mężczyzny, 6 p od kobiety, 3 p od krowy. Chłopi przebierają chłopców za dziewczęta i ukrywają dzieci. W czasie wojny bywał iskrą buntów.\n- **Dziesięcina i dochodowy:** wieś oddaje 1/10 plonów lub dochodu z zeszłego roku, mieszczanin 1/15 każdego zarobku; burmistrz lub wójt zbiera zwykle co pół roku.\n- **Pouszne:** od elfów, **1 s od ucha**; odmowa może kosztować ucho. Gildie i wolne miasta zwalczają tak elfie rody kupieckie albo okazują pogardę – tylko gdy mają pewność, że wymuszą.\n- **Pobór:** w czasie wojny na nowy regiment. Sierżant z plutonem i kompanią muzyczną gra, musztruje i łomoce mieczami na rynku, aż miasto się złoży.\n- **Prowizja bankowa:** w Imperium zwykle 1 zk dla Imperatora, 1 s dla banku i 1 p dla kasjera od każdych 10 zk wpłaty lub wypłaty; listy kredytowe i noty kosztują dwa–trzy razy więcej.\n- **Okienny:** dziś rzadki (po słynnych zamieszkach w Altdorfie). Płaci się od okna; ludzie zamurowywali okna, dawali łapówki albo wypierali się domu – szlachta dowodziła, że przodkowie go nie kupili.\n- **Opłata 4-stopowa:** niziołki pobierają od każdego powyżej 4 stóp (120 cm), zwykle 2 p za każde 5 cm ponad znak na drzwiach karczm, kramów i bramach. Niektóre gildie stosują ją na odwrót, dla niskich.\n- **Od pasa:** w wojnie i głodzie, za każdy centymetr pasa. W praktyce łatwiej o łapówkę, gorset lub podstawionego zastępcę.\n- **Zezwolenia:** ukryty podatek Imperium – od uzasadnionych (łowy, rybołówstwo) po dziwaczne (noszenie kapelusza, futerkowe zwierzęta). W miastach pilnuje ich armia urzędników, na wsi słabo. Bywa, że władca sprzedaje roczne zezwolenie i nabywca ma rok na wyciśnięcie zysku.",
+    "refs": [
+      {
+        "src": "zbroj2",
+        "page": 14,
+        "pageEnd": 15
+      }
+    ],
+    "see": [
+      "zbroj2-podatki-tlo"
+    ]
+  }
+]
