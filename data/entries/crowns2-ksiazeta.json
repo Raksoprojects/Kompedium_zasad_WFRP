@@ -1,0 +1,645 @@
+[
+  {
+    "id": "crowns2-ksiazeta-procedura",
+    "title": "Książęta Pograniczni – generowanie władców",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Po ułożeniu geografii i dziejów przychodzi teraźniejszość: książęta i ich wzajemne stosunki. Księstwa są bardzo niestabilne, więc każdy wylosowany władca jest z jakiegoś powodu niepewny swego tronu.\n\n1. Liczba książąt – do wyboru albo z Tabeli 1–3. Nie każdy kawałek mapy musi mieć pana.\n2. Typ – Tabela 2–1.\n3. Rasa – Tabela 2–2.\n4. Doświadczenie – Tabele 2–3 i 2–4.\n5. Osobowość – cel (2–5), zasady (2–6), styl (2–7), sekret (2–8) i dziwactwo (2–9).\n6. Wielkość dworu – Tabela 2–10.\n7. Tytuł – Tabela 2–11.\n8. Włości – rzuć na Tabelę 1–1, zignoruj rodzaj terenu i odczytaj tylko liczbę kratek; umieść księstwo na mapie.\n9. Kolejny książę: wróć do punktu 2. Potem przejdź do stosunków między książętami.\n\n**Włości** są celowo maleńkie (w cywilizowanych krajach ledwie rycerskie lenno). Zwykle obejmują równiny i wzgórza, a za granice mają góry, rzeki lub urwiska; choć jedna granica powinna mieć takie uzasadnienie (można przesunąć kilka kratek). Pustkowia, góry i bagna często są niczyje. Niczyj płat równin niemal na pewno był niedawno księstwem, a jest wolny tylko dlatego, że sąsiedzi pilnują się nawzajem.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 19,
+        "pageEnd": 33
+      }
+    ],
+    "see": [
+      "crowns2-tabela-typ-ksiecia",
+      "crowns2-tabela-rasa-ksiecia",
+      "crowns2-tabela-doswiadczenie-ksiecia",
+      "crowns2-tabela-cel-ksiecia",
+      "crowns2-tabela-zasady-ksiecia",
+      "crowns2-tabela-styl-ksiecia",
+      "crowns2-tabela-sekret-ksiecia",
+      "crowns2-tabela-dziwactwo-ksiecia",
+      "crowns2-tabela-dwor",
+      "crowns2-tabela-tytuly",
+      "crowns2-stosunki-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-ksiaze-i-ksiaze",
+    "title": "Książę i „książę” w Księstwach Granicznych",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "bandyci"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Władców księstw umownie zwie się „książętami”, a ich włości „księstwami”. Typowy „książę” to brutalny zbir, który zdobył władzę przemocą i morderstwem, utrzymuje ją strachem, politykę rozumie jako zabieranie i bicie słabszych, a o żywność walczy z miesiąca na miesiąc. Książęta w reszcie Starego Świata o jedzenie się nie martwią.\n\nSami tytułują się, jak im się podoba: książę, chan, baron, diuk, wicehrabia, earl, car, watażka, margrabia, król, a nawet „Nieśmiertelny Bóg-Cesarz Żywego Świata”.\n\nKsiążęta często nazywają swoje stosunki „dyplomacją międzynarodową”, ale rozsądniejsi mówią o sprawach lokalnych, a „międzynarodowe” zostawiają prawdziwym państwom, jak Bretonnia czy Imperium – te i tak nie uważają księstewek za ważne (burmistrz w Imperium bywa panem większej liczby ludzi niż książę).",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 23,
+        "pageEnd": 23
+      }
+    ],
+    "see": [
+      "crowns2-ksiazeta-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-typ-ksiecia",
+    "title": "Tabela 2–1: typ księcia",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| k100 | Typ |\n|---|---|\n| 01–30 | rozbójnik |\n| 31–50 | rycerz |\n| 51–85 | najemnik |\n| 86–90 | kupiec |\n| 91–94 | polityk |\n| 95–98 | kapłan |\n| 99–100 | czarodziej |\n\nTyp to tylko ogólna wskazówka co do kariery. Przykładowe profile dotyczą władcy po trzeciej profesji; nic nie stoi na przeszkodzie, by np. rycerz był kiedyś minstrelem.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 19,
+        "pageEnd": 19
+      }
+    ],
+    "see": [
+      "crowns2-ksiaze-rozbojnik",
+      "crowns2-ksiaze-rycerz",
+      "crowns2-ksiaze-najemnik",
+      "crowns2-ksiaze-kupiec",
+      "crowns2-ksiaze-polityk",
+      "crowns2-ksiaze-kaplan",
+      "crowns2-ksiaze-czarodziej"
+    ]
+  },
+  {
+    "id": "crowns2-ksiaze-rozbojnik",
+    "title": "Książę rozbójnik",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Pierwsze skojarzenie z Księstwami Granicznymi: zaczyna od rabowania tych, którzy wyglądają na bogatych, kończy na kradzieży prawa do władzy. Takich książąt jest mnóstwo i najszybciej się zmieniają, bo kierowanie bandą to co innego niż utrzymanie warowni z jej zapleczem. Władzę zdobywają niemal wyłącznie przemocą, a trzymają strachem i łapówkami – większość boi się buntować, nielicznym powodzi się zbyt dobrze, by się opłacało.\n\nDwie drogi rządzenia:\n- **Nadal bandyci.** Bez tytułów, pod pseudonimem budzącym grozę („Ludmiła Flaczarka”, „Massimo Nóż”, „Ricardo Gałka”) albo jako „Szef” czy „Wódz”. Zamiast dworu dawni porucznicy bez stałych obowiązków. Prawem jest kaprys pana, a mieszkańcy starają się nie rzucać w oczy; ziemia to „teren” albo po prostu „moje”.\n- **Parweniusze.** Przyjmują szumne tytuły (co najmniej „książę”, częściej „król” lub „imperator”), tworzą dwór, nadają godności, urządzają ceremonie, często z procesami, w których i tak wyrok zależy od pana. Wyglądają śmiesznie, a jednak trwają dłużej, bo dwór zmusza ich do myślenia o sprawach państwa.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 19,
+        "pageEnd": 20
+      }
+    ],
+    "see": [
+      "crowns2-tabela-typ-ksiecia",
+      "crowns2-profil-rozbojnik"
+    ]
+  },
+  {
+    "id": "crowns2-ksiaze-rycerz",
+    "title": "Książę rycerz",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "W księstwach jest sporo rycerzy i część z nich ma włości. Uważają się za lepszych od wszystkich: od sąsiadów, bo trzymają się honoru, i od rycerzy bretońskich, bo o władzę naprawdę muszą walczyć. Bywa, że któryś obwołuje się królem i żąda hołdu od sąsiadów, co często kończy się wojną.\n\n- Tytuły zwykle skromne: baron, kasztelan, hrabia, lord, baronet, don, czasem książę. Ziemia nosi stosowną nazwę (baronia, lenno).\n- Zawsze mają dwór, choćby funkcje dzieliły dwie osoby: marszałek od wojska, koniuszy, kanclerz od ksiąg, sędzia. Prawie zawsze istnieje prawo, jasno stawiające rycerza i jego ród ponad innymi.\n- Rycerski etos sprzyja utrzymaniu ziemi, więc radzą sobie dobrze: kilka księstw ma wnuk założyciela, więcej – syn. Jedni dziedziczą pokojowo, inni przejmują władzę po obronie regionu lub od dawnego pana, lecz większość i tak zdobywa ją przemocą.\n- Powodzenie nie oznacza dobroci: przeważnie brutalnie pilnują porządku i rozprawiają się z najeźdźcami.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 20,
+        "pageEnd": 21
+      }
+    ],
+    "see": [
+      "crowns2-tabela-typ-ksiecia",
+      "crowns2-profil-rycerz"
+    ]
+  },
+  {
+    "id": "crowns2-ksiaze-najemnik",
+    "title": "Książę najemnik",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Najczęstszy typ władcy w księstwach: pracy dla najemników jest dużo i mają siłę, by zdobyć księstwo i go bronić. Jedni dowódcy orientują się, że najlepsze oddziały słuchają ich, a nie księcia; inni obalają słabego pana na własną rękę, płacąc ludziom z łupów; nieliczni zostają dziedzicami z woli poprzednika (i nie zawsze mają coś wspólnego z jego zgonem).\n\nWiększości brakuje jednak umiejętności zarządzania i padają od nędzy, buntów chłopskich i najazdów. Ci, którzy się uczą, z czasem stają się podobni do rycerzy, a ich synowie bywają już rycerzami z „wielowiekowym” rodowodem.\n\n- Lubią tytuły wojskowe: zostają przy dawnej, budzącej grozę randze albo awansują się na watażkę, generalissimusa, wielkiego marszałka lub naczelnego wodza (i hojnie awansują podwładnych, choćby na generałów).\n- Początkowo rządzą po wojskowemu: łańcuch dowodzenia aż do chłopów, dyscyplina zamiast prawa, cywile słabo chronieni. Tam, gdzie księstwo przetrwa, system łagodnieje, ale nacisk na rangi zostaje.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 21,
+        "pageEnd": 22
+      }
+    ],
+    "see": [
+      "crowns2-tabela-typ-ksiecia",
+      "crowns2-profil-najemnik"
+    ]
+  },
+  {
+    "id": "crowns2-ksiaze-kupiec",
+    "title": "Książę kupiec",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Rzadki, lecz istnieje. Niektórzy handlują towarem, którego żadna władza nie toleruje, i wolą sami być władzą. Dlatego należą do najgorszych: przybywają handlować niewolnikami, zakazanymi księgami lub artefaktami Chaosu.\n\n- Nie są wojownikami, więc kupują siłę i zatrudniają znakomite kompanie najemne. Długo rządzący trzymają co najmniej dwie, wzajemnie wrogie, by żaden kapitan łatwo ich nie obalił.\n- Władzę zdobywają zbrojnie (mała armia i podbój), przekupując stronników innego księcia albo – najczęściej – jako skarbnicy, którzy zdradzają pana, kupując lojalność jego ludzi.\n- Księstwo urządzają jak firmę: podwładni odpowiadają za dziedziny, częste awanse, degradacje i przesunięcia. Włości zwą „wolnym miastem”, „wolnym portem” lub „wolnym rynkiem” – „wolny” znaczy uciskany i drogi. Tytuły miejskie: mistrz gildii, burmistrz, rajca.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 22,
+        "pageEnd": 22
+      }
+    ],
+    "see": [
+      "crowns2-tabela-typ-ksiecia",
+      "crowns2-profil-kupiec"
+    ]
+  },
+  {
+    "id": "crowns2-ksiaze-polityk",
+    "title": "Książę polityk",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Rzadko rządzą, bo nie mają dość siły, by władzę zdobyć. Zwykle to pomocnicy poprzednich panów, którzy weszli w ich buty, gdy tamci popełnili o jeden błąd za dużo (u wojowniczych lordów w księstwach to zazwyczaj śmiertelne). Często potem władzę przejmuje inny zbrojny, ale kompetentny i szanowany namiestnik lub seneszal z niezbyt przetrzebionym wojskiem może zorganizować obronę. Kto przetrwa kryzys, trzyma się dość długo, chcąc nie chcąc nabywając doświadczenia wojskowego, choć woli spryt od miecza.\n\nDziedziczą gotowy układ, więc dwór i tytuły mogą przypominać dowolny inny typ (z „najwyższym watażką”, który trzy razy na pięć chwyta miecz za właściwy koniec). Rzadko coś zmieniają, bo umieją rozgrywać istniejący system. Ich upodobania często prowadzą do upadku armii – i zwykle tak właśnie padają.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 22,
+        "pageEnd": 22
+      }
+    ],
+    "see": [
+      "crowns2-tabela-typ-ksiecia",
+      "crowns2-profil-polityk"
+    ]
+  },
+  {
+    "id": "crowns2-ksiaze-kaplan",
+    "title": "Książę kapłan",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Kapłani mają trzy atuty: boskie wsparcie (cuda dają przewagę), fanatycznie wiernych stronników i poparcie swojego kultu (kapitał). A jednak jest ich bardzo mało: zdolni wolą wojny, które się liczą, księgi albo stanowiska w prawdziwych państwach, więc do księstw ciągną głównie ci bez talentu. Wyjątki czują szczególne powołanie i zwykle odnoszą sukces. Księstwo urządzają na wzór świątyni lub zakonu i nie przybierają tytułów spoza hierarchii kultu; nieliczni megalomani ogłaszają się wcielonym bogiem (tacy częściej próbują szczęścia w Imperium).\n\n- Najczęściej **Myrmidia** (pociąga wyzwanie postawienia przedmurza przeciw zielonoskórym), zaskakująco często **Sigmar** (walka z pradawnym wrogiem boga).\n- **Ulrykanie** bywają w regionie, lecz rzadko zakładają księstwa – wolą wędrować i bić się tam, gdzie trzeba.\n- **Taal i Rhya** – pojedynczy kapłani chronią dzicz; kilku kapłanów **Mannana** siedzi na wybrzeżu (włości na lądzie małe, na morzu inaczej). Inne bóstwa: najwyżej jedna teokracja na cały region.\n- Żadnym księstwem nie rządzi kapłanka **Shallyi**.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 23,
+        "pageEnd": 23
+      }
+    ],
+    "see": [
+      "crowns2-tabela-typ-ksiecia",
+      "crowns2-profil-kaplan"
+    ]
+  },
+  {
+    "id": "crowns2-ksiaze-czarodziej",
+    "title": "Książę czarodziej",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Czarodziejów na tronach jest bardzo mało: większość ma nad sobą władzę i przywileje w zamian za posłuszeństwo. Ci, którzy chcą własnych włości, zwykle uciekają przed odpowiedzialnością za zbrodnię lub zdradę i ścigają ich imperialni magistrowie, co prawie wyklucza założenie księstwa. Ludzie ufają im też mniej niż kapłanom, więc trudniej o stronników.\n\nMimo to kilku magistrów i renegatów ma włości: jednych po cichu wysyłają ich kolegia, inni przegrali rozgrywkę polityczną bez poważnych win i przekonują przełożonych, że w księstwach mogą pełnić ważną funkcję (a mistrzowie godzą się zaryzykować ich utratę).\n\n- Magia jest tu rzadka, więc daje ogromną przewagę w bitwie, a strach przed nią trzyma sąsiadów w ryzach: czarodziejom trudno zdobyć księstwo, łatwo je utrzymać. Włości zwykle małe.\n- Tytuły podkreślają moc: król-czarodziej, książę czarnoksiężnik. Imperialny magister nie zwie się lordem magistrem, jeśli nim nie jest (ryzyko utraty nikłego przyzwolenia władz). Dwory wzorowane na rycerskich, a nazwa włości odpowiada tytułowi.\n- Większość to imperialni magistrowie; bretońskie Dziewice Graala są zbyt pilnowane, a inne kraje dalekie lub małe. Najmroczniejszymi zakątkami bywają rządzone przez czarnoksiężników (warlock).",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 24,
+        "pageEnd": 24
+      }
+    ],
+    "see": [
+      "crowns2-tabela-typ-ksiecia",
+      "crowns2-profil-czarodziej"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-rasa-ksiecia",
+    "title": "Tabela 2–2: rasa księcia",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Rasę można wybrać albo wylosować; jej talenty rasowe dodaje się do profilu.\n\n| k100 | Rasa |\n|---|---|\n| 01–08 | krasnolud |\n| 09 | elf |\n| 10 | niziołek |\n| 11–40 | człowiek z Księstw Granicznych |\n| 41–55 | człowiek z Bretonnii |\n| 56–70 | człowiek z Imperium |\n| 71–85 | człowiek z Tilei |\n| 86–100 | człowiek skądinąd |\n\nLudzie spoza Imperium są mechanicznie jak imperialni, ale mają Wiedzę i język własnego kraju. Urodzeni w Księstwach Granicznych wybierają ojczysty język: bretoński, reikspiel lub tileański. Krasnoludy i niziołki nie bywają czarodziejami ani kapłanami: niemożliwe połączenie przerzuca się (na rasę) albo zastępuje pokrewną rolą – krasnoludzki „kapłan” to kowal run (choć krąży plotka o krasnoludzie podającym się za kapłana w dalekim Karak Azgal), a niziołczy „czarodziej” to szarlatan.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 25,
+        "pageEnd": 25
+      }
+    ],
+    "see": [
+      "crowns2-rasy-ksiazat",
+      "crowns2-ksiazeta-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-rasy-ksiazat",
+    "title": "Jak pochodzenie wpływa na rządy księcia",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "kultura"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Pochodzenie zmienia styl wynikający z typu księcia: bretoński bandyta żąda hołdu lennego i nadal jest bandytą, tileański najemnik zakłada „gildie kupieckie”.\n\n- **Krasnoludy** prawie nie tworzą nowych państw: odbijają dawne siedziby, przyjmują tytuły i urządzenia dawnych władców i jako jedyni mogą przekonać twierdze, że są prawowitymi panami.\n- **Elfy i niziołki** – zbyt rzadkie na uogólnienia. Wierzy się, że każdy elfi lord to czarodziej (większość tę plotkę podsyca) i że każdy niziołczy chce zrobić z włości wielki zakład wypieku pasztetów. Zdarzyło się to raz (tak twierdzi większość kronikarzy): Max Obżartuch użył jako nadzienia wrogów, a potem poddanych.\n- **Urodzeni w księstwach** – bezwzględni pragmatycy bez szacunku dla tradycji, znający granice siły zbrojnej; najskuteczniejsi, bo najlepiej znają miejscowe warunki.\n- **Bretończycy** – rycerski i lenny sztafaż, „lenna” choćby z jednego domu. Stolica nosi nazwę lenna, a lenno imię pana; wsie – imiona podwładnych. Najczęściej zwą się diukami (naiwni proszą króla Bretonnii o uznanie). Udają cześć dla Pani Jeziora, budują kaplice Graala albo wynoszą markietankę na „Dziewicę Graala” – lud zwie takie „pijanymi ladacznicami”, zwykle trafnie.\n- **Imperialni** – wzorują się na silnych cesarzach: nacisk na wojsko, kult Sigmara, instytucje w miniaturze, czasem zakony rycerskie i łowcy czarownic, a nawet elektorzy (bez prawa głosu; gdzie następcę naprawdę wybierali, państwo rozpadało się po zabójstwie księcia przez elektora). Próby naśladowania Kolegiów Magii kończą się zgubą od kultystów. Stolice to „Altdorf” lub „Nowy Altdorf” (rzadziej Middenheim, Nuln), więc lud je rozróżnia: „Pijany Altdorf” (winnica), „Mokry Altdorf” (na bagnie), „Śmierdzący Altdorf” (garbarze).\n- **Tileańczycy** – zwykle najemnicy; czczą Myrmidię, rządzą z największej osady, zakładają gildie kupieckie i głoszą bogactwo i kulturę swych ziem (na ogół na głoszeniu się kończy).\n- **Pozostali** – skądkolwiek; niektórzy uciekli właśnie od własnej kultury.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 25,
+        "pageEnd": 26
+      }
+    ],
+    "see": [
+      "crowns2-tabela-rasa-ksiecia"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-doswiadczenie-ksiecia",
+    "title": "Tabele 2–3 i 2–4: doświadczenie księcia",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Domyślny książę właśnie ukończył trzecią profesję. Po czwartą przeżywają nieliczni, a bez trzeciej zwykle nie da się sięgnąć po władzę w tak bezładnej krainie. Gdy wylosuje się pierwszą profesję, trzeba wymyślić, jak zdobył władzę i jak ją utrzyma.\n\n**Tabela 2–3: obecna profesja**\n\n| k100 | Profesja |\n|---|---|\n| 01–05 | pierwsza |\n| 06–15 | druga |\n| 16–60 | trzecia |\n| 61–90 | czwarta |\n| 91–97 | piąta |\n| 98–100 | szósta lub dalsza |\n\n**Tabela 2–4: postęp w profesji**\n\n| 1k10 | Etap |\n|---|---|\n| 1 | dopiero zaczął |\n| 2–5 | około jednej trzeciej |\n| 6–9 | około dwóch trzecich |\n| 10 | ukończona |\n\nW 4 ed. liczbę profesji z 2 ed. można odnieść do poziomu i rozwinięć profilu: jedna profesja to około 10 rozwinięć, dwie 15, trzy i więcej 20.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 26,
+        "pageEnd": 26
+      }
+    ],
+    "see": [
+      "crowns2-ksiazeta-procedura",
+      "crowns2-tabela-typ-ksiecia"
+    ]
+  },
+  {
+    "id": "crowns2-niezwykli-ksiazeta",
+    "title": "Niezwykli książęta",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Tabele dają władców typowych. Jeden w regionie może być wyjątkowy (nie więcej, bo przestanie dziwić) – takiego nie dopisuje się do tabel.\n\n- **Sługa Chaosu** – wojownik lub czarnoksiężnik Chaosu służący Mrocznym Bogom otwarcie (zwykli książęta mogą to robić skrycie).\n- **Demon**, który znalazł sposób, by pozostać w świecie: jego ziemia to gnijące siedlisko zepsucia (dosłownie, jeśli służy Nurgle'owi). Nie pokona wszystkich sąsiadów naraz, więc napuszcza ich na siebie.\n- **Potwór** – inteligentny: ogr, zwierzołak, smok.\n- **Przybysz zza Starego Świata** – z Arabii, Indu, nawet Kitaju, jawnie lub skrycie; mało kto wie, co to znaczy. Obcy wygląd sprawia, że bywa brany za mutanta (a niektórzy naprawdę są mutantami, którzy wmówili innym, że w ich stronach dwoje ust to norma).\n- **Nieumarły** – inteligentny; większość nie chce rządzić żywymi, ale bywa naśladowca von Carsteinów.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 26,
+        "pageEnd": 26
+      }
+    ],
+    "see": [
+      "crowns2-ksiazeta-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-osobowosc-ksiecia",
+    "title": "Osobowość księcia – cel, zasady, styl",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "prowadzenie gry",
+      "bn",
+      "dwór i intryga"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Na start wystarczą trzy cechy: **cel** (czego chce i dla czego poświęci resztę), **zasady** (czego nie zrobi) i **styl** (jak traktuje ludzi). Reszta rozwinie się w grze albo nigdy nie będzie potrzebna. Do tego dochodzą **wstydliwy sekret** i **dziwactwo** (dziwactwa fizyczne można losować jak znaki szczególne; te tutaj są psychiczne i nie osiągają rozmiarów obłędu).\n\n**Zasady** – żaden władca w księstwach nie jest wzorem moralności. Większość czasem je łamie, ale żałuje i robi to tylko pod silną presją (wrogi zdrady może uderzyć pierwszy, widząc zbierającą się armię sąsiada). Niektórzy tylko je deklarują – pozory i tak ich krępują, choćby po cichu czcili Tzeentcha w krypcie pod zamkiem.\n\n**Styl** można wylosować dwa razy: pierwszy wynik to pozory, drugi – prawda. Styl nie wynika z celu ani zasad: sprawny władca bywa serdeczny z natury, lecz uważa uprzejmości za przeszkodę, a opryskliwy nic nie ma na myśli, o ile rozkazy są wykonywane.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 27,
+        "pageEnd": 30
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cel-ksiecia",
+      "crowns2-tabela-zasady-ksiecia",
+      "crowns2-tabela-styl-ksiecia",
+      "crowns2-tabela-sekret-ksiecia",
+      "crowns2-tabela-dziwactwo-ksiecia"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-cel-ksiecia",
+    "title": "Tabela 2–5: cel księcia",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| 1k10 | Cel | Czego chce |\n|---|---|---|\n| 1 | „Bo tak każę” | by poddani zrobili i znieśli wszystko bez pytania; dręczy ich czasem celowo, a opór ma wyglądać na beznadziejny |\n| 2 | „Podziwiajcie mą wspaniałość” | chwały i uznania za czyny; władza po cichu nic dla niego nie znaczy |\n| 3–4 | „To musi być moje!” | wielkiego państwa, co najmniej jak Imperium; wypatruje słabości sąsiadów i ryzykuje obecną pozycję |\n| 5 | „Dla dobra dzieci” | przekazać władzę potomstwu na zawsze: potrzebuje dziedzica i państwa, które zniesie zmianę pana |\n| 6 | „Jestem, jaki chcę” | natychmiastowego spełniania każdego, choćby najdziwniejszego kaprysu; nie obchodzi go, co chłopi robią sami |\n| 7 | „Byle ujść z życiem” | przetrwać: doświadczenia sprawiły, że skórę ceni ponad wszystko |\n| 8–9 | „Ta władza jest moja” | pozostać księciem; zniesie ograniczenia i straty ziemi, wyznaczony dziedzic to zagrożenie, państwo może rozpaść się po jego śmierci |\n| 10 | „Pieniądze jednak dają szczęście” | złota, często po to, by kiedyś się stąd wykupić; dla dużych pieniędzy zrobi wiele, ale pilnuje, by go nie oszukano |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 26,
+        "pageEnd": 28
+      }
+    ],
+    "see": [
+      "crowns2-osobowosc-ksiecia",
+      "crowns2-ksiazeta-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-zasady-ksiecia",
+    "title": "Tabela 2–6: zasady księcia",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| 1k10 | Zasada | Treść |\n|---|---|---|\n| 1–2 | „Śmierć potworom!” | żadnych sojuszy ani rozejmów z potworami (zielonoskórzy, Chaos, czasem ludzie o ohydnych nawykach); nie musi ciągle atakować, ale zawsze jest z nimi w stanie wojny |\n| 3 | „Prawdziwa szlachetność” | kłamie jak najmniej, dotrzymuje umów, nie krzywdzi niewinnych ani poddających się, walczy uczciwie; żyje tu krótko, choć silni długo wytrzymują i przyciągają stronników |\n| 4–5 | „Zabij mutanta!” | nie korzysta z mocy Chaosu i zwalcza kultystów; ma ją każdy, kto ma jakiekolwiek zasady – to jedyny powszechny konsensus |\n| 6 | „Słowo to słowo” | dotrzymuje umów i nie wystawia podwładnych na porażkę ani celową śmierć; niechętnie zawiera układy i naraża się na zdradę, ale bywa, że ma lojalnych ludzi |\n| 7 | „Ratujcie dzieci” | chroni niewinnych (dzieci i zwykle kobiety) przed skutkami cudzych czynów; nie karze całej wsi za jednego ani nie wyrzyna żołnierzy, którzy słuchali prawowitego dowódcy |\n| 8–10 | „Jakie zasady?” | zasady są dla mięczaków, liczy się przetrwanie; wcale nie żyją dzięki temu dłużej |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 28,
+        "pageEnd": 28
+      }
+    ],
+    "see": [
+      "crowns2-osobowosc-ksiecia"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-styl-ksiecia",
+    "title": "Tabela 2–7: styl księcia",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| 1k10 | Styl | Zachowanie |\n|---|---|---|\n| 1–2 | „Wykonać rozkaz” | mówi rozkazami, nie znosi podważania decyzji; nawet prosząc o radę nie pozwala sugerować, że kiedyś się pomylił |\n| 3 | „Sami swoi” | traktuje ludzi (wszystkich lub dawnych znajomych) jak przyjaciół, znosi krytykę i żarty z siebie, oczekuje tego samego |\n| 4–5 | „I tak nie zrozumiesz” | uważa wszystkich za gorszych: tłumaczy oczywistości, dopytuje, czy na pewno dacie radę, nie wyjaśnia decyzji |\n| 6–7 | „Do rzeczy” | bez ceremonii i żartów; chce faktów, jasnych planów i zwięzłej krytyki; częste u byłych najemników |\n| 8 | „Nawet snotling by się wstydził” | lubi wyzywać rozmówców najbarwniejszym słownictwem i zasypuje radców obelgami, ale rady bywa że słucha |\n| 9–10 | „Możecie powstać” | prawdziwie pański; nie musi nikomu wytykać niższości, krytykę przyjmuje z chłodnym niedowierzaniem, ostrożną radę rozważa; uzna czyjąś przewagę w wąskiej dziedzinie (np. handlu) |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 28,
+        "pageEnd": 29
+      }
+    ],
+    "see": [
+      "crowns2-osobowosc-ksiecia"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-sekret-ksiecia",
+    "title": "Tabela 2–8: wstydliwy sekret księcia",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| 1k10 | Sekret | Treść |\n|---|---|---|\n| 1 | szlachetny czyn | oszczędził wroga, ocalił rodzinę, wziął na siebie winę brata; dla większości to słabość, choć część chłopów chciałaby takiego pana |\n| 2 | czarna owca | należy do szacownego rodu lub organizacji, którym przynosi wstyd; rozgłos zmusi ich, by go usunęli (czasem wiedzą i tolerują, czasem uznają za oszusta) |\n| 3 | kultysta Chaosu | czci jedną z Mrocznych Potęg i kryje to przed niewtajemniczonymi; bóg kształtuje zachowanie (Khorne – zwady, Slaanesh – rozpusta) |\n| 4 | ohydny morderca | popełnił zbrodnię potworną nawet jak na to pogranicze, np. wymordował wieś razem z niemowlętami (zwykłe rabunki i fałszerstwa się nie liczą) |\n| 5 | otwarta księga | nie ma sekretów, wszyscy znają jego winy; niektórzy i tak węszą albo zmyślają |\n| 6 | tajny agent | służy Imperium, wielkiemu kultowi lub bogatemu kupcowi i może zrobić coś niepojętego bez znajomości mocodawców |\n| 7 | dziwne hobby | przebiera się i śpiewa przeboje altdorfskich sal, hoduje pieski mieszczące się w rogu do picia, zbiera kukiełki sąsiadów – nic złego, lecz naraża na śmieszność |\n| 8 | zdrajca | zdradził pana lub podwładnego; ofiary mogą go szukać, a rozgłos odstraszy sojuszników i zachęci do zdrady; znani zdrajcy rzadko długo rządzą |\n| 9 | poszukiwany | gdzieś złamał prawo i ktoś go ściga (np. łowcy czarownic lub kolegium magii), więc skrywa, gdzie jest |\n| 10 | dwa sekrety | rzuć dwa razy; kolejne dziesiątki dodają dalsze, rozsądna granica to cztery |\n\n**Jak sekret rodzi przygody:** książę działa, by go utrzymać (wynajmuje bohaterów lub uderza w nich) albo ktoś go odkrywa – sami bohaterowie, a jeśli ich to nie obejdzie, przybysz, który szantażem pcha księcia przeciw drużynie. Dopóki tajemnica trwa, jest nudna. Sekrety związane z sąsiadami powstają przy stosunkach między książętami.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 29,
+        "pageEnd": 30
+      }
+    ],
+    "see": [
+      "crowns2-osobowosc-ksiecia",
+      "crowns2-stosunki-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-dziwactwo-ksiecia",
+    "title": "Tabela 2–9: dziwactwo księcia",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| 1k10 | Dziwactwo | Treść |\n|---|---|---|\n| 1 | dziwne wybuchy gniewu | wścieka go coś osobliwego (czerwone ubranie, nieparzysta liczba talerzy, odezwanie się przed upływem minuty); nie do przewidzenia, łatwe do obejścia |\n| 2 | powiedzonko | co drugie zdanie ta sama fraza: przekleństwo na części ciała bogów albo przysłowie („mutanta można oskórować na wiele sposobów”, „ściętemu nie podasz czapki”); im mniej jasne, tym lepiej |\n| 3 | natręctwo | myje ręce winem po dotknięciu kogoś, odkłada broń na stojak przed siadaniem, rozmawia z ludźmi w kolejności imion; przeszkodzony – zarządza egzekucje |\n| 4 | urojenie | dość dalekie od codzienności, by nie było obłędem (np. jest młodszym bratem cesarza Karla-Franza i co tydzień pisze „do domu”; pod miastami Starego Świata żyje rasa ludzi-karaluchów) |\n| 5 | irracjonalna nienawiść | do czegoś rzadkiego tutaj (elfy, imperialni celnicy, guziki z kości słoniowej): traci rozsądek i próbuje to zniszczyć, snuje plany, których nie realizuje |\n| 6 | reguła moralna | jedna, wąska, skrupulatnie przestrzegana (zawsze płaci za ostatnie zimowe zapasy, nigdy nie kłamie damie); czasem zmusza do kombinowania |\n| 7 | fobia | lęk przed czymś rzadkim i niekoniecznie strasznym: konewki, kobiety z dekoltem, ptaki o czerwonych piórach |\n| 8 | fanatyzm religijny | ortodoksyjny lub zawzięcie heretycki, sam ustala ortodoksję; herezje raczej śmieszne niż groźne (Sigmar był kobietą; Verenę przekupi się nową wiedzą, by zmieniła wyrok) |\n| 9 | nieposkromiony apetyt | ciasto, rocznik wina, rozrywka; dużo wysiłku, by zdobyć, i nie dzieli się; powszechnie znany, więc można mu się tym przypodobać |\n| 10 | dwa dziwactwa | rzuć dwa razy, dalsze 10 ignoruj; powtórzony wynik to dwie wersje tego samego |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 30,
+        "pageEnd": 32
+      }
+    ],
+    "see": [
+      "crowns2-osobowosc-ksiecia"
+    ]
+  },
+  {
+    "id": "crowns2-dwory",
+    "title": "Dwory książąt i urzędy dworskie",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "dwór i intryga",
+      "etykieta"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Większość książąt ma dwór: ludzi pomagających rządzić w zamian za nagrody – dopóki nie urosną tak, by pana zabić i zająć jego miejsce. Wielkość dworu słabo zależy od wielkości państwa, bardziej od charakteru: liczny świadczy o słabym władcy szukającym poparcia, znikomy o takim, który nikomu nie ufa. Oba skrajne przypadki są częste. Nazwy urzędów zależą od tytułu księcia, role są stałe:\n\n- **włodarz** (bailiff) – znajduje chłopom zajęcie, dogląda napraw;\n- **kasztelan** – zarządza warownią i często służbą;\n- **skarbnik** (chamberlain) – pieniądze i rachunki; większość książąt wolałaby komuś to oddać, ale brak im zaufanego, więc liczą sami;\n- **kapelan** – doradca duchowy;\n- **błazen** – rozrywka;\n- **koniuszy** – konie, bywa urzędem wojskowym, choć wielu książąt nie oddaje dowództwa;\n- **sędzia** (justiciar) – nudne sprawy sądowe, jeśli ktokolwiek się nimi zajmuje;\n- **marszałek** – operacje wojskowe; książę z jednym marszałkiem zwykle przestaje być księciem, a potem żyć;\n- **seneszal** (steward) – dobra, dwór i ważne wydarzenia;\n- **poborca podatków** – znienawidzony, więc książęta chętnie to zlecają;\n- **namiestnik** (viceroy) – zaufany, sprawuje sądy i rządy pod nieobecność pana.\n\nFunkcje można dzielić, by nikt nie urósł zbyt silny, a niepewni władcy kupują poparcie synekurami bez obowiązków.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 32,
+        "pageEnd": 33
+      }
+    ],
+    "see": [
+      "crowns2-tabela-dwor",
+      "crowns2-ksiazeta-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-dwor",
+    "title": "Tabela 2–10: liczba dworzan",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| 1k10 | Dworzan |\n|---|---|\n| 1–2 | 0 |\n| 3 | 1 |\n| 4 | 3 |\n| 5 | 4 |\n| 6 | 6 |\n| 7 | 8 |\n| 8 | 10 |\n| 9 | 12 |\n| 10 | 15 |\n\nUrzędy przydziela się po kolei z listy dworskich funkcji; gdy dworzan jest więcej niż sześciu, pozostali dostają synekury.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 32,
+        "pageEnd": 33
+      }
+    ],
+    "see": [
+      "crowns2-dwory"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-tytuly",
+    "title": "Tabela 2–11: tytuły książąt",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "bn"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Krótka lista na wypadek braku pomysłu; typ księcia wpływa na wybór.\n\n| k100 | Tytuł | k100 | Tytuł |\n|---|---|---|---|\n| 01–05 | autokrata | 51–55 | ojciec / matka świątobliwość |\n| 06–10 | baron | 56–60 | imperator |\n| 11–15 | baronet | 61–65 | król / królowa |\n| 16–20 | kapitan | 66–70 | lord protektor |\n| 21–25 | diuk / diuszesa | 71–75 | margrabia / margrabina |\n| 26–30 | earl / hrabina | 76–80 | książę |\n| 31–35 | cesarz / cesarzowa | 81–85 | szef |\n| 36–40 | Wyniesiony | 86–90 | car / caryca |\n| 41–45 | mistrz gildii | 91–95 | wicehrabia / wicehrabina |\n| 46–50 | graf / grafini | 96–00 | watażka |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 33,
+        "pageEnd": 33
+      }
+    ],
+    "see": [
+      "crowns2-ksiaze-i-ksiaze",
+      "crowns2-ksiazeta-procedura"
+    ]
+  }
+]

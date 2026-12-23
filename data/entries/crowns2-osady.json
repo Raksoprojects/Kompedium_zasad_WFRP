@@ -1,0 +1,588 @@
+[
+  {
+    "id": "crowns2-osady-procedura",
+    "title": "Osady Księstw Granicznych – procedura",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "geografia"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Osobno dla każdego księstwa, a potem dla ziem niczyich. Opisuje się tylko ważniejsze osady.\n\n1. **Czy jest miasto?** k100 + liczba kratek księstwa; powyżej 100 – jest. Ogromne włości mogą mieć więcej niż jedno (poza tabelami).\n2. **Ludność miasta:** 1000 + 3k10×100 (zwykle ok. 2500, najwięcej niecałe 4000).\n3. **Położenie:** żyzna dolina (obowiązkowo, jeśli jest), inaczej skalna wyniosłość, dalej rzeka na równinie lub wśród wzgórz, a w braku tego – miejsce ciekawe.\n4. **Zasoby miasta:** co najmniej jeden zasób gospodarczy na każdy pełny 1000 mieszkańców (mieszczanie nie żyją głównie z roli); cechy z Tabeli 3–2 mogą dodać kolejne.\n5. **Wioski:** ludność 3k10×10; liczbę ciekawych wiosek daje Tabela 3–1. Księstwo małe to do 80 kratek, średnie 80–150, duże powyżej 150. Zapełniają resztę żyznych dolin, potem wyniosłości, potem miejsca jak dla miast (ciekawa cecha może uzasadnić inne – wtedy stawiaj je po losowaniu). Ogółem jest przeciętnie wioska na 4 kratki równin, mniej na wzgórzach, dużo mniej w górach.\n6. **Zagrody:** 3k10 ludzi; są ich dziesiątki, ciekawych 1k10.\n7. Dla każdej wybranej osady rzuć na Tabelę 3–2.\n\n**Ziemie niczyje:** brak miast, mało wiosek, sporo zagród. Wioski liczy się jak w księstwie średnim i **każda ma cechę szczególną** (inaczej by nie przetrwała). Ciekawych zagród 1k10 (dla rozległego bagna lub pasma gór osobne 1k10). Dalekie od władzy okolice przyciągają intrygujących osadników.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 42,
+        "pageEnd": 44
+      }
+    ],
+    "see": [
+      "crowns2-osady-obraz",
+      "crowns2-tabela-liczba-wiosek",
+      "crowns2-tabela-cechy-osad",
+      "crowns2-tabela-zasoby",
+      "crowns2-tabela-surowce",
+      "crowns2-tabela-rzemiosla",
+      "crowns2-tabela-osobliwosci",
+      "crowns2-tabela-cechy-specjalne-osad"
+    ]
+  },
+  {
+    "id": "crowns2-osady-obraz",
+    "title": "Społeczności Księstw Granicznych",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "geografia",
+      "fortyfikacje"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Region słabo zaludniony, a mimo to zwykłych ludzi jest nieporównanie więcej niż książąt. Większość osad to drobne społeczności; poza księstwami nie ma nic większego od sioła, a największe ośrodki regionu w cywilizowanych krajach byłyby tylko miasteczkami. Elfy i niziołki się zdarzają, ale nie mają własnych społeczności.\n\n**Czemu duże osady nie obywają się bez księcia:** książęta chcą je kontrolować (niezależna wystawi własnego albo wpadnie w cudze ręce); bezpańskie stają się celem potworów i sąsiadów, nawet bez szans na utrzymanie; a mieszkańcy, wiedząc to, uprzedzająco je opuszczają. Duża osada bez pana nie przetrwa dłużej niż kilka miesięcy. Księstwa rzadko mają więcej niż jedno miasto, a sporo nie ma żadnego. Rządy bywają marne, lecz dają jakieś bezpieczeństwo, więc większość ludzi mieszka pod którymś księciem.\n\n**Umocnienia:** nie ma społeczności bez obrony. Każda wioska ma co najmniej wał ziemno-drewniany z bramą strzeżoną dzień i noc. Domy buduje się obronnie: wejście na piętrze, parter z litego kamienia lub ziemny wał bez otworów. Poza tym są zwykłe rzeczy – świątynia lub kapliczka ulubionego bóstwa, targ, zapewne młyn.\n\n**Zagrody** to zwykle jedna rodzina w umocnionym domu, głównie w górach, bagnach i na skraju pustkowi (w gościnniejszych stronach powstają wioski).",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 42,
+        "pageEnd": 44
+      }
+    ],
+    "see": [
+      "crowns2-osady-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-liczba-wiosek",
+    "title": "Tabela 3–1: liczba ciekawych wiosek",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "geografia"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Małe księstwo: do 80 kratek; średnie: 80–150; duże: powyżej 150. Ziemie niczyje liczy się jak średnie.\n\n| 1k10 | Małe | Średnie | Duże |\n|---|---|---|---|\n| 1 | 1 | 1 | 1 |\n| 2 | 1 | 1 | 2 |\n| 3 | 1 | 2 | 3 |\n| 4 | 2 | 2 | 4 |\n| 5 | 2 | 3 | 4 |\n| 6 | 2 | 3 | 5 |\n| 7 | 3 | 4 | 5 |\n| 8 | 3 | 4 | 6 |\n| 9 | 4 | 5 | 7 |\n| 10 | 4 | 6 | 8 |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 44,
+        "pageEnd": 44
+      }
+    ],
+    "see": [
+      "crowns2-osady-procedura"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-cechy-osad",
+    "title": "Tabela 3–2: cechy szczególne osad",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "geografia"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Jeden rzut k100 na osadę, z modyfikatorem z poprzednich rzutów (premie i kary się kumulują). Wynik ujemny: brak cechy. Bezsensowny wynik przerzuć albo wybierz.\n\n| Cecha | Modyfikator następnego rzutu |\n|---|---|\n| zasób gospodarczy (Tabela 3–3) | +10 |\n| warownia | bez zmian |\n| przewężenie | bez zmian |\n| kultyści | −10 |\n| cecha specjalna (Tabela 3–7) | ten rzut nie dodaje modyfikatora |\n\n**Zakresy k100:**\n\n| Zasób | Warownia | Przewężenie | Kultyści | Specjalna |\n|---|---|---|---|---|\n| 01–06 | 07 | 08 | 09 | 10 |\n| 11–15 | 16–17 | 18 | 19 | 20 |\n| 21–25 | 26 | 27–28 | 29 | 30 |\n| 31–36 | 37 | 38 | 39 | 40 |\n| 41–45 | 46–47 | 48 | 49 | 50 |\n| 51–55 | 56–57 | 58 | 59 | 60 |\n| 61–65 | 66 | 67–68 | 69 | 70 |\n| 71–75 | 76 | 77 | 78–79 | 80 |\n| 81–84 | 85–86 | 87–88 | 89–90 | 91+ |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 44,
+        "pageEnd": 45
+      }
+    ],
+    "see": [
+      "crowns2-tabela-zasoby",
+      "crowns2-warownia",
+      "crowns2-przewezenie",
+      "crowns2-kultysci-w-osadzie",
+      "crowns2-tabela-cechy-specjalne-osad"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-zasoby",
+    "title": "Tabela 3–3: rodzaj zasobu gospodarczego",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "ekonomia",
+      "prowadzenie gry"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Modyfikatory kumulują się tylko przy kolejnych rzutach dla tej samej osady.\n\n| 1k10 | Zasób |\n|---|---|\n| 1–4 | surowiec (Tabela 3–4), +2 do następnych rzutów |\n| 5–7 | rzemiosło (Tabela 3–5), +1 do następnych rzutów |\n| 8 | osobliwość (Tabela 3–6) |\n| 9+ | targ; kolejny „targ” traktuj jak rzemiosło |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 45,
+        "pageEnd": 46
+      }
+    ],
+    "see": [
+      "crowns2-gospodarka-osad",
+      "crowns2-tabela-surowce",
+      "crowns2-tabela-rzemiosla",
+      "crowns2-tabela-osobliwosci"
+    ]
+  },
+  {
+    "id": "crowns2-gospodarka-osad",
+    "title": "Zasoby gospodarcze osad – surowce, rzemiosło, targ",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "ekonomia",
+      "prowadzenie gry",
+      "handel"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Zasób to surowiec (kopalnia, kamieniołom, cenne rośliny lub zwierzęta), rzemiosło (skupisko wykwalifikowanych rzemieślników, których wyroby się wywozi) albo targ (dostaniesz prawie wszystko). W małej skali każda osada ma wszystkie trzy; liczy się skala.\n\n**Po co w grze:** powód, by gdzieś pójść (miecz tylko tam, gdzie robią broń), wyższa stawka (obrona jedynej w okolicy kopalni żelaza to nie obrona zwykłej wsi) i tło, dzięki któremu świat żyje bez bohaterów. Dla bohaterów-książąt zasoby są kluczowe.\n\n- **Kopalnie** są podziemne (szyby, sztolnie), **kamieniołomy** odkrywkowe. Kopalnia klejnotów, złota lub srebra czyni osadę automatycznie warownią.\n- **Rzemiosło**: w zagrodzie jeden mistrz, w większej osadzie grupa (choć pojedynczy mistrz też może tam mieszkać). Szlifierze klejnotów i złotnicy czynią osadę warownią i cel rajdów.\n- **Targ**: dostępność przedmiotów jak w osadzie o kategorię większej. Obok stałych sklepów wędrowni kupcy, dużo obcych – najlepsze miejsce na wieści i plotki; to osady, których nazwy zna ktoś spoza księstw.\n\nNudne miejsca są potrzebne – nie trzeba ich rozwijać.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 44,
+        "pageEnd": 46
+      }
+    ],
+    "see": [
+      "crowns2-tabela-zasoby",
+      "crowns2-warownia"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-surowce",
+    "title": "Tabela 3–4: surowce",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "ekonomia",
+      "górnictwo"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| k100 | Surowiec |\n|---|---|\n| 01–10 | futra |\n| 11–20 | rośliny lecznicze |\n| 21–30 | kopalnia węgla |\n| 31–36 | kopalnia miedzi |\n| 37–46 | kopalnia żelaza |\n| 47–53 | kopalnia ołowiu |\n| 54–55 | kopalnia klejnotów |\n| 56–57 | kopalnia złota |\n| 58–61 | kopalnia srebra |\n| 62–72 | kopalnia cyny |\n| 73–84 | kamieniołom budowlany |\n| 85–95 | glinianka |\n| 96–100 | kamieniołom marmuru |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 46,
+        "pageEnd": 46
+      }
+    ],
+    "see": [
+      "crowns2-gospodarka-osad"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-rzemiosla",
+    "title": "Tabela 3–5: rzemiosła",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "ekonomia",
+      "prowadzenie gry"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| k100 | Rzemieślnik |\n|---|---|\n| 01–05 | płatnerz |\n| 06–10 | łuczarz |\n| 11–18 | piwowar |\n| 19–22 | świecarz |\n| 23–30 | cieśla |\n| 31–36 | bednarz |\n| 37 | szlifierz klejnotów |\n| 38–39 | złotnik |\n| 40 | rusznikarz |\n| 41–48 | garncarz |\n| 49–55 | szewc |\n| 56–64 | kowal |\n| 65–74 | krawiec |\n| 75–84 | garbarz |\n| 85–95 | winiarz |\n| 96–100 | miecznik |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 46,
+        "pageEnd": 46
+      }
+    ],
+    "see": [
+      "crowns2-gospodarka-osad"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-osobliwosci",
+    "title": "Tabela 3–6: osobliwości osad",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Zasób niepasujący do innych kategorii; lista to tylko propozycje i może też ubarwiać zwykłe zasoby.\n\n| 1k10 | Osobliwość |\n|---|---|\n| 1 | całkowicie uczciwy paser: nie pyta o pochodzenie, płaci połowę ceny sprzedaży i wycenia rzetelnie; podobno odszukał kiedyś sprzedawcę, by dopłacić po wyjątkowo dobrej transakcji |\n| 2 | wielka sterta odchodów, którą miejscowi czczą jak boga; „zawsze tak było, panie” |\n| 3 | dobry medyk pracujący dużo taniej niż inni |\n| 4 | wejście do katakumb podobno pełnych skarbów; interesy obsługują idących do środka, mało kto – wracających |\n| 5 | najpiękniejsze kobiety w księstwach – i jedni z najbardziej kłótliwych mężczyzn |\n| 6 | sklep z bronią prowadzony przez księcia: ceny o 50% wyższe, a tę nadwyżkę bierze pan i łamie nogi przyłapanym z bronią skądinąd |\n| 7 | jedyna pewna studnia w promieniu wielu mil |\n| 8 | wyborne pasztety z pilnie strzeżonego przepisu; źle znoszą transport, najlepsze prosto z pieca |\n| 9 | pole dawnej bitwy dwóch bogatych armii; z ziemi wciąż wychodzą złote monety |\n| 10 | karczma słynna z łóżek z materacami w pokojach gościnnych |",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 46,
+        "pageEnd": 47
+      }
+    ],
+    "see": [
+      "crowns2-osobliwosci-pomysly",
+      "crowns2-tabela-zasoby"
+    ]
+  },
+  {
+    "id": "crowns2-osobliwosci-pomysly",
+    "title": "Osobliwe społeczności – pomysły",
+    "category": "mg",
+    "kind": "przygoda",
+    "tags": [
+      "prowadzenie gry",
+      "miasta"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Gotowe pomysły, które wyróżnią osadę:\n\n- Słynny browar dostarcza ale księciu; sekretny składnik sprawia, że trunek jest słonawy, ale dobry.\n- Nad miastem stoi dziwna wieża (kamień, żelazo, szkło albo ciało); podobno czarodzieja, nikt nie sprawdził.\n- W dzień cisza i zamknięte okiennice, wyje tylko stary pies; nocą hodowcy grzybów szukają gatunku rosnącego w świetle księżyców.\n- Zamiast wójta rządzi koń i wszystkim żyje się lepiej; konie są niemal święte, a niedawne prawo zakazuje ich pracy (nie wiadomo, czyj to pomysł – konia czy doradców).\n- Bretoński mistrz łuku Bouet Le Bowman uczy strzelania za słoną opłatą.\n- Tu urodził się obecny książę: posągi, malunki na drzwiach, piwa i ciasta jego imienia, a mieszkańcy wplatają je we własne imiona.\n- Gra w szmacianą piłkę między dwiema bramkami na końcach pola.\n- Wszyscy noszą kapelusze – zwyczaj albo sprawka pobliskiej kolonii albatrosów.\n- Hodowla cenionych psów myśliwskich: dochód dobry, hałas straszny.\n- Porządne miasteczko „bez mężczyzn”, z męskimi kobietami; goście po czasie odkrywają, że mężczyzn nie ma wcale, a kobiety są gościnne i bardzo nachalne.\n- Sklep osobliwości „Dziwy Pogranicza”: orcze talizmany, kości ogrów, tileańskie maski, broń z południowych pustyń – i mało klientów.\n- Doroczny „Festiwal Latających Ogni”: łapanie świetlików ustami, finaliści smarują się świńskim tłuszczem i podpalają; kto najdłużej się nie gasi, dostaje roczny zapas szynki.\n- Wszystkie domy z kamienia, odkąd przeszedł tędy niziołek piroman; ogień tylko za pozwoleniem.\n- Rów „przeciw goblinom” pełen polerowanych kamyków i błyskotek, które mają rozpraszać zielonoskórych; co zimę wybrane dziecko je czyści.\n- Karczma „Spadająca Gwiazda” w wydrążonym meteorze (albo, jak mówią, w kamieniu żółciowym olbrzyma sprzed stu lat).\n- Zakrwawione domy i kości na ulicach to przynęta; mieszkańcy żyją w jaskiniach obok.\n- Wygnany dworzanin udziela za rozsądną cenę lekcji mody, makijażu i fryzur.\n- Wielki posąg (chyba z brązu) pod stopą ptasich odchodów; każdy, kto próbował go czyścić, ginął tajemniczo.\n- Podejrzanie żyzna ziemia; mądry książę nie pyta dlaczego.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 48,
+        "pageEnd": 48
+      }
+    ],
+    "see": [
+      "crowns2-tabela-osobliwosci"
+    ],
+    "spoiler": true
+  },
+  {
+    "id": "crowns2-warownia",
+    "title": "Warownie w Księstwach Granicznych",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "fortyfikacje",
+      "geografia",
+      "oblężenie"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Osada ufortyfikowana znacznie lepiej od reszty: kamienne mury co najmniej 12 stóp z chodnikiem i przedpiersiem, wieże przy bramach, woda pitna w obrębie murów i zapasy na miesiąc dla wszystkich. Zwykle ma wewnętrzny, drugi bastion wokół ujęcia wody; większość, zwłaszcza miasta, ma więcej niż minimum.\n\nPowstają, bo skupiały bogactwo, były siedzibą księcia, posterunkiem przeciw najazdom lub bezpiecznym postojem na groźnym szlaku. Utrzymanie kosztuje dużo mniej niż budowa, więc większość stoi i jest zamieszkana, choć powód minął – bywają wioski rolników w zamkach niedoszłych książąt.\n\nDla książąt to klucz do władzy, dla bohaterów dobre miejsce do obrony lub ucieczki. Rozsądni awanturnicy trzymają się warowni, a rozsądne warownie wolą znanych awanturników nie wpuszczać.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 46,
+        "pageEnd": 47
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-osad"
+    ]
+  },
+  {
+    "id": "crowns2-przewezenie",
+    "title": "Przewężenia szlaków (przełęcze i mosty)",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "drogi",
+      "prowadzenie gry",
+      "geografia"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Miejsce, przez które trzeba przejść, by iść dalej: górska przełęcz, jedyny most. Niemal zawsze zamieszkane, bo ruch przyciąga kupców i książąt. Osada w przewężeniu dostaje drugą cechę – rzuć ponownie na Tabelę 3–2 i ignoruj kolejne przewężenia.\n\n**Na mapie** postaw je tam, gdzie przewężenie ma sens (nie na środku równiny), między obszarami, które bohaterowie będą odwiedzać. Nadaje się do przypadkowych spotkań (przechodzi tędy każdy, a naraz niewielu), obrony przed hordą i zagadek morderstw – przy dużym ruchu sprawcy łatwiej zniknąć.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 47,
+        "pageEnd": 47
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-osad"
+    ]
+  },
+  {
+    "id": "crowns2-kultysci-w-osadzie",
+    "title": "Kultyści w osadach Księstw Granicznych",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "kultyści",
+      "chaos",
+      "śledztwo"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Osada kryje znaczący kult Mrocznych Potęg. W zagrodzie to wszyscy (kultyści albo przyszłe ofiary); w wiosce lub mieście zwykle mniejszość, choć bywają miejsca w pełni opanowane.\n\n- Wszyscy czterej bogowie są możliwi, ale społeczności samych czcicieli Khorne'a lub Nurgle'a nie trwają długo – na odizolowany, stary kult lepiej wybrać Slaanesha lub Tzeentcha. Na mały kult w dużej osadzie nadaje się każdy.\n- Całkowicie oddana wieś nie jest zbyt ostrożna, ale dba, by obcy nic nie wynieśli – np. morduje ich we śnie.\n- Cele od podboju regionu po utrzymanie swego kąta; inne są niepojęte i płyną z ust przywódców (mało kto odróżnia głos boga od bredni).\n- Świetny wróg z zaskoczenia; kulty można powiązać w sieć i epicki spisek. Dla odmiany mogą czcić złe bóstwo spoza Mrocznych Potęg.\n\nJawne gromady czcicieli Chaosu to osobne leża potworów.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 47,
+        "pageEnd": 48
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-osad",
+      "crowns2-ruiny-chaosu"
+    ]
+  },
+  {
+    "id": "crowns2-tabela-cechy-specjalne-osad",
+    "title": "Tabela 3–7: cechy specjalne osad",
+    "category": "mg",
+    "kind": "tabela",
+    "tags": [
+      "tabele losowe",
+      "prowadzenie gry",
+      "geografia"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "| 1k10 | Cecha |\n|---|---|\n| 1–2 | rzuć dwa razy na Tabelę 3–2 |\n| 3 | kultyści |\n| 4 | szpital |\n| 5 | efekt magiczny |\n| 6 | klasztor |\n| 7 | potwór |\n| 8 | templariusze |\n| 9 | czarownica |\n| 10 | czarodziej |\n\nPodwójny rzut może się powtarzać, ale gdy osada robi się niedorzeczna, zignoruj go.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 48,
+        "pageEnd": 49
+      }
+    ],
+    "see": [
+      "crowns2-kultysci-w-osadzie",
+      "crowns2-szpital-shallyi-pogranicza",
+      "crowns2-efekt-magiczny-osady",
+      "crowns2-klasztory",
+      "crowns2-osada-z-potworem",
+      "crowns2-templariusze-pogranicza",
+      "crowns2-czarownica-w-osadzie",
+      "crowns2-czarodziej-w-osadzie"
+    ]
+  },
+  {
+    "id": "crowns2-szpital-shallyi-pogranicza",
+    "title": "Szpitale Shallyi w Księstwach Granicznych",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "kult shallyi",
+      "leczenie",
+      "choroby"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Szpital, zwykle prowadzony przez kapłanki Shallyi, leczy i przygarnia potrzebujących w zamian za datki na utrzymanie. Wiele wyznawczyń uważa niesienie miłosierdzia w tak groźne strony za wielką cnotę, więc młodsze często spędzają tu jakiś czas; z doświadczeniem część wraca do cywilizowanych krajów, część czuje powołanie i zostaje.\n\nSzpitale są bardzo bezbronne i ich zniszczenie to tu częsta rzecz. Przetrwałe mają obrońców mieszkających w pobliżu – rzadko książąt (shallyanki głośno potępiają nadużycia tyranów), raczej uleczonych, którzy poświęcili życie ich ochronie.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 49,
+        "pageEnd": 49
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-specjalne-osad"
+    ]
+  },
+  {
+    "id": "crowns2-efekt-magiczny-osady",
+    "title": "Trwałe zjawisko magiczne przy osadzie",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "miejsca magiczne",
+      "magia"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Trwały efekt w osadzie lub obok, zapewne wpływ Chaosu, lecz niegroźny – ludzie dobrowolnie przy nim mieszkają. Może leczyć ludzi i zwierzęta, dawać rozkosz albo bitewny wigor, zmieniać ołów w złoto (wtedy to cenny zasób), zsyłać wizje lub pokazywać dalekie zdarzenia. Może to być też wyraźnie nienaturalna roślina, np. drzewo z brązową korą i żelaznymi liśćmi, które jesienią rdzewieją i opadają – na pierwszy rzut oka ciekawostka, a jednak przyciągająca osadników.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 49,
+        "pageEnd": 49
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-specjalne-osad"
+    ]
+  },
+  {
+    "id": "crowns2-osada-z-potworem",
+    "title": "Osada pod potworem",
+    "category": "mg",
+    "kind": "zasada",
+    "tags": [
+      "prowadzenie gry"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Potężny pojedynczy potwór (nie banda orków) ma w osadzie szczególny interes, inny niż wyrżnięcie wszystkich. Może żądać dziewicy co miesiąc (w takich miejscach rodzi się wyjątkowo dużo dzieci) albo napadać na oślep, a zarazem chroni osadę przed innymi.\n\nTo niemal jedyny sposób, by miasto istniało poza księstwem: potwór zapewnia bezpieczeństwo w zamian za to, czego chce. Zwykle układ dotyczy mniejszych grup, a żądania bywają nie cięższe niż ludzkiego księcia – wtedy mieszkańcy nie chcą jego zguby, choć tytularny suweren tak. Plany potwora trzeba kiedyś określić; można poczekać, aż będzie widać, co pasuje do kampanii (i nie trzeba, jeśli bohaterowie szybko go zabiją).",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 49,
+        "pageEnd": 49
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-specjalne-osad",
+      "crowns2-potwory-pogranicza"
+    ]
+  },
+  {
+    "id": "crowns2-templariusze-pogranicza",
+    "title": "Zakony rycerskie w Księstwach Granicznych",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": [
+      "kulty",
+      "fortyfikacje"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "W osadzie stacjonują świetnie wyszkoleni i pobożni wojownicy któregoś boga Starego Świata – najczęściej Myrmidii lub Ulryka, bywa też Manann, Sigmar, Taal i Verena. Główna siła to rycerze i rycerze wewnętrznego kręgu, wspierani przez giermków i kapłanów.\n\n- Osada z templariuszami jest warownią: zagroda to mała twierdza z samymi rycerzami, wioska – duży zamek lub forteczka przy wsi, w mieście templariusze prawie zawsze odpowiadają za obronę, a ich wiara mocno kształtuje miasto.\n- Przybyli z misją: pacyfikacja regionu (daremna), obrona świętego miejsca, ochrona szlaku pielgrzymów; nawet najambitniejsi mają doraźne cele, np. wybicie konkretnej bandy orków.\n- Nie są oficjalnymi władcami, lecz mają wielkie wpływy dzięki umiejętnościom i autorytetowi religijnemu.\n- Z księciem-kapłanem tego samego boga żyją prawie zawsze doskonale. Poza tym stosunki są napięte: to dzielni wojownicy życzliwi osadnikom, ale nie słuchają przede wszystkim księcia, a mało który książę może ich zmusić. Z czarodziejem lub kapłanem innego boga napięcie potrafi przerodzić się w wojnę, fatalną dla okolicy.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 49,
+        "pageEnd": 50
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-specjalne-osad"
+    ]
+  },
+  {
+    "id": "crowns2-czarownica-w-osadzie",
+    "title": "Czarownice i guślarze Księstw Granicznych",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "czarownice",
+      "czarownictwo",
+      "łowcy czarownic"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Magowie bez formalnego wykształcenia, zlepiający własne zaklęcia; świadczą usługi społeczności jak guślarze w Imperium, lecz mają więcej mocy. Kusi ich Chaos, ale nie wszyscy są źli – tu chodzi o kogoś co najwyżej zadufanego i z niedoborami wiedzy, który broni swojej wsi i jest szanowany (mężczyzna lub kobieta). Jedni się ukrywają, inni rozgłaszają swą obecność, by odstraszać napastników.\n\nMogą brać uczniów, co jest groźne dla obu stron: zorganizowanych łowców czarownic tu nie ma, ale niezorganizowanych sporo, a chłopi ufają magii nie bardziej niż gdzie indziej. Akceptacja mistrza nie musi obejmować ucznia.\n\nGłówne zagrożenie to łowcy czarownic. Zasługi czarownika potrafią sprawić, że wieś stanie za nim i łowca odjedzie z niczym albo nie odjedzie wcale. Wystarczy jednak nieszczęście, by stał się kozłem ofiarnym. Kto się broni – idzie na wygnanie; kto nie – ginie. Łowców jest mało wobec liczby osad, więc można przetrwać długo.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 50,
+        "pageEnd": 50
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-specjalne-osad",
+      "crowns2-czarodziej-w-osadzie"
+    ]
+  },
+  {
+    "id": "crowns2-czarodziej-w-osadzie",
+    "title": "Czarodzieje mieszkający w osadach",
+    "category": "lore",
+    "kind": "lore",
+    "tags": [
+      "czarodzieje",
+      "kolegia magii",
+      "magia"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "W zagrodzie bywa to klasyczna wieża czarodzieja, w wiosce lub mieście po prostu jego dom. Mieszkańcy go akceptują, on czynnie ich broni, ale przybyszów-czarodziejów, zwłaszcza tych, których wskaże, już nie.\n\n- Przeważnie renegaccy magistrowie, którzy nie chcą kłopotów z rządzeniem. Kolegia nie znoszą prawdziwych renegatów, więc większość utrzymuje jakiś kontakt ze swoim kolegium: jedni to agenci obserwujący region, inni popełnili zbrodnię politycznie niewybaczalną, lecz niegroźną (nazwali szlachcica idiotą publicznie, spoufalili się z jego żoną), a jeszcze inni uciekli przed karą za drobne przewiny. Kolegia uznają, że życie tutaj to wystarczająca kara.\n- Są też prawdziwi renegaci skazani na śmierć: strzegą prywatności, rzadko czczą Mroczne Potęgi (ci uciekają na północ), ale są wśród nich mordercy, zbiry, „demokraci” i podobne szumowiny.\n- Niektórzy przyjmują uczniów. Kolegia nie mogą tego zakazać poza Imperium, ale bardzo nie lubią i czasem posyłają egzekutorów.\n- Wielu się ukrywa; wieś szybko się dowiaduje i milczy, bo czarodziej daje bezpieczeństwo, a rozgłos tylko kłopoty. To cenny kontakt dla bohaterów, który może ich potajemnie szkolić poza systemem kolegiów.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 50,
+        "pageEnd": 50
+      }
+    ],
+    "see": [
+      "crowns2-tabela-cechy-specjalne-osad",
+      "crowns2-czarownica-w-osadzie"
+    ]
+  },
+  {
+    "id": "crowns2-pogranicze-postacie",
+    "title": "Bohaterowie z Księstw Granicznych",
+    "category": "postac",
+    "kind": "lore",
+    "tags": [
+      "kultura"
+    ],
+    "places": [
+      "ksiestwa-graniczne"
+    ],
+    "groups": [],
+    "facts": {},
+    "summary": "Ludzie urodzeni w Księstwach Granicznych w 2 ed. znali Wiedzę (Księstwa Graniczne), Plotkowanie i jeden z języków: bretoński, reikspiel lub tileański, oraz mieli dwa losowe talenty. To opis kulturowy, nie zasady tworzenia postaci 4 ed.\n\nNie ma tu wspólnego języka, choć bliskość ludzkich mów Starego Świata pozwala się na ogół porozumieć. Trzy wymienione są najczęstsze, ale mieszkańcy pochodzą zewsząd, więc za zgodą MG można mieć inny. Wielu to przybysze z innych krajów, którzy dopiero potem stali się ludźmi pogranicza.",
+    "refs": [
+      {
+        "src": "crowns2",
+        "page": 51,
+        "pageEnd": 51
+      }
+    ],
+    "see": [
+      "crowns2-osady-obraz"
+    ]
+  }
+]
