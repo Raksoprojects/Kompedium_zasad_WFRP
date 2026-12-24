@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tt2-r8-zidowsk",
+    "title": "Żidowsk",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["miasta", "kultura"],
+    "places": ["zidowsk", "kislev"],
+    "groups": [],
+    "summary": "Jedyna osada w Szarguńskich Turniach, na zachodzie Kislevu: wieś traperów i futrzarzy, z której eksportuje się też gęsi olej do Praag. Drewniane domy pod łupkowymi dachami, wiejski rynek ze studnią.\n\n**Znane miejsca:**\n- karczma „Sutek Taala”, jedyny wyszynk,\n- pensjonat „Stary Kocur Yevid” (10 pokoi),\n- „Zapasy Tomorova”, sklep ze wszystkim po trochu,\n- kaplica Miłościwej Pani, misja Shallyi założona przez przybyszkę z Ostlandu,\n- „Ciekawostki Olava”, rupieciarnia z pobojowisk.\n\nMieszkańcy są skryci i nieufni wobec obcych. Mają stare obyczaje i święto, o którym niechętnie mówią.",
+    "refs": [
+      { "src": "tt2", "page": 267, "pageEnd": 277 }
+    ],
+    "see": ["tt2-r8-szargunskie-turnie", "kislev-gospodarzy-ungolowie"]
+  },
+  {
+    "id": "tt2-r8-szargunskie-turnie",
+    "title": "Szarguńskie Turnie",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["podróż", "historia"],
+    "places": ["szargunskie-turnie", "kislev"],
+    "groups": [],
+    "summary": "Pasmo niskich gór biegnące ze wschodu na zachód w zachodnim Kislevie, przy Kraju Trolli. Szare skały sterczą nad lasami jak groty włóczni. Najpewniejsza droga prowadzi z Erengradu rzeką w górę ku jej źródłom.\n\nStep ustępuje tu kępom drzew, potem iglastym lasom pachnącym żywicą. Drogi to ścieżki myśliwych. Miejscowi opowiadają o upiornej płaczce nawiedzającej szczyty i o czarnym psie zagłady, którego spojrzenie ma sprowadzać śmierć.\n\nJedyną osadą jest Żidowsk.",
+    "refs": [
+      { "src": "tt2", "page": 253, "pageEnd": 266 }
+    ],
+    "see": ["tt2-r8-zidowsk", "tt2-r8-kly-dzedvena"]
+  },
+  {
+    "id": "tt2-r8-kly-dzedvena",
+    "title": "Kły Dzedvena",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": false,
+    "tags": ["historia", "podróż"],
+    "places": ["kislev"],
+    "groups": [],
+    "summary": "Na pustym stepie Kislevu stoi piętnaście ogromnych, zwietrzałych monolitów wysokich na 3–10 m, ustawionych bez widocznego porządku, choć tak, że nie widać, co kryje się za nimi. W szczelinach gnieżdżą się ptaki.\n\nPrzypominają kamienne kręgi z Imperium i dalszych krain. Uchodzą za źródło wielkiej mocy; kto wie, do czego służą, ten milczy.\n\n**Magia:** rzucający zaklęcia w obrębie kamieni mają +1 PS do rzucania.\n\nTakie miejsca przyciągają stwory z Kraju Trolli i Pustkowi Chaosu.",
+    "refs": [
+      { "src": "tt2", "page": 263, "pageEnd": 263 }
+    ],
+    "see": ["tt2-r8-szargunskie-turnie"]
+  },
+  {
+    "id": "tt2-r8-ludy-kisleva",
+    "title": "Kislev: step i dawne plemiona",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["historia", "kultura", "podróż"],
+    "places": ["kislev"],
+    "groups": [],
+    "summary": "Kislev to głównie pagórki i puste stepy sięgające Gór Krańca Świata, poprzecinane rzekami zamarzniętymi przez większość roku, z rzadkimi skupiskami jodeł i sosen. Poza trzema wielkimi grodami (Kislev, Praag, Erengrad) i stanicami większość kraju leży nietknięta ludzką ręką. Zagrożenie przychodzi od strony Kraju Trolli.\n\n**Kolejność zdobywców:** najstarsi byli **Ropsmeni**, wyparci przez **Ungołów** uchodzących ze Wschodnich Stepów; tym z kolei ziemie odebrali **Gospodarowie**, którzy założyli stołeczny Kislev. Dziś żyją tu dwa ludy, a po dawnych plemionach zostały resztki. Lojalność Ungołów bywa kwestionowana, lecz w obliczu zagłady stają ramię w ramię z krajanami.",
+    "refs": [
+      { "src": "tt2", "page": 252, "pageEnd": 253 }
+    ],
+    "see": ["kislev-gospodarzy-ungolowie", "poradnik2-kislev-i-polnoc"]
+  }
+]

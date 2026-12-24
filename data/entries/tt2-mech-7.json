@@ -1,0 +1,66 @@
+[
+  {
+    "id": "tt2-r7-wspolnota-dusz",
+    "title": "Wspólnota dusz (rytuał nekromantyczny)",
+    "category": "magia",
+    "kind": "rytual",
+    "spoiler": true,
+    "tags": ["rytuały", "nekromancja", "wampiry"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "PZ": "8", "PD": "300", "Czas": "2 godziny", "Składniki": "żywe ciało myślącej istoty, metr sznura z włosów zebranych od rodzin ofiary i czarującego, prochy wampira", "Oryginał 2 ed.": "poziom mocy 21, Magia 2, PD 300, język magiczny" },
+    "summary": "**Tradycja:** magia tajemna (język magiczny).\n\n**Warunki:** przynajmniej jedna dodatkowa osoba, która z własnej woli zwiąże dłonie uczestników i posypie je prochami.\n\n**Sukces:** dusza ofiary dzieli się na dwoje; część odczuwająca nadzieję i radość przechodzi do ciała czarującego. Czarujący traci **1 Punkt Stresu** i przedłuża życie o 3k10 lat. Ofiara staje się „wpół martwa” (*demi-mortis*): zyskuje Przypadłość **Czarna rozpacz** i na stałe traci 15 SW i 15 Ogłady. Po jej śmierci reszta duszy ucieka do Morra jako cień albo zostaje jako widmuszka.\n\n**Porażka:** cząstka duszy ofiary trafia do Domeny Chaosu i ofiara staje się wpół martwa. Dopóki cząstka nie zostanie odzyskana, dusza czarującego zastyga w oczekiwaniu i nie może on zdobywać PD.\n\nWiąże się ją z wampirzymi przepowiedniami: właściwe połączenie dusz ma rozpocząć erę Tysiąca Tronów.",
+    "refs": [
+      { "src": "tt2", "page": 243, "pageEnd": 243 }
+    ],
+    "see": ["tt2-r7-wesele", "tt2-r7-czarna-rozpacz"]
+  },
+  {
+    "id": "tt2-r7-czarna-rozpacz",
+    "title": "Czarna rozpacz (Przypadłość)",
+    "category": "psychologia",
+    "kind": "zaburzenie",
+    "spoiler": true,
+    "tags": ["psychologia", "szaleństwo", "stres"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wzburzenie": "Widok cudzej radości lub nadziei.", "Oryginał 2 ed.": "choroba umysłu „czarna rozpacz”, −15 SW i Ogd (trwale)" },
+    "summary": "Następstwo rytuału Wspólnota dusz: ofierze wyrwano tę część duszy, która czuła nadzieję i radość. Źródło opisuje tylko nazwę i karę do cech; Wzburzenie, Efekt i tabelę ułożono przy konwersji.\n\n**Wzburzenie.** Widok cudzej radości lub nadziei.\n\n**Efekt.** Apatia, płaski głos, brak wiary, że cokolwiek ma sens.\n\nGdy cię coś wzburzy – test Opanowania (Trudność ustala MG); efekty z czasem trwania trwają do końca spotkania.\n\n| Wynik | Skutek |\n|---|---|\n| **Krytyczny** | „Jeszcze coś we mnie jest.” Do końca sesji ignorujesz tę Przypadłość. |\n| **Sukces** | „Robię swoje.” Działasz normalnie, choć bez słowa otuchy. |\n| **Porażka** | „Po co?” Nie możesz wydawać Punktów Szczęścia. |\n| **Pech** | „Wszystko stracone.” Zyskujesz stan Zdezorientowanie i nie działasz, póki ktoś tobą nie potrząśnie. |\n\n**Leczenie:** zwykłe metody nie zwracają utraconej części duszy.",
+    "refs": [
+      { "src": "tt2", "page": 243, "pageEnd": 243 }
+    ],
+    "see": ["stres-przypadlosci", "tt2-r7-wspolnota-dusz"]
+  },
+  {
+    "id": "tt2-r7-slowa-mocy",
+    "title": "Słowa mocy Dawnych Bogów (Taru, Yxus, Odet, Luna)",
+    "category": "magia",
+    "kind": "zasada",
+    "spoiler": true,
+    "tags": ["wampiry", "nekromancja", "walka"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test przeciwstawny Ogd kontra SW, +10 za punkt Magii; dublet przy porażce: Gniew Boży −10" },
+    "summary": "Święte słowa, którymi Dawni Bogowie Nehekhary przeklęli wampiry, a Nagash naginał je do swej woli. Zakodowano je na obrazach tryptyku Lanfranchiego. Liczą się tylko w kampanii Tysiąca Tronów.\n\n**Użycie:** każdy, bez Talentów magicznych, poświęca Akcję i wypowiada słowo z przekonaniem. **Przeciwstawny Test Charyzmy (Ogłada) kontra SW wampira**; obie strony dodają +10 za każdy punkt Bonusu z Magii (BSW ÷ 2 w górę dla rzucających zaklęcia, inni 0). Porażka: nic; porażka z dubletem: skutek z tabeli Gniewu Bogów, rzut −10.\n\n| Słowo | Skutek na wampirze |\n|---|---|\n| **Taru** (Phakth) | wypowiadający widzi plugawy blask wszystkich pobliskich wampirów, które przegrały Test |\n| **Yxus** (Khsar) | opóźnia działanie wampira o 1 rundę |\n| **Odet** (Djaf) | Obrażenia k10+2 |\n| **Luna** (Asaph) | cofa Krwawy Pocałunek, jeśli padnie w ciągu minuty od niego |\n\nWampir słyszy te słowa z 50 m; szept nie działa, lecz można go wychwycić Testem Percepcji. Z pierścieniem Vashanesha skutki są znacznie potężniejsze.",
+    "refs": [
+      { "src": "tt2", "page": 247, "pageEnd": 247 }
+    ],
+    "see": ["tt2-r7-wskazowki", "tt2-r6-klatwa-dawnych-bogow", "cecha-stworzenia-wampiryczny"]
+  },
+  {
+    "id": "tt2-r7-donnacanto",
+    "title": "Donnacanto – włócznia Lanfranchiego",
+    "category": "magia",
+    "kind": "artefakt",
+    "spoiler": true,
+    "tags": ["artefakty", "broń", "strach"],
+    "places": [],
+    "groups": ["kult-myrmidii"],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "ciężka włócznia traktowana jak lanca; przerzut testów Strachu, premia +10" },
+    "summary": "Ciężka włócznia o jarzębinowym drzewcu i błyszczącym srebrnym grocie. Używa się jej jak **kopii rycerskiej** (Broń Biała: Kawaleryjska).\n\n**Identyfikacja:** Wiedza (Magia).\n\n**Moc:** gdy dzierżący szarżuje, włócznia śpiewa jak niebiański chór. Sojusznicy w zasięgu słuchu mogą powtórzyć wcześniej nieudane Testy Strachu; powtórka i dalsze Testy Strachu mają **+10**, póki śpiew słychać. Śpiewa do końca walki.\n\n**Historia:** legenda mówi, że przez Donnacanto brzmi głos Myrmidii. Spoczywa w grobowcu Lanfranchiego pod opactwem św. Etelberta.",
+    "refs": [
+      { "src": "tt2", "page": 234, "pageEnd": 234 }
+    ],
+    "see": ["tt2-r7-biblioteka"]
+  }
+]
