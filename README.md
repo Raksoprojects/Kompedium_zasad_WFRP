@@ -70,7 +70,9 @@ Zmiana hasła = usuń `data/crypto.json`, zmień `.env.local`, uruchom `npm run 
 
 ## Synchronizacja PC ⇄ telefon
 
-Ustawienia → Synchronizacja. Potrzebny token GitHub (fine-grained, tylko to repo, **Contents: Read and write**). Stan (wybory wariantów, notatki, ulubione, kontekst) zapisuje się zaszyfrowany w gałęzi `userdata`, scalany per pole (nowsza zmiana wygrywa).
+Instrukcja krok po kroku, wspólna dla Kompendium, Generatora BN, Skarbca Imperium i Karty Postaci: [docs/SYNCHRONIZACJA.md](docs/SYNCHRONIZACJA.md).
+
+Ustawienia → Synchronizacja. Potrzebny token GitHub (fine-grained, tylko to repo, **Contents: Read and write**). Stan (wybory wariantów, notatki, ulubione, kontekst) zapisuje się zaszyfrowany w gałęzi `userdata`, scalany per pole (nowsza zmiana wygrywa). Pozostałe programy zapisują w tej samej gałęzi własne pliki i mają w `synchronizacja.ts` kopię soli i próbki z `data/crypto.json` – po zmianie hasła trzeba je tam zaktualizować.
 
 ## Publikacja
 

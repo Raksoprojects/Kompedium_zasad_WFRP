@@ -50,4 +50,9 @@
   .subs { gap: 0.4rem; margin-bottom: 0.8rem; }
   .subs a { color: var(--text); }
   .subs a:hover { text-decoration: none; }
+  /* Telefon: jeden przewijany rząd zamiast kilku wierszy nad listą. */
+  @media (max-width: 700px) {
+    .subs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.3rem; }
+    .subs a { flex: none; }
+  }
 </style>

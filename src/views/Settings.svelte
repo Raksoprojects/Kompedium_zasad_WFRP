@@ -100,6 +100,8 @@
     Wybory wariantów, polityka, notatki, ulubione i kontekst sesji zapisują się zaszyfrowane (tym samym hasłem) w gałęzi
     <code>{branch}</code> Twojego repo. Potrzebny token GitHub: <i>Settings → Developer settings → Fine-grained tokens</i>,
     dostęp tylko do tego repo, uprawnienie <b>Contents: Read and write</b>. Token zostaje wyłącznie w tej przeglądarce.
+    Hasło i token działają na tym urządzeniu także w Generatorze BN, Skarbcu Imperium i Karcie Postaci.
+    <a href="https://github.com/Raksoprojects/Kompedium_zasad_WFRP/blob/main/docs/SYNCHRONIZACJA.md" target="_blank" rel="noreferrer">Instrukcja krok po kroku</a>
   </p>
   {#if !app.unlocked}<p class="warn small">Synchronizacja działa po odblokowaniu oryginałów (ten sam klucz szyfruje stan).</p>{/if}
   <form class="stack" onsubmit={saveSync}>
