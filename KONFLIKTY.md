@@ -74,11 +74,6 @@ _Brak._
 - [Oficjalne] **Nosorożnik** – Archiwa Imperium, Tom II, s. 34 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
 - [Fanowskie] **Nosorożnik (Ogre Kingdom)** – Ogre Kingdom (Ratter), s. 19 (`Sources/4ed/Rat Catchers Guild Homebrews/Ogre Kingdom (Ratter Submission).pdf`)
 
-### ai2-znaki-gwiezdne
-
-- [Oficjalne] **Znaki gwiezdne i tworzenie postaci (opcja)** – Archiwa Imperium, Tom II, s. 39 (`Sources/4ed/WFRP_-_Archiwa_Imperium_Tom_II.pdf`)
-- [Fanowskie] **Znaki gwiezdne – kiedy i dlaczego: daty i efekty przy tworzeniu postaci (Podręcznik Akademika)** – Liber Fanatica IV – Podręcznik Akademika PL, s. 63 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 64 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`)
-
 ### lf3-umiejetnosci-wiedza
 
 - [Fanowskie] **Umiejętności Wiedzy Akademickiej – poddziedziny, studia, nauczyciele (Podręcznik Akademika)** – Liber Fanatica IV – Podręcznik Akademika PL, s. 23 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`); Liber Fanatica IV – Podręcznik Akademika PL, s. 24 (`Sources/4ed/Przetłumaczone_dodatki/Liber_Fanatica_IV_Podrecznik_Akademika_PL.pdf`)
@@ -500,7 +495,6 @@ _Brak._
 
 - [Podręcznik główny] **Leśne Elfy (Asrai i Eonirowie)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 28–30 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 36 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Leśne elfy (Asrai) – królestwa Athel Loren (Elven Civilizations)** – Elven Civilizations (Ratter), s. 4 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Leśne Elfy (Asrai) – pochodzenie, trzy leśne królestwa, język, temperament i osobowość (fanowski „Wood Elves”)** – Wood Elves, s. 3–8 (`Sources/4ed/Wood_elves.pdf`)
 
 ### talent-law-blogoslawienstwo-hekarti
 
@@ -527,22 +521,11 @@ _Brak._
 
 - [Fanowskie] **Śpiewak Zaklęć (Elven Civilizations)** – Elven Civilizations (Ratter), s. 28 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
 - [Fanowskie] **Śpiewak Zaklęć (Supplement)** – Supplement, s. 25 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
-- [Fanowskie] **Śpiewak Zaklęć (profesja zaawansowana, 2 ed.)** – Wood Elves, s. 42 (`Sources/4ed/Wood_elves.pdf`)
 
 ### profesja-hpg-mistrz-miecza
 
 - [Oficjalne] **Mistrz Miecza (z Hoetha)** – Wysokie Elfy – Podręcznik Gracza, s. 66 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 67 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
 - [Fanowskie] **Mistrz Miecza z Hoethu (Elven Civilizations)** – Elven Civilizations (Ratter), s. 29 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-
-### profesja-we-tancerz-wojny
-
-- [Fanowskie] **Tancerz Wojny (Elven Civilizations)** – Elven Civilizations (Ratter), s. 30 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Tancerz Wojny (profesja zaawansowana, 2 ed.)** – Wood Elves, s. 44 (`Sources/4ed/Wood_elves.pdf`)
-
-### profesja-we-jezdziec-jastrzebia
-
-- [Fanowskie] **Jeździec Wojennego Jastrzębia (Elven Civilizations)** – Elven Civilizations (Ratter), s. 31 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Jeździec Wojennego Jastrzębia (profesja zaawansowana, 2 ed.)** – Wood Elves, s. 44 (`Sources/4ed/Wood_elves.pdf`)
 
 ### profesja-elven-straznik-dzikiej-puszczy
 
@@ -569,53 +552,25 @@ _Brak._
 - [Oficjalne] **Mroczny pegaz** – Imperialny Zwierzyniec, s. 56 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 57 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
 - [Fanowskie] **Mroczny pegaz (Elven Civilizations)** – Elven Civilizations (Ratter), s. 44 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
 
-### stworzenie-elven-elfi-wierzchowiec
-
-- [Fanowskie] **Elfi wierzchowiec (Elven Civilizations)** – Elven Civilizations (Ratter), s. 45 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Elfi rumak (2 ed.) – towarzysz jeźdźca, Polany Stajenne, taktyka walki** – Wood Elves, s. 98–99 (`Sources/4ed/Wood_elves.pdf`)
-
 ### zw-smoki
 
 - [Oficjalne] **Smoki: leśny smok i Caledair, Kosa Ognia** – Imperialny Zwierzyniec, s. 30 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 31 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
 - [Fanowskie] **Smok leśny (Elven Civilizations)** – Elven Civilizations (Ratter), s. 45 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Smok leśny (2 ed.) – smoczy jeźdźcy, gniazda, Beithir Seun, Tanos i Tamarix** – Wood Elves, s. 99–100 (`Sources/4ed/Wood_elves.pdf`)
 
 ### zw-wielki-orzel
 
 - [Oficjalne] **Wielki orzeł** – Imperialny Zwierzyniec, s. 62 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 63 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
 - [Fanowskie] **Wielki orzeł (Elven Civilizations)** – Elven Civilizations (Ratter), s. 45 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Wielki orzeł (2 ed.) – towarzysz, gniazda i jaja orła, Gwandor Czarny** – Wood Elves, s. 100 (`Sources/4ed/Wood_elves.pdf`)
 
 ### zw-wielki-jelen
 
 - [Oficjalne] **Wielki jeleń i Cień Rzeki** – Imperialny Zwierzyniec, s. 10 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`); Imperialny Zwierzyniec, s. 11 (`Sources/4ed/WFRP_4_-_Imperialny_Zwierzyniec.pdf`)
 - [Fanowskie] **Wielki jeleń (Elven Civilizations)** – Elven Civilizations (Ratter), s. 45 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Wielki jeleń (2 ed., nowe stworzenie) – profil, poroże, inspiracja; Biały Jeleń Athel Loren** – Wood Elves, s. 101 (`Sources/4ed/Wood_elves.pdf`)
 
 ### stworzenie-elven-rok-bystropiory
 
 - [Fanowskie] **Rok Bystropióry (Elven Civilizations)** – Elven Civilizations (Ratter), s. 46 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
 - [Fanowskie] **Rok Szybkopióry (Supplement)** – Supplement, s. 45 (`Sources/4ed/Fanowskie dodatki/Supplement.pdf`)
-
-### stworzenie-elven-jednorozec
-
-- [Fanowskie] **Jednorożec (Elven Civilizations)** – Elven Civilizations (Ratter), s. 46 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Jednorożce (2 ed.) – towarzysze, taktyka walki** – Wood Elves, s. 105 (`Sources/4ed/Wood_elves.pdf`)
-
-### stworzenie-elven-wojenny-jastrzab
-
-- [Fanowskie] **Wojenny jastrząb (Elven Civilizations)** – Elven Civilizations (Ratter), s. 46 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Wojenny jastrząb (2 ed.) – rytuał przejścia jeźdźców, taktyka powietrzna; Władca Jastrzębi Cetan** – Wood Elves, s. 106 (`Sources/4ed/Wood_elves.pdf`)
-
-### stworzenie-elven-driada
-
-- [Fanowskie] **Driada (Elven Civilizations)** – Elven Civilizations (Ratter), s. 62 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Driady (2 ed.) – postać dziewczęca i drzewna, gałęziowe zjawy, Zimowe Driady, Służki, Drycha** – Wood Elves, s. 97–98 (`Sources/4ed/Wood_elves.pdf`)
-
-### stworzenie-elven-drzewiec-treeman
-
-- [Fanowskie] **Drzewiec (Treeman) (Elven Civilizations)** – Elven Civilizations (Ratter), s. 62 (`Sources/4ed/Rat Catchers Guild Homebrews/Elven Civilizations (Ratter Submission).pdf`)
-- [Fanowskie] **Drzewcy (2 ed.) – Pasterze Lasu: rój chochlików, budzenie pieśnią; Panowie Lasu Adanhu, Durthu, Rhydysann, Coeddil** – Wood Elves, s. 104–105 (`Sources/4ed/Wood_elves.pdf`)
 
 ### zaklecie-zioniecie
 
