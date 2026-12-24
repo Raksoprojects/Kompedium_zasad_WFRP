@@ -12,6 +12,7 @@
   import TagView from "./views/TagView.svelte";
   import Conflicts from "./views/Conflicts.svelte";
   import Sources from "./views/Sources.svelte";
+  import Review from "./views/Review.svelte";
   import Settings from "./views/Settings.svelte";
 
   let paletteOpen = $state(false);
@@ -46,6 +47,9 @@
     app.data ? Object.values(app.data.topics).filter((ids) => ids.length > 1).length : 0
   );
   const conflictCount = $derived(app.data?.entries.filter((e) => e.conflict).length ?? 0);
+  const reviewLeft = $derived(
+    app.data?.review.flatMap((g) => g.items).filter((i) => !user.reviewed[i.id]?.v).length ?? 0
+  );
   const quick = $derived(app.data?.categories.filter((c) => c.quick) ?? []);
   /** Liczba wpisów głównej zakładki kategorii (mechanika starszych edycji i statystyki BN są osobno). */
   const catCount = $derived.by(() => {
@@ -96,6 +100,9 @@
       {/each}
     {/each}
     <div class="nav-head">Aplikacja</div>
+    <a href="#/przeglad" class:active={route.view === "przeglad"}>
+      📝 Do przejrzenia {#if reviewLeft}<span class="count">{reviewLeft}</span>{/if}
+    </a>
     <a href="#/zrodla" class:active={route.view === "zrodla"}>📚 Źródła</a>
     <a href="#/ustawienia" class:active={route.view === "ustawienia"}>⚙️ Ustawienia {app.unlocked ? "🔓" : "🔒"}</a>
   </nav>
@@ -122,6 +129,8 @@
       <TagView tag={route.arg} />
     {:else if route.view === "warianty" || route.view === "konflikty"}
       <Conflicts mode={route.view} />
+    {:else if route.view === "przeglad"}
+      <Review />
     {:else if route.view === "zrodla"}
       <Sources />
     {:else if route.view === "ustawienia"}

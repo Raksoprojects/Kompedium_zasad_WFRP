@@ -92,6 +92,25 @@ for (const e of entries) {
 }
 for (const e of entries) for (const id of e.see ?? []) if (!seen.has(id)) warn.push(`${e.id}: odnośnik do nieistniejącego ${id}`);
 
+// Zakładka „Do przejrzenia”: decyzje z data/review.json + wpisy z fragmentami ułożonymi przy konwersji.
+const review = readJson(join(DATA, "review.json"));
+const composed = (careers) =>
+  entries
+    .filter((e) => (e.kind === "profesja") === careers)
+    .map((e) => ({ id: e.id, m: e.summary.match(/(Poziom|Tabel)[^.*\n]*ułożon\S+ przy konwersji/) }))
+    .filter((x) => x.m)
+    .map(({ id, m }) => ({ id: `wpis:${id}`, text: `${m[0]}.`, refs: [id] }));
+review.push(
+  { title: "Ścieżki profesji z poziomami ułożonymi przy konwersji", items: composed(true) },
+  { title: "Tabele ułożone przy konwersji", items: composed(false) }
+);
+const reviewIds = new Set();
+for (const i of review.flatMap((g) => g.items)) {
+  if (reviewIds.has(i.id)) fail(`review.json: zduplikowane id ${i.id}`);
+  reviewIds.add(i.id);
+  for (const id of i.refs) if (!seen.has(id)) fail(`review.json › ${i.id}: nieznany wpis ${id}`);
+}
+
 // Konflikty: tematy z >1 wariantem
 const topics = new Map();
 for (const e of entries) if (e.topic) topics.set(e.topic, [...(topics.get(e.topic) ?? []), e.id]);
@@ -257,12 +276,36 @@ async function main() {
     entries: entries.map(({ _file, ...e }) => e),
     topics: Object.fromEntries(topics),
     taxonomy,
+    review,
     crypto: cryptoMeta
   };
   writeFileSync(join(OUT, "index.json"), JSON.stringify(index));
   console.log(`Zapisano public/data/index.json (${(JSON.stringify(index).length / 1024).toFixed(0)} KB).`);
   writeFileSync(join(ROOT, "KONFLIKTY.md"), conflictReport());
   console.log("Zapisano KONFLIKTY.md.");
+  writeFileSync(join(ROOT, "DO-PRZEJRZENIA.md"), reviewReport());
+  console.log("Zapisano DO-PRZEJRZENIA.md.");
+}
+
+/** Lista decyzji do przejrzenia – ta sama treść co zakładka w aplikacji. */
+function reviewReport() {
+  const byId = new Map(entries.map((e) => [e.id, e]));
+  const lines = [
+    "# Do przejrzenia",
+    "",
+    "Plik generowany przez `npm run data` z `data/review.json` i treści wpisów – nie edytuj ręcznie.",
+    "Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w aplikacji (Do przejrzenia).",
+    ""
+  ];
+  for (const g of review) {
+    lines.push(`## ${g.title} (${g.items.length})`, "");
+    for (const i of g.items) {
+      const names = i.refs.map((id) => `${byId.get(id).title} (\`${id}\`)`).join("; ");
+      lines.push(`- [ ] ${i.text}${names ? ` – ${names}` : ""}`);
+    }
+    lines.push("");
+  }
+  return lines.join("\n");
 }
 
 /** Raport do ręcznego sprawdzenia: warianty tej samej zasady i sprzeczności fan/przygody z kanonem. */

@@ -106,6 +106,8 @@ export function historyLabel(hash: string): { icon: string; label: string } {
       return { icon: "⚖️", label: "Warianty zasad" };
     case "konflikty":
       return { icon: "⚠️", label: "Konflikty" };
+    case "przeglad":
+      return { icon: "📝", label: "Do przejrzenia" };
     case "zrodla":
       return { icon: "📚", label: "Źródła" };
     case "ustawienia":
@@ -185,6 +187,10 @@ export function setNote(entryId: string, text: string): void {
 }
 export function toggleFavorite(entryId: string): void {
   user.favorites[entryId] = { v: !user.favorites[entryId]?.v, t: now() };
+  persist();
+}
+export function toggleReviewed(itemId: string): void {
+  user.reviewed[itemId] = { v: !user.reviewed[itemId]?.v, t: now() };
   persist();
 }
 export function setContext(place: string | null, tags: string[]): void {

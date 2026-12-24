@@ -13,6 +13,8 @@ export interface UserState {
   policy: Stamped<string>;
   notes: Record<string, Stamped<string>>;
   favorites: Record<string, Stamped<boolean>>;
+  /** pozycje zakładki „Do przejrzenia” odhaczone przez użytkownika */
+  reviewed: Record<string, Stamped<boolean>>;
   context: Stamped<{ place: string | null; tags: string[] }>;
 }
 
@@ -23,6 +25,7 @@ export function emptyState(): UserState {
     policy: { v: "hierarchia", t: 0 },
     notes: {},
     favorites: {},
+    reviewed: {},
     context: { v: { place: null, tags: [] }, t: 0 }
   };
 }
@@ -43,6 +46,7 @@ export function mergeStates(a: UserState, b: UserState): UserState {
     policy: newer(a.policy, b.policy)!,
     notes: mergeMap(a.notes, b.notes),
     favorites: mergeMap(a.favorites, b.favorites),
+    reviewed: mergeMap(a.reviewed, b.reviewed),
     context: newer(a.context, b.context)!
   };
 }
@@ -58,6 +62,7 @@ export function normalizeState(raw: unknown): UserState {
     policy: r.policy ?? base.policy,
     notes: r.notes ?? base.notes,
     favorites: r.favorites ?? base.favorites,
+    reviewed: r.reviewed ?? base.reviewed,
     context: r.context ?? base.context
   };
 }

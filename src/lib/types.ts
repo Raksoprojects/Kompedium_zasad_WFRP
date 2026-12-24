@@ -105,6 +105,18 @@ export interface CryptoMeta {
   files: Record<string, string>;
 }
 
+/** Pozycja do przejrzenia przez użytkownika: decyzja podjęta przy konwersji. */
+export interface ReviewItem {
+  id: string;
+  text: string;
+  refs: string[];
+}
+
+export interface ReviewGroup {
+  title: string;
+  items: ReviewItem[];
+}
+
 export interface DataIndex {
   builtAt: string;
   tiers: Record<TierId, Tier>;
@@ -115,6 +127,7 @@ export interface DataIndex {
   entries: Entry[];
   topics: Record<string, string[]>;
   taxonomy: Taxonomy;
+  review: ReviewGroup[];
   crypto: CryptoMeta | null;
 }
 

@@ -91,6 +91,7 @@ describe("mergeStates", () => {
   });
   it("normalizeState uzupełnia braki", () => {
     expect(normalizeState({ notes: { a: { v: "1", t: 1 } } }).favorites).toEqual({});
+    expect(normalizeState({ notes: {} }).reviewed).toEqual({});
     expect(normalizeState(null).policy.v).toBe("hierarchia");
   });
 });
