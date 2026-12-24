@@ -30,8 +30,10 @@ class FakeGitHub {
       this.branch = body.sha;
       return json(201);
     }
+    if (this.file && path === `/git/blobs/${this.file.sha}`) return new Response(Uint8Array.from(atob(this.file.content), (z) => z.charCodeAt(0)));
     if (path.startsWith("/contents/state.bin")) {
-      if (method === "GET") return this.file ? json(200, { ...this.file, encoding: "base64" }) : json(404);
+      // Prawdziwe API potrafi oddać tu przekodowaną, zepsutą treść – liczy się tylko sha.
+      if (method === "GET") return this.file ? json(200, { sha: this.file.sha, encoding: "base64", content: btoa("zepsute") }) : json(404);
       const hook = this.beforePut;
       this.beforePut = null;
       await hook?.();

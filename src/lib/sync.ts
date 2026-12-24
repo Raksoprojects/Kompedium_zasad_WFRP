@@ -61,7 +61,6 @@ const toB64 = (u8: Uint8Array) => {
   for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode(...u8.subarray(i, i + 0x8000));
   return btoa(s);
 };
-const fromB64 = (s: string): Uint8Array<ArrayBuffer> => Uint8Array.from(atob(s.replace(/\n/g, "")), (ch) => ch.charCodeAt(0));
 
 /** Tworzy pustą gałąź na zaszyfrowane pliki (bez historii i plików programu), jeśli jej nie ma. */
 async function ensureBranch(c: SyncConfig): Promise<void> {
@@ -81,11 +80,9 @@ async function pull(c: SyncConfig, key: CryptoKey): Promise<{ state: UserState |
   const res = await gh(c, `contents/${PATH}?ref=${encodeURIComponent(c.branch)}`);
   if (res.status === 404) return { state: null };
   const body = await (await must(res)).json();
-  // Plik ponad 1 MB przychodzi bez treści – trzeba go pobrać osobno.
-  const bytes =
-    body.encoding === "base64"
-      ? fromB64(body.content)
-      : new Uint8Array(await (await must(await gh(c, `git/blobs/${body.sha}`, { headers: { Accept: "application/vnd.github.raw+json" } }))).arrayBuffer());
+  // Treści z `contents` nie wolno używać: GitHub bierze zaszyfrowany plik za tekst UTF-16 i go przekodowuje.
+  const raw = await must(await gh(c, `git/blobs/${body.sha}`, { headers: { Accept: "application/vnd.github.raw+json" } }));
+  const bytes = new Uint8Array(await raw.arrayBuffer());
   try {
     return { state: normalizeState(await open(key, bytes)), sha: body.sha };
   } catch {
