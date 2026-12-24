@@ -11,7 +11,7 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Profesje zaawansowane bez sensownej ścieżki zapisano jako jednoetapowe, bez listy Cech do rozwijania. – Bicz boży (etap zaawansowany biczownika) (`zbawienie2-prof-bicz-bozy`); Ceremoniarz (profesja z Księgi Zbawienia) (`zbawienie2-prof-ceremoniarz`); Krzyżowiec (profesja z Księgi Zbawienia) (`zbawienie2-prof-krzyzowiec`); Bagienny zbieracz (`crowns2-profesja-bagienny-zbieracz`); Dworzanin pogranicza (`crowns2-profesja-dworzanin-pogranicza`); Dyletant (`karty2-prof-dyletant`); Gazeciarz (`karty2-prof-gazeciarz`); Węglarz (`karty2-prof-weglarz`); Żigolak (`karty2-prof-zigolak`); Kadet (Cadet) (`shades2-profesja-kadet`); Hipnotyzer (`lf1-profesja-hipnotyzer`)
 - [ ] Profile z 1. edycji: nieludzie bez dodatkowych korekt rasowych, a Zwinność BN to średnia Inicjatywy i Zręczności.
 
-## Stworzenia i BN: Żywotność, Rozmiar, Ataki (10)
+## Stworzenia i BN: Żywotność, Rozmiar, Ataki (13)
 
 - [ ] Błyszczak: Wt 34, Twardziel 3, Żyw 17 (2 ed.: 16). – Błyszczak (`noc2-blyszczak`)
 - [ ] Bestia Chaosu spod Karak Azgal: Rozmiar Monstrualny, Żyw 200 (2 ed.: 43). – Bestia Chaosu spod Karak Azgal (`azgal2-bestia-chaosu`)
@@ -23,8 +23,11 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Tysiąc Tronów: Biczownik bagienny Wt 20 i Twardziel (2 ed.: Odp 12), Bestia Ruprechta Żyw 32 (20), Golphus i Tobias Żyw 25 (18 i 19), Orlock Rozmiar Średni mimo 2,5 m, Umiejętności Theodory do 114. – Biczownik bagienny (`tt2-stworzenie-biczownik`); Bestia Ruprechta (ślimaczy potwór Nurgla) (`tt2-stworzenie-bestia-ruprechta`); Golphus Drabben – profil (`tt2-profil-golphus-drabben`); Tobias (Jan Vanderpeer) – profil (`tt2-profil-tobias`); Szalony Orlock – profil (`tt2-profil-szalony-orlock`); Baronowa Theodora Margrave – profil (`tt2-profil-theodora-margrave`)
 - [ ] Wielka Maciora: Rozmiar Duży. Szary Człowiek: −20 do rzutu na Rany Krytyczne. – Wielka Maciora – profil (`baronia2-profil-wielka-maciora`); Szary Człowiek (istota z bagien) (`baronia2-szary-czlowiek`)
 - [ ] Ojciec Ranulf: kara −10 zamiast −15. Trzy Ataki BN zapisano jako +5 Broni Białej i Wściekły Atak 1. – Ojciec Ranulf – kapłan Ulryka (`middenheim2-ranulf`); Ojciec Ranulf – profil (`middenheim2-p-ranulf`)
+- [ ] Tysiąc Tronów: Talent „Odporność” u Vanderhoffa, Tomorova i Ruprechta nie ma w książce wskazanego zagrożenia. Zapisano „Odporny na (zagrożenie ustala MG)”. – Phineas Vanderhoff – profil (`tt2-r8-bn-vanderhoff-profil`); Piotr Tomorov – profil (`tt2-r8-bn-tomorov-profil`); Ruprecht Hahn, wybraniec Nurgla (w Łonie) – profil (`tt2-r9-bn-ruprecht-profil`)
+- [ ] Karl ma Żywotność 6 przepisaną z książki, a nie wyliczoną z Cech. – Karl w sanktuarium – profil (`tt2-r9-bn-karl-profil`)
+- [ ] Czarni Strażnicy i rycerze Kruka mają w książce dwie wartości Zr. Wyższą przyjęto jako Zr bez zbroi; kara wynika z pancerza według 4 ed. – Czarni Strażnicy św. Etelberta – profil (`tt2-r7-bn-czarni-straznicy-profil`); Rycerze Kruka sir Rolpha (i sir Rolph) – profil (`tt2-r7-bn-rycerze-kruka-profil`)
 
-## Magia, rytuały i przedmioty (10)
+## Magia, rytuały i przedmioty (11)
 
 - [ ] Tworzenie rytuałów: poziom Profesji zamiast cechy Magia, ±2 poziomu mocy to ±5 PZ, miesiąc badań to 1 Zajęcie, twórca nie płaci PD. – Tworzenie własnych rytuałów – koncept i formuła (`magia2-tworzenie-rytualow`); Tworzenie rytuałów – etapy badań, próba odprawienia, zapis (`magia2-tworzenie-rytualow-badania`); Tworzenie rytuałów – tabela Wyników badań (k100) (`magia2-tworzenie-rytualow-wyniki`); Tworzenie rytuałów – tabele Składników, Konsekwencji i Właściwości (`magia2-tworzenie-rytualow-skladniki`)
 - [ ] Nowe zaklęcia Guślarstwa mają PZ 0, jak w podstawce. – Sztylet Sztuki (Dagger of the Art) (`shades2-zaklecie-sztylet-sztuki`); Kij Odpędzenia (Fellstave) (`shades2-zaklecie-kij-odpedzenia`); Radość Halethy (Halétha’s Joy) (`shades2-zaklecie-radosc-halethy`); Wigor (Invigorate) (`shades2-zaklecie-wigor`); Miłosny Lok (Lovelock) (`shades2-zaklecie-milosny-lok`); Mroczna Jazda (Myrkride) (`shades2-zaklecie-mroczna-jazda`); Oczyszczenie (Purify) (`shades2-zaklecie-oczyszczenie`); Ukryty Krok (Sightstep) (`shades2-zaklecie-ukryty-krok`); Srebrny Przypływ (Silvertide) (`shades2-zaklecie-srebrny-przyplyw`); Wypędzenie (The Ousting) (`shades2-zaklecie-wypedzenie`); Osłona przed Wiedźmą (Wyrd Ward) (`shades2-zaklecie-oslona-przed-wiedzma`); Zwodniczy Sen (Nekromancja) (`shades2-zaklecie-sen-zwodniczy`)
@@ -36,22 +39,25 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Spaczeliksir: −10 do Cech. Spaczgranat: Obrażenia +8 i Wybuch 4. – Skaveński spaczeliksir bojowy (`grimuar1-spaczeliksir`); Spaczgranat (kula spaczognia) (`grimuar1-spaczgranat`)
 - [ ] Pełna zbroja obsydianowa: 5 PP. – Pełna zbroja obsydianowa (`zbawienie2-pelna-zbroja-obsydianowa`)
 - [ ] Liber Mutandis pozwala wykupić Wiedzę (Magia) poza profesją. – Liber Mutandis (święta księga Tzeentcha) (`middenheim2-liber-mutandis`)
+- [ ] Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6. – Cień rozpaczy (`potepieniec1-zaklecie-cien-rozpaczy`); Wyssanie magii (`potepieniec1-zaklecie-wyssanie-magii`); Tęczowy most (`potepieniec1-zaklecie-teczowy-most`)
 
-## Religia, zdrowie i umysł (5)
+## Religia, zdrowie i umysł (6)
 
 - [ ] Asceza, biczowanie i Zaśpiew: +1 PS za kość z ascezy, za Zaśpiew i za każde 3 Rany z biczowania. – Asceza i posty (zasady opcjonalne) (`zbawienie2-zasady-asceza`); Samobiczowanie, okaleczenie i piętna (zasady opcjonalne) (`zbawienie2-zasady-umartwianie`); Zaśpiew (`zbawienie2-talent-zaspiew`)
 - [ ] Stygmaty pojawiają się po wyrzuceniu 11 w Teście Modlitwy; modyfikatory ±5 zostają. – Zasada opcjonalna: boskie stygmaty (`zbawienie2-stygmaty-zasady`)
 - [ ] Punkty Obłędu z 2. edycji zamieniono na Stres, a tam, gdzie źródłem jest Chaos lub czarna magia, na Zepsucie. – Mutacje a choroby umysłu – kiedy przemiana łamie psychikę (`spaczenie2-mutacje-a-obled`)
 - [ ] Modyfikatory warunków leczenia z Liber Fanatica II są zasadą opcjonalną. – Warunki leczenia – modyfikatory za miejsce i wyposażenie (`lf2-warunki-leczenia`)
 - [ ] Mutacje z Księgi Spaczenia mające odpowiednik w fanowskim Podręczniku Mutanta dostały tylko odesłanie, bez własnego wpisu.
+- [ ] Galopujące suchoty: w druku stoi „−1%”, przyjęto −5. – Galopujące suchoty (choroba) (`drachenfels1-choroba-galopujace-suchoty`)
 
-## Miejsca, organizacje i przygody (5)
+## Miejsca, organizacje i przygody (6)
 
 - [ ] Akademia Artylerii: 1 ZK za PD, bez dopłaty za rozwój spoza Profesji. – Imperialna Akademia Artylerii w Nuln (`poradnik2-akademia-artylerii`)
 - [ ] Dom Loży Quinsberry: −10 za każde pełne 30 cm brakującej wysokości. – Dom Loży Quinsberry w Altdorfie (`shades2-loza-dom`)
 - [ ] Opłaty gildii i studiów w Middenheim zostały w kwotach z książki. – Gildia Czarodziejów i Alchemików – zasady, opłaty i członkostwo (2 ed.) (`middenheim2-gildia-magow`); Czcigodna Gildia Prawników i jej archiwum (`middenheim2-gildia-prawnikow`)
 - [ ] Test pyłu spaczenia: w druku „Łatwy (−20)”, czytany jako Przeciętny (+20). – Popioły Middenheim, rozdz. 3: Zabójczy ładunek – pokusy demona i łowcy czarownic (`middenheim2-rozdz-3`)
 - [ ] Grobowiec Karitamena: pułapki „trafienie z Siłą X” to Obrażenia X+5, klątwy dają Stres, a łupy i PD za przygodę zostały bez przeliczania. – Grobowiec Karitamena – zabezpieczenia i plądrowanie (klątwa tysiąca biczów) (`arcylicz2-przygoda-grobowiec-zabezpieczenia`)
+- [ ] Nagrody, łupy i progi PD w przygodach z 1. i 2. edycji zostały w wartościach z książek, bez przeliczania.
 
 ## Ścieżki profesji z poziomami ułożonymi przy konwersji (30)
 

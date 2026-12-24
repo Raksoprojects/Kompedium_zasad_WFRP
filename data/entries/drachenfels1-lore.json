@@ -1,0 +1,162 @@
+[
+  {
+    "id": "drachenfels1-rytual-blyskawicy",
+    "title": "Rytuał Błyskawicy",
+    "category": "magia",
+    "kind": "rytual",
+    "spoiler": false,
+    "tags": ["czarowanie", "magiczne", "psychika"],
+    "groups": ["magowie"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "30 min przygotowań, 20 min rytuału, min. 4 osoby, bez Punktów Magii" },
+    "summary": "Rytuał z Grimuaru Lermontowa przeciw złym stanom ducha. Leczy katatonię i depresję jak Leczenie obłędu, ale bez ryzyka demencji; na inne zaburzenia nie działa. Niszczy też przedmioty gromadzące takie emocje, np. Czarne Kryształy.\n\n**Wymagania:** 30 minut przygotowań i 20 minut ceremonii; co najmniej czterech uczestników (w tym czarodziej czytający tekst), każdy z małą różdżką lub prętem pod Magicznym światłem. Długie śpiewy i rytualne oddychanie, bez Punktów Magii i dodatkowych czarów.",
+    "refs": [
+      { "src": "drachenfels1", "page": 102 }
+    ],
+    "see": ["drachenfels1-przedmiot-czarne-krysztaly", "drachenfels1-przedmiot-grimuar-lermontowa"]
+  },
+  {
+    "id": "drachenfels1-mikstura-eliksir-odwagi",
+    "title": "Eliksir odwagi",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "spoiler": false,
+    "tags": ["magiczne", "drachenfels"],
+    "facts": { "Czas działania": "k6×10 minut", "Oryginał 1 ed.": "+10 do testów Op i SW", "Edycja": "Konwersja z 1 ed." },
+    "summary": "Pijący ma **+10 do Testów Opanowania i Siły Woli** przez k6×10 minut.\n\n**Składniki:** środmózgowie zoata lub reptiliona, wysuszone i starte z ziołowym olejem, rozpuszczone w pół litra wody destylowanej z odrobiną płynu mózgowego demona. Rozpuszczanie 12 godzin, płyn przyrządza się w noc pełni Morrslieba.",
+    "refs": [
+      { "src": "drachenfels1", "page": 100 }
+    ],
+    "see": ["drachenfels1-mikstura-eliksir-wytrzymalosci"]
+  },
+  {
+    "id": "drachenfels1-mikstura-eliksir-wytrzymalosci",
+    "title": "Eliksir wytrzymałości",
+    "category": "wyposazenie",
+    "kind": "mikstura",
+    "spoiler": false,
+    "tags": ["magiczne", "drachenfels"],
+    "facts": { "Czas działania": "k6×10 minut", "Oryginał 1 ed.": "Wt +2 (1 ed.)", "Edycja": "Konwersja z 1 ed." },
+    "summary": "Przez k6×10 minut pijący ma **+20 Wytrzymałości**.\n\n**Składniki:** starte paznokcie dwóch krasnoludów i ogra, starty chitynowy pancerz gigantycznego pająka (uwaga na jad), litr krwi ogra gotowany 7 godzin pod Aurą ochrony rzuconą siedem razy co godzinę.",
+    "refs": [
+      { "src": "drachenfels1", "page": 100 }
+    ],
+    "see": ["drachenfels1-mikstura-eliksir-odwagi"]
+  },
+  {
+    "id": "drachenfels1-przedmiot-rozdzka-pylu",
+    "title": "Różdżka pyłu",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["magiczne", "drachenfels"],
+    "places": ["zamek-drachenfels"],
+    "facts": { "Używają": "kapłani i oddani wyznawcy Morra", "Ładunek": "do 40 PM", "Oryginał 1 ed.": "PM jak w opisie, regeneracja 2 na godzinę ciemności", "Edycja": "Konwersja z 1 ed." },
+    "summary": "Dzieło dobrych nekromantów z Arabii sprzed blisko pięciuset lat. Mieści 40 Punktów Magii; raz na dobę (od świtu do świtu) działa jako jeden z efektów: Zniszczenie ożywieńca (4 PM), Strefa życia (4 PM za godzinę), Unicestwienie ożywieńców (16 PM) albo Rozproszenie magii rzuconej przez ożywieńców, np. licza lub wampira (9 PM za godzinę).\n\n**Regeneracja:** 2 PM na godzinę ciemności, jeśli nieużywana; użyta po zmroku nie odnawia się tej nocy.\n\n**Konwersja:** w 4 ed. traktuj „Punkt Magii” jako ładunek; efekty wzorowane na zaklęciach nekromancji i magii wojennej 1 ed. (brak 1:1 w 4 ed. – decyzja MG).",
+    "refs": [
+      { "src": "drachenfels1", "page": 100 }
+    ],
+    "see": ["drachenfels1-lok-lochy-tortury"]
+  },
+  {
+    "id": "drachenfels1-przedmiot-pierscien-loren",
+    "title": "Pierścień z Loren",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["magiczne", "drachenfels"],
+    "facts": { "Używają": "elfy leśne i wysokie", "Oryginał 1 ed.": "+10 I, +10 US, widzenie w ciemności 50 m", "Edycja": "Konwersja z 1 ed." },
+    "summary": "Niepozorny pierścień magów z lasu Loren; u innych niż elf leśny lub wysoki nie działa w ogóle. Daje **+10 I i +10 US**, widzenie w ciemności na 50 m i umiejętność krycia się w lesie (jak Skradanie (Wieś), ale tylko w puszczy, a premie się sumują).\n\nW przygodzie należał do maga z Parravonu, który zginął w zamku; dostał go w darze od elfów.",
+    "refs": [
+      { "src": "drachenfels1", "page": 101 }
+    ],
+    "see": ["drachenfels1-watki-dodatkowe"]
+  },
+  {
+    "id": "drachenfels1-przedmiot-czarne-krysztaly",
+    "title": "Czarne Kryształy",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": true,
+    "tags": ["magiczne", "drachenfels"],
+    "places": ["zamek-drachenfels"],
+    "facts": { "Oryginał 1 ed.": "Wt 1 (1 ed.), 4 Żyw; wybuch K3 ciosy S6; −5 CP, Int, SW", "Edycja": "Konwersja z 1 ed." },
+    "summary": "Kryształy Drachenfelsa skupiające rozpacz, wyczerpanie i cierpienie. W promieniu 3 m panują mrok i straszliwe zimno: wchodzący zdaje Test Odporności albo traci 10 Siły, a w środku traci 1 Ranę na rundę.\n\n**Zniszczony** siłą lub magią (Wytrzymałość 10, 4 Rany) wybucha: wszyscy w 12 m dostają k3 trafienia o Obrażeniach 11, −5 do CP, Int i SW (trwale po porażce w Teście SW, inaczej na k10+10 dni), a po porażce w Teście Opanowania popadają w depresję.\n\n**Rytuał Błyskawicy** z Grimuaru Lermontowa niszczy je bez wybuchu: kryształ się zapada, a uczestnikom ustępują kary do WW, S, Wt, CP i SW zebrane w zamku (poza chorobami).",
+    "refs": [
+      { "src": "drachenfels1", "page": 101 }
+    ],
+    "see": ["drachenfels1-rytual-blyskawicy", "drachenfels1-lok-wieze-2"]
+  },
+  {
+    "id": "drachenfels1-przedmiot-grimuar-lermontowa",
+    "title": "Grimuar Lermontowa",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": false,
+    "tags": ["magiczne", "drachenfels"],
+    "places": ["zamek-drachenfels"],
+    "facts": { "Oryginał 1 ed.": "Płonące światło 1 PM na 4 godziny", "Edycja": "Konwersja z 1 ed." },
+    "summary": "Mała, rzadka i cenna księga o magii rytualnej; egzemplarz z zamkowej biblioteki to przekład kislevskiego traktatu Piotra Lermontowa, spisany przez jego sekretarza z Middenheim, Helmuta Zauberera. Traktat jest prawie niezrozumiały przez fatalne tłumaczenie.\n\nZawiera poprawne wersje czarów Aura oporu i wytrzymałości, ulepszone Płonące światło (1 ładunek na 4 godziny), zaklęcie Leczenie obłędu i Rytuał Błyskawicy.",
+    "refs": [
+      { "src": "drachenfels1", "page": 101 }
+    ],
+    "see": ["drachenfels1-zaklecie-leczenie-obledu", "drachenfels1-rytual-blyskawicy"]
+  },
+  {
+    "id": "drachenfels1-przedmiot-spaczpochodnia",
+    "title": "Spaczpochodnia",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": true,
+    "tags": ["magiczne", "drachenfels"],
+    "places": ["zamek-drachenfels"],
+    "facts": { "Oryginał 1 ed.": "bez wartości liczbowych", "Edycja": "Konwersja z 1 ed." },
+    "summary": "Wygląda jak wypalona pochodnia tkwiąca w uchwycie na ścianie spaczprzejścia. Zapalona świeci zwyczajnie, ale się nie spala, a niosący ją widzi wszystkie wejścia, wyjścia i spaczpunkty zamku i może przez nie przechodzić.\n\nZastępuje przewodnictwo Bardula; MG może ją ukryć w dowolnym miejscu twierdzy.",
+    "refs": [
+      { "src": "drachenfels1", "page": 102 }
+    ],
+    "see": ["drachenfels1-zamek-przejscia"]
+  },
+  {
+    "id": "drachenfels1-przedmiot-diabelski-kurek",
+    "title": "Diabelski Kurek",
+    "category": "wyposazenie",
+    "kind": "artefakt",
+    "spoiler": true,
+    "tags": ["magiczne", "drachenfels"],
+    "places": ["zamek-drachenfels"],
+    "facts": { "Oryginał 1 ed.": "34 m nad dachem, wybuch po 3 turach", "Edycja": "Konwersja z 1 ed." },
+    "summary": "Kurek na szczycie Wielkiej Baszty: rdzeń magii, która chroni zamek przed zniszczeniem, i więzienie diabła. Odkręcanie sprowadza burzę i piorun w uchwyt, mury pękają, a po 3 turach kurek wybucha i wypuszcza diabła. Kto się schowa, uniknie walki.\n\nPo zdjęciu kurka twierdza staje się podatna na zniszczenie (od drugiego tygodnia narastająco).",
+    "refs": [
+      { "src": "drachenfels1", "page": 38 }
+    ],
+    "see": ["drachenfels1-stworzenie-diabel", "drachenfels1-zasady"]
+  },
+  {
+    "id": "drachenfels1-choroba-galopujace-suchoty",
+    "title": "Galopujące suchoty (choroba)",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": false,
+    "tags": ["choroba", "drachenfels"],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "co miesiąc test Wt −10 za miesiąc; S −1, Sz −1, cechy −1% (druk) / −5; Wt −1, A −1" },
+    "summary": "Gwałtowna odmiana gruźlicy z zamku: duszność, krwioplucie, bóle w piersi, napady gorączki. Prawie zawsze śmiertelna.\n\n**Przebieg:** co miesiąc Test Odporności z −10 za każdy miesiąc od zarażenia. Porażki na przemian: nieparzysta (1., 3.…) – −10 Siły, −1 Sz i −5 do wszystkich cech; parzysta – −10 Wytrzymałości, −1 atak i dalsze −5 do cech. **Śmierć**, gdy Wytrzymałość lub Siła spadnie do 0.\n\n**Leczenie:** zwykłe (Leczenie, zaklęcia) działa. Rekonwalescencja trwa tyle, ile choroba, a połowa utraconych punktów przepada na zawsze.",
+    "refs": [
+      { "src": "drachenfels1", "page": 102 }
+    ],
+    "see": ["drachenfels1-lok-wielka-baszta"]
+  },
+  {
+    "id": "drachenfels1-zamek-historia",
+    "title": "Zamek Drachenfels – dzieje siedmiu wież",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": false,
+    "tags": ["drachenfels"],
+    "places": ["zamek-drachenfels"],
+    "summary": "Pierwsza pisemna wzmianka o Zamku Drachenfels pochodzi z 184 KI, od uczonych Lefevre’a i Infontaine’a z Quenelles: twierdza z siedmioma wieżami wyrosła w Górach Szarych w ciągu kilku tygodni, jakby nie budowały jej ludzkie ręce. Z oddali przypomina zakrzywioną pazurzastą dłoń.\n\nZamek zasłynął z uczt, które kończyły się rzezią. **„Taniec Trędowatych” (1104 KI)**: około tysiąca gości tańczyło, aż zjadł ich trąd. **„Zatruta Uczta” (1907 KI)**: Wielki Czarnoksiężnik udawał skruchę i otruł zaproszoną szlachtę Imperium i Bretonii. Uczeni twierdzą, że mury wchłonęły zło tych zbrodni i zatrzymują dusze zmarłych.\n\nW 2508 KI Arcylektor Kaslain z Nuln złożył cesarzowi Karlowi-Franzowi raport: twierdzy nie da się zburzyć. W 1513 KI próbowano ją bombardować z wiwern – bez skutku. Czarodziej Kaster Dreckspatz z Altdorfu, który badał jej magię, skończył w przytułku dla obłąkanych we Frederheim.\n\nTalabheimskie „Żywoty Przeklętych” Steinhoffa (2099 KI) opisują Drachenfelsa jako zło wcielone, którego nie zdołała zniszczyć żadna ludzka ręka. Dziś wielu uważa, że Wielki Czarnoksiężnik nie żyje – ale do zamku wciąż nikt rozsądny nie chodzi.",
+    "refs": [
+      { "src": "drachenfels1", "page": 4, "pageEnd": 5 }
+    ],
+    "see": ["drachenfels1-zamek-okolica"]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "drachenfels1-zaklecie-posepna-blokada",
+    "title": "Posępna Blokada",
+    "category": "magia",
+    "kind": "zaklecie",
+    "spoiler": false,
+    "tags": ["czarowanie", "magiczne"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (dawna magia wojenna)", "PZ": "2 (6 z wpisanym czarem)", "Zasięg": "Dotyk", "Cel": "drzwi lub przejście", "Czas": "do rozproszenia lub wyczerpania", "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "poziom 2, 6 albo 12 PM, zasięg 0" },
+    "summary": "Kreślisz różdżką z brązu (15 cm) niewidzialny wzór na drzwiach lub w przejściu (1–4 rundy). Kto chce przejść, zdaje Test Siły Woli. Po porażce może próbować następnego dnia z −10, potem z −20; po trzeciej porażce nie przejdzie już nigdy. Ty przechodzisz zawsze i możesz przeprowadzać za rękę innych.\n\nMag trzeciego stopnia może za 6 dodatkowych PZ wpisać w blokadę drugi czar (w ciągu minuty): Wywołanie paniki, Cień rozpaczy, Kradzież mocy lub Kradzież rozumu; czwartego stopnia także Wymuszenie ucieczki, Rdza, Rozproszenie aury, Wyssanie magii, Unieruchomienie. Wpisany czar działa tylko na pierwszego śmiałka, blokada zostaje. Wykrycie magii widzi wzór i może go na k10 godzin pokazać innym.",
+    "refs": [
+      { "src": "drachenfels1", "page": 100 }
+    ],
+    "see": ["potepieniec1-zaklecie-cien-rozpaczy"]
+  },
+  {
+    "id": "drachenfels1-zaklecie-leczenie-obledu",
+    "title": "Leczenie obłędu (Grimuar Lermontowa)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "spoiler": false,
+    "tags": ["czarowanie", "magiczne", "psychika"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Magia Tajemna (dawna magia wojenna)", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1 chory", "Czas": "natychmiastowy, trwały", "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "magia wojenna 3, 12 PM, zasięg 0" },
+    "summary": "Słabsza, „świecka” wersja cudu kapłanek Shallyi, dostępna magom. Składniki: dwa białe habity i ludzka czaszka. Jedną chorobę umysłową u danego pacjenta możesz próbować wyleczyć tym zaklęciem tylko raz; po porażce trzeba szukać innej drogi. Każda następna próba u tego pacjenta (na inne zaburzenie) i przyszłe próby tej choroby u innych są z −10.\n\n**Ryzyko.** Jeśli pacjent oblewa swój Test Opanowania o 3 lub więcej PS albo wyrzuci 96–00, popada w nieodwracalną demencję. Dlatego niektórzy zwą czar „ruletką demonologów”.",
+    "refs": [
+      { "src": "drachenfels1", "page": 101 }
+    ],
+    "see": ["kz2-leczenie-obledu", "drachenfels1-przedmiot-grimuar-lermontowa"]
+  }
+]

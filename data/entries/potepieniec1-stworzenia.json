@@ -1,0 +1,33 @@
+[
+  {
+    "id": "potepieniec1-czaszka-smierci",
+    "title": "Czaszka Śmierci",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "spoiler": false,
+    "tags": ["chaos", "strach", "walka"],
+    "places": ["middenland"],
+    "groups": ["chaos", "nieumarli"],
+    "facts": { "Cechy": "Latanie (32), Ugryzienie +5, Strach (1), Niewrażliwość na Psychologię, Widzenie w Ciemności (30 m), Zaraza (grobowa zgnilizna)", "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "WW 41, S 3, Wt 3, Żyw 6, I 41, A 1, Zr 27; lot 12–32 m/rundę" },
+    "summary": "Czaszki ludzi, zwierzoludzi i skavenów ożywione długim wpływem spaczenia (zwykła czaszka wymaga rytuału tuż po śmierci). Same nie myślą: słuchają czarodzieja, który nimi kieruje.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| - | 41 | - | 30 | 30 | 24 | 34 | 29 | - | - | - | 6 |\n\n**Cechy:** Latanie (32), Ugryzienie +5, Strach (1), Niewrażliwość na Psychologię, Rozmiar (Mały), Widzenie w Ciemności (30 m).\n**Grobowa zgnilizna:** co dziesiąte ugryzienie (10%) wymaga Testu Odporności; porażka to po 24 godzinach trwała utrata 1 Żywotności i 10 Zręczności i Ogłady. Choroba mija po dniu; leczenie chorób w ciągu 4 godzin zapobiega stratom.\n\n**Stany:** *aktywna* (jaskrawoczerwone oczodoły, kontrolujący patrzy jej oczami), *pasywna* (przyćmiony blask, wykonuje rozkaz), *uśpiona* (ciągnie ku „jaskini chaosu”, obraca się w jej stronę; spaczeń w 5 m ją przyciąga), *martwa* (0 Żywotności albo ponad dobę z dala od Chaosu).\n\n**Kontrola:** Test Siły Woli po rundzie skupienia w odległości 1 m; porażka zabija czaszkę. Czarodziej prowadzi do 4 pasywnych i przełącza się na jedną aktywną po rundzie; ruch lub Strach zrywa więź. Zasięg 9 km; dalej albo ponad rundę za metalową barierą czaszka zasypia.",
+    "refs": [
+      { "src": "potepieniec1", "page": 79 }
+    ],
+    "see": ["potepieniec1-grona-zaczepka"]
+  },
+  {
+    "id": "potepieniec1-koszmar",
+    "title": "Straszliwy Koszmar",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "spoiler": true,
+    "tags": ["chaos", "strach", "walka"],
+    "groups": ["demony", "chaos"],
+    "facts": { "Cechy": "2× Macki +8, Dziób +8, Strach (3), Niewrażliwość na Psychologię, Rozmiar (Duży), tylko broń magiczna", "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "Sz 5, WW 45, US -, S 4, Wt 4, Żyw 18, I 45, A 3, Zr 29, CP 29, Int 55, Op 49, SW 49, Ogd -" },
+    "summary": "Byt z Chaosu, który pożera dusze. Szarozielony wór w niebieskich żyłach z kwaśnym rogowym dziobem, fałdą wnętrzności, dwiema szypułkami oczu i dwiema 8-metrowymi mackami ze szponiastymi dłońmi; w trzewiach widać twarze ofiar.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 45 | - | 40 | 40 | 27 | 37 | 32 | 55 | 49 | 29 | 32 |\n\n**Cechy:** 2× Macki +8, Ugryzienie (dziób) +8, Strach (3), Niewrażliwość na Psychologię, Rozmiar (Duży).\n**Tylko magia:** rani go wyłącznie broń magiczna.\n**Kwas:** trafiony dziobem zdaje Test Zwinności, inaczej +2 Obrażenia.\n**Atak:** macki i dziób, do trzech ataków w turze.\n\nPo śmierci tryska kwasem i śluzem, a portrety na ścianach ukazują Bohaterów i ich skażone sobowtóry.",
+    "refs": [
+      { "src": "potepieniec1", "page": 61 }
+    ],
+    "see": ["potepieniec1-dom-koszmar"]
+  }
+]

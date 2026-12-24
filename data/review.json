@@ -2,61 +2,67 @@
   {
     "title": "Decyzje ogólne",
     "items": [
-      { "id": "ceny", "text": "Ceny z 2. edycji przeliczono współczynnikami (mediany z par: książka 2 ed. wobec cennika Starego Świata). Kategorie bez par dostały współczynnik najbliższej kategorii.", "refs": [] },
-      { "id": "luskowa", "text": "Zbroja łuskowa: cena w kampanii dobrana między kolczugą a płytą (kaftan 20 ZK). Nieruchomości ×1,4. Zboża przy założeniu, że ćwiertnia to 200 kg.", "refs": ["zbroj2-zbroja-luskowa", "zbroj2-cennik-nieruchomosci"] },
-      { "id": "ladownosc", "text": "Czwarta edycja nie podaje ładowności barek i opakowań, więc zostały tylko wartości z oryginału, bez przeliczania.", "refs": [] },
-      { "id": "jednoetapowe", "text": "Profesje zaawansowane bez sensownej ścieżki zapisano jako jednoetapowe, bez listy Cech do rozwijania.", "refs": ["zbawienie2-prof-bicz-bozy", "zbawienie2-prof-ceremoniarz", "zbawienie2-prof-krzyzowiec", "crowns2-profesja-bagienny-zbieracz", "crowns2-profesja-dworzanin-pogranicza", "karty2-prof-dyletant", "karty2-prof-gazeciarz", "karty2-prof-weglarz", "karty2-prof-zigolak", "shades2-profesja-kadet", "lf1-profesja-hipnotyzer"] },
-      { "id": "nieludzie-1ed", "text": "Profile z 1. edycji: nieludzie bez dodatkowych korekt rasowych, a Zwinność BN to średnia Inicjatywy i Zręczności.", "refs": [] }
+      { "id":"ceny","text":"Ceny z 2. edycji przeliczono współczynnikami (mediany z par: książka 2 ed. wobec cennika Starego Świata). Kategorie bez par dostały współczynnik najbliższej kategorii.","refs":[] },
+      { "id":"luskowa","text":"Zbroja łuskowa: cena w kampanii dobrana między kolczugą a płytą (kaftan 20 ZK). Nieruchomości ×1,4. Zboża przy założeniu, że ćwiertnia to 200 kg.","refs":["zbroj2-zbroja-luskowa","zbroj2-cennik-nieruchomosci"] },
+      { "id":"ladownosc","text":"Czwarta edycja nie podaje ładowności barek i opakowań, więc zostały tylko wartości z oryginału, bez przeliczania.","refs":[] },
+      { "id":"jednoetapowe","text":"Profesje zaawansowane bez sensownej ścieżki zapisano jako jednoetapowe, bez listy Cech do rozwijania.","refs":["zbawienie2-prof-bicz-bozy","zbawienie2-prof-ceremoniarz","zbawienie2-prof-krzyzowiec","crowns2-profesja-bagienny-zbieracz","crowns2-profesja-dworzanin-pogranicza","karty2-prof-dyletant","karty2-prof-gazeciarz","karty2-prof-weglarz","karty2-prof-zigolak","shades2-profesja-kadet","lf1-profesja-hipnotyzer"] },
+      { "id":"nieludzie-1ed","text":"Profile z 1. edycji: nieludzie bez dodatkowych korekt rasowych, a Zwinność BN to średnia Inicjatywy i Zręczności.","refs":[] }
     ]
   },
   {
     "title": "Stworzenia i BN: Żywotność, Rozmiar, Ataki",
     "items": [
-      { "id": "blyszczak", "text": "Błyszczak: Wt 34, Twardziel 3, Żyw 17 (2 ed.: 16).", "refs": ["noc2-blyszczak"] },
-      { "id": "bestia-chaosu", "text": "Bestia Chaosu spod Karak Azgal: Rozmiar Monstrualny, Żyw 200 (2 ed.: 43).", "refs": ["azgal2-bestia-chaosu"] },
-      { "id": "zebacze", "text": "Zębacz olbrzymi i Bijak: Rozmiar Duży.", "refs": ["azgal2-zebacz-olbrzymi", "azgal2-profil-bijak"] },
-      { "id": "xathrodox", "text": "Xathrodox: Rozmiar Monstrualny, Żyw 144 (2 ed.: 46).", "refs": ["nuln2-bn-xathrodox-profil"] },
-      { "id": "morskie", "text": "Potwory morskie: Behemot Żyw 200 (2 ed.: 45), Prometean 176 (34), Tryton 184 (56).", "refs": ["poradnik2-behemot-profil", "poradnik2-prometean-profil", "poradnik2-tryton-profil"] },
-      { "id": "demon-czerepu", "text": "Demon z mosiężnego czerepu: Rozmiar Duży, Żyw 40 (2 ed.: 17).", "refs": ["middenheim2-demon-czerepu"] },
-      { "id": "arcylicz-bn", "text": "Karitamen: Twardziel ×2, Żyw 32 (2 ed.: 41). Ofiarowani: Wt +10 i Twardziel, Żyw 18 (24). Ushabti: Żyw 64 (24).", "refs": ["arcylicz2-karitamen-skarabeusz-smierci-profil", "arcylicz2-ofiarowani", "arcylicz2-ushabti"] },
-      { "id": "tt2-bn", "text": "Tysiąc Tronów: Biczownik bagienny Wt 20 i Twardziel (2 ed.: Odp 12), Bestia Ruprechta Żyw 32 (20), Golphus i Tobias Żyw 25 (18 i 19), Orlock Rozmiar Średni mimo 2,5 m, Umiejętności Theodory do 114.", "refs": ["tt2-stworzenie-biczownik", "tt2-stworzenie-bestia-ruprechta", "tt2-profil-golphus-drabben", "tt2-profil-tobias", "tt2-profil-szalony-orlock", "tt2-profil-theodora-margrave"] },
-      { "id": "maciora", "text": "Wielka Maciora: Rozmiar Duży. Szary Człowiek: −20 do rzutu na Rany Krytyczne.", "refs": ["baronia2-profil-wielka-maciora", "baronia2-szary-czlowiek"] },
-      { "id": "ranulf", "text": "Ojciec Ranulf: kara −10 zamiast −15. Trzy Ataki BN zapisano jako +5 Broni Białej i Wściekły Atak 1.", "refs": ["middenheim2-ranulf", "middenheim2-p-ranulf"] }
+      { "id":"blyszczak","text":"Błyszczak: Wt 34, Twardziel 3, Żyw 17 (2 ed.: 16).","refs":["noc2-blyszczak"] },
+      { "id":"bestia-chaosu","text":"Bestia Chaosu spod Karak Azgal: Rozmiar Monstrualny, Żyw 200 (2 ed.: 43).","refs":["azgal2-bestia-chaosu"] },
+      { "id":"zebacze","text":"Zębacz olbrzymi i Bijak: Rozmiar Duży.","refs":["azgal2-zebacz-olbrzymi","azgal2-profil-bijak"] },
+      { "id":"xathrodox","text":"Xathrodox: Rozmiar Monstrualny, Żyw 144 (2 ed.: 46).","refs":["nuln2-bn-xathrodox-profil"] },
+      { "id":"morskie","text":"Potwory morskie: Behemot Żyw 200 (2 ed.: 45), Prometean 176 (34), Tryton 184 (56).","refs":["poradnik2-behemot-profil","poradnik2-prometean-profil","poradnik2-tryton-profil"] },
+      { "id":"demon-czerepu","text":"Demon z mosiężnego czerepu: Rozmiar Duży, Żyw 40 (2 ed.: 17).","refs":["middenheim2-demon-czerepu"] },
+      { "id":"arcylicz-bn","text":"Karitamen: Twardziel ×2, Żyw 32 (2 ed.: 41). Ofiarowani: Wt +10 i Twardziel, Żyw 18 (24). Ushabti: Żyw 64 (24).","refs":["arcylicz2-karitamen-skarabeusz-smierci-profil","arcylicz2-ofiarowani","arcylicz2-ushabti"] },
+      { "id":"tt2-bn","text":"Tysiąc Tronów: Biczownik bagienny Wt 20 i Twardziel (2 ed.: Odp 12), Bestia Ruprechta Żyw 32 (20), Golphus i Tobias Żyw 25 (18 i 19), Orlock Rozmiar Średni mimo 2,5 m, Umiejętności Theodory do 114.","refs":["tt2-stworzenie-biczownik","tt2-stworzenie-bestia-ruprechta","tt2-profil-golphus-drabben","tt2-profil-tobias","tt2-profil-szalony-orlock","tt2-profil-theodora-margrave"] },
+      { "id":"maciora","text":"Wielka Maciora: Rozmiar Duży. Szary Człowiek: −20 do rzutu na Rany Krytyczne.","refs":["baronia2-profil-wielka-maciora","baronia2-szary-czlowiek"] },
+      { "id":"ranulf","text":"Ojciec Ranulf: kara −10 zamiast −15. Trzy Ataki BN zapisano jako +5 Broni Białej i Wściekły Atak 1.","refs":["middenheim2-ranulf","middenheim2-p-ranulf"] },
+      { "id":"tt2b-odpornosc","text":"Tysiąc Tronów: Talent „Odporność” u Vanderhoffa, Tomorova i Ruprechta nie ma w książce wskazanego zagrożenia. Zapisano „Odporny na (zagrożenie ustala MG)”.","refs":["tt2-r8-bn-vanderhoff-profil","tt2-r8-bn-tomorov-profil","tt2-r9-bn-ruprecht-profil"] },
+      { "id":"tt2b-karl","text":"Karl ma Żywotność 6 przepisaną z książki, a nie wyliczoną z Cech.","refs":["tt2-r9-bn-karl-profil"] },
+      { "id":"tt2b-zbroja","text":"Czarni Strażnicy i rycerze Kruka mają w książce dwie wartości Zr. Wyższą przyjęto jako Zr bez zbroi; kara wynika z pancerza według 4 ed.","refs":["tt2-r7-bn-czarni-straznicy-profil","tt2-r7-bn-rycerze-kruka-profil"] }
     ]
   },
   {
     "title": "Magia, rytuały i przedmioty",
     "items": [
-      { "id": "rytualy", "text": "Tworzenie rytuałów: poziom Profesji zamiast cechy Magia, ±2 poziomu mocy to ±5 PZ, miesiąc badań to 1 Zajęcie, twórca nie płaci PD.", "refs": ["magia2-tworzenie-rytualow", "magia2-tworzenie-rytualow-badania", "magia2-tworzenie-rytualow-wyniki", "magia2-tworzenie-rytualow-skladniki"] },
-      { "id": "guslarstwo", "text": "Nowe zaklęcia Guślarstwa mają PZ 0, jak w podstawce.", "refs": ["shades2-zaklecie-sztylet-sztuki", "shades2-zaklecie-kij-odpedzenia", "shades2-zaklecie-radosc-halethy", "shades2-zaklecie-wigor", "shades2-zaklecie-milosny-lok", "shades2-zaklecie-mroczna-jazda", "shades2-zaklecie-oczyszczenie", "shades2-zaklecie-ukryty-krok", "shades2-zaklecie-srebrny-przyplyw", "shades2-zaklecie-wypedzenie", "shades2-zaklecie-oslona-przed-wiedzma", "shades2-zaklecie-sen-zwodniczy"] },
-      { "id": "lodowa", "text": "Lodowa wiedźma to Czarodziejka z Tradycją Lodu, bez osobnej ścieżki.", "refs": ["karty2-kislev-wiedzmy"] },
-      { "id": "hoeth", "text": "Miecz Mistrza Miecza: Obrażenia +BS+4. Aura Unieważnienia: Test Wymagający (+0).", "refs": ["ulthuan2-zaklecie-miecz-mistrza-miecza", "ulthuan2-zaklecie-aura-uniewaznienia"] },
-      { "id": "ognista-zemsta", "text": "Rytuał „Ognista zemsta zbolałego serca”: PZ 6.", "refs": ["kz2-rytual-ognista-zemsta"] },
-      { "id": "azgal-przedmioty", "text": "Kostur Mocy i Korona Władzy: użycie nekromancji daje Zepsucie, nie Stres.", "refs": ["azgal2-kostur-mocy", "azgal2-korona-wladzy"] },
-      { "id": "klejnot", "text": "Klejnot energii: +2 PS do Splatania Magii raz dziennie. Szata Łez: dublet atakującego nie powoduje Rany Krytycznej.", "refs": ["liczmistrz2-klejnot-energii", "baronia2-szata-lez"] },
-      { "id": "spaczenie-skaveny", "text": "Spaczeliksir: −10 do Cech. Spaczgranat: Obrażenia +8 i Wybuch 4.", "refs": ["grimuar1-spaczeliksir", "grimuar1-spaczgranat"] },
-      { "id": "obsydian", "text": "Pełna zbroja obsydianowa: 5 PP.", "refs": ["zbawienie2-pelna-zbroja-obsydianowa"] },
-      { "id": "liber-mutandis", "text": "Liber Mutandis pozwala wykupić Wiedzę (Magia) poza profesją.", "refs": ["middenheim2-liber-mutandis"] }
+      { "id":"rytualy","text":"Tworzenie rytuałów: poziom Profesji zamiast cechy Magia, ±2 poziomu mocy to ±5 PZ, miesiąc badań to 1 Zajęcie, twórca nie płaci PD.","refs":["magia2-tworzenie-rytualow","magia2-tworzenie-rytualow-badania","magia2-tworzenie-rytualow-wyniki","magia2-tworzenie-rytualow-skladniki"] },
+      { "id":"guslarstwo","text":"Nowe zaklęcia Guślarstwa mają PZ 0, jak w podstawce.","refs":["shades2-zaklecie-sztylet-sztuki","shades2-zaklecie-kij-odpedzenia","shades2-zaklecie-radosc-halethy","shades2-zaklecie-wigor","shades2-zaklecie-milosny-lok","shades2-zaklecie-mroczna-jazda","shades2-zaklecie-oczyszczenie","shades2-zaklecie-ukryty-krok","shades2-zaklecie-srebrny-przyplyw","shades2-zaklecie-wypedzenie","shades2-zaklecie-oslona-przed-wiedzma","shades2-zaklecie-sen-zwodniczy"] },
+      { "id":"lodowa","text":"Lodowa wiedźma to Czarodziejka z Tradycją Lodu, bez osobnej ścieżki.","refs":["karty2-kislev-wiedzmy"] },
+      { "id":"hoeth","text":"Miecz Mistrza Miecza: Obrażenia +BS+4. Aura Unieważnienia: Test Wymagający (+0).","refs":["ulthuan2-zaklecie-miecz-mistrza-miecza","ulthuan2-zaklecie-aura-uniewaznienia"] },
+      { "id":"ognista-zemsta","text":"Rytuał „Ognista zemsta zbolałego serca”: PZ 6.","refs":["kz2-rytual-ognista-zemsta"] },
+      { "id":"azgal-przedmioty","text":"Kostur Mocy i Korona Władzy: użycie nekromancji daje Zepsucie, nie Stres.","refs":["azgal2-kostur-mocy","azgal2-korona-wladzy"] },
+      { "id":"klejnot","text":"Klejnot energii: +2 PS do Splatania Magii raz dziennie. Szata Łez: dublet atakującego nie powoduje Rany Krytycznej.","refs":["liczmistrz2-klejnot-energii","baronia2-szata-lez"] },
+      { "id":"spaczenie-skaveny","text":"Spaczeliksir: −10 do Cech. Spaczgranat: Obrażenia +8 i Wybuch 4.","refs":["grimuar1-spaczeliksir","grimuar1-spaczgranat"] },
+      { "id":"obsydian","text":"Pełna zbroja obsydianowa: 5 PP.","refs":["zbawienie2-pelna-zbroja-obsydianowa"] },
+      { "id":"liber-mutandis","text":"Liber Mutandis pozwala wykupić Wiedzę (Magia) poza profesją.","refs":["middenheim2-liber-mutandis"] },
+      { "id":"potepieniec-tradycje","text":"Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6.","refs":["potepieniec1-zaklecie-cien-rozpaczy","potepieniec1-zaklecie-wyssanie-magii","potepieniec1-zaklecie-teczowy-most"] }
     ]
   },
   {
     "title": "Religia, zdrowie i umysł",
     "items": [
-      { "id": "asceza", "text": "Asceza, biczowanie i Zaśpiew: +1 PS za kość z ascezy, za Zaśpiew i za każde 3 Rany z biczowania.", "refs": ["zbawienie2-zasady-asceza", "zbawienie2-zasady-umartwianie", "zbawienie2-talent-zaspiew"] },
-      { "id": "stygmaty", "text": "Stygmaty pojawiają się po wyrzuceniu 11 w Teście Modlitwy; modyfikatory ±5 zostają.", "refs": ["zbawienie2-stygmaty-zasady"] },
-      { "id": "stres", "text": "Punkty Obłędu z 2. edycji zamieniono na Stres, a tam, gdzie źródłem jest Chaos lub czarna magia, na Zepsucie.", "refs": ["spaczenie2-mutacje-a-obled"] },
-      { "id": "leczenie", "text": "Modyfikatory warunków leczenia z Liber Fanatica II są zasadą opcjonalną.", "refs": ["lf2-warunki-leczenia"] },
-      { "id": "mutacje-fan", "text": "Mutacje z Księgi Spaczenia mające odpowiednik w fanowskim Podręczniku Mutanta dostały tylko odesłanie, bez własnego wpisu.", "refs": [] }
+      { "id":"asceza","text":"Asceza, biczowanie i Zaśpiew: +1 PS za kość z ascezy, za Zaśpiew i za każde 3 Rany z biczowania.","refs":["zbawienie2-zasady-asceza","zbawienie2-zasady-umartwianie","zbawienie2-talent-zaspiew"] },
+      { "id":"stygmaty","text":"Stygmaty pojawiają się po wyrzuceniu 11 w Teście Modlitwy; modyfikatory ±5 zostają.","refs":["zbawienie2-stygmaty-zasady"] },
+      { "id":"stres","text":"Punkty Obłędu z 2. edycji zamieniono na Stres, a tam, gdzie źródłem jest Chaos lub czarna magia, na Zepsucie.","refs":["spaczenie2-mutacje-a-obled"] },
+      { "id":"leczenie","text":"Modyfikatory warunków leczenia z Liber Fanatica II są zasadą opcjonalną.","refs":["lf2-warunki-leczenia"] },
+      { "id":"mutacje-fan","text":"Mutacje z Księgi Spaczenia mające odpowiednik w fanowskim Podręczniku Mutanta dostały tylko odesłanie, bez własnego wpisu.","refs":[] },
+      { "id":"drachenfels-suchoty","text":"Galopujące suchoty: w druku stoi „−1%”, przyjęto −5.","refs":["drachenfels1-choroba-galopujace-suchoty"] }
     ]
   },
   {
     "title": "Miejsca, organizacje i przygody",
     "items": [
-      { "id": "akademia", "text": "Akademia Artylerii: 1 ZK za PD, bez dopłaty za rozwój spoza Profesji.", "refs": ["poradnik2-akademia-artylerii"] },
-      { "id": "loza", "text": "Dom Loży Quinsberry: −10 za każde pełne 30 cm brakującej wysokości.", "refs": ["shades2-loza-dom"] },
-      { "id": "oplaty-middenheim", "text": "Opłaty gildii i studiów w Middenheim zostały w kwotach z książki.", "refs": ["middenheim2-gildia-magow", "middenheim2-gildia-prawnikow"] },
-      { "id": "pyl-spaczenia", "text": "Test pyłu spaczenia: w druku „Łatwy (−20)”, czytany jako Przeciętny (+20).", "refs": ["middenheim2-rozdz-3"] },
-      { "id": "pulapki", "text": "Grobowiec Karitamena: pułapki „trafienie z Siłą X” to Obrażenia X+5, klątwy dają Stres, a łupy i PD za przygodę zostały bez przeliczania.", "refs": ["arcylicz2-przygoda-grobowiec-zabezpieczenia"] }
+      { "id":"akademia","text":"Akademia Artylerii: 1 ZK za PD, bez dopłaty za rozwój spoza Profesji.","refs":["poradnik2-akademia-artylerii"] },
+      { "id":"loza","text":"Dom Loży Quinsberry: −10 za każde pełne 30 cm brakującej wysokości.","refs":["shades2-loza-dom"] },
+      { "id":"oplaty-middenheim","text":"Opłaty gildii i studiów w Middenheim zostały w kwotach z książki.","refs":["middenheim2-gildia-magow","middenheim2-gildia-prawnikow"] },
+      { "id":"pyl-spaczenia","text":"Test pyłu spaczenia: w druku „Łatwy (−20)”, czytany jako Przeciętny (+20).","refs":["middenheim2-rozdz-3"] },
+      { "id":"pulapki","text":"Grobowiec Karitamena: pułapki „trafienie z Siłą X” to Obrażenia X+5, klątwy dają Stres, a łupy i PD za przygodę zostały bez przeliczania.","refs":["arcylicz2-przygoda-grobowiec-zabezpieczenia"] },
+      { "id":"nagrody-1ed","text":"Nagrody, łupy i progi PD w przygodach z 1. i 2. edycji zostały w wartościach z książek, bez przeliczania.","refs":[] }
     ]
   }
 ]
