@@ -121,6 +121,8 @@ export function historyLabel(hash: string): { icon: string; label: string } {
 export const app = $state({
   data: null as DataIndex | null,
   error: "",
+  /** Indeks wyszukiwania gotowy (buduje się w tle po pokazaniu strony). */
+  searchReady: false,
   unlocked: false,
   theme: (localStorage.getItem(LS_THEME) as "light" | "dark" | null) ?? null,
   syncStatus: "" as string,
@@ -133,7 +135,7 @@ let linker: Linker = { byFirst: new Map(), size: 0 };
 export const byId = (id: string) => byIdMap.get(id);
 /** Słownik automatycznych odnośników w treści wpisów. */
 export const getLinker = () => linker;
-export const searchEntries = (q: string) => entryIndex?.search(q) ?? [];
+export const searchEntries = (q: string) => (app.searchReady && entryIndex?.search(q)) || [];
 
 export async function loadData(): Promise<void> {
   try {
@@ -141,9 +143,12 @@ export async function loadData(): Promise<void> {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = (await res.json()) as DataIndex;
     byIdMap = new Map(data.entries.map((e) => [e.id, e]));
-    entryIndex = buildEntryIndex(data);
     linker = buildLinker(data);
     app.data = data;
+    void buildEntryIndex(data).then((ix) => {
+      entryIndex = ix;
+      app.searchReady = true;
+    });
     await restoreKey();
   } catch (e) {
     app.error = `Nie udało się wczytać danych: ${(e as Error).message}`;

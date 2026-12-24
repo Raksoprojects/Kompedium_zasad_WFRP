@@ -15,8 +15,8 @@ export interface EntryDoc {
   meta: string;
 }
 
-/** Indeks wpisów: tytuł i tagi ważniejsze od treści skrótu. */
-export function buildEntryIndex(data: DataIndex): MiniSearch<EntryDoc> {
+/** Indeks wpisów: tytuł i tagi ważniejsze od treści skrótu. Budowany porcjami, żeby nie blokować ekranu. */
+export async function buildEntryIndex(data: DataIndex): Promise<MiniSearch<EntryDoc>> {
   const cat = new Map(data.categories.map((c) => [c.id, c.label]));
   const place = new Map(data.places.map((p) => [p.id, [p.name, ...(p.aliases ?? [])].join(" ")]));
   const group = new Map(data.groups.map((g) => [g.id, g.name]));
@@ -26,7 +26,7 @@ export function buildEntryIndex(data: DataIndex): MiniSearch<EntryDoc> {
     ...options,
     searchOptions: { ...options.searchOptions, boost: { title: 4, tags: 2, meta: 1.5 } }
   });
-  ms.addAll(
+  await ms.addAllAsync(
     data.entries.map((e: Entry) => ({
       id: e.id,
       title: e.title,
@@ -39,7 +39,8 @@ export function buildEntryIndex(data: DataIndex): MiniSearch<EntryDoc> {
         ...(e.places ?? []).map((p) => place.get(p)),
         ...(e.groups ?? []).map((g) => group.get(g))
       ].join(" ")
-    }))
+    })),
+    { chunkSize: 100 }
   );
   return ms;
 }

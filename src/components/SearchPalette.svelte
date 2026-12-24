@@ -97,6 +97,8 @@
           </button>
         </li>
       </ul>
+    {:else if q.trim().length >= 2 && !app.searchReady}
+      <p class="muted small pad">Przygotowuję wyszukiwarkę…</p>
     {:else if q.trim().length >= 2}
       <p class="muted small pad">Brak trafień w skrótach. <button class="btn small" onclick={() => choose()}>Szukaj dalej</button></p>
     {:else}
