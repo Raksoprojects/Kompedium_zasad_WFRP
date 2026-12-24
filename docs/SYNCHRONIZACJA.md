@@ -2,7 +2,7 @@
 
 Instrukcja jest dla mistrza gry i dotyczy czterech programów: Kompendium, Generatora BN, Skarbca Imperium (Cennik) i Karty Postaci. Wszystkie korzystają z tego samego hasła i tego samego tokenu, ale każdy synchronizuje tylko własne dane: Generator z Generatorem, Kompendium z Kompendium.
 
-**Gracze** nie dostają hasła ani tokenu. W Karcie Postaci łączą swoje urządzenia własnym kodem; instrukcja jest w programie pod znakiem „?” w oknie „Postacie”. Serwer kodów opisuje [serwer/README.md](https://github.com/Raksoprojects/Program_postac_GUI/blob/master/serwer/README.md).
+**Gracze** nie dostają hasła ani tokenu. W Karcie Postaci łączą swoje urządzenia własnym kodem; instrukcja jest w programie pod znakiem „?” w oknie „Postacie”. Kody wymagają serwera, który trzeba raz uruchomić; do tego czasu gracze ich nie widzą. Uruchomienie serwera oraz tworzenie i używanie kodu opisuje [serwer/README.md](https://github.com/Raksoprojects/Program_postac_GUI/blob/master/serwer/README.md).
 
 | Program | Adres | Gdzie jest synchronizacja | Co się przenosi |
 |---|---|---|---|
@@ -79,6 +79,7 @@ Rzeczy, które są tylko w jednym miejscu, zawsze się dołączają i nic z nich
 
 | Komunikat | Co zrobić |
 |---|---|
+| „brak odpowiedzi GitHuba” albo „Failed to fetch” | Sprawdź internet i blokadę reklam. Zamknij wszystkie karty z programem i otwórz go ponownie, żeby wczytała się najnowsza wersja. |
 | „Złe hasło” | Sprawdź wielkość liter i spacje. Hasło jest to samo co w Kompendium. |
 | „token jest nieprawidłowy albo wygasł” | Wygeneruj nowy token (część 1) i wklej go na każdym urządzeniu. |
 | „token nie ma prawa zapisu” | W ustawieniach tokenu na GitHubie ustaw Contents: **Read and write**. |
