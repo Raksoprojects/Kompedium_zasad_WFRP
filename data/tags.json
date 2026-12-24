@@ -1,5 +1,5 @@
 {
-  "_opis": "Słownik tagów. Każdy tag wpisu musi tu być – build odrzuca nieznane. Id tagu = nazwa małymi literami. Fasety: sytuacja (kontekst sesji), typ (rodzaj zasad), temat (szczegóły). Formy wpisu (kind) osobno.",
+  "_opis": "Słownik tagów. Każdy tag wpisu musi tu być (albo w aliases) – build odrzuca nieznane. Id tagu = nazwa małymi literami. facets/tags: podział na grupy w menu filtrów; sytuacja = kontekst sesji. aliases: stary lub drugi zapis -> tag właściwy (build podmienia). derived: tagi dopisywane przez build wg formy wpisu i faktów. Formy wpisu (kind) osobno.",
   "facets": [
     {
       "id": "sytuacja",
@@ -8,12 +8,62 @@
     },
     {
       "id": "typ",
-      "label": "Typ zasad",
+      "label": "Zasady",
       "icon": "📐"
     },
     {
+      "id": "magia",
+      "label": "Magia",
+      "icon": "✨"
+    },
+    {
+      "id": "religia",
+      "label": "Religia i bogowie",
+      "icon": "🙏"
+    },
+    {
+      "id": "istoty",
+      "label": "Rasy i istoty",
+      "icon": "🐺"
+    },
+    {
+      "id": "ludzie",
+      "label": "Ludzie i zawody",
+      "icon": "🧑"
+    },
+    {
+      "id": "miejsca",
+      "label": "Miejsca i podróż",
+      "icon": "🗺️"
+    },
+    {
+      "id": "sprzet",
+      "label": "Ekwipunek",
+      "icon": "🛡️"
+    },
+    {
+      "id": "walkaM",
+      "label": "Walka i umiejętności",
+      "icon": "⚔️"
+    },
+    {
+      "id": "zdrowie",
+      "label": "Zdrowie i umysł",
+      "icon": "🩹"
+    },
+    {
+      "id": "swiat",
+      "label": "Społeczeństwo i kultura",
+      "icon": "🏛️"
+    },
+    {
+      "id": "mg",
+      "label": "Przygody i prowadzenie",
+      "icon": "🎭"
+    },
+    {
       "id": "temat",
-      "label": "Temat",
+      "label": "Inne",
       "icon": "#"
     }
   ],
@@ -57,7 +107,589 @@
   },
   "tags": {
     "sytuacja": ["walka", "walka dystansowa", "walka konna", "pościg", "podróż", "podróż wodna", "dzicz", "obóz", "miasto", "karczma", "dwór i intryga", "śledztwo", "przestępstwo", "sąd i kara", "handel", "pomiędzy przygodami", "czarowanie", "modlitwa", "rany i leczenie", "choroba", "strach", "chaos", "pogoda", "ciemność", "woda", "podziemia", "oblężenie", "bitwa", "przetrwanie", "pułapki"],
-    "typ": ["społeczne", "eksploracja", "ruch", "zdrowie", "ekonomia", "magiczne", "religijne", "rozwój postaci", "prowadzenie gry", "psychika", "zasada opcjonalna", "zasada domowa"],
-    "temat": ["agitacja", "akcja", "akcja darmowa", "akrobatyka", "alchemia", "alkohol", "altdorf", "ambicje", "ambosstein", "amputacja", "amunicja", "aptekarstwo", "aptekarze", "aqshy", "arena", "artefakty", "artyleria", "artyści", "astrologia", "atak", "atletyka", "automatyczny sukces", "badania naukowe", "bagna", "bal maskowy", "bandaże", "bandyci", "banici", "bank", "bełty", "bezbronny cel", "bieg", "bijatyka", "bitwy", "błogosławieństwa", "bn", "bogowie", "bohater", "broń", "broń biała", "broń dwuręczna", "broń prochowa", "broń zasięgowa", "burza", "cechy", "cechy oręża", "cennik", "ceny", "cenzura", "chamon", "charyzma", "chirurgia", "choroby", "chowańce", "chód", "cmentarze", "cuda", "cyrulik", "czarodzieje", "czarownice", "czarownictwo", "czarownicy", "czasy końca", "dammenblatz", "darmowy atak", "dary krwi", "dawna-wiara", "defraudanci", "demony", "determinacja", "długość broni", "dochód", "dostępność", "doświadczenie", "dowodzenie", "drabina", "drachenfels", "drogi", "drużyna", "drużyny", "dublet", "duchy", "duchy natury", "duszenie", "dwie bronie", "dyplomacja", "dystans", "egzotyczne", "ekspedycja", "elektorzy", "elfy", "eliksiry", "etykieta", "fałszerstwo", "feniks", "festiwale", "fimiry", "fortyfikacje", "fuks", "gady", "gangi", "geografia", "gildie", "gladiatorzy", "głód", "gniew bogów", "gnomy", "gorąco", "gospody", "gotowe-postacie", "górnictwo", "góry", "grobowce", "gromril", "groza", "grupowa przewaga", "gry", "gry karczemne", "gry planszowe", "gryfy", "grzech", "grzyby", "hazard", "heraldyka", "hieny cmentarne", "historia", "hr-011", "hr-020", "hr-025", "hydry", "iluzje", "imiona", "inicjatywa", "instytucje", "inteligencja", "intryga", "intuicja", "inżynieria", "inżynierowie", "ithilmar", "jakość wykonania", "jaskinie", "jedzenie", "jeździectwo", "język", "kalendarz", "kamienie węzłowe", "kampania", "kamuflaż", "kapłani", "karawany", "karczmy", "karty", "kary", "kieszonkowcy", "klasy", "kolegia magii", "kolonie", "konstrukty", "kontakty", "korbacze", "kości", "koty", "kowalstwo", "kradzież", "krasnoludy", "kręgle", "krwawienie", "kryminał", "księgi", "księgi uraz", "księgi zaklęć", "kuglarstwo", "kult morra", "kult rhyi", "kult shallyi", "kult vereny", "kult-taala", "kultura", "kulty", "kulty rozkoszy", "kultyści", "kusze", "kwarantanna", "kwas", "las", "latające", "latanie", "leczenie", "legendy", "lekarz", "lustria", "łączenie tradycji", "łotry", "łowcy", "łowcy czarownic", "łowcy nagród", "łowiectwo", "łubki", "machiny latające", "magia", "magia chaosu", "magia prosta", "magia tajemna", "magia życia", "magiczna broń", "manann", "manifestacje", "mapy", "maści", "materiały wybuchowe", "miasta", "miecze", "miejsca", "miejsca magiczne", "miejsce trafienia", "mikstury", "mocna głowa", "morze", "mosty", "motywacja", "mroczne-ziemie", "mutacja fizyczna", "mutacja psychiczna", "mutacje", "mutanci", "muzyka", "myrmidia", "nadczarowanie", "najemnicy", "najmici", "naprawa", "narkotyki", "narzędzia", "nawigacja", "nekromancja", "nemezis", "nielegalne", "nieumarli", "niewolnictwo", "niziołki", "nuln", "nurgle", "obciążenie", "obeliski", "oblężenia", "obrażenia", "obrona", "obyczaje", "ochrona", "oddech", "odgrywanie", "odpoczynek", "odporność", "odporność na magię", "odtrutki", "odwrócenie", "ogień", "ogłada", "ogry", "okręty", "olbrzymy", "opanowanie", "opera", "opieka nad zwierzętami", "osłona", "oswajanie", "oszustwo", "oświetlenie", "otwieranie zamków", "owady", "ożywieńcy", "pająki", "pamięć", "pancerz", "pancerz płytowy", "pancerze", "panika", "parki", "paserstwo", "patroni", "pech", "percepcja", "percepcja magiczna", "petryfikacja", "pielgrzymki", "pieniądze", "pieśń", "plotki", "plotkowanie", "pływanie", "pochwycenie", "podatki", "pojazdy", "pojedynki", "polityka", "polowanie", "pomoc", "pomoc medyczna", "porady mg", "porady-mg", "postać powracająca", "potwory", "powalenie", "powożenie", "poziomy sukcesu", "pradawni", "pragnienie", "prasa", "prawo", "proch", "profesje", "protezy", "prowadzenie", "prowiant", "przebranie", "przeciwnicy", "przedmioty", "przekleństwa", "przeklęte przedmioty", "przekupstwo", "przemyt", "przemytnicy", "przerzut", "przesądy", "przesłuchanie", "przestępcy", "przestępczość", "przeszkody", "przewaga", "przewaga liczebna", "przeznaczenie", "przygody", "przysługi", "przywództwo", "psychologia", "psychometria", "ptaki", "pula przewagi", "pustkowia", "ranald", "rany", "rany krytyczne", "rasy", "regeneracja", "religia", "reputacja", "rewolucja", "rody", "rodzina", "rozkład", "rozmiar", "rozrywka", "rozrzut", "rój", "ruiny", "runda", "runy", "rycerze", "rytuały", "rzeka", "rzeki", "rzemiosło", "rzucanie", "saponatheim", "sądy", "sekretne znaki", "sekrety", "shallya", "siatka", "sigmar", "siła", "siła woli", "skarby", "skaveni", "składniki", "skok", "skorupiaki", "skradanie", "skrytobójcy", "skrytobójstwo", "slaanesh", "słabości", "smoki", "sny", "spaczenie", "spaczeń", "splatanie magii", "sport", "stany", "status", "strategia", "straż", "stres", "strzały", "strzelanie", "strzyganie", "studenci", "szaleństwo", "szał bojowy", "szarża", "szczęście", "szczury", "szermierka", "szermierze", "szlachta", "szpiegostwo", "sztuka", "sztuka przetrwania", "sztylety", "szybka walka", "szybkość", "śmierć", "święta", "święte miejsca", "taal", "tabele losowe", "talenty", "taniec mieczy", "tarcza", "tarcze", "targowanie", "teatr", "test cechy", "test łączony", "test prosty", "test przeciwstawny", "test ryzykowny", "test wydłużony", "testy", "tło postaci", "tłum", "ton gry", "tonięcie", "tradycje magii", "trafienia krytyczne", "treserzy", "tresura", "trolle", "tropienie", "trucizna", "trucizny", "trudność", "tworzenie bn", "tworzenie postaci", "tzeentch", "ubersreik", "ubranie", "ucieczka", "uczeni", "ulgu", "ulryk", "umiejętności", "unik", "unikat", "upadki", "upiory", "uprzedzenia", "uszkodzenia", "utrata przytomności", "używki", "wady", "wady broni", "wampiry", "wesele", "węże", "wiatry magii", "wiedza", "wiek", "wierzchowce", "więzienie", "wilkoskórzy", "wioślarstwo", "wizje", "włamywacze", "wojna", "wojsko", "wróżba losu", "wróżbiarstwo", "wspinaczka", "wyborny wspinacz", "wycena", "wydarzenia", "wygląd", "wyposażenie", "wysoka magia", "występy", "wytwarzanie", "yenlui", "zabójcy", "zaczepki-przygod", "zajęcia", "zajęcia w podróży", "zakażony", "zaklęcia", "zakony", "zakupy", "zalety", "zalety broni", "zamki", "zapasy", "zarabianie", "zasady domowe", "zasady opcjonalne", "zasadzki", "zaskoczenie", "zastawianie pułapek", "zastraszanie", "zemsta", "zepsucie", "zerwanie mięśni", "zielonoskórzy", "zimno", "zioła", "zlecenia", "złamanie", "złodzieje", "zmęczenie", "zmiennokształtni", "znaki gwiezdne", "zniszczenie", "zwiad", "związanie walką", "zwierzęta", "zwierzoludzie", "zwinne palce", "żebranie", "żeglarstwo", "żywiołaki", "żywotność"]
-  }
+    "typ": ["ambicje", "automatyczny sukces", "bohater", "cechy", "determinacja", "doświadczenie", "dublet", "ekonomia", "eksploracja", "fuks", "gotowe postacie", "imiona", "klasy", "modyfikatory", "motywacja", "nemezis", "odwrócenie", "pech", "pomoc", "poziomy sukcesu", "profesje", "przerzut", "przeznaczenie", "rozwój postaci", "ruch", "słabości", "społeczne", "szczęście", "tabele losowe", "talenty", "test cechy", "test łączony", "test prosty", "test przeciwstawny", "test ryzykowny", "test wydłużony", "testy", "tło postaci", "trudność", "tworzenie bn", "tworzenie postaci", "umiejętności", "wiek", "wygląd", "zasada opcjonalna", "zasady domowe", "zdrowie", "znaki gwiezdne"],
+    "magia": ["aqshy", "artefakty", "astrologia", "azyr", "chamon", "chowańce", "cień", "czarownictwo", "demonologia", "dhar", "duchy", "elementalizm", "ghur", "ghyran", "gniew bogów", "guślarstwo", "hysh", "iluzje", "kamienie węzłowe", "kolegia magii", "księgi zaklęć", "łączenie tradycji", "magia", "magia chaosu", "magia druidów", "magia dżinów", "magia lodu", "magia ogrów", "magia prosta", "magia skavenów", "magia tajemna", "magia zielonoskórych", "magiczna broń", "manifestacje", "metal", "miejsca magiczne", "mroczna magia", "nadczarowanie", "nekromancja", "niebiosa", "obeliski", "odporność na magię", "ogień", "percepcja magiczna", "petryfikacja", "pieśń", "przekleństwa", "przeklęte przedmioty", "psychometria", "runy", "rytuały", "shyish", "sny", "spaczeń", "splatanie magii", "śmierć", "światło", "tańce wojny", "tradycje magii", "ulgu", "wiatry magii", "wizje", "wróżba losu", "wróżbiarstwo", "wysoka magia", "yenlui", "zaklęcia", "zwierzęce", "życie", "żywiołaki"],
+    "religia": ["błogosławieństwa", "bogowie", "cuda", "dawna wiara", "grzech", "hashut", "kapłani", "khorne", "kulty", "kulty rozkoszy", "kultyści", "manann", "morr", "myrmidia", "nurgle", "patroni", "pielgrzymki", "ranald", "religia", "rhya", "shallya", "sigmar", "slaanesh", "święta", "święte miejsca", "taal", "tzeentch", "ulryk", "verena", "zakony"],
+    "istoty": ["dary krwi", "demony", "elfy", "feniks", "fimiry", "gady", "gnomy", "gryfy", "hydry", "konstrukty", "koty", "krasnoludy", "latanie", "mutanci", "nieumarli", "niziołki", "oddech", "ogry", "olbrzymy", "opieka nad zwierzętami", "oswajanie", "owady", "ożywieńcy", "pająki", "potwory", "pradawni", "przeciwnicy", "ptaki", "rasy i ludy", "regeneracja", "rozmiar", "rój", "skaveni", "skorupiaki", "smoki", "szczury", "tresura", "trolle", "upiory", "wampiry", "węże", "wierzchowce", "wilkoskórzy", "zielonoskórzy", "zmiennokształtni", "zwierzęta", "zwierzoludzie", "żywotność"],
+    "ludzie": ["aptekarstwo", "artyści", "bandyci", "banici", "bn", "cyrulik", "czarodzieje", "czarownice", "czarownicy", "defraudanci", "elektorzy", "gangi", "gladiatorzy", "hieny cmentarne", "kieszonkowcy", "lekarz", "łotry", "łowcy", "łowcy czarownic", "łowcy nagród", "najemnicy", "najmici", "przemytnicy", "przestępcy", "rody", "rodzina", "rycerze", "straż", "studenci", "szlachta", "treserzy", "uczeni", "włamywacze", "wojsko", "zabójcy", "złodzieje"],
+    "miejsca": ["altdorf", "ambosstein", "arena", "bagna", "burza", "cmentarze", "dammenblatz", "drachenfels", "drogi", "ekspedycja", "geografia", "gorąco", "góry", "grobowce", "jaskinie", "karawany", "kolonie", "las", "lustria", "machiny latające", "mapy", "miejsca", "morze", "mosty", "mroczne ziemie", "nawigacja", "nuln", "odpoczynek", "okręty", "oświetlenie", "parki", "pływanie", "pojazdy", "powożenie", "prowiant", "pustkowia", "ruiny", "rzeka", "saponatheim", "ubersreik", "więzienie", "wioślarstwo", "zajęcia w podróży", "zamki", "zimno", "żeglarstwo"],
+    "sprzet": ["alchemia", "alkohol", "amunicja", "artyleria", "bandaże", "bełty", "broń", "broń biała", "broń dwuręczna", "broń prochowa", "broń zasięgowa", "cennik", "ceny", "długość broni", "dostępność", "dwie bronie", "egzotyczne", "górnictwo", "gromril", "grzyby", "inżynieria", "ithilmar", "jakość wykonania", "jedzenie", "korbacze", "kowalstwo", "księgi", "kusze", "kwas", "maści", "materiały wybuchowe", "miecze", "mikstury", "naprawa", "narkotyki", "narzędzia", "nielegalne", "obciążenie", "odtrutki", "pancerz", "pancerz płytowy", "proch", "protezy", "rzemiosło", "siatka", "skarby", "składniki", "strzały", "sztylety", "tarcza", "targowanie", "trucizna", "ubranie", "unikat", "uszkodzenia", "używki", "wady", "wycena", "wyposażenie", "wytwarzanie", "zakupy", "zalety", "zioła"],
+    "walkaM": ["akcja", "akcja darmowa", "akrobatyka", "atak", "atletyka", "bezbronny cel", "bieg", "bijatyka", "charyzma", "chód", "darmowy atak", "dowodzenie", "drabina", "duszenie", "dystans", "fortyfikacje", "grupowa przewaga", "inicjatywa", "inteligencja", "intuicja", "jeździectwo", "język", "kamuflaż", "łowiectwo", "miejsce trafienia", "obrażenia", "obrona", "ochrona", "odporność", "ogłada", "opanowanie", "osłona", "otwieranie zamków", "percepcja", "pochwycenie", "pojedynki", "powalenie", "przeszkody", "przewaga", "przewaga liczebna", "pula przewagi", "rany krytyczne", "rozrzut", "runda", "rzucanie", "sekretne znaki", "siła", "siła woli", "skok", "skradanie", "skrytobójstwo", "strategia", "strzelanie", "szał bojowy", "szarża", "szermierka", "szybka walka", "szybkość", "taniec mieczy", "tropienie", "ucieczka", "unik", "upadki", "wiedza", "wspinaczka", "wyborny wspinacz", "zapasy", "zaskoczenie", "zwiad", "związanie walką", "zwinne palce"],
+    "zdrowie": ["amputacja", "chirurgia", "głód", "groza", "krwawienie", "kwarantanna", "łubki", "mocna głowa", "mutacja fizyczna", "mutacja psychiczna", "mutacje", "pamięć", "panika", "pragnienie", "psychologia", "rozkład", "stany", "stres", "szaleństwo", "tonięcie", "uprzedzenia", "utrata przytomności", "zepsucie", "zerwanie mięśni", "złamanie", "zmęczenie"],
+    "swiat": ["agitacja", "badania naukowe", "bal maskowy", "bank", "cenzura", "dochód", "drużyny sportowe", "dyplomacja", "etykieta", "fałszerstwo", "festiwale", "gildie", "gry", "gry karczemne", "gry planszowe", "hazard", "heraldyka", "historia", "instytucje", "intryga", "kalendarz", "karty", "kary", "kontakty", "kości", "kradzież", "kręgle", "księgi uraz", "kuglarstwo", "kultura", "legendy", "muzyka", "niewolnictwo", "niewolnicy", "obyczaje", "opera", "oszustwo", "paserstwo", "pieniądze", "plotki", "plotkowanie", "podatki", "polityka", "prasa", "prawo", "przebranie", "przekupstwo", "przemyt", "przesądy", "przesłuchanie", "przysługi", "reputacja", "rewolucja", "rozrywka", "sport", "status", "strzyganie", "szpiegostwo", "sztuka", "teatr", "tłum", "wesele", "wojna", "występy", "zajęcia", "zarabianie", "zastraszanie", "zemsta", "żebranie"],
+    "mg": ["czasy końca", "drużyna", "kampania", "odgrywanie", "porady mg", "postać powracająca", "prowadzenie", "prowadzenie gry", "przygody", "sekrety", "ton gry", "wydarzenia", "zaczepki przygód", "zlecenia", "zniszczenie"],
+    "temat": []
+  },
+  "aliases": {
+    "porady-mg": "porady mg",
+    "zasady opcjonalne": "zasada opcjonalna",
+    "zaczepki-przygod": "zaczepki przygód",
+    "pancerze": "pancerz",
+    "trucizny": "trucizna",
+    "choroby": "choroba",
+    "zakażony": "choroba",
+    "bitwy": "bitwa",
+    "oblężenia": "oblężenie",
+    "rzeki": "rzeka",
+    "tarcze": "tarcza",
+    "gospody": "karczma",
+    "karczmy": "karczma",
+    "miasta": "miasto",
+    "eliksiry": "mikstury",
+    "latające": "latanie",
+    "kryminał": "przestępstwo",
+    "przestępczość": "przestępstwo",
+    "sądy": "sąd i kara",
+    "kult-taala": "taal",
+    "kult vereny": "verena",
+    "kult morra": "morr",
+    "kult rhyi": "rhya",
+    "kult shallyi": "shallya",
+    "mroczne-ziemie": "mroczne ziemie",
+    "dawna-wiara": "dawna wiara",
+    "gotowe-postacie": "gotowe postacie",
+    "magiczne": "magia",
+    "religijne": "religia",
+    "psychika": "psychologia",
+    "zalety broni": "zalety",
+    "wady broni": "wady",
+    "cechy oręża": "zalety",
+    "leczenie": "rany i leczenie",
+    "rany": "rany i leczenie",
+    "pomoc medyczna": "rany i leczenie",
+    "aptekarze": "aptekarstwo",
+    "przywództwo": "dowodzenie",
+    "polowanie": "łowiectwo",
+    "inżynierowie": "inżynieria",
+    "szermierze": "szermierka",
+    "skrytobójcy": "skrytobójstwo",
+    "zastawianie pułapek": "pułapki",
+    "zasadzki": "zaskoczenie",
+    "sztuka przetrwania": "przetrwanie",
+    "duchy natury": "duchy",
+    "magia życia": "ghyran",
+    "spaczenie": "zepsucie",
+    "przedmioty": "wyposażenie",
+    "rasy": "rasy i ludy",
+    "trafienia krytyczne": "rany krytyczne",
+    "drużyny": "drużyny sportowe",
+    "zasada domowa": "zasady domowe",
+    "hr-011": "zasady domowe",
+    "hr-020": "zasady domowe",
+    "hr-025": "zasady domowe"
+  },
+  "derived": [
+    {
+      "kind": "zaklecie",
+      "tags": ["magia", "zaklęcia"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Prost|^Mały ŁO|^Guślarstwo$",
+      "tags": ["magia prosta"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^(Tradycja )?Ognia$",
+      "tags": ["magia tajemna", "aqshy", "ogień"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^(Tradycja )?Niebios$",
+      "tags": ["magia tajemna", "azyr", "niebiosa"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^(Tradycja )?Metalu$",
+      "tags": ["magia tajemna", "chamon", "metal"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^(Tradycja )?Zwierząt$",
+      "tags": ["magia tajemna", "ghur", "zwierzęta"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^(Tradycja )?Życia$",
+      "tags": ["magia tajemna", "ghyran", "życie"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^(Tradycja )?Światła$",
+      "tags": ["magia tajemna", "hysh", "światło"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^(Tradycja )?Śmierci$",
+      "tags": ["magia tajemna", "shyish", "śmierć"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^(Tradycja )?Cieni$",
+      "tags": ["magia tajemna", "ulgu", "cień"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^Magia (Tajemna|powszechna)|[Zz]aklęci[ae] [Tt]ajemne",
+      "tags": ["magia tajemna"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Chaos|Nurgl|Slaanesh|Tzeentch|Hashut",
+      "tags": ["magia chaosu", "chaos"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Nurgl",
+      "tags": ["nurgle"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Slaanesh",
+      "tags": ["slaanesh"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Tzeentch",
+      "tags": ["tzeentch"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Hashut",
+      "tags": ["hashut"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Nekromanc",
+      "tags": ["nekromancja", "dhar", "nieumarli"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Demonolog",
+      "tags": ["demonologia", "dhar", "demony"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^Mroczna Magia",
+      "tags": ["mroczna magia", "dhar"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^Wysoka Magia",
+      "tags": ["wysoka magia", "elfy"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^Elfie|elfia|Athel Loren|Tańce Wojny",
+      "tags": ["elfy"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Tańce Wojny",
+      "tags": ["tańce wojny"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Elementalizm",
+      "tags": ["elementalizm", "żywiołaki"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Pór Roku|[Dd]ruid",
+      "tags": ["magia druidów", "dawna wiara"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Wiedźm|Guślarstw",
+      "tags": ["guślarstwo", "czarownice"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Czarownictw",
+      "tags": ["czarownictwo", "czarownice"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "^Lodu$",
+      "tags": ["magia lodu", "zimno"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "dżinów",
+      "tags": ["magia dżinów"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Waaagh|ŁOOOMOT",
+      "tags": ["magia zielonoskórych", "zielonoskórzy"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Spaczeni|Skrytości|Zarazy",
+      "tags": ["magia skavenów", "skaveni", "spaczeń"]
+    },
+    {
+      "kind": "zaklecie",
+      "fact": "Tradycja",
+      "match": "Paszczy",
+      "tags": ["magia ogrów", "ogry"]
+    },
+    {
+      "kind": "cud",
+      "tags": ["religia", "cuda", "modlitwa"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "tags": ["religia", "błogosławieństwa", "modlitwa"]
+    },
+    {
+      "kind": "runa",
+      "tags": ["magia", "runy", "krasnoludy"]
+    },
+    {
+      "kind": "rytual",
+      "tags": ["rytuały"]
+    },
+    {
+      "kind": "mikstura",
+      "tags": ["mikstury"]
+    },
+    {
+      "kind": "mutacja",
+      "tags": ["mutacje", "chaos"]
+    },
+    {
+      "kind": "talent",
+      "tags": ["talenty"]
+    },
+    {
+      "kind": "profesja",
+      "tags": ["profesje"]
+    },
+    {
+      "kind": "choroba",
+      "tags": ["choroba", "zdrowie"]
+    },
+    {
+      "kind": "zaburzenie",
+      "tags": ["psychologia", "szaleństwo"]
+    },
+    {
+      "kind": "pancerz",
+      "tags": ["pancerz"]
+    },
+    {
+      "kind": "bron",
+      "tags": ["broń"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Morr",
+      "tags": ["morr"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Morr",
+      "tags": ["morr"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Morr",
+      "tags": ["morr"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Morr",
+      "tags": ["morr"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Manann",
+      "tags": ["manann"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Manann",
+      "tags": ["manann"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Manann",
+      "tags": ["manann"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Manann",
+      "tags": ["manann"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Myrmidi",
+      "tags": ["myrmidia"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Myrmidi",
+      "tags": ["myrmidia"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Myrmidi",
+      "tags": ["myrmidia"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Myrmidi",
+      "tags": ["myrmidia"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Ranald",
+      "tags": ["ranald"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Ranald",
+      "tags": ["ranald"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Ranald",
+      "tags": ["ranald"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Ranald",
+      "tags": ["ranald"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Sigmar",
+      "tags": ["sigmar"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Sigmar",
+      "tags": ["sigmar"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Sigmar",
+      "tags": ["sigmar"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Sigmar",
+      "tags": ["sigmar"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Taal",
+      "tags": ["taal"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Taal",
+      "tags": ["taal"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Taal",
+      "tags": ["taal"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Taal",
+      "tags": ["taal"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Rhy",
+      "tags": ["rhya"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Rhy",
+      "tags": ["rhya"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Rhy",
+      "tags": ["rhya"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Rhy",
+      "tags": ["rhya"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Shally",
+      "tags": ["shallya"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Shally",
+      "tags": ["shallya"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Shally",
+      "tags": ["shallya"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Shally",
+      "tags": ["shallya"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Ulryk",
+      "tags": ["ulryk"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Ulryk",
+      "tags": ["ulryk"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Ulryk",
+      "tags": ["ulryk"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Ulryk",
+      "tags": ["ulryk"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Kult",
+      "match": "(^|[ ,])(?<!nigdy )Veren",
+      "tags": ["verena"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóg",
+      "match": "(^|[ ,])(?<!nigdy )Veren",
+      "tags": ["verena"]
+    },
+    {
+      "kind": "cud",
+      "fact": "Bóstwo",
+      "match": "(^|[ ,])(?<!nigdy )Veren",
+      "tags": ["verena"]
+    },
+    {
+      "kind": "blogoslawienstwo",
+      "fact": "Kulty",
+      "match": "(^|[ ,])(?<!nigdy )Veren",
+      "tags": ["verena"]
+    },
+    {
+      "kind": "artefakt",
+      "tags": ["artefakty"]
+    },
+    {
+      "kind": "bron",
+      "fact": "Kategoria",
+      "match": "^Biała",
+      "tags": ["broń biała"]
+    },
+    {
+      "kind": "bron",
+      "fact": "Kategoria",
+      "match": "^Zasięgowa",
+      "tags": ["broń zasięgowa"]
+    },
+    {
+      "kind": "bron",
+      "fact": "Kategoria",
+      "match": "Prochowa",
+      "tags": ["broń prochowa"]
+    },
+    {
+      "kind": "bron",
+      "fact": "Kategoria",
+      "match": "^Amunicja",
+      "tags": ["amunicja"]
+    },
+    {
+      "kind": "mutacja",
+      "fact": "Rodzaj",
+      "match": "^fizyczna",
+      "tags": ["mutacja fizyczna"]
+    },
+    {
+      "kind": "mutacja",
+      "fact": "Rodzaj",
+      "match": "^psychiczna",
+      "tags": ["mutacja psychiczna"]
+    }
+  ]
 }

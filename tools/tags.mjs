@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 const dictPath = join(DATA, "tags.json");
 const dict = JSON.parse(readFileSync(dictPath, "utf8"));
-const known = new Set(Object.values(dict.tags).flat());
+const known = new Set([...Object.values(dict.tags).flat(), ...Object.keys(dict.aliases ?? {})]);
 const fold = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ł/g, "l");
 
 const fresh = new Map();

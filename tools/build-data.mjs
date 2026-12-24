@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import { webcrypto as crypto, createHash } from "node:crypto";
 import { reflow, sliceSection } from "./text.mjs";
+import { tagNormalizer } from "./normalize-tags.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
@@ -34,10 +35,17 @@ const categories = readJson(join(DATA, "categories.json"));
 const places = readJson(join(DATA, "places.json"));
 const groups = readJson(join(DATA, "groups.json"));
 const tagDict = readJson(join(DATA, "tags.json"));
+const subgroups = readJson(join(DATA, "subgroups.json"));
 const entries = readdirSync(join(DATA, "entries"))
   .filter((f) => f.endsWith(".json"))
   .sort()
   .flatMap((f) => readJson(join(DATA, "entries", f)).map((e) => ({ ...e, _file: f })));
+
+const normalizeTags = tagNormalizer(tagDict);
+for (const e of entries) {
+  if (new Set(e.tags ?? []).size !== (e.tags ?? []).length) fail(`${e._file} › ${e.id}: powtórzony tag`);
+  e.tags = normalizeTags(e);
+}
 
 const srcById = new Map(sources.map((s) => [s.id, s]));
 const catIds = new Set(categories.map((c) => c.id));
@@ -54,11 +62,16 @@ for (const [facet, list] of Object.entries(tagDict.tags)) {
     tagFacet[t] = facet;
   }
 }
+for (const [a, t] of Object.entries(tagDict.aliases ?? {})) {
+  if (tagFacet[a]) fail(`tags.json: alias "${a}" jest też tagiem`);
+  if (!tagFacet[t]) fail(`tags.json: alias "${a}" wskazuje nieznany tag ${t}`);
+}
 const taxonomy = {
   facets: tagDict.facets,
   kinds: tagDict.kinds,
   tagFacet,
-  situations: tagDict.tags.sytuacja ?? []
+  situations: tagDict.tags.sytuacja ?? [],
+  aliases: tagDict.aliases ?? {}
 };
 const FACT_KEYS_MAX = 12;
 
@@ -78,7 +91,6 @@ for (const e of entries) {
   if (!e.refs?.length && e.status !== "dom") fail(`${where}: brak źródła (refs) – oznacz status "dom" dla homebrew`);
   for (const r of e.refs ?? []) if (!srcById.has(r.src)) fail(`${where}: nieznane źródło ${r.src}`);
   for (const t of e.tags ?? []) if (!tagFacet[t]) fail(`${where}: tag "${t}" spoza słownika data/tags.json`);
-  if (new Set(e.tags ?? []).size !== (e.tags ?? []).length) fail(`${where}: powtórzony tag`);
   if (e.kind && !tagDict.kinds[e.kind]) fail(`${where}: nieznana forma (kind) ${e.kind}`);
   if (e.facts && Object.keys(e.facts).length > FACT_KEYS_MAX) fail(`${where}: za dużo pól facts`);
   // Strażnik literówek: tylko łacinka (z diakrytykami), interpunkcja, strzałki, symbole matematyczne i emoji.
@@ -91,6 +103,34 @@ for (const e of entries) {
   if (srcTier === "przygoda" && e.spoiler === undefined) fail(`${where}: wpis z przygody – ustaw "spoiler": true/false`);
 }
 for (const e of entries) for (const id of e.see ?? []) if (!seen.has(id)) warn.push(`${e.id}: odnośnik do nieistniejącego ${id}`);
+
+// Podgrupy menu: znane kategorie, formy i tagi, a każda podgrupa coś zawiera.
+function checkSubgroups(cat, list, pool) {
+  const used = new Set();
+  const ids = new Set();
+  for (const s of list) {
+    const where = `subgroups.json › ${cat}/${s.id}`;
+    if (ids.has(s.id)) fail(`${where}: zduplikowane id`);
+    ids.add(s.id);
+    for (const k of s.kinds ?? []) if (!tagDict.kinds[k]) fail(`${where}: nieznana forma ${k}`);
+    for (const t of s.tags ?? []) if (!tagFacet[t]) fail(`${where}: nieznany tag ${t}`);
+    const re = s.fact ? new RegExp(s.match) : null;
+    const hits = pool.filter((e) =>
+      (!s.kinds || s.kinds.includes(e.kind ?? "zasada")) &&
+      (!s.tags || s.tags.some((t) => e.tags.includes(t))) &&
+      (!re || re.test(String(e.facts?.[s.fact] ?? "")))
+    );
+    if (!hits.length) fail(`${where}: pusta podgrupa`);
+    for (const e of hits) used.add(e.id);
+    if (s.children) checkSubgroups(`${cat}/${s.id}`, s.children, hits);
+  }
+  return pool.filter((e) => !used.has(e.id)).map((e) => e.id);
+}
+for (const [cat, list] of Object.entries(subgroups)) {
+  if (!catIds.has(cat)) fail(`subgroups.json: nieznana kategoria ${cat}`);
+  const rest = checkSubgroups(cat, list, entries.filter((e) => e.category === cat));
+  if (rest.length) list.push({ id: "pozostale", label: "Pozostałe", ids: rest });
+}
 
 // Zakładka „Do przejrzenia”: decyzje z data/review.json + wpisy z fragmentami ułożonymi przy konwersji.
 const review = readJson(join(DATA, "review.json"));
@@ -276,6 +316,7 @@ async function main() {
     entries: entries.map(({ _file, ...e }) => e),
     topics: Object.fromEntries(topics),
     taxonomy,
+    subgroups,
     review,
     crypto: cryptoMeta
   };

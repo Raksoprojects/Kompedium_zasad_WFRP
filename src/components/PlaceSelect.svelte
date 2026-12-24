@@ -27,5 +27,5 @@
 </select>
 
 <style>
-  .sel { max-width: 340px; }
+  .sel { max-width: 22rem; }
 </style>

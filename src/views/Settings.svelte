@@ -1,6 +1,7 @@
 <script lang="ts">
   import { app, lock, runSync, saveSyncConfig, setTheme, syncConfig, unlock, user } from "../lib/app.svelte";
   import { mergeStates, normalizeState } from "../lib/merge";
+  import { SCALE, setScale, setSide, SIDE, ui } from "../lib/ui.svelte";
 
   let pass = $state("");
   let remember = $state(true);
@@ -56,6 +57,7 @@
 
 <h1>⚙️ Ustawienia</h1>
 
+<div class="cards">
 <section class="card stack">
   <h2>🔐 Pełny tekst książek i synchronizacja</h2>
   {#if !app.data?.crypto}
@@ -81,6 +83,15 @@
     <button class="btn" aria-pressed={app.theme === "light"} onclick={() => setTheme("light")}>☀️ Jasny</button>
     <button class="btn" aria-pressed={app.theme === "dark"} onclick={() => setTheme("dark")}>🌙 Ciemny</button>
   </div>
+  <label class="stack">
+    <span>Rozmiar tekstu: <b>{Math.round(ui.scale * 100)}%</b> <span class="muted small">(osobno na każdym urządzeniu)</span></span>
+    <span class="row nowrap">
+      <button type="button" class="btn" aria-label="Mniejszy tekst" onclick={() => setScale(ui.scale - SCALE.step)}>A−</button>
+      <input class="range" type="range" min={SCALE.min} max={SCALE.max} step="0.05" value={ui.scale} aria-label="Rozmiar tekstu" onchange={(e) => setScale(e.currentTarget.valueAsNumber)} />
+      <button type="button" class="btn" aria-label="Większy tekst" onclick={() => setScale(ui.scale + SCALE.step)}>A+</button>
+    </span>
+  </label>
+  <button class="btn small" onclick={() => { setScale(1); setSide(SIDE.def); }}>Przywróć domyślny rozmiar tekstu i menu</button>
 </section>
 
 <section class="card stack">
@@ -117,11 +128,14 @@
     <label class="btn">Importuj <input type="file" accept="application/json" hidden onchange={importState} /></label>
   </div>
 </section>
+</div>
 
 <style>
-  section { margin-bottom: 1rem; }
+  .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr)); align-items: start; }
+  .nowrap { flex-wrap: nowrap; }
+  .range { flex: 1; min-width: 0; accent-color: var(--accent); }
   section h2 { margin: 0; }
-  .pw { max-width: 280px; }
-  .f { flex: 1; min-width: 140px; }
+  .pw { max-width: 18rem; }
+  .f { flex: 1; min-width: 9rem; }
   .warn { color: var(--warn); }
 </style>

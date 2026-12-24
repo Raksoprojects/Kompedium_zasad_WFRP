@@ -1,11 +1,12 @@
 // Globalny stan aplikacji (Svelte 5 runes): dane, trasa, stan użytkownika, klucz, synchronizacja.
 import type MiniSearch from "minisearch";
 import { deriveKey, loadKey, open, storeKey, verifyKey } from "./crypto";
-import { emptyState, normalizeState, type UserState } from "./merge";
+import { emptyState, mergeStates, normalizeState, type UserState } from "./merge";
 import { buildLinker, type Linker } from "./autolink";
 import { HISTORY_MAX, normHash, pushHistory, stepBack, stepForward, type NavStacks } from "./history";
 import { resolveTopic, type Policy } from "./resolve";
 import { buildEntryIndex, buildFullTextIndex, type EntryDoc, type SectionDoc } from "./search";
+import { parsePath } from "./subgroups";
 import { syncState, type SyncConfig } from "./sync";
 import type { DataIndex, Entry, FullTextSection, OriginalPart } from "./types";
 
@@ -59,6 +60,13 @@ window.addEventListener("hashchange", (ev) => {
 });
 export const go = (hash: string) => (location.hash = hash);
 
+/** Zapisuje filtry listy w adresie bez nowego kroku historii – „wstecz” wraca do tej samej listy. */
+export function replaceQuery(query: string): void {
+  const path = location.hash.split("?")[0] || "#/";
+  const next = query ? `${path}?${query}` : path;
+  if (next !== location.hash) history.replaceState(null, "", next);
+}
+
 function moveTo(s: NavStacks & { target?: string }) {
   if (s.target === undefined) return;
   nav.history = s.back;
@@ -93,11 +101,14 @@ export function historyLabel(hash: string): { icon: string; label: string } {
     case "szukaj":
       return { icon: "🔍", label: `„${new URLSearchParams(qs ?? "").get("q") ?? ""}”` };
     case "k": {
-      const c = d?.categories.find((x) => x.id === arg);
-      return { icon: c?.icon ?? "📂", label: c?.label ?? arg };
+      const at = d && parsePath(arg, d);
+      const c = d?.categories.find((x) => x.id === at?.cat);
+      return { icon: c?.icon ?? "📂", label: [c?.label ?? arg, ...(at?.chain.map((s) => s.label) ?? [])].join(" › ") };
     }
     case "tag":
       return { icon: "🏷️", label: arg ? `#${arg}` : "Tagi" };
+    case "filtr":
+      return { icon: "🔎", label: "Wszystkie wpisy" };
     case "miejsca":
       return { icon: "🗺️", label: d?.places.find((p) => p.id === arg)?.name ?? "Miejsca" };
     case "grupy":
@@ -329,19 +340,41 @@ export function saveSyncConfig(c: SyncConfig | null): void {
 }
 
 let syncing = false;
+let again = false;
+let lastSync = 0;
 export async function runSync(): Promise<void> {
   const c = syncConfig();
-  if (!c || !key || syncing || !navigator.onLine) return;
+  if (!c || !key) return;
+  if (!navigator.onLine) {
+    app.syncStatus = "Brak internetu – zmiany czekają na tym urządzeniu";
+    return;
+  }
+  if (syncing) {
+    again = true;
+    return;
+  }
   syncing = true;
   app.syncStatus = "Synchronizacja…";
   try {
     const merged = await syncState(c, key, $state.snapshot(user) as UserState);
-    Object.assign(user, merged);
+    // Zmiany zrobione w czasie wysyłania są nowsze niż to, co wróciło z chmury.
+    Object.assign(user, mergeStates(merged, $state.snapshot(user) as UserState));
     localStorage.setItem(LS_STATE, JSON.stringify(user));
+    lastSync = Date.now();
     app.syncStatus = `Zsynchronizowano ${new Date().toLocaleTimeString("pl-PL")}`;
   } catch (e) {
     app.syncStatus = `Błąd synchronizacji: ${(e as Error).message}`;
   } finally {
     syncing = false;
+    if (again) {
+      again = false;
+      void runSync();
+    }
   }
 }
+
+// Powrót do karty lub aplikacji i powrót internetu: pobierz zmiany z drugiego urządzenia.
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && Date.now() - lastSync > 30_000) void runSync();
+});
+window.addEventListener("online", () => void runSync());

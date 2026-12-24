@@ -83,7 +83,7 @@
   .between { justify-content: space-between; }
   .sits { margin: 0.6rem 0; }
   .sec { margin: 1.8rem 0 0.8rem; }
-  .tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .tiles { grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); }
   .tile { display: flex; flex-direction: column; gap: 0.2rem; color: var(--text); transition: border-color 0.15s, transform 0.15s; }
   .tile:hover { border-color: var(--accent); transform: translateY(-2px); text-decoration: none; }
   .big { font-size: 1.6rem; }

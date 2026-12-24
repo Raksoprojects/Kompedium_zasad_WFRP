@@ -1,8 +1,9 @@
 <script lang="ts">
-  import { app, loadData, route, setTheme, user } from "./lib/app.svelte";
-  import { sectionOf } from "./lib/resolve";
+  import { app, loadData, route, setTheme } from "./lib/app.svelte";
+  import { applyUi, SCALE, setScale, setSide, SIDE, toggleSide, ui } from "./lib/ui.svelte";
   import SearchPalette from "./components/SearchPalette.svelte";
   import BackNav from "./components/BackNav.svelte";
+  import SideNav from "./components/SideNav.svelte";
   import Start from "./views/Start.svelte";
   import CategoryView from "./views/CategoryView.svelte";
   import EntryView from "./views/EntryView.svelte";
@@ -18,7 +19,30 @@
   let paletteOpen = $state(false);
   let navOpen = $state(false);
 
+  applyUi();
   loadData();
+
+  // Zmiana szerokości menu: przeciąganie krawędzi albo strzałki na uchwycie.
+  const rem = () => parseFloat(getComputedStyle(document.documentElement).fontSize);
+  function dragSide(e: PointerEvent) {
+    e.preventDefault(); // bez zaznaczania tekstu podczas przeciągania
+    const grip = e.currentTarget as HTMLElement;
+    grip.setPointerCapture(e.pointerId);
+    const move = (m: PointerEvent) => setSide(m.clientX / rem());
+    const up = (m: PointerEvent) => {
+      if (m.type === "pointerup") move(m);
+      grip.removeEventListener("pointermove", move);
+      grip.removeEventListener("pointerup", up);
+      grip.removeEventListener("pointercancel", up);
+    };
+    grip.addEventListener("pointermove", move);
+    grip.addEventListener("pointerup", up);
+    grip.addEventListener("pointercancel", up);
+  }
+  function keySide(e: KeyboardEvent) {
+    if (e.key === "ArrowLeft") setSide(ui.side - 1);
+    else if (e.key === "ArrowRight") setSide(ui.side + 1);
+  }
 
   const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
   let prefersDark = $state(systemDark.matches);
@@ -43,69 +67,38 @@
     }
   }
 
-  const variantCount = $derived(
-    app.data ? Object.values(app.data.topics).filter((ids) => ids.length > 1).length : 0
-  );
-  const conflictCount = $derived(app.data?.entries.filter((e) => e.conflict).length ?? 0);
-  const reviewLeft = $derived(
-    app.data?.review.flatMap((g) => g.items).filter((i) => !user.reviewed[i.id]?.v).length ?? 0
-  );
   const quick = $derived(app.data?.categories.filter((c) => c.quick) ?? []);
-  /** Liczba wpisów głównej zakładki kategorii (mechanika starszych edycji i statystyki BN są osobno). */
-  const catCount = $derived.by(() => {
-    const n: Record<string, number> = {};
-    const d = app.data;
-    if (d) for (const e of d.entries) if (sectionOf(e, d) === "4ed") n[e.category] = (n[e.category] ?? 0) + 1;
-    return n;
-  });
-  const groupsOfCats = $derived(
-    app.data ? [...new Set(app.data.categories.map((c) => c.group))] : []
-  );
-  const ctxActive = $derived(Boolean(user.context.v.place || user.context.v.tags.length));
 </script>
 
 <svelte:window onkeydown={onKey} />
 
-<div class="shell">
+<div class="shell" class:noside={ui.sideHidden}>
   <header class="top">
     <button class="icon only-mobile" aria-label="Menu" onclick={() => (navOpen = !navOpen)}>☰</button>
+    <button class="icon only-desktop" aria-label="Pokaż lub ukryj menu boczne" title="Pokaż lub ukryj menu boczne" aria-pressed={!ui.sideHidden} onclick={toggleSide}>☰</button>
     <a href="#/" class="brand"><span class="logo">⚜</span> Kompendium <span class="muted">WFRP 4ed</span></a>
     <BackNav />
     <button class="search-btn" onclick={() => (paletteOpen = true)}>
       <span>🔍 Szukaj zasad, miejsc, tagów…</span><kbd>Ctrl K</kbd>
     </button>
+    <span class="zoom" role="group" aria-label="Rozmiar tekstu">
+      <button class="icon" title="Mniejszy tekst" aria-label="Mniejszy tekst" disabled={ui.scale <= SCALE.min} onclick={() => setScale(ui.scale - SCALE.step)}>A−</button>
+      <button class="pct small muted" title="Przywróć 100%" onclick={() => setScale(1)}>{Math.round(ui.scale * 100)}%</button>
+      <button class="icon" title="Większy tekst" aria-label="Większy tekst" disabled={ui.scale >= SCALE.max} onclick={() => setScale(ui.scale + SCALE.step)}>A+</button>
+    </span>
     <button class="icon" title="Motyw jasny/ciemny" aria-label="Przełącz motyw" onclick={() => setTheme(dark ? "light" : "dark")}>
       {dark ? "☀️" : "🌙"}
     </button>
   </header>
 
-  <nav class="side" class:open={navOpen}>
-    <a href="#/" class:active={route.view === "start"}>🏠 Start {#if ctxActive}<span class="dot" title="Aktywny kontekst sesji"></span>{/if}</a>
-    <a href="#/warianty" class:active={route.view === "warianty"}>
-      ⚖️ Warianty zasad {#if variantCount}<span class="count">{variantCount}</span>{/if}
-    </a>
-    <a href="#/konflikty" class:active={route.view === "konflikty"}>
-      ⚠️ Konflikty {#if conflictCount}<span class="count">{conflictCount}</span>{/if}
-    </a>
-    <a href="#/miejsca" class:active={route.view === "miejsca"}>🗺️ Miejsca</a>
-    <a href="#/grupy" class:active={route.view === "grupy"}>🛡️ Grupy i kulty</a>
-    <a href="#/tag/" class:active={route.view === "tag"}>🏷️ Tagi</a>
-    {#each groupsOfCats as g (g)}
-      <div class="nav-head">{g}</div>
-      {#each app.data?.categories.filter((c) => c.group === g) ?? [] as c (c.id)}
-        <a href="#/k/{c.id}" class:active={route.view === "k" && route.arg === c.id}>
-          <span class="ic">{c.icon}</span> {c.label}
-          <span class="n">{catCount[c.id] ?? ""}</span>
-        </a>
-      {/each}
-    {/each}
-    <div class="nav-head">Aplikacja</div>
-    <a href="#/przeglad" class:active={route.view === "przeglad"}>
-      📝 Do przejrzenia {#if reviewLeft}<span class="count">{reviewLeft}</span>{/if}
-    </a>
-    <a href="#/zrodla" class:active={route.view === "zrodla"}>📚 Źródła</a>
-    <a href="#/ustawienia" class:active={route.view === "ustawienia"}>⚙️ Ustawienia {app.unlocked ? "🔓" : "🔒"}</a>
-  </nav>
+  <nav class="side" class:open={navOpen} aria-label="Menu główne"><SideNav /></nav>
+  <!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_no_noninteractive_element_interactions -->
+  <div
+    class="grip" role="separator" aria-orientation="vertical" aria-label="Szerokość menu" tabindex="0"
+    aria-valuenow={ui.side} aria-valuemin={SIDE.min} aria-valuemax={SIDE.max}
+    title="Przeciągnij, żeby zmienić szerokość menu. Dwuklik przywraca domyślną."
+    onpointerdown={dragSide} onkeydown={keySide} ondblclick={() => setSide(SIDE.def)}
+  ></div>
   {#if navOpen}<button class="scrim" aria-label="Zamknij menu" onclick={() => (navOpen = false)}></button>{/if}
 
   <main>
@@ -116,7 +109,7 @@
     {:else if route.view === "start"}
       <Start />
     {:else if route.view === "k"}
-      <CategoryView id={route.arg} />
+      <CategoryView path={route.arg} />
     {:else if route.view === "e"}
       <EntryView id={route.arg} />
     {:else if route.view === "szukaj"}
@@ -127,6 +120,8 @@
       <GroupView id={route.arg} />
     {:else if route.view === "tag"}
       <TagView tag={route.arg} />
+    {:else if route.view === "filtr"}
+      <TagView all />
     {:else if route.view === "warianty" || route.view === "konflikty"}
       <Conflicts mode={route.view} />
     {:else if route.view === "przeglad"}
@@ -157,15 +152,16 @@
 <style>
   .shell {
     display: grid;
-    grid-template-columns: var(--sidebar) 1fr;
+    grid-template-columns: var(--sidebar) minmax(0, 1fr);
+    position: relative;
     grid-template-rows: auto 1fr;
     min-height: 100vh;
   }
   .top {
     grid-column: 1 / -1;
-    position: sticky; top: 0; z-index: 20;
+    position: sticky; top: 0; z-index: 20; height: var(--top);
     display: flex; align-items: center; gap: 0.8rem;
-    padding: 0.6rem 1rem;
+    padding: 0 1rem;
     background: color-mix(in srgb, var(--bg) 85%, transparent);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--border);
@@ -174,7 +170,7 @@
   .brand:hover { text-decoration: none; }
   .logo { color: var(--accent); }
   .search-btn {
-    flex: 1; min-width: 0; max-width: 560px; margin-left: auto;
+    flex: 1; min-width: 0; max-width: 42rem; margin-left: auto;
     display: flex; justify-content: space-between; align-items: center;
     padding: 0.5em 0.8em; border-radius: 999px;
     border: 1px solid var(--border); background: var(--surface); color: var(--muted);
@@ -186,23 +182,23 @@
   .icon:hover { background: var(--surface-2); }
 
   .side {
-    position: sticky; top: 57px; align-self: start;
-    height: calc(100vh - 57px); overflow-y: auto;
+    position: sticky; top: var(--top); align-self: start;
+    height: calc(100vh - var(--top)); overflow-y: auto; overflow-x: hidden; scrollbar-width: thin;
     padding: 0.8rem 0.6rem 2rem; border-right: 1px solid var(--border);
   }
-  .side a {
-    display: flex; align-items: center; gap: 0.5em;
-    padding: 0.32em 0.7em; border-radius: 8px; color: var(--text); font-size: 0.95em;
+  .noside .side, .noside .grip { display: none; }
+  .grip {
+    position: fixed; top: var(--top); bottom: 0; left: calc(var(--sidebar) - 4px); width: 8px; z-index: 15;
+    cursor: col-resize; touch-action: none;
   }
-  .side a:hover { background: var(--surface-2); text-decoration: none; }
-  .side a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
-  .ic { width: 1.3em; text-align: center; }
-  .n { margin-left: auto; color: var(--muted); font-size: 0.8em; }
-  .count { margin-left: auto; background: var(--accent); color: var(--accent-text); border-radius: 999px; font-size: 0.75em; padding: 0 0.5em; }
-  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin-left: auto; }
-  .nav-head { margin: 1rem 0.7rem 0.3rem; font-size: 0.75em; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+  .grip:hover, .grip:focus-visible { background: color-mix(in srgb, var(--accent) 35%, transparent); outline: none; }
+  .zoom { display: inline-flex; align-items: center; }
+  .zoom .icon { font-size: 1rem; font-weight: 600; }
+  .zoom .icon:disabled { opacity: 0.35; cursor: default; }
+  .pct { background: none; border: none; padding: 0; min-width: 2.9rem; text-align: center; }
 
-  main { padding: 1.5rem clamp(1rem, 3vw, 2.5rem) 5rem; max-width: 980px; width: 100%; min-width: 0; }
+  main { padding: 1.5rem clamp(1rem, 3vw, 2.5rem) 5rem; width: 100%; min-width: 0; container-type: inline-size; }
+  .noside main { grid-column: 1 / -1; }
 
   .only-mobile { display: none; }
   .tabs {
@@ -220,17 +216,22 @@
   .scrim { display: none; }
 
   @media (max-width: 860px) {
+    .only-desktop, .grip, .zoom { display: none; }
+    .noside .side { display: block; }
     .shell { grid-template-columns: minmax(0, 1fr); }
     .search-btn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     main { padding-bottom: 6rem; }
     .only-mobile { display: flex; }
     .brand .muted, kbd { display: none; }
+    .top { gap: 0.5rem; }
     .side {
-      position: fixed; top: 0; left: 0; bottom: 0; z-index: 40; width: 280px; height: 100vh;
+      position: fixed; top: 0; left: 0; bottom: 0; z-index: 40; width: min(21rem, 88vw); height: 100vh;
       background: var(--surface); transform: translateX(-100%); transition: transform 0.2s ease;
       box-shadow: var(--shadow);
     }
     .side.open { transform: none; }
     .scrim { display: block; position: fixed; inset: 0; z-index: 30; background: rgb(0 0 0 / 0.35); border: none; }
   }
+  /* Telefon: szukanie jest w dolnym pasku. */
+  @media (max-width: 560px) { .search-btn { visibility: hidden; padding: 0; } }
 </style>

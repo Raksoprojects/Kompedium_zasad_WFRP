@@ -114,6 +114,8 @@
     </div>
   {/if}
 
+  <div class="cols">
+  <div class="text">
   {#if hidden}
     <div class="banner warn gap">
       🔒 <b>Spoiler.</b> {adventure ? `Ten wpis zdradza fabułę przygody „${adventure}”.` : "Ten wpis zdradza sekrety przeznaczone dla MG."}
@@ -157,6 +159,8 @@
     {/if}
   </section>
 
+  </div>
+  <aside class="info">
   <section class="gap">
     <h3>Źródła</h3>
     <ul class="refs">
@@ -227,10 +231,15 @@
       oninput={(e) => onNote(e.currentTarget.value)}
     ></textarea>
   </section>
+  </aside>
+  </div>
 {/if}
 
 <style>
   .crumbs { margin-bottom: 0.4rem; }
+  /* Komputer: treść obok kolumny ze źródłami, tagami i notatkami. Telefon: wszystko pod sobą. */
+  .cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem); gap: 0 1.8rem; align-items: start; }
+  @container (max-width: 56rem) { .cols { grid-template-columns: minmax(0, 1fr); } }
   .head { justify-content: space-between; flex-wrap: nowrap; align-items: flex-start; }
   .head h1 { margin: 0; }
   .star { font-size: 1.6rem; background: none; border: none; color: var(--muted); line-height: 1; }
@@ -242,7 +251,7 @@
   .refs { list-style: none; padding: 0; margin: 0; }
   .refs li { padding: 0.35rem 0; }
   .path { word-break: break-all; }
-  .variants { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); margin-bottom: 0.6rem; }
+  .variants { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); margin-bottom: 0.6rem; }
   .variant { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.7rem; }
   .variant.current { border-color: var(--accent); }
   .note { resize: vertical; }

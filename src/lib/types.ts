@@ -96,6 +96,22 @@ export interface Taxonomy {
   tagFacet: Record<string, string>;
   /** Tagi fasety „sytuacja” w kolejności ze słownika. */
   situations: string[];
+  /** Drugi zapis tagu -> tag właściwy (stare odnośniki). */
+  aliases: Record<string, string>;
+}
+
+/** Podgrupa kategorii w menu; warunki łączą się przez „i”, wartości w warunku przez „lub”. */
+export interface Subgroup {
+  id: string;
+  label: string;
+  kinds?: string[];
+  tags?: string[];
+  /** Nazwa faktu wpisu i wzorzec jego wartości. */
+  fact?: string;
+  match?: string;
+  /** Podgrupa „Pozostałe” (dopisywana przez build): wpisy spoza innych podgrup kategorii. */
+  ids?: string[];
+  children?: Subgroup[];
 }
 
 export interface CryptoMeta {
@@ -127,6 +143,8 @@ export interface DataIndex {
   entries: Entry[];
   topics: Record<string, string[]>;
   taxonomy: Taxonomy;
+  /** Id kategorii -> podgrupy. */
+  subgroups: Record<string, Subgroup[]>;
   review: ReviewGroup[];
   crypto: CryptoMeta | null;
 }

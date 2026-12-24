@@ -2,6 +2,8 @@
 
 Kompendium zasad i wiedzy do Warhammer Fantasy Roleplay 4 ed. – aplikacja webowa (PWA) działająca na komputerze i telefonie, także offline.
 
+- Menu boczne z podgrupami (np. Magia › Magia tajemna › Ogień), szerokość zmieniana przeciąganiem krawędzi; rozmiar tekstu A−/A+; osobny układ na komputer i telefon.
+- Filtry list: słowa kluczowe, wiele tagów naraz (wszystkie albo dowolny), rodzaj wpisu, źródło; wybór zapisany w adresie.
 - Szybkie zasady (walka, ruch i pościg, urazy i leczenie, choroby, zakupy…), wyszukiwanie (Ctrl+K), tagi, miejsca i grupy.
 - Kontekst sesji: wybierz miejsce i sytuację, a aplikacja pokaże zasady, które mogą mieć zastosowanie.
 - Warianty i konflikty: ta sama zasada z kilku źródeł obok siebie; polityka dla wszystkich naraz i wybór per temat.
@@ -61,6 +63,8 @@ Zmiana hasła = usuń `data/crypto.json`, zmień `.env.local`, uruchom `npm run 
 |---|---|
 | `data/sources.json` | rejestr źródeł: id, plik, poziom (tier), język, tłumaczenie |
 | `data/categories.json` | kategorie i szybkie zasady |
+| `data/subgroups.json` | podgrupy kategorii w menu (warunki: forma, tagi, fakt); wpisy spoza podgrup trafiają do „Pozostałe” |
+| `data/tags.json` | słownik tagów wg grup, `aliases` (drugi zapis tagu) i `derived` (tagi dopisywane przez build, np. z Tradycji zaklęcia) |
 | `data/places.json`, `data/groups.json` | hierarchia miejsc oraz grupy/kulty |
 | `data/entries/*.json` | wpisy: skrót (markdown), tagi, miejsca, grupy, `refs` (źródło, strona, znaczniki `from`/`to` do wycięcia oryginału), `topic` (warianty), `conflict` |
 

@@ -108,7 +108,7 @@
   .bar h2 { margin: 0; }
   .between { justify-content: space-between; }
   .topic { margin-bottom: 1rem; }
-  .cols { display: grid; gap: 0.7rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 0.5rem; }
+  .cols { display: grid; gap: 0.7rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); margin-top: 0.5rem; }
   .variant {
     display: block; padding: 0.7rem; border: 1px solid var(--border); border-radius: 8px; cursor: pointer;
     background: var(--surface-2);

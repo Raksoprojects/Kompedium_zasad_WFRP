@@ -1,104 +1,53 @@
 <script lang="ts">
-  import { app, isSuperseded } from "../lib/app.svelte";
-  import { entryTier } from "../lib/resolve";
-  import { fold } from "../lib/fold";
-  import EntryList from "../components/EntryList.svelte";
+  import { app, route } from "../lib/app.svelte";
+  import { inSubgroup, parsePath } from "../lib/subgroups";
+  import Browser from "../components/Browser.svelte";
 
-  let { id }: { id: string } = $props();
-  let showAll = $state(false);
-  let tagFilter = $state<string | null>(null);
-  let kindFilter = $state<string | null>(null);
-  let text = $state("");
-  let moreTags = $state(false);
+  /** Ścieżka z adresu: kategoria albo kategoria/podgrupa/podgrupa. */
+  let { path }: { path: string } = $props();
 
-  $effect(() => {
-    void id;
-    tagFilter = kindFilter = null;
-    text = "";
-  });
-
-  const TAGS_SHOWN = 24;
   const data = $derived(app.data!);
-  const cat = $derived(data.categories.find((c) => c.id === id));
+  const at = $derived(parsePath(path, data));
+  const cat = $derived(data.categories.find((c) => c.id === at.cat));
+  const sub = $derived(at.chain[at.chain.length - 1]);
   // Najpierw zasady i tabele, potem katalog (talenty, mutacje…); w grupie kolejność z plików danych (jak w podręczniku).
   const isRule = (k?: string) => !k || k === "zasada" || k === "tabela";
   const all = $derived(
     data.entries
-      .filter((e) => e.category === id)
+      .filter((e) => e.category === at.cat && at.chain.every((s) => inSubgroup(e, s)))
       .map((e, i) => ({ e, i }))
       .sort((a, b) => Number(!isRule(a.e.kind)) - Number(!isRule(b.e.kind)) || a.i - b.i)
       .map((x) => x.e)
   );
-  const hidden = $derived(all.filter(isSuperseded).length);
-  /** Tagi wg częstości; sytuacja i typ przed tematami. */
-  const tags = $derived.by(() => {
-    const n = new Map<string, number>();
-    for (const e of all) for (const t of e.tags ?? []) n.set(t, (n.get(t) ?? 0) + 1);
-    const rank = (t: string) => (data.taxonomy.tagFacet[t] === "temat" ? 1 : 0);
-    return [...n].filter(([, c]) => c < all.length).sort((a, b) => rank(a[0]) - rank(b[0]) || b[1] - a[1]).map(([t]) => t);
-  });
-  const kinds = $derived([...new Set(all.map((e) => e.kind ?? "zasada"))]);
-  const list = $derived(
-    all
-      .filter((e) => showAll || !isSuperseded(e))
-      .filter((e) => !tagFilter || e.tags?.includes(tagFilter))
-      .filter((e) => !kindFilter || (e.kind ?? "zasada") === kindFilter)
-      .filter((e) => !text || fold(e.title).includes(fold(text)))
-  );
-  const tierCounts = $derived(
-    Object.entries(
-      all.reduce<Record<string, number>>((acc, e) => {
-        const t = entryTier(e, data);
-        acc[t] = (acc[t] ?? 0) + 1;
-        return acc;
-      }, {})
-    )
-  );
+  /** Podgrupy niższego poziomu, a gdy ich nie ma – rodzeństwo bieżącej. */
+  const nextLevel = $derived(sub ? (sub.children ?? []) : (data.subgroups[at.cat] ?? []));
+  const base = $derived([at.cat, ...at.chain.map((s) => s.id)].join("/"));
 </script>
 
 {#if !cat}
   <p>Nieznana kategoria.</p>
 {:else}
-  <h1>{cat.icon} {cat.label}</h1>
-  <p class="muted">{cat.desc}</p>
-
-  {#if all.length === 0}
-    <div class="banner">Ta kategoria jest jeszcze w opracowaniu. Pełny tekst źródeł możesz już przeszukiwać po odblokowaniu oryginałów.</div>
-  {:else}
-    <div class="row bar">
-      <input class="input filter" placeholder="Filtruj po nazwie…" bind:value={text} />
-      <span class="muted small">{list.length} / {all.length}</span>
-      {#each tierCounts as [t, n] (t)}<span class="muted small">{data.tiers[t as keyof typeof data.tiers]?.label}: {n}</span>{/each}
-      {#if hidden}
-        <button class="btn small" aria-pressed={showAll} onclick={() => (showAll = !showAll)}>
-          {showAll ? "Ukryj" : "Pokaż"} zastąpione warianty ({hidden})
-        </button>
-      {/if}
-    </div>
-    {#if kinds.length > 1}
-      <div class="row tags">
-        {#each kinds as k (k)}
-          <button class="chip kind" class:on={kindFilter === k} onclick={() => (kindFilter = kindFilter === k ? null : k)}>
-            {data.taxonomy.kinds[k] ?? k}
-          </button>
-        {/each}
-      </div>
-    {/if}
-    <div class="row tags">
-      {#each moreTags ? tags : tags.slice(0, TAGS_SHOWN) as t (t)}
-        <button class="chip" class:on={tagFilter === t} onclick={() => (tagFilter = tagFilter === t ? null : t)}>{t}</button>
+  {#if sub}
+    <p class="crumbs small muted">
+      <a href="#/k/{cat.id}">{cat.icon} {cat.label}</a>
+      {#each at.chain.slice(0, -1) as s, i (s.id)}
+        › <a href="#/k/{[cat.id, ...at.chain.slice(0, i + 1).map((x) => x.id)].join('/')}">{s.label}</a>
       {/each}
-      {#if tags.length > TAGS_SHOWN}
-        <button class="chip" onclick={() => (moreTags = !moreTags)}>{moreTags ? "mniej" : `+${tags.length - TAGS_SHOWN} tagów`}</button>
-      {/if}
-    </div>
-    {#key id}<EntryList entries={list} compact={false} min={270} />{/key}
+    </p>
   {/if}
+  <h1>{cat.icon} {sub?.label ?? cat.label}</h1>
+  {#if !sub}<p class="muted">{cat.desc}</p>{/if}
+  {#if nextLevel.length}
+    <nav class="row subs" aria-label="Podgrupy">
+      {#each nextLevel as s (s.id)}<a class="btn small" href="#/k/{base}/{s.id}">{s.label}</a>{/each}
+    </nav>
+  {/if}
+  {#key `${path}?${route.query}`}<Browser entries={all} />{/key}
 {/if}
 
 <style>
-  .bar { margin: 0.5rem 0; gap: 1rem; }
-  .filter { max-width: 260px; }
-  .tags { margin: 0.5rem 0; gap: 0.35rem; }
-  .kind { color: var(--accent); }
+  .crumbs { margin: 0 0 0.3rem; }
+  .subs { gap: 0.4rem; margin-bottom: 0.8rem; }
+  .subs a { color: var(--text); }
+  .subs a:hover { text-decoration: none; }
 </style>

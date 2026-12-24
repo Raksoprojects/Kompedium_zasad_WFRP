@@ -2,6 +2,7 @@
   import { app, byId, fullTextAvailable, go, loadFullText, searchEntries, searchFullText, sectionText } from "../lib/app.svelte";
   import { snippet } from "../lib/search";
   import { adventureOf, bySection } from "../lib/resolve";
+  import Browser from "../components/Browser.svelte";
   import EntryCard from "../components/EntryCard.svelte";
   import type { Entry } from "../lib/types";
 
@@ -29,6 +30,8 @@
     return [...m.entries()];
   });
   const advCount = $derived(byAdventure.reduce((n, [, l]) => n + l.length, 0));
+
+  let filtering = $state(false);
 
   // Pełny tekst: domyślnie źródła kanoniczne; fanowskie na życzenie.
   let includeFan = $state(false);
@@ -67,6 +70,12 @@
   <button class="btn primary">Szukaj</button>
 </form>
 
+{#if entries.length > 1}
+  <p><button class="btn small" aria-pressed={filtering} onclick={() => (filtering = !filtering)}>☷ {filtering ? "Wróć do podziału na grupy" : `Filtruj wyniki (${entries.length})`}</button></p>
+{/if}
+{#if filtering}
+  {#key q}<Browser {entries} persist={false} />{/key}
+{:else}
 <h2 class="sec">Zasady 4 ed. i wiedza o świecie <span class="muted small">({general.length})</span></h2>
 {#if general.length}
   <div class="grid list">{#each general as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
@@ -87,6 +96,8 @@
     <h3 class="sub">{name} <span class="muted small">({list.length})</span></h3>
     <div class="grid list">{#each list as e (e.id)}<EntryCard entry={e} compact />{/each}</div>
   {/each}
+{/if}
+
 {/if}
 
 <h2 class="sec">Pełny tekst źródeł</h2>
@@ -121,7 +132,7 @@
   .sec.old { border-top: 2px solid var(--border); padding-top: 0.8rem; }
   .sec.adv { color: var(--t-przygoda); border-top: 2px solid var(--t-przygoda); padding-top: 0.8rem; }
   .sub { margin: 1rem 0 0.5rem; font-size: 1rem; }
-  .list { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
   .ft { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
   .hit { background: none; border: none; padding: 0; text-align: left; display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: baseline; }
   .orig { margin-top: 0.5rem; max-height: 50vh; overflow-y: auto; }

@@ -1,0 +1,239 @@
+{
+  "walka": [
+    {"id":"bitwy","label":"Bitwy i oblężenia","tags":["bitwa","oblężenie"]},
+    {"id":"przewaga","label":"Przewaga","tags":["przewaga","grupowa przewaga","pula przewagi"]},
+    {"id":"dystans","label":"Walka dystansowa i broń prochowa","tags":["walka dystansowa","broń prochowa"]},
+    {"id":"konna","label":"Walka konna","tags":["walka konna","jeździectwo"]},
+    {"id":"taniec","label":"Taniec mieczy","tags":["taniec mieczy"]},
+    {"id":"opcje","label":"Zasady opcjonalne i domowe","tags":["zasada opcjonalna","zasady domowe"]},
+    {"id":"tabele","label":"Tabele","kinds":["tabela"]}
+  ],
+  "urazy": [
+    {"id":"krytyczne","label":"Rany krytyczne","tags":["rany krytyczne"]},
+    {"id":"leczenie","label":"Leczenie i chirurgia","tags":["rany i leczenie","chirurgia","lekarz","cyrulik"]},
+    {"id":"zasady","label":"Zasady","kinds":["zasada"]},
+    {"id":"tabele","label":"Tabele","kinds":["tabela"]}
+  ],
+  "choroby": [
+    {"id":"choroby","label":"Choroby","kinds":["choroba"]},
+    {"id":"objawy","label":"Objawy","kinds":["objaw"]},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela","lore"]}
+  ],
+  "psychologia": [
+    {"id":"zaburzenia","label":"Zaburzenia psychiczne","kinds":["zaburzenie"]},
+    {"id":"stres","label":"Stres","tags":["stres"]},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]}
+  ],
+  "zepsucie": [
+    {"id":"fizyczne","label":"Mutacje fizyczne","tags":["mutacja fizyczna"]},
+    {"id":"psychiczne","label":"Mutacje psychiczne","tags":["mutacja psychiczna"]},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]}
+  ],
+  "mg": [
+    {"id":"przygody","label":"Przygody i kampanie","kinds":["przygoda"]},
+    {"id":"zaczepki","label":"Zaczepki przygód","tags":["zaczepki przygód"]},
+    {"id":"porady","label":"Porady i prowadzenie gry","kinds":["zasada","lore"],"tags":["porady mg","prowadzenie gry","odgrywanie"]},
+    {"id":"pulapki","label":"Pułapki","tags":["pułapki"]},
+    {"id":"sledztwo","label":"Śledztwa i intrygi","tags":["śledztwo","intryga","dwór i intryga"]},
+    {"id":"tabele","label":"Tabele losowe","kinds":["tabela"]}
+  ],
+  "podroze": [
+    {"id":"zajecia","label":"Zajęcia w podróży","kinds":["zajecie"]},
+    {"id":"wodna","label":"Podróż wodna","tags":["podróż wodna","żeglarstwo","okręty"]},
+    {"id":"pogoda","label":"Pogoda","tags":["pogoda"]},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]}
+  ],
+  "zakupy": [
+    {"id":"cenniki","label":"Cenniki","tags":["cennik","ceny"]},
+    {"id":"dostepnosc","label":"Dostępność i targowanie","tags":["dostępność","targowanie","wycena"]},
+    {"id":"handel","label":"Handel i ekonomia","tags":["handel","ekonomia"]},
+    {"id":"najmici","label":"Najmici","tags":["najmici","najemnicy"]},
+    {"id":"zasady","label":"Zasady","kinds":["zasada"]}
+  ],
+  "wyposazenie": [
+    {"id":"bron-biala","label":"Broń biała","kinds":["bron"],"tags":["broń biała"]},
+    {"id":"bron-zasiegowa","label":"Broń zasięgowa","kinds":["bron"],"tags":["broń zasięgowa"]},
+    {"id":"prochowa","label":"Broń prochowa","kinds":["bron"],"tags":["broń prochowa"]},
+    {"id":"amunicja","label":"Amunicja","kinds":["bron","przedmiot"],"tags":["amunicja"]},
+    {"id":"pancerze","label":"Pancerze i tarcze","kinds":["pancerz"]},
+    {"id":"cechy","label":"Zalety i wady oręża i pancerza","kinds":["cecha-broni","cecha-pancerza","cecha-przedmiotu"]},
+    {"id":"przedmioty","label":"Przedmioty","kinds":["przedmiot"]},
+    {"id":"magiczne","label":"Artefakty i magiczna broń","kinds":["artefakt","bron","pancerz"],"tags":["artefakty","magiczna broń","przeklęte przedmioty"]},
+    {"id":"mikstury","label":"Mikstury i alchemia","tags":["mikstury","alchemia","maści"]},
+    {"id":"ziola","label":"Zioła i narkotyki","tags":["zioła","narkotyki","używki"]},
+    {"id":"trucizny","label":"Trucizny i odtrutki","tags":["trucizna","odtrutki"]},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]}
+  ],
+  "pomiedzy": [
+    {"id":"zajecia","label":"Zajęcia","kinds":["zajecie"]},
+    {"id":"wydarzenia","label":"Wydarzenia","kinds":["wydarzenie"]},
+    {"id":"gry","label":"Gry i sport","tags":["gry karczemne","gry planszowe","gry","sport","hazard"]},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]}
+  ],
+  "magia": [
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]},
+    {"id":"prosta","label":"Magia prosta","kinds":["zaklecie"],"tags":["magia prosta"]},
+    {"id":"tajemna","label":"Magia tajemna","kinds":["zaklecie"],"tags":["magia tajemna"],"children":[
+      {"id":"ogolna","label":"Zaklęcia tajemne wspólne","kinds":["zaklecie"],"fact":"Tradycja","match":"^Magia (Tajemna|powszechna)|[Zz]aklęci[ae] [Tt]ajemne"},
+      {"id":"cienie","label":"Cienie (Ulgu)","kinds":["zaklecie"],"tags":["ulgu"]},
+      {"id":"metal","label":"Metal (Chamon)","kinds":["zaklecie"],"tags":["chamon"]},
+      {"id":"niebiosa","label":"Niebiosa (Azyr)","kinds":["zaklecie"],"tags":["azyr"]},
+      {"id":"ogien","label":"Ogień (Aqshy)","kinds":["zaklecie"],"tags":["aqshy"]},
+      {"id":"smierc","label":"Śmierć (Shyish)","kinds":["zaklecie"],"tags":["shyish"]},
+      {"id":"swiatlo","label":"Światło (Hysh)","kinds":["zaklecie"],"tags":["hysh"]},
+      {"id":"zwierzeta","label":"Zwierzęta (Ghur)","kinds":["zaklecie"],"tags":["ghur"]},
+      {"id":"zycie","label":"Życie (Ghyran)","kinds":["zaklecie"],"tags":["ghyran"]}
+    ]},
+    {"id":"chaos","label":"Magia Chaosu","kinds":["zaklecie"],"tags":["magia chaosu"],"children":[
+      {"id":"hashut","label":"Hashut","kinds":["zaklecie"],"tags":["hashut"]},
+      {"id":"nurgle","label":"Nurgle","kinds":["zaklecie"],"tags":["nurgle"]},
+      {"id":"slaanesh","label":"Slaanesh","kinds":["zaklecie"],"tags":["slaanesh"]},
+      {"id":"tzeentch","label":"Tzeentch","kinds":["zaklecie"],"tags":["tzeentch"]}
+    ]},
+    {"id":"nekromancja","label":"Nekromancja","kinds":["zaklecie"],"tags":["nekromancja"]},
+    {"id":"demonologia","label":"Demonologia","kinds":["zaklecie"],"tags":["demonologia"]},
+    {"id":"mroczna","label":"Mroczna magia","kinds":["zaklecie"],"tags":["mroczna magia"]},
+    {"id":"wysoka","label":"Wysoka magia","kinds":["zaklecie"],"tags":["wysoka magia"]},
+    {"id":"elfy","label":"Magia elfów","kinds":["zaklecie"],"tags":["elfy"]},
+    {"id":"guslarstwo","label":"Guślarstwo i czarownictwo","kinds":["zaklecie"],"tags":["guślarstwo","czarownictwo"]},
+    {"id":"druidzi","label":"Magia druidów i pór roku","kinds":["zaklecie"],"tags":["magia druidów"]},
+    {"id":"elementalizm","label":"Elementalizm","kinds":["zaklecie"],"tags":["elementalizm"]},
+    {"id":"lod","label":"Magia lodu","kinds":["zaklecie"],"tags":["magia lodu"]},
+    {"id":"dzinny","label":"Magia dżinów","kinds":["zaklecie"],"tags":["magia dżinów"]},
+    {"id":"szamani","label":"Magia szamanów i istot","kinds":["zaklecie"],"fact":"Tradycja","match":"Szama|mokradeł|Puchacz"},
+    {"id":"skaveni","label":"Magia skavenów","kinds":["zaklecie"],"tags":["magia skavenów"]},
+    {"id":"zielonoskorzy","label":"Magia zielonoskórych","kinds":["zaklecie"],"tags":["magia zielonoskórych"]},
+    {"id":"ogry","label":"Magia ogrów","kinds":["zaklecie"],"tags":["magia ogrów"]},
+    {"id":"runy","label":"Runy","kinds":["runa"]},
+    {"id":"rytualy","label":"Rytuały","kinds":["rytual"]},
+    {"id":"artefakty","label":"Artefakty i przedmioty","kinds":["artefakt","przedmiot"]},
+    {"id":"mikstury","label":"Mikstury","kinds":["mikstura"]},
+    {"id":"wiedza","label":"Wiedza, kolegia i czarodzieje","kinds":["lore","miejsce","organizacja","bn","przygoda"]}
+  ],
+  "religia": [
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]},
+    {"id":"cuda","label":"Cuda","kinds":["cud"],"children":[
+      {"id":"manann","label":"Manann","kinds":["cud"],"tags":["manann"]},
+      {"id":"morr","label":"Morr","kinds":["cud"],"tags":["morr"]},
+      {"id":"myrmidia","label":"Myrmidia","kinds":["cud"],"tags":["myrmidia"]},
+      {"id":"ranald","label":"Ranald","kinds":["cud"],"tags":["ranald"]},
+      {"id":"rhya","label":"Rhya","kinds":["cud"],"tags":["rhya"]},
+      {"id":"shallya","label":"Shallya","kinds":["cud"],"tags":["shallya"]},
+      {"id":"sigmar","label":"Sigmar","kinds":["cud"],"tags":["sigmar"]},
+      {"id":"taal","label":"Taal","kinds":["cud"],"tags":["taal"]},
+      {"id":"ulryk","label":"Ulryk","kinds":["cud"],"tags":["ulryk"]},
+      {"id":"verena","label":"Verena","kinds":["cud"],"tags":["verena"]}
+    ]},
+    {"id":"blogoslawienstwa","label":"Błogosławieństwa","kinds":["blogoslawienstwo"]},
+    {"id":"bostwa","label":"Wszystko o bóstwie","tags":["manann","morr","myrmidia","ranald","rhya","shallya","sigmar","taal","ulryk","verena"],"children":[
+      {"id":"manann","label":"Manann","tags":["manann"]},
+      {"id":"morr","label":"Morr","tags":["morr"]},
+      {"id":"myrmidia","label":"Myrmidia","tags":["myrmidia"]},
+      {"id":"ranald","label":"Ranald","tags":["ranald"]},
+      {"id":"rhya","label":"Rhya","tags":["rhya"]},
+      {"id":"shallya","label":"Shallya","tags":["shallya"]},
+      {"id":"sigmar","label":"Sigmar","tags":["sigmar"]},
+      {"id":"taal","label":"Taal","tags":["taal"]},
+      {"id":"ulryk","label":"Ulryk","tags":["ulryk"]},
+      {"id":"verena","label":"Verena","tags":["verena"]}
+    ]},
+    {"id":"kulty","label":"Kulty i zakony","kinds":["kult","organizacja"]},
+    {"id":"mroczni","label":"Mroczni Bogowie i kultyści","tags":["chaos","kultyści","nurgle","slaanesh","tzeentch","khorne"]},
+    {"id":"wiedza","label":"Wiedza i obyczaje","kinds":["lore"]},
+    {"id":"miejsca","label":"Święte miejsca","kinds":["miejsce"]}
+  ],
+  "postac": [
+    {"id":"rasy","label":"Rasy","tags":["rasy i ludy"]},
+    {"id":"znaki","label":"Znaki gwiezdne","tags":["znaki gwiezdne","astrologia"]},
+    {"id":"tlo","label":"Tło postaci, imiona, wygląd","tags":["tło postaci","imiona","wygląd","rodzina","ambicje","wiek"]},
+    {"id":"rozwoj","label":"Rozwój i doświadczenie","tags":["rozwój postaci","doświadczenie"]},
+    {"id":"bn","label":"Tworzenie BN","tags":["tworzenie bn"]},
+    {"id":"gotowe","label":"Gotowe postacie","tags":["gotowe postacie"]},
+    {"id":"tabele","label":"Tabele","kinds":["tabela"]}
+  ],
+  "profesje": [
+    {"id":"dworzanie","label":"Dworzanie","kinds":["profesja"],"fact":"Klasa","match":"^Dworzanie"},
+    {"id":"lotry","label":"Łotry","kinds":["profesja"],"fact":"Klasa","match":"^Łotry"},
+    {"id":"mieszczanie","label":"Mieszczanie","kinds":["profesja"],"fact":"Klasa","match":"^Mieszczanie"},
+    {"id":"pospolstwo","label":"Pospólstwo","kinds":["profesja"],"fact":"Klasa","match":"^(Pospólstwo|Wieśniacy|Chłopi)"},
+    {"id":"uczeni","label":"Uczeni","kinds":["profesja"],"fact":"Klasa","match":"^(Uczeni|brak \\(jak Uczeni)"},
+    {"id":"wedrowcy","label":"Wędrowcy","kinds":["profesja"],"fact":"Klasa","match":"^Wędrowcy"},
+    {"id":"wodniacy","label":"Wodniacy","kinds":["profesja"],"fact":"Klasa","match":"^Wodniacy"},
+    {"id":"wojownicy","label":"Wojownicy","kinds":["profesja"],"fact":"Klasa","match":"^(Wojownicy|brak \\(jak Wojownicy)"},
+    {"id":"kaplani","label":"Kapłani","kinds":["profesja"],"tags":["kapłani"]},
+    {"id":"magowie","label":"Czarujący","kinds":["profesja"],"tags":["czarowanie","magia","czarodzieje"]},
+    {"id":"rasowe","label":"Profesje ras","kinds":["profesja"],"tags":["elfy","krasnoludy","niziołki","ogry","skaveni","wampiry","gnomy","zielonoskórzy"],"children":[
+      {"id":"elfy","label":"Elfy","kinds":["profesja"],"tags":["elfy"]},
+      {"id":"krasnoludy","label":"Krasnoludy","kinds":["profesja"],"tags":["krasnoludy"]},
+      {"id":"ogry","label":"Ogry","kinds":["profesja"],"tags":["ogry"]},
+      {"id":"skaveni","label":"Skaveni","kinds":["profesja"],"tags":["skaveni"]},
+      {"id":"wampiry","label":"Wampiry","kinds":["profesja"],"tags":["wampiry"]}
+    ]},
+    {"id":"chaos","label":"Chaos","kinds":["profesja"],"tags":["chaos"]},
+    {"id":"zasady","label":"Zasady i opisy","kinds":["zasada","tabela","lore"]}
+  ],
+  "umiejetnosci": [
+    {"id":"podstawowe","label":"Podstawowe","kinds":["umiejetnosc"],"fact":"Rodzaj","match":"^Podstawowa"},
+    {"id":"zaawansowane","label":"Zaawansowane","kinds":["umiejetnosc"],"fact":"Rodzaj","match":"^[Zz]aawansowana"},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]}
+  ],
+  "talenty": [
+    {"id":"walka","label":"Walka","kinds":["talent"],"tags":["walka","walka dystansowa","walka konna","przewaga","szarża","obrona","obrażenia"]},
+    {"id":"magia","label":"Magia i runy","kinds":["talent"],"tags":["magia","czarowanie","runy"]},
+    {"id":"religia","label":"Religia","kinds":["talent"],"tags":["religia","błogosławieństwa","modlitwa"]},
+    {"id":"spoleczne","label":"Społeczne","kinds":["talent"],"tags":["społeczne","status","charyzma","dowodzenie","handel"]},
+    {"id":"wiedza","label":"Wiedza i rzemiosło","kinds":["talent"],"tags":["wiedza","rzemiosło","język","inżynieria"]},
+    {"id":"podroz","label":"Podróż i przetrwanie","kinds":["talent"],"tags":["podróż","podróż wodna","dzicz","przetrwanie","żeglarstwo","ruch","percepcja"]},
+    {"id":"przestepstwo","label":"Przestępstwo i skradanie","kinds":["talent"],"tags":["przestępstwo","skradanie","skrytobójstwo"]},
+    {"id":"dary-krwi","label":"Dary krwi (wampiry)","tags":["dary krwi"]},
+    {"id":"elfy","label":"Elfy","kinds":["talent"],"tags":["elfy"]},
+    {"id":"krasnoludy","label":"Krasnoludy","kinds":["talent"],"tags":["krasnoludy"]},
+    {"id":"ogry","label":"Ogry","kinds":["talent"],"tags":["ogry"]},
+    {"id":"chaos","label":"Chaos i skaveni","kinds":["talent"],"tags":["chaos","skaveni"]},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]}
+  ],
+  "bestiariusz": [
+    {"id":"stworzenia","label":"Stworzenia","kinds":["stworzenie"],"children":[
+      {"id":"demony","label":"Demony","kinds":["stworzenie"],"tags":["demony"]},
+      {"id":"zywiolaki","label":"Duchy i żywiołaki","kinds":["stworzenie"],"tags":["duchy","żywiołaki"]},
+      {"id":"mutanci","label":"Mutanci i zwierzoludzie","kinds":["stworzenie"],"tags":["mutanci","zwierzoludzie"]},
+      {"id":"nieumarli","label":"Nieumarli","kinds":["stworzenie"],"tags":["nieumarli"]},
+      {"id":"ogry","label":"Ogry, trolle, olbrzymy","kinds":["stworzenie"],"tags":["ogry","trolle","olbrzymy"]},
+      {"id":"skaveni","label":"Skaveni","kinds":["stworzenie"],"tags":["skaveni"]},
+      {"id":"smoki","label":"Smoki","kinds":["stworzenie"],"tags":["smoki"]},
+      {"id":"wampiry","label":"Wampiry","kinds":["stworzenie"],"tags":["wampiry"]},
+      {"id":"wierzchowce","label":"Wierzchowce","kinds":["stworzenie"],"tags":["wierzchowce"]},
+      {"id":"zielonoskorzy","label":"Zielonoskórzy","kinds":["stworzenie"],"tags":["zielonoskórzy"]},
+      {"id":"zwierzeta","label":"Zwierzęta","kinds":["stworzenie"],"tags":["zwierzęta"]}
+    ]},
+    {"id":"cechy","label":"Cechy stworzeń","kinds":["cecha-stworzenia"]},
+    {"id":"bn","label":"Bohaterowie niezależni","kinds":["bn"]},
+    {"id":"profile","label":"Statystyki BN","kinds":["profil-bn"]},
+    {"id":"wiedza","label":"Opisy i obyczaje","kinds":["lore","organizacja"]},
+    {"id":"zasady","label":"Zasady i tabele","kinds":["zasada","tabela"]}
+  ],
+  "lore": [
+    {"id":"miejsca","label":"Miejsca","kinds":["miejsce"]},
+    {"id":"organizacje","label":"Organizacje i kulty","kinds":["organizacja","kult"]},
+    {"id":"bn","label":"Postacie","kinds":["bn","profil-bn"]},
+    {"id":"historia","label":"Historia i legendy","tags":["historia","legendy","wojna"]},
+    {"id":"polityka","label":"Polityka, prawo i szlachta","tags":["polityka","prawo","szlachta","dyplomacja","podatki","sąd i kara"]},
+    {"id":"kultura","label":"Kultura i obyczaje","tags":["kultura","obyczaje","festiwale","święta","kalendarz"]},
+    {"id":"ludy","label":"Ludy i rasy","tags":["elfy","krasnoludy","niziołki","ogry","skaveni","wampiry","zielonoskórzy","gnomy"],"children":[
+      {"id":"elfy","label":"Elfy","tags":["elfy"]},
+      {"id":"gnomy","label":"Gnomy","tags":["gnomy"]},
+      {"id":"krasnoludy","label":"Krasnoludy","tags":["krasnoludy"]},
+      {"id":"niziolki","label":"Niziołki","tags":["niziołki"]},
+      {"id":"ogry","label":"Ogry","tags":["ogry"]},
+      {"id":"skaveni","label":"Skaveni","tags":["skaveni"]},
+      {"id":"wampiry","label":"Wampiry","tags":["wampiry"]},
+      {"id":"zielonoskorzy","label":"Zielonoskórzy","tags":["zielonoskórzy"]}
+    ]},
+    {"id":"chaos","label":"Chaos","tags":["chaos"]},
+    {"id":"wojsko","label":"Wojsko","tags":["wojsko","rycerze","najemnicy"]},
+    {"id":"handel","label":"Handel i gospodarka","tags":["handel","ekonomia","gildie"]},
+    {"id":"swiat-przestepczy","label":"Świat przestępczy","tags":["przestępstwo","gangi","przestępcy","przemyt","złodzieje"]},
+    {"id":"zaczepki","label":"Zaczepki przygód","tags":["zaczepki przygód"]},
+    {"id":"tabele","label":"Tabele i zasady","kinds":["tabela","zasada"]}
+  ]
+}

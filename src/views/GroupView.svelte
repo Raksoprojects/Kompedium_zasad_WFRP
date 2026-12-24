@@ -46,14 +46,14 @@
 </div>
 
 <style>
-  .layout { display: grid; grid-template-columns: 240px 1fr; gap: 1.2rem; align-items: start; }
-  aside { position: sticky; top: 72px; max-height: calc(100vh - 90px); overflow-y: auto; }
+  .layout { display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: 1.2rem; align-items: start; }
+  aside { position: sticky; top: calc(var(--top) + 0.8rem); max-height: calc(100vh - var(--top) - 1.6rem); overflow-y: auto; }
   .head { font-weight: 600; margin-top: 0.5rem; }
   ul { list-style: none; margin: 0.2rem 0 0; padding-left: 0.9rem; }
   a.active { font-weight: 700; }
   .sec { margin: 1.2rem 0 0.5rem; }
   @media (max-width: 860px) {
-    .layout { grid-template-columns: 1fr; }
+    .layout { grid-template-columns: minmax(0, 1fr); }
     aside { position: static; max-height: 40vh; }
   }
 </style>
