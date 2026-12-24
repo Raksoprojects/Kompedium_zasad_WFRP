@@ -1,0 +1,50 @@
+[
+  {
+    "id": "wfrp1-toksyny-rasowe",
+    "title": "Toksyny przeciw rasom – Jad na elfy, Czarny korzeń i inne (tabela dawek)",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["trucizna", "elfy", "demony", "ożywieńcy"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "test Wt×10% za każdą dawkę; otumanienie: wszystkie cechy procentowe −10; czasy K8+4−Wt godzin" },
+    "summary": "Roślinne toksyny działają tylko na swoją grupę; na innych wywołują najwyżej skurcze i mdłości. Za **każdą dawkę** ofiara wykonuje osobny **Wymagający (+0) Test Odporności** (MG może utrudnić przy silniejszych); liczą się tylko dawki niezneutralizowane.\n\n| Toksyna | Na kogo | 1 dawka | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| Jad na ludzi | ludzie, krasnoludy, niziołki, gnomy | omdlenie | paraliż | śmierć | śmierć |\n| Jad na elfy | elfy | paraliż | śmierć | śmierć | śmierć |\n| Czarny korzeń | orki, gobliny, hobgobliny, snotlingi | omdlenie | paraliż | śmierć | śmierć |\n| Jad na trolle | ogry, trolle, giganty, drzewce | otumanienie | omdlenie | omdlenie | śmierć |\n| Jad na reptilionów | gady i płazy | otumanienie | omdlenie | śmierć | śmierć |\n| Jad na demony | demony | odegnanie | odegnanie | paraliż | śmierć |\n| Liść prawdy | zmiennokształtni w formie zwierzęcej | odegnanie | przemiana | przemiana | przemiana |\n| Jad na bestie | większość zwierząt i potworów | otumanienie | paraliż | śmierć | śmierć |\n| Grobowy korzeń | ożywieńcy | odegnanie | zniszczenie | zniszczenie | zniszczenie |\n\n- **Odegnanie:** w następnej Rundzie ofiara odchodzi od źródła; MG może uzależnić powrót od Testu Siły Woli.\n- **Omdlenie:** Nieprzytomność na 1k8+4−BWt godzin (można obudzić), potem otumanienie na 1k6 godzin.\n- **Otumanienie:** przytomny, ale zdezorientowany: −10 do wszystkich Testów przez 1k8+4−BWt godzin.\n- **Paraliż:** bezwład na 1k8+4−BWt godzin, sam nie ustąpi wcześniej; potem otumanienie na 1k6 godzin.\n- **Przemiana:** powrót do ludzkiej postaci; na ponowną zmianę trzeba Testu Siły Woli.\n- **Zniszczenie:** rozpada się w proch.",
+    "refs": [
+      { "src": "wfrp1", "page": 81, "pageEnd": 82 }
+    ],
+    "see": ["wfrp1-wyrob-trucizn", "wfrp1-narkotyki-tabela"]
+  },
+  {
+    "id": "wfrp1-narkotyki-tabela",
+    "title": "Narkotyki z 1 ed. – korzeń żmii, liść szaleństwa, ośli liść i skutki dawek",
+    "category": "wyposazenie",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["narkotyki", "trucizna"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "test SW za dawkę, porażka K6 Punktów Obłędu" },
+    "summary": "Działają na większość humanoidów i zwierząt, nie na istoty bezrozumne i magiczne. Wszystkie dają halucynacje. **Każda dawka:** Wymagający (+0) Test Siły Woli, porażka – **1k6 Punktów Stresu**. Do tego skutek zależny od liczby dawek:\n\n| Narkotyk | 1 dawka | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Czarny lotos | otumanienie | omdlenie | paraliż | śmierć |\n| Nocny cień | otumanienie | śmierć | śmierć | śmierć |\n| Korzeń żmii | otumanienie | paraliż | śmierć | śmierć |\n| Liść szaleństwa | otumanienie | otumanienie | otumanienie | omdlenie |\n| Ośli liść | otumanienie | paraliż | paraliż | paraliż |\n\nSkutki (otumanienie, omdlenie, paraliż) – jak przy toksynach rasowych. Czarny lotos i nocny cień mają własne zasady 4 ed. – tabela przydaje się tam, gdzie ich brak.",
+    "refs": [
+      { "src": "wfrp1", "page": 82 }
+    ],
+    "see": ["wfrp1-toksyny-rasowe"]
+  },
+  {
+    "id": "wfrp1-wyrob-trucizn",
+    "title": "Warzenie trucizn, pasta na ostrze i wykrycie trucizny w jedzeniu",
+    "category": "wyposazenie",
+    "kind": "zasada",
+    "spoiler": false,
+    "tags": ["trucizna", "alchemia", "skrytobójstwo", "jedzenie"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "K4+1 składników po 3K10 s, dostępność niewielka; pasta działa K4 godzin; test ze średniej z szansy i Int" },
+    "summary": "**Warzenie** (zwykle między przygodami) wymaga:\n- **lokalu** – starczy pokój w zajeździe, byle gospodarz nie wiedział;\n- **sprzętu** – waga, moździerz, palnik, flaszki;\n- **składników** – na większość trucizn 1k4+1, Rzadkich, po 3k10 szylingów za porcję; zakupy budzą podejrzenia.\n\nPrzygotowania trwają co najmniej dzień w dużym mieście, dłużej w miasteczku. Potem powstaje **jedna dawka dziennie**. Kupiona trucizna bywa zwietrzała.\n\n**Pasta na ostrze:** dodatkowy dzień; z 2 dawek – 1 porcja pasty (w pełnej pracowni z 3 dawek – 2). Porcja starcza na jedną broń tnącą lub kłującą nie większą niż krótki miecz. Działa tylko przy pierwszym zranieniu i traci moc po **1k4 godzinach**.\n\n**Wykrycie w jedzeniu lub napoju** – szansa bazowa dla jednej dawki zależy od porcji, a każda kolejna dawka dodaje tyle samo:\n\n| Porcja | Na dawkę |\n|---|---|\n| pucharek | 15% |\n| kubek lub mały półmisek | 10% |\n| kufel lub duży półmisek | 5% |\n\nRzuć k100 przeciw **średniej z tej szansy i Inteligencji** ofiary (Piwowarstwo lub Gotowanie pomagają, np. +10). Sukces: ofiara przerywa, zanim zaszkodzi jej dawka.",
+    "refs": [
+      { "src": "wfrp1", "page": 81 }
+    ],
+    "see": ["wfrp1-toksyny-rasowe", "zbroj2-trucizny-lore"]
+  }
+]

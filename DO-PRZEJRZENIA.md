@@ -92,7 +92,7 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Poziomy 1 i 4 ułożone przy konwersji. – Wojownik stada: od gora do wielkiego wodza (ścieżka) (`spaczenie2-profesja-bestigor`)
 - [ ] Poziomy 1 i 4 ułożone przy konwersji. – Szaman rykowców (ścieżka) (`spaczenie2-profesja-szaman-rykowcow`)
 
-## Tabele ułożone przy konwersji (20)
+## Tabele ułożone przy konwersji (29)
 
 - [ ] Tabela ułożona przy konwersji. – Bezduszność (Przypadłość, Księga Zasad 2 ed.) (`kz2-zaburzenie-bezdusznosc`)
 - [ ] Tabela ułożona przy konwersji. – Bluźnierczy szał (Przypadłość, Księga Zasad 2 ed.) (`kz2-zaburzenie-bluznierczy-szal`)
@@ -114,3 +114,12 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Tabela ułożona przy konwersji. – Czarodziejska ułuda (Przypadłość, Księga Spaczenia) (`spaczenie2-zaburzenie-czarodziejska-uluda`)
 - [ ] Tabela ułożona przy konwersji. – Odrętwienie (Przypadłość, Księga Spaczenia) (`spaczenie2-zaburzenie-odretwienie`)
 - [ ] Tabela ułożona przy konwersji. – Wisielczy humor (Przypadłość, Księga Spaczenia) (`spaczenie2-zaburzenie-wisielczy-humor`)
+- [ ] Tabela ułożona przy konwersji. – Anoreksja (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-anoreksja`)
+- [ ] Tabela ułożona przy konwersji. – Demencja (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-demencja`)
+- [ ] Tabela ułożona przy konwersji. – Introwersja (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-introwersja`)
+- [ ] Tabela ułożona przy konwersji. – Katatonia (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-katatonia`)
+- [ ] Tabela ułożona przy konwersji. – Maniakalność (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-maniakalnosc`)
+- [ ] Tabela ułożona przy konwersji. – Megalomania (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-megalomania`)
+- [ ] Tabela ułożona przy konwersji. – Rozszczepienie osobowości (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-rozszczepienie`)
+- [ ] Tabela ułożona przy konwersji. – Zmienność nastroju (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-zmiennosc-nastroju`)
+- [ ] Tabela ułożona przy konwersji. – Żarłoczność (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-zarlocznosc`)

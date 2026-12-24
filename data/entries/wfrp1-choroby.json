@@ -1,0 +1,50 @@
+[
+  {
+    "id": "wfrp1-choroby-zawodowe-magow",
+    "title": "Magiczne choroby zawodowe – tabela k100 dla demonologów, nekromantów i mrocznych czarodziejów",
+    "category": "choroby",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["magia", "czarodzieje", "choroby", "demony"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "tabela K100; demonolog dodatkowo K6 Punktów Obłędu na poziom" },
+    "summary": "Czarne sztuki niszczą ciało i umysł. **Demonolog**, **nekromanta** oraz **zły lub chaotyczny czarodziej** przy każdym nowym poziomie profesji rzuca k100 na poniższej tabeli. Demonolog dostaje ponadto **1k10 Punktów Zepsucia**, a u nekromanty rośnie zagrożenie grobową zgnilizną (przy adaptacji).\n\n| Demonolog | Nekromanta | Mroczny czarodziej | Choroba |\n|---|---|---|---|\n| 01–09 | 01–12 | 01–14 | Alergia |\n| 10–18 | 13–25 | 15–28 | Niechęć zwierząt |\n| – | zawsze (stadium 1) | 29–31 | Trupi wygląd |\n| 19–30 | 26–35 | 32–35 | Deformacja |\n| 31–40 | 36–43 | 36–46 | Obłęd |\n| 41–51 | 44–58 | 47–55 | Nocny tryb życia |\n| 52–60 | 59–69 | 56–69 | Paraliż |\n| 61–66 | – | 70–77 | Utrata Siły |\n| 67–73 | 70–77 | 78–85 | Utrata Wytrzymałości |\n| 74–80 | – | 86–87 | Transformacja |\n| 81–92 | 78–92 | 88–94 | Nieprzyjemny zapach |\n| 93–100 | 93–100 | 95–100 | Utrata Żywotności |\n\nChoroby z trzema stadiami pogłębiają się po **2k6 miesiącach** albo przy zmianie profesji lub poziomu – co nastąpi wcześniej. Postępują także po porzuceniu czarnej magii.\n\n*Przy konwersji 1k6 Punktów Obłędu demonologa zamieniono na 1k10 Punktów Zepsucia.*",
+    "refs": [
+      { "src": "wfrp1", "page": 138 }
+    ],
+    "see": ["wfrp1-choroby-magow-opisy", "wfrp1-choroby-magow-preparaty"]
+  },
+  {
+    "id": "wfrp1-choroby-magow-opisy",
+    "title": "Magiczne choroby zawodowe – objawy i stadia (trupi wygląd, nocny tryb życia, paraliż i inne)",
+    "category": "choroby",
+    "kind": "choroba",
+    "spoiler": false,
+    "tags": ["magia", "czarodzieje", "choroby"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "kary w skali 1 ed. (WW −5/−10, S i Wt −1, Ogd −5/−10/−20); paraliż: test połowy SW, K6×10 rund; Obłęd K6" },
+    "summary": "- **Alergia** (skóra, sukno, futro, woda lub rośliny): 1) przy dotyku łzawienie i kichanie, −5 do WW, I, Zr, SW; 2) wysypka w promieniu 1,5 m, −10 do tych samych cech; 3) w promieniu 3 m bolesna wysypka i mdłości: −10 do WW, S, Wt, I, Zr, SW, −5 do US i Ogd. Kary stadiów się nie sumują.\n- **Niechęć zwierząt:** 1) zwierzęta domowe i małe dzieci unikają postaci; 2) boją się jej i brzydzą; 3) zwierzęta atakują na jej widok.\n- **Trupi wygląd:** Ogłada −5, potem −10, w końcu −20 (wypadają włosy, ciało jak u zwłok).\n- **Deformacja:** np. szpony, kopyta, łuski, kły, brak uszu.\n- **Obłęd:** 1k10 Punktów Stresu (u demonologa – Zepsucia).\n- **Nocny tryb życia:** 1) po 1k4 godz. jasnego dnia ślepota do 1k4 godz. w ciemności; 2) światło mocniejsze niż półmrok odbiera ćwierć każdej cechy; 3) każde światło dzienne – połowę, do 1k4 godz. odpoczynku w mroku.\n- **Paraliż:** w stresie **Trudny (−20) Test Opanowania**, porażka – atak na 1k6×10 Rund. 1) drżą ręce: bez czarów, Test Zręczności, by nic nie upuścić; 2) drgawki głowy i tułowia; 3) pełna niemoc, brak mowy.\n- **Utrata Siły / Wytrzymałości:** trwale −10. **Utrata Żywotności:** trwale −1. Strat nie da się uleczyć.\n- **Nieprzyjemny zapach** (z 3 m): 1) wystarczą perfumy raz dziennie; 2) co godzinę; 3) co 10 minut, inaczej smród tłumi inne wonie.\n- **Transformacja:** stopniowe upodabnianie się np. do żaby lub jaszczurki (etapy ustala MG).",
+    "refs": [
+      { "src": "wfrp1", "page": 138, "pageEnd": 139 }
+    ],
+    "see": ["wfrp1-choroby-zawodowe-magow", "wfrp1-choroby-magow-preparaty"]
+  },
+  {
+    "id": "wfrp1-choroby-magow-preparaty",
+    "title": "Preparaty czarnoksiężników – Przywrócenie Siły, Wytrzymałości, Żywotności i łagodzenie paraliżu",
+    "category": "choroby",
+    "kind": "zasada",
+    "spoiler": false,
+    "tags": ["magia", "choroby", "alchemia"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "dawcy o S/Wt 6+; lek potrzebny, gdy cecha spadnie do 1; bez dawki po K4 dniach cechy o 50%; otumanienie K8+4 godziny" },
+    "summary": "Leki hamują pogłębianie się chorób zawodowych magów; przed zachorowaniem nie działają. Trzeba je brać dopiero, gdy któraś cecha spadnie do 10 lub niżej – bez nich chory zapada w śpiączkę i umiera. Receptury są trudne (np. Rzemiosło: Aptekarz, Alchemik, Warzenie trucizn).\n\n| Preparat | Składniki | Wytwarzanie | Dawkowanie |\n|---|---|---|---|\n| Przywrócenie Siły | mięśnie i ścięgna istoty o S 60+ | 30 min na dawkę; z ciała wielkości człowieka 1k10+10 dawek | codziennie |\n| Przywrócenie Wytrzymałości | krew, serce i płuca istoty o Wt 60+ | z człowieka 8 dawek (przez 1k4 godz.) | codziennie o świcie |\n| Przywrócenie Żywotności | porcja jadu na ludzi i pół litra smoczej krwi (razem 4 dawki) | 1 godz. | co 2 dni |\n| Łagodzenie paraliżu | jad olbrzymiego pająka (z jednego 2k10+6 porcji) | jak trucizna | 2 razy dziennie |\n\n**Uzależnienie:** po 1k4+1 porcjach. Bez dawki po 1k4 dniach wszystkie cechy o połowę; męki trwają 2k4+2 dni, potem śpiączka (działają wtedy wszystkie powstrzymywane straty cech). Śpiący umiera po 1k3+1 tygodniach; wymuszone podanie leku budzi go, ale przez 1k8+4 godziny jest otumaniony.",
+    "refs": [
+      { "src": "wfrp1", "page": 140 }
+    ],
+    "see": ["wfrp1-choroby-zawodowe-magow", "wfrp1-wyrob-trucizn"]
+  }
+]

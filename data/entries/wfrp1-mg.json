@@ -1,0 +1,49 @@
+[
+  {
+    "id": "wfrp1-generator-osad",
+    "title": "Generator osad między miastami – strefy, miasteczka, wioski, farmy",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["prowadzenie gry", "tabele losowe", "podróż", "miejsca"],
+    "places": ["stary-swiat", "imperium"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "te same rzuty (K6, K10, K100) i odległości" },
+    "summary": "Mapa pokazuje tylko miasta powyżej 10 000 mieszkańców. Resztę generuj sam, pomijając wyniki kłopotliwe.\n\n**Strefy miasta:** 1 – do 30 km (wioski i farmy żyjące z miasta, najwyżej dzień marszu); 2 – kolejne 45 km (samotne zagrody, małe wioski, głównie pustkowie); 3 – reszta drogi do następnego miasta (miasteczka). Przykład: między Altdorfem a Talabheim (ok. 400 km) strefa 3 ma 250 km.\n\n**Miasteczka (strefa 3):** na każde 60 km odległości między miastami rzuć k100 – **50%**, że jest tam osada. Leży do (1k6−1)×15 km od głównej drogi.\n- Mieszkańcy: (1k10−1)×1000.\n- Wynik 0: to nie miasteczko – rzuć (1k10−1)×100.\n- Znów 0: zagroda, działka górnicza albo podobna osada, 2k10 osób.\n\n| Strefy wokół | miasta | miasteczka |\n|---|---|---|\n| Strefa 1 | do 30 km, 4k6 wiosek | do 8 km, 1k6 wiosek |\n| Strefa 2 | dalsze 45 km, 4k6 farm | dalsze 8 km, 1k6 farm |\n| Strefa 3 | miasteczka | dalsze 16 km, odludzie |\n\n**Wioski:** 10k10 mieszkańców, rozrzucone po całej strefie (nie tylko przy drodze), połączone siecią ścieżek; odosobnione, zwłaszcza w lasach Imperium, mają rów i palisadę.\n\n**Farmy:** 2k10 osób. W strefach najbliżej osad leżą co 1k10 km wzdłuż dróg – gdy gracze pytają o następną, rzuć i podaj, o ile bliżej nie ma większej osady. W Imperium farmy strefy 2 są prawie na pewno obmurowane.\n\n**Okolice Middenheim** (Drakwald): osady leżą bliżej miasta – pomiń wyniki w odległej strefie, a szansę miasteczka w strefie 3 obniż do 25%.",
+    "refs": [
+      { "src": "wfrp1", "page": 285, "pageEnd": 287 }
+    ],
+    "see": ["wfrp1-przydrozne-przystanki"]
+  },
+  {
+    "id": "wfrp1-tabela-skarbow",
+    "title": "Losowe skarby według właściciela – ubogi i bogaty dom, warsztat, świątynia, potwór, kupiec",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["prowadzenie gry", "tabele losowe", "skarby"],
+    "places": ["stary-swiat"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "te same szanse, kości (K3–K1000) i kwoty w złotych koronach" },
+    "summary": "Procent to szansa, że dany rodzaj rzeczy w ogóle się znajdzie; po nim rzut na liczbę. „75% 2k6” = 75% szans na 2k6 sztuk. Bez procentu rzecz jest zawsze. „–” = brak.\n\n| Znalezisko | Ubogi dom | Zamożny dom | Bogaty dom | Dom magika | Warsztat | Kapliczka |\n|---|---|---|---|---|---|---|\n| Pergamin | – | – | – | 95% 1k6 | – | 5% 1 |\n| Księga | – | – | – | 75% 1k4 | – | – |\n| Losowy przedmiot magiczny | – | 1% 1 | 1% 1 | 90% 1k4 | – | 5% 1 |\n| Korony | 5% 1k3 | 75% 2k6 | 10k10 | 95% 10k10 | 25% 1k10 | 50% 1k10 |\n| Szylingi | 25% 1k20 | 6k10 | 6k10 | 95% 10k10 | 50% 10k10 | 75% 1k100 |\n| Pensy | 75% 1k20 | 6k20 | 6k20 | 95% 10k10 | 75% 10k20 | 1k1000 |\n| Klejnoty | – | 5% 1k3 | 90% 1k10 | 75% 1k3 | 5% 1k3 | 25% 1 |\n| Sprzęt domowy | 10% 1k3 | 1k6 | 1k12 | 25% 1k6 | 10% 1k6 | – |\n| Dzieła sztuki | – | 5% 1k3 | 75% 1k10 | 90% 1k3 | 1% 1 | 75% 1 |\n| Ubrania i futra | – | 50% 1k6 | 95% 1k10 | 25% 1k3 | 50% 1k6 | 5% 1 |\n\n| Znalezisko | Świątynia | Duży potwór | Mały potwór | Mieszczanin | Kupiec | Fircyk |\n|---|---|---|---|---|---|---|\n| Pergamin | 1k6 | 5 | 1 | – | 25% 1k4 | 1 |\n| Księga | 95% 1k4 | 25% 1k3 | 1% 1 | – | – | – |\n| Losowy przedmiot magiczny | 75% 1k4 | 25% 1k3 | 1% 1 | – | 10% 1k3 | 1% 1 |\n| Korony | 95% 10k20 | 75% 10k10 | 15% 1k10 | 5% 1k6 | 75% 10k6 | 1k20 |\n| Szylingi | 95% 10k20 | 75% 10k10 | 15% 10k10 | 75% 1k20 | 1k6 | 1k10 |\n| Pensy | 1k1000 | 10k20 | 75% 1k10 | 75% 1k10 | 75% 1k20 | 1k100 |\n| Klejnoty | 95% 1k6 | 75% 1k10 | 15% 1 | 1% 1 | 5% 1 | 1k3 |\n| Sprzęt domowy | 25% 1k20 | 5% 1k6 | 5% 1 | – | – | – |\n| Dzieła sztuki | 50% 1k6 | – | – | – | 50% 1k3 | 1% 1 |\n| Ubrania i futra | 1k10 | – | – | 1% 1 | 75% 1k3 | 1k4 |\n\n**Wartość za sztukę:**\n- **Klejnot:** 2k6×10 ZK; słynne klejnoty mogą być warte więcej.\n- **Sprzęt domowy** (lichtarze, komplet sztućców lub nakryć z cennego metalu, nie pojedyncza łyżka): 1k6×10 ZK.\n- **Dzieło sztuki** (od miniatury po rzeźbę naturalnej wielkości): 1k20×10 ZK – tyle, ile ktoś zaoferuje.\n- **Ubranie lub futro** (także arrasy i zasłony dobrej jakości): 1k6×5 ZK.\n- **Przedmioty magiczne** nie mają ceny. Nie obiecuj graczom, że potężny przedmiot da się kupić.",
+    "refs": [
+      { "src": "wfrp1", "page": 110 }
+    ]
+  },
+  {
+    "id": "wfrp1-testy-spotkan",
+    "title": "Szansa spotkania losowego według terenu",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": false,
+    "tags": ["prowadzenie gry", "tabele losowe", "podróż"],
+    "places": ["stary-swiat"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 1 ed.", "Oryginał 1 ed.": "te same szanse i odstępy czasu (test procentowy)" },
+    "summary": "Na wrogim lub nieznanym terenie co pewien czas rzuć k100, czy drużyna kogoś spotyka.\n\n| Teren | Sprawdzaj co | Szansa spotkania |\n|---|---|---|\n| Las | 4 godziny | 10% |\n| Bagna | 4 godziny | 5% |\n| Góry | 4 godziny | 5% |\n| Wrzosowisko | 4 godziny | 5% |\n| Wzgórza | 4 godziny | 10% |\n| Ruiny | 1 godzinę | 10% |\n| Podziemia | 4 godziny | 10% |\n| Głębokie podziemia | 1 godzinę | 10% |\n\n- To wartości średnie: podnieś je na terenie gęsto zamieszkanym, obniż na spokojnym.\n- W podziemiach testuj tylko na obszarach opuszczonych; w zamieszkanych spotyka się głównie członków rasy, która je zajmuje.\n- W długiej podróży rzucaj raz dziennie, sumując szanse z całego dnia. Od 100% spotkanie jest pewne, ale więcej niż jedno dziennie spowalnia grę.\n- Kogo się spotyka, zależy od miejsca: na szlaku handlowym kupców i strażników dróg, w ruinach nietoperze, szczury, czasem potwory. Nie każde spotkanie ma kończyć się walką.",
+    "refs": [
+      { "src": "wfrp1", "page": 111 }
+    ],
+    "see": ["wfrp1-generator-osad"]
+  }
+]
