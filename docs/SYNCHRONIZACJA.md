@@ -1,13 +1,15 @@
 # Synchronizacja między urządzeniami – krok po kroku
 
-Instrukcja dotyczy czterech programów: Kompendium, Generatora BN, Skarbca Imperium (Cennik) i Karty Postaci. Wszystkie korzystają z tego samego hasła i tego samego tokenu.
+Instrukcja jest dla mistrza gry i dotyczy czterech programów: Kompendium, Generatora BN, Skarbca Imperium (Cennik) i Karty Postaci. Wszystkie korzystają z tego samego hasła i tego samego tokenu, ale każdy synchronizuje tylko własne dane: Generator z Generatorem, Kompendium z Kompendium.
+
+**Gracze** nie dostają hasła ani tokenu. W Karcie Postaci łączą swoje urządzenia własnym kodem; instrukcja jest w programie pod znakiem „?” w oknie „Postacie”. Serwer kodów opisuje [serwer/README.md](https://github.com/Raksoprojects/Program_postac_GUI/blob/master/serwer/README.md).
 
 | Program | Adres | Gdzie jest synchronizacja | Co się przenosi |
 |---|---|---|---|
 | Kompendium | <https://raksoprojects.github.io/Kompedium_zasad_WFRP/> | Ustawienia | notatki, ulubione, wybrane warianty zasad, kontekst sesji |
 | Generator BN | <https://raksoprojects.github.io/Generator_NPC/> | przycisk „☁ Synchronizacja” u góry | zapisani BN, grupy, zapisane skarby, wariant zasad |
 | Skarbiec Imperium | <https://raksoprojects.github.io/Cennik_Warhammer_4ed/> | zakładka „Synchronizacja” (ostatnia) | moi kupcy, Edycja cen, osady i sytuacje MG |
-| Karta Postaci | <https://raksoprojects.github.io/Program_postac_GUI/> | przycisk „Postacie ☁” u góry | wszystkie postacie z listy, ustawienia programu |
+| Karta Postaci | <https://raksoprojects.github.io/Program_postac_GUI/> | przycisk „Postacie ☁” u góry, część „Mistrz gry” | wszystkie postacie z listy, ustawienia programu |
 
 Potrzebujesz dwóch rzeczy:
 
@@ -26,7 +28,7 @@ Potrzebujesz dwóch rzeczy:
 8. Kliknij **Generate token**.
 9. Skopiuj token. Zaczyna się od `github_pat_`. GitHub pokazuje go tylko raz, więc zapisz go w menedżerze haseł.
 
-Token traktuj jak hasło: nie wklejaj go do plików projektu ani do wiadomości.
+Token traktuj jak hasło: nie wklejaj go do plików projektu ani do wiadomości i nie dawaj go graczom. Pozwala zmieniać całe repozytorium Kompendium.
 
 ## Część 2. Połącz komputer
 
