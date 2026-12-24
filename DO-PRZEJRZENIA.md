@@ -11,7 +11,7 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Profesje zaawansowane bez sensownej ścieżki zapisano jako jednoetapowe, bez listy Cech do rozwijania. – Bicz boży (etap zaawansowany biczownika) (`zbawienie2-prof-bicz-bozy`); Ceremoniarz (profesja z Księgi Zbawienia) (`zbawienie2-prof-ceremoniarz`); Krzyżowiec (profesja z Księgi Zbawienia) (`zbawienie2-prof-krzyzowiec`); Bagienny zbieracz (`crowns2-profesja-bagienny-zbieracz`); Dworzanin pogranicza (`crowns2-profesja-dworzanin-pogranicza`); Dyletant (`karty2-prof-dyletant`); Gazeciarz (`karty2-prof-gazeciarz`); Węglarz (`karty2-prof-weglarz`); Żigolak (`karty2-prof-zigolak`); Kadet (Cadet) (`shades2-profesja-kadet`); Hipnotyzer (`lf1-profesja-hipnotyzer`)
 - [ ] Profile z 1. edycji: nieludzie bez dodatkowych korekt rasowych, a Zwinność BN to średnia Inicjatywy i Zręczności.
 
-## Stworzenia i BN: Żywotność, Rozmiar, Ataki (13)
+## Stworzenia i BN: Żywotność, Rozmiar, Ataki (15)
 
 - [ ] Błyszczak: Wt 34, Twardziel 3, Żyw 17 (2 ed.: 16). – Błyszczak (`noc2-blyszczak`)
 - [ ] Bestia Chaosu spod Karak Azgal: Rozmiar Monstrualny, Żyw 200 (2 ed.: 43). – Bestia Chaosu spod Karak Azgal (`azgal2-bestia-chaosu`)
@@ -26,8 +26,10 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Tysiąc Tronów: Talent „Odporność” u Vanderhoffa, Tomorova i Ruprechta nie ma w książce wskazanego zagrożenia. Zapisano „Odporny na (zagrożenie ustala MG)”. – Phineas Vanderhoff – profil (`tt2-r8-bn-vanderhoff-profil`); Piotr Tomorov – profil (`tt2-r8-bn-tomorov-profil`); Ruprecht Hahn, wybraniec Nurgla (w Łonie) – profil (`tt2-r9-bn-ruprecht-profil`)
 - [ ] Karl ma Żywotność 6 przepisaną z książki, a nie wyliczoną z Cech. – Karl w sanktuarium – profil (`tt2-r9-bn-karl-profil`)
 - [ ] Czarni Strażnicy i rycerze Kruka mają w książce dwie wartości Zr. Wyższą przyjęto jako Zr bez zbroi; kara wynika z pancerza według 4 ed. – Czarni Strażnicy św. Etelberta – profil (`tt2-r7-bn-czarni-straznicy-profil`); Rycerze Kruka sir Rolpha (i sir Rolph) – profil (`tt2-r7-bn-rycerze-kruka-profil`)
+- [ ] Profile BN z Marienburga (113) wygenerował skrypt z tabeli konwersji; sprawdzono je wyrywkowo. PP podano w liczbach z 2. edycji. Lśniak: Żyw 12 (2 ed.: 16). – Lśniak (Shiner) – olbrzymia ameba (Marienburg Project) (`mar-stw-lsniak`)
+- [ ] Stworzenia z podręcznika 1. edycji: Inicjatywa i Zwinność = I−10, Zręczność −5, Siła i Wytrzymałość ×10, Żywotność według wzoru 4 ed.
 
-## Magia, rytuały i przedmioty (11)
+## Magia, rytuały i przedmioty (12)
 
 - [ ] Tworzenie rytuałów: poziom Profesji zamiast cechy Magia, ±2 poziomu mocy to ±5 PZ, miesiąc badań to 1 Zajęcie, twórca nie płaci PD. – Tworzenie własnych rytuałów – koncept i formuła (`magia2-tworzenie-rytualow`); Tworzenie rytuałów – etapy badań, próba odprawienia, zapis (`magia2-tworzenie-rytualow-badania`); Tworzenie rytuałów – tabela Wyników badań (k100) (`magia2-tworzenie-rytualow-wyniki`); Tworzenie rytuałów – tabele Składników, Konsekwencji i Właściwości (`magia2-tworzenie-rytualow-skladniki`)
 - [ ] Nowe zaklęcia Guślarstwa mają PZ 0, jak w podstawce. – Sztylet Sztuki (Dagger of the Art) (`shades2-zaklecie-sztylet-sztuki`); Kij Odpędzenia (Fellstave) (`shades2-zaklecie-kij-odpedzenia`); Radość Halethy (Halétha’s Joy) (`shades2-zaklecie-radosc-halethy`); Wigor (Invigorate) (`shades2-zaklecie-wigor`); Miłosny Lok (Lovelock) (`shades2-zaklecie-milosny-lok`); Mroczna Jazda (Myrkride) (`shades2-zaklecie-mroczna-jazda`); Oczyszczenie (Purify) (`shades2-zaklecie-oczyszczenie`); Ukryty Krok (Sightstep) (`shades2-zaklecie-ukryty-krok`); Srebrny Przypływ (Silvertide) (`shades2-zaklecie-srebrny-przyplyw`); Wypędzenie (The Ousting) (`shades2-zaklecie-wypedzenie`); Osłona przed Wiedźmą (Wyrd Ward) (`shades2-zaklecie-oslona-przed-wiedzma`); Zwodniczy Sen (Nekromancja) (`shades2-zaklecie-sen-zwodniczy`)
@@ -40,8 +42,9 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Pełna zbroja obsydianowa: 5 PP. – Pełna zbroja obsydianowa (`zbawienie2-pelna-zbroja-obsydianowa`)
 - [ ] Liber Mutandis pozwala wykupić Wiedzę (Magia) poza profesją. – Liber Mutandis (święta księga Tzeentcha) (`middenheim2-liber-mutandis`)
 - [ ] Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6. – Cień rozpaczy (`potepieniec1-zaklecie-cien-rozpaczy`); Wyssanie magii (`potepieniec1-zaklecie-wyssanie-magii`); Tęczowy most (`potepieniec1-zaklecie-teczowy-most`)
+- [ ] Przedmioty z Marienburga z zaklęciem związanym („jakby miał Magię 2”): Test Języka (Magicznego) z Inteligencją +15. Amulet dzikiej magii: granica PZ 5 z 2 ed. zapisana jako PZ do 2. – Buty Lotu (Marienburg Project) (`mar-art-buty-lotu`)
 
-## Religia, zdrowie i umysł (6)
+## Religia, zdrowie i umysł (8)
 
 - [ ] Asceza, biczowanie i Zaśpiew: +1 PS za kość z ascezy, za Zaśpiew i za każde 3 Rany z biczowania. – Asceza i posty (zasady opcjonalne) (`zbawienie2-zasady-asceza`); Samobiczowanie, okaleczenie i piętna (zasady opcjonalne) (`zbawienie2-zasady-umartwianie`); Zaśpiew (`zbawienie2-talent-zaspiew`)
 - [ ] Stygmaty pojawiają się po wyrzuceniu 11 w Teście Modlitwy; modyfikatory ±5 zostają. – Zasada opcjonalna: boskie stygmaty (`zbawienie2-stygmaty-zasady`)
@@ -49,8 +52,10 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Modyfikatory warunków leczenia z Liber Fanatica II są zasadą opcjonalną. – Warunki leczenia – modyfikatory za miejsce i wyposażenie (`lf2-warunki-leczenia`)
 - [ ] Mutacje z Księgi Spaczenia mające odpowiednik w fanowskim Podręczniku Mutanta dostały tylko odesłanie, bez własnego wpisu.
 - [ ] Galopujące suchoty: w druku stoi „−1%”, przyjęto −5. – Galopujące suchoty (choroba) (`drachenfels1-choroba-galopujace-suchoty`)
+- [ ] Leczenie Przypadłości według 1 ed.: 10 punktów marginesu to 1 PS. Ceny zabiegów (ok. 50 ZK), leków (10 ZK na tydzień) i składników trucizn (3k10 s) zostały z książki. – Leczenie Przypadłości – przytułki, chirurgia czaszki, leki i magia (`wfrp1-leczenie-przypadlosci`); Warzenie trucizn, pasta na ostrze i wykrycie trucizny w jedzeniu (`wfrp1-wyrob-trucizn`)
+- [ ] Choroby zawodowe magów: 1k6 Punktów Obłędu demonologa zamieniono na 1k10 Punktów Zepsucia. – Magiczne choroby zawodowe – tabela k100 dla demonologów, nekromantów i mrocznych czarodziejów (`wfrp1-choroby-zawodowe-magow`); Magiczne choroby zawodowe – objawy i stadia (trupi wygląd, nocny tryb życia, paraliż i inne) (`wfrp1-choroby-magow-opisy`)
 
-## Miejsca, organizacje i przygody (6)
+## Miejsca, organizacje i przygody (8)
 
 - [ ] Akademia Artylerii: 1 ZK za PD, bez dopłaty za rozwój spoza Profesji. – Imperialna Akademia Artylerii w Nuln (`poradnik2-akademia-artylerii`)
 - [ ] Dom Loży Quinsberry: −10 za każde pełne 30 cm brakującej wysokości. – Dom Loży Quinsberry w Altdorfie (`shades2-loza-dom`)
@@ -58,8 +63,10 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Test pyłu spaczenia: w druku „Łatwy (−20)”, czytany jako Przeciętny (+20). – Popioły Middenheim, rozdz. 3: Zabójczy ładunek – pokusy demona i łowcy czarownic (`middenheim2-rozdz-3`)
 - [ ] Grobowiec Karitamena: pułapki „trafienie z Siłą X” to Obrażenia X+5, klątwy dają Stres, a łupy i PD za przygodę zostały bez przeliczania. – Grobowiec Karitamena – zabezpieczenia i plądrowanie (klątwa tysiąca biczów) (`arcylicz2-przygoda-grobowiec-zabezpieczenia`)
 - [ ] Nagrody, łupy i progi PD w przygodach z 1. i 2. edycji zostały w wartościach z książek, bez przeliczania.
+- [ ] Giełda w Marienburgu opiera się na tabelach z WFRP Companion 2 ed. (przeliczone z dopiskiem). Zasady picia z Marienburga przeliczono, choć 4 ed. ma własne. – Handel na Giełdzie Marienburga i udziały w przyszłych ładunkach (Marienburg Project, 2 ed.) (`mar-gielda-zasady`); Rozszerzone zasady alkoholu – punkty alkoholu (zasada opcjonalna, 2 ed.) (`mar-alkohol-punkty`)
+- [ ] Podręcznik 1 ed.: pułapka „uderzenie z S n” to Obrażenia n+5. W kraksie dyliżansu pasażerowie tracą 1k10 Żywotności pomniejszone tylko o BWt. Ładowność łodzi 4500 zapisano jako 450 Obciążenia. – Typowe pułapki z obrażeniami – potrzask, wahadło, opadający sufit, gaz, dół (`wfrp1-pulapki-typowe`); Dyliżans pod ostrzałem – cechy, miejsce trafienia, kraksa (`wfrp1-dylizans`); Łodzie rzeczne i wiosłowe – cechy, miejsce trafienia, zatonięcie (`wfrp1-lodzie`)
 
-## Ścieżki profesji z poziomami ułożonymi przy konwersji (30)
+## Ścieżki profesji z poziomami ułożonymi przy konwersji (31)
 
 - [ ] Poziomy 1 i 3–4 ułożone przy konwersji. – Bagiennik (profesja z Mousillon) (`baronia2-profesja-bagiennik`)
 - [ ] Poziomy 1 i 3–4 ułożone przy konwersji. – Żabiarka (profesja z Mousillon) (`baronia2-profesja-zabiarka`)
@@ -76,6 +83,7 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Poziomy 1, 3 i 4 ułożone przy konwersji. – Strażnik więzienny (ścieżka) (`karty2-prof-straznik-wiezienny`)
 - [ ] Poziomy 3–4 ułożone przy konwersji. – Bydłokrad (`lf1-profesja-bydlokrad`)
 - [ ] Poziomy 3–4 ułożone przy konwersji. – Czarnoksiężnik (ścieżka) (`magia2-czarnoksieznik-profesja`)
+- [ ] Poziomy 1, 3–4 ułożone przy konwersji. – Makler (Broker) – profesja podstawowa, 2 ed. (Marienburg Project) (`mar-profesja-makler`)
 - [ ] Poziomy 3–4 ułożone przy konwersji. – Strażnik kanałów (kanalarz z Middenheim) (`middenheim2-straznik-kanalow`)
 - [ ] Poziomy 1, 3 i 4 ułożone przy konwersji. – Balsamista (`noc2-profesja-balsamista`)
 - [ ] Poziomy 1, 3 i 4 ułożone przy konwersji. – Grabarz (`noc2-profesja-grabarz`)

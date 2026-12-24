@@ -24,7 +24,9 @@
       { "id":"ranulf","text":"Ojciec Ranulf: kara −10 zamiast −15. Trzy Ataki BN zapisano jako +5 Broni Białej i Wściekły Atak 1.","refs":["middenheim2-ranulf","middenheim2-p-ranulf"] },
       { "id":"tt2b-odpornosc","text":"Tysiąc Tronów: Talent „Odporność” u Vanderhoffa, Tomorova i Ruprechta nie ma w książce wskazanego zagrożenia. Zapisano „Odporny na (zagrożenie ustala MG)”.","refs":["tt2-r8-bn-vanderhoff-profil","tt2-r8-bn-tomorov-profil","tt2-r9-bn-ruprecht-profil"] },
       { "id":"tt2b-karl","text":"Karl ma Żywotność 6 przepisaną z książki, a nie wyliczoną z Cech.","refs":["tt2-r9-bn-karl-profil"] },
-      { "id":"tt2b-zbroja","text":"Czarni Strażnicy i rycerze Kruka mają w książce dwie wartości Zr. Wyższą przyjęto jako Zr bez zbroi; kara wynika z pancerza według 4 ed.","refs":["tt2-r7-bn-czarni-straznicy-profil","tt2-r7-bn-rycerze-kruka-profil"] }
+      { "id":"tt2b-zbroja","text":"Czarni Strażnicy i rycerze Kruka mają w książce dwie wartości Zr. Wyższą przyjęto jako Zr bez zbroi; kara wynika z pancerza według 4 ed.","refs":["tt2-r7-bn-czarni-straznicy-profil","tt2-r7-bn-rycerze-kruka-profil"] },
+      { "id":"mar-profile","text":"Profile BN z Marienburga (113) wygenerował skrypt z tabeli konwersji; sprawdzono je wyrywkowo. PP podano w liczbach z 2. edycji. Lśniak: Żyw 12 (2 ed.: 16).","refs":["mar-stw-lsniak"] },
+      { "id":"wfrp1-stworzenia","text":"Stworzenia z podręcznika 1. edycji: Inicjatywa i Zwinność = I−10, Zręczność −5, Siła i Wytrzymałość ×10, Żywotność według wzoru 4 ed.","refs":[] }
     ]
   },
   {
@@ -40,7 +42,8 @@
       { "id":"spaczenie-skaveny","text":"Spaczeliksir: −10 do Cech. Spaczgranat: Obrażenia +8 i Wybuch 4.","refs":["grimuar1-spaczeliksir","grimuar1-spaczgranat"] },
       { "id":"obsydian","text":"Pełna zbroja obsydianowa: 5 PP.","refs":["zbawienie2-pelna-zbroja-obsydianowa"] },
       { "id":"liber-mutandis","text":"Liber Mutandis pozwala wykupić Wiedzę (Magia) poza profesją.","refs":["middenheim2-liber-mutandis"] },
-      { "id":"potepieniec-tradycje","text":"Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6.","refs":["potepieniec1-zaklecie-cien-rozpaczy","potepieniec1-zaklecie-wyssanie-magii","potepieniec1-zaklecie-teczowy-most"] }
+      { "id":"potepieniec-tradycje","text":"Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6.","refs":["potepieniec1-zaklecie-cien-rozpaczy","potepieniec1-zaklecie-wyssanie-magii","potepieniec1-zaklecie-teczowy-most"] },
+      { "id":"mar-zwiazane","text":"Przedmioty z Marienburga z zaklęciem związanym („jakby miał Magię 2”): Test Języka (Magicznego) z Inteligencją +15. Amulet dzikiej magii: granica PZ 5 z 2 ed. zapisana jako PZ do 2.","refs":["mar-art-buty-lotu"] }
     ]
   },
   {
@@ -51,7 +54,9 @@
       { "id":"stres","text":"Punkty Obłędu z 2. edycji zamieniono na Stres, a tam, gdzie źródłem jest Chaos lub czarna magia, na Zepsucie.","refs":["spaczenie2-mutacje-a-obled"] },
       { "id":"leczenie","text":"Modyfikatory warunków leczenia z Liber Fanatica II są zasadą opcjonalną.","refs":["lf2-warunki-leczenia"] },
       { "id":"mutacje-fan","text":"Mutacje z Księgi Spaczenia mające odpowiednik w fanowskim Podręczniku Mutanta dostały tylko odesłanie, bez własnego wpisu.","refs":[] },
-      { "id":"drachenfels-suchoty","text":"Galopujące suchoty: w druku stoi „−1%”, przyjęto −5.","refs":["drachenfels1-choroba-galopujace-suchoty"] }
+      { "id":"drachenfels-suchoty","text":"Galopujące suchoty: w druku stoi „−1%”, przyjęto −5.","refs":["drachenfels1-choroba-galopujace-suchoty"] },
+      { "id":"wfrp1-leczenie","text":"Leczenie Przypadłości według 1 ed.: 10 punktów marginesu to 1 PS. Ceny zabiegów (ok. 50 ZK), leków (10 ZK na tydzień) i składników trucizn (3k10 s) zostały z książki.","refs":["wfrp1-leczenie-przypadlosci","wfrp1-wyrob-trucizn"] },
+      { "id":"wfrp1-choroby-magow","text":"Choroby zawodowe magów: 1k6 Punktów Obłędu demonologa zamieniono na 1k10 Punktów Zepsucia.","refs":["wfrp1-choroby-zawodowe-magow","wfrp1-choroby-magow-opisy"] }
     ]
   },
   {
@@ -62,7 +67,9 @@
       { "id":"oplaty-middenheim","text":"Opłaty gildii i studiów w Middenheim zostały w kwotach z książki.","refs":["middenheim2-gildia-magow","middenheim2-gildia-prawnikow"] },
       { "id":"pyl-spaczenia","text":"Test pyłu spaczenia: w druku „Łatwy (−20)”, czytany jako Przeciętny (+20).","refs":["middenheim2-rozdz-3"] },
       { "id":"pulapki","text":"Grobowiec Karitamena: pułapki „trafienie z Siłą X” to Obrażenia X+5, klątwy dają Stres, a łupy i PD za przygodę zostały bez przeliczania.","refs":["arcylicz2-przygoda-grobowiec-zabezpieczenia"] },
-      { "id":"nagrody-1ed","text":"Nagrody, łupy i progi PD w przygodach z 1. i 2. edycji zostały w wartościach z książek, bez przeliczania.","refs":[] }
+      { "id":"nagrody-1ed","text":"Nagrody, łupy i progi PD w przygodach z 1. i 2. edycji zostały w wartościach z książek, bez przeliczania.","refs":[] },
+      { "id":"mar-gielda","text":"Giełda w Marienburgu opiera się na tabelach z WFRP Companion 2 ed. (przeliczone z dopiskiem). Zasady picia z Marienburga przeliczono, choć 4 ed. ma własne.","refs":["mar-gielda-zasady","mar-alkohol-punkty"] },
+      { "id":"wfrp1-pulapki","text":"Podręcznik 1 ed.: pułapka „uderzenie z S n” to Obrażenia n+5. W kraksie dyliżansu pasażerowie tracą 1k10 Żywotności pomniejszone tylko o BWt. Ładowność łodzi 4500 zapisano jako 450 Obciążenia.","refs":["wfrp1-pulapki-typowe","wfrp1-dylizans","wfrp1-lodzie"] }
     ]
   }
 ]
