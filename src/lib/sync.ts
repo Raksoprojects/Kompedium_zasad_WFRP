@@ -11,6 +11,22 @@ export interface SyncConfig {
 }
 
 const PATH = "state.bin";
+export const DEFAULTS = { owner: "Raksoprojects", repo: "Kompedium_zasad_WFRP", branch: "userdata" };
+
+/**
+ * Porządkuje wpisane pola: token bez spacji i złamań wiersza, repo także jako cały link, puste = domyślne.
+ * Na zły adres GitHub odpowiada tak, że przeglądarka zgłasza tylko „Failed to fetch”.
+ */
+export function cleanConfig(c: SyncConfig): SyncConfig {
+  const link = c.repo.match(/github\.com\/([^/\s]+)\/([^/\s?#]+)/);
+  const part = (s: string) => s.replace(/[\s/]+/g, "").replace(/\.git$/, "");
+  return {
+    owner: part(link?.[1] ?? c.owner) || DEFAULTS.owner,
+    repo: part(link?.[2] ?? c.repo) || DEFAULTS.repo,
+    branch: c.branch.trim() || DEFAULTS.branch,
+    token: c.token.replace(/[^\x21-\x7e]+/g, "")
+  };
+}
 /** Ścieżka pusta = samo repo; ukośnik na końcu adresu daje w GitHub API błąd 404. */
 const api = (c: SyncConfig, path: string) => `https://api.github.com/repos/${c.owner}/${c.repo}${path ? `/${path}` : ""}`;
 

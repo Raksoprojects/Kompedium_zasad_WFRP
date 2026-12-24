@@ -2,7 +2,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { deriveKey } from "../crypto";
 import { emptyState } from "../merge";
-import { syncState } from "../sync";
+import { cleanConfig, syncState } from "../sync";
 
 const cfg = { owner: "o", repo: "r", branch: "userdata", token: "t" };
 const meta = { salt: btoa("0123456789abcdef"), iterations: 1000 };
@@ -55,6 +55,13 @@ afterEach(() => vi.unstubAllGlobals());
 const note = (text: string, t: number) => ({ ...emptyState(), notes: { a: { v: text, t } } });
 
 describe("synchronizacja", () => {
+  it("porządkuje pola wpisane w ustawieniach", () => {
+    const dobre = { owner: "Raksoprojects", repo: "Kompedium_zasad_WFRP", branch: "userdata", token: "github_pat_ab" };
+    expect(cleanConfig({ owner: "", repo: " ", branch: "", token: " github_pat_\na b\u200b " })).toEqual(dobre);
+    expect(cleanConfig({ owner: "x", repo: "https://github.com/Raksoprojects/Kompedium_zasad_WFRP.git", branch: "userdata ", token: "github_pat_ab" })).toEqual(dobre);
+    expect(cleanConfig({ owner: "Raksoprojects/", repo: "/Kompedium_zasad_WFRP/", branch: "userdata", token: "github_pat_ab" })).toEqual(dobre);
+  });
+
   it("pierwsze połączenie zakłada gałąź, a drugie urządzenie dostaje dane", async () => {
     const key = await deriveKey("hasło", meta);
     await syncState(cfg, key, note("z komputera", 1));

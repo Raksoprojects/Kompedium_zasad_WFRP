@@ -363,7 +363,9 @@ export async function runSync(): Promise<void> {
     lastSync = Date.now();
     app.syncStatus = `Zsynchronizowano ${new Date().toLocaleTimeString("pl-PL")}`;
   } catch (e) {
-    app.syncStatus = `Błąd synchronizacji: ${(e as Error).message}`;
+    // TypeError z fetch: przeglądarka nie dostała odpowiedzi (treść „Failed to fetch” nic nie mówi).
+    const powod = e instanceof TypeError ? "brak odpowiedzi GitHuba – sprawdź internet, blokadę reklam i pola repozytorium" : (e as Error).message;
+    app.syncStatus = `Błąd synchronizacji: ${powod}`;
   } finally {
     syncing = false;
     if (again) {

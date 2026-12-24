@@ -1,6 +1,7 @@
 <script lang="ts">
   import { app, lock, runSync, saveSyncConfig, setTheme, syncConfig, unlock, user } from "../lib/app.svelte";
   import { mergeStates, normalizeState } from "../lib/merge";
+  import { cleanConfig, DEFAULTS } from "../lib/sync";
   import { SCALE, setScale, setSide, SIDE, ui } from "../lib/ui.svelte";
 
   let pass = $state("");
@@ -17,15 +18,17 @@
   }
 
   const cfg = syncConfig();
-  let owner = $state(cfg?.owner ?? "Raksoprojects");
-  let repo = $state(cfg?.repo ?? "Kompedium_zasad_WFRP");
-  let branch = $state(cfg?.branch ?? "userdata");
+  let owner = $state(cfg?.owner ?? DEFAULTS.owner);
+  let repo = $state(cfg?.repo ?? DEFAULTS.repo);
+  let branch = $state(cfg?.branch ?? DEFAULTS.branch);
   let token = $state(cfg?.token ?? "");
   let connected = $state(Boolean(cfg));
 
   function saveSync(e: SubmitEvent) {
     e.preventDefault();
-    saveSyncConfig({ owner: owner.trim(), repo: repo.trim(), branch: branch.trim() || "userdata", token: token.trim() });
+    const c = cleanConfig({ owner, repo, branch, token });
+    ({ owner, repo, branch, token } = c);
+    saveSyncConfig(c);
     connected = true;
     void runSync();
   }

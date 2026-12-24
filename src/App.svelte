@@ -19,6 +19,10 @@
   let paletteOpen = $state(false);
   let navOpen = $state(false);
 
+  // Nowa wersja jest już pobrana, ale otwarta strona działa jeszcze na starej.
+  let newVersion = $state(false);
+  if (navigator.serviceWorker?.controller) navigator.serviceWorker.addEventListener("controllerchange", () => (newVersion = true));
+
   applyUi();
   loadData();
 
@@ -102,6 +106,9 @@
   {#if navOpen}<button class="scrim" aria-label="Zamknij menu" onclick={() => (navOpen = false)}></button>{/if}
 
   <main>
+    {#if newVersion}
+      <div class="banner row" role="status">Jest nowa wersja programu. <button class="btn small primary" onclick={() => location.reload()}>Odśwież</button></div>
+    {/if}
     {#if app.error}
       <div class="banner warn">{app.error}</div>
     {:else if !app.data}
