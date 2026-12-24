@@ -8,8 +8,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Oswajanie zwierząt +10 lub Sztuka przetrwania +10; Włóczykij", "Oryginał": "Beastfriend" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Oswajanie zwierząt +10 lub Sztuka przetrwania +10; Włóczykij\n\nWyjątkowa empatia ze stworzeniami lasu: podstawowa telepatyczna rozmowa ze wszystkimi zwierzętami (zakres wg MG; z istotami duchowymi lub magicznymi łatwiej). **+10%** do wszystkich Testów Więzi (zob. Więzi ze zwierzętami).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Oswajanie albo Sztuka Przetrwania (+10 Rozwinięć); Talent Włóczykij", "Oryginał": "Beastfriend", "Oryginał 2 ed.": "wymagania: Oswajanie zwierząt +10 lub Sztuka przetrwania +10; Włóczykij; koszt 100 PD; +10% do Testów Więzi", "Maksimum": "1", "Testy": "Oswajanie (tworzenie i utrzymanie więzi ze zwierzęciem)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Oswajanie albo Sztuka Przetrwania (+10 Rozwinięć); Talent Włóczykij\n\nWyjątkowa empatia ze stworzeniami lasu: podstawowa telepatyczna rozmowa ze wszystkimi zwierzętami (zakres wg MG; z istotami duchowymi i magicznymi łatwiej). PS z tego Talentu dolicza się do Testów zawierania więzi (zob. *Więź ze zwierzęciem*).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -24,12 +24,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Urodzony wojownik lub SW 50%+", "Oryginał": "Braveheart" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Urodzony wojownik lub SW 50%+\n\nWyjątkowa odwaga: **+10%** do Testów Strachu i Grozy oraz **+10%** do Zastraszania (prestiż tytułu).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Talent Urodzony Wojownik albo SW 50+", "Oryginał": "Braveheart", "Oryginał 2 ed.": "wymagania: Urodzony wojownik lub SW 50%+; koszt 100 PD; +10% do Testów Strachu i Grozy, +10% do Zastraszania", "Maksimum": "1", "Testy": "Opanowanie (Strach, Groza), Zastraszanie" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Talent Urodzony Wojownik albo SW 50+\n\nWyjątkowa odwaga i prestiż tytułu: dodajesz PS z Talentu do Testów przeciw Strachowi i Grozie oraz do Zastraszania. To odrębny tytuł elfów, nie Talent *Waleczne Serce* z podręcznika (można mieć oba).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "talent-waleczne-serce"]
   },
   {
     "id": "talent-we-mistrz-ostrza",
@@ -40,12 +40,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "WW 50%+ lub Błyskawiczny refleks", "Oryginał": "Blademaster" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** WW 50%+ lub Błyskawiczny refleks\n\nWalcząc ostrzem w każdej ręce (2 ed. s. 129), możesz zamienić parowanie na dodatkowy 1 atak jako akcję darmową (ze zwykłą karą −20% za drugą rękę).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "WW 50+ albo Talent Szybki Refleks", "Oryginał": "Blademaster", "Oryginał 2 ed.": "wymagania: WW 50%+ lub Błyskawiczny refleks; koszt 100 PD; walcząc dwoma ostrzami: parowanie można zamienić na 1 dodatkowy atak (akcja darmowa, −20% za drugą rękę)", "Maksimum": "1", "Testy": "Broń Biała (atak drugim ostrzem)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** WW 50+ albo Talent Szybki Refleks\n\nWalcząc ostrzem w każdej ręce (Talent *Dwie Bronie*), po wygranym Przeciwstawnym Teście obrony możesz raz na Rundę wykonać darmowy atak drugim ostrzem, z karą jak za drugą rękę (ustalone przy konwersji). Inny talent o tej samej nazwie ma dodatek *Elven Civilizations* (odbijanie pocisków).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "talent-dwie-bronie", "talent-elven-mistrz-ostrza"]
   },
   {
     "id": "talent-we-przewodnik-mocy",
@@ -56,8 +56,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Magia +3 lub SW 50+", "Oryginał": "Channeller" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Magia +3 lub SW 50+\n\nMożesz podwoić tyle ilościowych efektów zaklęcia (zasięg, obszar, czas…), ile wynosi twoja Magia; za każdy podwojony efekt dochodzi **Kość Chaosu** i **PM +1**.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "SW 50+ albo wartość Magii 2 ed. 3 (Bonus z SW 6+)", "Oryginał": "Channeller", "Oryginał 2 ed.": "wymagania: Magia +3 lub SW 50+; koszt 100 PD; podwaja tyle efektów ilościowych zaklęcia, ile wynosi Magia; za każdy Kość Chaosu i PM +1", "Maksimum": "Bonus z SW ÷2 (w górę)", "Testy": "Język (Magiczny) przy rzucaniu wzmocnionego zaklęcia" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** SW 50+ albo wartość Magii 2 ed. 3 (Bonus z SW 6+)\n\nMożesz podwoić tyle ilościowych cech zaklęcia (zasięg, obszar, czas trwania…), ile masz poziomów tego Talentu. Każde podwojenie podnosi PZ o 1, a w Teście Rzucania wynik z cyfrą jedności 8 oznacza Mniejszą Manifestację, jak przy Złowrogich Wpływach (ustalone przy konwersji).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -72,12 +72,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Kapłan (Loec), Występy (Akrobata) +20%", "Oryginał": "Deathdancer" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Kapłan (Loec), Występy (Akrobata) +20%\n\nTaki wdzięk ruchu, że skaczesz między wrogami, zostawiając pobojowisko: **+1** do rzutu na rzucanie zaklęć Tradycji Wesołości i Chaosu (Mirth and Mayhem).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Talent Inwokacja (Loec) albo profesja kapłana Loeca; Kuglarstwo (Akrobatyka) (+20 Rozwinięć)", "Oryginał": "Deathdancer", "Oryginał 2 ed.": "wymagania: Kapłan (Loec), Występy (Akrobata) +20%; koszt 100 PD; +1 do rzutu na rzucanie zaklęć Tradycji Wesołości i Chaosu", "Maksimum": "1", "Testy": "Kuglarstwo i Język (Magiczny) przy Tańcach Wojny" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Talent Inwokacja (Loec) albo profesja kapłana Loeca; Kuglarstwo (Akrobatyka) (+20 Rozwinięć)\n\nTaki wdzięk ruchu, że skaczesz między wrogami, zostawiając pobojowisko: PS z Talentu dolicza się do Testów rzucania i tańczenia zaklęć Tradycji Wesołości i Chaosu (Tańce Wojny).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "we-taniec-wojny"]
   },
   {
     "id": "talent-we-wedrowiec-snow",
@@ -88,12 +88,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "SW 50%+", "Oryginał": "Dreamwalker" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** SW 50%+\n\nNa Ścieżce Cieni czujesz kierunek i znasz sztuczki jej mieszkańców: ty lub prowadzona przez ciebie drużyna macie **+10%** do Testów SW nawigacji po Ścieżce Cieni.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "SW 50+", "Oryginał": "Dreamwalker", "Oryginał 2 ed.": "wymagania: SW 50%+; koszt 100 PD; +10% do Testów SW nawigacji po Ścieżce Cieni", "Maksimum": "1", "Testy": "Siła Woli (nawigacja po Ścieżce Cieni)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** SW 50+\n\nNa Ścieżce Cieni czujesz kierunek i znasz sztuczki jej mieszkańców: ty albo prowadzona przez ciebie drużyna macie +10 do Testów Siły Woli przy nawigacji po Ścieżce Cieni.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "we-sciezka-cieni"]
   },
   {
     "id": "talent-we-wieczna-straz",
@@ -104,12 +104,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Broń specjalna (Dwuręczna), WW 50%+", "Oryginał": "Eternal Guard" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Broń specjalna (Dwuręczna), WW 50%+\n\nOpanowałeś **saearath** – tradycyjny dwuostrzowy kostur Wiecznej Straży: walcząc nim, liczysz się, jakbyś walczył dwiema broniami (2 ed. s. 130).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Broń Biała (Drzewcowa albo Dwuręczna) (+10 Rozwinięć); WW 50+", "Oryginał": "Eternal Guard", "Oryginał 2 ed.": "wymagania: Broń specjalna (Dwuręczna), WW 50%+; koszt 100 PD; walcząc saearathem liczysz się jak walczący dwiema broniami", "Maksimum": "1", "Testy": "Broń Biała przy walce saearathem" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Broń Biała (Drzewcowa albo Dwuręczna) (+10 Rozwinięć); WW 50+\n\nOpanowałeś **saearath**, dwuostrzowy kostur Wiecznej Straży: walcząc nim, korzystasz z zasad Talentu *Dwie Bronie*. Profil oręża: *Mieczokostur saearath*.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "bron-elven-mieczokostur-saearath", "talent-dwie-bronie"]
   },
   {
     "id": "talent-we-lesny-wedrowiec",
@@ -120,12 +120,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Cichy chód +10%, Włóczykij", "Oryginał": "Forest-Walker" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Cichy chód +10%, Włóczykij\n\nPoruszasz się po lesie (także po trudnym terenie) bez kar do ruchu (2 ed. s. 137).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Skradanie (+10 Rozwinięć); Talent Włóczykij", "Oryginał": "Forest-Walker", "Oryginał 2 ed.": "wymagania: Cichy chód +10%, Włóczykij; koszt 100 PD; brak kar do ruchu w lesie", "Maksimum": "1", "Testy": "Atletyka w podróży przez las" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Skradanie (+10 Rozwinięć); Talent Włóczykij\n\nPoruszasz się po lesie, także po trudnym terenie, bez kar do ruchu. Działa jak Talent *Doświadczony Wędrowiec (Lasy)* z podręcznika – nie wykupuj obu.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "talent-doswiadczony-wedrowiec-wybrany-teren"]
   },
   {
     "id": "talent-we-tkaczka-uroku",
@@ -136,12 +136,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Kapłan (Isha), Tradycja Athel Loren, tylko kobiety", "Oryginał": "Glamourweaver" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Kapłan (Isha), Tradycja Athel Loren, tylko kobiety\n\nOddanie równowadze natury: **+1** do rzutów rzucania zaklęć Tradycji Athel Loren i **+10%** do testów opartych na Ogładzie wobec duchów lasu (driady, złośliwki, drzewce).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Talent Inwokacja (Isha) albo profesja kapłanki Ishy; Tradycja Athel Loren; tylko kobiety", "Oryginał": "Glamourweaver", "Oryginał 2 ed.": "wymagania: Kapłan (Isha), Tradycja Athel Loren, tylko kobiety; koszt 100 PD; +1 do rzucania Tradycji Athel Loren, +10% do testów Ogłady wobec duchów lasu", "Maksimum": "1", "Testy": "Język (Magiczny) przy Tradycji Athel Loren; Charyzma i Plotkowanie wobec duchów lasu" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Talent Inwokacja (Isha) albo profesja kapłanki Ishy; Tradycja Athel Loren; tylko kobiety\n\nOddanie równowadze natury: PS z Talentu dolicza się do Testów rzucania zaklęć Tradycji Athel Loren oraz do Testów opartych na Ogładzie wobec duchów lasu (driady, chochliki, drzewce).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "we-tradycja-athel-loren"]
   },
   {
     "id": "talent-we-sokole-oko",
@@ -152,8 +152,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "US 50%+, Strzał precyzyjny (Marksman)", "Oryginał": "Hawk-Eye" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** US 50%+, Strzał precyzyjny (Marksman)\n\nStrzelając z broni dystansowej (łuk, kusza), możesz przesunąć lokację trafienia o ±10%.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "US 50+; Talent Celny Strzał", "Oryginał": "Hawk-Eye", "Oryginał 2 ed.": "wymagania: US 50%+, Strzał precyzyjny (Marksman); koszt 100 PD; przesunięcie lokacji trafienia o ±10%", "Maksimum": "1", "Testy": "Broń Zasięgowa (Łuki, Kusze)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** US 50+; Talent Celny Strzał\n\nStrzelając z łuku lub kuszy i trafiwszy, możesz przesunąć wynik lokacji trafienia o maksymalnie 10 w górę albo w dół.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -168,8 +168,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Leczenie +10%, Int 40%+", "Oryginał": "Healer" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Leczenie +10%, Int 40%+\n\nLata pracy z dzikimi ziołami: raz przerzucasz każdy test związany z ziołami (Spostrzegawczość przy szukaniu, Wiedza powszechna o ich występowaniu, Rzemiosło (Aptekarz) przy przyrządzaniu).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Leczenie (+10 Rozwinięć); Int 40+", "Oryginał": "Healer", "Oryginał 2 ed.": "wymagania: Leczenie +10%, Int 40%+; koszt 100 PD; przerzut każdego testu związanego z ziołami", "Maksimum": "1", "Testy": "Percepcja (szukanie ziół), Wiedza (Zioła), Rzemiosło (Aptekarstwo)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Leczenie (+10 Rozwinięć); Int 40+\n\nLata pracy z dzikimi ziołami: każdy nieudany Test związany z ziołami (szukanie, wiedza o występowaniu, przyrządzanie) możesz raz przerzucić.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -184,8 +184,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Jeździectwo +10%, Włóczykij", "Oryginał": "Horsemaster" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Jeździectwo +10%, Włóczykij\n\nKrew pradawnych koniarzy Ellyrionu: raz przerzucasz każdy nieudany test związany z końmi (Jeździectwo, Opieka nad zwierzętami, Oswajanie).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Jeździectwo (Konie) (+10 Rozwinięć); Talent Włóczykij", "Oryginał": "Horsemaster", "Oryginał 2 ed.": "wymagania: Jeździectwo +10%, Włóczykij; koszt 100 PD; przerzut każdego nieudanego testu związanego z końmi", "Maksimum": "1", "Testy": "Jeździectwo (Konie), Opieka nad Zwierzętami, Oswajanie (konie)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Jeździectwo (Konie) (+10 Rozwinięć); Talent Włóczykij\n\nKrew pradawnych koniarzy Ellyrionu: każdy nieudany Test związany z końmi możesz raz przerzucić.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -200,12 +200,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Wspinaczka +10%", "Oryginał": "Mountaineer" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Wspinaczka +10%\n\nPoruszasz się po górach (także po trudnym terenie) bez kar (2 ed. s. 137).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Wspinaczka (+10 Rozwinięć)", "Oryginał": "Mountaineer", "Oryginał 2 ed.": "wymagania: Wspinaczka +10%; koszt 100 PD; brak kar do ruchu w górach", "Maksimum": "1", "Testy": "Atletyka i Wspinaczka w górach" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Wspinaczka (+10 Rozwinięć)\n\nPoruszasz się po górach, także po trudnym terenie, bez kar do ruchu. Działa jak Talent *Doświadczony Wędrowiec (Góry)* z podręcznika.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "talent-doswiadczony-wedrowiec-wybrany-teren"]
   },
   {
     "id": "talent-we-obcy",
@@ -216,8 +216,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Zwinne palce +10%, Ulicznik lub Znajomość ulicy", "Oryginał": "Outlander" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Zwinne palce +10%, Ulicznik lub Znajomość ulicy\n\nOdwróciłeś się od elfich obyczajów; życie poza wspólnotą nauczyło cię innych sztuk przetrwania, doprowadzonych do perfekcji: raz przerzucasz każdy test Hazardu, Uroku (blef) i Zwinnych palców.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Zwinne Palce (+10 Rozwinięć); Talent Ulicznik", "Oryginał": "Outlander", "Oryginał 2 ed.": "wymagania: Zwinne palce +10%, Ulicznik lub Znajomość ulicy; koszt 100 PD; przerzut testów Hazardu, Uroku (blef) i Zwinnych palców", "Maksimum": "1", "Testy": "Hazard, Charyzma (blef), Zwinne Palce" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Zwinne Palce (+10 Rozwinięć); Talent Ulicznik\n\nOdwróciłeś się od elfich obyczajów; życie poza wspólnotą nauczyło cię innych sztuk przetrwania: każdy nieudany Test Hazardu, Charyzmy przy blefie i Zwinnych Palców możesz raz przerzucić.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -232,8 +232,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Spostrzegawczość +10%, Tropienie +10%", "Oryginał": "Pathfinder" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Spostrzegawczość +10%, Tropienie +10%\n\nDoświadczony survivalista: raz przerzucasz każdy test przetrwania w dziczy (Tropienie, Sztuka przetrwania, Zastawianie pułapek).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Percepcja i Tropienie (po +10 Rozwinięć)", "Oryginał": "Pathfinder", "Oryginał 2 ed.": "wymagania: Spostrzegawczość +10%, Tropienie +10%; koszt 100 PD; przerzut każdego testu przetrwania w dziczy", "Maksimum": "1", "Testy": "Tropienie, Sztuka Przetrwania, Zastawianie Pułapek" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Percepcja i Tropienie (po +10 Rozwinięć)\n\nDoświadczony survivalista: każdy nieudany Test przetrwania w dziczy możesz raz przerzucić.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -248,8 +248,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Zmysł magii (Aethyric Attunement)", "Oryginał": "Seer" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Zmysł magii (Aethyric Attunement)\n\nWyczuwasz najmniejsze zakłócenia Eteru: oślepiony, z opaską lub we mgle „widzisz” ruchome obiekty w promieniu 10 jardów; ignorujesz zasady bezbronności przy oślepieniu (2 ed. s. 133) i walczysz bez kar; **nigdy nie jesteś zaskoczony**.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Talent Percepcja Magiczna", "Oryginał": "Seer", "Oryginał 2 ed.": "wymagania: Zmysł magii (Aethyric Attunement); koszt 100 PD; widzenie ruchu w promieniu 10 jardów, brak kar za oślepienie, nigdy nie zaskoczony", "Maksimum": "1", "Testy": "Intuicja (wyczuwanie zakłóceń Eteru)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Talent Percepcja Magiczna\n\nWyczuwasz najmniejsze zakłócenia Eteru: oślepiony, z opaską lub we mgle „widzisz” ruchome obiekty w promieniu 10 metrów, ignorujesz kary za Stan Oślepienie w walce i nigdy nie zyskujesz Stanu Zaskoczenie.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -264,12 +264,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Ukrywanie się +10, Śledzenie +10", "Oryginał": "Shade" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Ukrywanie się +10, Śledzenie +10\n\nMistrz skradania: przeciwnicy mają **−10%** do Spostrzegawczości przeciw twojemu Cichemu chodowi; łatwo urządzasz zasadzki i ukrywasz się; przerzucasz każdy test przeciwstawny Cichego chodu, Śledzenia i Ukrywania się.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Skradanie (+10 Rozwinięć)", "Oryginał": "Shade", "Oryginał 2 ed.": "wymagania: Ukrywanie się +10, Śledzenie +10; koszt 100 PD; −10% do Spostrzegawczości przeciwników; przerzut testów przeciwstawnych skradania, śledzenia i ukrywania", "Maksimum": "1", "Testy": "Skradanie (wszystkie)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Skradanie (+10 Rozwinięć)\n\nMistrz skradania: przeciwnicy mają −10 do Percepcji przeciw twojemu Skradaniu, a każdy nieudany Przeciwstawny Test Skradania możesz raz przerzucić. To tytuł elfów, odrębny od Talentu *Cień* z podręcznika (śledzenie).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "talent-cien"]
   },
   {
     "id": "talent-we-szybki-jak-cien",
@@ -280,8 +280,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Zręczność 50%+, Błyskawiczny refleks", "Oryginał": "Shadowfast" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Zręczność 50%+, Błyskawiczny refleks\n\nOpanowałeś **Eleari‑mas** (Opróżnienie) – zaufanie instynktowi ponad umysł: przy ustalaniu Inicjatywy (2 ed. s. 125) rzucasz 2k10 i wybierasz wyższy wynik; Wstrzymanie (Delay) to dla ciebie tylko pół akcji.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Zr 50+ (Zw 50+); Talent Szybki Refleks", "Oryginał": "Shadowfast", "Oryginał 2 ed.": "wymagania: Zręczność 50%+, Błyskawiczny refleks; koszt 100 PD; Inicjatywa: 2k10, wybiera wyższy; Wstrzymanie jako pół akcji", "Maksimum": "1", "Testy": "Inicjatywa (przy ustalaniu kolejności)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Zr 50+ (Zw 50+); Talent Szybki Refleks\n\nOpanowałeś **Eleari‑mas** (Opróżnienie), zaufanie instynktowi ponad umysł: przy ustalaniu kolejności działań rzucasz tak, jak przewiduje stosowana zasada Inicjatywy, ale dwa razy, i wybierasz lepszy wynik (przy stałej kolejności: +10 do Inicjatywy). Możesz opóźnić swoją Turę bez utraty Akcji (ustalone przy konwersji).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -296,12 +296,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Tropienie +10%, Włóczykij", "Oryginał": "Skinwalker" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Tropienie +10%, Włóczykij\n\nMagia lasu przenika cię: udanym Testem SW zmieniasz się w zwierzę czczone jako Dzikin (pełna akcja na przemianę); w stresie (wg MG) nieudany Test SW zmienia cię odruchowo; twoje oczy odbijają światło nawet w elfiej postaci.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Tropienie (+10 Rozwinięć); Talent Włóczykij", "Oryginał": "Skinwalker", "Oryginał 2 ed.": "wymagania: Tropienie +10%, Włóczykij; koszt 100 PD; Test SW: przemiana w zwierzę; oczy odbijają światło", "Maksimum": "1", "Testy": "Siła Woli (przemiana)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Tropienie (+10 Rozwinięć); Talent Włóczykij\n\nMagia lasu przenika cię: udanym Testem Siły Woli zmieniasz się w zwierzę czczone jako Dzikin (Akcja na przemianę w każdą stronę); w stresie (wg MG) nieudany Test Opanowania zmienia cię odruchowo. Twoje oczy odbijają światło nawet w elfiej postaci.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "profesja-we-dzikin"]
   },
   {
     "id": "talent-we-chodzacy-po-drzewach",
@@ -312,8 +312,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Leśny Wędrowiec", "Oryginał": "Treewalker" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Leśny Wędrowiec\n\nChodzisz po gałęziach z normalną Szybkością i nigdy nie testujesz Wspinaczki przy drzewach; Zręczność testujesz tylko, skacząc między niestykającymi się drzewami.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Talent Leśny Wędrowiec", "Oryginał": "Treewalker", "Oryginał 2 ed.": "wymagania: Leśny Wędrowiec; koszt 100 PD; normalna Szybkość po gałęziach, brak testów wspinaczki przy drzewach", "Maksimum": "1", "Testy": "Atletyka (skoki między drzewami)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Talent Leśny Wędrowiec\n\nChodzisz po gałęziach z normalną Szybkością i nigdy nie testujesz Wspinaczki na drzewach; Test Atletyki wykonujesz tylko, skacząc między niestykającymi się drzewami.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -328,12 +328,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Wiedza powszechna +10%, Obieżyświat", "Oryginał": "Wayfarer" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Wiedza powszechna +10%, Obieżyświat\n\nWeteran wielu podróży: Wiedzę powszechną zawsze traktujesz jak niewyszkoloną umiejętność podstawową (połowa Int), nawet w regionach, których nie wybrałeś.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Wiedza (dowolna okolica) (+10 Rozwinięć); Talent Obieżyświat", "Oryginał": "Wayfarer", "Oryginał 2 ed.": "wymagania: Wiedza powszechna +10%, Obieżyświat; koszt 100 PD; Wiedza powszechna zawsze jak umiejętność podstawowa", "Maksimum": "1", "Testy": "Wiedza (dowolna okolica)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Wiedza (dowolna okolica) (+10 Rozwinięć); Talent Obieżyświat\n\nWeteran wielu podróży: każdą Wiedzę o okolicy możesz testować bez Rozwinięć (na samą Int), nawet o regionach, których nie znasz.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "talent-obiezyswiat"]
   },
   {
     "id": "talent-we-straznik-drogi",
@@ -344,12 +344,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Ukrywanie się +10%, Strzał wyborowy (Sharpshooter)", "Oryginał": "Waywatcher" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Ukrywanie się +10%, Strzał wyborowy (Sharpshooter)\n\nStrzeżesz ścieżek do domów krewnych i znasz wiele technik pułapek: raz przerzucasz każdy test zastawiania lub wykrywania pułapek; przeciwstawne Testy Spostrzegawczości przeciw twoim pułapkom mają **−10%**.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Skradanie (+10 Rozwinięć); Talent Strzał w Dziesiątkę", "Oryginał": "Waywatcher", "Oryginał 2 ed.": "wymagania: Ukrywanie się +10%, Strzał wyborowy (Sharpshooter); koszt 100 PD; przerzut testów pułapek; −10% do Spostrzegawczości przeciw twoim pułapkom", "Maksimum": "1", "Testy": "Zastawianie Pułapek, Percepcja (pułapki)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Skradanie (+10 Rozwinięć); Talent Strzał w Dziesiątkę\n\nStrzeżesz ścieżek do domów krewnych: każdy nieudany Test zastawiania lub wykrywania pułapek możesz raz przerzucić, a Testy Percepcji przeciw twoim pułapkom mają −10.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "profesja-elven-straznik-sciezek"]
   },
   {
     "id": "talent-we-mistrz-broni",
@@ -360,8 +360,8 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "WW 50%+, Urodzony wojownik", "Oryginał": "Weaponmaster" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** WW 50%+, Urodzony wojownik\n\nWyczuwasz wyważenie każdej broni: po udanym trafieniu możesz przesunąć lokację trafienia o ±10%.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "WW 50+; Talent Urodzony Wojownik", "Oryginał": "Weaponmaster", "Oryginał 2 ed.": "wymagania: WW 50%+, Urodzony wojownik; koszt 100 PD; przesunięcie lokacji trafienia o ±10%", "Maksimum": "1", "Testy": "Broń Biała (wszystkie)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** WW 50+; Talent Urodzony Wojownik\n\nWyczuwasz wyważenie każdej broni: po udanym trafieniu wręcz możesz przesunąć wynik lokacji trafienia o maksymalnie 10 w górę albo w dół.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
@@ -376,12 +376,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Zręczność 50%+, Szybkie przeładowanie", "Oryginał": "Windrider" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Zręczność 50%+, Szybkie przeładowanie\n\nOd lat dosiadasz skrzydlatych istot: masz zdolność **Woltyżerka** przy latających wierzchowcach i nie zdajesz Testów SW związanych z lękiem wysokości.",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Zr 50+ (Zw 50+); Talent Szybkie Przeładowanie", "Oryginał": "Windrider", "Oryginał 2 ed.": "wymagania: Zręczność 50%+, Szybkie przeładowanie; koszt 100 PD; Woltyżerka na latających wierzchowcach, brak testów lęku wysokości", "Maksimum": "1", "Testy": "Jeździectwo latających wierzchowców" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Zr 50+ (Zw 50+); Talent Szybkie Przeładowanie\n\nOd lat dosiadasz skrzydlatych istot: korzystasz z Talentu *Woltyżerka* na latających wierzchowcach i nie testujesz lęku wysokości. Zbliżony talent 4 ed.: *Jeździec Przestworzy* (Elven Civilizations).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "talent-woltyzerka", "talent-elven-jezdziec-przestworzy"]
   },
   {
     "id": "talent-we-mowca-wiatru",
@@ -392,12 +392,12 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Malla‑room‑ba‑larin +10% lub Fan‑Eltharin +10%", "Oryginał": "Windtalker" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Malla‑room‑ba‑larin +10% lub Fan‑Eltharin +10%\n\nSłuchając drzew (Szept liści), automatycznie zdajesz Test Spostrzegawczości; możesz przez drzewa przesyłać proste wiadomości na **10 + k10 mil** (2k10 minut w każdą stronę).",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Język (Drzew – Malla‑room‑ba‑larin) albo Język (Fan‑Eltharin) (+10 Rozwinięć)", "Oryginał": "Windtalker", "Oryginał 2 ed.": "wymagania: Malla‑room‑ba‑larin +10% lub Fan‑Eltharin +10%; koszt 100 PD; automatyczny Szept liści; wiadomości na 10 + k10 mil", "Maksimum": "1", "Testy": "Percepcja (Szept liści)" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Język (Drzew – Malla‑room‑ba‑larin) albo Język (Fan‑Eltharin) (+10 Rozwinięć)\n\nSłuchając drzew (Szept liści), automatycznie zdajesz Test Percepcji; możesz przez drzewa przesyłać proste wiadomości na 10 + 1k10 mil (2k10 minut w każdą stronę).",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "we-zasady-postaci"]
   },
   {
     "id": "talent-we-dziki-lowca",
@@ -408,11 +408,11 @@
     "tags": ["talenty", "elfy"],
     "places": ["athel-loren"],
     "groups": ["lesne-elfy"],
-    "facts": { "Edycja": "2 ed. – do konwersji na 4 ed.", "Wymagania": "Kapłan (Kurnous), Jeździectwo, Tropienie +10%", "Oryginał": "Wild Hunter" },
-    "summary": "*Tytuł honorowy kithbandu Leśnych Elfów (zasady 2 ed.): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; koszt 100 PD; elf może znać tyle talentów kithbandu, ile wynosi pierwsza cyfra jego Inteligencji. Odsyłacze „WFRP s.” – podręcznik 2 ed.*\n\n**Wymagania:** Kapłan (Kurnous), Jeździectwo, Tropienie +10%\n\nBoska moc Kurnousa przemienia cię: rośniesz (+k5 cali, +2k10 funtów), dzika grzywa i słabo świecące oczy; **+k5% do Krzepy**; przy Szarży i Szaleńczym ataku zyskujesz zdolność **Niepokojący** (2 ed. s. 102). (Zdolność Dzikich Jeźdźców Kurnousa – kindredu tylko dla BN.)",
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Wymagania": "Talent Inwokacja (Kurnous) albo profesja kapłana Kurnousa; Jeździectwo; Tropienie (+10 Rozwinięć)", "Oryginał": "Wild Hunter", "Oryginał 2 ed.": "wymagania: Kapłan (Kurnous), Jeździectwo, Tropienie +10%; koszt 100 PD; +k5% do Krzepy; przy Szarży i Szaleńczym ataku zdolność Niepokojący", "Maksimum": "1", "Testy": "Zastraszanie przy Szarży" },
+    "summary": "*Talent kithbandu Leśnych Elfów (tytuł honorowy): dostępny po wstąpieniu do kithbandu kindredu, który go oferuje; wykupuje się go jak Talent. Elf może znać tyle talentów kithbandu, ile wynosi jego Bonus z Inteligencji.*\n\n**Wymagania:** Talent Inwokacja (Kurnous) albo profesja kapłana Kurnousa; Jeździectwo; Tropienie (+10 Rozwinięć)\n\nBoska moc Kurnousa przemienia cię: rośniesz (+1k5 cali, +2k10 funtów), dostajesz dziką grzywę i słabo świecące oczy; na stałe +3 do Siły. W Turze, w której szarżujesz, masz Cechę Strach (1). To zdolność Dzikich Jeźdźców Kurnousa – kindredu tylko dla BN.",
     "refs": [
       { "src": "wood-elves", "page": 12, "pageEnd": 14 }
     ],
-    "see": ["lore-we-kindredy"]
+    "see": ["lore-we-kindredy", "profesja-elven-dziki-jezdziec"]
   }
 ]
