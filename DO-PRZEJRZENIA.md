@@ -3,7 +3,7 @@
 Plik generowany przez `npm run data` z `data/review.json` i treści wpisów – nie edytuj ręcznie.
 Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w aplikacji (Do przejrzenia).
 
-## Decyzje ogólne (8)
+## Decyzje ogólne (10)
 
 - [ ] Ceny z 2. edycji przeliczono współczynnikami (mediany z par: książka 2 ed. wobec cennika Starego Świata). Kategorie bez par dostały współczynnik najbliższej kategorii.
 - [ ] Zbroja łuskowa: cena w kampanii dobrana między kolczugą a płytą (kaftan 20 ZK). Nieruchomości ×1,4. Zboża przy założeniu, że ćwiertnia to 200 kg. – Zbroja łuskowa (Zbrojownia) (`zbroj2-zbroja-luskowa`); Ziemia i nieruchomości – cennik (Zbrojownia) (`zbroj2-cennik-nieruchomosci`)
@@ -13,6 +13,8 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Treści z 3. edycji: 100 srebrników 3 ed. to 1 ZK, czyli kwoty w szylingach dzielone przez 5. Kości wyzwania: 0 to Łatwy (+40), 1 to Przeciętny (+20), 2 to Wymagający (+0), 3 to Problematyczny (−10), 4 to Trudny (−20). – Liber Fanatica VII – Encounters, Cards and Teamplay (2010, 3 ed.) (`lf7-wstep`); Liber Fanatica IX, cz. 1 (3 ed.) – zawartość (`lf9-wstep`)
 - [ ] Expanded Characters Module: kwoty w sakiewkach startowych zostały z 2. edycji, bez przeliczania. – Zawartość sakiewki (k10) i broń ręczna (k100) – Expanded Characters Module (`ecm-sakiewka-bron`)
 - [ ] Talent „Zwierzęcy towarzysz” i efekty sztuczek zwierząt z Liber Fanatica VII ułożono przy konwersji. Poskramiacz z LF VII odsyła do Poskramiacza Bestii, bez osobnej ścieżki. – Zwierzęta towarzyszące i oswajanie (LF VII) (`lf7-zwierzeta-towarzyszace`); Poskramiacz zwierząt (profesja 3 ed., LF VII) (`profesja-lf7-poskramiacz`)
+- [ ] Leśne Elfy: modyfikatory ±5% z 2 ed. zaokrąglono do ±10. W innych książkach zostały jako ±5. – Leśne Elfy jako postacie (zasady 2 ed.): cechy rasowe, łucznictwo, szept liści, Dzieci Bogów, tabela profesji, Sierota Ishy, Klątwa Dziczy (`we-zasady-postaci`)
+- [ ] Siedem profesji leśnych elfów z 2 ed. ma odpowiednik w dodatkach do 4 ed., więc wpisy zawierają tylko opis i odesłanie. Dzikin nie ma odpowiednika: jeden etap, Brąz 2. – Śpiewające Ostrze (profesja zaawansowana, 2 ed.) (`profesja-we-spiewajace-ostrze`); Służka / Szafarz (profesja podstawowa, 2 ed.) (`profesja-we-sluzka-szafarz`); Śpiewak Zaklęć (profesja zaawansowana, 2 ed.) (`profesja-we-spiewak-zaklec`); Tkacz Zaklęć (profesja zaawansowana, 2 ed.) (`profesja-we-tkacz-zaklec`); Śpiewak Drzew (profesja zaawansowana, 2 ed.) (`profesja-we-spiewak-drzew`); Tancerz Wojny (profesja zaawansowana, 2 ed.) (`profesja-we-tancerz-wojny`); Jeździec Wojennego Jastrzębia (profesja zaawansowana, 2 ed.) (`profesja-we-jezdziec-jastrzebia`)
 
 ## Stworzenia i BN: Żywotność, Rozmiar, Ataki (15)
 
@@ -32,7 +34,7 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Profile BN z Marienburga (113) wygenerował skrypt z tabeli konwersji; sprawdzono je wyrywkowo. PP podano w liczbach z 2. edycji. Lśniak: Żyw 12 (2 ed.: 16). – Lśniak (Shiner) – olbrzymia ameba (Marienburg Project) (`mar-stw-lsniak`)
 - [ ] Stworzenia z podręcznika 1. edycji: Inicjatywa i Zwinność = I−10, Zręczność −5, Siła i Wytrzymałość ×10, Żywotność według wzoru 4 ed.
 
-## Magia, rytuały i przedmioty (13)
+## Magia, rytuały i przedmioty (15)
 
 - [ ] Tworzenie rytuałów: poziom Profesji zamiast cechy Magia, ±2 poziomu mocy to ±5 PZ, miesiąc badań to 1 Zajęcie, twórca nie płaci PD. – Tworzenie własnych rytuałów – koncept i formuła (`magia2-tworzenie-rytualow`); Tworzenie rytuałów – etapy badań, próba odprawienia, zapis (`magia2-tworzenie-rytualow-badania`); Tworzenie rytuałów – tabela Wyników badań (k100) (`magia2-tworzenie-rytualow-wyniki`); Tworzenie rytuałów – tabele Składników, Konsekwencji i Właściwości (`magia2-tworzenie-rytualow-skladniki`)
 - [ ] Nowe zaklęcia Guślarstwa mają PZ 0, jak w podstawce. – Sztylet Sztuki (Dagger of the Art) (`shades2-zaklecie-sztylet-sztuki`); Kij Odpędzenia (Fellstave) (`shades2-zaklecie-kij-odpedzenia`); Radość Halethy (Halétha’s Joy) (`shades2-zaklecie-radosc-halethy`); Wigor (Invigorate) (`shades2-zaklecie-wigor`); Miłosny Lok (Lovelock) (`shades2-zaklecie-milosny-lok`); Mroczna Jazda (Myrkride) (`shades2-zaklecie-mroczna-jazda`); Oczyszczenie (Purify) (`shades2-zaklecie-oczyszczenie`); Ukryty Krok (Sightstep) (`shades2-zaklecie-ukryty-krok`); Srebrny Przypływ (Silvertide) (`shades2-zaklecie-srebrny-przyplyw`); Wypędzenie (The Ousting) (`shades2-zaklecie-wypedzenie`); Osłona przed Wiedźmą (Wyrd Ward) (`shades2-zaklecie-oslona-przed-wiedzma`); Zwodniczy Sen (Nekromancja) (`shades2-zaklecie-sen-zwodniczy`)
@@ -47,8 +49,10 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6. – Cień rozpaczy (`potepieniec1-zaklecie-cien-rozpaczy`); Wyssanie magii (`potepieniec1-zaklecie-wyssanie-magii`); Tęczowy most (`potepieniec1-zaklecie-teczowy-most`)
 - [ ] Przedmioty z Marienburga z zaklęciem związanym („jakby miał Magię 2”): Test Języka (Magicznego) z Inteligencją +15. Amulet dzikiej magii: granica PZ 5 z 2 ed. zapisana jako PZ do 2. – Buty Lotu (Marienburg Project) (`mar-art-buty-lotu`)
 - [ ] Podręcznik Akademika: 3 punkty sympatii dają +1 PS. Kontrzaklęcia odejmują 2, 4 albo 6 PS zamiast k10, 2k10 albo 3k10. Składnik za 50 ZK kosztuje 5 ZK (w kampanii 15 ZK). – Magia otoczenia – składniki i prawa sympatii (Zarażenia, Podobieństwa, Imion), linie mocy, badania (`akademik-magia-otoczenia`); Wyssanie (kontrzaklęcie, Podręcznik Akademika) (`zaklecie-akademik-wyssanie`)
+- [ ] Leśne Elfy: dodatkowa „Kość Chaosu” z 2 ed. to w 4 ed. wynik z cyfrą jedności 8 w Teście Rzucania (przy dwóch kościach także 7), który daje Mniejszą Manifestację. W Tysiącu Tronów zapisano ją inaczej: każdy dublet to Przekleństwo Tzeentcha. – Sekrety miejsc Athel Loren – wątki przygód przy lokacjach (Cyanathair, Zdrada w Dzikiej Puszczy, Zaginiony dziedzic, Żelazne orki) (`we-loren-sekrety-miejsc`)
+- [ ] Zaklęcia Ishy zapisano jako Cuda, bez PZ. Rytuał Wiosennego Przebudzenia: PZ 8 (10 przed przesileniem zimowym). – Rytuał Wiosennego Przebudzenia (rytuał Leśnych Elfów, 2 ed.) (`we-rytual-wiosennego-przebudzenia`)
 
-## Religia, zdrowie i umysł (8)
+## Religia, zdrowie i umysł (9)
 
 - [ ] Asceza, biczowanie i Zaśpiew: +1 PS za kość z ascezy, za Zaśpiew i za każde 3 Rany z biczowania. – Asceza i posty (zasady opcjonalne) (`zbawienie2-zasady-asceza`); Samobiczowanie, okaleczenie i piętna (zasady opcjonalne) (`zbawienie2-zasady-umartwianie`); Zaśpiew (`zbawienie2-talent-zaspiew`)
 - [ ] Stygmaty pojawiają się po wyrzuceniu 11 w Teście Modlitwy; modyfikatory ±5 zostają. – Zasada opcjonalna: boskie stygmaty (`zbawienie2-stygmaty-zasady`)
@@ -58,6 +62,7 @@ Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w apli
 - [ ] Galopujące suchoty: w druku stoi „−1%”, przyjęto −5. – Galopujące suchoty (choroba) (`drachenfels1-choroba-galopujace-suchoty`)
 - [ ] Leczenie Przypadłości według 1 ed.: 10 punktów marginesu to 1 PS. Ceny zabiegów (ok. 50 ZK), leków (10 ZK na tydzień) i składników trucizn (3k10 s) zostały z książki. – Leczenie Przypadłości – przytułki, chirurgia czaszki, leki i magia (`wfrp1-leczenie-przypadlosci`); Warzenie trucizn, pasta na ostrze i wykrycie trucizny w jedzeniu (`wfrp1-wyrob-trucizn`)
 - [ ] Choroby zawodowe magów: 1k6 Punktów Obłędu demonologa zamieniono na 1k10 Punktów Zepsucia. – Magiczne choroby zawodowe – tabela k100 dla demonologów, nekromantów i mrocznych czarodziejów (`wfrp1-choroby-zawodowe-magow`); Magiczne choroby zawodowe – objawy i stadia (trupi wygląd, nocny tryb życia, paraliż i inne) (`wfrp1-choroby-magow-opisy`)
+- [ ] Przypadłość „Sierota Ishy” (elf z dala od lasu) i odpowiedniki dawnych chorób umysłu leśnych elfów dobrano przy konwersji. – Sierota Ishy (Przypadłość Leśnych Elfów) (`we-zaburzenie-sierota-ishy`)
 
 ## Miejsca, organizacje i przygody (8)
 

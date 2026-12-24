@@ -9,7 +9,9 @@
       { "id":"nieludzie-1ed","text":"Profile z 1. edycji: nieludzie bez dodatkowych korekt rasowych, a Zwinność BN to średnia Inicjatywy i Zręczności.","refs":[] },
       { "id":"3ed-pieniadze","text":"Treści z 3. edycji: 100 srebrników 3 ed. to 1 ZK, czyli kwoty w szylingach dzielone przez 5. Kości wyzwania: 0 to Łatwy (+40), 1 to Przeciętny (+20), 2 to Wymagający (+0), 3 to Problematyczny (−10), 4 to Trudny (−20).","refs":["lf7-wstep","lf9-wstep"] },
       { "id":"ecm-sakiewki","text":"Expanded Characters Module: kwoty w sakiewkach startowych zostały z 2. edycji, bez przeliczania.","refs":["ecm-sakiewka-bron"] },
-      { "id":"lf7-towarzysz","text":"Talent „Zwierzęcy towarzysz” i efekty sztuczek zwierząt z Liber Fanatica VII ułożono przy konwersji. Poskramiacz z LF VII odsyła do Poskramiacza Bestii, bez osobnej ścieżki.","refs":["lf7-zwierzeta-towarzyszace","profesja-lf7-poskramiacz"] }
+      { "id":"lf7-towarzysz","text":"Talent „Zwierzęcy towarzysz” i efekty sztuczek zwierząt z Liber Fanatica VII ułożono przy konwersji. Poskramiacz z LF VII odsyła do Poskramiacza Bestii, bez osobnej ścieżki.","refs":["lf7-zwierzeta-towarzyszace","profesja-lf7-poskramiacz"] },
+      { "id":"we-piatki","text":"Leśne Elfy: modyfikatory ±5% z 2 ed. zaokrąglono do ±10. W innych książkach zostały jako ±5.","refs":["we-zasady-postaci"] },
+      { "id":"we-profesje","text":"Siedem profesji leśnych elfów z 2 ed. ma odpowiednik w dodatkach do 4 ed., więc wpisy zawierają tylko opis i odesłanie. Dzikin nie ma odpowiednika: jeden etap, Brąz 2.","refs":["profesja-we-spiewajace-ostrze","profesja-we-sluzka-szafarz","profesja-we-spiewak-zaklec","profesja-we-tkacz-zaklec","profesja-we-spiewak-drzew","profesja-we-tancerz-wojny","profesja-we-jezdziec-jastrzebia"] }
     ]
   },
   {
@@ -47,7 +49,9 @@
       { "id":"liber-mutandis","text":"Liber Mutandis pozwala wykupić Wiedzę (Magia) poza profesją.","refs":["middenheim2-liber-mutandis"] },
       { "id":"potepieniec-tradycje","text":"Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6.","refs":["potepieniec1-zaklecie-cien-rozpaczy","potepieniec1-zaklecie-wyssanie-magii","potepieniec1-zaklecie-teczowy-most"] },
       { "id":"mar-zwiazane","text":"Przedmioty z Marienburga z zaklęciem związanym („jakby miał Magię 2”): Test Języka (Magicznego) z Inteligencją +15. Amulet dzikiej magii: granica PZ 5 z 2 ed. zapisana jako PZ do 2.","refs":["mar-art-buty-lotu"] },
-      { "id":"akademik-magia","text":"Podręcznik Akademika: 3 punkty sympatii dają +1 PS. Kontrzaklęcia odejmują 2, 4 albo 6 PS zamiast k10, 2k10 albo 3k10. Składnik za 50 ZK kosztuje 5 ZK (w kampanii 15 ZK).","refs":["akademik-magia-otoczenia","zaklecie-akademik-wyssanie"] }
+      { "id":"akademik-magia","text":"Podręcznik Akademika: 3 punkty sympatii dają +1 PS. Kontrzaklęcia odejmują 2, 4 albo 6 PS zamiast k10, 2k10 albo 3k10. Składnik za 50 ZK kosztuje 5 ZK (w kampanii 15 ZK).","refs":["akademik-magia-otoczenia","zaklecie-akademik-wyssanie"] },
+      { "id":"we-kosc-chaosu","text":"Leśne Elfy: dodatkowa „Kość Chaosu” z 2 ed. to w 4 ed. wynik z cyfrą jedności 8 w Teście Rzucania (przy dwóch kościach także 7), który daje Mniejszą Manifestację. W Tysiącu Tronów zapisano ją inaczej: każdy dublet to Przekleństwo Tzeentcha.","refs":["we-loren-sekrety-miejsc"] },
+      { "id":"we-isha","text":"Zaklęcia Ishy zapisano jako Cuda, bez PZ. Rytuał Wiosennego Przebudzenia: PZ 8 (10 przed przesileniem zimowym).","refs":["we-rytual-wiosennego-przebudzenia"] }
     ]
   },
   {
@@ -60,7 +64,8 @@
       { "id":"mutacje-fan","text":"Mutacje z Księgi Spaczenia mające odpowiednik w fanowskim Podręczniku Mutanta dostały tylko odesłanie, bez własnego wpisu.","refs":[] },
       { "id":"drachenfels-suchoty","text":"Galopujące suchoty: w druku stoi „−1%”, przyjęto −5.","refs":["drachenfels1-choroba-galopujace-suchoty"] },
       { "id":"wfrp1-leczenie","text":"Leczenie Przypadłości według 1 ed.: 10 punktów marginesu to 1 PS. Ceny zabiegów (ok. 50 ZK), leków (10 ZK na tydzień) i składników trucizn (3k10 s) zostały z książki.","refs":["wfrp1-leczenie-przypadlosci","wfrp1-wyrob-trucizn"] },
-      { "id":"wfrp1-choroby-magow","text":"Choroby zawodowe magów: 1k6 Punktów Obłędu demonologa zamieniono na 1k10 Punktów Zepsucia.","refs":["wfrp1-choroby-zawodowe-magow","wfrp1-choroby-magow-opisy"] }
+      { "id":"wfrp1-choroby-magow","text":"Choroby zawodowe magów: 1k6 Punktów Obłędu demonologa zamieniono na 1k10 Punktów Zepsucia.","refs":["wfrp1-choroby-zawodowe-magow","wfrp1-choroby-magow-opisy"] },
+      { "id":"we-sierota","text":"Przypadłość „Sierota Ishy” (elf z dala od lasu) i odpowiedniki dawnych chorób umysłu leśnych elfów dobrano przy konwersji.","refs":["we-zaburzenie-sierota-ishy"] }
     ]
   },
   {

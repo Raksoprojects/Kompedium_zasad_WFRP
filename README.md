@@ -18,6 +18,7 @@ Kompendium zasad i wiedzy do Warhammer Fantasy Roleplay 4 ed. – aplikacja webo
 7. Fanowskie (podfoldery), przygody
 
 Sprzeczności materiałów fanowskich z kanonem są oznaczane w aplikacji i zbierane w [KONFLIKTY.md](KONFLIKTY.md).
+Decyzje przyjęte przy konwersji starszych edycji są w [DO-PRZEJRZENIA.md](DO-PRZEJRZENIA.md) (źródło: `data/review.json`) i w tymczasowej zakładce aplikacji.
 
 ## Prawa autorskie i bezpieczeństwo
 

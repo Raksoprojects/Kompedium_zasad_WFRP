@@ -5,14 +5,36 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "miejsca", "miejsca magiczne", "mapy", "nawigacja"],
-    "places": ["athel-loren", "bretonnia", "quenelles"],
-    "groups": ["lesne-elfy"],
+    "tags": [
+      "las",
+      "elfy",
+      "miejsca",
+      "miejsca magiczne",
+      "mapy",
+      "nawigacja"
+    ],
+    "places": [
+      "athel-loren",
+      "bretonnia",
+      "quenelles"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
     "summary": "**Spis miejsc Athel Loren** (rozdz. VII *Wood Elves*). Większość kontaktów Leśnych Elfów z ludźmi zachodzi na granicy z **Quenelles** i na południowym skraju lasu – tam zaczynają się cztery zaczepki przygód, które mogą poprowadzić BG do pozostałych miejsc.\n\n**Każda lokacja w lesie ma cztery parametry :**\n- **Nawigacja** – modyfikator Testu Nawigacji / Zmysłu magii przy podróży do miejsca (zob. *Wędrówka przez Athel Loren*). Skala: Łatwa (+40), Przeciętna (+20), Wymagająca (+0), Problematyczna (−10), Trudna (−20), Bardzo Trudna (−30). „Tylko Percepcja Magiczna” – miejsce znajdzie tylko ten, kto podąża prądami eteru.\n- **Nastawienie lasu** – modyfikator testów Ogłady z duchami regionu: Przyjazne (+20), Życzliwe (+10), Neutralne (+0), Chłodne (−10), Wrogie (−20), Nieprzyjaciel (−30).\n- **Magia** – premia do Testów Języka (Magicznego) dla wskazanych tradycji: +10 za każdy +1 z opisu miejsca (ponad ogólne premie lasu: Niebiosa +10, Życie +10, Zwierzęta +10, Ogień −10).\n- **Kindredy** – które kindredy Asrai żyją w okolicy.\n\n**Legenda mapy:** 1 Quenelles · 2 Dzikie Wrzosowiska · 3 Zamek Carrard · 4 Ruiny Zamku Fulk · 5 Łąkowe Polany · 6 Sale Equos · 7 Dąb Wieków · 8 Lustrzane Sadzawki Ithoriena · 9 Kowadło Vaula · 10 Głębokie Lasy Durthu · 11 Północni Strażnicy · 12 Polana Zagubionych · 13 Wzgórza Umarłych · 14 Zachodni Strażnicy · 15 Zielonoskóry Monolit Anghifyla · 16 Drzewo Niedoli · 17 Wieża Wiecznego Lasu · 18 Polana Wiecznego Księżyca · 19 Sale Anaeretha · 20 Sale Uczt Tańca Wojny · 21 Pałac Wodospadu Dworu Najad · 22 Rada Bestii · 23 Most Ptaków · 24 Polana Króla · 25 Kryształowe Jezioro · 26 Coeth‑Mara · 27 Dzika Puszcza · 28 Sosnowe Turnie · 29 Łzy Ishy · 30 Skalne Sale Findol · 31 Gniazda Władców Jastrzębi · 32 Krypty Zimy · 33 Polana w Rozpadlinie Beithira Seuna.\n\nSekrety i wątki przygód przypisane do poszczególnych miejsc zebrano osobno (wpis ze spoilerem).",
     "refs": [
-      { "src": "wood-elves", "page": 61, "pageEnd": 62 }
+      {
+        "src": "wood-elves",
+        "page": 61,
+        "pageEnd": 62
+      }
     ],
-    "see": ["we-nawigacja-loren", "lore-we-athel-loren", "we-loren-sekrety-miejsc", "we-zaczepki-loren"]
+    "see": [
+      "we-nawigacja-loren",
+      "lore-we-athel-loren",
+      "we-loren-sekrety-miejsc",
+      "we-zaczepki-loren"
+    ]
   },
   {
     "id": "we-loren-quenelles",
@@ -20,15 +42,43 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["miasta", "szlachta", "polityka", "elfy", "historia", "dyplomacja"],
-    "places": ["quenelles", "bretonnia", "athel-loren"],
-    "groups": ["lesne-elfy", "dworzanie"],
-    "facts": { "Ludność": "7200", "Garnizon": "20a i 30b/300c (wg Sigmar's Heirs)", "Bogactwo": "2", "Źródło dochodu": "wino, piwo, podatki i dziesięciny", "Władca": "książę Tankred II" },
+    "tags": [
+      "miasta",
+      "szlachta",
+      "polityka",
+      "elfy",
+      "historia",
+      "dyplomacja"
+    ],
+    "places": [
+      "quenelles",
+      "bretonnia",
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "dworzanie"
+    ],
+    "facts": {
+      "Ludność": "7200",
+      "Garnizon": "20a i 30b/300c (wg Sigmar's Heirs)",
+      "Bogactwo": "2",
+      "Źródło dochodu": "wino, piwo, podatki i dziesięciny",
+      "Władca": "książę Tankred II"
+    },
     "summary": "**Historia:** Athel Loren wpływa na Quenelles od zjednoczenia Bretonii ponad 1500 lat temu. Dekadę po tym, jak umierającego **Gillesa Zjednoczyciela** przyjęła Pani Jeziora, jego dziedzic **Ludwik Porywczy** chciał renegocjować surowe warunki Czarodziejki Fey. Jego wysłannik, wytrwały rycerz **Gaston de Galliard**, cudem przeżył Loren i wrócił z nowym porozumieniem: Królowa Lasu będzie wypuszczać porwane dziewczęta pod warunkiem, że bramy Bretonii pozostaną na zawsze otwarte dla lasu. Król kazał księciu Quenelles zburzyć wschodni mur i w jego miejscu zbudować kaplicę Czarodziejki Fey.\nZ najdalej wysuniętych na wschód dzielnic do dziś widać zarys Loren, a **Kaplica Fey** jest celem pielgrzymów szukających łaski lub wybawienia. Co roku przed Dzikim Gonem Oriona dzielnicę kaplicy zalewają wiejscy znachorzy i grajkowie – ich apokaliptyczna hulanka nadaje miastu bachanaliczny klimat.\n**Zakaz rozbudowy:** dekret Ludwika zabrania też rozbudowy Quenelles poza obecne granice – Królowa Lasu obiecała Galliardowi zawsze pomagać w obronie Bretonii, dopóki jej lasy i jeziora pozostaną nietknięte. Inne księstwa czasem łamały dekret, książęta Quenelles – nigdy. Mieszkańcy uważają nawet remont starego domu za rozbudowę, która może rozgniewać fey; mimo wewnętrznych belek i kozłów podpierających stare budynki całe miasto wygląda na ruinę, a wokół murów skupiają się prowizoryczne slumsy.\n**Polityka:** zrujnowany pałac książęcy stoi na wzgórzu na północ od miasta. Sędziwy **książę Tankred II** jest czczony jako bohater, ale pomniejsza arystokracja uchodzi za zdegenerowaną i wyniosłą – wieżyczki jej rozpadających się rezydencji wyrastają z zarośniętych ogrodów wokół pałacu. Arystokraci mają żal, że geografia odebrała im należne ziemie; dla podkreślenia statusu oddają się rzadkim zbytkom i otwarcie drwią z mieszczan. Bajlif i jego strażnicy, sami bojący się drwin szlachty, umacniają władzę okrutną przemocą wobec ludności.\nPanowanie Tankreda dobiega końca, a następcy brak. Dwóch głównych kandydatów to jego bratankowie: okrutny **hrabia Hincmar** z Massif Orcal i młody **lord Therevault**. Hincmar ma większe poparcie szlachty – liczy ona, że jego bezwzględna ambicja pozwoli jej poszerzyć włości. Chciwość na wzgórzu pałacowym jest tak powszechna, że wielu szlachciców już – nawet o tym nie wiedząc – zaprzedało dusze Slaaneshowi i Tzeentchowi.\n**Dyplomacja fey:** mimo pozornej czci mieszkańców uległość Quenelles ciąży Asrai – rozumieją stałe ryzyko buntu ludzi i starają się łagodzić zdrowy strach, który co jesień podsyca Orion. Wysłannicy Czarodziejki Fey często odwiedzają miasto, ukryci magicznymi urokami, które czynią ich niemal niewidzialnymi. Choć mogą szybko pokonywać wielkie odległości Ścieżką Cieni, wolą prowadzić dyplomację z Bretonią przez księcia Tankreda (przeciwnicy oskarżają go o „ugodowość wobec fey”, ale dawne zasługi chronią go przed poważną krytyką). Pytani przez Tankreda o los syna Einharda odpowiadają, że prawdę znają tylko duchy Loren.\nW ostatniej dekadzie na pobliskich Dzikich Wrzosowiskach wyrosło wiele młodych drzew. Asrai wiedzą, że to sprawka **Drychy** i jej złych driad, ale nie mówią tego ludziom – mieszkańcom tłumaczy się, że napór lasu na Quenelles to znak łaski ducha lasu.",
     "refs": [
-      { "src": "wood-elves", "page": 62, "pageEnd": 63 }
+      {
+        "src": "wood-elves",
+        "page": 62,
+        "pageEnd": 63
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-sekrety-miejsc", "we-zaczepki-loren"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-sekrety-miejsc",
+      "we-zaczepki-loren"
+    ]
   },
   {
     "id": "we-loren-dzikie-wrzosowiska",
@@ -36,15 +86,43 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "miejsca magiczne", "cmentarze", "nekromancja", "nieumarli", "duchy", "historia"],
-    "places": ["athel-loren", "quenelles", "carcassonne"],
-    "groups": ["lesne-elfy", "nieumarli", "zwierzoludzie"],
-    "facts": { "Nawigacja": "Bardzo Łatwa (+30)", "Nastawienie lasu": "Chłodne (−10)", "Magia": "Nekromancja (+1 kość), Śmierć (+1)", "Kindredy": "Odmieńcy" },
+    "tags": [
+      "las",
+      "miejsca magiczne",
+      "cmentarze",
+      "nekromancja",
+      "nieumarli",
+      "duchy",
+      "historia"
+    ],
+    "places": [
+      "athel-loren",
+      "quenelles",
+      "carcassonne"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "nieumarli",
+      "zwierzoludzie"
+    ],
+    "facts": {
+      "Nawigacja": "Bardzo Łatwa (+30)",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "Nekromancja (+1 kość), Śmierć (+1)",
+      "Kindredy": "Odmieńcy"
+    },
     "summary": "Wokół Strażników wyznaczających granice Loren splątany las co jakiś czas ustępuje wrzosom. Zielarze z Quenelles szukający rzadkich roślin to jedni z nielicznych, którzy odważają się przemierzać zielone wzgórza i doliny wrzosowiska. Wokół licznych kurhanów krążą szepty dawno zmarłych duchów, a martwe dusze wciąż chodzą wśród zarośniętych ruin wschodniego **Carcassonne**. W ostatniej dekadzie po wrzosowiskach krąży też coraz więcej złośliwych **driad**.\n\nPrzed wiekami elfy zwyczajowo grzebały tu ciała pokonanych najeźdźców. Kałuże mrocznej magii zbierające się wokół grobów przyciągają nekromantów z całego Starego Świata. Najsłynniejszy był **Licz‑Mistrz Heinrich Kemmler**, który w **2495 KI** najechał Athel Loren na czele armii szkieletów wskrzeszonych z miejscowych kurhanów. W **Bitwie pod Kurhanami** jego legion odparł sojusz elfów i rycerzy księcia Tankreda. Ostatnio duchy Loren zaczęły „grzebać” intruzów… dokładniej… bez potrzeby pochówku czy kremacji.\n\nPołudniowe wrzosowisko to obecnie bezprawne pole bitwy: elfi **Jeźdźcy Polan** toczą ruchome potyczki z tileańskimi najemnikami‑rabusiami grobów i z zabłąkanymi bandami zwierzoludzi.",
     "refs": [
-      { "src": "wood-elves", "page": 63, "pageEnd": 64 }
+      {
+        "src": "wood-elves",
+        "page": 63,
+        "pageEnd": 64
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-zamek-carrard",
@@ -52,15 +130,42 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["zamki", "szlachta", "las", "elfy", "zioła"],
-    "places": ["quenelles", "bretonnia", "athel-loren"],
-    "groups": ["dworzanie", "pospolstwo", "lesne-elfy"],
-    "facts": { "Ludność": "280", "Garnizon": "5a i 10b/40c (wg Sigmar's Heirs)", "Bogactwo": "2", "Źródło dochodu": "rolnictwo, rzadkie zioła", "Władca": "wicehrabia Teodor Carrard (w zastępstwie hrabiego Leofrica Carrarda)" },
+    "tags": [
+      "zamki",
+      "szlachta",
+      "las",
+      "elfy",
+      "zioła"
+    ],
+    "places": [
+      "quenelles",
+      "bretonnia",
+      "athel-loren"
+    ],
+    "groups": [
+      "dworzanie",
+      "pospolstwo",
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Ludność": "280",
+      "Garnizon": "5a i 10b/40c (wg Sigmar's Heirs)",
+      "Bogactwo": "2",
+      "Źródło dochodu": "rolnictwo, rzadkie zioła",
+      "Władca": "wicehrabia Teodor Carrard (w zastępstwie hrabiego Leofrica Carrarda)"
+    },
     "summary": "Hrabstwem Carrard rządzi się z czworobocznego zamku‑wieży, dzień jazdy od Loren; między zamkiem a lasem ciągną się falujące wrzosowiska usiane prastarymi kurhanami. Bliskość Athel Loren sprawia, że mieszkańcy mają długą historię incydentów z fey. **80 lat temu** z zamku porwano ukochane dziecko, więc dwa razy na dekadę hrabia Carrard odbywa pielgrzymkę do najbliższego kamienia węzłowego Loren na pamiątkę. **Ostatniej zimy** hrabia **Leofric** wyruszył na tę pielgrzymkę z żoną **Heleną** i niewielkim orszakiem – nikt nie wrócił.\n\nWierny rządca **Pierre** ślubował, że w razie rodzinnej tragedii mały syn hrabiego, **Beren**, zostanie wychowany na rycerza; ciąży mu waga tej obietnicy. Śmiałkom gotowym szukać hrabiego w głębi Loren zapewni kwaterę i ekwipunek podróżny, obiecując wielkie bogactwo, jeśli Leofric się odnajdzie. Roszczenia rodu do tego „dotkniętego przez fey” lenna raczej nikt nie podważy, ale młodszy brat Leofrica, **Teo**, jest politycznie nieudolny.\n\nChłopi z Carrard pogodzili się z losem. Zbieracze korzeni i ziół często widują fey na wrzosowiskach. Jak wielu prostych ludzi w Quenelles wierzą, że regularnie znikające dzieci trafiają w lepsze miejsce; matki z sąsiedniego **Parravon**, które popadają w obłęd, czekając na zaginione dzieci, budzą litość. Nawet ród Carrard jest za plecami wyśmiewany przez poddanych za „paranoiczne pozy”. W pobliżu leży wieś **Braquiron** – jej chłopi mogą poprowadzić do skraju lasu.",
     "refs": [
-      { "src": "wood-elves", "page": 64 }
+      {
+        "src": "wood-elves",
+        "page": 64
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-coeth-mara", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-coeth-mara",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-ruiny-zamku-fulk",
@@ -68,15 +173,38 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["ruiny", "las", "historia", "legendy", "duchy natury"],
-    "places": ["athel-loren", "bretonnia"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Rutynowa (+10)", "Nastawienie lasu": "Neutralne (0)", "Magia": "zwykła", "Kindredy": "Zemsta" },
+    "tags": [
+      "ruiny",
+      "las",
+      "historia",
+      "legendy",
+      "duchy natury"
+    ],
+    "places": [
+      "athel-loren",
+      "bretonnia"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Rutynowa (+10)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "zwykła",
+      "Kindredy": "Zemsta"
+    },
     "summary": "Ambitny **baron Fulk de Berg** był glanboriańskim szlachcicem władającym ziemiami na płd.‑zach. od Loren przed zjednoczeniem Bretonii, 1500 lat temu. Jego wyprawa, by założyć osadę w Loren, była ostatnią taką próbą. Ludzie Fulka przepędzili elfy z okolicznych lasów i zaczęli karczować drzewa, gdy – wedle legendy – żywy las zwrócił się przeciw budowniczym i zamurował ich we własnych murach. Dziś zostały tylko zwalone, zarośnięte ruiny niedokończonego zamku typu motte‑and‑bailey.\n\nZniszczenie zamku nakazali **Ariel i Orion** jako przestrogę dla ludzkości – gdyby stał, inni szlachcice poszliby w ślady barona. Ludzka ekspansja nie zagraża już Loren, a Zamek Fulk pozostaje tematem opowieści przy kominku w całej Bretonii. Intruzom, którzy nie zapuszczą się głębiej niż do Zamku Fulk, czasem pozwala się potem opuścić las.\n\nKiedyś wierzono, że w ruinach straszą duchy Fulka i jego orszaku – bretońscy uczeni i rycerze przybywali wypytywać je o historię kraju. Dziś podróżni zastają zwykle zarośniętą kupę gruzu na zalesionym wzgórzu; duchy dawno odeszły, a okoliczne lasy roją się od psotnych **chochlików** (Spites), przez które obozowanie w pobliżu to koszmar.",
     "refs": [
-      { "src": "wood-elves", "page": 64 }
+      {
+        "src": "wood-elves",
+        "page": 64
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-sale-equos", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-sale-equos",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-lakowe-polany",
@@ -84,15 +212,41 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "historia", "bitwy", "pradawni", "jeździectwo"],
-    "places": ["athel-loren", "gory-irrana"],
-    "groups": ["lesne-elfy", "zielonoskorzy", "zwierzoludzie"],
-    "facts": { "Nawigacja": "Łatwa (+20)", "Nastawienie lasu": "Neutralne (0)", "Magia": "zwykła", "Kindredy": "Jeźdźcy Polan, Zwiadowcy" },
+    "tags": [
+      "las",
+      "elfy",
+      "historia",
+      "bitwy",
+      "pradawni",
+      "jeździectwo"
+    ],
+    "places": [
+      "athel-loren",
+      "gory-irrana"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "zielonoskorzy",
+      "zwierzoludzie"
+    ],
+    "facts": {
+      "Nawigacja": "Łatwa (+20)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "zwykła",
+      "Kindredy": "Jeźdźcy Polan, Zwiadowcy"
+    },
     "summary": "Płd.‑zach. połać Loren przechodzi w zarośla u stóp **Gór Irrana**. Choć leżą wewnątrz Strażników, drzewa Łąkowych Polan rosną tylko w odosobnionych kępach. Elfi uczeni sądzą, że **Pradawni** musieli opuścić świat, gdy Loren był jeszcze zasiewany, i Łąkowe Polany zostały niedokończone. Przed Wielką Radą Leśną Leśne Elfy żyły głównie tu i na Dzikich Wrzosowiskach.\n\nDziś to ulubiony teren jeździecki elfich konnych i rydwanów, a zarazem częste pole bitew z zielonoskórymi i ludźmi. W **1670 KI** imperialna armia **hrabiego Ulricha von Schlossa** próbowała zaatakować Quenelles, obchodząc Loren przez Góry Irrana – i wpadła w zasadzkę właśnie na Łąkowych Polanach. Wodzowie goblinów wolą walczyć z elfami tutaj, bo otwarty teren pozwala zebrać liczne armie.\n\n**Tileańczycy** wędrujący na północ trafiają z przełęczy Irrana właśnie na Łąkowe Polany. Do niedawna elfy pozwalały migrantom czasowo obozować, ale ostatnio obozy służą za bazy tileańskim rabusiom grobów – elfy potępiają każde naruszenie kurhanów Dzikich Wrzosowisk jako wandalizm. Największym zagrożeniem są dziś jednak stada zwierzoludzi **Cyanathaira**: odparte przez elfy Coeth‑Mara szukają słabszego wejścia do lasu i najeżdżają polany ze skażonej domeny leżącej tuż na płd.‑wsch.; elfi zwiadowcy konni toczą z nimi ruchome bitwy, odciągając je od Loren – zbłąkane stada docierają przez to na Dzikie Wrzosowiska, a nawet do carcassońskiego lenna **lorda Pritharda**.",
     "refs": [
-      { "src": "wood-elves", "page": 65 }
+      {
+        "src": "wood-elves",
+        "page": 65
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-sekrety-miejsc", "we-zaczepki-loren"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-sekrety-miejsc",
+      "we-zaczepki-loren"
+    ]
   },
   {
     "id": "we-loren-sale-equos",
@@ -100,15 +254,36 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "jeździectwo", "historia", "dyplomacja"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Przeciętna (0)", "Nastawienie lasu": "Życzliwe (+10)", "Magia": "zwykła", "Kindredy": "Wieczni, Jeźdźcy Polan, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy, Strażnicy Drogi" },
+    "tags": [
+      "las",
+      "elfy",
+      "jeździectwo",
+      "historia",
+      "dyplomacja"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Przeciętna (0)",
+      "Nastawienie lasu": "Życzliwe (+10)",
+      "Magia": "zwykła",
+      "Kindredy": "Wieczni, Jeźdźcy Polan, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy, Strażnicy Drogi"
+    },
     "summary": "Sale Equos to jedne z pierwszych osad Asrai założonych w granicach Loren po Radzie Leśnej. Gdy baron Fulk próbował prawie 1600 lat temu rozszerzyć swoje włości na Loren, elfy z Equos musiały czasowo opuścić domy – Ariel dotrzymała paktu, niszcząc Zamek Fulk i pozwalając im wrócić na polany. Dziś biegli jeźdźcy z Equos czujnie przeczesują Łąkowe Polany w poszukiwaniu intruzów.\n\nEquos łatwo znaleźć obcym na skraju Loren. By zrównoważyć tę słabość strategiczną, rozproszona wspólnota osad nie ma centralnego pałacu ani sali rady – kto chce się skontaktować z Wysoko Urodzonym z Equos, musi ogłosić przybycie w jednej z placówek i cierpliwie czekać na odpowiedź. Wieści szybko roznoszą zwinni elfi jeźdźcy, którzy z łatwością poruszają się po lesie. Szlachta Equos to dumni wojownicy, często jeżdżący wśród pobratymców w prostym stroju; ich sale są skromne.\n\n**Spór o Łąkowe Polany:** połowa szlachty Equos chciałaby pozyskać pomoc Bretończyków przeciw zwierzoludziom; druga połowa obawia się, że ludzcy rycerze po pokonaniu Cyanathaira zechcą „oczyścić” Dziką Puszczę.",
     "refs": [
-      { "src": "wood-elves", "page": 65 }
+      {
+        "src": "wood-elves",
+        "page": 65
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-dab-wiekow",
@@ -116,15 +291,45 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "święte miejsca", "miejsca magiczne", "historia", "bogowie", "dyplomacja", "pradawni"],
-    "places": ["dab-wiekow", "athel-loren"],
-    "groups": ["lesne-elfy", "zielonoskorzy"],
-    "facts": { "Nawigacja": "Łatwa (+20)", "Nastawienie lasu": "Życzliwe (+10)", "Magia": "wszystkie tradycje poza mrocznymi (+2)", "Kindredy": "Wieczni, Tkaczki Uroku, Strażnicy Drogi, Jeźdźcy Wiatru" },
+    "tags": [
+      "las",
+      "elfy",
+      "święte miejsca",
+      "miejsca magiczne",
+      "historia",
+      "bogowie",
+      "dyplomacja",
+      "pradawni"
+    ],
+    "places": [
+      "dab-wiekow",
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "zielonoskorzy"
+    ],
+    "facts": {
+      "Nawigacja": "Łatwa (+20)",
+      "Nastawienie lasu": "Życzliwe (+10)",
+      "Magia": "wszystkie tradycje poza mrocznymi (+2)",
+      "Kindredy": "Wieczni, Tkaczki Uroku, Strażnicy Drogi, Jeźdźcy Wiatru"
+    },
     "summary": "**Historia:** ośrodek świadomości Loren to dąb tak nieziemskich rozmiarów, że najwyższe gałęzie giną w chmurach. Z większości koron drzew w Loren widać go jako odległą „łodygę fasoli”, a przy dobrej pogodzie nawet z Dzikich Wrzosowisk – elfy i intruzi używają go jako punktu orientacyjnego. Wedle elfich uczonych to pierwsze drzewo Starego Świata, zasadzone przez **Pradawnych** jako pępowina magii eteru.\nW **Zimie Niedoli (−1125 KI)** horda orków zepchnęła elfy aż pod Dąb Wieków; Pakt Leśny był świeży, większość duchów spała, a na Oriona, który raz już pomógł, nie można było liczyć. Gdy jednak płonące orkowe strzały trafiły w dąb, Ariel poruszyła się w nim i wiosna rozkwitła przed czasem; zbudzony Orion uderzył na flankę orków na czele zastępu bestii i przełamał oblężenie. Następnej zimy Orion spłonął na wielkim stosie, a Ariel zaniosła jego prochy do Dębu Wieków.\nElfy co roku w **równonoc wiosenną** odtwarzają ten cud jako **Rytuał Wiosennego Przebudzenia**: na Polanie Króla wybiera się odpowiednio jurnego łowcę na naczynie Oriona; w malowidłach ceremonialnych i girlandach kwiatów zostaje zaprowadzony do sali tronowej dębu i oddaje swą śmiertelność Athel Loren. Wkrótce Ariel budzi się w dębie, a Wybraniec Oriona wychodzi z lasu całkowicie przemieniony. Dopóki Ariel i Orion zasiadają w Dębie Wieków, elfy wierzą, że ich rasa jest w Athel Loren mile widziana.\n**Polityka:** Król i Królowa Lasu zasiadają na tronach w ogromnej sali wspartej na kolumnach z dębowych korzeni. Zwykle przewodzi Ariel, gdy Orion poluje, ale wiosną i latem król często bywa u królowej. Posłowie rzadko są przyjmowani przez samą Ariel – w jej imieniu dyplomację prowadzą starsi elfowie, np. **prorokini Naieth**; czasem przyjmowała bretońskich posłańców albo wysłanników Wysokich Elfów, ale woli, by codzienną polityką zajmowała się elfia szlachta. W drażliwych rokowaniach głos rozsądku Ariel zwykle hamuje porywczość Oriona, ale bogowie lasu są kapryśni – Orion oszczędzał już intruzów po wybuchu gniewu Ariel, który zaszokował nawet jej Służki. Oboje mogą dowolnie korzystać ze Ścieżki Cieni. Z wysokich gałęzi dębu wypatrują intruzów **Jeźdźcy Wojennych Jastrzębi**, a Strażnicy Drogi patrolują las na mile wokół; w czasie wojny dęb obsadza gwardia honorowa elfich wojowników.\n**Dyplomacja leśna:** labirynt korzeni pod Dębem Wieków nawiedzają zjawy czystej magii – w głąb zapuszczają się regularnie tylko Służki Ariel. Otaczająca go **Polana Rady** to święte miejsce, gdzie drzewcy i driady Loren spotykają się pokojowo z elfami; obcych zwykle wyklucza się z wewnętrznych spraw Athel Loren. Nie‑elfy, które zdadzą **Próbę dyplomacji**, mogą dostać od Tkaczy Zaklęć „zadanie” – sprytnie zawoalowaną misję udaremnienia jednego z licznych wypadów Cyanathaira; w zamian Tkacze Zaklęć mogą odprowadzić podróżnych do domu albo połączyć ich z zaginionym przyjacielem lub krewnym.",
     "refs": [
-      { "src": "wood-elves", "page": 65, "pageEnd": 66 }
+      {
+        "src": "wood-elves",
+        "page": 65,
+        "pageEnd": 66
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-polana-krola", "we-loren-sekrety-miejsc", "kult-we-isha", "kult-we-kurnous"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-polana-krola",
+      "we-loren-sekrety-miejsc",
+      "kult-we-isha",
+      "kult-we-kurnous"
+    ]
   },
   {
     "id": "we-loren-lustrzane-sadzawki",
@@ -132,15 +337,41 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "miejsca magiczne", "ulgu", "wojsko", "woda"],
-    "places": ["lustrzane-sadzawki", "athel-loren", "las-arden"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Trudna (−20)", "Nastawienie lasu": "Neutralne (0)", "Magia": "Cienie (+2), Niebiosa (+1)", "Kindredy": "Wieczni, Tkaczki Uroku" },
-    "summary": "Wśród wzgórz dzielących dwie główne rzeki Loren kryje się szereg magicznych sadzawek – bram do **Ścieżki Cieni**. Na mile wokół elfy magicznie ukształtowały buki w strzeliste sklepienia, na których nad listowiem stoją ich wioski. Kto zgubi się w niekończącym się labiryncie bukowych kolumn, może słyszeć bezcielesne strzępy elfiej pieśni o niepokojącej melodii. Kto odnajdzie sadzawki, musi przed wejściem do wody przejść osąd **Cienistej Straży Ithoriena**.\n\n**Próba Ithoriena (2 ed.):** Leśne Elfy przybywające z poruczenia Tkaczy Zaklęć Ariel dostają dostęp bez pytań. Elfy, które chcą korzystać z sadzawek samodzielnie, muszą przejść próbę: najpierw przesłuchanie przez niewidzialnych inkwizytorów, potem przejście przez mgły szarej magii (**Ulgu**) skrywające sadzawki (**Spostrzegawczość** lub **Zmysł magii**) bez popadnięcia w rozpacz (**SW**). Kto obleje, zostaje uznany za zbyt słabego na Ścieżkę Cieni i odprowadzony. Nie‑elfy nigdy nie wchodzą do sadzawek bez Tkacza Zaklęć i bez zgody Ariel.\n\n**Znaczenie wojskowe:** większość wojen Leśnych Elfów to obronne kampanie toczone w pobliżu Loren, więc sadzawki są kluczowe dla strategii – Loren ma niezliczone mniejsze portale, ale tylko te zmieszczą oddziały wielkości armii. Asrai mogą przez nie urządzać zasadzki na armie maszerujące ku Loren, zdobywać tabory i wracać przed świtem. Sadzawki prowadzą do setek jezior i rzek na całym świecie, więc do nawigacji potrzebny jest przewodnik‑Tkacz Zaklęć albo **Księżycowe Kamienie**. Posłowie fey do Bretonii często wynurzają się z jezior w lasach **Arden** lub **Châlons** i dalej idą lądem. Sadzawki łączą się też z Kryształowym Jeziorem, Pałacem Wodospadu Dworu Najad i Łzami Ishy.",
-    "refs": [
-      { "src": "wood-elves", "page": 66, "pageEnd": 67 }
+    "tags": [
+      "las",
+      "elfy",
+      "miejsca magiczne",
+      "ulgu",
+      "wojsko",
+      "woda"
     ],
-    "see": ["we-loren-spis-miejsc", "we-nawigacja-loren", "we-loren-sale-anaeretha"]
+    "places": [
+      "lustrzane-sadzawki",
+      "athel-loren",
+      "las-arden"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Trudna (−20)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "Cienie (+2), Niebiosa (+1)",
+      "Kindredy": "Wieczni, Tkaczki Uroku"
+    },
+    "summary": "Wśród wzgórz dzielących dwie główne rzeki Loren kryje się szereg magicznych sadzawek – bram do **Ścieżki Cieni**. Na mile wokół elfy magicznie ukształtowały buki w strzeliste sklepienia, na których nad listowiem stoją ich wioski. Kto zgubi się w niekończącym się labiryncie bukowych kolumn, może słyszeć bezcielesne strzępy elfiej pieśni o niepokojącej melodii. Kto odnajdzie sadzawki, musi przed wejściem do wody przejść osąd **Cienistej Straży Ithoriena**.\n\n**Próba Ithoriena (2 ed.):** Leśne Elfy przybywające z poruczenia Tkaczy Zaklęć Ariel dostają dostęp bez pytań. Elfy, które chcą korzystać z sadzawek samodzielnie, muszą przejść próbę: najpierw przesłuchanie przez niewidzialnych inkwizytorów, potem przejście przez mgły szarej magii (**Ulgu**) skrywające sadzawki (**Percepcja** lub **Percepcja Magiczna**) bez popadnięcia w rozpacz (**SW**). Kto obleje, zostaje uznany za zbyt słabego na Ścieżkę Cieni i odprowadzony. Nie‑elfy nigdy nie wchodzą do sadzawek bez Tkacza Zaklęć i bez zgody Ariel.\n\n**Znaczenie wojskowe:** większość wojen Leśnych Elfów to obronne kampanie toczone w pobliżu Loren, więc sadzawki są kluczowe dla strategii – Loren ma niezliczone mniejsze portale, ale tylko te zmieszczą oddziały wielkości armii. Asrai mogą przez nie urządzać zasadzki na armie maszerujące ku Loren, zdobywać tabory i wracać przed świtem. Sadzawki prowadzą do setek jezior i rzek na całym świecie, więc do nawigacji potrzebny jest przewodnik‑Tkacz Zaklęć albo **Księżycowe Kamienie**. Posłowie fey do Bretonii często wynurzają się z jezior w lasach **Arden** lub **Châlons** i dalej idą lądem. Sadzawki łączą się też z Kryształowym Jeziorem, Pałacem Wodospadu Dworu Najad i Łzami Ishy.",
+    "refs": [
+      {
+        "src": "wood-elves",
+        "page": 66,
+        "pageEnd": 67
+      }
+    ],
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-nawigacja-loren",
+      "we-loren-sale-anaeretha"
+    ]
   },
   {
     "id": "we-loren-kowadlo-vaula",
@@ -148,15 +379,43 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "święte miejsca", "kowalstwo", "magiczna broń", "chamon", "aqshy", "historia"],
-    "places": ["kowadlo-vaula", "athel-loren"],
-    "groups": ["lesne-elfy", "wysokie-elfy"],
-    "facts": { "Nawigacja": "Rutynowa (+10)", "Nastawienie lasu": "Neutralne (0)", "Magia": "Ogień (+2), Metal (+1)", "Kindredy": "Wieczni, Śpiewacy Zaklęć, Wojownicy" },
+    "tags": [
+      "las",
+      "elfy",
+      "święte miejsca",
+      "kowalstwo",
+      "magiczna broń",
+      "chamon",
+      "aqshy",
+      "historia"
+    ],
+    "places": [
+      "kowadlo-vaula",
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "wysokie-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Rutynowa (+10)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "Ogień (+2), Metal (+1)",
+      "Kindredy": "Wieczni, Śpiewacy Zaklęć, Wojownicy"
+    },
     "summary": "Prastara kaldera wulkaniczna na wyżynach Loren to święta świątynia **Vaula**, elfiego boga kowali. Krawędź krateru zerodowała do niskiego grzbietu, a wnętrze pokrywa zieleń; między krzewami płyną tlące się strumienie lawy, nad Kowadłem wisi stała mgiełka. Każdy liść jest przyprószony popiołem, małe pożary zarośli wypalają się codziennie. Kuźnia Vaula w Loren nie płonie tak gorąco jak jej odpowiedniki w Ulthuanie i Naggaroth, ale krater i tak otacza krąg magicznych kamieni węzłowych chroniący zwierzęta lasu.\n\nTu kowale Asrai i kształtujący metal Tkacze Zaklęć wykuwają magiczną broń dla bohaterów Athel Loren. Splatając złoty wiatr **Chamonu**, elfi kapłani‑kowale kują stal w niższej temperaturze niż krasnoludzcy Kowale Run. Kuźnie wytwarzają też zwykłe miecze i groty strzał dla wszystkich kinbandów – centralizacja kowalstwa przy naturalnych zasobach oszczędza kinbandom wycinania drzew na opał do lokalnych kuźni. Zwykli Asrai uważają magię ognia za obrazę natury, a elfy z Kowadła – za dziwaków; niewielu zna dozgonną ambicję kapłanów‑kowali, by wykuć broń zdolną zabić Cyanathaira, a jeszcze mniej – skandal, który pcha do tego samego ich mistrza.\n\n**Mistrz kowalski Daith** – porywczy starzec; spośród wszystkich Asrai tylko jego naprawdę boją się duchy Loren, bo powołanie zestraja go z ognistą magią **Aqshy**, a sam jego gniew potrafi wzniecić pożar lasu. W **1703 KI** lady **Findol** odmówiła zapłaty za rzekomo wadliwy Duchowy Miecz – ogień strawił akry lasu wokół Kowadła, a cały las powstał przeciw Salom Findol, by ugasić gniew Daitha; od tamtej pory nikt mu nie odmówił zapłaty. W **1601 KI** ambasadorowie Wysokich Elfów przywieźli magiczną kopię, rzekomo wykutą przez mistrza kowalskiego Ulthuanu, by pomóc leśnym pobratymcom pokonać Kaziciela. Młody wtedy Daith uznał dar Asur za obrazę swego kunsztu – odprawił posłów bez przewodnika, a zanim dotarli do Dębu Wieków, poskarżył się Ariel na ich „imperialistyczną arogancję”; być może za jego radą Ariel odrzuciła propozycję stosunków dyplomatycznych z Ulthuanem. Kopię znalazł 800 lat później książę **Tankred II** podczas kampanii przeciw Licz‑Mistrzowi. Dziś Daith jest mądrym starcem, żałuje swego zachowania i boi się, że przez jego młodzieńczą pychę Cyanathair zniszczy kiedyś Athel Loren.",
     "refs": [
-      { "src": "wood-elves", "page": 67, "pageEnd": 68 }
+      {
+        "src": "wood-elves",
+        "page": 67,
+        "pageEnd": 68
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-skalne-sale-findol", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-skalne-sale-findol",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-glebokie-lasy-durthu",
@@ -164,15 +423,41 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "duchy natury", "święte miejsca", "miejsca magiczne", "obeliski", "pradawni"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy", "zielonoskorzy"],
-    "facts": { "Nawigacja": "Trudna (−20)", "Nastawienie lasu": "Chłodne (−10)", "Magia": "Życie (+1 kość), Cienie (+2), Światło (+1)", "Kindredy": "brak" },
+    "tags": [
+      "las",
+      "elfy",
+      "duchy natury",
+      "święte miejsca",
+      "miejsca magiczne",
+      "obeliski",
+      "pradawni"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "zielonoskorzy"
+    ],
+    "facts": {
+      "Nawigacja": "Trudna (−20)",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "Życie (+1 kość), Cienie (+2), Światło (+1)",
+      "Kindredy": "brak"
+    },
     "summary": "W sercu Athel Loren leży mroczny las tak gęsty, że elfy rzadko próbują się po nim poruszać. Mieszka w nim jeden z najstarszych strażników Loren – pan drzew **Durthu**, którego czasem budzi odległy zgiełk wojny. Bywał sojusznikiem elfów, ale jego jedynymi prawdziwymi przyjaciółmi są niezliczone chochliki i drzewiaki żyjące w jego sanktuarium. Elfi uczeni sądzą, że Pradawni sprowadzili tu zieloną magię (**Ghyran**) tajemnymi obeliskami, dziś zarośniętymi gęstym listowiem.\n\nBy nie budzić Durthu bez potrzeby, elfy wchodzą do jego domeny tylko na pielgrzymki do **Błogosławionego Gaju** – miejsca oczyszczenia, gdzie w **1137 KI** Durthu zniszczył Cyanathaira, gdy elfi magowie zwabili Kaziciela z Lasu Cieni ukrytymi ścieżkami eteru. Elfich wyrzutków posyła się czasem do Gaju, by oczyścili dusze. W **2202 KI** Durthu mianował samotniczego Tkacza Zaklęć **Railariana** strażnikiem Gaju – za pomoc w odparciu zielonoskórych uchodźców, którzy znaleźli drogę do lasu.\n\nNie‑elfy nie są tu mile widziane, ale spostrzegawczy BG mogą odkryć święte tajemnice Loren, obserwując chochliki – te drobne duchy czasem udają zagubionych podróżnych albo odgrywają miniaturowe inscenizacje historycznych wydarzeń z dziejów lasu.\n\n**Wrach i Mroczne Ścieżki (zasady 2 ed.):** w najgłębszych kotlinach Athel Loren prastare obsydianowe kamienie węzłowe tworzą sieć magicznych dróg – **Mrocznych Ścieżek** (zwanych też „Wirem”) – pozwalających poruszać się w przestrzeni i czasie. Strzeże ich duch Brúidd **Wrach**, „Ślepy Strażnik” – zakapturzony mężczyzna w zasłonie mgieł; pod szatą jego ciało tworzą setki białych węży, które mogą się odłączać i atakować. Kostur Wracha zwieńczony polerowanym czarnym kamieniem otwiera Mroczne Ścieżki; nawet najpotężniejsi Śpiewacy Zaklęć uważają wędrówkę ścieżkami czasu za przywilej. Kandydat musi przekonać Wracha, że jego czyny przysłużą się **Radzie Bestii**; wpływy uczyniły Wracha zadufanym i zbyt pewnym siebie. Mroczne Ścieżki to „czwarty sposób” poruszania się po Athel Loren: tylko Leśne Elfy, i tylko po zdaniu **przeciwstawnego Testu Uroku lub Zastraszania** przeciw **SW Wracha 62%**. Udany kandydat może cofnąć się w czasie do dowolnego miejsca w Athel Loren, ale jeśli odstąpi od zadeklarowanych zamiarów, może nie zostać wypuszczony z powrotem. Próba bez pomocy Wracha wymaga **Bardzo Trudnego (−30) Testu Wiedzy powszechnej (Athel Loren)** – porażka oznacza **Zagubienie w Czasie i Przestrzeni**.",
     "refs": [
-      { "src": "wood-elves", "page": 68 }
+      {
+        "src": "wood-elves",
+        "page": 68
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-nawigacja-loren", "we-loren-rada-bestii", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-nawigacja-loren",
+      "we-loren-rada-bestii",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-polnocni-strazni",
@@ -180,15 +465,37 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "kamienie węzłowe", "miejsca magiczne", "przesądy"],
-    "places": ["athel-loren", "parravon"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "nie dotyczy", "Nastawienie lasu": "Wrogie (−20)", "Magia": "zwykła (−1 kość przez granicę)", "Kindredy": "Zwiadowcy" },
+    "tags": [
+      "las",
+      "kamienie węzłowe",
+      "miejsca magiczne",
+      "przesądy"
+    ],
+    "places": [
+      "athel-loren",
+      "parravon"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "nie dotyczy",
+      "Nastawienie lasu": "Wrogie (−20)",
+      "Magia": "zwykła (−1 kość przez granicę)",
+      "Kindredy": "Zwiadowcy"
+    },
     "summary": "Większość Bretończyków w okolicach **Parravon** boi się Loren; jego Strażników nazywają „frontière de terreur”, „nagrobkami rycerzy” albo „kamieniami czujności”. Szlak prowadzący na Polanę Zagubionych jest dostępny dla ludzi, ale miejscowi wciąż boją się poruszyć choćby liść. Zasady Strażników: zob. *Wędrówka przez Athel Loren*.",
     "refs": [
-      { "src": "wood-elves", "page": 69 }
+      {
+        "src": "wood-elves",
+        "page": 69
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-nawigacja-loren", "we-loren-polana-zagubionych"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-nawigacja-loren",
+      "we-loren-polana-zagubionych"
+    ]
   },
   {
     "id": "we-loren-polana-zagubionych",
@@ -196,15 +503,35 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "legendy"],
-    "places": ["athel-loren", "parravon"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Bardzo Łatwa (+30)", "Nastawienie lasu": "Neutralne (0)", "Magia": "Śmierć (+1)", "Kindredy": "Zwiadowcy" },
+    "tags": [
+      "las",
+      "elfy",
+      "legendy"
+    ],
+    "places": [
+      "athel-loren",
+      "parravon"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Bardzo Łatwa (+30)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "Śmierć (+1)",
+      "Kindredy": "Zwiadowcy"
+    },
     "summary": "Polanę elfy opuściły dawno temu. Wedle legendy **Zagubiony Kindred** wywędrował na wschód, gdy jego wspaniałe drzewa **wythel** przestały rosnąć w Loren. Osierocone matki z Parravon szukają teraz polany zwanej **Polaną Dzieci**, gdzie fey Loren czasem wypuszczają niesłusznie porwane dzieci.",
     "refs": [
-      { "src": "wood-elves", "page": 69 }
+      {
+        "src": "wood-elves",
+        "page": 69
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-polnocni-strazni"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-polnocni-strazni"
+    ]
   },
   {
     "id": "we-loren-wzgorza-umarlych",
@@ -212,15 +539,36 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "religia", "dawna-wiara", "upiory"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy", "ludzie"],
-    "facts": { "Nawigacja": "Łatwa (+20)", "Nastawienie lasu": "Chłodne (−10)", "Magia": "Śmierć (+2)", "Kindredy": "brak" },
+    "tags": [
+      "las",
+      "religia",
+      "dawna-wiara",
+      "upiory"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "ludzie"
+    ],
+    "facts": {
+      "Nawigacja": "Łatwa (+20)",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "Śmierć (+2)",
+      "Kindredy": "brak"
+    },
     "summary": "Rzadko zalesione wyżyny formalnie należą do Athel Loren. Wśród wzgórz żyją w tajnych enklawach ludzcy czciciele **Ishernos, Matki Ziemi** – przodkowie tych „ludzi żywopłotów” (hedgefolk) uciekli tu przed wiekami z Imperium przed przymusowym nawróceniem. Asrai tolerują ich i ich nawiedzane przez upiory kamienne kręgi, bo uważają Ishernos za uroczą, ludzką imitację bogini **Ishy**.",
     "refs": [
-      { "src": "wood-elves", "page": 69 }
+      {
+        "src": "wood-elves",
+        "page": 69
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "kult-we-isha"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "kult-we-isha"
+    ]
   },
   {
     "id": "we-loren-zachodni-strazni",
@@ -228,15 +576,38 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "kamienie węzłowe", "miejsca magiczne", "rycerze", "rzeki"],
-    "places": ["athel-loren", "quenelles"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "nie dotyczy", "Nastawienie lasu": "Chłodne (−10)", "Magia": "zwykła (−1 kość przez granicę)", "Kindredy": "Zwiadowcy" },
+    "tags": [
+      "las",
+      "kamienie węzłowe",
+      "miejsca magiczne",
+      "rycerze",
+      "rzeki"
+    ],
+    "places": [
+      "athel-loren",
+      "quenelles"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "nie dotyczy",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "zwykła (−1 kość przez granicę)",
+      "Kindredy": "Zwiadowcy"
+    },
     "summary": "Mieszkańcy Quenelles boją się Loren, ale czasem mają przyjazne kontakty z elfami. Strażników wzdłuż zachodniej granicy nazywają „ligne magie”, „zębami lasu” albo „kamieniami drogi”. Zasady Strażników: zob. *Wędrówka przez Athel Loren*. Miejsca, gdzie rzeka **Brienne** wypływa z granic Loren, patroluje **Rycerz Graala** służący prorokini **Naieth** – nosi zbieraninę archaicznych zbroi bez herbu i jeździ na **elfim rumaku**.",
     "refs": [
-      { "src": "wood-elves", "page": 69 }
+      {
+        "src": "wood-elves",
+        "page": 69
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-nawigacja-loren", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-nawigacja-loren",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-monolit-anghifyla",
@@ -244,15 +615,36 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "zielonoskórzy", "grobowce", "historia", "legendy"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy", "zielonoskorzy"],
-    "facts": { "Nawigacja": "Łatwa (+20)", "Nastawienie lasu": "Chłodne (−10)", "Magia": "zwykła", "Kindredy": "brak" },
+    "tags": [
+      "las",
+      "zielonoskórzy",
+      "grobowce",
+      "historia",
+      "legendy"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "zielonoskorzy"
+    ],
+    "facts": {
+      "Nawigacja": "Łatwa (+20)",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "zwykła",
+      "Kindredy": "brak"
+    },
     "summary": "Największy kurhan regionu wieńczy monolit dziwnie przypominający orka. Podczas drugiej bretońskiej Wojny Błędnej kształtujący kamień **Anghifyl** stoczył tu magiczny pojedynek z orkowym szamanem **Oddbone'em**. Zielonoskórzy, którzy nie rozumieją ostrzeżeń wyrytych na Strażnikach, zawsze biorą sobie do serca monolit Anghifyla.",
     "refs": [
-      { "src": "wood-elves", "page": 69 }
+      {
+        "src": "wood-elves",
+        "page": 69
+      }
     ],
-    "see": ["we-loren-spis-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc"
+    ]
   },
   {
     "id": "we-loren-drzewo-niedoli",
@@ -260,15 +652,41 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "chaos", "zepsucie", "duchy natury", "historia", "zwierzoludzie", "mikstury"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy", "zwierzoludzie"],
-    "facts": { "Nawigacja": "Rutynowa (+10)", "Nastawienie lasu": "Wrogie (−20)", "Magia": "Chaos (+1)", "Kindredy": "brak" },
+    "tags": [
+      "las",
+      "chaos",
+      "zepsucie",
+      "duchy natury",
+      "historia",
+      "zwierzoludzie",
+      "mikstury"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "zwierzoludzie"
+    ],
+    "facts": {
+      "Nawigacja": "Rutynowa (+10)",
+      "Nastawienie lasu": "Wrogie (−20)",
+      "Magia": "Chaos (+1)",
+      "Kindredy": "brak"
+    },
     "summary": "Sękate, sczerniałe **Drzewo Niedoli** to pozostałość pierwszego ataku Cyanathaira na Loren w **−813 KI**. Drzewiec **Coeddil** zatrzymał Kaziciela na płn.‑zach. skraju lasu, gdzie Ariel unieruchomiła go i zniszczyła magią. Drzewo to zwęglona skorupa własnej kory Coeddila, która tu została – Coeddil w końcu uległ skażeniu Cyanathaira, co wymusiło jego wygnanie do Dzikiej Puszczy.\n\nGęste zarośla **Polany Niedoli** oplatają kości dawnych intruzów zwabionych tu w zasadzkę. Śpiewacy Zaklęć zbierają z polany mech, rośliny i krwistoczerwone jagody do mikstur. Czarna jak smoła dziupla drzewa kryje głęboką otchłań w ziemi – nawiedza ją mrożąca dusze zjawa, wypaczone odbicie gościa, jakby skażonego przez Cyanathaira; często to zwierzoczłek, który po zabiciu przybiera rysy odwiedzającego. Elfy czasem posyłają tu krnąbrną młodzież jako przestrogę.",
     "refs": [
-      { "src": "wood-elves", "page": 69, "pageEnd": 70 }
+      {
+        "src": "wood-elves",
+        "page": 69,
+        "pageEnd": 70
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-dzika-puszcza", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-dzika-puszcza",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-wieza-wiecznego-lasu",
@@ -276,15 +694,35 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "miejsca magiczne", "legendy", "demony"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Rutynowa (+10)", "Nastawienie lasu": "Neutralne (0)", "Magia": "Cienie (+1)", "Kindredy": "Wieczni, Tkaczki Uroku, Śpiewacy Zaklęć" },
+    "tags": [
+      "las",
+      "elfy",
+      "miejsca magiczne",
+      "legendy",
+      "demony"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Rutynowa (+10)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "Cienie (+1)",
+      "Kindredy": "Wieczni, Tkaczki Uroku, Śpiewacy Zaklęć"
+    },
     "summary": "Wielowieżową budowlę z białego marmuru wzniósł w **−400 KI** ekscentryczny Tkacz Zaklęć **Ranu**. Po ukończeniu wieży Ranu zamknął się w wewnętrznym sanktuarium i magicznie zapieczętował drzwi. Żaden inny elf nie mógł wejść aż do **1400 KI**, gdy drzwi same się otworzyły – po Ranu nie było śladu.\n\nElfi magowie sądzą, że odkrył zakazane tajemnice Ścieżki Cieni. Ranu dowiódł kiedyś mistrzostwa w ścieżkach eteru, wygrywając zakład z demonem i wygnając go do Naggaroth jako warunek przegranej. Może kiedyś wróci, gdy Athel Loren będzie go najbardziej potrzebować.",
     "refs": [
-      { "src": "wood-elves", "page": 70 }
+      {
+        "src": "wood-elves",
+        "page": 70
+      }
     ],
-    "see": ["we-loren-spis-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc"
+    ]
   },
   {
     "id": "we-loren-polana-wiecznego-ksiezyca",
@@ -292,15 +730,36 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "święte miejsca", "kulty"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Przeciętna (0)", "Nastawienie lasu": "Życzliwe (+10)", "Magia": "Niebiosa (+2), Życie (+1)", "Kindredy": "Wieczni, Tkaczki Uroku, Śpiewacy Zaklęć" },
+    "tags": [
+      "las",
+      "elfy",
+      "święte miejsca",
+      "kulty"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Przeciętna (0)",
+      "Nastawienie lasu": "Życzliwe (+10)",
+      "Magia": "Niebiosa (+2), Życie (+1)",
+      "Kindredy": "Wieczni, Tkaczki Uroku, Śpiewacy Zaklęć"
+    },
     "summary": "Tej świętej polany jesionów strzegą wyznawczynie kultu **Ishy**. Mężczyźni nie mogą wejść do wewnętrznej polany bez zaproszenia samej Ariel. Elfi wojownicy z regionu co roku służą przez jedną porę roku w gwardii honorowej Ariel przy Dębie Wieków. Otaczający las ukształtowano w labiryntowe sale i korytarze.",
     "refs": [
-      { "src": "wood-elves", "page": 70 }
+      {
+        "src": "wood-elves",
+        "page": 70
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "kult-we-isha", "we-loren-dab-wiekow"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "kult-we-isha",
+      "we-loren-dab-wiekow"
+    ]
   },
   {
     "id": "we-loren-sale-anaeretha",
@@ -308,15 +767,39 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "miejsca magiczne", "wróżbiarstwo", "czarownice", "woda"],
-    "places": ["sale-anaeretha", "athel-loren", "bretonnia"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Przeciętna (0)", "Nastawienie lasu": "Neutralne (0)", "Magia": "Życie (+1), Cienie (+1)", "Kindredy": "Wieczni, Tkaczki Uroku, Zwiadowcy, Śpiewacy Zaklęć, Tancerze Wojny, Wojownicy, Strażnicy Drogi" },
+    "tags": [
+      "las",
+      "elfy",
+      "miejsca magiczne",
+      "wróżbiarstwo",
+      "czarownice",
+      "woda"
+    ],
+    "places": [
+      "sale-anaeretha",
+      "athel-loren",
+      "bretonnia"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Przeciętna (0)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "Życie (+1), Cienie (+1)",
+      "Kindredy": "Wieczni, Tkaczki Uroku, Zwiadowcy, Śpiewacy Zaklęć, Tancerze Wojny, Wojownicy, Strażnicy Drogi"
+    },
     "summary": "Zaczarowane cisy najdalej na zachód wysuniętej sali Athel Loren są święte dla elfich magów. W Salach Anaeretha bretońskie dziewczęta obdarzone magią uczą się magii proroczej, by kiedyś wrócić do swoich krain jako **Damy Pani**. Adeptki zabiera się do pobliskich Lustrzanych Sadzawek, gdzie uczą się wróżyć na wielkie odległości przez żywioł wody. Wyjątkowo piękne (lub bystre) damy czasem wciągają pod wodę zazdrosne **najady** i więżą w wodnej krainie Innego Świata. Sekretu wodnej translokacji damom się nie zdradza.\n\n*(Rozdział XII opisuje Sale Anaeretha szczegółowo.)*",
     "refs": [
-      { "src": "wood-elves", "page": 70 }
+      {
+        "src": "wood-elves",
+        "page": 70
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-lustrzane-sadzawki"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-lustrzane-sadzawki"
+    ]
   },
   {
     "id": "we-loren-sale-uczt-tanca-wojny",
@@ -324,15 +807,36 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "święte miejsca", "taniec mieczy", "festiwale"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Wymagająca (−10)", "Nastawienie lasu": "Neutralne (0)", "Magia": "Życie (+1), Cienie (+1)", "Kindredy": "Tancerze Wojny, Wojownicy" },
+    "tags": [
+      "las",
+      "elfy",
+      "święte miejsca",
+      "taniec mieczy",
+      "festiwale"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Wymagająca (−10)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "Życie (+1), Cienie (+1)",
+      "Kindredy": "Tancerze Wojny, Wojownicy"
+    },
     "summary": "Region jest ośrodkiem kultu **Loeca** w Athel Loren. Każdego lata Tancerze Wojny z całego lasu przybywają tu na prestiżowe ceremonie taneczne. Prastare cisy sal przesyca magia, która nadaje tańcom Loeca naturalny wdzięk i cel. Magowie, pielgrzymi i uczniowie często odwiedzają te gaje w podróży – by uczyć się z tańców albo czerpać magię z cisów.",
     "refs": [
-      { "src": "wood-elves", "page": 70 }
+      {
+        "src": "wood-elves",
+        "page": 70
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "kult-we-pomniejsi-bogowie"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "kult-we-pomniejsi-bogowie"
+    ]
   },
   {
     "id": "we-loren-palac-wodospadu",
@@ -340,15 +844,38 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "duchy natury", "miejsca magiczne", "rzeki", "żywiołaki"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Przeciętna (0), tylko Zmysł magii", "Nastawienie lasu": "Życzliwe (+10)", "Magia": "Niebiosa (+1), Światło (+1), Cienie (+1)", "Kindredy": "brak" },
+    "tags": [
+      "las",
+      "duchy natury",
+      "miejsca magiczne",
+      "rzeki",
+      "żywiołaki"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Przeciętna (0), tylko Zmysł magii",
+      "Nastawienie lasu": "Życzliwe (+10)",
+      "Magia": "Niebiosa (+1), Światło (+1), Cienie (+1)",
+      "Kindredy": "brak"
+    },
     "summary": "Nad rzeką **Grismerie** wznosi się majestatyczny kryształowy pałac, siedziba **Królowej Najad** i jej dworu. Broniąc rzek Loren, najady zwykle przybierają postać śmiercionośnych żywiołaków wody, ale tu ukazują się jako nimfy o urzekającej urodzie. Kryształowe ściany załamują niebiańską magię z powietrza przez wodny **Azyr**, przez co pałac jest z daleka niewidzialny dla każdego bez magicznego wzroku. Poniżej kaskady magia Ishy krzepnie w **Księżycowe Kamienie**. W pałacu znajduje się **Kaskada Przeznaczenia** – portal do Innego Świata.",
     "refs": [
-      { "src": "wood-elves", "page": 70, "pageEnd": 71 }
+      {
+        "src": "wood-elves",
+        "page": 70,
+        "pageEnd": 71
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-lustrzane-sadzawki", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-lustrzane-sadzawki",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-rada-bestii",
@@ -356,15 +883,36 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "zwierzęta", "duchy natury", "dyplomacja"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Wymagająca (−10)", "Nastawienie lasu": "Neutralne (0)", "Magia": "Zwierzęta (+1)", "Kindredy": "Odmieńcy" },
+    "tags": [
+      "las",
+      "zwierzęta",
+      "duchy natury",
+      "dyplomacja"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Wymagająca (−10)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "Zwierzęta (+1)",
+      "Kindredy": "Odmieńcy"
+    },
     "summary": "Wśród brzozowych polan przesyconych **Ghurem** zwierzęta i duchy **Brúidd** zbierają się, by rozstrzygać spory między gatunkami i omawiać stosunki z Asrai. Największe wpływy mają jelenie, potem sowy, orły i niedźwiedzie, ale głos ma każde dzikie stworzenie. Ćwierkanie, skrzeki i ryki tłumaczą innym gatunkom gadające zwierzęta i Brúidd. Czasem przybywa sam **król Orion**; mile widziani są też elfi **Przyjaciele Zwierząt**.",
     "refs": [
-      { "src": "wood-elves", "page": 71 }
+      {
+        "src": "wood-elves",
+        "page": 71
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-glebokie-lasy-durthu", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-glebokie-lasy-durthu",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-most-ptakow",
@@ -372,15 +920,39 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "mosty", "ptaki", "pradawni", "miejsca magiczne", "legendy", "pieśń"],
-    "places": ["athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Wymagająca (−10)", "Nastawienie lasu": "Chłodne (−10)", "Magia": "Życie (+1), Niebiosa (+1), Zwierzęta (+1)", "Kindredy": "Odmieńcy, Dzicy Jeźdźcy, Jeźdźcy Wiatru" },
+    "tags": [
+      "las",
+      "mosty",
+      "ptaki",
+      "pradawni",
+      "miejsca magiczne",
+      "legendy",
+      "pieśń"
+    ],
+    "places": [
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Wymagająca (−10)",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "Życie (+1), Niebiosa (+1), Zwierzęta (+1)",
+      "Kindredy": "Odmieńcy, Dzicy Jeźdźcy, Jeźdźcy Wiatru"
+    },
     "summary": "W węźle tajemnej zbieżności magii ziemskiej, wodnej i dzikiej rzekę **Grismerie** spina wielki most wiszący. Tysiące ptaków krążą nad nim, unoszone potężnymi prądami wznoszącymi; kilkaset kolejnych przesiaduje na eleganckich białych wieżach mostu. Most jest starszy od elfiej pamięci – uczeni uznają, że pochodzi od **Pradawnych**.\n\nWspinając się na prądach eteru, skrzydlate istoty osiągają niewiarygodne wysokości – wojenne jastrzębie potrafią wzlecieć aż na skraj sfery niebiańskiej ponad chmurami, ale tylko **Wielkie Orły** mogą unieść tam jeźdźca. Większość magii unoszącej się z mostu wraca na ziemię mile dalej w kroplach deszczu.\n\n**„Wąż i Jastrząb”** – fragment elfiego cyklu pieśni z bretońskiej „Chrestomathie of Faysong” (rytmy i rymy elfich pieśni uchodzą za praktycznie nieprzekładalne na mniej melodyjne ludzkie języki): Wąż chciał przeprawić się przez rzekę, ale bał się lodowatej wody; poprosił jastrzębia z Sosnowych Turni, by go przeniósł, obiecując nie gryźć, nawet gdy szpony ścisną za mocno. Nad Grismerie, gdy wiał wiatr, jastrząb ścisnął, a wąż ukąsił – „Twe obietnice były kłamstwem” – „Kąsać ze strachu to wada mej natury i prawo natury”. Jastrząb runął do grobu, a wąż, ratując się, przysiągł: „Jeśli Promienny Feniks w swym gnieździe okaże łaskę, poniosę wszystkie ptaki!” – i rozciągnął się od brzegu do brzegu, gdzie wisi do dziś jako Most Ptaków, śniąc, że zapamiętamy jego słowa.",
     "refs": [
-      { "src": "wood-elves", "page": 71, "pageEnd": 74 }
+      {
+        "src": "wood-elves",
+        "page": 71,
+        "pageEnd": 74
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-sosnowe-turnie"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-sosnowe-turnie"
+    ]
   },
   {
     "id": "we-loren-polana-krola",
@@ -388,15 +960,41 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "święte miejsca", "rytuały", "historia", "duchy natury"],
-    "places": ["polana-krola", "athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Wymagająca (−10)", "Nastawienie lasu": "Neutralne (0)", "Magia": "Zwierzęta (+1), Życie (+1)", "Kindredy": "Wieczni, Tkaczki Uroku, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy, Strażnicy Drogi, Dzicy Jeźdźcy" },
+    "tags": [
+      "las",
+      "elfy",
+      "święte miejsca",
+      "rytuały",
+      "historia",
+      "duchy natury"
+    ],
+    "places": [
+      "polana-krola",
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Wymagająca (−10)",
+      "Nastawienie lasu": "Neutralne (0)",
+      "Magia": "Zwierzęta (+1), Życie (+1)",
+      "Kindredy": "Wieczni, Tkaczki Uroku, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy, Strażnicy Drogi, Dzicy Jeźdźcy"
+    },
     "summary": "Śpiewacy Drzew magicznie przemienili potężne dęby Polany Króla w ukryte miasto: zamaskowane kładki łączą domy wysoko nad ziemią, a wśród korzeni są ziemne komnaty. Miasto otacza szeroką polanę, od której wzięło nazwę – tu Orion spalił się na popiół i stał się nieśmiertelnym pierwszym Królem Lasu. Dziś polana to święte miejsce rytuałów i polana rady, gdzie Ariel i Orion często przyjmują dwór.\n\nW każde **przesilenie wiosenne** odbywa się tu wielkie święto, na którym Dzicy Jeźdźcy Kurnousa wybierają naczynie dla odrodzenia Oriona. W **−625 KI** skażony drzewiec **Coeddil** próbował zakończyć panowanie Oriona, zabijając Dzikich Jeźdźców przed wyborem; przemoc zbudziła Ariel, zanim zginął ostatni jeździec, a ona wygnała Coeddila do Dzikiej Puszczy. Od tej zdrady rady z udziałem duchów Loren nie odbywają się już na Polanie Króla, lecz przy pobliskim **Dębie Wieków**.",
     "refs": [
-      { "src": "wood-elves", "page": 71, "pageEnd": 72 }
+      {
+        "src": "wood-elves",
+        "page": 71,
+        "pageEnd": 72
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-dab-wiekow", "we-loren-dzika-puszcza", "kult-we-kurnous"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-dab-wiekow",
+      "we-loren-dzika-puszcza",
+      "kult-we-kurnous"
+    ]
   },
   {
     "id": "we-loren-krysztalowe-jezioro",
@@ -404,15 +1002,38 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "miejsca magiczne", "leczenie", "rzeki", "historia"],
-    "places": ["athel-loren", "coeth-mara"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Wymagająca (−10)", "Nastawienie lasu": "Przyjazne (+20)", "Magia": "Życie (+1), Zwierzęta (+1)", "Kindredy": "Tkaczki Uroku, Śpiewacy Zaklęć" },
+    "tags": [
+      "las",
+      "miejsca magiczne",
+      "leczenie",
+      "rzeki",
+      "historia"
+    ],
+    "places": [
+      "athel-loren",
+      "coeth-mara"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Wymagająca (−10)",
+      "Nastawienie lasu": "Przyjazne (+20)",
+      "Magia": "Życie (+1), Zwierzęta (+1)",
+      "Kindredy": "Tkaczki Uroku, Śpiewacy Zaklęć"
+    },
     "summary": "Wody rzeki **Brienne** są przesycone magią, gdy wypływają z Dzikiej Puszczy. Kilka mil na zachód od Puszczy leży szereg kaskadowych progów i lecznicza sadzawka – **Kryształowe Jezioro**. **Zasady (2 ed.):** kąpiel odnawia **k5 Żyw za każdą godzinę**. Magia jeziora czasem krzepnie w **Księżycowe Kamienie**, wysoko cenione za zaklęte właściwości.\n\nElfy z pobliskiego **Coeth‑Mara** wyznaczają Tkacza Zaklęć na **Strażnika Kryształowego Jeziora**. Najsłynniejsza była **lady Elynett**, która w **1697 KI** udaremniła pierwszą próbę uwolnienia Coeddila z Dzikiej Puszczy przez Drychę.",
     "refs": [
-      { "src": "wood-elves", "page": 72 }
+      {
+        "src": "wood-elves",
+        "page": 72
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-coeth-mara", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-coeth-mara",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-coeth-mara",
@@ -420,15 +1041,39 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "polityka", "szlachta", "wróżbiarstwo"],
-    "places": ["coeth-mara", "athel-loren"],
-    "groups": ["lesne-elfy", "zwierzoludzie"],
-    "facts": { "Nawigacja": "Przeciętna (0)", "Nastawienie lasu": "Życzliwe (+10)", "Magia": "zwykła", "Kindredy": "Wieczni, Jeźdźcy Polan, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy, Strażnicy Drogi" },
+    "tags": [
+      "las",
+      "elfy",
+      "polityka",
+      "szlachta",
+      "wróżbiarstwo"
+    ],
+    "places": [
+      "coeth-mara",
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "zwierzoludzie"
+    ],
+    "facts": {
+      "Nawigacja": "Przeciętna (0)",
+      "Nastawienie lasu": "Życzliwe (+10)",
+      "Magia": "zwykła",
+      "Kindredy": "Wieczni, Jeźdźcy Polan, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy, Strażnicy Drogi"
+    },
     "summary": "Elfimi salami regionu włada **lord Aldaeld**, któremu często doradza mądra prorokini **Naieth**. Ostatniej zimy to elfy z Coeth‑Mara zebrały siły, które zatrzymały pierwszy wypad Cyanathaira w głąb Loren. Elitarni gwardziści przyboczni Aldaelda pozostają w pogotowiu od zeszłorocznego zamachu kinbandu **Laithu** z Krypt Zimy.",
     "refs": [
-      { "src": "wood-elves", "page": 72 }
+      {
+        "src": "wood-elves",
+        "page": 72
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-krypty-zimy", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-krypty-zimy",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-dzika-puszcza",
@@ -436,15 +1081,42 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "miejsca magiczne", "duchy natury", "chaos", "kamienie węzłowe", "pradawni", "historia"],
-    "places": ["dzika-puszcza", "athel-loren"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Rutynowa (+10)", "Nastawienie lasu": "Nieprzyjaciel (−30)", "Magia": "Zwierzęta (+1 kość), Chaos (+1)", "Kindredy": "Odmieńcy, Dzicy Jeźdźcy" },
+    "tags": [
+      "las",
+      "miejsca magiczne",
+      "duchy natury",
+      "chaos",
+      "kamienie węzłowe",
+      "pradawni",
+      "historia"
+    ],
+    "places": [
+      "dzika-puszcza",
+      "athel-loren"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Rutynowa (+10)",
+      "Nastawienie lasu": "Nieprzyjaciel (−30)",
+      "Magia": "Zwierzęta (+1 kość), Chaos (+1)",
+      "Kindredy": "Odmieńcy, Dzicy Jeźdźcy"
+    },
     "summary": "Najdalej na południe wysunięty region Loren jest przesycony brązową magią (**Ghur**), która napełnia cały las dziką witalnością. Niektóre elfy wierzą, że powykręcane drzewa Puszczy zasadzili Pradawni jako sanktuarium dla gatunków zagrożonych wyginięciem po Nadejściu Chaosu. Jeśli drzewa naprawdę wysysają Ghur ze Spaczni, Puszczy nigdy nie da się ujarzmić bez siekier i ognia.\n\nW **−625 KI** Ariel wygnała tu zdradzieckiego drzewca **Coeddila** po jego skażeniu przez Cyanathaira i wzniosła granicę magicznych kamieni węzłowych, by go uwięzić – podobnie jak Strażnicy więżą sam Loren. Spętana furia Coeddila i jego driad‑służek czasem sprawia, że Ghur Puszczy zlewa się w magię Chaosu. Odmieńcy z Findol uważają Puszczę za najświętsze miejsce Loren.",
     "refs": [
-      { "src": "wood-elves", "page": 72, "pageEnd": 73 }
+      {
+        "src": "wood-elves",
+        "page": 72,
+        "pageEnd": 73
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-polana-krola", "we-loren-sekrety-miejsc", "we-zaczepki-loren"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-polana-krola",
+      "we-loren-sekrety-miejsc",
+      "we-zaczepki-loren"
+    ]
   },
   {
     "id": "we-loren-sosnowe-turnie",
@@ -452,15 +1124,42 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "góry", "krasnoludy", "historia", "zwierzęta", "kulty", "feniks"],
-    "places": ["sosnowe-turnie", "athel-loren", "gory-szare"],
-    "groups": ["lesne-elfy", "krasnoludy"],
-    "facts": { "Nawigacja": "Rutynowa (+10)", "Nastawienie lasu": "Chłodne (−10)", "Magia": "Zwierzęta (+2)", "Kindredy": "Odmieńcy, Zwiadowcy" },
+    "tags": [
+      "las",
+      "góry",
+      "krasnoludy",
+      "historia",
+      "zwierzęta",
+      "kulty",
+      "feniks"
+    ],
+    "places": [
+      "sosnowe-turnie",
+      "athel-loren",
+      "gory-szare"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "krasnoludy"
+    ],
+    "facts": {
+      "Nawigacja": "Rutynowa (+10)",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "Zwierzęta (+2)",
+      "Kindredy": "Odmieńcy, Zwiadowcy"
+    },
     "summary": "Region na styku Loren i **Gór Szarych** zwie się **Polaną Sosen** od ogromnych sekwoi. Dawniej krasnoludy regularnie pozyskiwały drewno z jej południowej części – Sosnowych Turni – ale od Wielkiej Rady Leśnej wróciły tylko raz: w **1350 KI** armia zabójców z **Karak Norn** pod wodzą **Grugniego Złotoznawcy** zbezcześciła Turnie w poszukiwaniu zaginionych artefaktów. Wybito ją do ostatniego krasnoluda, a ich kości zdobią dziś elfie górskie gniazda; samego Grugniego zabiły **Siostry Zmierzchu, Naestra i Arahan**. Od Bitwy o Sosnowe Turnie (krasnoludzkie **„Karaz‑Zan”**) stosunki między rasami nieco się poprawiły.\n\nWyżyny zamieszkują największe bestie Loren – niedźwiedzie, lwy i kozy nieporównanych rozmiarów; bliskość Dzikiej Puszczy daje im pierwotną dzikość.\n\n**Amphion:** kult elfów w odludnej **Dolinie Fincara** czci ducha Brúidd **Amphiona** – czteroskrzydłego feniksa uwięzionego w Innym Świecie, który może wrócić do lasu tylko dzięki ofiarom w jego imię. Przywódca kultu, skrzydlaty elf **lord Cyanos**, namawia wyznawców, by weszli do ogromnej klatki w kształcie ptaka, gdzie paleni są żywcem.",
     "refs": [
-      { "src": "wood-elves", "page": 73 }
+      {
+        "src": "wood-elves",
+        "page": 73
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-gniazda-wladcow-jastrzebi", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-gniazda-wladcow-jastrzebi",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-lzy-ishy",
@@ -468,15 +1167,41 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "święte miejsca", "miejsca magiczne", "wróżbiarstwo", "pielgrzymki", "pradawni", "spaczeń"],
-    "places": ["lzy-ishy", "athel-loren", "gory-szare"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Bardzo Trudna (−30), tylko Zmysł magii", "Nastawienie lasu": "Przyjazne (+20)", "Magia": "Niebiosa (+1 kość), Życie (+2), Zwierzęta (+1)", "Kindredy": "brak" },
+    "tags": [
+      "las",
+      "święte miejsca",
+      "miejsca magiczne",
+      "wróżbiarstwo",
+      "pielgrzymki",
+      "pradawni",
+      "spaczeń"
+    ],
+    "places": [
+      "lzy-ishy",
+      "athel-loren",
+      "gory-szare"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Bardzo Trudna (−30), tylko Zmysł magii",
+      "Nastawienie lasu": "Przyjazne (+20)",
+      "Magia": "Niebiosa (+1 kość), Życie (+2), Zwierzęta (+1)",
+      "Kindredy": "brak"
+    },
     "summary": "Ogromny, spowity mgłą wodospad na Polanie Sosen dostarcza znacznej części niebiańskiej magii Loren (**Azyr**) i zasila rzekę **Grismerie**, płynącą przez Loren i Bretonię. Magiczne mgły Ishy rozszczepiają światło słońca w tysiące oszałamiających tęcz, a nawet przy księżycu wodospad skąpany jest w barwach. Elfy przypuszczają, że Pradawni czerpali stąd niebiańską magię Ishy do zasilania swoich cudownych urządzeń; podobno wodospad nie wypływa ze skały, lecz z samej **Spaczni**.\n\nU stóp wodospadu leży szkliste jezioro o nieznanej głębi, odbijające wieczne światło gwiazd. Pielgrzymki do Łez Ishy podejmuje się zwykle, by wróżyć z tej **gwiezdnej sadzawki** – ale jej odnalezienie jest niemal niemożliwe, bo dezorientujące mgły przenikają korony drzew na wiele mil. Śpiewaków Zaklęć często wysyła się tu na wyprawy wróżebne – przed okiem bogini nie ukryje się żaden wróg. Górołazy próbowali dotrzeć do prawdziwego źródła wodospadu – żaden nie wrócił.",
     "refs": [
-      { "src": "wood-elves", "page": 73 }
+      {
+        "src": "wood-elves",
+        "page": 73
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "kult-we-isha", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "kult-we-isha",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-skalne-sale-findol",
@@ -484,15 +1209,40 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "jaskinie", "zmiennokształtni", "zwierzęta", "historia"],
-    "places": ["athel-loren", "gory-szare"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Wymagająca (−10)", "Nastawienie lasu": "Życzliwe (+10)", "Magia": "Zwierzęta (+1)", "Kindredy": "Odmieńcy, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy" },
+    "tags": [
+      "las",
+      "elfy",
+      "jaskinie",
+      "zmiennokształtni",
+      "zwierzęta",
+      "historia"
+    ],
+    "places": [
+      "athel-loren",
+      "gory-szare"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Wymagająca (−10)",
+      "Nastawienie lasu": "Życzliwe (+10)",
+      "Magia": "Zwierzęta (+1)",
+      "Kindredy": "Odmieńcy, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy"
+    },
     "summary": "800 lat temu, podczas sporu rządzącej szlachty z mistrzem kowalskim **Daithem**, Loren zwrócił się przeciw Salom Findol. Ocalałe elfy zawarły pokój ze wszystkimi dzikimi bestiami i przysięgły nigdy więcej nie rozgniewać lasu. Dziś większość elfów Findol mieszka w obrośniętych porostami jaskiniach z magicznie ukształtowanego kamienia. Wielu z nich to **Przyjaciele Zwierząt**, którzy potrafią przybierać postać dzikich zwierząt; uważają Dziką Puszczę za najświętsze miejsce Loren.",
     "refs": [
-      { "src": "wood-elves", "page": 73, "pageEnd": 74 }
+      {
+        "src": "wood-elves",
+        "page": 73,
+        "pageEnd": 74
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-kowadlo-vaula", "we-loren-dzika-puszcza"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-kowadlo-vaula",
+      "we-loren-dzika-puszcza"
+    ]
   },
   {
     "id": "we-loren-gniazda-wladcow-jastrzebi",
@@ -500,15 +1250,39 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "ptaki", "latające", "wierzchowce", "góry"],
-    "places": ["athel-loren", "gory-szare"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Przeciętna (0)", "Nastawienie lasu": "Przeciętne (0)", "Magia": "Zwierzęta (+1), Metal (+1)", "Kindredy": "Wieczni, Tkaczki Uroku, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy, Jeźdźcy Wiatru" },
+    "tags": [
+      "las",
+      "elfy",
+      "ptaki",
+      "latające",
+      "wierzchowce",
+      "góry"
+    ],
+    "places": [
+      "athel-loren",
+      "gory-szare"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Przeciętna (0)",
+      "Nastawienie lasu": "Przeciętne (0)",
+      "Magia": "Zwierzęta (+1), Metal (+1)",
+      "Kindredy": "Wieczni, Tkaczki Uroku, Zwiadowcy, Śpiewacy Zaklęć, Wojownicy, Jeźdźcy Wiatru"
+    },
     "summary": "Polana Sosen to idealne siedlisko wielkich ptaków drapieżnych – **wojennych jastrzębi** i **Wielkich Orłów**. Wiele tutejszych elfów dosiada olbrzymich jastrzębi związanych z nimi duszą. Gniazda elfów są magicznie ukształtowane ze skały i ozdobione zwietrzałymi czaszkami krasnoludzkich Zabójców Trolli. W **Gnieździe Zmierzchu** mieszkają słynne bliźniaczki‑wojowniczki **Naestra i Arahan** – niegdyś jedna kobieta, która zgubiła się w Loren i wyszła z niego jako dwie; dosiadają Wielkiego Orła i Smoka Leśnego.",
     "refs": [
-      { "src": "wood-elves", "page": 74 }
+      {
+        "src": "wood-elves",
+        "page": 74
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-sosnowe-turnie", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-sosnowe-turnie",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-krypty-zimy",
@@ -516,15 +1290,42 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "elfy", "jaskinie", "skrytobójcy", "slaanesh", "demony", "historia", "artefakty"],
-    "places": ["athel-loren", "gory-szare"],
-    "groups": ["lesne-elfy", "slaanesh"],
-    "facts": { "Nawigacja": "Przeciętna (0)", "Nastawienie lasu": "Chłodne (−10)", "Magia": "Metal (+1), Chaos (+1)", "Kindredy": "Wieczni, Jeźdźcy Polan, Zwiadowcy, Śpiewacy Zaklęć, Zemsta, Tancerze Wojny, Wojownicy" },
+    "tags": [
+      "las",
+      "elfy",
+      "jaskinie",
+      "skrytobójcy",
+      "slaanesh",
+      "demony",
+      "historia",
+      "artefakty"
+    ],
+    "places": [
+      "athel-loren",
+      "gory-szare"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "slaanesh"
+    ],
+    "facts": {
+      "Nawigacja": "Przeciętna (0)",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "Metal (+1), Chaos (+1)",
+      "Kindredy": "Wieczni, Jeźdźcy Polan, Zwiadowcy, Śpiewacy Zaklęć, Zemsta, Tancerze Wojny, Wojownicy"
+    },
     "summary": "Na pogórzu Gór Szarych nad koronami drzew góruje postrzępiony, zakrzywiony grzbiet. Zbocza **Drúne Fell** („Zaginionej Góry”) są podziurawione jaskiniami. Elfy z okolicznych lasów mają skłonność do nocnego trybu życia i mściwości; kinband **Laithu** zasłynął zamachami na elfią szlachtę, która nie spełnia jego żądań.\n\nKrypty leżą wśród północnych zboczy Drúne Fell i słyną z lodowych jaskiń. W **1203 KI** dumna Tancerka Wojny **Cirenivel** wydobyła z jednej z nich **Szkatułę Snów**, mimo wcześniejszych ostrzeżeń Naieth. Artefakt, który miał zawierać moc Loeca, sprawił zamiast tego, że Polanę Króla zalały demony **Slaanesha**.",
     "refs": [
-      { "src": "wood-elves", "page": 74 }
+      {
+        "src": "wood-elves",
+        "page": 74
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-coeth-mara", "we-loren-sekrety-miejsc"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-coeth-mara",
+      "we-loren-sekrety-miejsc"
+    ]
   },
   {
     "id": "we-loren-rozpadlina-beithira-seuna",
@@ -532,15 +1333,36 @@
     "category": "lore",
     "kind": "miejsce",
     "spoiler": false,
-    "tags": ["las", "smoki", "góry"],
-    "places": ["athel-loren", "gory-szare"],
-    "groups": ["lesne-elfy"],
-    "facts": { "Nawigacja": "Trudna (−20)", "Nastawienie lasu": "Chłodne (−10)", "Magia": "Życie (+1), Zwierzęta (+1)", "Kindredy": "brak" },
+    "tags": [
+      "las",
+      "smoki",
+      "góry"
+    ],
+    "places": [
+      "athel-loren",
+      "gory-szare"
+    ],
+    "groups": [
+      "lesne-elfy"
+    ],
+    "facts": {
+      "Nawigacja": "Trudna (−20)",
+      "Nastawienie lasu": "Chłodne (−10)",
+      "Magia": "Życie (+1), Zwierzęta (+1)",
+      "Kindredy": "brak"
+    },
     "summary": "Jednym z najstarszych strażników Loren jest **Smok Leśny Beithir Seun**, mieszkający w ukrytej dolinie Gór Szarych. Do polany w rozpadlinie prowadzi tylko labirynt skalistych ścieżek zbyt wąskich dla koni. To Beithir Seun odebrał Cyanathairowi skradziony kamień węzłowy i zwrócił go Athel Loren. (Więcej o Beithirze Seunie – rozdz. X.)",
     "refs": [
-      { "src": "wood-elves", "page": 74 }
+      {
+        "src": "wood-elves",
+        "page": 74
+      }
     ],
-    "see": ["we-loren-spis-miejsc", "we-loren-sekrety-miejsc", "we-zaczepki-loren"]
+    "see": [
+      "we-loren-spis-miejsc",
+      "we-loren-sekrety-miejsc",
+      "we-zaczepki-loren"
+    ]
   },
   {
     "id": "we-loren-sekrety-miejsc",
@@ -548,13 +1370,37 @@
     "category": "mg",
     "kind": "przygoda",
     "spoiler": true,
-    "tags": ["przygody", "las", "elfy", "sekrety", "zwierzoludzie", "duchy natury"],
-    "places": ["athel-loren", "quenelles", "carcassonne", "bretonnia"],
-    "groups": ["lesne-elfy", "zwierzoludzie", "zielonoskorzy", "dworzanie"],
+    "tags": [
+      "przygody",
+      "las",
+      "elfy",
+      "sekrety",
+      "zwierzoludzie",
+      "duchy natury"
+    ],
+    "places": [
+      "athel-loren",
+      "quenelles",
+      "carcassonne",
+      "bretonnia"
+    ],
+    "groups": [
+      "lesne-elfy",
+      "zwierzoludzie",
+      "zielonoskorzy",
+      "dworzanie"
+    ],
     "summary": "*Treść wątków przygód przypisanych w spisie miejsc do poszczególnych lokacji – tylko dla MG.*\n\n## Zaginiony dziedzic księcia Tankreda II\n- **Quenelles:** BG wynajęci do odnalezienia dziedzica mogą natrafić na sabotaż skorumpowanych szlachciców, którzy postawili na **Hincmara**. Oficjalnie Hincmar twierdzi, że odnalezienie zwłok Einharda pozwoli miastu zamknąć sprawę; nieoficjalnie – że zniknięcie było „wypadkiem” zaaranżowanym przez fey, by mieć nacisk na księcia. W istocie tylko kilku starszych Tkaczy Zaklęć ma pojęcie, co się stało. Tankred wierzył, że napór lasu to znak łaski, dopóki nie usłyszał o tragedii **hrabiego Leofrica Carrarda** – teraz podejrzewa, że Loren chce odzyskać książęce pamiątki przechowywane pod Kaplicą Fey, zwłaszcza kopię **Étoile de Chêne**, rzekomo z elfiego **ithilmaru**. Posłowie fey nie odwiedzali miasta od miesięcy, a Tankred niecierpliwie chce zwrócić kopię Loren.\n- **Dzikie Wrzosowiska:** śledztwo zacznie się zapewne przy kurhanach na skraju Loren. Duchy dawnych intruzów opowiedzą o **księciu Melmonie** z Quenelles (porwany przez Dziki Gon w **1336 KI**, znaleziony tysiąc lat później błąkający się po wrzosowisku; postarzał się na oczach świadków i rozsypał w proch, nim dokończył opowieść) i **baronie Fulku de Berg**. 9 lat temu na wrzosowisku Einhard, po wizji od Pani Jeziora, został zwabiony do Loren. Tam, gdzie Brienne przechodzi przez Strażników, wrogie driady zabiły jego giermka; pospieszny pochówek przykuł ducha giermka do świata materialnego. Przyjaznym badaczom, którzy dowiodą lojalności wobec Tankreda, duch powie, że Einhard szukał legendarnej **„lustrzanej sadzawki”** – on i mały orszak szli w górę Brienne ku ruinom Zamku Fulk.\n- **Zamek Carrard:** BG z misją odnalezienia Einharda Pierre wita ciepło i opowiada, co wie o wrzosowiskach, Strażnikach, Zamku Fulk… i oczywiście o niedawnej pielgrzymce Leofrica. Chłopi z wsi **Braquiron** mogą poprowadzić do skraju lasu.\n- **Ruiny Zamku Fulk:** Einhard zostawił przy ruinach tarczę na znak szacunku dla fey. Zardzewiała tarcza z herbem rodu Tankreda (biały jednorożec nad lilią na błękitnym polu) wciąż wisi na pobliskim drzewie; wokół niej fruwa zakochany chochlik w postaci maleńkiego skrzydlatego rycerza, uganiając się za miniaturowymi nimfami.\n- **Sale Equos:** 9 lat temu Einharda widział Strażnik Drogi z Equos – rycerz zdawał się zdobyć łaskę najad, płynąc w górę Brienne. Miejscowe elfy rozpoznają kopię Tankreda jako dziwną elfią broń, może wykutą przez samego mistrza **Daitha**.\n- **Kowadło Vaula:** gdy BG przyniosą Étoile de Chêne, Daith jest wyraźnie wzruszony i dziękuje; kopia trafia na Polanę Króla, a Daith w razie potrzeby daje BG przewodnika do domu. Ze smutkiem mówi, że Einhard jest zapewne stracony na zawsze, i ostrzega, by nie mieszać się w wielkie zamysły najad.\n- **Zachodni Strażnicy:** BG zaatakowani przez driady przy dostarczaniu Étoile de Chêne mogą odetchnąć, gdy po **1k5+3 Rundach** przybędzie tajemniczy rycerz i odprawi duchy.\n- **Pałac Wodospadu Dworu Najad:** Einhard od 8 lat jest zagubiony w wodnym królestwie najad. Jego poszukiwanie Graala wymagało odnalezienia wieśniaczki **Giselle**, którą kochał jako chłopiec – różnica stanów zmuszała dzieci do potajemnych spotkań nad rzeką, gdzie Giselle prała; pewnego dnia znalazł tylko złożone pranie na brzegu. Nigdy jej nie zapomniał, a 15 lat później Pani Jeziora wezwała go, by ją odnalazł. W Pałacu Wodospadu najady powiedziały mu, że Giselle została utalentowaną prorokinią i – skoro jej dar zmarnowałby się jako dworskiej damy w czasach, gdy nadchodzą gorsze lata – wybrała wejście do **Kaskady Przeznaczenia**. Einhard mógł pójść za nią albo wrócić do Quenelles bez pamięci o niej i o pałacu – wybrał Giselle. BG uratują parę tylko, stając się **Zagubionymi w Czasie i Przestrzeni** albo wchodząc do Kaskady Przeznaczenia (portal do Innego Świata). W krainie najad Einhard i Giselle mają postać gadającej ryby i syreny. Giselle nie odejdzie, jeśli nikt jej nie przekona, że ważą się losy Bretonii, a Einhard zostanie u jej boku; najady przeciwstawią się – w razie potrzeby siłą – każdej próbie zabrania „przeznaczonych bohaterów” wbrew ich woli.\n- **Kryształowe Jezioro:** o tym świętym „źródle młodości” powiedzieli księciu wysłannicy fey do Quenelles.\n- **Coeth‑Mara:** ludzki rycerz **hrabia Leofric Carrard** żyje i ma się dobrze jako gość w Coeth‑Mara – niedawno pomógł elfom przeciw Cyanathairowi. Zaufanie Aldaelda zyskał dzięki wstawiennictwu prorokini Naieth, która po wizji **Śmierci Lasu** szukała ludzkich sojuszników; doświadczenia z Leofrikiem poprawiły nastawienie miejscowych elfów do ludzi.\n\n## Cyanathair Kaziciel\n- **Dąb Wieków:** stu Wiecznych Strażników obozuje przy dębie, by chronić Ariel – ale nie wiedzą, że Ariel nie ma w dębie od niedługo po wiosennym przebudzeniu, a jej Służki mają zakaz zdradzania tego. Młodsi Śpiewacy Zaklęć sądzą, że królowa się ukryła; najmądrzejsi Tkacze Zaklęć wiedzą, że toczy własną, prywatną wojnę cieni z Kazicielem. Ze wszystkich duchów tylko prastarzy drzewcy **Durthu i Adanhu** widzieli Ariel od przebudzenia i są zaprzysiężeni do milczenia. Na Polanie Rady krążą plotki, że **Drycha** rozmawiała z Ariel w Głębokich Lasach Durthu o rozszerzeniu lasu.\n- **Dąb Wieków (misje dla elfów):** elfy z Loren mogą się uwikłać w wiele konfliktów – dyplomaci mogą ruszyć na Sosnowe Turnie lub do Krypt Zimy, a nawet zebrać prastarego strażnika Durthu; skradający się – ratować **Saretha** z Dzikiej Puszczy albo szpiegować Drychę lub Cyanathaira Ścieżką Cieni; wojownicy są pilnie potrzebni przeciw zwierzoludziom na Łąkowych Polanach; Śpiewaków Zaklęć wysyła się na wyprawy wróżebne do Łez Ishy.\n- **Łąkowe Polany / Sale Equos:** posłańcy **księcia Huebalda** mogą osiągnąć kompromis – jeśli Huebald powstrzyma Tileańczyków przed naruszaniem mrocznej magii na Łąkowych Polanach, elfy nie wpuszczą zwierzoludzi do Carcassonne. BG mogą też mediować w starciu elfów z Tileańczykami albo zdobyć zaufanie elfów, chwytając słynnego tileańskiego rabusia grobów. Pytających o Żelazne Orki odsyła się do Kowadła Vaula – jeśli towarzyszy im **sir Valaire**.\n- **Głębokie Lasy Durthu:** od dekady Drycha sieje w Głębokim Lesie ziarno buntu. Elfy, które poznają jej plan, mogą chcieć powstrzymać Durthu przed przyłączeniem się – nieprzemyślane argumenty rozgniewają go (nie znosi elfiej manipulacji); zbierze się do walki tylko przekonany o bliskim zagrożeniu ze strony Cyanathaira. Durthu nie wie, że **Coeddil** doradza Drysze ze swojej polany‑więzienia, a samym Coeddilem steruje Cyanathair. **Railarian** podsłuchał ostatnio rozmowy Durthu, Drychy, a nawet Ariel; wyczuwa skazę wkradającą się do lasu, ale przysiągł wierność Durthu. Elfom oczyszczanym w Gaju daje wyraźne ostrzeżenie, przebrane za kazanie o skażeniu Coeddila. Jego stanowisko wymaga błogosławieństwa driad, więc nie oskarży Drychy wprost – ale wymieni jej najwierniejsze siostry, by inni mogli zdemaskować jej plany.\n- **Drzewo Niedoli:** czyści sercem goście, którzy przejdą osobistą próbę ze zjawą, mogą poznać sekret słabości Cyanathaira.\n- **Rada Bestii:** Cyanathair chce przy następnym powrocie sprowadzić wielkie skażenie na futrzaste zgromadzenie.\n- **Polana Króla:** niektóre elfy podejrzewają, że Coeddil wciąż szepcze do Dzikich Jeźdźców ze swego magicznego więzienia – to jego i jego kaziciela Cyanathaira obwiniają, gdy Dziki Gon Oriona staje się niszczycielską jesienną burzą przetaczającą się na zachód przez Bretonię i dalej.\n- **Sosnowe Turnie:** bliskość Dzikiej Puszczy daje tutejszym bestiom pierwotną dzikość, którą Cyanathair chce wykorzystać – Ścieżką Cieni mógłby stworzyć armię bestii Chaosu, jakiej elfy nie widziały.\n- **Łzy Ishy:** tropiący Cyanathaira mogą zobaczyć w wodzie odbicie Władcy Bestii, a ratujący Saretha – odkryć, gdzie jest więziony.\n- **Gniazda Władców Jastrzębi:** przechodząc przez Polanę Sosen, Cyanathair weźmie na cel mroczną siostrę **Arahan**, a także Wielkiego Orła i Smoka Leśnego, których dosiadają bliźniaczki.\n- **Krypty Zimy:** Cyanathair zna podatność tutejszych elfów na skażenie – po skażeniu bestii z Sosnowych Turni zwróci się ku Kryptom Zimy.\n- **Rozpadlina Beithira Seuna:** w walce o kamień węzłowy otworzyły się stare rany smoka i wciąż się goją (**−25% Żywotności**). Prośby o dalszą pomoc odrzuca, chyba że Cyanathair zagrozi Dębowi Wieków.\n\n## Zdrada w Dzikiej Puszczy\n- **Dzika Puszcza:** w zeszłym roku mroczne fey zwabiły do więzienia Coeddila elfiego Śpiewaka Drzew **Saretha**. Jest torturowany, by wydać informacje, które pozwolą Coeddilowi uciec Ścieżką Cieni. Naieth jest pewna, że Coeddil nie ucieknie, ale boi się, że Sareth wyjawi coś, co wykorzysta odwiedzająca Coeddila gałęziowa zjawa Drycha. Uratowany Sareth zdradzi plan Drychy i Coeddila, by obrócić tajemniczego pana drzew **Durthu** przeciw elfom. Jego bystra percepcja magiczna mogłaby też posłużyć Cyanathairowi do odnalezienia i zniszczenia Ariel.\n\n## Żelazne orki i ludzie z południa\n- **Kowadło Vaula:** BG przybywający po rokowaniach ze szlachtą Equos dowiadują się, że Żelazne Orki zrodziła istota znana ludziom jako **Shadow‑Gave**. Daith chętnie nauczy nadworną prorokinię księcia Huebalda rytuału łamania żelaza, który pokona nowe twory Shadow‑Gave'a (magii Asrai mogą się uczyć tylko wybrańcy Ariel). W zamian chce rzadkiego składnika – **Kamienia Mocy Hyshu** – do ukończenia niedokończonego arcydzieła.",
     "refs": [
-      { "src": "wood-elves", "page": 63, "pageEnd": 74 }
+      {
+        "src": "wood-elves",
+        "page": 63,
+        "pageEnd": 74
+      }
     ],
-    "see": ["we-zaczepki-loren", "we-loren-spis-miejsc"]
+    "see": [
+      "we-zaczepki-loren",
+      "we-loren-spis-miejsc"
+    ]
   }
 ]
