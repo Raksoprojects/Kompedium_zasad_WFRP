@@ -3,7 +3,7 @@
     "title": "Decyzje ogólne",
     "items": [
       {"id":"ceny","text":"Ceny z 2. edycji przeliczono współczynnikami (mediany z par: książka 2 ed. wobec cennika Starego Świata). Kategorie bez par dostały współczynnik najbliższej kategorii.","refs":[]},
-      {"id":"luskowa","text":"Zbroja łuskowa: cena w kampanii dobrana między kolczugą a płytą (kaftan 20 ZK). Nieruchomości ×1,4. Zboża przy założeniu, że ćwiertnia to 200 kg.","refs":["zbroj2-zbroja-luskowa","zbroj2-cennik-nieruchomosci"]},
+      {"id":"luskowa","text":"Zbroja łuskowa: cena w kampanii dobrana między kolczugą a płytą (kaftan 20 ZK). Nieruchomości: kupno ×0,75, czynsz ×2 (w kampanii). Zboża przy założeniu, że ćwiertnia to 200 kg.","refs":["zbroj2-zbroja-luskowa","zbroj2-cennik-nieruchomosci"]},
       {"id":"ladownosc","text":"Ładowność łodzi, pojazdów i opakowań z 2. edycji: w polu oryginału zostały stare liczby, w treści stoi Udźwig z 4. edycji.","refs":["zbroj2-cennik-transport","poradnik2-reik-barki","poradnik2-towary-handlowe"]},
       {"id":"jednoetapowe","text":"Profesje zaawansowane bez sensownej ścieżki zapisano jako jednoetapowe, bez listy Cech do rozwijania.","refs":["zbawienie2-prof-bicz-bozy","zbawienie2-prof-ceremoniarz","zbawienie2-prof-krzyzowiec","crowns2-profesja-bagienny-zbieracz","crowns2-profesja-dworzanin-pogranicza","karty2-prof-dyletant","karty2-prof-gazeciarz","karty2-prof-weglarz","karty2-prof-zigolak","shades2-profesja-kadet","lf1-profesja-hipnotyzer"]},
       {"id":"nieludzie-1ed","text":"Profile z 1. edycji: nieludzie bez dodatkowych korekt rasowych, a Zwinność BN to średnia Inicjatywy i Zręczności.","refs":[]},
@@ -40,16 +40,16 @@
       {"id":"guslarstwo","text":"Nowe zaklęcia Guślarstwa mają PZ 0, jak w podstawce.","refs":["shades2-zaklecie-sztylet-sztuki","shades2-zaklecie-kij-odpedzenia","shades2-zaklecie-radosc-halethy","shades2-zaklecie-wigor","shades2-zaklecie-milosny-lok","shades2-zaklecie-mroczna-jazda","shades2-zaklecie-oczyszczenie","shades2-zaklecie-ukryty-krok","shades2-zaklecie-srebrny-przyplyw","shades2-zaklecie-wypedzenie","shades2-zaklecie-oslona-przed-wiedzma","shades2-zaklecie-sen-zwodniczy"]},
       {"id":"lodowa","text":"Lodowa wiedźma to Czarodziejka z Tradycją Lodu, bez osobnej ścieżki.","refs":["karty2-kislev-wiedzmy"]},
       {"id":"hoeth","text":"Miecz Mistrza Miecza: Obrażenia +BS+4. Aura Unieważnienia: Test Wymagający (+0).","refs":["ulthuan2-zaklecie-miecz-mistrza-miecza","ulthuan2-zaklecie-aura-uniewaznienia"]},
-      {"id":"ognista-zemsta","text":"Rytuał „Ognista zemsta zbolałego serca”: PZ 6.","refs":["kz2-rytual-ognista-zemsta"]},
+      {"id":"ognista-zemsta","text":"PZ rytuałów z 2. edycji: Uwolnienie duszy śniącego i Transmutacja 8, Wieczny Środek Żrący 10, Ciało ze złota 10/16/22, Ognista zemsta i Udręczenie duszy 16, Powrót Sił Młodości, Sługa boży i Wiosenne Przebudzenie 24, Poświęcenie 5/10/20.","refs":["rytual-akademik-transmutacji","rytual-akademik-wieczny-srodek-zracy","rytual-akademik-powrot-sil-mlodosci","magia2-rytual-cialo-ze-zlota","kz2-rytual-ognista-zemsta","spaczenie2-rytual-udreczenie-duszy","spaczenie2-rytual-uwolnienie-duszy","we-rytual-wiosennego-przebudzenia","zbawienie2-rytual-poswiecenie","zbawienie2-rytual-sluga-bozy"]},
       {"id":"azgal-przedmioty","text":"Kostur Mocy i Korona Władzy: użycie nekromancji daje Zepsucie, nie Stres.","refs":["azgal2-kostur-mocy","azgal2-korona-wladzy"]},
       {"id":"klejnot","text":"Klejnot energii: +2 PS do Splatania Magii raz dziennie. Szata Łez: dublet atakującego nie powoduje Rany Krytycznej.","refs":["liczmistrz2-klejnot-energii","baronia2-szata-lez"]},
       {"id":"spaczenie-skaveny","text":"Spaczeliksir: −10 do Cech. Spaczgranat: Obrażenia +8 i Odłamkowa 4.","refs":["grimuar1-spaczeliksir","grimuar1-spaczgranat"]},
       {"id":"obsydian","text":"Pełna zbroja obsydianowa: 5 PP.","refs":["zbawienie2-pelna-zbroja-obsydianowa"]},
       {"id":"liber-mutandis","text":"Liber Mutandis pozwala wykupić Wiedzę (Magia) poza profesją.","refs":["middenheim2-liber-mutandis"]},
-      {"id":"potepieniec-tradycje","text":"Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6.","refs":["potepieniec1-zaklecie-cien-rozpaczy","potepieniec1-zaklecie-wyssanie-magii","potepieniec1-zaklecie-teczowy-most"]},
+      {"id":"potepieniec-tradycje","text":"Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów jako „Magia Tajemna (Druidyzm)”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6.","refs":["potepieniec1-zaklecie-cien-rozpaczy","potepieniec1-zaklecie-wyssanie-magii","potepieniec1-zaklecie-teczowy-most"]},
       {"id":"mar-zwiazane","text":"Przedmioty z Marienburga z zaklęciem związanym („jakby miał Magię 2”): Test Języka (Magicznego) z Inteligencją +15. Amulet dzikiej magii: granica PZ 5 z 2 ed. zapisana jako PZ do 2.","refs":["mar-art-buty-lotu"]},
       {"id":"akademik-magia","text":"Podręcznik Akademika: 3 punkty sympatii dają +1 PS. Kontrzaklęcia odejmują 2, 4 albo 6 PS zamiast k10, 2k10 albo 3k10. Składnik za 50 ZK kosztuje 5 ZK (w kampanii 15 ZK).","refs":["akademik-magia-otoczenia","zaklecie-akademik-wyssanie"]},
-      {"id":"we-isha","text":"Zaklęcia Ishy zapisano jako Cuda, bez PZ. Rytuał Wiosennego Przebudzenia: PZ 8 (10 przed przesileniem zimowym).","refs":["we-rytual-wiosennego-przebudzenia"]}
+      {"id":"we-isha","text":"Zaklęcia Ishy zapisano jako Cuda, bez PZ.","refs":["we-zasady-religii"]}
     ]
   },
   {
@@ -69,7 +69,7 @@
   {
     "title": "Miejsca, organizacje i przygody",
     "items": [
-      {"id":"akademia","text":"Akademia Artylerii: 1 ZK za PD, bez dopłaty za rozwój spoza Profesji.","refs":["poradnik2-akademia-artylerii"]},
+      {"id":"akademia","text":"Akademia Artylerii: pięciokrotność zwykłej opłaty z podstawki, bez dopłaty PD za rozwój spoza Profesji.","refs":["poradnik2-akademia-nauka"]},
       {"id":"loza","text":"Dom Loży Quinsberry: −5 za każde pełne 15 cm brakującej wysokości.","refs":["shades2-loza-dom"]},
       {"id":"oplaty-middenheim","text":"Opłaty gildii i studiów w Middenheim zostały w kwotach z książki.","refs":["middenheim2-gildia-magow","middenheim2-gildia-prawnikow"]},
       {"id":"pyl-spaczenia","text":"Test pyłu spaczenia: w druku „Łatwy (−20)”, czytany jako Przeciętny (+20).","refs":["middenheim2-rozdz-3"]},

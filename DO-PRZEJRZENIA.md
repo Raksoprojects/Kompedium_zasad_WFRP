@@ -6,12 +6,12 @@ Wpisz odpowiedź po „Twoja odpowiedź:” (może mieć kilka linii) albo posta
 Resztę pliku odtwarza `npm run data`; Twoje odpowiedzi i krzyżyki zostają zachowane.
 Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojawiają.
 
-## Czeka na Ciebie (95)
+## Czeka na Ciebie (91)
 
 ### Decyzje ogólne (5)
 
-- [ ] `luskowa` – Zbroja łuskowa: cena w kampanii dobrana między kolczugą a płytą (kaftan 20 ZK). Nieruchomości ×1,4. Zboża przy założeniu, że ćwiertnia to 200 kg. – Zbroja łuskowa (Zbrojownia) (`zbroj2-zbroja-luskowa`); Ziemia i nieruchomości – cennik (Zbrojownia) (`zbroj2-cennik-nieruchomosci`)
-  - Podpowiedź: Punkty Pancerza łuski (3 PP, −10 Zr, −1 Sz) już potwierdzone. Nieruchomości: ×1,4 miesza zakup z czynszem. Pary z Twoim cennikiem dają zakup ×0,75 i czynsz ×2, ale KMG ma niższe ceny domów (60/160/1800 ZK zamiast 120/320/3600 ZK). Który cennik obowiązuje? Ćwiertni zboża 4 ed. nie podaje.
+- [ ] `luskowa` – Zbroja łuskowa: cena w kampanii dobrana między kolczugą a płytą (kaftan 20 ZK). Nieruchomości: kupno ×0,75, czynsz ×2 (w kampanii). Zboża przy założeniu, że ćwiertnia to 200 kg. – Zbroja łuskowa (Zbrojownia) (`zbroj2-zbroja-luskowa`); Ziemia i nieruchomości – cennik (Zbrojownia) (`zbroj2-cennik-nieruchomosci`)
+  - Podpowiedź: Nieruchomości rozstrzygnięte: obowiązuje Twój cennik (prosty dom 120 ZK, dom rzemieślnika 320 ZK, kamienica 3600 ZK). Punkty Pancerza łuski też potwierdzone. Do decyzji zostają: cena łuski w kampanii i ćwiertnia zboża jako 200 kg, której 4 ed. nie podaje.
   - Twoja odpowiedź:
 - [ ] `jednoetapowe` – Profesje zaawansowane bez sensownej ścieżki zapisano jako jednoetapowe, bez listy Cech do rozwijania. – Bicz boży (etap zaawansowany biczownika) (`zbawienie2-prof-bicz-bozy`); Ceremoniarz (profesja z Księgi Zbawienia) (`zbawienie2-prof-ceremoniarz`); Krzyżowiec (profesja z Księgi Zbawienia) (`zbawienie2-prof-krzyzowiec`); Bagienny zbieracz (`crowns2-profesja-bagienny-zbieracz`); Dworzanin pogranicza (`crowns2-profesja-dworzanin-pogranicza`); Dyletant (`karty2-prof-dyletant`); Gazeciarz (`karty2-prof-gazeciarz`); Węglarz (`karty2-prof-weglarz`); Żigolak (`karty2-prof-zigolak`); Kadet (Cadet) (`shades2-profesja-kadet`); Hipnotyzer (`lf1-profesja-hipnotyzer`)
   - Podpowiedź: Krzyżowcowi najbliżej do Rycerza, a Biczowi bożemu do Biczownika z podstawki. Pozostałe profesje nie mają odpowiednika w 4 ed.
@@ -49,7 +49,7 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `wfrp1-stworzenia` – Stworzenia z podręcznika 1. edycji: Inicjatywa i Zwinność = I−10, Zręczność −5, Siła i Wytrzymałość ×10, Żywotność według wzoru 4 ed.
   - Twoja odpowiedź:
 
-### Magia, rytuały i przedmioty (9)
+### Magia, rytuały i przedmioty (8)
 
 - [ ] `rytualy` – Tworzenie rytuałów: poziom Profesji zamiast cechy Magia, ±2 poziomu mocy to ±5 PZ, miesiąc badań to 1 Zajęcie, twórca nie płaci PD. – Tworzenie własnych rytuałów – koncept i formuła (`magia2-tworzenie-rytualow`); Tworzenie rytuałów – etapy badań, próba odprawienia, zapis (`magia2-tworzenie-rytualow-badania`); Tworzenie rytuałów – tabela Wyników badań (k100) (`magia2-tworzenie-rytualow-wyniki`); Tworzenie rytuałów – tabele Składników, Konsekwencji i Właściwości (`magia2-tworzenie-rytualow-skladniki`)
   - Podpowiedź: Wiatry Magii (s. 27) pozwalają MG dowolnie wymyślać rytuały, ale nie podają liczb. Oficjalne rytuały mają zwykle PZ 32–90, fanowskie z Grimuaru 8–48.
@@ -57,23 +57,19 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `hoeth` – Miecz Mistrza Miecza: Obrażenia +BS+4. Aura Unieważnienia: Test Wymagający (+0). – Miecz Mistrza Miecza (Hoeth) (`ulthuan2-zaklecie-miecz-mistrza-miecza`); Aura Unieważnienia (Hoeth) (`ulthuan2-zaklecie-aura-uniewaznienia`)
   - Podpowiedź: Obrażenia +BS+4 to tyle, ile zwykła broń jednoręczna w podstawce. Do decyzji zostaje Trudność Aury.
   - Twoja odpowiedź:
-- [ ] `ognista-zemsta` – Rytuał „Ognista zemsta zbolałego serca”: PZ 6. – Ognista zemsta zbolałego serca (rytuał, Księga Zasad 2 ed.) (`kz2-rytual-ognista-zemsta`)
-  - Podpowiedź: PZ 6 jest niskie: oficjalne rytuały z Wiatrów Magii mają zwykle PZ 32–90, fanowskie z Grimuaru 8–48. To samo dotyczy pozostałych rytuałów z 2 ed. (PZ 5–10). Podnieść je wszystkie?
-  - Twoja odpowiedź:
 - [ ] `klejnot` – Klejnot energii: +2 PS do Splatania Magii raz dziennie. Szata Łez: dublet atakującego nie powoduje Rany Krytycznej. – Klejnot energii i szata wytrzymałości (`liczmistrz2-klejnot-energii`); Szata Łez (`baronia2-szata-lez`)
   - Twoja odpowiedź:
 - [ ] `spaczenie-skaveny` – Spaczeliksir: −10 do Cech. Spaczgranat: Obrażenia +8 i Odłamkowa 4. – Skaveński spaczeliksir bojowy (`grimuar1-spaczeliksir`); Spaczgranat (kula spaczognia) (`grimuar1-spaczgranat`)
   - Podpowiedź: Spaczgranat poprawiony: właściwa nazwa z podstawki to Odłamkowa (jak Ładunek zapalający). Do decyzji zostaje −10 do Cech ze spaczeliksiru.
   - Twoja odpowiedź:
-- [ ] `potepieniec-tradycje` – Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów pod nazwą „Magia druidów”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6. – Cień rozpaczy (`potepieniec1-zaklecie-cien-rozpaczy`); Wyssanie magii (`potepieniec1-zaklecie-wyssanie-magii`); Tęczowy most (`potepieniec1-zaklecie-teczowy-most`)
-  - Podpowiedź: Nacje Ludzkości i Wiatry Magii mają profesje druidów, a fanowski Grimuar nazwę „Magia Tajemna (Druidyzm)”. Użyć tej nazwy zamiast „Magia druidów”?
+- [ ] `potepieniec-tradycje` – Zaklęcia z „Potępieńca”: dawna magia wojenna zapisana jako Magia Tajemna, czary druidów jako „Magia Tajemna (Druidyzm)”. PZ z Punktów Magii 1 ed.: 1–6 to 2, 7–10 to 5, 11–14 to 6. – Cień rozpaczy (`potepieniec1-zaklecie-cien-rozpaczy`); Wyssanie magii (`potepieniec1-zaklecie-wyssanie-magii`); Tęczowy most (`potepieniec1-zaklecie-teczowy-most`)
+  - Podpowiedź: Nazwa magii druidów rozstrzygnięta: „Magia Tajemna (Druidyzm)” z Grimuaru. Do decyzji zostają magia wojenna i przelicznik PZ.
   - Twoja odpowiedź:
 - [ ] `mar-zwiazane` – Przedmioty z Marienburga z zaklęciem związanym („jakby miał Magię 2”): Test Języka (Magicznego) z Inteligencją +15. Amulet dzikiej magii: granica PZ 5 z 2 ed. zapisana jako PZ do 2. – Buty Lotu (Marienburg Project) (`mar-art-buty-lotu`)
   - Twoja odpowiedź:
 - [ ] `akademik-magia` – Podręcznik Akademika: 3 punkty sympatii dają +1 PS. Kontrzaklęcia odejmują 2, 4 albo 6 PS zamiast k10, 2k10 albo 3k10. Składnik za 50 ZK kosztuje 5 ZK (w kampanii 15 ZK). – Magia otoczenia – składniki i prawa sympatii (Zarażenia, Podobieństwa, Imion), linie mocy, badania (`akademik-magia-otoczenia`); Wyssanie (kontrzaklęcie, Podręcznik Akademika) (`zaklecie-akademik-wyssanie`)
   - Twoja odpowiedź:
-- [ ] `we-isha` – Zaklęcia Ishy zapisano jako Cuda, bez PZ. Rytuał Wiosennego Przebudzenia: PZ 8 (10 przed przesileniem zimowym). – Rytuał Wiosennego Przebudzenia (rytuał Leśnych Elfów, 2 ed.) (`we-rytual-wiosennego-przebudzenia`)
-  - Podpowiedź: Rytuał: oficjalne rytuały mają zwykle PZ 32–90, więc 8 jest niskie.
+- [ ] `we-isha` – Zaklęcia Ishy zapisano jako Cuda, bez PZ. – Zasady religii Leśnych Elfów (2 ed.): talenty Wyznawca i Bran-wa-shin, aury świętych polan, kapłani Asrai, Tradycja Ishy (zaklęcia), szał Dzikiego Gonu (`we-zasady-religii`)
   - Twoja odpowiedź:
 
 ### Religia, zdrowie i umysł (5)
@@ -90,11 +86,8 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `we-sierota` – Przypadłość „Sierota Ishy” (elf z dala od lasu) i odpowiedniki dawnych chorób umysłu leśnych elfów dobrano przy konwersji. – Sierota Ishy (Przypadłość Leśnych Elfów) (`we-zaburzenie-sierota-ishy`)
   - Twoja odpowiedź:
 
-### Miejsca, organizacje i przygody (6)
+### Miejsca, organizacje i przygody (5)
 
-- [ ] `akademia` – Akademia Artylerii: 1 ZK za PD, bez dopłaty za rozwój spoza Profesji. – Imperialna Akademia Artylerii w Nuln (`poradnik2-akademia-artylerii`)
-  - Podpowiedź: Zajęcie Szkolenie w podstawce kosztuje PD i tylko pensy, więc Akademia jest wielokrotnie droższa. Zostawić czesne z książki?
-  - Twoja odpowiedź:
 - [ ] `oplaty-middenheim` – Opłaty gildii i studiów w Middenheim zostały w kwotach z książki. – Gildia Czarodziejów i Alchemików – zasady, opłaty i członkostwo (2 ed.) (`middenheim2-gildia-magow`); Czcigodna Gildia Prawników i jej archiwum (`middenheim2-gildia-prawnikow`)
   - Twoja odpowiedź:
 - [ ] `pyl-spaczenia` – Test pyłu spaczenia: w druku „Łatwy (−20)”, czytany jako Przeciętny (+20). – Popioły Middenheim, rozdz. 3: Zabójczy ładunek – pokusy demona i łowcy czarownic (`middenheim2-rozdz-3`)
@@ -108,7 +101,7 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
   - Podpowiedź: Udźwig łodzi poprawiony według podstawki (s. 307). Do decyzji zostają Obrażenia pułapek i kraksa.
   - Twoja odpowiedź:
 
-### Ścieżki profesji z poziomami ułożonymi przy konwersji (31)
+### Ścieżki profesji z poziomami ułożonymi przy konwersji (29)
 
 - [ ] `wpis:baronia2-profesja-bagiennik` – Poziomy 1 i 3–4 ułożone przy konwersji. – Bagiennik (profesja z Mousillon) (`baronia2-profesja-bagiennik`)
   - Twoja odpowiedź:
@@ -169,12 +162,6 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
   - Podpowiedź: Zbliżona profesja: Maruder Chaosu z fanowskich Wojowników Chaosu.
   - Twoja odpowiedź:
 - [ ] `wpis:spaczenie2-profesja-zakapturzony-brat` – Poziomy 1, 3 i 4 ułożone przy konwersji. – Zakapturzony Brat (ścieżka z 2 ed.) (`spaczenie2-profesja-zakapturzony-brat`)
-  - Twoja odpowiedź:
-- [ ] `wpis:spaczenie2-profesja-bestigor` – Poziomy 1 i 4 ułożone przy konwersji. – Wojownik stada: od gora do wielkiego wodza (ścieżka) (`spaczenie2-profesja-bestigor`)
-  - Podpowiedź: Fanowska profesja do 4 ed. (Wojownicy Chaosu, s. 9): Rozdzieracz Wrogów Brąz 4, Bestigor Srebro 2, Wargor Srebro 4, Władca Bestii Złoto 2. Przyjąć te poziomy?
-  - Twoja odpowiedź:
-- [ ] `wpis:spaczenie2-profesja-szaman-rykowcow` – Poziomy 1 i 4 ułożone przy konwersji. – Szaman rykowców (ścieżka) (`spaczenie2-profesja-szaman-rykowcow`)
-  - Podpowiedź: Fanowska profesja do 4 ed. Bray-Szaman (Wojownicy Chaosu, s. 10): Brąz 5, Srebro 3, Srebro 5, Złoto 1. Przyjąć te poziomy?
   - Twoja odpowiedź:
 
 ### Tabele ułożone przy konwersji (30)
@@ -245,7 +232,7 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `wpis:wfrp1-przypadlosc-zarlocznosc` – Tabela ułożona przy konwersji. – Żarłoczność (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-zarlocznosc`)
   - Twoja odpowiedź:
 
-## Ma już odpowiedź (21)
+## Ma już odpowiedź (23)
 
 ### Decyzje ogólne (4)
 
@@ -283,13 +270,16 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
   - Odpowiedź: Według Twoich zasad: kilka Ataków to Talent albo wyższa Broń Biała, a zaokrąglenie jest do 5. Kara poprawiona na −15.
   - Twoja odpowiedź:
 
-### Magia, rytuały i przedmioty (5)
+### Magia, rytuały i przedmioty (6)
 
 - [ ] `guslarstwo` – Nowe zaklęcia Guślarstwa mają PZ 0, jak w podstawce. – Sztylet Sztuki (Dagger of the Art) (`shades2-zaklecie-sztylet-sztuki`); Kij Odpędzenia (Fellstave) (`shades2-zaklecie-kij-odpedzenia`); Radość Halethy (Halétha’s Joy) (`shades2-zaklecie-radosc-halethy`); Wigor (Invigorate) (`shades2-zaklecie-wigor`); Miłosny Lok (Lovelock) (`shades2-zaklecie-milosny-lok`); Mroczna Jazda (Myrkride) (`shades2-zaklecie-mroczna-jazda`); Oczyszczenie (Purify) (`shades2-zaklecie-oczyszczenie`); Ukryty Krok (Sightstep) (`shades2-zaklecie-ukryty-krok`); Srebrny Przypływ (Silvertide) (`shades2-zaklecie-srebrny-przyplyw`); Wypędzenie (The Ousting) (`shades2-zaklecie-wypedzenie`); Osłona przed Wiedźmą (Wyrd Ward) (`shades2-zaklecie-oslona-przed-wiedzma`); Zwodniczy Sen (Nekromancja) (`shades2-zaklecie-sen-zwodniczy`)
   - Odpowiedź: Wszystkie zaklęcia Guślarstwa w podstawce mają PZ 0.
   - Twoja odpowiedź:
 - [ ] `lodowa` – Lodowa wiedźma to Czarodziejka z Tradycją Lodu, bez osobnej ścieżki. – Lodowe dziewice, lodowe wiedźmy i mądre kobiety (`karty2-kislev-wiedzmy`)
   - Odpowiedź: Dodatki 4 ed. mają zaklęcia Domeny Lodu, ale żadnej osobnej profesji lodowej wiedźmy.
+  - Twoja odpowiedź:
+- [ ] `ognista-zemsta` – PZ rytuałów z 2. edycji: Uwolnienie duszy śniącego i Transmutacja 8, Wieczny Środek Żrący 10, Ciało ze złota 10/16/22, Ognista zemsta i Udręczenie duszy 16, Powrót Sił Młodości, Sługa boży i Wiosenne Przebudzenie 24, Poświęcenie 5/10/20. – Rytuał Transmutacji (`rytual-akademik-transmutacji`); Wieczny Środek Żrący (`rytual-akademik-wieczny-srodek-zracy`); Powrót Sił Młodości (`rytual-akademik-powrot-sil-mlodosci`); Ciało ze złota (`magia2-rytual-cialo-ze-zlota`); Ognista zemsta zbolałego serca (rytuał, Księga Zasad 2 ed.) (`kz2-rytual-ognista-zemsta`); Udręczenie jęczącej duszy (rytuał) (`spaczenie2-rytual-udreczenie-duszy`); Uwolnienie duszy śniącego (rytuał) (`spaczenie2-rytual-uwolnienie-duszy`); Rytuał Wiosennego Przebudzenia (rytuał Leśnych Elfów, 2 ed.) (`we-rytual-wiosennego-przebudzenia`); Poświęcenie (rytuał kapłański) (`zbawienie2-rytual-poswiecenie`); Przywołanie sługi bożego (rytuał kapłański) (`zbawienie2-rytual-sluga-bozy`)
+  - Odpowiedź: Twoja decyzja: podnieść trochę, zależnie od rytuału. Wartości dobrano do rytuałów z Grimuaru o podobnym skutku i koszcie PD; proste zostały nisko.
   - Twoja odpowiedź:
 - [ ] `azgal-przedmioty` – Kostur Mocy i Korona Władzy: użycie nekromancji daje Zepsucie, nie Stres. – Kostur Mocy (laska licza Korosa) (`azgal2-kostur-mocy`); Korona Władzy (`azgal2-korona-wladzy`)
   - Odpowiedź: Czarna magia daje w 4 ed. Zepsucie (podstawka, s. 233), a Twój Stres zastępuje tylko choroby umysłu.
@@ -316,8 +306,11 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
   - Odpowiedź: Kontakt z demonami to źródło Zepsucia, a nie Stresu (podstawka i Twoja decyzja o Stresie).
   - Twoja odpowiedź:
 
-### Miejsca, organizacje i przygody (2)
+### Miejsca, organizacje i przygody (3)
 
+- [ ] `akademia` – Akademia Artylerii: pięciokrotność zwykłej opłaty z podstawki, bez dopłaty PD za rozwój spoza Profesji. – Nauka w Imperialnej Akademii Artylerii (`poradnik2-akademia-nauka`)
+  - Odpowiedź: Twoja decyzja: pięciokrotność normalnej ceny. Zasady domowe nie mają opłat za naukę, więc podstawą jest Szkolenie (podstawka, s. 197) i Szlifowanie Talentów.
+  - Twoja odpowiedź:
 - [ ] `loza` – Dom Loży Quinsberry: −5 za każde pełne 15 cm brakującej wysokości. – Dom Loży Quinsberry w Altdorfie (`shades2-loza-dom`)
   - Odpowiedź: Oryginał to −5% za każde 6 cali. Według Twojego zaokrąglania do 5: −5 za każde pełne 15 cm. Poprawiono.
   - Twoja odpowiedź:
