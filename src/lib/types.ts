@@ -126,6 +126,10 @@ export interface ReviewItem {
   id: string;
   text: string;
   refs: string[];
+  /** Odpowiedź znaleziona w źródłach 4 ed. albo we wcześniejszych decyzjach. */
+  answer?: string;
+  /** Odpowiedź rozstrzyga sprawę; bez tego jest tylko podpowiedzią. */
+  settled?: boolean;
 }
 
 export interface ReviewGroup {

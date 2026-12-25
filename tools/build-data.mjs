@@ -13,6 +13,7 @@ import { gzipSync } from "node:zlib";
 import { webcrypto as crypto, createHash } from "node:crypto";
 import { reflow, sliceSection } from "./text.mjs";
 import { tagNormalizer } from "./normalize-tags.mjs";
+import { parseReviewFile, renderReviewFile } from "./review-file.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "data");
@@ -150,6 +151,10 @@ for (const i of review.flatMap((g) => g.items)) {
   reviewIds.add(i.id);
   for (const id of i.refs) if (!seen.has(id)) fail(`review.json › ${i.id}: nieznany wpis ${id}`);
 }
+// Odpowiedzi znalezione w źródłach 4 ed. i decyzjach użytkownika; bez "settled" to tylko podpowiedź.
+const reviewAnswers = readJson(join(DATA, "review-answers.json"));
+for (const id of Object.keys(reviewAnswers)) if (!reviewIds.has(id)) fail(`review-answers.json: nieznana pozycja ${id}`);
+for (const i of review.flatMap((g) => g.items)) Object.assign(i, reviewAnswers[i.id]);
 
 // Konflikty: tematy z >1 wariantem
 const topics = new Map();
@@ -324,29 +329,16 @@ async function main() {
   console.log(`Zapisano public/data/index.json (${(JSON.stringify(index).length / 1024).toFixed(0)} KB).`);
   writeFileSync(join(ROOT, "KONFLIKTY.md"), conflictReport());
   console.log("Zapisano KONFLIKTY.md.");
-  writeFileSync(join(ROOT, "DO-PRZEJRZENIA.md"), reviewReport());
+  const reviewPath = join(ROOT, "DO-PRZEJRZENIA.md");
+  writeFileSync(reviewPath, reviewReport(reviewPath));
   console.log("Zapisano DO-PRZEJRZENIA.md.");
 }
 
-/** Lista decyzji do przejrzenia – ta sama treść co zakładka w aplikacji. */
-function reviewReport() {
+/** Lista decyzji do przejrzenia; odpowiedzi wpisane przez użytkownika w pliku przechodzą do nowej wersji. */
+function reviewReport(path) {
   const byId = new Map(entries.map((e) => [e.id, e]));
-  const lines = [
-    "# Do przejrzenia",
-    "",
-    "Plik generowany przez `npm run data` z `data/review.json` i treści wpisów – nie edytuj ręcznie.",
-    "Decyzje podjęte przy przenoszeniu treści z 1. i 2. edycji. Odhaczasz je w aplikacji (Do przejrzenia).",
-    ""
-  ];
-  for (const g of review) {
-    lines.push(`## ${g.title} (${g.items.length})`, "");
-    for (const i of g.items) {
-      const names = i.refs.map((id) => `${byId.get(id).title} (\`${id}\`)`).join("; ");
-      lines.push(`- [ ] ${i.text}${names ? ` – ${names}` : ""}`);
-    }
-    lines.push("");
-  }
-  return lines.join("\n");
+  const user = existsSync(path) ? parseReviewFile(readFileSync(path, "utf8")) : new Map();
+  return renderReviewFile(review, (id) => byId.get(id).title, user);
 }
 
 /** Raport do ręcznego sprawdzenia: warianty tej samej zasady i sprzeczności fan/przygody z kanonem. */
