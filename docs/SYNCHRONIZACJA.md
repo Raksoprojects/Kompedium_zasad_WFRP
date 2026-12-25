@@ -2,7 +2,7 @@
 
 Instrukcja jest dla mistrza gry i dotyczy czterech programów: Kompendium, Generatora BN, Skarbca Imperium (Cennik) i Karty Postaci. Wszystkie korzystają z tego samego hasła i tego samego tokenu, ale każdy synchronizuje tylko własne dane: Generator z Generatorem, Kompendium z Kompendium.
 
-**Gracze** nie dostają hasła ani tokenu. W Karcie Postaci łączą swoje urządzenia własnym kodem; instrukcja jest w programie pod znakiem „?” w oknie „Postacie”. Kody wymagają serwera, który trzeba raz uruchomić; do tego czasu gracze ich nie widzą. Uruchomienie serwera oraz tworzenie i używanie kodu opisuje [serwer/README.md](https://github.com/Raksoprojects/Program_postac_GUI/blob/master/serwer/README.md).
+**Gracze** nie dostają hasła ani tokenu. W Karcie Postaci łączą swoje urządzenia własnym kodem; instrukcja jest w programie pod znakiem „?” w oknie „Postacie”. Tworzenie i używanie kodu oraz serwer kodów opisuje [serwer/README.md](https://github.com/Raksoprojects/Program_postac_GUI/blob/master/serwer/README.md).
 
 | Program | Adres | Gdzie jest synchronizacja | Co się przenosi |
 |---|---|---|---|
