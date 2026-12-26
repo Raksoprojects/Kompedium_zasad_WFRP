@@ -6,13 +6,13 @@
     "kind": "zasada",
     "status": "dom",
     "tags": ["talenty", "cechy", "zasady domowe"],
-    "summary": "Talenty dające **+5 do Cechy** (Bardzo Silny, Charyzmatyczny, Zimna Krew, Błyskotliwość, Szybki Refleks, Zręczny, Strzelec Wyborowy, Niezwykle Odporny, Urodzony Wojownik, Żelazna Wola…) dają **+5 albo +k10** – wybór przed rzutem.\n\nPomoc „Talenty” wymienia też **Czujny** (+5 albo +k10 do początkowej Inicjatywy).",
+    "summary": "Talenty dające **+5 do Cechy** (Bardzo Silny, Charyzmatyczny, Zimna Krew, Błyskotliwość, Szybki Refleks, Zręczny, Strzelec Wyborowy, Niezwykle Odporny, Urodzony Wojownik…) dają **+5 albo +k10** – wybór przed rzutem.\n\nPomoc „Talenty” wymienia też **Czujny** (+5 albo +k10 do początkowej Inicjatywy).\n\n**Żelazna Wola nie daje premii do Cechy** (decyzja MG z 2026-12-26; wcześniej była na tej liście) – działa jak w podstawce: Zastraszanie nie wywołuje u ciebie Strachu i cię nie ucisza.",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-001 Talenty", "to": "HR-002 Fuks" },
       { "src": "kmg", "page": 19, "from": "HR-001: Talenty dające", "to": "PROFESJA" },
       { "src": "pom-talenty", "page": 2 }
     ],
-    "see": ["talent-bardzo-silny", "talent-charyzmatyczny", "talent-zimna-krew", "talent-blyskotliwosc", "talent-szybki-refleks", "talent-zreczny", "talent-strzelec-wyborowy", "talent-niezwykle-odporny", "talent-urodzony-wojownik", "talent-zelazna-wola"]
+    "see": ["talent-bardzo-silny", "talent-czujny", "talent-charyzmatyczny", "talent-zimna-krew", "talent-blyskotliwosc", "talent-szybki-refleks", "talent-zreczny", "talent-strzelec-wyborowy", "talent-niezwykle-odporny", "talent-urodzony-wojownik", "talent-zelazna-wola"]
   },
   {
     "id": "kmg-hr-002",
@@ -36,12 +36,12 @@
     "status": "dom",
     "topic": "kmg-hr-003",
     "tags": ["stres", "psychologia", "zasady domowe"],
-    "summary": "Na koniec spotkania ze stresującą sytuacją: **Wymagający (+0) Test Opanowania**; liczy się najcięższa kategoria. Punkty Stresu:\n\n| Kategoria (przykład) | Porażka | −0 PS | +0/+1 | +2/+3 | +4 |\n|---|---|---|---|---|---|\n| Drobny (Trafienie Krytyczne, zwłoki, śmierć znajomego) | 1 | 1 | 0 | 0 | 0 |\n| Umiarkowany (Dotkliwy Krytyk, stos trupów, śmierć przyjaciela) | 2 | 1 | 1* | 0 | 0 |\n| Poważny (utrata kończyny, pole trupów, miejsce skalane Chaosem) | 3 | 3 | 2 | 1 | 0 |\n\n\\* sukces 0–1 PS przy źródle umiarkowanym = 1 Punkt.\n\nDublet przy sukcesie – znika cały Stres; przy porażce – od razu Przypadłość. Pech w Teście Strachu: +1; nieudany Test Grozy: +1 (Pech: +1 za każde −PS i jeszcze +1). **Próg = BInt + BSW**; po przekroczeniu Test Opanowania (+0) przy każdym kolejnym zysku – porażka: −BSW Stresu i Przypadłość. Odreagowanie – zwykle w Czasie Wolnym, najwyżej raz w tygodniu (pełne tabele: dodatek Stres i pomoc gracza).",
+    "summary": "Na koniec spotkania ze stresującą sytuacją: **Wymagający (+0) Test Opanowania**; liczy się najcięższa kategoria. Punkty Stresu:\n\n| Kategoria (przykład) | Porażka | −0 PS | +0/+1 | +2/+3 | +4 |\n|---|---|---|---|---|---|\n| Drobny (Trafienie Krytyczne, zwłoki, śmierć znajomego) | 1 | 1 | 0 | 0 | 0 |\n| Umiarkowany (Dotkliwy Krytyk, stos trupów, śmierć przyjaciela) | 2 | 1 | 1* | 0 | 0 |\n| Poważny (utrata kończyny, pole trupów, miejsce skalane Chaosem) | 3 | 3 | 2 | 1 | 0 |\n\n\\* sukces 0–1 PS przy źródle umiarkowanym = 1 Punkt.\n\nDublet przy sukcesie – znika cały Stres; przy porażce – od razu Przypadłość. Pech w Teście Strachu: +1; nieudany Test Grozy: +1 (Pech: +1 za każde −PS i jeszcze +1). **Próg = BInt + BSW** (+1 za każde wykupienie Odporności Psychicznej); po przekroczeniu Test Opanowania (+0) przy każdym kolejnym zysku – porażka: −BSW Stresu i Przypadłość. Odreagowanie – zwykle w Czasie Wolnym, najwyżej raz w tygodniu (pełne tabele: dodatek Stres i pomoc gracza).",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-003 Stres", "to": "HR-005" },
       { "src": "kmg", "page": 9, "from": "STRES (HR-003)", "to": "PG s.131" }
     ],
-    "see": ["psychologia-strach", "psychologia-groza"]
+    "see": ["psychologia-strach", "psychologia-groza", "kmg-hr-027", "dom-odpornosc-psychiczna"]
   },
   {
     "id": "kmg-hr-005",
@@ -150,8 +150,8 @@
     "kind": "bron",
     "status": "dom",
     "tags": ["broń biała", "korbacze", "zasady domowe"],
-    "facts": { "Obrażenia": "+BS+4" },
-    "summary": "Korbacz zadaje **+BS+4**.",
+    "facts": { "Obrażenia": "+BS+5" },
+    "summary": "Korbacz zadaje **+BS+5**.\n\nDecyzja MG z 2026-12-26: zostaje wartość z programu Postać; wcześniejszy zapis HR-014 w Kompendium MG: +BS+4.",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-014", "to": "HR-015" }
     ],
@@ -164,8 +164,8 @@
     "kind": "bron",
     "status": "dom",
     "tags": ["broń biała", "korbacze", "zasady domowe"],
-    "facts": { "Obrażenia": "+BS+5" },
-    "summary": "Kiścień zadaje **+BS+5**.",
+    "facts": { "Obrażenia": "+BS+6" },
+    "summary": "Kiścień zadaje **+BS+6**.\n\nDecyzja MG z 2026-12-26: zostaje wartość z programu Postać; wcześniejszy zapis HR-014 w Kompendium MG: +BS+5.",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-014", "to": "HR-015" }
     ],
@@ -178,8 +178,8 @@
     "kind": "bron",
     "status": "dom",
     "tags": ["broń zasięgowa", "kusze", "zasady domowe"],
-    "facts": { "Obrażenia": "+5" },
-    "summary": "Kusza pistoletowa zadaje **+5**.",
+    "facts": { "Obrażenia": "+7" },
+    "summary": "Kusza pistoletowa zadaje **+7**.\n\nDecyzja MG z 2026-12-26: zostaje wartość z programu Postać; wcześniejszy zapis HR-014 w Kompendium MG: +5.",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-014", "to": "HR-015" }
     ],
@@ -192,8 +192,8 @@
     "kind": "bron",
     "status": "dom",
     "tags": ["broń zasięgowa", "kusze", "zasady domowe"],
-    "facts": { "Obrażenia": "+8" },
-    "summary": "Kusza zadaje **+8**. Ciężka kusza bez zmian.",
+    "facts": { "Obrażenia": "+9" },
+    "summary": "Kusza zadaje **+9**. Ciężka kusza bez zmian.\n\nDecyzja MG z 2026-12-26: zostaje wartość z programu Postać; wcześniejszy zapis HR-014 w Kompendium MG: +8.",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-014", "to": "HR-015" }
     ],
@@ -235,7 +235,7 @@
     "topic": "talent-odpornosc-na-magie",
     "tags": ["talenty", "magia", "zasady domowe"],
     "facts": { "Maksimum": "BSW/2 (w górę)" },
-    "summary": "Rzut obronny **k10 przeciw zaklęciu**: sukces przy wyniku **≥ (10 − X)**, gdzie X = liczba wykupień; maks. **BSW/2** (w górę). Talent **Odporny na (Magię)** to osobny Talent – pierwszy Test na sesji zdany automatycznie.\n\nKompendium MG nie odnosi się do zakazu z podstawki (s. 139): postać z tym Talentem nie może mieć Magii Tajemnej, Błogosławieństwa, Inwokacji, Magii Prostej ani Czarownicy.",
+    "summary": "Rzut obronny **k10 przeciw zaklęciu**: sukces przy wyniku **≥ (10 − X)**, gdzie X = liczba wykupień; maks. **BSW/2** (w górę). **Sukces całkowicie niweluje efekty zaklęcia na tobie**; z rzutu można zrezygnować, np. przy zaklęciu sojusznika (decyzje MG z 2026-12-26). Talent **Odporny na (Magię)** to osobny Talent – pierwszy Test na sesji zdany automatycznie.\n\nKompendium MG nie odnosi się do zakazu z podstawki (s. 139): postać z tym Talentem nie może mieć Magii Tajemnej, Błogosławieństwa, Inwokacji, Magii Prostej ani Czarownicy.",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-017", "to": "HR-018" },
       { "src": "kmg", "page": 17, "from": "HR-017: Odporność na Magię", "to": "MNIEJSZE MANIFESTACJE" }
@@ -250,7 +250,7 @@
     "status": "dom",
     "topic": "cecha-stworzenia-odpornosc-na-magie",
     "tags": ["magia", "zasady domowe"],
-    "summary": "Cecha **Odporność na Magię (X)** działa jak Talent wg HR-017: rzut **k10 ≥ (10 − X)** przeciw zaklęciu.",
+    "summary": "Cecha **Odporność na Magię (X)** działa jak Talent wg HR-017: rzut **k10 ≥ (10 − X)** przeciw zaklęciu; sukces całkowicie niweluje jego efekty na tym stworzeniu (decyzja MG z 2026-12-26).",
     "refs": [
       { "src": "kmg", "page": 33, "from": "HR-017", "to": "HR-018" },
       { "src": "kmg", "page": 20, "from": "rzut obronny k10", "to": "Ożywieniec bez" }
@@ -322,14 +322,28 @@
     "category": "status",
     "kind": "zasada",
     "status": "dom",
-    "topic": "status-utrzymanie",
+    "topic": "dom-status-profesji",
     "tags": ["status", "pieniądze", "zasady domowe"],
-    "summary": "**Pozycja / Dochód:** Status zapisuj jako parę – Pozycja rządzi tym, kto z tobą rozmawia i jak cię sądzą; Dochód – sakiewką. Zwykle równe. Np. służba dworska Srebro 3 / Brąz 3 + wikt, zubożały dziedzic Złoto 1 / Brąz 3, skrytobójca Srebro 3 / Złoto 1.\n\n**Utrzymanie:** ok. połowa kwoty Statusu dziennie (Srebro 4 → 2 s); bez wydatków −1 Pozycja/tydzień. **HR-024: utrzymanie nalicza się tylko za tygodnie w osadzie** (czynsz, czeladź, strój, składki); w trasie tylko realne ceny (nocleg, prowiant, obrok).\n\n**Zmiany Statusu profesji (PG → kampania)**, m.in.: Aptekarz 1 i Inżynier 1, Medyk 1, Prawnik 1 – Brąz 3–4 / Brąz 1; Uczony 1 – Brąz 3 / Brąz 1; **Czarodziej Srebro 3 → Srebro 4**; Inżynier Srebro 2 → 3; Kapłan: Kleryk Brąz 3, Kapłan Srebro 2, Arcykapłan Złoto 2, Lektor Złoto 3; Nadworna Medyczka Złoto 2; Sędzia Złoto 3; Profesor Złoto 2; Demagog Brąz 5; Patrycjusz Złoto 4; Przekupka i Szpicel Brąz 4; Król Żebraków Srebro 4; Uczennica Artysty Brąz 2; Kanclerz Złoto 4; Ambasador Złoto 5 / Złoto 3; Służąca – Posługaczka Srebro 1 / Brąz 1, Służąca Srebro 3 / Brąz 3, Pokojowa Srebro 5 / Srebro 1, Ochmistrzyni Złoto 1 / Srebro 4 (wszystkie + wikt); Dziedzic Złoto 1 / Brąz 3–Złoto 1; Agent Srebro 5 / Złoto 1 (fundusz); Szampierz Sądowy Złoto 2; Starsza Wioski Brąz 5; Górnik Brąz 5, Sztygar Srebro 1; Poborca Podatków Srebro 3; Odkrywca Srebro 3; Biczownicy – Brąz 0 / jałmużna; Przywódczyni Trupy Srebro 5; Foryś Brąz 4; Chłopiec Pokładowy Brąz 2; Szczur Lądowy Brąz 3, Żeglarz Srebro 2, Bosman Srebro 4; Mistrz Paserów Srebro 5; Broker Informacji Złoto 1; Skrytobójca Srebro 3 / Złoto 1. BN: Patriarchowie Złoto 5 (Bursztyn / Brąz 3; Szara, Jasna, Niebiańska / Złoto 2; Cień, Śmierć / Srebro 5), Najwyżsi Lektorzy Altdorfu i Nuln Złoto 6, Wielki Teogonista Złoto 7.",
+    "summary": "**Pozycja / Dochód:** Status zapisuj jako parę – Pozycja rządzi tym, kto z tobą rozmawia i jak cię sądzą; Dochód – sakiewką. Zwykle równe. Np. służba dworska Srebro 3 / Brąz 3 + wikt, zubożały dziedzic Złoto 1 / Brąz 3, skrytobójca Srebro 3 / Złoto 1.\n\n**Zmiany Statusu profesji (PG → kampania)**, m.in.: Aptekarz 1 i Inżynier 1, Medyk 1, Prawnik 1 – Brąz 3–4 / Brąz 1; Uczony 1 – Brąz 3 / Brąz 1; **Czarodziej Srebro 3 → Srebro 4**; Inżynier Srebro 2 → 3; Kapłan: Kleryk Brąz 3, Kapłan Srebro 2, Arcykapłan Złoto 2, Lektor Złoto 3; Nadworna Medyczka Złoto 2; Sędzia Złoto 3; Profesor Złoto 2; Demagog Brąz 5; Patrycjusz Złoto 4; Przekupka i Szpicel Brąz 4; Król Żebraków Srebro 4; Uczennica Artysty Brąz 2; Kanclerz Złoto 4; Ambasador Złoto 5 / Złoto 3; Służąca – Posługaczka Srebro 1 / Brąz 1, Służąca Srebro 3 / Brąz 3, Pokojowa Srebro 5 / Srebro 1, Ochmistrzyni Złoto 1 / Srebro 4 (wszystkie + wikt); Dziedzic Złoto 1 / Brąz 3–Złoto 1; Agent Srebro 5 / Złoto 1 (fundusz); Szampierz Sądowy Złoto 2; Starsza Wioski Brąz 5; Górnik Brąz 5, Sztygar Srebro 1; Poborca Podatków Srebro 3; Odkrywca Srebro 3; Biczownicy – Brąz 0 / jałmużna; Przywódczyni Trupy Srebro 5; Foryś Brąz 4; Chłopiec Pokładowy Brąz 2; Szczur Lądowy Brąz 3, Żeglarz Srebro 2, Bosman Srebro 4; Mistrz Paserów Srebro 5; Broker Informacji Złoto 1; Skrytobójca Srebro 3 / Złoto 1. BN: Patriarchowie Złoto 5 (Bursztyn / Brąz 3; Szara, Jasna, Niebiańska / Złoto 2; Cień, Śmierć / Srebro 5), Najwyżsi Lektorzy Altdorfu i Nuln Złoto 6, Wielki Teogonista Złoto 7.",
     "refs": [
       { "src": "kmg", "page": 11, "from": "STATUS", "to": "ZARABIANIE" },
       { "src": "kmg", "page": 12 }
     ],
-    "see": ["status-utrzymanie", "status-poziomy", "kmg-hr-021-024-zarobki"]
+    "see": ["kmg-hr-024-utrzymanie", "status-utrzymanie", "status-poziomy", "kmg-hr-021-024-zarobki"]
+  },
+  {
+    "id": "kmg-hr-024-utrzymanie",
+    "title": "HR-024 Utrzymanie Statusu w kampanii",
+    "category": "status",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "status-utrzymanie",
+    "tags": ["status", "pieniądze", "zasady domowe"],
+    "summary": "**Utrzymanie:** ok. połowa kwoty Statusu dziennie (Srebro 4 → 2 s); bez wydatków −1 Pozycja/tydzień. **HR-024: utrzymanie nalicza się tylko za tygodnie w osadzie** (czynsz, czeladź, strój, składki); w trasie tylko realne ceny (nocleg, prowiant, obrok).",
+    "refs": [
+      { "src": "kmg", "page": 11, "from": "STATUS", "to": "ZARABIANIE" }
+    ],
+    "see": ["kmg-hr-024-status", "skarbiec-utrzymanie"]
   },
   {
     "id": "kmg-hr-022",
@@ -350,6 +364,7 @@
     "category": "zakupy",
     "kind": "zasada",
     "status": "dom",
+    "topic": "dom-cena-u-kupca",
     "tags": ["zakupy", "ceny", "targowanie", "zasady domowe"],
     "summary": "**HR-023:** ceny w cenniku to **ceny wytwórcy** (hurt), handlarz dolicza marżę; Dostępność zwykle ustala MG (tabela pomocniczo).\n\n**Cena u kupca** = cena z cennika × marża zawodu × mnożnik osady × koniunktura × popyt i zapas. Kotwica nowych cen: dniówka robotnika 27,5 p.\n\n**Marże (skup):** Domokrążca +15% (45%), Kramarz +5% (40%), Kowal wiejski −10% (35%), Rzemieślnik cechowy −5% (45%), Mistrz cechu +40% (40%), Zbrojmistrz +10% (45%), Płatnerz mistrzowski +45% (40%), Rusznikarz z Nuln +30% (45%), Aptekarz +15% (40%), Handlarz koni +25% (50%), Kupiec bławatny +30% (40%), Księgarz +15% (35%), Paser −35% (30%), Kwatermistrz wojskowy −15% (50%), Medyk i balwierz +20% (35%). Towar spoza asortymentu – odmowa.\n\n**Osada:** wieś −15% (towar do 2 zk), miasteczko 0% (15 zk), miasto +10% (60 zk), metropolia +20%, Altdorf +30% (Rzadkie o stopień łatwiej), Marienburg +45%.\n\n**Koniunktura:** nadmiar po jarmarku ×0,8; niedobór ×1,4; wojna – broń, pancerz, amunicja ×1,8, prowiant ×1,3; zaraza – leki i protezy ×2,5, prowiant ×1,6, reszta ×0,85; oblężenie – prowiant ×3,5, broń ×1,4, reszta ×0,7; zamknięte szlaki – import ×1,6.\n\n**Popyt × zapas** (k10 zapas: 1–2 pełen skład, 3–7 normalny, 8–9 ostatnie sztuki, 10 brak): pełen −35/−20/−5%, normalny −15/0/+20%, ostatnie −25/+5/+50%, brak +5/+25/+70% (popyt niski/normalny/wysoki).\n\n**Dostępność:** Ograniczona 30/60/90%, Rzadka 15/30/45% (wieś/miasteczko/miasto), Egzotyczna – tylko na zamówienie.\n\n**HR-024 – skup:** handlarz płaci **45%** swojej ceny sprzedaży (wysoki popyt +15 pkt, niski −15, min. 20%). **Targowanie:** Przeciwstawny Test, **10% za PS, maks. 30%** (zamówienia 20%); poniżej ceny z cennika nikt nie zejdzie.\n\n**Zamówienia:** robota własna +25%, sprowadzenie +45%; jakość: każda Wada ×½, Wyśmienita ×2, Mistrzowska ×4; zaliczka 50%; terminy od 1k5 dni (<1 zk) do 3+1k4 miesięcy (≥50 zk). **Jakość zamiast przecen** – tańszy znaczy gorszy.",
     "refs": [
@@ -358,6 +373,20 @@
       { "src": "kmg", "page": 27, "to": "OBCIĄŻENIE" }
     ],
     "see": ["zakupy-dostepnosc", "zakupy-targowanie", "zakupy-sprzedawanie", "zakupy-jakosc", "kmg-cennik-kampanii"]
+  },
+  {
+    "id": "kmg-hr-024-targowanie",
+    "title": "HR-024 Targowanie w kampanii (Kompendium MG)",
+    "category": "zakupy",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "zakupy-targowanie",
+    "tags": ["zakupy", "targowanie", "zasady domowe"],
+    "summary": "Przeciwstawny Test: **10% za PS, maks. 30%** (zamówienia 20%). Poniżej ceny z cennika nikt nie zejdzie.",
+    "refs": [
+      { "src": "kmg", "page": 33, "from": "HR-023", "to": "HR-025" }
+    ],
+    "see": ["kmg-hr-023-024-handel", "skarbiec-targowanie"]
   },
   {
     "id": "kmg-hr-025",
@@ -405,6 +434,7 @@
     "category": "magia",
     "kind": "zasada",
     "status": "dom",
+    "topic": "dom-magiczne-ceny",
     "tags": ["magiczne", "ceny", "zasady domowe"],
     "summary": "Koszt = **zwykła cena z cennika kampanii × mnożnik Archiwów Imperium II**; Zalety Wyśmienity i Wytrzymały – każda **×2** (renomowani twórcy robią tylko takie). Zwoje, różdżki, pierścienie liczone w ZK; **PZ 0 = PZ 0,4**.\n\n| Rodzaj | Koszt wytworzenia | Czas |\n|---|---|---|\n| Broń | cena × 50 za każdą właściwość | 2 miesiące |\n| Strzały | cena × 30 | 6 strzał w 2 tygodnie |\n| Pancerz, tarcza | cena × 50 za każdą właściwość | 4 miesiące |\n| Zwój | PZ × 10 zk (PZ 0: 4 zk) | tydzień |\n| Różdżka | PZ × 50 zk (PZ 0: 20 zk) | 3 tygodnie |\n| Pierścień | PZ × 200 zk (PZ 0: 80 zk) | 4 tygodnie |\n| Kostur, talizman, osobliwość | wg twórcy (często przysługa) | 4–8 tygodni |\n\nPrzykłady (zwykła jakość, 1 / 2 właściwości): sztylet 25 / 50 zk, broń ręczna 75 / 150, miecz 100 / 200, rapier 400 / 800, łuk 42 zk 10 s / 85, kusza 300 / 600, tarcza 50 / 100, kolczuga 500 / 1000, napierśnik 700 / 1400, pełna płytówka 2400 / 4800 zk.",
     "refs": [
@@ -413,5 +443,19 @@
       { "src": "kmg", "page": 21, "from": "KOSZT Z NASZEGO CENNIKA" }
     ],
     "see": ["wm-zwoje", "kmg-cennik-kampanii"]
+  },
+  {
+    "id": "kmg-hr-027",
+    "title": "HR-027 Szczęście i Przeznaczenie bez Bohatera",
+    "category": "przeznaczenie",
+    "kind": "zasada",
+    "status": "dom",
+    "tags": ["przeznaczenie", "szczęście", "bohater", "determinacja", "stres", "zasady domowe"],
+    "summary": "**Decyzja MG z 2026-12-26.** Punktów Bohatera i Determinacji nie ma; zastępuje to fragmenty Kompendium MG o limicie Determinacji = Bohater i o wydawaniu Punktów Bohatera.\n\n**Przeznaczenie na start** = Przeznaczenie + Bohater + dodatkowe punkty rasy − 1:\n\n| Rasa | Przezn. | Bohater | Dodatkowe | Start |\n|---|---|---|---|---|\n| Człowiek | 2 | 1 | 3 | **5** |\n| Niziołek | 0 | 2 | 3 | **4** |\n| Krasnolud | 0 | 2 | 2 | **3** |\n| Elf (Wysoki, Leśny) | 0 | 0 | 2 | **1** |\n\nIstniejąca postać: Przeznaczenie + Bohater − 1, Szczęście także −1.\n\n**Punkt Przeznaczenia** (trwały):\n- „To jeszcze nie dziś” i „Jakim cudem?” – jak w podstawce;\n- **„Odrzucam cię!”** – opierasz się wylosowanej mutacji, Punkty Zepsucia zostają;\n- **„Nie zawiodę!”** – wybierasz wynik Testu, także po nieudanym rzucie; Przeciwstawny wygrywasz co najmniej o 1 PS; przy Ranie Krytycznej wybierasz Miejsce Trafienia i rzucasz tylko na efekt.\n\n**Szczęście** – maksimum = Przeznaczenie + wykupienia Talentu Szczęście. Punkt Szczęścia wydajesz na:\n- przerzut nieudanego Testu, +1 PS po rzucie albo wybór momentu swojej Tury;\n- **niewrażliwość na Psychologię** do końca następnej Rundy;\n- **ignorowanie modyfikatorów Ran Krytycznych** do początku następnej Rundy;\n- **usunięcie jednego Stanu** (Powalenie: wstajesz i +1 Żywotności; Utrata Przytomności: tylko do końca Rundy, jeśli przyczyna trwa).\n\n**Odzyskiwanie:** Szczęście do pełna co sesję (przy długich mniej więcej co 4 godziny); Przeznaczenie tylko od MG, za wybitny heroizm.\n\n**Karta postaci:** w polach Bohatera i Determinacji wpisuj Stres (HR-003) – próg **BSW + BInt** i obecne Punkty Stresu.",
+    "refs": [
+      { "src": "kmg", "page": 1, "from": "SZCZĘŚCIE, PRZEZNACZENIE", "to": "Przy stole" },
+      { "src": "core", "page": 170, "pageEnd": 172, "from": "Używanie Punktów Szczęścia", "to": "URAZY Niemalże" }
+    ],
+    "see": ["przeznaczenie-ogolne", "przeznaczenie-szczescie", "przeznaczenie-punkty", "przeznaczenie-determinacja", "przeznaczenie-bohater", "postac-atrybuty", "talent-szczescie", "kmg-hr-003"]
   }
 ]

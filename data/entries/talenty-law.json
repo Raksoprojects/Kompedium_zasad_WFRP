@@ -1209,6 +1209,7 @@
     "title": "Mistrz Splatania (Specjalizacja) (LAWhammer)",
     "category": "talenty",
     "kind": "talent",
+    "topic": "talent-mistrz-splatania",
     "tags": ["talenty", "zasady domowe", "magia"],
     "places": [],
     "groups": [],
@@ -1954,19 +1955,19 @@
   },
   {
     "id": "talent-law-pomocny",
-    "title": "Pomocny (LAWhammer)",
+    "title": "Przebłagujący (LAWhammer)",
     "category": "talenty",
     "kind": "talent",
-    "topic": "talent-pomocny",
+    "topic": "talent-przeblagujacy",
     "tags": ["talenty", "zasady domowe"],
     "places": [],
     "groups": [],
     "facts": { "Maks.": "BSW", "Korzyść": "Modlitwa", "Umiejętność": "Modlitwa" },
-    "summary": "**Korzyść.** Modlitwa\n\n**Umiejętność.** Modlitwa\n\nNawykłeś do przebłagiwania bogów. MG musi cię ostrzec, jeśli zamierzasz zrobić coś, co ściągnie na ciebie Niełaskę jednego z bogów. Ponadto na odpowiednim poświęconym gruncie możesz wykonać test Modlitwy, by zrozumieć, dlaczego związane z nim bóstwo może być niezadowolone.\n\nOficjalna wersja talentu – w podręczniku; tu wersja z zasad domowych LAWhammer.",
+    "summary": "**Korzyść.** Modlitwa\n\n**Umiejętność.** Modlitwa\n\nNawykłeś do przebłagiwania bogów. MG musi cię ostrzec, jeśli zamierzasz zrobić coś, co ściągnie na ciebie Niełaskę jednego z bogów. Ponadto na odpowiednim poświęconym gruncie możesz wykonać test Modlitwy, by zrozumieć, dlaczego związane z nim bóstwo może być niezadowolone.\n\nW przekładzie fanowskim: **Pomocny** (oryginał: *Appeaser*). Nazwę zmienił MG, bo to inny talent niż Pomocny z podręcznika.",
     "refs": [
       { "src": "talenty-law", "page": 12, "from": "Pomocny" }
     ],
-    "see": ["talenty-law-zasady", "talent-pomocny"]
+    "see": ["talenty-law-zasady", "dom-przeblagujacy"]
   },
   {
     "id": "talent-law-porywajaca-gorliwosc",
