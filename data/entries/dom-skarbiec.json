@@ -486,7 +486,7 @@
     "status": "dom",
     "topic": "talent-odpornosc-psychiczna",
     "tags": ["stres", "zasady domowe"],
-    "facts": { "Maksimum": "Bonus z Siły Woli" },
+    "facts": { "Maksimum": "BSW/2 (w górę)" },
     "summary": "**Próg Stresu rośnie o 1 za każde wykupienie** (próg = BInt + BSW + wykupienia). Dodatkowo raz na sesję za każde wykupienie, bez wydawania Punktu Szczęścia, wybierasz jedno:\n- usuwasz z siebie jeden Stan (jak za Punkt Szczęścia, HR-027);\n- do końca następnej Rundy ignorujesz efekty Psychologii;\n- nie otrzymujesz Punktów Stresu z jednego źródła.\n\nTalent nie zwiększa Szczęścia. Decyzja MG z 2026-12-26.",
     "refs": [
 
@@ -536,5 +536,63 @@
 
     ],
     "see": []
+  },
+  {
+    "id": "dom-rycerski-honor",
+    "title": "Rycerski Honor (Dar Krwi) [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "dar-krwi-rycerski-honor",
+    "tags": ["wampiry", "dary krwi", "zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Opanowanie zgodne z twoim kodeksem honorowym" },
+    "summary": "Gdy przyjmujesz formalne wyzwanie do walki, zyskujesz **+2 Przewagi**, a do końca pojedynku **ignorujesz efekty Psychologii**. Gdy odrzucisz szczere wyzwanie, **1 Przewaga przechodzi** z Puli twojej strony do Puli przeciwnika (Pule Przewag wg Pod Bronią).\n\nZastępuje zysk i utratę Punktów Determinacji. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["dar-krwi-rycerski-honor", "kmg-hr-027"]
+  },
+  {
+    "id": "dom-dominacja",
+    "title": "Dominacja (Dar Krwi) [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "dar-krwi-dominacja",
+    "tags": ["wampiry", "dary krwi", "zasady domowe"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Możesz spróbować nagiąć czyjś umysł Przeciwstawnym Testem Charyzmy/Opanowania. Przy sukcesie przeciwnik otrzymuje tyle Stanów Przymus, ile uzyskałeś PS; usuwa je tylko wykonanie twoich poleceń.\n\n**Dominacja nie daje ani nie odbiera Determinacji ani Szczęścia.** W przekładzie „Wampiry PL” (s. 30) w środek opisu tego Daru wstawiono ramkę Stanu Przymus; wzmianki o Determinacji pochodzą z tej ramki. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["dar-krwi-dominacja", "dom-stan-przymus"]
+  },
+  {
+    "id": "dom-stan-przymus",
+    "title": "Przymus (Stan, wampiry) – bez Determinacji [dom]",
+    "category": "stany",
+    "kind": "stan",
+    "status": "dom",
+    "topic": "stan-przymus",
+    "tags": ["wampiry", "stany", "zasady domowe"],
+    "summary": "Stan Przymus wywołują nadprzyrodzone efekty naginające umysł i uczucia. Zwykle opierasz się im Opanowaniem (przeciwko Ogładzie albo Sile Woli sprawcy). Pod wpływem Stanu Przymus odczuwasz silne pragnienie wykonania wydanego ci polecenia. Stan nie może zmusić cię do bezpośredniego skrzywdzenia kogoś, chyba że przymuszające stworzenie uzyska 6+ PS. Możesz natomiast zostać poproszony o zejście z drogi albo o przyzwolenie na coś, o ile nie naraża to bezpośrednio ciebie ani kogoś, kogo kochasz (jeśli wampirzyca prosi, byś zszedł jej z drogi, gdy chce uderzyć twojego pana, jest to dopuszczalne, o ile naprawdę tego pana nie kochasz). Jeśli polecenie kłóci się wprost z twoją osobowością albo Motywacją, możesz zamiast tego przyjąć +1 Stan Oszołomienie za każdy uzyskany PS. Naraża cię to na większą krzywdę fizyczną, ale oszczędza szkód duchowych, jakie taki czyn mógłby wyrządzić na dłuższą metę. Dopóki Stan trwa, masz karę -10 do wszystkich Testów, które nie służą wypełnieniu polecenia. Skutki wielu Stanów Przymus kumulują się. Stany Przymus ustępują same, gdy wykonasz polecenie najlepiej, jak potrafisz. Po wykonaniu zadania zyskujesz +1 Stan Zmęczenie. Jeśli po godzinie nie zdołasz wypełnić zadania, możesz wykonać Test Opanowania o poziomie Wymagającym (+0), by usunąć 1 Stan Przymus — i natychmiast zyskujesz wtedy +1 Stan Zmęczenie. Rzut możesz powtarzać co godzinę, aż wszystkie Stany Przymus ustąpią; za każdy usunięty w ten sposób Stan zyskujesz +1 Stan Zmęczenie.\n\nUsunięto wzmianki o Punktach Determinacji i Bohatera, których w kampanii nie ma. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["stany-wampiry-przymus", "dom-dominacja", "kmg-hr-027"]
+  },
+  {
+    "id": "dom-czas-cieni",
+    "title": "Starszy Asurów z Czasu Cieni (870+ lat) – Odporność Psychiczna zamiast punktów [dom]",
+    "category": "postac",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "wiek-czas-cieni",
+    "tags": ["elfy", "wiek", "tworzenie postaci", "zasady domowe"],
+    "summary": "Zmienia tylko Brzemię Czasu Cieni; reszta zasad o Starszych Asurów bez zmian.\n\n- Początkowe **Przeznaczenie i Szczęście = 0** i nie rosną przy tworzeniu postaci.\n- W zamian postać dostaje Talent **Odporność Psychiczna wykupiony 2 razy** (próg Stresu +2).\n\nDecyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["hpg-starsi", "dom-odpornosc-psychiczna"]
   }
 ]

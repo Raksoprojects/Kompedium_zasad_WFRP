@@ -311,6 +311,26 @@ _Brak._
 - [Homebrew [dom]] **Przebłagujący [dom]** – zasada domowa
 - [Fanowskie] **Przebłagujący (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
+### dar-krwi-rycerski-honor
+
+- [Homebrew [dom]] **Rycerski Honor (Dar Krwi) [dom]** – zasada domowa
+- [Fanowskie] **Rycerski Honor (Dar Krwi)** – Wampiry PL, s. 36 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
+
+### dar-krwi-dominacja
+
+- [Homebrew [dom]] **Dominacja (Dar Krwi) [dom]** – zasada domowa
+- [Fanowskie] **Dominacja (Dar Krwi)** – Wampiry PL, s. 30 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
+
+### stan-przymus
+
+- [Homebrew [dom]] **Przymus (Stan, wampiry) – bez Determinacji [dom]** – zasada domowa
+- [Fanowskie] **Przymus (Stan, wampiry)** – Wampiry PL, s. 30 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
+
+### wiek-czas-cieni
+
+- [Homebrew [dom]] **Starszy Asurów z Czasu Cieni (870+ lat) – Odporność Psychiczna zamiast punktów [dom]** – zasada domowa
+- [Oficjalne] **Starsi Asurów – bohaterowie w podeszłym wieku (Doświadczenie Starszych)** – Wysokie Elfy – Podręcznik Gracza, s. 52 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`); Wysokie Elfy – Podręcznik Gracza, s. 53 (`Sources/4ed/Przetłumaczone_dodatki/Wysokie_Elfy_Podrecznik_Gracza_PL.pdf`)
+
 ### dpg-runotworstwo-wstep
 
 - [Oficjalne] **Runotwórcy i magia runiczna – wiedza tajemna, uczniowie, prawo run, Kuźnia Kowadła** – Krasnoludy – Podręcznik Gracza, s. 121 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`); Krasnoludy – Podręcznik Gracza, s. 122 (`Sources/4ed/Przetłumaczone_dodatki/Krasnoludy_Podrecznik_Gracza_PL_v5_nawigacja.pdf`)
