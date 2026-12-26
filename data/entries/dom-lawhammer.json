@@ -1,0 +1,377 @@
+[
+  {
+    "id": "dom-law-bankier",
+    "title": "Bankier [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-bankier",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inteligencji" },
+    "summary": "Wiesz, jak wycisnąć jak najwięcej z systemu bankowego. W czasie pomiędzy przygodami możesz za darmo podjąć Zajęcie Oszczędzanie i złożyć pieniądze w banku. Do odsetek przy udanej wypłacie dodajesz 1% za każde wykupienie tego Talentu.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-bankier"]
+  },
+  {
+    "id": "dom-law-znawca-pogody",
+    "title": "Znawca Pogody [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-znawca-pogody",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Wiedza (Pogoda)" },
+    "summary": "Trafnie przewidujesz pogodę: dzięki wróżbom, magii albo niezwykłemu zmysłowi. Udany Test Wiedzy (Pogoda) mówi ci, jaka będzie pogoda przez tyle kolejnych dni, ile uzyskałeś PS. Jeśli MG zmieni potem prognozę (magią, boskim wpływem albo kaprysem), możesz wykonać bierny Test Wiedzy (Pogoda), by zauważyć nadchodzącą zmianę.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-znawca-pogody"]
+  },
+  {
+    "id": "dom-law-bombardier",
+    "title": "Bombardier [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-bombardier",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Zręczności", "Testy": "Broń Zasięgowa (Materiały Wybuchowe)" },
+    "summary": "Znasz się na prochu i wyczuwasz, kiedy coś idzie nie tak. Jeśli twój ładunek wybuchowy zawiedzie, możesz Darmową Akcją odrzucić go, zanim eksploduje, używając Broni Zasięgowej (Miotanej).\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-bombardier"]
+  },
+  {
+    "id": "dom-law-empatyczny",
+    "title": "Empatyczny [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-empatyczny",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Intuicja" },
+    "summary": "Potrafisz czytać w ludziach. MG nie może wykonywać za ciebie tajnych Testów Intuicji ani ukrywać ich wyniku. Zawsze rzucasz sam i możesz normalnie wydać przy tym rzucie Punkty Szczęścia.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-empatyczny"]
+  },
+  {
+    "id": "dom-law-falszerz",
+    "title": "Fałszerz (Sztuka) [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-falszerz",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Zręczności", "Testy": "Sztuka (wybrana specjalizacja)" },
+    "summary": "Zwykłym Testem Sztuki (wybrana specjalizacja) potrafisz podrobić cudzy styl w tej dziedzinie. Podczas Zajęcia Dochód z użyciem tej Umiejętności zarabiasz dodatkowo 1 zk za każde wykupienie tego Talentu, o ile masz dostęp do narzędzi i warsztatu. Maksimum liczysz osobno dla każdej specjalizacji Sztuki.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-falszerz"]
+  },
+  {
+    "id": "dom-law-gwiazdor",
+    "title": "Gwiazdor (Występy) [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-gwiazdor",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Występy (wybrana specjalizacja)" },
+    "summary": "Nikt nie potrafi wejść na scenę tak jak ty. Możesz bez rzutu zdać dowolny Test Występów (wybrana specjalizacja), uzyskując tyle PS, ile razy wykupiłeś ten Talent. Możesz też rzucać normalnie, jeśli chcesz uzyskać więcej PS, ale ryzykujesz porażkę.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-gwiazdor"]
+  },
+  {
+    "id": "dom-law-kaplan-wojownik",
+    "title": "Kapłan Wojownik [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-kaplan-wojownik",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Siły Woli" },
+    "summary": "Wykrzykujesz modlitwy w trakcie walki. Możesz przywołać cud Darmową Akcją, ale nie uzyskasz przy tym więcej PS, niż razy wykupiłeś ten Talent. W tej samej Turze nie możesz wykonać żadnej innej Akcji wymagającej mowy. Tylko dla postaci z Talentem Błogosławieństwo albo Inwokacja.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-kaplan-wojownik"]
+  },
+  {
+    "id": "dom-law-lamacz-szyfrow",
+    "title": "Łamacz Szyfrów [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-lamacz-szyfrow",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Wiedza (Szyfry)" },
+    "summary": "Szyfry? Złamane. Trudność Testu złamania każdego szyfru spada o jeden poziom za każde wykupienie tego Talentu.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-lamacz-szyfrow"]
+  },
+  {
+    "id": "dom-law-lowca-okazji",
+    "title": "Łowca Okazji [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-lowca-okazji",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy" },
+    "summary": "Znasz miejsca, w których trafia się dobra okazja. Co tydzień możesz podnieść Dostępność o 10% tylu przedmiotom, ile razy wykupiłeś ten Talent. Premię możesz zastosować także po rzucie na Dostępność.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-lowca-okazji"]
+  },
+  {
+    "id": "dom-law-mistrz-rozpraszania",
+    "title": "Mistrz Rozpraszania [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-mistrz-rozpraszania",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy", "Testy": "Język (Magiczny) przy rozpraszaniu zaklęć" },
+    "summary": "Rozpraszasz nadchodzące zaklęcia w zawrotnym tempie. W każdej Rundzie masz tyle dodatkowych prób rozproszenia, ile razy wykupiłeś ten Talent, ale każde zaklęcie możesz próbować rozproszyć tylko raz. Tylko dla postaci rzucających zaklęcia.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-mistrz-rozpraszania"]
+  },
+  {
+    "id": "dom-law-nauczyciel",
+    "title": "Nauczyciel (Umiejętność) [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-nauczyciel",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Ogłady" },
+    "summary": "Jesteś urodzonym nauczycielem wybranej Umiejętności. Rozwinięcia tej Umiejętności spoza Profesji kosztują twoich uczniów o 5 PD mniej za każde wykupienie tego Talentu (najmniej 5 PD za Rozwinięcie). Możesz uczyć aż do poziomu swoich Rozwinięć w tej Umiejętności, a nie o 10 niżej. Możesz też nauczyć każdej Profesji, którą ukończyłeś, razem z Talentami znanymi ci z tej Profesji; uczeń musi wtedy zmienić Profesję na tę, której uczysz. Maksimum liczysz osobno dla każdej Umiejętności.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-nauczyciel"]
+  },
+  {
+    "id": "dom-law-obojetny",
+    "title": "Obojętny (Źródło Stresu) [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-obojetny",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Opanowanie przy opieraniu się wybranemu źródłu" },
+    "summary": "Nie łamiesz się łatwo. Wybierz źródło: np. bestie, demony, choroby, ogień, zielonoskórzy, monstrualne stworzenia albo wnętrzności. Nie dostajesz od niego Punktów Stresu i nie działa na ciebie wywoływany przez nie Strach, a jego Grozę traktujesz jak Strach. Maksimum liczysz osobno dla każdego źródła.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-obojetny"]
+  },
+  {
+    "id": "dom-law-ostrozny-strzal",
+    "title": "Ostrożny Strzał [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-ostrozny-strzal",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Umiejętności Strzeleckich" },
+    "summary": "Nie spieszysz się, żeby trafić idealnie. Poświęć Akcję i Ruch, by wykonać atak Bronią Zasięgową: zadaje on +1 Obrażenie za każde wykupienie tego Talentu.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-ostrozny-strzal"]
+  },
+  {
+    "id": "dom-law-podburzanie-tlumu",
+    "title": "Podburzanie Tłumu [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-podburzanie-tlumu",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma podczas przemawiania do tłumu" },
+    "summary": "Napełniasz serca słuchaczy oburzeniem i gniewem. Osoby, na które wpłynęło twoje przemówienie, mogą nabrać Nienawiści do wybranej grupy. Musi ona pasować do twoich poglądów religijnych albo politycznych; decyduje MG.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-podburzanie-tlumu"]
+  },
+  {
+    "id": "dom-law-talent-muzyczny",
+    "title": "Talent Muzyczny (Muzyka) [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-talent-muzyczny",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Zręczności", "Testy": "Muzyka (wybrana specjalizacja)" },
+    "summary": "Jesteś utalentowanym muzykiem. Możesz bez rzutu zdać dowolny Test Muzyki (wybrana specjalizacja), uzyskując tyle PS, ile razy wykupiłeś ten Talent. Możesz też rzucać normalnie, jeśli chcesz uzyskać więcej PS, ale ryzykujesz porażkę. Maksimum liczysz osobno dla każdej specjalizacji Muzyki.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-talent-muzyczny"]
+  },
+  {
+    "id": "dom-law-wybawca",
+    "title": "Wybawca [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-wybawca",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy" },
+    "summary": "Żyjesz dla innych. Na każdej sesji możesz wydać na rzecz widzianych sojuszników łącznie tyle swoich Punktów Przeznaczenia i Szczęścia, ile razy wykupiłeś ten Talent.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-wybawca"]
+  },
+  {
+    "id": "dom-law-wyrachowany",
+    "title": "Wyrachowany [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-wyrachowany",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Wiedza (Polityka)" },
+    "summary": "Twoje plany bywają niebezpieczne, ale są konieczne. Nie testujesz Stresu z powodu wydarzeń, które bezpośrednio służą twojej Ambicji długoterminowej.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-wyrachowany"]
+  },
+  {
+    "id": "dom-law-zmeczony-wojna",
+    "title": "Zmęczony Wojną [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-zmeczony-wojna",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Odporność, by uniknąć skutków Ran Krytycznych" },
+    "summary": "Przywykłeś do wojny w straszliwy sposób. Nie dostajesz Punktów Stresu z powodu okropności wojny ani z powodu otrzymanych Ran Krytycznych.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-zmeczony-wojna"]
+  },
+  {
+    "id": "dom-law-blogoslawienstwo-hekarti",
+    "title": "Błogosławieństwo Hekarti [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-law-blogoslawienstwo-hekarti",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Splatanie Magii (Dhar)" },
+    "summary": "Możesz przerzucić dowolny Test Splatania Magii (Dhar). Tylko dla elfów.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-blogoslawienstwo-hekarti"]
+  },
+  {
+    "id": "dom-law-aptekarz",
+    "title": "Aptekarz – z dodatkiem z LAWhammera [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-aptekarz",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Rzemiosło (Aptekarstwo)" },
+    "summary": "Działa jak Talent z podręcznika podstawowego (te same maksimum i Testy). **Dodatkowo:** w czasie pomiędzy przygodami możesz podjąć tyle darmowych Zajęć Wytwórstwo z Rzemiosłem (Aptekarstwo), ile razy wykupiłeś ten Talent.\n\nDecyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-aptekarz", "talent-law-aptekarz"]
+  },
+  {
+    "id": "dom-law-arcydzielo",
+    "title": "Arcydzieło – z dodatkiem z LAWhammera [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-arcydzielo",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "brak" },
+    "summary": "Działa jak Talent z podręcznika podstawowego (te same maksimum i Testy). **Dodatkowo:** dzieło zyskuje tyle Zalet przedmiotu, ile razy wykupiłeś ten Talent, bez względu na wynik Testu; możesz o tym zdecydować już po rzucie. W czasie pomiędzy przygodami możesz też podjąć tyle samo darmowych Zajęć Wytwórstwo z wybraną Sztuką albo Rzemiosłem.\n\nDecyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-arcydzielo", "talent-law-arcydzielo"]
+  },
+  {
+    "id": "dom-law-hulaka",
+    "title": "Hulaka – z dodatkiem z LAWhammera [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-hulaka",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Wytrzymałości", "Testy": "Charyzma i Plotkowanie podczas przyjęć, Mocna Głowa" },
+    "summary": "Działa jak Talent z podręcznika podstawowego (te same maksimum i Testy). **Dodatkowo:** tyle razy na sesję, ile razy wykupiłeś ten Talent, możesz sam wybrać wynik z tabeli „Śmierdzący ochlapus” zamiast rzucać.\n\nDecyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-hulaka", "talent-law-hulaka"]
+  },
+  {
+    "id": "dom-law-naciagacz",
+    "title": "Naciągacz – z dodatkiem z LAWhammera [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-naciagacz",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Ogłady", "Testy": "Charyzma (Żebractwo)" },
+    "summary": "Działa jak Talent z podręcznika podstawowego (te same maksimum i Testy). **Dodatkowo:** wszystkie twoje Testy żebrania są Łatwe (+40), a udany Test przynosi dodatkowo 1k10 monet za każde wykupienie tego Talentu.\n\nDecyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-naciagacz", "talent-law-naciagacz"]
+  },
+  {
+    "id": "dom-law-przyrzadzanie-mikstur",
+    "title": "Przyrządzanie Mikstur – z dodatkiem z LAWhammera [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-przyrzadzanie-mikstur",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inteligencji", "Testy": "Rzemiosło (Aptekarstwo)" },
+    "summary": "Działa jak Talent z podręcznika podstawowego (te same maksimum i Testy). **Dodatkowo:** z każdej mikstury, naparu, zupy czy innego płynu, który przyrządzasz Rzemiosłem, uzyskujesz tyle dodatkowych porcji, ile razy wykupiłeś ten Talent.\n\nDecyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-przyrzadzanie-mikstur", "talent-law-przyrzadzanie-mikstur"]
+  },
+  {
+    "id": "dom-law-wrozba-losu",
+    "title": "Wróżba Losu – z dodatkiem z LAWhammera [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-wrozba-losu",
+    "tags": ["zasady domowe"],
+    "facts": { "Maksimum": "1" },
+    "summary": "Działa jak Talent z podręcznika podstawowego (te same maksimum i Testy). **Dodatkowo:** jeśli masz 0 Punktów Przeznaczenia i giniesz w sposób, który zdaniem MG przeczy przepowiedni, rzuć 1k10. 1–7: umierasz. 8–10: dostajesz darmowy Punkt Przeznaczenia, by uniknąć śmierci.\n\nDecyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-wrozba-losu", "talent-law-wrozba-losu"]
+  }
+]
