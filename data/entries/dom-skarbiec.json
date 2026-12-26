@@ -1,0 +1,540 @@
+[
+  {
+    "id": "skarbiec-cena-u-kupca",
+    "title": "Cena u kupca (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "dom-cena-u-kupca",
+    "tags": ["zakupy", "ceny", "handel", "zasady domowe"],
+    "summary": "**Cena u kupca** = cena z cennika × marża kupca × preferencja i kaprys × osada × sytuacja × pora roku × wahania rynku × strefa handlowa × zapas i popyt × cecha kupca.\n\n**Cena minimalna** = koszt nabycia × 1,05 (wyprzedaż ×0,9). Koszt nabycia = cena z cennika × osada × sytuacja; wytwórca ×0,8.\n\n**Preferencja:** towar z głównej branży kupca ×0,95, z bocznej ×1,1. **Kaprys** (k10): 1 ×0,9, 2–3 ×0,95, 4–7 ×1, 8–9 ×1,05, 10 ×1,1. Razem w granicach ×0,85–×1,2.\n\n**Zapas × popyt:**\n\n| Zapas \\ popyt | niski popyt | normalny popyt | wysoki popyt |\n|---|---|---|---|\n| pełen skład (1k10 ≤ 2) | -35% | -20% | -5% |\n| normalny zapas (1k10 ≤ 7) | -15% | 0% | +20% |\n| ostatnie sztuki (1k10 ≤ 9) | -25% | +5% | +50% |\n| brak — na zamówienie (1k10 ≤ 10) | +5% | +25% | +70% |\n\n**Kupcy.** Skup = odsetek ceny, po której kupiec sam sprzedaje; wysoki popyt +15 pkt, niski −15 pkt, minimum 20%.\n\n| Kupiec | Marża | Skup | Limit towaru | Rdzeń |\n|---|---|---|---|---|\n| Domokrążca | +15% | 45% | 3 ZK | Wyposażenie różne, Amunicja |\n| Kramarz na targu | +5% | 40% | 6 ZK | Jedzenie, picie, nocleg, Wyposażenie różne |\n| Kowal wiejski | -10% | 35% | 8 ZK | Narzędzia i zestawy |\n| Rzemieślnik cechowy | -5% | 45% | 25 ZK | Narzędzia i zestawy, Wyposażenie różne |\n| Mistrz cechu, wyroby przednie | +40% | 40% | 250 ZK | Narzędzia i zestawy, Wyposażenie różne, Ubranie i dodatki |\n| Zbrojmistrz | +10% | 45% | 80 ZK | Broń biała, Broń zasięgowa, Amunicja |\n| Płatnerz mistrzowski | +45% | 40% | 500 ZK | Pancerze |\n| Rusznikarz z Nuln | +30% | 45% | 150 ZK | Broń zasięgowa, Amunicja |\n| Aptekarz | +15% | 40% | 60 ZK | Zioła, mikstury, narkotyki |\n| Handlarz koni | +25% | 50% | 700 ZK | Zwierzęta i pojazdy |\n| Kupiec bławatny | +30% | 40% | 400 ZK | Ubranie i dodatki |\n| Księgarz i drukarz | +15% | 35% | 100 ZK | Księgi i dokumenty |\n| Paser | -35% | 30% | 150 ZK | Broń biała, Ubranie i dodatki, Wyposażenie różne |\n| Kwatermistrz wojskowy | -15% | 50% | 120 ZK | Broń biała, Pancerze, Amunicja, Broń zasięgowa |\n| Medyk i balwierz | +20% | 35% | 80 ZK | Zioła, mikstury, narkotyki, Protezy |\n| Kołodziej / cieśla wiejski | -10% | 35% | 8 ZK | Narzędzia i zestawy |\n| Krasnoludzki kupiec (Dawi) | +20% | 40% | 150 ZK | Broń biała, Narzędzia i zestawy |\n\nInaczej niż w Kompendium MG: doszły preferencja i kaprys, cena minimalna, strefy, pora roku i wahania, limity towaru oraz Kołodziej i Krasnoludzki kupiec.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-osady", "skarbiec-strefy", "skarbiec-sytuacje", "skarbiec-pora-roku", "skarbiec-targowanie", "skarbiec-jakosc", "skarbiec-dostepnosc", "skarbiec-zamowienia"]
+  },
+  {
+    "id": "skarbiec-targowanie",
+    "title": "Targowanie (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "zakupy-targowanie",
+    "tags": ["zakupy", "ceny", "handel", "targowanie", "zasady domowe"],
+    "summary": "Przeciwstawny Test Targowania: **każdy PS −4%, najwyżej −24%** (zamówienia najwyżej −16%). Talenty (np. Żyłka Handlowa) dodają upust ponad limit. Kupiec nigdy nie schodzi poniżej swojej ceny minimalnej. Przegrany Test: bez upustu.\n\nKompendium MG (HR-024): 10% za PS, najwyżej 30% (zamówienia 20%). Podręcznik: −10%, przy Zdumiewającym Sukcesie −20%.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-hr-023-024-handel"]
+  },
+  {
+    "id": "skarbiec-jakosc",
+    "title": "Jakość wykonania – mnożniki ceny (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "zakupy-jakosc",
+    "tags": ["zakupy", "ceny", "handel", "jakość wykonania", "zasady domowe"],
+    "summary": "Cena w cenniku to zwykły egzemplarz. **Każda Zaleta przedmiotu ×1,6, każda Wada ×0,6**; poziomy Wyśmienitego i Wytrzymałego liczą się osobno.\n\n| Wykonanie | Mnożnik | Pełna płytówka |\n|---|---|---|\n| Tandetna i Brzydka (2 Wady) | ×0,36 | 34 ZK 11 s 2 p |\n| Tandetna albo Brzydka (1 Wada) | ×0,6 | 57 ZK 12 s |\n| Zwykła | ×1 | 96 ZK |\n| Wyśmienita (1 Zaleta) | ×1,6 | 153 ZK 12 s |\n| Mistrzowska (2 Zalety) | ×2,56 | 245 ZK 15 s 2 p |\n\nDziałanie Zalet i Wad bez zmian. Podręcznik i Kompendium MG (HR-024): Zaleta ×2, Wada ×½. Przy magicznych przedmiotach (HR-026) Zalety zostają po ×2.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-hr-026"]
+  },
+  {
+    "id": "skarbiec-dostepnosc",
+    "title": "Dostępność z metropolią (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "zakupy-dostepnosc",
+    "tags": ["zakupy", "ceny", "handel", "dostępność", "zasady domowe"],
+    "summary": "| Dostępność | wioska | miasteczko | miasto | metropolia |\n|---|---|---|---|---|\n| Powszechna | 100% | 100% | 100% | 100% |\n| Ograniczona | 30% | 60% | 90% | 90% |\n| Rzadka | 15% | 30% | 45% | 45% |\n| Egzotyczna | 0,1% | 0,1% | 0,1% | 3% |\n\n**Altdorf i Marienburg:** Rzadkie jak Ograniczone. **Marienburg:** Egzotyczne 6%. Towar krasnoludzki lub elfi u kupca innej rasy: szansa ×0,3.\n\nPodręcznik nie ma kolumny metropolii, a Egzotycznych nie sprzedaje nigdzie.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-osady", "skarbiec-zamowienia"]
+  },
+  {
+    "id": "skarbiec-zamowienia",
+    "title": "Zamówienia na miarę (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "zasada",
+    "status": "dom",
+    "tags": ["zakupy", "ceny", "handel", "zasady domowe"],
+    "summary": "**Narzut:** własna robota ×1,25, sprowadzenie ×1,45. **Zaliczka** 50%. Z materiału zamawiającego płacisz 50% ceny.\n\n| Wartość | Termin |\n|---|---|\n| poniżej 1 ZK | 1k5 dni |\n| poniżej 10 ZK | 1k3 tygodni |\n| poniżej 50 ZK | 4 + 1k6 tygodni |\n| więcej | 3 + 1k4 miesięcy |\n\n**Rzecz rzadka na miejscu** (szansa w sklepie poniżej 50%): Ograniczona +2 tygodnie i ×1,1; Rzadka +4 tygodnie i ×1,25; Egzotyczna +8 tygodni i ×1,5. We wsi nikt nie sprowadzi rzeczy egzotycznej.\n\nTydzień ma 8 dni. Dopłat i terminów za rzadkość nie ma w Kompendium MG.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "skarbiec-jakosc"]
+  },
+  {
+    "id": "skarbiec-osady",
+    "title": "Osady – mnożniki, limity i typ osady (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "tags": ["zakupy", "ceny", "handel", "miasto", "zasady domowe"],
+    "summary": "Mnożnik osady (każdy towar):\n\n| Osada | Mnożnik | Limit towaru |\n|---|---|---|\n| Wieś | -15% | 2 ZK |\n| Miasteczko | 0% | 15 ZK |\n| Miasto | +10% | 60 ZK |\n| Metropolia (Nuln, Middenheim) | +20% | bez limitu |\n| Altdorf | +30% | bez limitu |\n| Marienburg | +45% | bez limitu |\n\nLimit wsi nie dotyczy żywego inwentarza ani podstawowej żywności.\n\n**Mnożnik kategorii wg wielkości osady** (razem z powyższym):\n\n| Kategoria | wioska | miasteczko | miasto | metropolia |\n|---|---|---|---|---|\n| Broń biała | ×1,2 | ×1 | ×0,9 | ×0,8 |\n| Broń zasięgowa | ×1,2 | ×1 | ×0,9 | ×0,8 |\n| Amunicja | ×1,2 | ×1 | ×0,9 | ×0,8 |\n| Pancerze | ×1,2 | ×1 | ×0,9 | ×0,8 |\n| Zwierzęta i pojazdy | ×0,85 | ×1 | ×1,05 | ×1,15 |\n| Jedzenie, picie, nocleg | ×0,85 | ×1 | ×1,05 | ×1,15 |\n| Ubranie i dodatki | ×1,2 | ×1 | ×0,9 | ×0,8 |\n| Narzędzia i zestawy | ×1,2 | ×1 | ×0,9 | ×0,8 |\n| Księgi i dokumenty | ×1,2 | ×1 | ×0,9 | ×0,8 |\n| Zioła, mikstury, narkotyki | ×0,9 | ×1 | ×1,05 | ×1,1 |\n| Wyposażenie różne | ×1,2 | ×1 | ×0,9 | ×0,8 |\n| Protezy | ×1,2 | ×1 | ×0,9 | ×0,8 |\n\nProgi: wieś poniżej 5000 mieszkańców, miasteczko poniżej 50 000, miasto poniżej 250 000, metropolia więcej. Mnożników kategorii nie ma w Kompendium MG.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-osrodki-handlu", "skarbiec-cena-u-kupca"]
+  },
+  {
+    "id": "skarbiec-osrodki-handlu",
+    "title": "Ośrodki handlu – ludność w skali kampanii (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "tags": ["zakupy", "ceny", "handel", "miasto", "zasady domowe"],
+    "summary": "Ludność w 2525 KI = liczba z Poradnika Staroświatowca × 5. **Decyzje MG:** Marienburg 1 000 000, Nuln 760 000, Altdorf 700 000, Middenheim 400 000 (przed oblężeniem 475 000).\n\n| Miejscowość | Prowincja | Strefa | Ludność | Zamożność | Typ | Mnożnik | Sytuacja |\n|---|---|---|---|---|---|---|---|\n| Carroburg | Middenland | Dorzecze Reiklandzkie | 60 000 | 4 | miasto | +16% | Napływ ludzi |\n| Bögenhafen | Reikland | Dorzecze Reiklandzkie | 25 000 | 3 | miasteczko | 0% | Normalna |\n| Helmgart | Reikland | Dorzecze Reiklandzkie | 11 000 | 2 | miasteczko | -5% | Normalna |\n| Ubersreik | Reikland | Dorzecze Reiklandzkie | 17 500 | 4 | miasteczko | +5% | Normalna |\n| Weissbruck | Reikland | Dorzecze Reiklandzkie | 1360 | 2 | wieś | -19% | Normalna |\n| Kemperbad | Reikland | Enklawa Kemperbadu | 37 500 | 4 | miasteczko | +5% | Normalna |\n| Auerswald | Reikland | Enklawa Kemperbadu | 25 000 | 3 | miasteczko | 0% | Normalna |\n| Grunburg | Reikland | Enklawa Kemperbadu | 12 000 | 2 | miasteczko | -5% | Normalna |\n| Stimmigen | Reikland | Enklawa Kemperbadu | 8750 | 3 | miasteczko | 0% | Normalna |\n| Nuln | Wissenland | Strefa Handlowa Nuln | 760 000 | 5 | metropolia | +32% | Normalna |\n| Ambosstein | Wissenland | Strefa Handlowa Nuln | 400 | 3 | wieś | -15% | Normalna |\n| Furtzhausen | Wissenland | Strefa Handlowa Nuln | 370 | 3 | wieś | -15% | Normalna |\n| Kotzenheim | Wissenland | Strefa Handlowa Nuln | 305 | 3 | wieś | -15% | Normalna |\n| Wissenburg | Wissenland | Strefa Handlowa Nuln | 45 000 | 4 | miasteczko | +5% | Normalna |\n| Pfeildorf | Wissenland | Dolina Górnego Solu | 34 000 | 3 | miasteczko | 0% | Normalna |\n| Geschburg | Wissenland | Dolina Górnego Solu | 3000 | 3 | wieś | -15% | Normalna |\n| Kreutzhofen | Wissenland | Dolina Górnego Solu | 2575 | 4 | wieś | -11% | Normalna |\n| Kroppenleben | Wissenland | Dolina Górnego Solu | 425 | 3 | wieś | -15% | Normalna |\n| Wuppertal | Averland | Dolina Górnego Solu | 5500 | 3 | miasteczko | 0% | Normalna |\n| Wusterburg | Wissenland | Dolina Górnego Solu | 4000 | 3 | wieś | -15% | Normalna |\n| Averheim | Averland | Stary Trakt Krasnoludzki | 47 000 | 4 | miasteczko | +5% | Normalna |\n| Wurtbad | Stirland | Stary Trakt Krasnoludzki | 44 000 | 4 | miasteczko | +5% | Normalna |\n| Gersdorf | Talabekland | Stary Trakt Krasnoludzki | 2125 | 3 | wieś | -15% | Normalna |\n| Hocheleben | Averland | Stary Trakt Krasnoludzki | 1875 | 3 | wieś | -15% | Normalna |\n| Krugenheim | Talabekland | Stary Trakt Krasnoludzki | 22 500 | 4 | miasteczko | +5% | Normalna |\n| Pfungzig | Averland | Stary Trakt Krasnoludzki | 17 900 | 3 | miasteczko | 0% | Normalna |\n| Streissen | Averland | Stary Trakt Krasnoludzki | 27 500 | 3 | miasteczko | 0% | Normalna |\n| Eicheschatten | Kraina Zgromadzenia | Trakt do Zhufbaru | 16 875 | 3 | miasteczko | 0% | Normalna |\n| Schramleben | Stirland | Trakt do Zhufbaru | 3375 | 3 | wieś | -15% | Normalna |\n| Waldenhof | Stirland | Trakt do Zhufbaru | 21 000 | 2 | miasteczko | -5% | Normalna |\n| Talabheim | Talabekland | Stara Droga Leśna | 360 000 | 4 | metropolia | +26% | Normalna |\n| Ahlenhof | Middenland | Stara Droga Leśna | 21 000 | 3 | miasteczko | 0% | Wojna |\n| Hergig | Hochland | Stara Droga Leśna | 2500 | 3 | wieś | -15% | Wojna |\n| Küsel | Talabekland | Stara Droga Leśna | 32 500 | 4 | miasteczko | +5% | Normalna |\n| Talagaad | Talabekland | Stara Droga Leśna | 2250 | 3 | wieś | -15% | Normalna |\n| Bechafen | Ostermark | Przejście Północno-Wschodnie | 38 000 | 4 | miasteczko | +5% | Braki w dostawach |\n| Wolfenburg | Ostland | Przejście Północno-Wschodnie | 5500 | 3 | miasteczko | 0% | Wojna |\n| Wurzen | Ostland | Przejście Północno-Wschodnie | 7250 | 2 | miasteczko | -5% | Braki w dostawach |\n| Salzenmund | Nordland | Wybrzeże Salzenmund | 37 500 | 4 | miasteczko | +5% | Braki w dostawach |\n| Ferlangen | Ostland | Wybrzeże Salzenmund | 650 | 3 | wieś | -15% | Wojna |\n| Grafenrich | Nordland | Wybrzeże Salzenmund | 1260 | 2 | wieś | -19% | Braki w dostawach |\n| Neue Emskrank | Nordland | Wybrzeże Salzenmund | 4475 | 3 | wieś | -15% | Braki w dostawach |\n| Norden | Nordland | Wybrzeże Salzenmund | 16 000 | 3 | miasteczko | 0% | Braki w dostawach |\n| Middenheim | Middenland | Korytarz Drakwaldzki | 400 000 | 5 | metropolia | +32% | Napływ ludzi |\n| Beeckerhoven | Nordland | Korytarz Drakwaldzki | 2040 | 3 | wieś | -15% | Braki w dostawach |\n| Delberz | Middenland | Korytarz Drakwaldzki | 22 500 | 3 | miasteczko | 0% | Wojna |\n| Schoninghagen | Middenland | Korytarz Drakwaldzki | 4900 | 3 | wieś | -15% | Braki w dostawach |\n| Scheinfeld | Middenland | Delta Marienburga | 4250 | 3 | wieś | -15% | Braki w dostawach |\n| Schilderheim | Reikland | Delta Marienburga | 27 500 | 3 | miasteczko | 0% | Normalna |\n\nZamożność (1–5) zmienia mnożnik osady. Sytuacja to stan po wojnie; MG może ją zmienić.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-osady", "skarbiec-strefy", "skarbiec-sytuacje", "poradnik2-strefy-handlowe"]
+  },
+  {
+    "id": "skarbiec-strefy",
+    "title": "Strefy handlowe – mnożniki kategorii (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "tags": ["zakupy", "ceny", "handel", "zasady domowe"],
+    "summary": "Cena kategorii w strefie = 1 − krok × (stopień strefy − średni stopień Imperium). Stopnie z siatki Poradnika Staroświatowca, krok to szacunek MG.\n\n| Strefa | ubrania | jedzenie | narzędzia | wyposażenie | broń | strzelecka | amunicja | pancerze | zwierzęta | zioła |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Dorzecze Reiklandzkie | ×0,971 | ×0,964 | ×0,981 | ×1,005 | ×0,951 | ×0,981 | ×0,981 | ×1 | ×0,997 | ×0,982 |\n| Enklawa Kemperbadu | ×1,007 | ×0,998 | ×1,011 | ×1,02 | ×1,011 | ×1,011 | ×1,011 | ×1 | ×1,027 | ×1,042 |\n| Strefa Handlowa Nuln | ×0,995 | ×1,024 | ×1,011 | ×1,005 | ×1,011 | ×1,011 | ×1,011 | ×1 | ×0,997 | ×0,982 |\n| Dolina Górnego Solu | ×0,947 | ×1,033 | ×1,041 | ×1,005 | ×1,011 | ×1,041 | ×1,041 | ×1 | ×1,027 | ×0,922 |\n| Stary Trakt Krasnoludzki | ×0,983 | ×0,99 | ×1,011 | ×0,975 | ×1,011 | ×1,011 | ×1,011 | ×0,97 | ×0,967 | ×0,982 |\n| Trakt do Zhufbaru | ×1,031 | ×0,981 | ×1,071 | ×1,005 | ×1,071 | ×1,071 | ×1,071 | ×1 | ×1,027 | ×1,022 |\n| Stara Droga Leśna | ×0,995 | ×0,998 | ×0,981 | ×0,975 | ×1,011 | ×0,981 | ×0,981 | ×1 | ×0,967 | ×1,002 |\n| Przejście Północno-Wschodnie | ×1,067 | ×1,067 | ×0,921 | ×0,975 | ×0,951 | ×0,921 | ×0,921 | ×0,97 | ×0,937 | ×1,062 |\n| Wybrzeże Salzenmund | ×1,043 | ×0,998 | ×0,981 | ×1,005 | ×1,011 | ×0,981 | ×0,981 | ×1,03 | ×0,997 | ×1,062 |\n| Korytarz Drakwaldzki | ×0,995 | ×1,016 | ×0,951 | ×1,005 | ×0,951 | ×0,951 | ×0,951 | ×1 | ×0,997 | ×1,022 |\n| Delta Marienburga | ×0,971 | ×0,93 | ×1,041 | ×1,02 | ×1,011 | ×1,041 | ×1,041 | ×1,03 | ×1,057 | ×0,922 |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["poradnik2-strefy-handlowe", "skarbiec-osrodki-handlu"]
+  },
+  {
+    "id": "skarbiec-sytuacje",
+    "title": "Sytuacja osady – wojna, zaraza, braki (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "tags": ["zakupy", "ceny", "handel", "zasady domowe"],
+    "summary": "| Sytuacja | Ceny | Popyt | Czynsz |\n|---|---|---|---|\n| Normalna | ceny bez zmian | bez zmian | 0% |\n| Nadmiar towaru po jarmarku | wszystko -20% | −1: wszystko | 0% |\n| Niedobór na rynku | wszystko +40% · czynsz +10% | +1: wszystko | +10% |\n| Wojna | Broń biała, Broń zasięgowa, Amunicja, Pancerze +80% · Jedzenie, picie, nocleg +30% · reszta +5% · czynsz +30% | +1: broń, strzelecka, amunicja, pancerze | +30% |\n| Zaraza | Zioła, mikstury, narkotyki, Protezy +150% · Jedzenie, picie, nocleg +60% · reszta -15% · czynsz -40% | +1: jedzenie, zioła, protezy · −1: broń, strzelecka, amunicja, pancerze, zwierzęta, czynsze, ubrania, narzędzia, księgi, wyposażenie, usługi | -40% |\n| Oblężenie | Jedzenie, picie, nocleg +250% · Broń biała, Broń zasięgowa, Amunicja, Pancerze +40% · reszta -30% · czynsz +100% | +1: jedzenie · −1: zwierzęta, czynsze, ubrania, narzędzia, księgi, zioła, wyposażenie, protezy, usługi | +100% |\n| Zamknięte szlaki (bandyci, lód) | Ubranie i dodatki, Księgi i dokumenty, Zioła, mikstury, narkotyki +60% · reszta +5% · czynsz +10% | +1: ubrania, księgi | +10% |\n| Kryzys mieszkaniowy | ceny bez zmian · czynsz +70% | bez zmian | +70% |\n| Napływ ludzi (pielgrzymi, uchodźcy, święto) | Jedzenie, picie, nocleg +25% · Ubranie i dodatki, Wyposażenie różne +10% · reszta +5% · czynsz +40% | +1: jedzenie, ubrania, wyposażenie | +40% |\n| Braki w dostawach (zła droga, cło, zima) | Jedzenie, picie, nocleg +30% · Narzędzia i zestawy, Zioła, mikstury, narkotyki +20% · reszta +10% | +1: jedzenie | 0% |\n| Kryzys (podatki, bankructwa, zła moneta) | Jedzenie, picie, nocleg +10% · Ubranie i dodatki, Księgi i dokumenty -15% · reszta -5% · czynsz -10% | −1: broń, strzelecka, amunicja, pancerze, zwierzęta, czynsze, ubrania, narzędzia, księgi, zioła, wyposażenie, protezy, usługi | -10% |\n| Dobry sezon (urodzaj, spokój na szlakach) | Zwierzęta i pojazdy -10% · Jedzenie, picie, nocleg -20% · reszta -5% · czynsz +5% | +1: ubrania, księgi, wyposażenie | +5% |\n\nKompendium MG zna sześć z tych sytuacji (z tymi samymi głównymi mnożnikami). Nowe: Kryzys mieszkaniowy, Napływ ludzi, Braki w dostawach, Kryzys, Dobry sezon oraz zmiany czynszu i popytu.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "skarbiec-pora-roku"]
+  },
+  {
+    "id": "skarbiec-pora-roku",
+    "title": "Pora roku i wahania rynku (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "tags": ["zakupy", "ceny", "handel", "zasady domowe"],
+    "summary": "| Pora | Ceny | Kategorie | Zagrożenia w podróży |\n|---|---|---|---|\n| Wiosna | ×1 | Jedzenie, picie, nocleg ×1,1 | +10 |\n| Lato | ×0,95 | Jedzenie, picie, nocleg ×0,95 | +0 |\n| Jesień | ×1 | Jedzenie, picie, nocleg ×0,85; Zwierzęta i pojazdy ×0,9 | +10 |\n| Zima | ×1,05 | Jedzenie, picie, nocleg ×1,2, popyt +1; Ubranie i dodatki ×1,1, popyt +1 | +20 |\n\n**Wahania rynku** (rzut co 4 tygodnie):\n\n| 1k10 | Rynek | Ceny | Popyt | Dostępność |\n|---|---|---|---|---|\n| 3–8 | Rynek stabilny | ×1 | 0 | ×1 |\n| 1–2 | Rynek Byka (hossa) | ×1,1 | 1 | ×0,7 |\n| 9–10 | Rynek Niedźwiedzia (bessa) | ×0,9 | -1 | ×1,3 |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "skarbiec-sytuacje"]
+  },
+  {
+    "id": "skarbiec-trefne",
+    "title": "Towar trefny – kradziony, podróbka, ukryta wada (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "tags": ["zakupy", "ceny", "handel", "wycena", "zasady domowe"],
+    "summary": "Każdy kupiec ma szansę na trefny towar: paser 75%, domokrążca 12%, kwatermistrz 8%, kramarz 6%, większość 4%, mistrz cechu i krasnoludzki kupiec 1%. Szarlatan i kupiec z Powiązaniami przestępczymi mają większą, skrupulatnie uczciwy żadnej.\n\n| Rodzaj | Prawdziwa wartość | Wykrycie | Opis |\n|---|---|---|---|\n| Kradziony | 100% | Wycena tego nie wykaże. Rozpoznanie: Intuicja, Wiedza (lokalna) albo świadek. | Towar z kradzieży albo niewiadomego pochodzenia. Wart tyle, ile kosztuje, ale prawowity właściciel albo straż może go rozpoznać. |\n| Podróbka | 20% | Trudny (−20) Test Wyceny. | Udaje coś cenniejszego: cyna zamiast srebra, farbowane sukno, fałszywa pieczęć, rozcieńczona mikstura. |\n| Ukryta Wada | 60% | Problematyczny (−10) Test Wyceny albo Rzemiosła. | Wygląda porządnie, ale ma Wadę przedmiotu (Tandetny albo Zawodny) — np. jeden z dziesięciu płaszczy. |\n| Oszukana miara | wg skali oszustwa | Test Wyceny wg skali oszustwa. | Niepełne skrzynie, zawyżona waga, zepsute sztuki na dnie, nadmiar opakowania. |\n\n| Oszukane | Test Wyceny |\n|---|---|\n| 5% towaru | +10 |\n| 10% towaru | Wymagający (+0) |\n| 20% towaru | Problematyczny (−10) |\n| 30% towaru | Trudny (−20) |\n| 40% towaru | Bardzo Trudny (−30) |\n\nNazwy Trudności wg podręcznika; modyfikatory ze Skarbca.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca"]
+  },
+  {
+    "id": "skarbiec-gospody",
+    "title": "Gospody – standard i rodzaj lokalu (Skarbiec) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "tags": ["zakupy", "ceny", "karczma", "zasady domowe"],
+    "summary": "Cena noclegu i posiłku = cena z cennika × osada × standard × rodzaj lokalu.\n\n| Standard | Mnożnik |\n|---|---|\n| Podła spelunka | ×0,5 |\n| Zwykła gospoda | ×1 |\n| Dobra gospoda | ×1,8 |\n| Wytworny zajazd | ×4 |\n\n| Lokal | Mnożnik |\n|---|---|\n| Gospoda w osadzie | ×1 |\n| Przydrożny zajazd | ×1,5 |\n| Wyszynk (bez pokoi i stajni) | ×0,8 |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cennik-jedzenie"]
+  },
+  {
+    "id": "skarbiec-zarobki",
+    "title": "Zarobki, dochód ryzykowny i jałmużna (Skarbiec) [dom]",
+    "category": "status",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "status-zarabianie",
+    "tags": ["status", "ekonomia", "zasady domowe"],
+    "summary": "Test i rzuty jak w HR-021/024: Przeciętny (+20) Test Umiejętności Zarabiania, Złoto – k5 ZK za punkt Pozycji. Brutto = 5 × netto. **Rok = 50 tygodni** po 8 dni (Kompendium MG liczyło 52).\n\n| Status | Rzut | Netto / Robotę | Brutto / tydz. | Brutto / rok |\n|---|---|---|---|---|\n| Brąz 0 | brak | — | — | — |\n| Brąz 1 | 2k10 pensów | 11 p | 4 s 7 p | 11 ZK 9 s 2 p |\n| Brąz 2 | 4k10 pensów | 1 s 10 p | 9 s 2 p | 22 ZK 18 s 4 p |\n| Brąz 3 | 6k10 pensów | 2 s 9 p | 13 s 9 p | 34 ZK 7 s 6 p |\n| Brąz 4 | 8k10 pensów | 3 s 8 p | 18 s 4 p | 45 ZK 16 s 8 p |\n| Brąz 5 | 10k10 pensów | 4 s 7 p | 1 ZK 2 s 11 p | 57 ZK 5 s 10 p |\n| Srebro 1 | 1k10 szylingów | 5 s 6 p | 1 ZK 7 s 6 p | 68 ZK 15 s |\n| Srebro 2 | 2k10 szylingów | 11 s | 2 ZK 15 s | 137 ZK 10 s |\n| Srebro 3 | 3k10 szylingów | 16 s 6 p | 4 ZK 2 s 6 p | 206 ZK 5 s |\n| Srebro 4 | 4k10 szylingów | 1 ZK 2 s | 5 ZK 10 s | 275 ZK |\n| Srebro 5 | 5k10 szylingów | 1 ZK 7 s 6 p | 6 ZK 17 s 6 p | 343 ZK 15 s |\n| Złoto 1 | 1k5 ZK | 3 ZK | 15 ZK | 750 ZK |\n| Złoto 2 | 2k5 ZK | 6 ZK | 30 ZK | 1500 ZK |\n| Złoto 3 | 3k5 ZK | 9 ZK | 45 ZK | 2250 ZK |\n| Złoto 4 | 4k5 ZK | 12 ZK | 60 ZK | 3000 ZK |\n| Złoto 5 | 5k5 ZK | 15 ZK | 75 ZK | 3750 ZK |\n| Złoto 6 | 6k5 ZK | 18 ZK | 90 ZK | 4500 ZK |\n| Złoto 7 | 7k5 ZK | 21 ZK | 105 ZK | 5250 ZK |\n\n**Majętny:** +k5 monet swojego Poziomu za wykupienie.\n\n**Dochód ryzykowny** (Łotrzy i część Wodniaków): rzut jak za Status o 2 szczeble wyższy, potem Test Kradzieży, Zastraszania, Hazardu albo Oszustwa. Porażka: połowa; porażka z dubletem: nic.\n\n**Jałmużna** (Brąz 0: Żebrak, Biczownik, wędrowni kaznodzieje): Test Charyzmy albo Plotkowania, 1k10 p za każde 2 PS; w tygodniu święta lub zarazy podwójnie.\n\n**Postacie-instytucje** (elektorzy, Wielki Teogonista, Patriarchowie bogatych Kolegiów, Cesarz): dochód ×10, bez rzutu.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-utrzymanie", "skarbiec-status-profesji", "kmg-hr-018"]
+  },
+  {
+    "id": "skarbiec-utrzymanie",
+    "title": "Utrzymanie Statusu (Skarbiec) [dom]",
+    "category": "status",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "status-utrzymanie",
+    "tags": ["status", "ekonomia", "zasady domowe"],
+    "summary": "**Utrzymanie za tydzień = 4 × średni zarobek netto** (80% brutto). Płaci się je **tylko za tydzień w osadzie bez Roboty**, bo rzut za Robotę jest już po utrzymaniu. W trasie liczą się realne ceny. Kto nie płaci, traci 1 Pozycję na tydzień.\n\nNa szybko, za punkt Pozycji tygodniowo: **Brąz 4 s, Srebro 1 ZK, Złoto 12 ZK**.\n\n| Status | Utrzymanie / tydz. |\n|---|---|\n| Brąz 1 | 3 s 8 p |\n| Brąz 2 | 7 s 4 p |\n| Brąz 3 | 11 s |\n| Brąz 4 | 14 s 8 p |\n| Brąz 5 | 18 s 4 p |\n| Srebro 1 | 1 ZK 2 s |\n| Srebro 2 | 2 ZK 4 s |\n| Srebro 3 | 3 ZK 6 s |\n| Srebro 4 | 4 ZK 8 s |\n| Srebro 5 | 5 ZK 10 s |\n| Złoto 1 | 12 ZK |\n| Złoto 2 | 24 ZK |\n| Złoto 3 | 36 ZK |\n| Złoto 4 | 48 ZK |\n| Złoto 5 | 60 ZK |\n| Złoto 6 | 72 ZK |\n| Złoto 7 | 84 ZK |\n\nKompendium MG (HR-024): ok. połowa kwoty Statusu dziennie.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-zarobki", "zakupy-koszty-utrzymania"]
+  },
+  {
+    "id": "skarbiec-status-profesji",
+    "title": "Status profesji: Pozycja i Dochód (Skarbiec) [dom]",
+    "category": "status",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "dom-status-profesji",
+    "tags": ["status", "profesje", "zasady domowe"],
+    "summary": "Status zapisuje się jako **Pozycja / Dochód**: Pozycja decyduje, kto z tobą rozmawia i jak cię sądzą, Dochód – ile zarabiasz. Tabela ma tylko poziomy inne niż w podręczniku.\n\n| Profesja | Poziom | Podręcznik | Pozycja | Dochód | Uwagi |\n|---|---|---|---|---|---|\n| Aptekarka | 1. Uczennica Aptekarki | Brąz 3 | Brąz 3 | Brąz 1 | – |\n| Czarodziej | 2. Czarodziej | Srebro 3 | Srebro 4 | Srebro 4 | – |\n| Inżynier | 1. Student Inżynierii | Brąz 4 | Brąz 4 | Brąz 1 | – |\n| Inżynier | 2. Inżynier | Srebro 2 | Srebro 3 | Srebro 3 | – |\n| Kapłan | 1. Kleryk | Brąz 2 | Brąz 3 | Brąz 3 | – |\n| Kapłan | 2. Kapłan | Srebro 1 | Srebro 2 | Srebro 2 | – |\n| Kapłan | 3. Arcykapłan | Złoto 1 | Złoto 2 | Złoto 2 | – |\n| Kapłan | 4. Lektor | Złoto 2 | Złoto 3 | Złoto 3 | – |\n| Medyczka | 1. Studentka Medycyny | Brąz 4 | Brąz 4 | Brąz 1 | – |\n| Medyczka | 4. Nadworna Medyczka | Złoto 1 | Złoto 2 | Złoto 2 | – |\n| Mniszka | 4. Matka Przełożona | Srebro 5 | Srebro 5 | Srebro 5 | dochód zależnie od kultu: Shallya Brąz 2, Verena i Sigmar Złoto 1–2 |\n| Prawniczka | 1. Studentka Prawa | Brąz 4 | Brąz 4 | Brąz 1 | – |\n| Prawniczka | 4. Sędzia | Złoto 2 | Złoto 3 | Złoto 3 | – |\n| Uczony | 1. Student | Brąz 3 | Brąz 3 | Brąz 1 | – |\n| Uczony | 4. Profesor | Złoto 1 | Złoto 2 | Złoto 2 | – |\n| Kupiec | 4. Patrycjusz | Złoto 3 | Złoto 4 | Złoto 4 | – |\n| Mieszczka | 1. Przekupka | Srebro 1 | Brąz 4 | Brąz 4 | – |\n| Strażnik | 3. Sierżant Straży | Srebro 3 | Srebro 3 | Srebro 2 | – |\n| Strażnik | 4. Kapitan Straży | Złoto 1 | Złoto 1 | Srebro 4 | – |\n| Śledczy | 1. Szpicel | Srebro 1 | Brąz 4 | Brąz 4 | – |\n| Żebrak | 1. Biedak | Brąz 0 | Brąz 0 | Brąz 0 | jałmużna |\n| Żebrak | 4. Król Żebraków | Srebro 2 | Srebro 4 | Srebro 4 | – |\n| Artystka | 1. Uczennica Artysty | Srebro 1 | Brąz 2 | Brąz 2 | – |\n| Doradca | 4. Kanclerz | Złoto 3 | Złoto 4 | Złoto 4 | – |\n| Poseł | 4. Ambasador | Złoto 5 | Złoto 5 | Złoto 3 | – |\n| Służąca | 1. Posługaczka | Srebro 1 | Srebro 1 | Brąz 1 | + wikt |\n| Służąca | 2. Służąca | Srebro 3 | Srebro 3 | Brąz 2 | + wikt |\n| Służąca | 3. Pokojowa | Srebro 5 | Srebro 5 | Brąz 3 | + wikt |\n| Służąca | 4. Ochmistrzyni | Złoto 1 | Złoto 1 | Srebro 1 | + wikt |\n| Szlachcic | 1. Dziedzic | Złoto 1 | Złoto 1 | Złoto 1 | dochód od Brąz 3 do Złoto 1 |\n| Szpieg | 3. Agent | Złoto 1 | Srebro 5 | Złoto 1 | fundusz operacyjny, nie majątek |\n| Zwadźca | 4. Szampierz Sądowy | Złoto 3 | Złoto 2 | Złoto 2 | – |\n| Chłopka | 4. Starsza Wioski | Srebro 2 | Brąz 5 | Brąz 5 | – |\n| Górnik | 2. Górnik | Brąz 4 | Brąz 5 | Brąz 5 | – |\n| Górnik | 3. Sztygar | Brąz 5 | Srebro 1 | Srebro 1 | – |\n| Zarządca | 1. Poborca Podatków | Srebro 1 | Srebro 3 | Srebro 3 | – |\n| Zwiadowca | 4. Odkrywca | Srebro 5 | Srebro 3 | Srebro 3 | – |\n| Biczownik | 1. Gorliwiec | Brąz 0 | Brąz 0 | Brąz 0 | jałmużna |\n| Biczownik | 2. Biczownik | Brąz 0 | Brąz 0 | Brąz 0 | jałmużna |\n| Biczownik | 3. Pokutnik | Brąz 0 | Brąz 0 | Brąz 0 | jałmużna |\n| Biczownik | 4. Piewca Zagłady | Brąz 0 | Brąz 0 | Brąz 0 | jałmużna |\n| Kuglarka | 4. Przywódczyni Trupy | Złoto 1 | Srebro 5 | Srebro 5 | – |\n| Strażniczka Dróg | 3. Sierżant Strażników Dróg | Srebro 4 | Srebro 4 | Srebro 3 | – |\n| Strażniczka Dróg | 4. Kapitan Strażników Dróg | Złoto 1 | Złoto 1 | Srebro 5 | – |\n| Woźnica | 1. Foryś | Srebro 1 | Brąz 4 | Brąz 4 | – |\n| Doker | 2. Doker | Srebro 1 | Srebro 1 | Brąz 5 | – |\n| Doker | 3. Brygadzista | Srebro 3 | Srebro 3 | Srebro 2 | – |\n| Doker | 4. Mistrz Dokerów | Srebro 5 | Srebro 5 | Srebro 3 | – |\n| Pirat Rzeczny | 1. Szabrownik | Brąz 2 | Brąz 2 | Brąz 2 | dochód ryzykowny (z łupu) |\n| Pirat Rzeczny | 2. Pirat Rzeczny | Brąz 3 | Brąz 3 | Brąz 3 | dochód ryzykowny (z łupu) |\n| Pirat Rzeczny | 3. Łupieżca | Brąz 5 | Brąz 5 | Brąz 5 | dochód ryzykowny (z łupu) |\n| Pirat Rzeczny | 4. Kapitan Łupieżców | Srebro 2 | Srebro 2 | Srebro 2 | dochód ryzykowny (z łupu) |\n| Przemytniczka | 1. Szmuglerka Rzeczna | Brąz 2 | Brąz 2 | Brąz 2 | dochód ryzykowny (z przemytu) |\n| Przemytniczka | 2. Przemytniczka | Brąz 3 | Brąz 3 | Brąz 3 | dochód ryzykowny (z przemytu) |\n| Przemytniczka | 3. Doświadczona Przemytniczka | Brąz 5 | Brąz 5 | Brąz 5 | dochód ryzykowny (z przemytu) |\n| Przemytniczka | 4. Królowa Przemytników | Srebro 2 | Srebro 2 | Srebro 2 | dochód ryzykowny (z przemytu) |\n| Przewoźnik | 1. Chłopiec Pokładowy | Srebro 1 | Brąz 2 | Brąz 2 | – |\n| Strażnik Rzeczny | 2. Strażnik Rzeczny | Srebro 2 | Srebro 2 | Srebro 1 | – |\n| Strażnik Rzeczny | 3. Żołnierz Okrętowy | Srebro 4 | Srebro 4 | Srebro 2 | – |\n| Strażnik Rzeczny | 4. Mistrz Żołnierzy Okrętowych | Złoto 1 | Złoto 1 | Srebro 4 | – |\n| Żeglarz | 1. Szczur Lądowy | Srebro 1 | Brąz 3 | Brąz 3 | – |\n| Żeglarz | 2. Żeglarz | Srebro 3 | Srebro 2 | Srebro 2 | – |\n| Żeglarz | 3. Bosman | Srebro 5 | Srebro 4 | Srebro 4 | – |\n| Banita | 1. Zbój | Brąz 1 | Brąz 1 | Brąz 1 | dochód ryzykowny |\n| Banita | 2. Banita | Brąz 2 | Brąz 2 | Brąz 2 | dochód ryzykowny |\n| Banita | 3. Herszt Banitów | Brąz 4 | Brąz 4 | Brąz 4 | dochód ryzykowny |\n| Banita | 4. Król Banitów | Srebro 2 | Srebro 2 | Srebro 2 | dochód ryzykowny |\n| Czarownica | 1. Szeptucha | Brąz 1 | Brąz 1 | Brąz 1 | dochód ryzykowny |\n| Czarownica | 2. Czarownica | Brąz 2 | Brąz 2 | Brąz 2 | dochód ryzykowny |\n| Czarownica | 3. Wiedźma | Brąz 3 | Brąz 3 | Brąz 3 | dochód ryzykowny |\n| Czarownica | 4. Arcyczarownica | Brąz 5 | Brąz 5 | Brąz 5 | dochód ryzykowny |\n| Hiena Cmentarna | 1. Porywaczka Zwłok | Brąz 2 | Brąz 2 | Brąz 2 | dochód ryzykowny |\n| Hiena Cmentarna | 2. Hiena Cmentarna | Brąz 3 | Brąz 3 | Brąz 3 | dochód ryzykowny |\n| Hiena Cmentarna | 3. Rabuś Grobowców | Srebro 1 | Srebro 1 | Srebro 1 | dochód ryzykowny |\n| Hiena Cmentarna | 4. Łowczyni Skarbów | Srebro 5 | Srebro 5 | Srebro 5 | dochód ryzykowny |\n| Paser | 3. Mistrz Paserów | Srebro 3 | Srebro 5 | Srebro 5 | – |\n| Paser | 4. Broker Informacji | Srebro 4 | Złoto 1 | Złoto 1 | – |\n| Rajfur | 1. Naganiacz | Brąz 1 | Brąz 1 | Brąz 1 | dochód ryzykowny |\n| Rajfur | 2. Rajfur | Brąz 3 | Brąz 3 | Brąz 3 | dochód ryzykowny |\n| Rajfur | 3. Stręczyciel | Srebro 1 | Srebro 1 | Srebro 1 | dochód ryzykowny |\n| Rajfur | 4. Herszt Rajfurów | Srebro 3 | Srebro 3 | Srebro 3 | dochód ryzykowny |\n| Rekietierka | 1. Zakapiorka | Brąz 3 | Brąz 3 | Brąz 3 | dochód ryzykowny |\n| Rekietierka | 2. Rekietierka | Brąz 5 | Brąz 5 | Brąz 5 | dochód ryzykowny |\n| Rekietierka | 3. Głowa Gangu | Srebro 3 | Srebro 3 | Srebro 3 | dochód ryzykowny |\n| Rekietierka | 4. Królowa Podziemia | Srebro 5 | Srebro 5 | Srebro 5 | dochód ryzykowny |\n| Szarlatan | 1. Kanciarz | Brąz 3 | Brąz 3 | Brąz 3 | dochód ryzykowny |\n| Szarlatan | 2. Szarlatan | Brąz 5 | Brąz 5 | Brąz 5 | dochód ryzykowny |\n| Szarlatan | 3. Oszust | Srebro 2 | Srebro 2 | Srebro 2 | dochód ryzykowny |\n| Szarlatan | 4. Łajdak | Srebro 4 | Srebro 4 | Srebro 4 | dochód ryzykowny |\n| Złodziej | 1. Bandzior | Brąz 1 | Brąz 1 | Brąz 1 | dochód ryzykowny |\n| Złodziej | 2. Złodziej | Brąz 3 | Brąz 3 | Brąz 3 | dochód ryzykowny |\n| Złodziej | 3. Mistrz Złodziejski | Brąz 5 | Brąz 5 | Brąz 5 | dochód ryzykowny |\n| Złodziej | 4. Włamywacz | Srebro 3 | Srebro 3 | Srebro 3 | dochód ryzykowny |\n| Kawalerzysta | 3. Sierżant Kawalerii | Złoto 1 | Złoto 1 | Srebro 5 | – |\n| Kawalerzysta | 4. Oficer Kawalerii | Złoto 2 | Złoto 2 | Złoto 1 | – |\n| Oprych | 4. Skrytobójca | Złoto 1 | Srebro 3 | Złoto 1 | – |\n| Żołnierz | 2. Żołnierz | Srebro 3 | Srebro 3 | Srebro 2 | – |\n| Żołnierz | 3. Sierżant | Srebro 5 | Srebro 5 | Srebro 3 | – |\n\nKompendium MG wymienia tylko część tych zmian. Jedna jest inna: Dochód Służącej na poziomach 2–4 to Brąz 2, Brąz 3 i Srebro 1 (było Brąz 3, Srebro 1 i Srebro 4).\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-zarobki", "status-poziomy"]
+  },
+  {
+    "id": "skarbiec-magiczne-ceny",
+    "title": "HR-026 Ceny magicznych przedmiotów wg cennika Skarbca [dom]",
+    "category": "magia",
+    "kind": "zasada",
+    "status": "dom",
+    "topic": "dom-magiczne-ceny",
+    "tags": ["ceny", "artefakty", "zasady domowe"],
+    "summary": "Zasada jak w HR-026: zwykła cena × 50 za każdą właściwość (strzały × 30), każda Zaleta Wyśmienity lub Wytrzymały ×2, zwój PZ × 10 ZK, różdżka PZ × 50 ZK, pierścień PZ × 200 ZK, PZ 0 liczy się jak 0,4. Zmieniły się tylko ceny zwykłe:\n\n| Przedmiot | Cena zwykła | 1 właściwość | 2 właściwości |\n|---|---|---|---|\n| Sztylet | 11 s | 27 ZK 10 s | 55 ZK |\n| Broń ręczna (topór, maczuga) | 1 ZK 14 s | 85 ZK | 170 ZK |\n| Miecz | 3 ZK | 150 ZK | 300 ZK |\n| Rapier | 13 ZK 15 s | 687 ZK 10 s | 1375 ZK |\n| Łuk | 2 ZK | 100 ZK | 200 ZK |\n| Kusza | 4 ZK | 200 ZK | 400 ZK |\n| Tarcza | 1 ZK 2 s | 55 ZK | 110 ZK |\n| Kolczuga | 20 ZK | 1000 ZK | 2000 ZK |\n| Napierśnik | 28 ZK | 1400 ZK | 2800 ZK |\n| Pełna płytówka (4 elementy) | 96 ZK | 4800 ZK | 9600 ZK |\n\nCzas wytworzenia: wpis HR-026.\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["kmg-hr-026", "skarbiec-jakosc"]
+  },
+  {
+    "id": "skarbiec-cennik-bron-biala",
+    "title": "Cennik Skarbca: Broń biała [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-bron-biala",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Miecz | 3 ZK | 1 ZK | 1 | Pow. |\n| Broń ręczna (topór, maczuga) | 1 ZK 14 s | 1 ZK | 1 | Pow. |\n| Bułat | 3 ZK | 1 ZK | 1 | Ogr. |\n| Szabla | 5 ZK 2 s | 2 ZK | 1 | Ogr. |\n| Nóż | 1 s | 8 s | 0 | Pow. |\n| Sztylet | 11 s | 16 s | 0 | Pow. |\n| Mizerykordia | 11 s | 16 s | 0 | Ogr. |\n| Kastet | 3 s | 2 s 6 p | 0 | Pow. |\n| Kostur | 7 p | 3 s | 2 | Pow. |\n| Pałka | 7 p | 4 s | 1 | Pow. |\n| Topór | 16 s | 10 s | 1 | Pow. |\n| Buzdygan | 1 ZK 2 s | 15 s | 1 | Pow. |\n| Nadziak jednoręczny | 17 s | 9 s | 1 | Ogr. |\n| Młot jednoręczny | 1 ZK 14 s | 1 ZK | 1 | Ogr. |\n| Cep bojowy | 14 s | 10 s | 1 | Pow. |\n| Korbacz | 1 ZK 14 s | 2 ZK | 1 | Ogr. |\n| Kiścień | 3 ZK 8 s | 3 ZK | 2 | Rzad. |\n| Lewak | 1 ZK 2 s | 1 ZK | 0 | Rzad. |\n| Łamacz mieczy | 1 ZK 6 s | 1 ZK 2 s 6 p | 1 | Ogr. |\n| Włócznia | 16 s | 15 s | 2 | Pow. |\n| Pika | 18 s | 18 s | 4 | Rzad. |\n| Halabarda | 1 ZK 12 s | 2 ZK | 3 | Pow. |\n| Wielki topór | 3 ZK 8 s | 4 ZK | 3 | Pow. |\n| Młot bojowy | 2 ZK 6 s | 3 ZK | 3 | Pow. |\n| Półtorak | 12 ZK | 8 ZK | 3 | Ogr. |\n| Miecz dwuręczny | 17 ZK | 10 ZK | 3 | Ogr. |\n| Floret | 10 ZK 5 s | 5 ZK | 1 | Ogr. |\n| Rapier | 13 ZK 15 s | 5 ZK | 1 | Ogr. |\n| Szpada | 10 ZK 5 s | 4 ZK | 1 | Ogr. |\n| Młot kawaleryjski | 3 ZK 8 s | 3 ZK | 3 | Ogr. |\n| Kopia | 1 ZK 2 s | 1 ZK | 3 | Rzad. |\n| Lanca | 1 ZK 2 s | 1 ZK | 2 | Ogr. |\n| Tarcza (puklerz) | 8 s | 18 s 2 p | 0 | Pow. |\n| Tarcza | 1 ZK 2 s | 2 ZK | 1 | Pow. |\n| Tarcza (duża) | 1 ZK 14 s | 3 ZK | 3 | Pow. |\n| Pawęż | 2 ZK 6 s | 3 ZK 15 s | 4 | Rzad. |\n| Garota | 2 s | 1 s | 0 | Rzad. |\n| Tłuk | 2 s | 1 s | 0 | Rzad. |\n| Kolczasta rękawica | 3 ZK 8 s | 2 ZK | 1 | Ogr. |\n| Zamykana rękawica | 1 ZK 14 s | 1 ZK | 1 | Ogr. |\n| Obciążona sieć | 2 ZK 6 s | 1 ZK 10 s | 1 | Rzad. |\n| Łapacz | 2 ZK 6 s | 2 ZK | 3 | Rzad. |\n| Partyzana / glewia | 1 ZK 12 s | 2 ZK | 3 | Ogr. |\n| Sierpak | 1 ZK 2 s | 2 ZK | 3 | Ogr. |\n| Szydło | 1 ZK 12 s | 2 ZK | 2 | Ogr. |\n| Topór drzewcowy | 2 ZK 6 s | 2 ZK | 3 | Ogr. |\n| Flamberg | 51 ZK | 30 ZK | 3 | Egz. |\n| Nadziak dwuręczny | 1 ZK 8 s | 9 s | 3 | Pow. |\n| Krasnoludzki topór | 1 ZK 14 s | 1 ZK | 1 | Pow. |\n| Krasnoludzki młot bojowy | 1 ZK 14 s | 1 ZK | 1 | Pow. |\n| Wirujące ostrza śmierci | 5 ZK 13 s | 5 ZK | 2 | Rzad. |\n| Krasnoludzki wielki topór | 3 ZK 8 s | 4 ZK | 3 | Pow. |\n| Krasnoludzki wielki młot | 3 ZK 1 s | 4 ZK | 3 | Pow. |\n| Krasnoludzki kilof | 1 ZK 14 s | 1 ZK | 3 | Pow. |\n| Wielki miecz Hoetha | 2280 ZK | 2000 ZK | 2 | Egz. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-bron-biala"]
+  },
+  {
+    "id": "skarbiec-cennik-bron-zasiegowa",
+    "title": "Cennik Skarbca: Broń zasięgowa [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-bron-zasiegowa",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Krótki łuk | 1 ZK 14 s | 3 ZK | 1 | Pow. |\n| Łuk | 2 ZK | 4 ZK | 2 | Pow. |\n| Łuk długi | 2 ZK 15 s | 5 ZK | 3 | Ogr. |\n| Łuk elfi | 13 ZK 15 s | 10 ZK | 2 | Egz. |\n| Kusza | 4 ZK | 5 ZK | 2 | Pow. |\n| Ciężka kusza | 6 ZK | 7 ZK | 3 | Rzad. |\n| Kusza pistoletowa | 5 ZK 16 s | 6 ZK | 0 | Ogr. |\n| Rusznica | 6 ZK | 4 ZK | 2 | Ogr. |\n| Garłacz | 6 ZK | 2 ZK | 1 | Ogr. |\n| Muszkiet (kaliwer) | 14 ZK | 7 ZK | 2 | Ogr. |\n| Muszkiet hochlandzki | 200 ZK | 100 ZK | 3 | Egz. |\n| Pistolet | 20 ZK | 8 ZK | 0 | Rzad. |\n| Pieprzniczka | 30 ZK | 12 ZK | 1 | Rzad. |\n| Rusznica samopowtarzalna | 40 ZK | 10 ZK | 3 | Rzad. |\n| Pistolet samopowtarzalny | 50 ZK | 15 ZK | 1 | Rzad. |\n| Bomba | 6 ZK | 3 ZK | 0 | Rzad. |\n| Ładunek zapalający | 2 ZK | 1 ZK | 0 | Ogr. |\n| Proca | 2 s | 1 s | 0 | Pow. |\n| Proca drzewcowa | 5 s | 4 s | 2 | Ogr. |\n| Oszczep | 14 s | 10 s 6 p | 1 | Ogr. |\n| Nóż do rzucania | 7 s | 18 s | 0 | Pow. |\n| Topór do rzucania | 16 s | 1 ZK | 1 | Pow. |\n| Strzałka | 2 s 6 p | 2 s | 0 | Ogr. |\n| Bolas | 7 s | 10 s | 0 | Rzad. |\n| Arkan | 12 s | 6 s | 0 | Pow. |\n| Bicz | 9 s | 5 s | 0 | Pow. |\n| Arkebuz | 6 ZK | 5 ZK | 3 | Egz. |\n| Rusznica lontowa | 4 ZK | 2 ZK | 2 | Rzad. |\n| Rusznica dwulufowa | 14 ZK | 7 ZK | 3 | Egz. |\n| Garłacz lontowy | 3 ZK | 1 ZK | 1 | Rzad. |\n| Gryfia łapa | 50 ZK | 20 ZK | 1 | Egz. |\n| Halabarda pistoletowa | 30 ZK | 10 ZK | 3 | Egz. |\n| Topór pistoletowy | 24 ZK | 8 ZK | 1 | Egz. |\n| Laska pistoletowa | 40 ZK | 15 ZK | 1 | Egz. |\n| Moździerz ręczny | 100 ZK | 50 ZK | 3 | Egz. |\n| Krasnoludzka kusza | 4 ZK | 5 ZK | 2 | Pow. |\n| Krasnoludzka hakownica | 7 ZK 4 s | 6 ZK | 2 | Rzad. |\n| Krasnoludzki pistolet | 30 ZK | 12 ZK | 0 | Rzad. |\n| Krasnoludzki topór do rzucania | 16 s | 1 ZK | 1 | Pow. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-bron-zasiegowa"]
+  },
+  {
+    "id": "skarbiec-cennik-amunicja",
+    "title": "Cennik Skarbca: Amunicja [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-amunicja",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Strzała (12) | 10 s | 5 s | 0 | Pow. |\n| Bełt (12) | 10 s | 5 s | 0 | Pow. |\n| Strzała elfia (1) | 16 s | 6 s | 0 | Egz. |\n| Śrut i proch (12) | 7 s | 3 s 3 p | 0 | Pow. |\n| Pocisk i proch (12) | 7 s | 3 s 3 p | 0 | Pow. |\n| Improwizowany śrut i proch (1) | 6 p | 3 p | 0 | Pow. |\n| Pocisk ołowiany (12) | 1 s | 4 p | 0 | Pow. |\n| Pocisk kamienny (12) | 4 p | 2 p | 0 | Pow. |\n| Strzała przebijająca (12) | 14 s | 8 s | 0 | Ogr. |\n| Strzała ząbkowana (12) | 14 s | 8 s | 0 | Ogr. |\n| Patron (12) | 11 s | 5 s | 0 | Ogr. |\n| Precyzyjny pocisk i proch | 10 s | 3 s | 0 | Pow. |\n| Szmelc i proch (12) | 6 s 6 p | 2 s | 0 | Pow. |\n| Duży pocisk i proch (12) | 2 ZK | 1 ZK | 0 | Ogr. |\n| Nasączony Aqshy proch (12) | 3 ZK | 1 ZK | 0 | Egz. |\n| Pocisk hakowy (1) | 7 ZK | 2 ZK | 1 | Ogr. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-amunicja"]
+  },
+  {
+    "id": "skarbiec-cennik-pancerze",
+    "title": "Cennik Skarbca: Pancerze [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-pancerze",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Skórzana kurta | 1 ZK 13 s | 12 s | 1 | Pow. |\n| Skórzany kaftan | 1 ZK 10 s | 10 s | 1 | Pow. |\n| Skórzane nogawice | 1 ZK 13 s | 14 s | 1 | Pow. |\n| Skórzany hełm | 15 s | 8 s | 0 | Pow. |\n| Kolet | 2 ZK 5 s | 18 s | 2 | Ogr. |\n| Kolczuga | 20 ZK | 3 ZK | 3 | Pow. |\n| Kaftan kolczy | 12 ZK | 2 ZK | 2 | Ogr. |\n| Nogawice kolcze | 12 ZK | 2 ZK | 3 | Ogr. |\n| Czepiec kolczy | 6 ZK | 1 ZK | 2 | Ogr. |\n| Hełm otwarty (morion) | 1 ZK 4 s | 2 ZK | 1 | Pow. |\n| Hełm zamknięty | 16 ZK | 3 ZK | 2 | Rzad. |\n| Napierśnik | 28 ZK | 10 ZK | 3 | Ogr. |\n| Naramienniki | 24 ZK | 8 ZK | 3 | Rzad. |\n| Nagolenniki płytowe | 28 ZK | 10 ZK | 3 | Rzad. |\n| PEŁNA PŁYTÓWKA (4 elementy) | 96 ZK | 31 ZK | 11 | Rzad. |\n| Półzbroja municyjna (napierśnik + morion) | 14 ZK 10 s | — | 4 | Ogr. |\n| Zbroja mistrzowska na miarę (Mediolan, Norymberga) | 380 ZK | — | 11 | Egz. |\n| Lekki pancerz (opcja) | 5 ZK | 2 ZK | 1 | Pow. |\n| Średni pancerz (opcja) | 16 ZK | 5 ZK | 5 | Ogr. |\n| Ciężki pancerz (opcja) | 96 ZK | 30 ZK | 6 | Rzad. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-pancerze"]
+  },
+  {
+    "id": "skarbiec-cennik-zwierzeta",
+    "title": "Cennik Skarbca: Zwierzęta i pojazdy [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-zwierzeta-pojazdy",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Kurczak | 1 s 6 p | 5 p | 1 | Pow. |\n| Gołąb pocztowy | 5 s | 3 s | 1 | Ogr. |\n| Robaki (6) | 1 p | 1 p | 0 | Pow. |\n| Owca / baran | 18 s | — | — | Pow. |\n| Świnia | 3 ZK | — | — | Pow. |\n| Krowa | 5 ZK | — | — | Pow. |\n| Wół | 6 ZK | — | — | Pow. |\n| Pies myśliwski | 3 ZK | 2 ZK | — | Rzad. |\n| Małpa | 15 ZK | 10 ZK | 2 | Rzad. |\n| Muł | 12 ZK | 5 ZK | — | Pow. |\n| Kucyk | 10 ZK | 10 ZK | — | Pow. |\n| Koń pociągowy | 15 ZK | 4 ZK | — | Pow. |\n| Koń wierzchowy | 38 ZK | 15 ZK | — | Pow. |\n| Lekki koń bojowy | 262 ZK 10 s | 70 ZK | — | Ogr. |\n| Rumak | 825 ZK | 230 ZK | — | Rzad. |\n| Uprząż z siodłem | 7 ZK 10 s | 6 ZK | 4 | Pow. |\n| Obroża i smycz dla psa | 2 s 6 p | 1 s 7 p | 0 | Pow. |\n| Furmanka | 6 ZK | 20 ZK | — | Pow. |\n| Wóz | 18 ZK | 75 ZK | — | Pow. |\n| Powóz | 150 ZK | 150 ZK | — | Rzad. |\n| Łódka dłubanka | 6 ZK | 2 ZK | 6 | Ogr. |\n| Łódź wiosłowa | 18 ZK | 6 ZK | — | Ogr. |\n| Barka rzeczna | 225 ZK | 225 ZK | — | Rzad. |\n| Gęś | 2 s 6 p | — | — | Pow. |\n| Kapłon | 3 s | — | — | Pow. |\n| Cielę | 1 ZK | — | — | Pow. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-zwierzeta"]
+  },
+  {
+    "id": "skarbiec-cennik-jedzenie",
+    "title": "Cennik Skarbca: Jedzenie, picie, nocleg [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-jedzenie-nocleg",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Prowiant na 1 dzień | 2 s | 2 s | 0 | Pow. |\n| Ciepły posiłek w gospodzie | 1 s | 1 s | 0 | Pow. |\n| Jedzenie na zimno na 1 dzień | 10 p | 10 p | 1 | Pow. |\n| Nocleg w stajni (na sianie) | 4 p | — | — | Pow. |\n| Wspólna izba na 1 noc (ława albo podłoga) | 10 p | 10 p | — | Pow. |\n| Prywatny pokój na 1 noc | 3 s | 10 s | — | Pow. |\n| Stajnia dla konia na 1 noc (z obrokiem) | 1 s 8 p | 10 p | — | Pow. |\n| Pół litra piwa | 3 p | 3 p | 0 | Pow. |\n| Pół litra mocnego trunku | 2 s | 2 s | 0 | Pow. |\n| Kielich wina | 6 p | 1 p | 0 | Pow. |\n| Butelka wina | 5 s 6 p | 10 p | 0 | Pow. |\n| Beczułka piwa (10 l) | 3 s | 3 s | 2 | Pow. |\n| Pół litra Piwa Bugmana | 1 s 6 p | 9 p | 0 | Rzad. |\n| Prowiant wojskowy na 1 tydzień | 10 s | — | — | Pow. |\n| Pieprz (funt, 0,4 kg) | 1 ZK 4 s | — | — | Pow. |\n| Cynamon (funt) | 4 ZK 4 s | — | — | Pow. |\n| Szafran (funt) | 10 ZK 10 s | — | — | Pow. |\n| Goździki (kamień) | 3 ZK 1 s | — | — | Pow. |\n| Cukier (kamień) | 9 ZK 3 s | — | — | Pow. |\n| Ryż (kamień) | 2 ZK 13 s | — | — | Pow. |\n| Migdały (kamień) | 6 ZK 4 s | — | — | Pow. |\n| Rodzynki (kamień) | 4 ZK 4 s | — | — | Pow. |\n| Śledzie (beczka) | 11 ZK 10 s | — | — | Pow. |\n| Masło (garniec, 3,77 l) | 2 ZK 4 s | — | — | Pow. |\n| Sery (kopa = 60 szt.) | 1 ZK 9 s | — | — | Pow. |\n| Jaja (kopa = 60 szt.) | 4 s 6 p | — | — | Pow. |\n| Żyto (ćwiertnia) | 1 ZK 2 s | — | — | Pow. |\n| Pszenica (ćwiertnia) | 1 ZK 15 s | — | — | Pow. |\n| Jęczmień (ćwiertnia) | 1 ZK 1 s | — | — | Pow. |\n| Owies (ćwiertnia) – obrok | 11 s | — | — | Pow. |\n| Groch (korzec, 43,7 l) | 9 s | — | — | Pow. |\n| Chleb żytni (bochenek) | 2 p | — | — | Pow. |\n| Mięso (kg) | 1 s 6 p | — | — | Pow. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-jedzenie"]
+  },
+  {
+    "id": "skarbiec-cennik-czynsze",
+    "title": "Cennik Skarbca: Czynsze i mieszkanie [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-czynsze",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca).\n\n| Pozycja | Cena |\n|---|---|\n| Kąt w izbie czeladnej / tydzień | 2 s |\n| Kąt w izbie czeladnej / miesiąc | 7 s |\n| Izba na poddaszu / miesiąc | 10 s |\n| Izba w kamienicy / miesiąc | 1 ZK 8 s |\n| Izba w kamienicy / rok | 15 ZK |\n| Mieszkanie mieszczańskie (2–3 izby) / miesiąc | 2 ZK 2 s |\n| Mieszkanie mieszczańskie / rok | 22 ZK |\n| Dom mistrza z warsztatem / rok | 45 ZK |\n| Kamienica kupiecka / rok | 110 ZK |\n| Kupno: prosty dom | 120 ZK |\n| Kupno: dom rzemieślnika | 320 ZK |\n| Kupno: kamienica patrycjuszowska | 3600 ZK |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-czynsze"]
+  },
+  {
+    "id": "skarbiec-cennik-ubranie",
+    "title": "Cennik Skarbca: Ubranie i dodatki [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-ubranie",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Ubranie | 2 ZK 2 s | 6 s | 1 | Pow. |\n| Buty | 18 s | 5 s | 0 | Pow. |\n| Wysokie buty | 1 ZK 10 s | 5 s | 1 | Pow. |\n| Płaszcz | 1 ZK 19 s | 10 s | 1 | Pow. |\n| Opończa | 2 ZK 14 s | 18 s | 1 | Pow. |\n| Kapelusz | 10 s 6 p | 4 s | 0 | Pow. |\n| Kaptur lub maska | 10 s | 5 s | 0 | Pow. |\n| Rękawiczki | 9 s | 4 s | 0 | Pow. |\n| Szata | 4 ZK 10 s | 2 ZK | 1 | Pow. |\n| Mundur | 3 ZK | 1 ZK 2 s | 1 | Ogr. |\n| Kostium | 3 ZK | 1 ZK | 1 | Ogr. |\n| Strój dworski | 45 ZK | 12 ZK | 1 | Ogr. |\n| Strój ceremonialny (aksamit, złotogłów, futra) | 330 ZK | — | 1 | Rzad. |\n| Laska | 6 ZK | 3 ZK | 1 | Pow. |\n| Berło | 15 ZK | 8 ZK | 1 | Rzad. |\n| Sygnet | 10 ZK | 5 ZK | 0 | Rzad. |\n| Pierścień srebrny | 1 ZK | — | 0 | Pow. |\n| Pierścień złoty | 10 ZK | — | 0 | Pow. |\n| Pierścień z klejnotem | 45 ZK | — | 0 | Pow. |\n| Symbol religijny | 12 s | 6 s 8 p | 0 | Pow. |\n| Amulet | 5 p | 2 p | 0 | Pow. |\n| Perfumy | 1 ZK 10 s | 10 s | 0 | Pow. |\n| Puder do twarzy | 1 ZK 3 s | 10 s | 0 | Pow. |\n| Zapinki (6) | 1 ZK 10 s | 10 s | 0 | Ogr. |\n| Tatuaż | 6 s | 4 s | 0 | Ogr. |\n| Jedwabna bielizna | 3 ZK | 1 ZK | — | Rzad. |\n| Focza skóra | 4 ZK 10 s | 1 ZK 10 s | — | Ogr. |\n| Sukno cienkie, importowane (łokieć) | 1 ZK 15 s | — | — | Pow. |\n| Płótno (łokieć) | 1 s 6 p | — | — | Pow. |\n| Sukno szare, samodział (łokieć) | 6 s | — | — | Pow. |\n| Płótno zgrzebne, konopne (łokieć) | 8 p | — | — | Pow. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-ubranie"]
+  },
+  {
+    "id": "skarbiec-cennik-narzedzia",
+    "title": "Cennik Skarbca: Narzędzia i zestawy [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-narzedzia",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Narzędzia Pracy | 7 ZK 4 s | 3 ZK | 1 | Rzad. |\n| Warsztat | 320 ZK | 80 ZK | nie do noszenia | Egz. |\n| Sierp | 3 s 6 p | 1 ZK | 1 | Pow. |\n| Motyka | 1 s 10 p | 4 s | 2 | Pow. |\n| Grabie | 1 s 2 p | 4 s 6 p | 2 | Pow. |\n| Szpadel | 1 s 10 p | 8 s | 2 | Pow. |\n| Kilof | 12 s | 18 s | 1 | Ogr. |\n| Młotek | 3 s 6 p | 3 s | 0 | Pow. |\n| Piła | 9 s 6 p | 6 s | 1 | Pow. |\n| Dłuto | 5 s | 4 s 2 p | 0 | Pow. |\n| Gwoździe (12) | 4 p | 2 p | 0 | Pow. |\n| Łom | 5 s | 2 s 6 p | 1 | Pow. |\n| Drąg (3 m) | 2 s 6 p | 8 s | 3 | Pow. |\n| Bosak | 7 s | 6 s | 0 | Pow. |\n| Lina, 10 metrów | 12 s | 8 s 4 p | 1 | Pow. |\n| Kotwiczka | 1 ZK 16 s | 1 ZK 10 s | 1 | Ogr. |\n| Wiadro | 3 s 6 p | 2 s 6 p | 1 | Pow. |\n| Miotła | 1 s | 10 p | 2 | Pow. |\n| Mop | 1 s 2 p | 1 s | 2 | Pow. |\n| Szczotka do podłogi | 1 s 10 p | 1 s 6 p | 0 | Pow. |\n| Kociołek do gotowania | 1 ZK 4 s | 8 s | 1 | Pow. |\n| Patelnia | 18 s | 7 s 6 p | 1 | Pow. |\n| Miska | 1 s 2 p | 1 s | 0 | Pow. |\n| Talerz | 1 s 2 p | 1 s | 0 | Pow. |\n| Kubek | 10 p | 8 p | 0 | Pow. |\n| Kufel cynowy | 9 s 6 p | 4 s | 0 | Pow. |\n| Sztućce | 7 s | 3 s 6 p | 0 | Pow. |\n| Moździerz z tłuczkiem | 17 s | 14 s | 0 | Pow. |\n| Wytrychy | 1 ZK 4 s | 15 s | 0 | Ogr. |\n| Kajdany | 1 ZK 4 s | 18 s | 0 | Ogr. |\n| Stalowe szczypce | 12 s | 16 s | 0 | Pow. |\n| Haczyki na ryby (12) | 1 s 2 p | 1 s | 0 | Pow. |\n| Sidła na zwierzęta | 3 s 6 p | 2 s 6 p | 1 | Pow. |\n| Kule | 3 s 6 p | 3 s | 2 | Pow. |\n| Klucz | 2 s 6 p | 1 s | 0 | Pow. |\n| Kołek | 7 p | 1 s | 0 | Pow. |\n| Liczydło | 6 s | 3 s 4 p | 0 | Ogr. |\n| Grzebień | 1 s 2 p | 10 p | 0 | Pow. |\n| Pinceta | 1 s 2 p | 1 s | 0 | Ogr. |\n| Pióro do pisania | 5 p | 3 s | 0 | Pow. |\n| Pędzel do malowania | 5 s | 4 s | 0 | Pow. |\n| Grawerowana pieczęć | 8 ZK | 5 ZK | 0 | Ogr. |\n| Młotek sędziego | 6 s | 1 ZK | 0 | Ogr. |\n| Soczewki do czytania | 2 ZK 8 s | 3 ZK | 0 | Rzad. |\n| Teleskop | 18 ZK | 5 ZK | 0 | Rzad. |\n| Zestaw do pisania | 2 ZK 8 s | 2 ZK | 0 | Ogr. |\n| Zestaw do charakteryzacji | 18 s | 6 s 6 p | 0 | Ogr. |\n| Zestaw na zatrucia | 4 ZK 16 s | 3 ZK | 0 | Ogr. |\n| Oselka | 3 s | 2 s 6 p | — | Pow. |\n| Bandolier | 9 s 6 p | 6 s | — | Ogr. |\n| Cięciwa | 5 s | 4 s | — | Pow. |\n| Lont prochowy (1 m) | 4 p | 2 p | — | Ogr. |\n| Kompas | 2 ZK 8 s | 10 s | — | Rzad. |\n| Teodolit | 14 ZK 10 s | 6 ZK | — | Rzad. |\n| Strusie pióro | 12 s | 3 s | — | Rzad. |\n| Lusterko ręczne | 1 ZK 12 s | 1 ZK 1 s 6 p | 0 | Egz. |\n| Narzędzie do czyszczenia uszu | 2 s 6 p | 2 s | 0 | Ogr. |\n| Siekiera | 4 s | — | — | Pow. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-narzedzia"]
+  },
+  {
+    "id": "skarbiec-cennik-ksiegi",
+    "title": "Cennik Skarbca: Księgi i dokumenty [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-ksiegi",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania. ⚠ – nielegalne.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Arkusz pergaminu | 1 s 2 p | 1 s | 0 | Pow. |\n| Broszura | 7 p | 1 s | 0 | Pow. |\n| Dokument prawny | 5 s | 3 s | 0 | Pow. |\n| Księga, religia | 5 ZK | 1 ZK | 1 | Pow. |\n| Księga, inżynieria | 12 ZK | 3 ZK | 1 | Ogr. |\n| Księga, sztuka | 20 ZK | 5 ZK | 1 | Ogr. |\n| Księga, aptekarstwo | 30 ZK | 8 ZK | 1 | Ogr. |\n| Księga, kryptografia | 30 ZK | 8 ZK | 1 | Egz. |\n| Księga, medycyna | 60 ZK | 15 ZK | 1 | Rzad. |\n| Księga, prawo | 60 ZK | 15 ZK | 1 | Rzad. |\n| ⚠ Księga, magia | 120 ZK | 20 ZK | 1 | Egz. |\n| Mapa | 12 ZK | 3 ZK | 0 | Ogr. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-ksiegi"]
+  },
+  {
+    "id": "skarbiec-cennik-ziola",
+    "title": "Cennik Skarbca: Zioła, mikstury, narkotyki [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-narkotyki-ziola",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania. ⚠ – nielegalne.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Mikstura lecznicza | 1 ZK 10 s | 10 s | 0 | Ogr. |\n| Kataplazm leczniczy | 1 ZK 4 s | 12 s | 0 | Pow. |\n| Eliksir żywotności | 2 ZK | 18 s | 0 | Ogr. |\n| Salwort | 12 s | 12 s | 0 | Pow. |\n| Tonik na trawienie | 6 s | 3 s | 0 | Pow. |\n| Fakstoryl | 1 ZK | 15 s | 0 | Egz. |\n| ⚠ Nocny cień | 3 ZK | 3 ZK | 0 | Rzad. |\n| Ziemny korzeń | 5 ZK | 5 ZK | 0 | Ogr. |\n| ⚠ Dziwnokorzeń | 4 s | 4 s | 0 | Rzad. |\n| ⚠ Rozkosz Ranalda | 2 ZK | 18 s | 0 | Ogr. |\n| ⚠ Korzeń mandragory | 1 ZK | 1 ZK | 0 | Rzad. |\n| Pluja | 1 ZK 5 s | 1 ZK 5 s | 0 | Rzad. |\n| ⚠ Księżycowy kwiat | 6 ZK | 5 ZK | 0 | Ogr. |\n| ⚠ Grzybki Szalonego Kapelusznika | 5 ZK | 5 ZK | 0 | Egz. |\n| ⚠ Czarny lotos | 30 ZK | 20 ZK | 0 | Egz. |\n| ⚠ Sercobój | 120 ZK | 40 ZK | 0 | Egz. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-ziola"]
+  },
+  {
+    "id": "skarbiec-cennik-rozne",
+    "title": "Cennik Skarbca: Wyposażenie różne [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-rozne",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Świece (tuzin) | 2 s 6 p | 1 s | 0 | Pow. |\n| Zapałka | 1 p | 1 p | 0 | Pow. |\n| Lampa oliwna | 3 s 6 p | 2 s | 0 | Pow. |\n| Latarnia | 18 s | 12 s | 1 | Pow. |\n| Lampa sztormowa | 1 ZK 16 s | 1 ZK | 1 | Ogr. |\n| Lampa Davricha | 4 ZK 16 s | 2 ZK | 1 | Rzad. |\n| Koc | 1 ZK 4 s | 8 p | 0 | Pow. |\n| Zwijane posłanie | 1 ZK 12 s | 6 s | 1 | Pow. |\n| Namiot | 3 ZK 12 s | 12 s | 2 | Ogr. |\n| Płócienna plandeka | 1 ZK 10 s | 8 s | 1 | Pow. |\n| Pudełko na hubkę i krzesiwo | 6 s | 4 s 2 p | 0 | Pow. |\n| Kości do gry | 1 s 2 p | 10 p | 0 | Pow. |\n| Talia kart | 2 s 6 p | 1 s | 0 | Pow. |\n| Instrument | 4 ZK 16 s | 2 ZK | 1 | Rzad. |\n| Bandaż | 7 p | 4 p | 0 | Pow. |\n| Kreda / węgiel do rysowania | 7 p | 10 p | 0 | Pow. |\n| Szmaty | 1 p | 1 p | 0 | Pow. |\n| Lalka | 2 s 6 p | 2 s | 0 | Pow. |\n| Piłka | 6 p | 5 p | 0 | Pow. |\n| Afisz | 7 p | 1 s | 2 | Pow. |\n| Fajka i tytoń | 6 s | 3 s 4 p | 0 | Ogr. |\n| Beczka (145 l) | 9 s 6 p | 8 s | 6 | Pow. |\n| Beczułka (45 l) | 3 s 6 p | 3 s | 2 | Pow. |\n| Bukłak | 3 s 6 p | 1 s 8 p | 1 | Pow. |\n| Butelka | 3 s 6 p | 5 s | 0 | Pow. |\n| Dzban | 3 s 6 p | 3 s 2 p | 1 | Pow. |\n| Plecak | 9 s 6 p | 4 s 10 p | 2 | Pow. |\n| Sakiewka | 1 s 2 p | 4 p | 0 | Pow. |\n| Duży worek | 3 s 6 p | 1 s 6 p | 3 | Pow. |\n| Worek | 1 s 10 p | 1 s | 2 | Pow. |\n| Torba na ramię | 2 s 6 p | 1 s | 1 | Pow. |\n| Juki | 1 ZK 10 s | 18 s | 4 | Pow. |\n| Tuba na zwoje | 7 s | 16 s | 0 | Ogr. |\n| Oliwa (litr) | 11 s | — | — | Pow. |\n| Świeca woskowa (sztuka) | 4 s | — | — | Pow. |\n| Prześcieradło | 12 s | — | — | Pow. |\n| Siennik | 4 s | — | — | Pow. |\n| Ręcznik | 8 s 6 p | — | — | Pow. |\n| Olej do lampy, rzepakowy albo tran (litr) | 2 s | — | — | Pow. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-rozne"]
+  },
+  {
+    "id": "skarbiec-cennik-protezy",
+    "title": "Cennik Skarbca: Protezy [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-protezy",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca). Kolumna „Podręcznik” dla porównania.\n\n| Przedmiot | Cena | Podręcznik | Obc. | Dost. |\n|---|---|---|---|---|\n| Hak | 7 s | 3 s 4 p | 1 | Pow. |\n| Opaska na oko | 1 s 2 p | 6 p | 0 | Pow. |\n| Drewniane zęby | 1 ZK 4 s | 10 s | 0 | Rzad. |\n| Sztuczna noga | 1 ZK 16 s | 16 s | 2 | Ogr. |\n| Sztuczne oko | 2 ZK 8 s | 1 ZK | 0 | Rzad. |\n| Złoty nos | 2 ZK 8 s | 18 s | 0 | Ogr. |\n| Cud inżynierii | 72 ZK | 20 ZK | 1 | Egz. |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-protezy"]
+  },
+  {
+    "id": "skarbiec-cennik-najmici",
+    "title": "Cennik Skarbca: Najmici i usługi (za tydzień) [dom]",
+    "category": "zakupy",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "cennik-najmici",
+    "tags": ["ceny", "zakupy", "cennik", "zasady domowe"],
+    "summary": "Ceny wytwórcy; kupiec dolicza swoje (wpis o cenie u kupca).\n\n| Pozycja | Cena |\n|---|---|\n| Robotnik niewykwalifikowany | 14 s |\n| Czeladnik | 1 ZK 3 s |\n| Mistrz rzemiosła | 2 ZK 15 s |\n| Tragarz | 14 s |\n| Miejscowy zwiadowca | 14 s |\n| Skryba | 2 ZK |\n| Prawnik | 3 ZK 12 s |\n| Doświadczony najemnik | 3 ZK |\n| Doktor (jedna wizyta) | 5 s |\n| Doktor (na tydzień) | 5 ZK |\n| Wpis ucznia do cechu | 1 ZK |\n| Wykup licencji cechowej | 15 ZK |\n\n*Źródło: Skarbiec Imperium, dane z 2026-11-03.*",
+    "refs": [
+
+    ],
+    "see": ["skarbiec-cena-u-kupca", "kmg-cennik-najmici"]
+  },
+  {
+    "id": "generator-wampir-przemiana",
+    "title": "Przemiana człowieka w wampira – premie do Cech (Generator BN) [dom]",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "status": "dom",
+    "topic": "wampiry-przemiana-premie",
+    "tags": ["wampiry", "zasady domowe"],
+    "summary": "Wartości ustalone przez MG, wyższe niż w dodatku o wampirach:\n\n| Linia | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Szybkość |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Von Carstein | +25 | – | +20 | +10 | +20 | +20 | +10 | – | +20 | +10 | +2 |\n| Lahmianin | +20 | – | +10 | +10 | +30 | +20 | – | – | +20 | +20 | +2 |\n| Krwawy Smok | +30 | – | +20 | +20 | +10 | +20 | +10 | – | +20 | – | +2 |\n| Nekrarcha | +10 | – | +20 | +20 | +20 | – | +20 | +30 | +30 | −20 | +2 |\n| Strigoi | +20 | – | +30 | +20 | +20 | +30 | +10 | – | +20 | −20 | +2 |\n| Niezależny | +10 | – | +10 | +10 | +10 | +10 | +10 | – | +20 | – | +1 |\n\nReszta przemiany (Dary Krwi, Cechy Stworzeń, Test Opanowania przy SW poniżej 30) jak w dodatku. Przeznaczenie −1 i Bohater +1 znoszą się, bo w zasadach domowych to jedna pula (HR-027).\n\n*Źródło: Generator BN.*",
+    "refs": [
+
+    ],
+    "see": ["wampiry-krwawy-pocalunek-przemiana", "kmg-hr-027"]
+  },
+  {
+    "id": "generator-cecha-czempion",
+    "title": "Czempion – koszt 1 Przewagi (Generator BN) [dom]",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "status": "dom",
+    "topic": "cecha-stworzenia-czempion",
+    "tags": ["przewaga", "zasady domowe"],
+    "summary": "Gdy stworzenie wygra Test Przeciwstawny w obronie w walce wręcz, może zadać Obrażenia, jakby to ono atakowało. **Za każdym razem kosztuje to 1 Przewagę**, bez limitu na Rundę. Cecha nie ma stopni.\n\nPodręcznik nie podaje kosztu.\n\n*Źródło: Generator BN.*",
+    "refs": [
+
+    ],
+    "see": ["cecha-stworzenia-czempion"]
+  },
+  {
+    "id": "generator-cecha-suche-kosci",
+    "title": "Suche Kości (Generator BN) [dom]",
+    "category": "bestiariusz",
+    "kind": "cecha-stworzenia",
+    "status": "dom",
+    "tags": ["nieumarli", "zasady domowe"],
+    "summary": "Broń nieobuchowa: **−2 Obrażenia za każdy poziom** cechy (najwyżej 4 poziomy). Broń obuchowa (buzdygan, młot, maczuga, kostur): **+2 Obrażenia**, bez względu na poziom. Ataki Magiczne zadają pełne Obrażenia.\n\n*Źródło: Generator BN.*",
+    "refs": [
+
+    ],
+    "see": []
+  },
+  {
+    "id": "generator-cechy-negatywne",
+    "title": "Negatywne Cechy Stworzeń (Generator BN) [dom]",
+    "category": "bestiariusz",
+    "kind": "tabela",
+    "status": "dom",
+    "tags": ["przeciwnicy", "zasady domowe"],
+    "summary": "Dla osobników słabszych od typowych; podręcznik ich nie ma.\n\n| Cecha | Modyfikatory |\n|---|---|\n| Słaby | S −10, Wt −10 |\n| Chorowity | Wt −10, SW −10 |\n| Powolny | Zw −10, Szybkość −1 |\n| Tępy | Int −20, I −10 |\n| Niezdarny | WW −10, US −10, Zr −10 |\n| Tchórzliwy | SW −20, WW −10 |\n| Niedorosły | WW −10, S −10, Wt −10 |\n\n*Źródło: Generator BN.*",
+    "refs": [
+
+    ],
+    "see": []
+  },
+  {
+    "id": "generator-runy-tymczasowe",
+    "title": "Runy tymczasowe (Generator BN) [dom]",
+    "category": "magia",
+    "kind": "zasada",
+    "status": "dom",
+    "tags": ["runy", "krasnoludy", "zasady domowe"],
+    "summary": "Przedmiot może mieć **1–3 zwykłe runy tymczasowe**, nigdy mistrzowskie. Każda gaśnie, gdy raz zadziała.\n\n*Źródło: Generator BN.*",
+    "refs": [
+
+    ],
+    "see": []
+  },
+  {
+    "id": "dom-odpornosc-psychiczna",
+    "title": "Odporność Psychiczna – próg Stresu [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-odpornosc-psychiczna",
+    "tags": ["stres", "zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Siły Woli" },
+    "summary": "**Próg Stresu rośnie o 1 za każde wykupienie** (próg = BInt + BSW + wykupienia). Dodatkowo raz na sesję za każde wykupienie, bez wydawania Punktu Szczęścia, wybierasz jedno:\n- usuwasz z siebie jeden Stan (jak za Punkt Szczęścia, HR-027);\n- do końca następnej Rundy ignorujesz efekty Psychologii;\n- nie otrzymujesz Punktów Stresu z jednego źródła.\n\nTalent nie zwiększa Szczęścia. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["kmg-hr-003", "kmg-hr-027"]
+  },
+  {
+    "id": "dom-mistrz-splatania",
+    "title": "Mistrz Splatania (Wiatr Magii) [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-mistrz-splatania",
+    "tags": ["magia", "splatanie magii", "zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Inicjatywy (na Wiatr Magii)", "Testy": "Splatanie Magii (wybrany Wiatr Magii)" },
+    "summary": "Jeśli w Akcji Splatania Magii zbierzesz dość mocy, by rzucić jedno ze swoich zaklęć, możesz od razu, jako **Darmową Akcję**, spróbować je rzucić. Maksimum liczysz osobno dla każdego Wiatru Magii.\n\nTalent z LAWhammera przyjęty do kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-mistrz-splatania"]
+  },
+  {
+    "id": "dom-przeblagujacy",
+    "title": "Przebłagujący [dom]",
+    "category": "talenty",
+    "kind": "talent",
+    "status": "dom",
+    "topic": "talent-przeblagujacy",
+    "tags": ["religia", "zasady domowe"],
+    "facts": { "Maksimum": "Bonus z Siły Woli", "Testy": "Modlitwa" },
+    "summary": "MG musi cię ostrzec, gdy zamierzasz zrobić coś, co ściągnie na ciebie niełaskę któregoś z bogów. Na odpowiedniej świętej ziemi możesz wykonać **Test Modlitwy**, by zrozumieć, dlaczego związane z nią bóstwo jest niezadowolone.\n\nTalent z LAWhammera (*Appeaser*) przyjęty do kampanii. To nie jest Pomocny z podręcznika. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": ["talent-law-pomocny"]
+  },
+  {
+    "id": "dom-zaklinanie-run",
+    "title": "Zaklinanie Run – Umiejętność [dom]",
+    "category": "umiejetnosci",
+    "kind": "umiejetnosc",
+    "status": "dom",
+    "tags": ["runy", "krasnoludy", "zasady domowe"],
+    "facts": { "Cecha": "Siła Woli" },
+    "summary": "Umiejętność Zaklinanie Run (Siła Woli) to **dodatek MG**: Podręcznik Gracza: Krasnoludy (s. 76) jej nie podaje. Zostaje w kampanii. Decyzja MG z 2026-12-26.",
+    "refs": [
+
+    ],
+    "see": []
+  }
+]

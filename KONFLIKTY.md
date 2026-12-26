@@ -84,6 +84,11 @@ _Brak._
 - [Modyfikacje podstawki] **Tajemne piętna Aqshy** – Wiatry Magii, s. 130 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Fanowskie] **Tajemne piętna Aqshy – tabela k100 (Arcane Marks)** – Arcane Marks, s. 2–4 (`Sources/4ed/Arcane-marks.pdf`)
 
+### cecha-stworzenia-czempion
+
+- [Homebrew [dom]] **Czempion – koszt 1 Przewagi (Generator BN) [dom]** – zasada domowa
+- [Podręcznik główny] **Czempion** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 338 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
 ### cecha-stworzenia-niestabilny
 
 - [Modyfikacje podstawki] **Niestabilny (Grupowa Przewaga)** – Pod Bronią, s. 135 (`Sources/4ed/WFRP_4_Pod_Bronia.pdf`)
@@ -170,6 +175,141 @@ _Brak._
 
 - [Modyfikacje podstawki] **Dostrojony do (Wiatr)** – Wiatry Magii, s. 186 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
 - [Oficjalne] **Dostrojony do Ulgu (talent)** – Ciężkie Dnie i Niespokojne Noce, s. 88 (`Sources/4ed/WFRP 4ed Ciezkie Dnie i Niespokojne Noce.pdf`)
+
+### dom-cena-u-kupca
+
+- [Homebrew [dom]] **Cena u kupca (Skarbiec) [dom]** – zasada domowa
+- [Homebrew [dom]] **HR-023/024 Ceny i handel w kampanii** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 26 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 27 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### zakupy-targowanie
+
+- [Homebrew [dom]] **Targowanie (Skarbiec) [dom]** – zasada domowa
+- [Homebrew [dom]] **HR-024 Targowanie w kampanii (Kompendium MG)** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Targowanie się i Wycena** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 291 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### zakupy-jakosc
+
+- [Homebrew [dom]] **Jakość wykonania – mnożniki ceny (Skarbiec) [dom]** – zasada domowa
+- [Podręcznik główny] **Jakość wykonania – Zalety i Wady przedmiotów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 291 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 292 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 292 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### zakupy-dostepnosc
+
+- [Homebrew [dom]] **Dostępność z metropolią (Skarbiec) [dom]** – zasada domowa
+- [Podręcznik główny] **Dostępność towarów** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 290 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 290 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 291 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### status-zarabianie
+
+- [Homebrew [dom]] **Zarobki, dochód ryzykowny i jałmużna (Skarbiec) [dom]** – zasada domowa
+- [Homebrew [dom]] **HR-021/024 Zarabianie w kampanii** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Zarabianie w trakcie gry** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 51–52 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **LAWhammer – Zarabianie i zarobki** – LAWhammer – Careers and Paths v3.3, s. 11–12 (`Sources/4ed/Lawhammer/LAWhammer - Careers and Paths - v3.3 (p1-12).pdf`)
+
+### status-utrzymanie
+
+- [Homebrew [dom]] **Utrzymanie Statusu (Skarbiec) [dom]** – zasada domowa
+- [Homebrew [dom]] **HR-024 Utrzymanie Statusu w kampanii** – Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+- [Podręcznik główny] **Utrzymywanie Statusu i koszty stylu życia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 51 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+
+### dom-status-profesji
+
+- [Homebrew [dom]] **Status profesji: Pozycja i Dochód (Skarbiec) [dom]** – zasada domowa
+- [Homebrew [dom]] **HR-024 Pozycja / Dochód i status profesji w kampanii** – Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 12 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### dom-magiczne-ceny
+
+- [Homebrew [dom]] **HR-026 Ceny magicznych przedmiotów wg cennika Skarbca [dom]** – zasada domowa
+- [Homebrew [dom]] **HR-026 Ceny magicznych przedmiotów** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 21 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 21 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-bron-biala
+
+- [Homebrew [dom]] **Cennik Skarbca: Broń biała [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Broń biała** – Kompendium MG, s. 28 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-bron-zasiegowa
+
+- [Homebrew [dom]] **Cennik Skarbca: Broń zasięgowa [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Broń zasięgowa** – Kompendium MG, s. 28 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-amunicja
+
+- [Homebrew [dom]] **Cennik Skarbca: Amunicja [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Amunicja** – Kompendium MG, s. 28 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-pancerze
+
+- [Homebrew [dom]] **Cennik Skarbca: Pancerze [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Pancerze** – Kompendium MG, s. 28 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-zwierzeta-pojazdy
+
+- [Homebrew [dom]] **Cennik Skarbca: Zwierzęta i pojazdy [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Zwierzęta i pojazdy** – Kompendium MG, s. 29 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-jedzenie-nocleg
+
+- [Homebrew [dom]] **Cennik Skarbca: Jedzenie, picie, nocleg [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Jedzenie, picie, nocleg** – Kompendium MG, s. 29 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-czynsze
+
+- [Homebrew [dom]] **Cennik Skarbca: Czynsze i mieszkanie [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Czynsze i mieszkanie** – Kompendium MG, s. 29 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-ubranie
+
+- [Homebrew [dom]] **Cennik Skarbca: Ubranie i dodatki [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Ubranie i dodatki** – Kompendium MG, s. 29 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-narzedzia
+
+- [Homebrew [dom]] **Cennik Skarbca: Narzędzia i zestawy [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Narzędzia i zestawy** – Kompendium MG, s. 29 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 30 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-ksiegi
+
+- [Homebrew [dom]] **Cennik Skarbca: Księgi i dokumenty [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Księgi i dokumenty** – Kompendium MG, s. 30 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-narkotyki-ziola
+
+- [Homebrew [dom]] **Cennik Skarbca: Zioła, mikstury, narkotyki [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Zioła, mikstury, narkotyki** – Kompendium MG, s. 30 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-rozne
+
+- [Homebrew [dom]] **Cennik Skarbca: Wyposażenie różne [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Wyposażenie różne** – Kompendium MG, s. 30 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-protezy
+
+- [Homebrew [dom]] **Cennik Skarbca: Protezy [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Protezy** – Kompendium MG, s. 30 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### cennik-najmici
+
+- [Homebrew [dom]] **Cennik Skarbca: Najmici i usługi (za tydzień) [dom]** – zasada domowa
+- [Homebrew [dom]] **Cennik kampanii: Najmici i usługi (za tydzień)** – Kompendium MG, s. 30 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
+
+### wampiry-przemiana-premie
+
+- [Homebrew [dom]] **Przemiana człowieka w wampira – premie do Cech (Generator BN) [dom]** – zasada domowa
+- [Fanowskie] **Krwawy Pocałunek – przemiana istniejących bohaterów w wampiry (AN)** – Wampiry PL, s. 13 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`); Wampiry PL, s. 14 (`Sources/4ed/Przetłumaczone_dodatki/Wampiry_Polaczone_WFRP4_PL-1.pdf`)
+
+### talent-odpornosc-psychiczna
+
+- [Homebrew [dom]] **Odporność Psychiczna – próg Stresu [dom]** – zasada domowa
+- [Podręcznik główny] **Odporność Psychiczna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Odporność Psychiczna (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-mistrz-splatania
+
+- [Homebrew [dom]] **Mistrz Splatania (Wiatr Magii) [dom]** – zasada domowa
+- [Fanowskie] **Mistrz Splatania (Specjalizacja) (LAWhammer)** – Talenty (LAWhammer) PL, s. 8 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
+
+### talent-przeblagujacy
+
+- [Homebrew [dom]] **Przebłagujący [dom]** – zasada domowa
+- [Fanowskie] **Przebłagujący (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### dpg-runotworstwo-wstep
 
@@ -1065,17 +1205,6 @@ _Brak._
 
 - [Homebrew [dom]] **HR-019 Inicjatywa losowa** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 2 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
 - [Podręcznik główny] **Rzuć na Inicjatywę! (losowa kolejność)** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 156 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-
-### status-zarabianie
-
-- [Homebrew [dom]] **HR-021/024 Zarabianie w kampanii** – Kompendium MG, s. 33 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Zarabianie w trakcie gry** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 51–52 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **LAWhammer – Zarabianie i zarobki** – LAWhammer – Careers and Paths v3.3, s. 11–12 (`Sources/4ed/Lawhammer/LAWhammer - Careers and Paths - v3.3 (p1-12).pdf`)
-
-### status-utrzymanie
-
-- [Homebrew [dom]] **HR-024 Pozycja / Dochód i status profesji w kampanii** – Kompendium MG, s. 11 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`); Kompendium MG, s. 12 (`Sources/4ed/Pomoce/Kompendium_MG.pdf`)
-- [Podręcznik główny] **Utrzymywanie Statusu i koszty stylu życia** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 51 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 
 ### rany-krytyczne
 
@@ -2262,11 +2391,6 @@ _Brak._
 - [Podręcznik główny] **Poliglota** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Poliglota (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
-### talent-pomocny
-
-- [Podręcznik główny] **Pomocny** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Pomocny (LAWhammer)** – Talenty (LAWhammer) PL, s. 12 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
-
 ### talent-porywajaca-gorliwosc
 
 - [Podręcznik główny] **Porywająca Gorliwość** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 140 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -2337,11 +2461,6 @@ _Brak._
 
 - [Podręcznik główny] **Silny Cios** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 142 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Silny Cios (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
-
-### talent-odpornosc-psychiczna
-
-- [Podręcznik główny] **Odporność Psychiczna** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 139 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Odporność Psychiczna (LAWhammer)** – Talenty (LAWhammer) PL, s. 15 (`Sources/4ed/Przetłumaczone_dodatki/Talenty_WFRP4_PL.pdf`)
 
 ### talent-skrocenie-dystansu
 
