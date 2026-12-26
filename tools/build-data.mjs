@@ -11,7 +11,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import { webcrypto as crypto, createHash } from "node:crypto";
-import { reflow, sliceSection } from "./text.mjs";
+import { reflow, sliceSection, stripFurniture } from "./text.mjs";
 import { tagNormalizer } from "./normalize-tags.mjs";
 import { parseReviewFile, renderReviewFile } from "./review-file.mjs";
 
@@ -190,7 +190,7 @@ if (haveCache) {
       const text = sliceSection(book.pages.slice(first, last + 1).join("\n"), r.from, r.to);
       if (text === null) { fail(`${e.id}: nie znaleziono "${r.from}" / "${r.to}" w ${r.src} s.${r.page}`); continue; }
       (entryOriginals[e.category] ??= {})[e.id] ??= [];
-      entryOriginals[e.category][e.id].push({ src: r.src, page: r.page, pageEnd: r.pageEnd, text: reflow(text) });
+      entryOriginals[e.category][e.id].push({ src: r.src, page: r.page, pageEnd: r.pageEnd, text: reflow(stripFurniture(text)) });
     }
   }
 }

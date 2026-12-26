@@ -15,6 +15,16 @@ export function stripHeaders(text) {
     .join("\n");
 }
 
+// Podpisy ilustracji i stopki stron, które wpadają w środek albo na koniec cytatu (Wampiry PL, Talenty LAW).
+const PAGE_FURNITURE = /licensed under\s+CC BY|NIEOFICJALNE ZASADY DOMOWE DO WFRP$|^Pobrano za darmo ze strony|^WAMPIRY$/;
+
+/** Usuwa z cytatu podpisy ilustracji, stopki stron i literę następnego działu; skleja słowa przeniesione znakiem „‐”. Pełny tekst książki zostaje bez zmian. */
+export function stripFurniture(text) {
+  return text.split("\n").filter((line) => !PAGE_FURNITURE.test(line.trim())).join("\n")
+    .replace(/‐\s*\n\s*(?:\d{1,3}\s*\n\s*)?(?=[a-ząćęłńóśźż])/g, "")
+    .replace(/\n\s*[ĆŁÓŚŹŻ]\s*$/, "");
+}
+
 const looksLikeHeading = (l) =>
   l.length > 0 && l.length <= 48 && !SENTENCE_END.test(l) && /^[A-ZĄĆĘŁŃÓŚŹŻ0-9•]/.test(l) && !/[,]$/.test(l);
 
