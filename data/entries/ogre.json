@@ -300,8 +300,8 @@
     "facts": { "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "WFRP jest elastyczne – MG może zmienić profesje, talenty i rzuty. Opcje łagodzące przewagę BG Rozmiaru Duży (pełne zasady Rozmiaru – podręcznik s. 341):\n- Żywotność (BS + 2×BWt) × 2, bez BSW;\n- bez Zalety Przebijająca za bycie o stopień większym od Średnich;\n- bez zasady Śmiertelnego Ciosu przy trafieniu celów Średnich;\n- istoty Średnie nie dostają automatycznie Strachu;\n- BG musi normalnie się wycofywać z walki wręcz z istotami Średnimi.\n\n**Zalety, które warto zachować:** przewaga w przeciwstawnych Testach S (i podobnych) z mniejszymi; premie do części Testów S (np. +20 zamiast Wymagającego) i Zastraszania – bandyta prędzej ucieknie przed ogrem niż przed krasnoludem; −2 PS dla przeciwników broniących się Walką Wręcz za każdy stopień Rozmiaru różnicy; Tupnięcie przeciw mniejszym i Cecha Ugryzienie.\n\n**Wady:** mniejszy przeciwnik ma +10 WW do trafienia; strzelający do dużego celu mają +20; surowsze kary do Skradania (ale skradanie nadal możliwe – wg MG); wozy, gospody, drzwi, sklepy i jaskinie dla mniejszych ras bywają za ciasne (kary np. do Powożenia).\n\n**Kultura i Status.** Status działa jak w podręczniku (s. 49–50), ale u ogrów „siła daje prawo”: najgrubszy jest najważniejszy. Ogr o wyższym BWt ma wobec chudszego ogra Status wyższy o Poziom i nie można mu się sprzeciwić; przy równym BWt porównaj Wt, przy równej – są równi. Nie dotyczy innych ras.",
     "refs": [
-      { "src": "ogre", "page": 6, "from": "Size Large Optional Rules" },
-      { "src": "ogre", "page": 6, "from": "Ogre Culture & Status" }
+      { "src": "ogre", "page": 6, "from": "Size Large Optional Rules", "to": "Ogre Hunger" },
+      { "src": "ogre", "page": 6, "from": "Ogre Culture & Status", "to": "Ogre Hunger" }
     ],
     "see": ["ogre-wstep", "ai2-ogr-rozmiar"]
   },
@@ -348,7 +348,7 @@
     "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Blood of the Fire God", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Krew Ognistej Gęby płynie w tobie jak rzeka magmy! Pełna odporność na Obrażenia od niemagicznego ognia (także zionięcia potworów); ignorujesz Stany Podpalenia. Kto lub co cię dotknie, zdaje Test Atletyki albo dostaje 1 Stan Podpalenia. Ale ataki wodą lub zimnem zadają ci podwójne Obrażenia, a kary w ulewie i śniegu są podwójne.",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Blood of the Fire God" }
+      { "src": "ogre", "page": 18, "from": "Blood of the Fire God", "to": "Been There, Done That" }
     ],
     "see": ["ogre-wstep", "ogre-rasa"]
   },
@@ -363,7 +363,7 @@
     "facts": { "Maks.": "2", "Testy": "–", "W źródle": "Been There, Done That", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Szybko przyswajasz nowe style walki. Raz na sesję, gdy nie zdasz Testu przy Szkoleniu nowego Talentu bojowego spoza profesji (podręcznik s. 200), możesz odwrócić wynik, jeśli da sukces. Kara przy Szkoleniu Talentu spoza profesji to tylko −10 zamiast −20; z dwoma poziomami – bez kary.",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Been There, Done That" }
+      { "src": "ogre", "page": 18, "from": "Been There, Done That", "to": "Cast-iron Stomach" }
     ],
     "see": ["ogre-wstep", "ogre-rasa"]
   },
@@ -378,7 +378,7 @@
     "facts": { "Maks.": "BWt", "Testy": "–", "W źródle": "Cast-iron Stomach", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Ciało stwardniało w nieprzebitą warstwę mięśni, kości i tłuszczu: +1 PP na korpusie za poziom; na 3. poziomie korpus ma Zaletę Nieprzebijalny. Tych PP nie można uszkodzić. Działa tylko bez pancerza na korpusie.",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Cast-iron Stomach" }
+      { "src": "ogre", "page": 18, "from": "Cast-iron Stomach", "to": "Extreme Girth" }
     ],
     "see": ["ogre-wstep", "ogre-rasa"]
   },
@@ -393,7 +393,7 @@
     "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Extreme Girth", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Jesteś szczytem ogrzej siły i potęgi! Cecha Duży: +10 S i Wt, −5 Zw (to nie Rozwinięcia). Jesteś jednak większym celem – strzelający do ciebie mają +30 zamiast +20.",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Extreme Girth" }
+      { "src": "ogre", "page": 18, "from": "Extreme Girth", "to": "Iron Gut" }
     ],
     "see": ["ogre-wstep", "ogre-rasa"]
   },
@@ -408,7 +408,7 @@
     "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Iron Gut", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Możesz jeść dosłownie wszystko – kamień, metal, drewno, ziemię – po zdanym Wymagającym (+0) Teście Odporności, do dwukrotności swojego Obc. dziennie. Ugryzienie zyskuje Zaletę Rąbiąca. Taki „posiłek” nie zaspokaja głodu – wartość odżywcza jest marna.",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Iron Gut" }
+      { "src": "ogre", "page": 18, "from": "Iron Gut", "to": "Fire in a Bottle" }
     ],
     "see": ["ogre-wstep", "ogre-rasa"]
   },
@@ -423,7 +423,7 @@
     "facts": { "Maks.": "1", "Testy": "Mocna Głowa", "W źródle": "Fire in a Bottle", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Ogr jest tak groźny jak to, co zje – i wypije! Akcją wypijasz całą ogrzą butelkę gorzały (Wymagający (+0) Test Mocnej Głowy) i wyrzygujesz ją jako płomienny oddech: od razu atak Zionięciem, jakbyś wydał 2 Przewagi na Cechę Zionięcie (podręcznik s. 338). Ogień; Obrażenia BWt + PS z Testu Mocnej Głowy.",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Fire in a Bottle" }
+      { "src": "ogre", "page": 18, "from": "Fire in a Bottle", "to": "Maw Chomp" }
     ],
     "see": ["ogre-wstep", "ogre-rasa"]
   },
@@ -438,7 +438,7 @@
     "facts": { "Maks.": "BS", "Testy": "Broń Biała (Bijatyka) przy Ugryzieniu", "W źródle": "Maw Chomp", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Szczęki jak u największych bestii Starego Świata: Ugryzienie +1 Obrażenie za poziom. Na 3. poziomie Trafienie Krytyczne Ugryzieniem leczy BS Ran.",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Maw Chomp" }
+      { "src": "ogre", "page": 18, "from": "Maw Chomp", "to": "Pure Fat" }
     ],
     "see": ["ogre-wstep", "ogre-rasa"]
   },
@@ -453,7 +453,7 @@
     "facts": { "Maks.": "1", "Testy": "–", "W źródle": "Pure Fat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Niezrównana tolerancja na najgorsze jady, toksyny i mikstury wrogów: odporność na wszystkie trucizny.",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Pure Fat" }
+      { "src": "ogre", "page": 18, "from": "Pure Fat", "to": "Stickin’ Up for the Little Guys" }
     ],
     "see": ["ogre-wstep", "ogre-rasa"]
   },
@@ -621,7 +621,7 @@
     "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "8", "Zasięg": "SW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Bonecrusher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Rzeźnik wsypuje do paszczy garść żeber, czaszek i kości udowych i chrupie je, przeklinając wrogów – ich kości łamią się z trzaskiem. Pocisk magiczny o Obrażeniach +8. Jeśli cel straci Rany, Wymagający (+0) Test Odporności albo Złamanie (pomniejsze) w trafionej lokacji; porażka o 6 PS lub więcej – Złamanie (poważne). Za każde +3 PS możesz podnieść Trudność Testu o stopień (maks. −30).\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
     "refs": [
-      { "src": "ogre", "page": 17, "from": "Bonecrusher" }
+      { "src": "ogre", "page": 17, "from": "Bonecrusher", "to": "Bullgorger" }
     ],
     "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
   },
@@ -636,7 +636,7 @@
     "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "7", "Zasięg": "Ty", "Cel": "obszar (BWt metrów)", "Czas": "BWt Rund", "W źródle": "Bullgorger", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Rzeźnik łapczywie pożera serce byka nosorożnika lub kła żałoby i promieniuje surową żywotnością tak godnej ofiary. Sojusznicy w zasięgu: S +5 i +1 poziom Talentu Silny Cios; +5 S za każde +3 PS.\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
     "refs": [
-      { "src": "ogre", "page": 17, "from": "Bullgorger" }
+      { "src": "ogre", "page": 17, "from": "Bullgorger", "to": "Toothcracker" }
     ],
     "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
   },
@@ -651,7 +651,7 @@
     "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "7", "Zasięg": "Ty", "Cel": "obszar (BWt metrów)", "Czas": "BWt Rund", "W źródle": "Toothcracker", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Rzeźnik zjada bryłę granitu łamiącą zęby i przekazuje braciom wytrzymałość skały i gór. Sojusznicy w zasięgu: Wt +5 i +1 poziom Talentu Krzepki; +5 Wt za każde +3 PS.",
     "refs": [
-      { "src": "ogre", "page": 17, "from": "Toothcracker" }
+      { "src": "ogre", "page": 17, "from": "Toothcracker", "to": "Braingobbler" }
     ],
     "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
   },
@@ -666,7 +666,7 @@
     "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "6", "Zasięg": "Ty", "Cel": "specjalny", "Czas": "BS Rund", "W źródle": "Braingobbler", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Rzeźnik zdejmuje z haka uciętą głowę, przegryza czaszkę i pożera szary przysmak, rzucając najgorsze koszmary ofiary w umysły wrogów. Zyskuje Cechę Groza 1; Wartość +1 za każde +2 PS.\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
     "refs": [
-      { "src": "ogre", "page": 17, "from": "Braingobbler" }
+      { "src": "ogre", "page": 17, "from": "Braingobbler", "to": "Trollguts" }
     ],
     "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
   },
@@ -681,7 +681,7 @@
     "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "10", "Zasięg": "SW metrów", "Cel": "specjalny", "Czas": "BWt Rund", "W źródle": "Trollguts", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przełknięcie toksycznych, odrażających trzewi trolla nie jest łatwe, ale przenosi nadprzyrodzoną regenerację bestii: rany ogrów zrastają się na oczach osłupiałych wrogów. Ty albo sojusznik zyskuje Cechę Regeneracja; za każde +3 PS kolejny sojusznik.\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
     "refs": [
-      { "src": "ogre", "page": 17, "from": "Trollguts" }
+      { "src": "ogre", "page": 17, "from": "Trollguts", "to": "The Maw" }
     ],
     "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
   },
@@ -696,7 +696,7 @@
     "facts": { "Tradycja": "Wielkiej Paszczy", "PZ": "14", "Zasięg": "SW metrów", "Cel": "obszar (BWt metrów)", "Czas": "BWt Rund", "W źródle": "The Maw", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Pożerając większą część dużej bestii, Rzeźnik przyzywa samą Wielką Paszczę: ziemia rozwiera się pod wrogami w bezdenną jamę z zębami, kłapiącą w oczekiwaniu na posiłek. Pocisk magiczny – wszyscy w obszarze: Obrażenia +12 ignorujące pancerz; kto straci Rany, zdaje Problematyczny (−10) Test Atletyki albo dostaje 3 Stany Krwawienia. Kto zaczyna Turę w Paszczy, jest Powalony, dopóki nie wyjdzie z obszaru albo zaklęcie się nie skończy. Na koniec wróg najbliżej środka zdaje Trudny (−20) Test Atletyki albo zostaje wciągnięty i natychmiast pożarty (tylko Rozmiar Duży lub mniejszy).\n\nInna wersja tego zaklęcia jest w Archiwach Imperium II (Tradycja Wielkiej Paszczy).",
     "refs": [
-      { "src": "ogre", "page": 17, "from": "The Maw" }
+      { "src": "ogre", "page": 17, "from": "The Maw", "to": "Feast of the Fallen" }
     ],
     "see": ["ogre-wstep", "ogre-tradycja-wielkiej-paszczy", "ai2-tradycja-wielkiej-paszczy"]
   },
@@ -741,7 +741,7 @@
     "facts": { "W źródle": "Gnoblar", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 25 | 25 | 30 | 30 | 20 | 35 | 30 | 15 | 15 | 20 | 10 |\n\n**Cechy:** Zakażony, Widzenie w Ciemności, Broń +7\n\n**Opcjonalne:** Mieszkaniec Lasu, Choroba, Strzelanie +5 (25), Mały (Rozmiar), Rój",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Gnoblar" }
+      { "src": "ogre", "page": 18, "from": "Gnoblar", "to": "Stonehorn" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -756,7 +756,7 @@
     "facts": { "W źródle": "Stonehorn", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 60 | -- | 65 | 65 | 30 | 25 | -- | 10 | 30 | -- | 84 |\n\n**Cechy:** Pancerz 5, Wojowniczy, Zwierzęcy, Duży, Nie do Zdarcia, Rogi +10, Żarłoczny, Widzenie w Ciemności, Długi Krok, Rozmiar (Olbrzymi), Terytorialny, Broń +10\n\n**Opcjonalne:** Czempion, Choroba, Elita, Szał Bojowy, Twardziel, Zakażony, Staje Dęba, Twardy, Wyszkolony (Magia, Wierzchowiec, Bojowy)",
     "refs": [
-      { "src": "ogre", "page": 18, "from": "Stonehorn" }
+      { "src": "ogre", "page": 18, "from": "Stonehorn", "to": "Thundertusk" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -786,7 +786,7 @@
     "facts": { "W źródle": "Mournfang", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 40 | -- | 45 | 40 | 40 | 35 | -- | 15 | 20 | -- | 28 |\n\n**Cechy:** Pancerz 1, Zwierzęcy, Duży, Ugryzienie +8, Furia, Rogi (kły) +8, Widzenie w Ciemności, Płochliwy, Rozmiar (Duży), Długi Krok, Broń +8\n\n**Opcjonalne:** Wojowniczy, Czempion, Sprytny, Choroba, Elita, Szybki, Szał Bojowy, Twardziel, Zakażony, Staje Dęba, Terytorialny, Tropiciel, Wyszkolony (Ujeżdżony, Stróżujący, Wierzchowiec, Bojowy)",
     "refs": [
-      { "src": "ogre", "page": 19, "from": "Mournfang" }
+      { "src": "ogre", "page": 19, "from": "Mournfang", "to": "Rhinox" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -802,7 +802,7 @@
     "facts": { "W źródle": "Rhinox", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | -- | 55 | 65 | 20 | 25 | -- | 5 | 30 | -- | 40 |\n\n**Cechy:** Pancerz 4, Wojowniczy, Zwierzęcy, Duży, Rogi +10, Widzenie w Ciemności, Rozmiar (Duży), Broń +10\n\n**Opcjonalne:** Czempion, Elita, Szał Bojowy, Twardziel, Staje Dęba, Terytorialny, Twardy, Wyszkolony (Pociągowy, Magia, Wierzchowiec, Bojowy)",
     "refs": [
-      { "src": "ogre", "page": 19, "from": "Rhinox" }
+      { "src": "ogre", "page": 19, "from": "Rhinox", "to": "Sabertusk" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz", "ai2-nosoroznik"]
   },
@@ -817,7 +817,7 @@
     "facts": { "W źródle": "Sabertusk", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 55 | -- | 40 | 45 | 55 | 50 | -- | 15 | 10 | -- | 26 |\n\n**Cechy:** Mieszkaniec Lasu, Zwierzęcy, Ugryzienie +8, Szał Bojowy, Rogi (kły) +8, Widzenie w Ciemności, Płochliwy, Rozmiar (Duży), Długi Krok, Terytorialny, Tropiciel, Broń +8\n\n**Opcjonalne:** Choroba, Zakażony, Wyszkolony (Ujeżdżony, Aportowanie, Stróżujący, Magia, Bojowy)",
     "refs": [
-      { "src": "ogre", "page": 19, "from": "Sabertusk" }
+      { "src": "ogre", "page": 19, "from": "Sabertusk", "to": "Yhetee" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -832,7 +832,7 @@
     "facts": { "W źródle": "Yhetee", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 45 | 40 | 55 | 45 | 40 | 35 | -- | 15 | 40 | -- | 34 |\n\n**Cechy:** Pancerz 2, Wojowniczy, Zionięcie +10 (Zimno), Dekoncentrujący, Strach 3, Furia, Magiczny, Widzenie w Ciemności, Rozmiar (Duży), Długi Krok, Terytorialny, Broń +9\n\n**Opcjonalne:** Siłacz, Czempion, Choroba, Elita, Szał Bojowy, Twardziel, Zakażony",
     "refs": [
-      { "src": "ogre", "page": 19, "from": "Yhetee" }
+      { "src": "ogre", "page": 19, "from": "Yhetee", "to": "Gorger" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -847,7 +847,7 @@
     "facts": { "W źródle": "Gorger", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | -- | 60 | 55 | 30 | 60 | -- | 10 | 35 | -- | 38 |\n\n**Cechy:** Pancerz 1, Wojowniczy, Zwierzęcy, Ugryzienie +10, Skoczny, Widzenie w Mroku, Choroba, Szał Bojowy, Rozmiar (Duży), Skryty, Terytorialny, Tropiciel, Wspinacz, Broń +10\n\n**Opcjonalne:** Nie do Zdarcia, Duży, Czempion, Twardziel, Zakażony",
     "refs": [
-      { "src": "ogre", "page": 19, "from": "Gorger" }
+      { "src": "ogre", "page": 19, "from": "Gorger", "to": "Ogre" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -878,7 +878,7 @@
     "facts": { "Status": "Brąz 3", "W źródle": "Ogre Bull", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 40 | 20 | 50 | 55 | 10 | 25 | 20 | 20 | 35 | 20 | 36 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Cios Poniżej Pasa, Żelazna Wola, Odporność Psychiczna, Niezwykle Odporny, Bardzo Silny, Urodzony Wojownik\n\n**Umiejętności:** Przekupstwo 30, Mocna Głowa 60, Hazard 25, Zastraszanie 55, Broń Biała (Bijatyka) 50, Broń Biała (Podstawowa) 50, Kuglarstwo (Walka) 35\n\n**Cechy:** Pancerz 3 (półpłyty), Ugryzienie +9, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +9 (topór lub miecz)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Czempion, Zakażony, Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 19, "from": "Ogre Bull" }
+      { "src": "ogre", "page": 19, "from": "Ogre Bull", "to": "Ogre Bruiser" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -893,7 +893,7 @@
     "facts": { "Status": "Złoto 2", "W źródle": "Ogre Bruiser", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 50 | 20 | 60 | 60 | 35 | 25 | 20 | 20 | 45 | 20 | 44 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Berserkerska Szarża 3, Cios Poniżej Pasa 2, Żelazna Wola 3, Groźny 3, Nieustępliwy 2, Odporność Psychiczna 2, Niezwykle Odporny, Bardzo Silny, Urodzony Wojownik\n\n**Umiejętności:** Przekupstwo 35, Wspinaczka 75, Mocna Głowa 75, Opanowanie 60, Odporność 75, Hazard 30, Zastraszanie 75, Język (Mowa Bitewna) 35, Wiedza (Wojskowość) 35, Broń Biała (Bijatyka) 65, Broń Biała (Podstawowa) 65, Broń Biała (Drzewcowa) 65, Broń Biała (Dwuręczna) 65, Sztuka Przetrwania 35, Percepcja 50\n\n**Cechy:** Pancerz 4 (półpłyty i skóry), Ugryzienie +10, Szał Bojowy, Furia, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +10 (halabarda)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Czempion, Zakażony, Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 19, "from": "Ogre Bruiser" }
+      { "src": "ogre", "page": 19, "from": "Ogre Bruiser", "to": "Ogre Tyrant" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -908,7 +908,7 @@
     "facts": { "Status": "Złoto 7", "W źródle": "Ogre Tyrant", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 60 | 20 | 80 | 80 | 40 | 25 | 20 | 20 | 65 | 50 | 66 |\n\n**Talenty:** Wyczulony Zmysł (Węch) 3, Berserkerska Szarża 5, Władcza Postura 3, Cios Poniżej Pasa 2, Wściekły Atak 2, Żelazna Wola 5, Groźny 5, Nieustępliwy 2, Odporność Psychiczna 3, Niezwykle Odporny, Bardzo Silny, Wódz 3, Urodzony Wojownik\n\n**Umiejętności:** Przekupstwo 70, Wspinaczka 100, Mocna Głowa 100, Opanowanie 90, Odporność 100, Hazard 40, Zastraszanie 100, Intuicja 60, Język (Mowa Bitewna) 40, Dowodzenie 70, Wiedza (Wojskowość) 40, Broń Biała (Bijatyka) 90, Broń Biała (Podstawowa) 90, Broń Biała (Drzewcowa) 90, Broń Biała (Dwuręczna) 90, Sztuka Przetrwania 40, Percepcja 60\n\n**Cechy:** Pancerz 5 (półpłyty i kolczuga), Duży, Ugryzienie +12, Czempion, Szał Bojowy, Furia, Twardziel, Żarłoczny, Przywódca, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +14 (wielki topór)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Elita, Zakażony, Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 19, "from": "Ogre Tyrant" }
+      { "src": "ogre", "page": 19, "from": "Ogre Tyrant", "to": "Irongut" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -938,7 +938,7 @@
     "facts": { "Status": "Złoto 3", "W źródle": "Gutlord", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | 20 | 70 | 70 | 30 | 25 | 40 | 20 | 55 | 20 | 52 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Berserkerska Szarża 3, Wtargnięcie z Włamaniem 5, Cios Mierzony 2, Zimna Krew, Musztra, Wściekły Atak 2, Nieugięty 3, Krzepki 3, Silny Cios 3, Odporność Psychiczna 3, Niezwykle Odporny, Bardzo Silny, Wódz 3, Urodzony Wojownik\n\n**Umiejętności:** Opanowanie 85, Ugryzienie (Cecha – w źródle wśród Umiejętności) +11, Unik 45, Odporność 85, Leczenie 40, Zastraszanie 85, Broń Biała (Podstawowa) 70, Broń Biała (Dwuręczna) 75\n\n**Cechy:** Pancerz 5 (płyty i kolczuga), Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +15 (miecz dwuręczny)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Czempion, Elita, Zakażony, Tropiciel, Broń +16 (wielki topór)",
     "refs": [
-      { "src": "ogre", "page": 20, "from": "Gutlord" }
+      { "src": "ogre", "page": 20, "from": "Gutlord", "to": "Leadbelcher" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -953,7 +953,7 @@
     "facts": { "Status": "Srebro 2", "W źródle": "Leadbelcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 30 | 35 | 45 | 45 | 20 | 35 | 20 | 20 | 40 | 20 | 32 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Błyskawiczny Strzał, Pierwsza Pomoc, Bardzo Szybki, Artylerzysta 2, Strzelec Wyborowy, Odporność Psychiczna, Niezwykle Odporny\n\n**Umiejętności:** Atletyka 45, Opanowanie 50, Unik 45, Odporność 55, Leczenie 30, Broń Biała (Podstawowa) 40, Broń Zasięgowa (Prochowa) 55\n\n**Cechy:** Pancerz 3, Ugryzienie +8, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Strzelanie +10 (50), Rozmiar (Duży), Broń +8 (miecz)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Zakażony, Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 20, "from": "Leadbelcher" }
+      { "src": "ogre", "page": 20, "from": "Leadbelcher", "to": "Thunderfist" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -968,7 +968,7 @@
     "facts": { "Status": "Złoto 1", "W źródle": "Thunderfist", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 7 | 30 | 45 | 45 | 45 | 30 | 45 | 40 | 20 | 50 | 40 | 34 |\n\n**Talenty:** Celny Strzał 2, Wyczulony Zmysł (Węch), Błyskawiczny Strzał, Pierwsza Pomoc 3, Bardzo Szybki, Artylerzysta 4, Strzelec Wyborowy, Szybkie Przeładowanie 2, Snajper 2, Morderczy Atak 3, Odporność Psychiczna 2, Strzał Przebijający, Niezwykle Odporny\n\n**Umiejętności:** Atletyka 65, Opanowanie 70, Unik 65, Odporność 60, Leczenie 40, Zastraszanie 55, Broń Biała (Podstawowa) 50, Broń Zasięgowa (Prochowa) 65, Broń Zasięgowa (Inżynieryjna) 65, Broń Zasięgowa (Materiały Wybuchowe) 55\n\n**Cechy:** Pancerz 3, Ugryzienie +8, Żarłoczny, Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Strzelanie +15 (50), Rozmiar (Duży), Broń +8 (miecz)\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Zakażony, Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 20, "from": "Thunderfist" }
+      { "src": "ogre", "page": 20, "from": "Thunderfist", "to": "Maneater" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -998,7 +998,7 @@
     "facts": { "Status": "Złoto 2", "W źródle": "Maneater Captain", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | 40 | 70 | 65 | 30 | 25 | 20 | 20 | 30 | 40 | 44 |\n\n**Talenty:** Wyczulony Zmysł (Smak), Oburęczność 2, Bitewna Furia 2, Mistrz Walki 2, Żyłka Handlowa 3, Dwie Bronie 2, Nieustraszony (dowolna), Szał Bojowy, Targowanie 65, Żelazna Szczęka 3, Nieustępliwy 2, Krzepki 2, Odporność Psychiczna 2, Bardzo Silny, Urodzony Wojownik, Majętny 3\n\n**Umiejętności:** Atletyka 45, Mocna Głowa 85, Opanowanie 50, Odporność 80, Hazard 45, Plotkowanie 50, Targowanie 60, Leczenie 45, Zastraszanie 90, Dowodzenie 60, Wiedza (Imperium) 40. Melee (Basic) 75, Broń Biała (Dwuręczna) 75, Broń Zasięgowa (Prochowa) 60\n\n**Cechy:** Pancerz 4 (półpłyty i skóry), Ugryzienie +10, Czempion, Żarłoczny, Widzenie w Ciemności, Rozmiar (Duży), Broń +11 (miecz)\n\n**Opcjonalne:** Wojowniczy, Elita, Zakażony, Przywódca, Uprzedzenie (Sknery), Strzelanie (Wartość) (zasięg), Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 20, "from": "Maneater Captain" }
+      { "src": "ogre", "page": 20, "from": "Maneater Captain", "to": "Ogre Butcher" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -1013,7 +1013,7 @@
     "facts": { "Status": "Złoto 1", "W źródle": "Ogre Butcher", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 40 | 20 | 55 | 50 | 10 | 25 | 20 | 30 | 45 | 20 | 38 |\n\n**Talenty:** Wyczulony Zmysł (Węch i Smak), Zmysł Magii, Magia Tajemna (Bestii, Śmierci, Wielkiej Paszczy lub Niebios), Dwie Bronie, Magia Prosta, Percepcja Magiczna, Odporność Psychiczna 2, Niezwykle Odporny\n\n**Umiejętności:** Splatanie Magii (dowolny Wiatr), Opanowanie 40, Odporność, Zastraszanie, Język (Magiczny), Broń Biała (Podstawowa) 55, Broń Biała (Bijatyka) 50, Modlitwa\n\n**Cechy:** Pancerz 2, Ugryzienie +11, Żarłoczny, Niewrażliwość (Trucizny), Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +10\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Przebiegły, Nienawiść (Szczapowaci), Zakażony, Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 20, "from": "Ogre Butcher" }
+      { "src": "ogre", "page": 20, "from": "Ogre Butcher", "to": "Slaughtermaster" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -1028,7 +1028,7 @@
     "facts": { "Status": "Złoto 3", "W źródle": "Slaughtermaster", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 50 | 20 | 60 | 70 | 10 | 25 | 20 | 45 | 60 | 20 | 52 |\n\n**Talenty:** Wyczulony Zmysł (Węch i Smak) 3, Zmysł Magii 3, Magia Tajemna (Bestii, Śmierci, Wielkiej Paszczy lub Niebios), Dwie Bronie 2, Precyzyjne Inkantowanie 3, Wykrywanie Magii, Magia Prosta, Błyskotliwość, Percepcja Magiczna, Morderczy Atak 3, Odporność Psychiczna 3, Niezwykle Odporny\n\n**Umiejętności:** Splatanie Magii (dowolny Wiatr) 80, Opanowanie 80, Odporność 95, Zastraszanie 80, Intuicja 40, Język (Magiczny) 75, Dowodzenie 50, Broń Biała (Podstawowa) 75, Broń Biała (Bijatyka) 65, Percepcja 60, Modlitwa 50\n\n**Cechy:** Pancerz 4, Ugryzienie +13, Strach 3, Żarłoczny, Niewrażliwość (Trucizny), Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +11\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Czempion, Przebiegły, Nienawiść (Szczapowaci), Zakażony, Przywódca, Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 20, "from": "Slaughtermaster" }
+      { "src": "ogre", "page": 20, "from": "Slaughtermaster", "to": "Firebelly" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },
@@ -1043,7 +1043,7 @@
     "facts": { "Status": "Srebro 5", "W źródle": "Firebelly", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 40 | 20 | 45 | 60 | 10 | 25 | 20 | 30 | 40 | 20 | 40 |\n\n**Talenty:** Wyczulony Zmysł (Węch), Zmysł Magii, Magia Tajemna (Ogień), Berserkerska Szarża, Ruchliwe Dłonie 2, Percepcja Magiczna, Odporność Psychiczna 2, Niezwykle Odporny\n\n**Umiejętności:** Splatanie Magii (Aqshy) 50, Opanowanie 55, Odporność 70, Język (Magiczny) 45, Broń Biała (Bijatyka) 55, Broń Biała (Drzewcowa) 50\n\n**Cechy:** Pancerz 3, Ugryzienie +9, Zionięcie +5 (Ogień), Żarłoczny, Niewrażliwość (Trucizny), Uprzedzenie (Szczapowaci), Widzenie w Ciemności, Rozmiar (Duży), Broń +9\n\n**Opcjonalne:** Wrogość (Szczapowaci), Wojowniczy, Przebiegły, Zakażony, Tropiciel",
     "refs": [
-      { "src": "ogre", "page": 20, "from": "Firebelly" }
+      { "src": "ogre", "page": 20, "from": "Firebelly", "to": "Avatar of the Fire Mouth" }
     ],
     "see": ["ogre-wstep", "ogre-bestiariusz"]
   },

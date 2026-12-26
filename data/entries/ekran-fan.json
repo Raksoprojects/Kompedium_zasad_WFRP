@@ -21,7 +21,7 @@
     "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Spiderborn (Poziom)" },
     "summary": "Broń liczy się jako magiczna i posiada Cechę Sieć (Poziom).",
     "refs": [
-      { "src": "ekran-fan", "page": 2, "from": "Spiderborn (Poziom)" }
+      { "src": "ekran-fan", "page": 2, "from": "Spiderborn (Poziom)", "to": "Volley" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -48,7 +48,7 @@
     "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Spaczokuta (Warpforged)" },
     "summary": "Broń zyskuje Zaletę Przekłuwająca. Jeżeli już ją posiada, ignoruje pierwsze 2 PP metalowego pancerza i wszystkie PP pancerza niemetalowego.",
     "refs": [
-      { "src": "ekran-fan", "page": 2, "from": "Spaczokuta (Warpforged)" }
+      { "src": "ekran-fan", "page": 2, "from": "Spaczokuta (Warpforged)", "to": "Spaczeń (Warpstone)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -61,7 +61,7 @@
     "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Spaczeń (Warpstone)" },
     "summary": "Ataki liczą się jako magiczne, a trafienia krytyczne liczą się dodatkowo jako pomniejsza ekspozycja na Spaczenie.",
     "refs": [
-      { "src": "ekran-fan", "page": 2, "from": "Spaczeń (Warpstone)" }
+      { "src": "ekran-fan", "page": 2, "from": "Spaczeń (Warpstone)", "to": "Płacząca (Weeping Weapon)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -74,7 +74,7 @@
     "facts": { "Rodzaj": "Zaleta broni", "W źródle": "Płacząca (Weeping Weapon)" },
     "summary": "Każde trafienie tą bronią zadaje dodatkowo 2 stany Zatrucie za każdy PS.",
     "refs": [
-      { "src": "ekran-fan", "page": 2, "from": "Płacząca (Weeping Weapon)" }
+      { "src": "ekran-fan", "page": 2, "from": "Płacząca (Weeping Weapon)", "to": "ZZAP!" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -126,7 +126,7 @@
     "facts": { "W źródle": "Lękliwy (Afraid) (Cel)" },
     "summary": "Stworzenie otrzymuje Strach (0) (patrz podręcznik, s. 190) wobec celu.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Lękliwy (Afraid) (Cel)" }
+      { "src": "ekran-fan", "page": 5, "from": "Lękliwy (Afraid) (Cel)", "to": "Znieczulająca Ślina (Analgesic Saliva)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -139,7 +139,7 @@
     "facts": { "W źródle": "Znieczulająca Ślina (Analgesic Saliva)" },
     "summary": "Stworzenie może niepostrzeżenie przyssać się do śpiącej ofiary. Efekt ustępuje po 10 − Bonus z Wytrzymałości od chwili, gdy stworzenie się odczepi.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Znieczulająca Ślina (Analgesic Saliva)" }
+      { "src": "ekran-fan", "page": 5, "from": "Znieczulająca Ślina (Analgesic Saliva)", "to": "Zwierzęca Telepatia (Animal Telepathy)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -152,7 +152,7 @@
     "facts": { "W źródle": "Zwierzęca Telepatia (Animal Telepathy)" },
     "summary": "Stworzenie może bezgłośnie porozumiewać się ze związanym z nim duchowo zaklinaczem.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Zwierzęca Telepatia (Animal Telepathy)" }
+      { "src": "ekran-fan", "page": 5, "from": "Zwierzęca Telepatia (Animal Telepathy)", "to": "Przeciwzakrzepowa Ślina (Anticoagulant Saliva)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -178,7 +178,7 @@
     "facts": { "W źródle": "Wodny (Aquatic)" },
     "summary": "Stworzenie może oddychać i poruszać się pod wodą z pełną Szybkością. Nie może poruszać się na lądzie.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Wodny (Aquatic)" }
+      { "src": "ekran-fan", "page": 5, "from": "Wodny (Aquatic)", "to": "Przyssanie i Żerowanie (Attach and Feed)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -191,7 +191,7 @@
     "facts": { "W źródle": "Przyssanie i Żerowanie (Attach and Feed)" },
     "summary": "Po udanym ataku Ugryzieniem stworzenie może przyssać się do ofiary, powodując utratę 1 punktu Żywotności co rundę. Ofiara sprowadzona do 0 punktów Żywotności traci przytomność. Stworzenie odczepia się samo po wyjedzeniu punktów Żywotności równych swojemu BWt; można je oderwać Przeciwstawnym testem Siły (co kosztuje ofiarę 1 punkt Żywotności) albo wystawiając je na cokolwiek, czego się boi.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Przyssanie i Żerowanie (Attach and Feed)" }
+      { "src": "ekran-fan", "page": 5, "from": "Przyssanie i Żerowanie (Attach and Feed)", "to": "Balefire Brazier (Kosz Złowrogiego Ognia)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -204,7 +204,7 @@
     "facts": { "W źródle": "Balefire Brazier (Kosz Złowrogiego Ognia)" },
     "summary": "Wszystkie testy Wiedzy (Magia) wykonywane w promieniu 8 metrów od stworzenia otrzymują karę -20.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Balefire Brazier (Kosz Złowrogiego Ognia)" }
+      { "src": "ekran-fan", "page": 5, "from": "Balefire Brazier (Kosz Złowrogiego Ognia)", "to": "Zianie (Breath) (Poziom) (Spaczogień)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -218,7 +218,7 @@
     "facts": { "W źródle": "Zianie (Breath) (Poziom) (Spaczogień)" },
     "summary": "Działa jak Zionięcie (podręcznik, s. 338): 2 Przewagi na darmowy atak na cel w odległości BWt metrów. Szczegóły: Death on the Reik Companion, s. 21.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Zianie (Breath) (Poziom) (Spaczogień)" }
+      { "src": "ekran-fan", "page": 5, "from": "Zianie (Breath) (Poziom) (Spaczogień)", "to": "Kapryśny (Capricious)" }
     ],
     "see": ["ekranfan-sciaga", "cecha-stworzenia-zioniecie"]
   },
@@ -231,7 +231,7 @@
     "facts": { "W źródle": "Kapryśny (Capricious)" },
     "summary": "Wykonując test Ogd dotyczący stworzenia, rzuć 1k10. Wynik 1: odejmij 2 PS od testu, 2-3: odejmij 1 PS, 4-7: zachowaj wyrzucone PS, 8-9: dodaj 1 PS, 10: dodaj 2 PS.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Kapryśny (Capricious)" }
+      { "src": "ekran-fan", "page": 5, "from": "Kapryśny (Capricious)", "to": "Kameleon (Chameleon)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -244,7 +244,7 @@
     "facts": { "W źródle": "Kameleon (Chameleon)" },
     "summary": "Testy Percepcji na dostrzeżenie stworzenia otrzymują -4 PS, zmniejszone do -2, jeżeli stworzenie się porusza. Testy strzelania do stworzenia otrzymują -2 PS.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Kameleon (Chameleon)" }
+      { "src": "ekran-fan", "page": 5, "from": "Kameleon (Chameleon)", "to": "Pełzający (Creeping)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -257,7 +257,7 @@
     "facts": { "W źródle": "Pełzający (Creeping)" },
     "summary": "Stworzenie nie może biegać.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Pełzający (Creeping)" }
+      { "src": "ekran-fan", "page": 5, "from": "Pełzający (Creeping)", "to": "Twarda Sztuka (Die Hard)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -270,7 +270,7 @@
     "facts": { "W źródle": "Twarda Sztuka (Die Hard)" },
     "summary": "Wszystkie Rany Krytyczne, które nie zakończyły się śmiercią, można wyleczyć. Jeżeli stworzenie zginie, przez liczbę rund równą BWt po śmierci może podejmować Wymagający (+0) test Odporności. Jeżeli zda go z co najmniej 6 PS, wraca do życia z 1 punktem Żywotności.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Twarda Sztuka (Die Hard)" }
+      { "src": "ekran-fan", "page": 5, "from": "Twarda Sztuka (Die Hard)", "to": "Łatwo Dezorientowany (Easily Confused)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -283,7 +283,7 @@
     "facts": { "W źródle": "Łatwo Dezorientowany (Easily Confused)" },
     "summary": "Stworzenie musi wykonać Łatwy (+40) test Inteligencji, ilekroć jego bezpośrednie okoliczności ulegną zmianie. W razie porażki otrzymuje stan Oszołomienie; może powtarzać ten sam test na początku każdej kolejnej tury, aby zdjąć stan.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Łatwo Dezorientowany (Easily Confused)" }
+      { "src": "ekran-fan", "page": 5, "from": "Łatwo Dezorientowany (Easily Confused)", "to": "Pochłonięcie (Engulf)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -296,7 +296,7 @@
     "facts": { "W źródle": "Pochłonięcie (Engulf)" },
     "summary": "Jeżeli jest dostatecznie duże, stworzenie po udanym ataku na cel może nałożyć nań jeden stan Pochwycenie o sile równej swojej Sile. Na początku każdej rundy ofiara otrzymuje kolejny stan Pochwycenie i traci 1 punkt Żywotności.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Pochłonięcie (Engulf)" }
+      { "src": "ekran-fan", "page": 5, "from": "Pochłonięcie (Engulf)", "to": "Źródło Płomieni (Font of Flame)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -309,7 +309,7 @@
     "facts": { "W źródle": "Źródło Płomieni (Font of Flame)" },
     "summary": "Jeżeli stworzenie zaczyna rundę bez wystarczającej Przewagi, by użyć ataku zianiem, rzuć 1k10. Przy wyniku 8 lub więcej może mimo to użyć ataku Zianiem.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Źródło Płomieni (Font of Flame)" }
+      { "src": "ekran-fan", "page": 5, "from": "Źródło Płomieni (Font of Flame)", "to": "Widmowa Sowa (Ghostly Owl)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -322,7 +322,7 @@
     "facts": { "W źródle": "Widmowa Sowa (Ghostly Owl)" },
     "summary": "Stworzenie może wydać całą swoją Przewagę (minimum 2), aby wykonać darmowy atak. Wszystkie żywe istoty w promieniu metrów równym Inicjatywie stworzenia otrzymują 3 stany Ogłuszenie i tracą 1k10 punktów Żywotności z pominięciem BWt i Pancerza. Ofiary muszą też zdać Przeciętny (+20) test Odporności albo otrzymają stan Panika.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Widmowa Sowa (Ghostly Owl)" }
+      { "src": "ekran-fan", "page": 5, "from": "Widmowa Sowa (Ghostly Owl)", "to": "Halucynogen (Hallucinogen)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -335,7 +335,7 @@
     "facts": { "W źródle": "Halucynogen (Hallucinogen)" },
     "summary": "Żywe cele w promieniu 2 metrów od stworzenia muszą zdać Przeciętny (+20) test Siły Woli albo otrzymają jeden stan Oszołomienie za każdy poziom porażki.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Halucynogen (Hallucinogen)" }
+      { "src": "ekran-fan", "page": 5, "from": "Halucynogen (Hallucinogen)", "to": "Bezcielesny (Incorporeal)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -348,7 +348,7 @@
     "facts": { "W źródle": "Bezcielesny (Incorporeal)" },
     "summary": "Stworzenie nie potrafi się zmaterializować i nie może wchodzić w interakcje z otaczającymi je żywymi istotami. Dostrzec je mogą tylko osoby wrażliwe na magię, wyczuwające Dhar lub Shyish. Stworzenie może uderzyć Paraliżującym Chłodem (Paralysing Chill), jeżeli zda test SW.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Bezcielesny (Incorporeal)" }
+      { "src": "ekran-fan", "page": 5, "from": "Bezcielesny (Incorporeal)", "to": "Zarobaczony (Infestation)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -374,7 +374,7 @@
     "facts": { "W źródle": "Niewidzialność (Invisibility)" },
     "summary": "Stworzenie może raz dziennie stać się całkowicie przezroczyste. Testy Percepcji na jego zauważenie otrzymują karę -30. Gdy się ukrywa, dostrzec je mogą tylko postacie z talentem Wykrywanie Magii. Niewidzialność trwa tyle godzin, ile wynosi SW stworzenia, i nie można jej przerwać przedwcześnie.",
     "refs": [
-      { "src": "ekran-fan", "page": 5, "from": "Niewidzialność (Invisibility)" }
+      { "src": "ekran-fan", "page": 5, "from": "Niewidzialność (Invisibility)", "to": "Stworzenie Morskie (Marine Creature)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -400,7 +400,7 @@
     "facts": { "W źródle": "Znak Khorne'a (Mark of Khorne)" },
     "summary": "Stworzenie zyskuje Szał Bojowy, Etykietę (Wyznawcy Khorne'a) i Wrogość (Wyznawcy Slaanesha). Nie może nauczyć się umiejętności Język (Magiczny), z wyjątkiem rozpraszania zaklęć. Może także kupować następujące talenty, jak gdyby były rozwinięciami profesji: Berserkerska Szarża, Zmysł Bitewny, Bitewny Refleks, Wściekły Atak, Nieubłagany, Odporność na Magię, Odporny na (Magię), Nieugięty, Silny Cios i Urodzony Wojownik.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Znak Khorne'a (Mark of Khorne)" }
+      { "src": "ekran-fan", "page": 6, "from": "Znak Khorne'a (Mark of Khorne)", "to": "Znak Nurgla (Mark of Nurgle)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -413,7 +413,7 @@
     "facts": { "W źródle": "Znak Nurgla (Mark of Nurgle)" },
     "summary": "Stworzenie zyskuje +10 Wt, Etykietę (Wyznawcy Nurgla) i Wrogość (Wyznawcy Tzeentcha). Może także kupować następujące talenty, jak gdyby były rozwinięciami profesji: Straszny, Twardziel, Nieubłagany, Żelazna Szczęka, Groźny, Odporny na (Trucizny), Odporny na (Choroby), Krzepki, Wytrwały i Niezwykle Odporny.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Znak Nurgla (Mark of Nurgle)" }
+      { "src": "ekran-fan", "page": 6, "from": "Znak Nurgla (Mark of Nurgle)", "to": "Znak Tzeentcha (Mark of Tzeentch)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -427,7 +427,7 @@
     "facts": { "W źródle": "Znak Tzeentcha (Mark of Tzeentch)" },
     "summary": "Stworzenie zyskuje 1k10/3 mutacji (zaokrąglając w górę, na przemian umysłowych i fizycznych, losowanych z tabeli mutacji Tzeentcha w Enemy in Shadows Companion, s. 66), Etykietę (Wyznawcy Tzeentcha) i Wrogość (Wyznawcy Nurgla). Może także kupować następujące talenty, jak gdyby były rozwinięciami profesji: Zmysł Magii, Magia Tajemna (dowolna), Magia Chaosu (Tzeentch), Ruchliwe dłonie, Precyzyjne Inkantowanie, Wykrywanie Magii, Magia Prosta, Percepcja Magiczna, Mag Bitewny i Czarownica!.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Znak Tzeentcha (Mark of Tzeentch)" }
+      { "src": "ekran-fan", "page": 6, "from": "Znak Tzeentcha (Mark of Tzeentch)", "to": "Znaki Pradawnych (Marks of the Old Ones)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -440,7 +440,7 @@
     "facts": { "W źródle": "Znaki Pradawnych (Marks of the Old Ones)" },
     "summary": "Zastosuj jedną z korzyści Znaków opisanych w Lustria, s. 151.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Znaki Pradawnych (Marks of the Old Ones)" }
+      { "src": "ekran-fan", "page": 6, "from": "Znaki Pradawnych (Marks of the Old Ones)", "to": "Posłaniec (Messenger)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -453,7 +453,7 @@
     "facts": { "W źródle": "Posłaniec (Messenger)" },
     "summary": "Stworzenie może dostarczać wiadomości na odległość do swojej wartości Int w milach.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Posłaniec (Messenger)" }
+      { "src": "ekran-fan", "page": 6, "from": "Posłaniec (Messenger)", "to": "Null" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -466,7 +466,7 @@
     "facts": { "W źródle": "Null" },
     "summary": "Stworzenie nie może rzucać zaklęć ani być celem zaklęć. Zaklęcia rzucane w promieniu 10 m od stworzenia mają PZ podwojony lub zwiększony do 4 — zależnie od tego, co gorsze.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Null" }
+      { "src": "ekran-fan", "page": 6, "from": "Null", "to": "Przeszywające Spojrzenie (Piercing Gaze)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -479,7 +479,7 @@
     "facts": { "W źródle": "Przeszywające Spojrzenie (Piercing Gaze)" },
     "summary": "Jeżeli stworzenie poświęci jedną ze swoich akcji na przyglądanie się przeciwnikowi w walce, przy swoim następnym ataku ignoruje jego BWt i Pancerz.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Przeszywające Spojrzenie (Piercing Gaze)" }
+      { "src": "ekran-fan", "page": 6, "from": "Przeszywające Spojrzenie (Piercing Gaze)", "to": "Redukowalny (Reducible)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -492,7 +492,7 @@
     "facts": { "W źródle": "Redukowalny (Reducible)" },
     "summary": "Za każdym razem, gdy punkty Żywotności stworzenia spadną do wartości równej lub niższej niż odpowiadająca mniejszej kategorii Rozmiaru, jego Rozmiar i powiązane statystyki ulegają zmniejszeniu.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Redukowalny (Reducible)" }
+      { "src": "ekran-fan", "page": 6, "from": "Redukowalny (Reducible)", "to": "Współdzielenie Zmysłów (Sensory Sharing)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -505,7 +505,7 @@
     "facts": { "W źródle": "Współdzielenie Zmysłów (Sensory Sharing)" },
     "summary": "Rzucający zaklęcia może widzieć, słyszeć i czuć zapachy poprzez zmysły stworzenia, jeżeli łączy ich więź duchowa.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Współdzielenie Zmysłów (Sensory Sharing)" }
+      { "src": "ekran-fan", "page": 6, "from": "Współdzielenie Zmysłów (Sensory Sharing)", "to": "Nieruchomy Napastnik (Stationary Attacker)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -518,7 +518,7 @@
     "facts": { "W źródle": "Nieruchomy Napastnik (Stationary Attacker)" },
     "summary": "Stworzenie zyskuje cechę Niewrażliwość na Psychologię. Nie może wykonywać akcji Szarży, Ucieczki, Skoku, Biegu ani Wspinaczki, ani żadnych innych poza związanymi z jego atakami i cechami. Jeżeli niczego niepodejrzewający cel wejdzie w zasięg stworzenia, uznaje się go za związanego walką, a Nieruchomy Napastnik może zaatakować, nakładając na cel stan Zaskoczenia. Zasięg ataku zależy od Rozmiaru stworzenia (zob. Lustria, s. 166). Aby dostrzec stworzenie, Postacie muszą zdać Wymagający (+0) test Percepcji, a następnie odpowiedni test wiedzy, by je zidentyfikować.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Nieruchomy Napastnik (Stationary Attacker)" }
+      { "src": "ekran-fan", "page": 6, "from": "Nieruchomy Napastnik (Stationary Attacker)", "to": "Telepatia (Telepathy)" }
     ],
     "see": ["ekranfan-sciaga"]
   },
@@ -531,7 +531,7 @@
     "facts": { "W źródle": "Telepatia (Telepathy)" },
     "summary": "Stworzenie może porozumiewać się telepatycznie, używając umysłu do przekazywania lub odczytywania myśli. Postać może zdać Przeciętny (+20) test Opanowania, by nie dać odczytać swoich myśli.",
     "refs": [
-      { "src": "ekran-fan", "page": 6, "from": "Telepatia (Telepathy)" }
+      { "src": "ekran-fan", "page": 6, "from": "Telepatia (Telepathy)", "to": "Vigor Mortis" }
     ],
     "see": ["ekranfan-sciaga"]
   },

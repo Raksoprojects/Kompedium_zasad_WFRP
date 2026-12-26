@@ -92,7 +92,7 @@
     "facts": { "Rasy": "krasnolud, elf, gnom, człowiek", "Słowa kluczowe": "Bureaucrat, Courtier, Leader, Magnate", "Ścieżka": "Potomek (Złoto 1) → Szlachcic (Złoto 3) → Lennik (Złoto 5) → Władca (Złoto 7) → Monarcha (Złoto 15)", "Schemat Cech": "Zr, Zw, Ogd – ranga 1; Int – 2; I – 3; SW – 4; Wt – 5", "Język źródła": "angielski (przekład własny)", "Edycja": "LAWhammer – wymaga zasad karier LAWhammer" },
     "summary": "*Twój ród rządzi nędznym motłochem – masz prawo do władzy bez pytań i bez litości.*\n\nUmiejętności i Talenty kluczowe (czerwone w źródle) – **pogrubione**.\n\n**1. Potomek** (Scion) – Złoto 1 – *pomniejsi, niedoświadczeni członkowie szlachty*\n- **Umiejętności:** **Charyzma**, Język (Dowolny), **Wiedza (Heraldyka)** albo Wiedza (Lokalna), Wiedza (Historia) albo **Wiedza (Polityka)**, Broń Biała (Dowolna), Kuglarstwo (Taniec), Muzyka (Dowolna), Broń Zasięgowa (Dowolna), Jeździectwo (Konie), Rzemiosło (Szycie) albo Rzemiosło (Pielęgnacja)\n- **Talenty:** Etykieta (Szlachta), Szczęście, Mówca, Czytanie/Pisanie\n- **Wyposażenie:** 2k10 ZK, dworski strój, patent szlachecki, osobisty służący\n\n**2. Szlachcic** (Noble) – Złoto 3 – *uznani szlachcice o znacznych wpływach*\n- **Umiejętności:** Oswajanie, Zastraszanie, Intuicja, **Dowodzenie**, **Wiedza (Lokalna)**, Percepcja\n- **Talenty:** Błękitna Krew (Aristocrat), Atrakcyjny, Z Bata, Majętny\n- **Wyposażenie:** 3 służących, rodowa pamiątka, koń wierzchowy\n- **Wyjścia:** Counsellor (Advisor 3), Courtesan (Bawd 3), Diplomat (Envoy 3), High Roller (Gambler 4), Hunter, Ship’s Officer (Mariner 4), Officer (Soldier 4), Reeve (Bailiff 4), Watch Captain (Watchman 4)\n\n**3. Lennik** (Liege) – Złoto 5 – *władcy lenn i dziedzice ważnych prowincji*\n- **Umiejętności:** **Opanowanie**, Wiedza (Prawo), Wiedza (Lokalna), Przesłuchiwanie\n- **Talenty:** Obojętny (Poddani), Krasomówstwo, Groźny, Znawca (Lokalna)\n- **Wyposażenie:** lenno, dwór i służba\n- **Wyjścia:** Chancellor (Advisor 4), Magistrate (Bailiff 5), Marshall (Soldier 5), Judge (Lawyer 4)\n\n**4. Władca** (Potentate) – Złoto 7 – *władcy prowincji i królewscy dziedzice*\n- **Umiejętności:** Wiedza (Sztuka Wojenna), Jeździectwo (Dowolne)\n- **Talenty:** Władcza Postura, Inspirujący, Żelazna Wola, Wódz\n- **Wyposażenie:** zamek i służba, prowincja\n- **Wyjścia:** Admiral (Mariner 5), High Chancellor (Advisor 5), Rector (Scholar 5), Law Lord (Lawyer 5)\n\n**5. Monarcha** (Monarch) – Złoto 15 – *królewscy władcy suwerennych państw*\n- **Umiejętności:** Odporność\n- **Talenty:** Straszny, Obojętny (Cudzoziemcy), *Suave*, Niepokojący\n- **Wyposażenie:** królewski strój, gwardia królewska, pałac i służba, pieczęć królestwa, suwerenne królestwo, sala tronowa\n\n*Cytaty:* „Nie tylko rządzą – biorą: złoto, ziemię, życie, cokolwiek zechcą. Różnica między szlachcicem a bandytą to urodzenie” (lord magister Niemund, Szary Czarodziej). „Litość to luksus nisko urodzonych” (Zenechar z rodu Trott, książę Tahme).",
     "refs": [
-      { "src": "law-noble", "page": 1, "from": "NOBLE CORE PATH" }
+      { "src": "law-noble", "page": 1, "from": "NOBLE CORE PATH", "to": "COURTIER SUBPATH" }
     ],
     "see": ["law-kariera-dworzanin", "law-kariery-sciezki", "profesja-szlachcic"]
   },
@@ -135,7 +135,7 @@
     "facts": { "Słowa kluczowe": "Occultist, Ranger, Rover, Rural", "Język źródła": "angielski (przekład własny)" },
     "summary": "**2. Wędrowny Jadeitowy Uczeń** (Journeying Jade Apprentice) – Brąz 4 – *uczniowie wędrujący po świętych miejscach i uczący się od Zakonu*\n- **Umiejętności:** Atletyka, Oswajanie, Unik, **Nawigacja**, Percepcja, **Skradanie (Wieś)**\n- **Talenty:** Posłuch u Zwierząt, Hulaka, Obieżyświat, Doświadczony Wędrowiec (Lasy)\n- **Wyposażenie:** brązowy sierp, grymuar (tajemny), znak wyzwolenia, kostur czarodzieja\n- **Wyjścia:** Scout",
     "refs": [
-      { "src": "law-jade", "page": 1, "from": "JOURNEYING JADE APPRENTICE SUBPATH" }
+      { "src": "law-jade", "page": 1, "from": "JOURNEYING JADE APPRENTICE SUBPATH", "to": "JADE WIZARD CORE PATH" }
     ],
     "see": ["law-kariera-jadeitowy-czarodziej"]
   },
@@ -149,7 +149,7 @@
     "facts": { "Słowa kluczowe": "Adept, Cultist, Occultist, Ranger", "Język źródła": "angielski (przekład własny)" },
     "summary": "**3. Strażnik Linii Mocy** (Ley Guardian) – Srebro 2 – *patrolują przepływy ghyranu przez krainę*\n- **Umiejętności:** Wiedza (Starożytność), **Wiedza (Linie Mocy)**, Sekretne Znaki (Druidzi), Skradanie (Dowolne), Pływanie\n- **Talenty:** Bardzo Szybki, Nieubłagany, Wykrywanie Magii, Cichy Krok (Lasy)\n- **Wyposażenie:** różdżki różdżkarskie, znak smoka\n- **Wyjścia:** Cartographer, Ranger\n\n**4. Strażnik Gaju** (Grove Guardian) – Srebro 5 – *obrońcy „gajów”, kluczowych węzłów linii mocy*\n- **Umiejętności:** Modlitwa, Rzemiosło (Ogrodnik)\n- **Talenty:** Błogosławieństwo (Druid), Oświecony (Druid), Zrodzony z Kniei, Czysta Dusza\n- **Wyposażenie:** znak gaju, święty gaj, sierp (święty)\n- **Wyjścia:** Druid",
     "refs": [
-      { "src": "law-jade", "page": 2, "from": "LEY GUARDIAN SUBPATH" }
+      { "src": "law-jade", "page": 2, "from": "LEY GUARDIAN SUBPATH", "to": "SEASONSEER" }
     ],
     "see": ["law-kariera-jadeitowy-czarodziej"]
   },
@@ -163,7 +163,7 @@
     "facts": { "Słowa kluczowe": "Adept, Occultist, Rover, Rural", "Język źródła": "angielski (przekład własny)" },
     "summary": "**3. Zielony Strażnik** (Greenward) – Srebro 5 – *agrologiczni strażnicy plonów Imperium*\n- **Umiejętności:** Wspinaczka, Powożenie, Język (Lokalny), **Wiedza (Botanika)**\n- **Talenty:** Wyczucie Kierunku, Odporny na (Zepsucie), Krzepki, Doświadczony Wędrowiec (Dowolny)\n- **Wyposażenie:** znak urodzaju, chowaniec, kostur (uprawy)\n- **Wyjścia:** Counsellor (Advisor 3), Pedlar, Seasoned Villager (Villager 3)\n\n**4. Wysoki Uprawiacz** (High Tilther) – Złoto 2 – *Zielony Strażnik całej Wielkiej Prowincji*\n- **Umiejętności:** Opieka nad Zwierzętami, Wiedza (Geologia)\n- **Talenty:** Nadrzewny, Odporny na (Dowolne), Pochłaniacz Mocy, Znajomość Terenu\n- **Wyposażenie:** amulet (zieleń), kostur ziemi, znak uprawy\n- **Wyjścia:** Village Speaker (Villager 4)",
     "refs": [
-      { "src": "law-jade", "page": 2, "from": "GREENWARD SUBPATH" }
+      { "src": "law-jade", "page": 2, "from": "GREENWARD SUBPATH", "to": "JADE BATTLE MAGISTER SUBPATH" }
     ],
     "see": ["law-kariera-jadeitowy-czarodziej"]
   },
@@ -191,7 +191,7 @@
     "facts": { "Słowa kluczowe": "Academic, Adept, Occultist, Ranger", "Język źródła": "angielski (przekład własny)" },
     "summary": "**3. Wieszcz Pór Roku** (Seasonseer) – Srebro 4 – *przewiduje pogodę i pory roku*\n- **Umiejętności:** Opanowanie, Targowanie, Wiedza (Omeny), **Wiedza (Pogoda)**\n- **Talenty:** Wróżbiarstwo, Empatyczny, Przewidywanie, Znawca Pogody\n- **Wyposażenie:** znak kręgu, szyszka\n\n**4. Raithdray** – Srebro 5 – *czarodziej związany bezpośrednio z porami roku*\n- **Umiejętności:** Zastraszanie, Rzemiosło (Artefakty)\n- **Talenty:** Rozpoznanie Artefaktu, Wieszczenie, Przeznaczony, **Sezonowy**\n- **Wyposażenie:** znak raith, kostur raith",
     "refs": [
-      { "src": "law-jade", "page": 2, "from": "SEASONSEER" }
+      { "src": "law-jade", "page": 2, "from": "SEASONSEER", "to": "GREENWARD SUBPATH" }
     ],
     "see": ["law-kariera-jadeitowy-czarodziej"]
   }

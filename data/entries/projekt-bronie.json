@@ -49,7 +49,7 @@
     "facts": { "Autor": "Damian Sarnowski" },
     "summary": "Broń Szermiercza nie otrzymuje zwyczajowej kary -20 za walkę w ciasnocie. (Homerules) Jeśli walczysz przy pomocy broni szermierczej, w drugiej ręce możesz trzymać tylko broń z cechą pistolet lub parująca, o ile nie posiada cechy Tarcza (2 lub wyższa) (Homerules)",
     "refs": [
-      { "src": "proj-bronie", "page": 3, "from": "SKRÓT ZASAD BROŃ SZERMIERCZA" }
+      { "src": "proj-bronie", "page": 3, "from": "SKRÓT ZASAD BROŃ SZERMIERCZA", "to": "SKRÓT ZASAD BROŃ PARUJĄCA" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -129,7 +129,7 @@
     "facts": { "Autor": "Damian Sarnowski" },
     "summary": "1. Zanim ubierzesz jakąkolwiek inną zbroję, musisz ubrać na siebie zestaw materiałowy, który pokrywa tą samą część ciała. 2. Na zestaw materiałowy możesz ubrać dowolną zbroję z listy powyżej. 3. Jeśli ubrałeś zbroję na lokację ciała, nie możesz już ubrać na nią innej zbroi, która zapewnia ochronę tej samej lokacji ciała. Chyba że ta inna zbroja ma zaletę „wierzchnia”. 4. Zbroja z zaletą „Wierzchnia” może być ubrana na inną zbroję, jako dodatkowa ochrona. Przykładowo ubierz kolet z rękawami na który następnie założysz brygantyne. Ale nie możesz ubrać zbroi z zaletą „Wierzchnia” na inną zbroję z tą samą zaletą. Przykładowo nie ubierzesz na brygantynę napierśnika. 5. Zbroję płytową możesz ubrać tylko na zestaw materiałowy oraz/lub zbroję kolczą.",
     "refs": [
-      { "src": "proj-pancerze", "page": 4, "from": "ZASADY UBIERANIA ZBROI (arch. imp. III)" }
+      { "src": "proj-pancerze", "page": 4, "from": "ZASADY UBIERANIA ZBROI (arch. imp. III)", "to": "ZBROJE PŁYTOWE:" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -181,7 +181,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Taka broń w wielu przypadkach zadaje dodatkowe obrażenia z powodu swojej ostrości, elementów itp. Jeśli podczas testu na atak bronią białą wyrzucisz parzysty wynik, zadajesz dodatkową 1 ranę.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Dotkliwa" }
+      { "src": "proj-bronie", "page": 6, "from": "Dotkliwa", "to": "Finezyjna" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -194,8 +194,8 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Tą bronią wyjątkowo dobrze się posługuje, wyprowadzając w łatwiejszy sposób ataki. Jeśli podczas testu na atak bronią białą wyrzucisz parzysty wynik, dodaj do swojego testu +1 PS.\n\n*W Projekcie Bronie Zasięgowe ta sama Zaleta, mimo że mówi o broni białej.*",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Finezyjna" },
-      { "src": "proj-bronie-zas", "page": 6, "from": "Finezyjna" }
+      { "src": "proj-bronie", "page": 6, "from": "Finezyjna", "to": "Nakłuwająca" },
+      { "src": "proj-bronie-zas", "page": 6, "from": "Finezyjna", "to": "Jeździecki" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -208,7 +208,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Ta broń radzi sobie lepiej z pancerzem, niż większość innych. Trafienia tą bronią ignorują 1 punkt pancerza.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Nakłuwająca" }
+      { "src": "proj-bronie", "page": 6, "from": "Nakłuwająca", "to": "Nastawna" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -221,7 +221,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Broń nastawna może być przygotowana, by odpierać atak nacierającego wroga. Jeśli nie jesteś zaskoczony ani nie znajdujesz się w zwarciu, w ramach akcji darmowej, możesz wykorzystać swój ruch, by poza kolejnością inicjatywy nastawić swoją broń w kierunku wroga. Jeśli to zrobisz, możesz w ramach akcji zaatakować przeciwnika, który wejdzie w zasięg ataku twojej broni, pod warunkiem że długość jego broni jest równa lub mniejsza niż twoja. Swój atak wyprowadzasz jako pierwszy, poza kolejnością inicjatywy i przed zaletą szybka. Jeśli przeciwnik jest średniego lub mniejszego rozmiaru, w przypadku trafienia traci on wszystkie korzyści wynikające z szarży.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Nastawna" }
+      { "src": "proj-bronie", "page": 6, "from": "Nastawna", "to": "Niezbalansowana" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -235,7 +235,7 @@
     "facts": { "Rodzaj": "Wada broni" },
     "summary": "Ciężar niektórych broni jest skoncentrowany w głowni, co czyni je nieskutecznymi do parowania. Kiedy używasz broni z wadą Niezbalansowany do przeciwstawienia się nadchodzącemu atakowi, otrzymujesz karę −1 PS do testu.\n\n*Odpowiada Wadzie Niewyważona z Pod Bronią.*",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Niezbalansowana" }
+      { "src": "proj-bronie", "page": 6, "from": "Niezbalansowana", "to": "Obalająca" }
     ],
     "see": ["projekt-bronie-wstep", "cecha-broni-niewywazona"]
   },
@@ -249,7 +249,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Broń obalająca jest zaprojektowana tak, by móc zaczepić się za nogę przeciwnika lub w innym miejscu, które pozwala zwalić go z nóg. Jeśli trafisz cel przy pomocy broni z cechą Obalający, możesz wydać 2 przewagi i wykonać przeciwstawny test Siły/Atletyki. Jeśli wygrasz, twój przeciwnik otrzymuje stan „powalenie”. Jeśli w tym czasie jechał na wierzchowcu, spada dodatkowo z 2 metrów. Jeśli przegrasz swój test przeciwstawny, nic dodatkowego się nie dzieje. Poza standardowym efektem za przegranie testu przeciwstawnego.\n\n*Jak Zaleta Przewracająca z Pod Bronią; jeździec dodatkowo spada z 2 m.*",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Obalająca" }
+      { "src": "proj-bronie", "page": 6, "from": "Obalająca", "to": "Oplątująca (wartość)" }
     ],
     "see": ["projekt-bronie-wstep", "cecha-broni-przewracajaca"]
   },
@@ -262,7 +262,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Jeśli bronisz się przy pomocy broni oplatającej i wygrasz test, broń przeciwnika zostaje unieruchomiona gdy wyrzucisz na kości jedności tyle samo lub mniej niż wynosi wartość cechy. Przeciwnik może puścić broń, lub spróbować ją odzyskać w ramach akcji, przeciwstawnym testem swojej zręczności(+10) lub siły(+10) przeciw twojej zręczności. Jeśli wygrasz ten test o 6 PS, wyrywasz przeciwnikowi broń z ręki.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Oplątująca (wartość)" }
+      { "src": "proj-bronie", "page": 6, "from": "Oplątująca (wartość)", "to": "Ostra" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -275,7 +275,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Ta broń z łatwością przecina niemetalowe elementy. Punkty Pancerza z warstw niemetalowych są ignorowane, o ile nie są przykryte elementami metalowymi.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Ostra" }
+      { "src": "proj-bronie", "page": 6, "from": "Ostra", "to": "Okrutna" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -302,7 +302,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Broń z zaletą podpora powstała jako oparcie dla broni palnej, by zwiększyć jej celność. Gdy w jednej ręce trzymasz broń z zaletą Podpora a w drugiej broń Palną bez zalety pistolet, możesz w ramach akcji oprzeć jedną o drugą, zyskując +10 do testów Broń Zasięgowa (Prochowa). Efekt tracisz gdy poruszysz się, ktoś zaatakuje Cię w zwarciu, puścisz lub weźmiesz inną broń. W takiej sytuacji akcję trzeba będzie powtórzyć.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Podpora" }
+      { "src": "proj-bronie", "page": 6, "from": "Podpora", "to": "Przecinająca (X)" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -316,7 +316,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Broń przecinająca koncentruje siłę uderzenia by tworzyć otwarte, krwawiące rany. Jeśli zadasz obrażenia krytyczne bronią z cechą przecinający, możesz wydać X przewagi, aby nałożyć na przeciwnika stan krwawienie. Jeśli nie zdecydujesz się na nałożenie krwawienia, zamiast tego otrzymasz jedną dodatkową przewagę.\n\n*Wariant Zalety Sieczna z Pod Bronią.*",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Przecinająca (X)" },
+      { "src": "proj-bronie", "page": 6, "from": "Przecinająca (X)", "to": "Przekłuwająca (X) [Zmiana]" },
       { "src": "proj-bronie-zas", "page": 6, "from": "Przecinająca (X)" }
     ],
     "see": ["projekt-bronie-wstep", "cecha-broni-sieczna"]
@@ -331,8 +331,8 @@
     "facts": { "Rodzaj": "Zaleta broni", "W źródle": "zmiana zasady z podręcznika" },
     "summary": "Ta broń niezwykle skutecznie przebija się przez pancerz. Ignorujesz X punktów pancerza celu, przy rozliczaniu obrażeń.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Przekłuwająca (X) [Zmiana]" },
-      { "src": "proj-bronie-zas", "page": 6, "from": "Przekłuwająca (X) [Zmiana]" }
+      { "src": "proj-bronie", "page": 6, "from": "Przekłuwająca (X) [Zmiana]", "to": "Rąbiąca [Zmiana]" },
+      { "src": "proj-bronie-zas", "page": 6, "from": "Przekłuwająca (X) [Zmiana]", "to": "Proste Przeładowanie" }
     ],
     "see": ["projekt-bronie-wstep", "cecha-broni-przekluwajaca"]
   },
@@ -346,8 +346,8 @@
     "facts": { "Rodzaj": "Zaleta broni", "W źródle": "zmiana zasady z podręcznika" },
     "summary": "Broń rąbiąca ma ciężkie ostrze, które z przerażającą łatwością przecina pancerze. Jeśli trafisz przeciwnika bronią rąbiącą, ignorujesz jeden punkt pancerza. Jeśli twój rzut na trafienie będzie nieparzysty, uszkadzasz dodatkowo trafiony fragment pancerza lub tarczy za 1 punkt. Jednocześnie normalnie ranisz cel. W przypadku broni jednoręcznej, niszczenie pancerza ma miejsce tylko przy wyrzuceniu 10 na kość jedności.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Rąbiąca [Zmiana]" },
-      { "src": "proj-bronie-zas", "page": 7, "from": "Rąbiąca [Zmiana]" }
+      { "src": "proj-bronie", "page": 6, "from": "Rąbiąca [Zmiana]", "to": "Rękawica" },
+      { "src": "proj-bronie-zas", "page": 7, "from": "Rąbiąca [Zmiana]", "to": "Rozpryskowy (X)" }
     ],
     "see": ["projekt-bronie-wstep", "cecha-broni-rabiaca"]
   },
@@ -360,7 +360,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Ta broń nałożona jest na ręce i nie ogranicza ruchu dłonią, pozwalając trzymać w niej inne przedmioty lub broń. Możesz zdecydować się zaatakować rękawicą zamiast bronią którą w niej trzymasz.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Rękawica" }
+      { "src": "proj-bronie", "page": 6, "from": "Rękawica", "to": "Tarcza (wartość) [Dodatek]" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -387,7 +387,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Ta broń została dobrze wyważona, zapewniając +5 do umiejętności broni białej w posługiwaniu się nią.",
     "refs": [
-      { "src": "proj-bronie", "page": 6, "from": "Wyważona (wartość)" }
+      { "src": "proj-bronie", "page": 6, "from": "Wyważona (wartość)", "to": "Furdyment" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -427,7 +427,7 @@
     "facts": { "Rodzaj": "Wada broni" },
     "summary": "Ta broń jest wyjątkowo podatna na uszkodzenia. Gdy trafisz za jej pomocą przeciwnika, rzuć 1k10 by sprawdzić czy zostanie złamana. Wynik 4 lub wyższy oznacza zniszczenie broni.",
     "refs": [
-      { "src": "proj-bronie", "page": 7, "from": "Łamliwa" }
+      { "src": "proj-bronie", "page": 7, "from": "Łamliwa", "to": "Nieprecyzyjna" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -467,7 +467,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Broń z tą zaletą można oprzeć, by ułatwić sobie celowanie. Oparta broń zyskuje zaletę „Celna”. Oparcie broni wymaga poświęcenia całego ruchu lub akcji. Jeśli poświęcisz ruch by oprzeć broń, również otrzymujesz karę -10% do testów broni zasięgowej, przyznawaną w przypadku poruszenia się w turze oddania strzału. (W takiej sytuacji bonus +10 z zalety celna, jest anulowany przez karę -10% za poświęcenie ruchu, więc korzyść z oparcia uzyskasz dopiero w następnej turze). Aby oprzeć broń, musisz mieć do tego sensowne warunki, przykładowo płot, odpowiednio płaski kamień, dwójnóg czy Berdysz. Oparcie broni przerywane jest przez poruszenie się, przeładowanie, zmianę broni, wyciągnięcie innej broni/przedmiotu do drugiej rękiogólnie sytuacje przerywające celowanie bronią.",
     "refs": [
-      { "src": "proj-bronie-zas", "page": 6, "from": "Oparcie" }
+      { "src": "proj-bronie-zas", "page": 6, "from": "Oparcie", "to": "Przekłuwająca (X) [Zmiana]" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -480,7 +480,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Możesz poświęcić cały swój ruch zamiast akcji, aby spróbować przeładować broń z tą zaletą, na zasadach opisanych przy wadzie „Przeładowanie”. Kusze z tą zaletą mogą być przeładowywanie na wierzchowcu.",
     "refs": [
-      { "src": "proj-bronie-zas", "page": 6, "from": "Proste Przeładowanie" }
+      { "src": "proj-bronie-zas", "page": 6, "from": "Proste Przeładowanie", "to": "Podpalenie (X)" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -493,7 +493,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Cel trafiony tą bronią otrzymuje stan podpalenie. Ilość stanów podpalenia które otrzymuje cel równa jest (X).",
     "refs": [
-      { "src": "proj-bronie-zas", "page": 6, "from": "Podpalenie (X)" }
+      { "src": "proj-bronie-zas", "page": 6, "from": "Podpalenie (X)", "to": "Przecinająca (X)" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -507,7 +507,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Bronie z tą zaletą wystrzeliwują rozszerzającą się chmurę pocisków, która może trafić kilka celów. W zależności od odległości do celu, bronie z tą cechą zachowują się nieco inaczej. Bezpośredni: Broń trafia 1 cel, dodaj (X) do podstawowych obrażeń broni. Bliski i średni: Broń trafia cel, a także pobliskie cele maksymalnie w liczbie równej (X-1), Trafione cele, nie mogą znajdować się dalej niż (X) metrów od głównego celu. Daleki: Tak samo, jak przy zasięgu bliskim, ale zadawane obrażenia pomniejsz o połowę, przed rozliczeniem pancerza i wytrzymałości celu.\n\n*Wariant Zalety Rozrzucająca z Pod Bronią.*",
     "refs": [
-      { "src": "proj-bronie-zas", "page": 7, "from": "Rozpryskowy (X)" }
+      { "src": "proj-bronie-zas", "page": 7, "from": "Rozpryskowy (X)", "to": "Wiązkowy (X)" }
     ],
     "see": ["projekt-bronie-wstep", "cecha-broni-rozrzucajaca"]
   },
@@ -520,7 +520,7 @@
     "facts": { "Rodzaj": "Zaleta broni" },
     "summary": "Broń z tą zaletą posiada magazynek w którym znajduje się liczba naboi równa (X). Broń z zaletą „wiązkowy” traktowana jest tak, jakby posiadała zaletę „wielostrzał” o tej samej wartości (X). Jednak w przypadku zalety „wiązkowy” użytkownik może zdecydować się wystrzelić wszystkie pozostałe w magazynku naboje, w ramach jednej akcji. Za każde 2 PS powyżej 0, przy teście Broni Zasięgowej trafiasz cel dodatkowym pociskiem. Obrażenia każdego pocisku obliczasz osobno.",
     "refs": [
-      { "src": "proj-bronie-zas", "page": 7, "from": "Wiązkowy (X)" }
+      { "src": "proj-bronie-zas", "page": 7, "from": "Wiązkowy (X)", "to": "Lontowy" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -546,7 +546,7 @@
     "facts": { "Rodzaj": "Zaleta pancerza" },
     "summary": "Konstrukcja tego pancerza jest wyjątkowo wytrzymała. Przy odbijaniu efektu krytycznego (Deflection) nadal otrzymujesz obrażenia wynikające z ciosu krytycznego i ranę krytyczną, jednak pancerz nie ulega uszkodzeniu.",
     "refs": [
-      { "src": "proj-pancerze", "page": 1, "from": "Twarda" }
+      { "src": "proj-pancerze", "page": 1, "from": "Twarda", "to": "Turniejowa" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -559,7 +559,7 @@
     "facts": { "Rodzaj": "Zaleta pancerza" },
     "summary": "Ta zbroja jest przystosowana do turniejowych rywalizacji na kopie. Każde niekrytyczne trafienie kopią turniejową, w osobę, która nosi ten pancerz, jest negowane.",
     "refs": [
-      { "src": "proj-pancerze", "page": 1, "from": "Turniejowa" }
+      { "src": "proj-pancerze", "page": 1, "from": "Turniejowa", "to": "Wizjer" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -572,7 +572,7 @@
     "facts": { "Rodzaj": "Zaleta pancerza" },
     "summary": "Niektóre hełmy posiadają wizjer, który można podnieść, zapewniając szersze pole widzenia. Możesz wykonać test zręczności (+20%), by spróbować podnieść wizjer bez użycia akcji, redukując karę do percepcji o 10%. Hełm zyskuje wtedy wadę „Częściowy”. W przypadku niepowodzenia, udaje Ci się i tak podnieść wizjer, ale poświęcasz na to akcję. Wizjer możesz spróbować zamknąc w ten sam sposób, na tych samych zasadach.",
     "refs": [
-      { "src": "proj-pancerze", "page": 1, "from": "Wizjer" }
+      { "src": "proj-pancerze", "page": 1, "from": "Wizjer", "to": "Wierzchna" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -585,7 +585,7 @@
     "facts": { "Rodzaj": "Zaleta pancerza" },
     "summary": "Niektóre typy zbroi mogą być noszone na wierzchu innych typów. Zbroje łuskowe, brygantyny i płytowe napierśniki mogą być noszone na hartowanej skórze, zbroi kolczej a ostatecznie, jeśli trzeba, nawet na samym materiałowym zestawie.",
     "refs": [
-      { "src": "proj-pancerze", "page": 1, "from": "Wierzchna" }
+      { "src": "proj-pancerze", "page": 1, "from": "Wierzchna", "to": "Zwarta" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -611,7 +611,7 @@
     "facts": { "Rodzaj": "Wada pancerza" },
     "summary": "Ta zbroja łączona jest najprawdopodobniej przy pomocy skórzanych rzemieni lub z innego powodu podatna jest na uszkodzenia. Gdy otrzymujesz trafienie krytyczne od broni białej, podczas odbijania krytyka (Deflection) tracisz całość punktów pancerza zapewnianych przez tę zbroję, na trafionej lokacji, zamiast zwyczajowo jednego.",
     "refs": [
-      { "src": "proj-pancerze", "page": 3, "from": "Sznurowany" }
+      { "src": "proj-pancerze", "page": 3, "from": "Sznurowany", "to": "Armet" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -624,7 +624,7 @@
     "facts": { "Rodzaj": "Zaleta pancerza" },
     "summary": "Ten projekt hełmu płytowego pochodzi z Tilei. Wyróżnia się ścisłym przyleganiem do głowy i ciasno przylegającym kołnierzem wokół szyi. Aby ułatwić dopasowanie, hełm posiada zintegrowany mechanizm, który musi zostać uruchomiony podczas jego ubierania i ściągania. Dzięki swojej konstrukcji, Armet, może wytrzymać uderzenia, które normalnie uszkodziłyby inne hełmy. Za każdym razem, gdy Armet ma stracić 1PP, rzuć 1k10 na jeden z wyników: 1-5: Hełm zostaje uszkodzony w normalny sposób 6-9: Hełm nie zostaje uszkodzony. 10: Hełm nie zostaje uszkodzony, ale mechanizm otwierania kasku zacina się. Użytkownik nie może zdjąć hełmu i musi jeść i pić przez słomkę, do czasu aż nie zostanie naprawiony Trudnym (-20) testem Rzemiosła (Kowalstwo).",
     "refs": [
-      { "src": "proj-pancerze", "page": 3, "from": "Armet" }
+      { "src": "proj-pancerze", "page": 3, "from": "Armet", "to": "Basinet" }
     ],
     "see": ["projekt-bronie-wstep"]
   },
@@ -637,7 +637,7 @@
     "facts": { "Rodzaj": "Zaleta pancerza" },
     "summary": "Ten hełm wzbogacony jest o wysuniętą przyłbicę, przez co wielu żołnierzy nazywa go „świńskim pyskiem”. Ta konstrukcja zapewnia dodatkową ochronę przeciw atakom zasięgowym wymierzonym w cel od przodu. Ponieważ pociski ześlizgują się po świńskim pysku. Jeśli cel otrzyma obrażenia od łuku/kuszy/procy, zwiększ punkty pancerza hełmu o przy rozliczaniu obrażeń 1.",
     "refs": [
-      { "src": "proj-pancerze", "page": 3, "from": "Basinet" }
+      { "src": "proj-pancerze", "page": 3, "from": "Basinet", "to": "Salada" }
     ],
     "see": ["projekt-bronie-wstep"]
   },

@@ -26,7 +26,7 @@
     "summary": "Przeszukiwanie ciał to jedna z radości gracza, ale zbyt wiele łupu zbyt wcześnie psuje równowagę. MG ustala, ile drobiazgów i monet ma BN; broń i pancerz to co innego – strażnik, który strzelał z łuku, ma przy sobie łuk.\n\n**Przeszukiwanie** – zwykle trzeba przyklęknąć (do końca przeszukania Stan Powalenie albo Zaskoczenie); z pozycji stojącej, gotowej do walki – co najmniej Wymagający (+0) Test Percepcji, by zauważyć szczegóły na wierzchu.\n\n**Wady ekwipunku BN-ów** – by uniknąć postaci obwieszonych łupami wartymi wiele koron, „szef” nosi rzeczy co najmniej zwykłej jakości, a „mięso armatnie” – kiepskie lub zaniedbane. Duplikaty przerzucaj (poza „rzuć dwa razy”).\n\n| k100 | Wada broni |\n|---|---|\n| 01–10 | **Nieporęczna** – Obc. +1 |\n| 11–25 | **Niebezpieczna** – każdy nieudany Test z 9 na którejkolwiek kości to Pech |\n| 26–35 | **Nieprecyzyjna** – −1 PS do ataku |\n| 36–50 | **Tandetna** – łamie się przy Pechu |\n| 51–60 | **Powolna** – uderza zawsze ostatnia, obrońcy +1 PS |\n| 61–70 | **Brzydka** – −10 do powiązanych Testów Ogd |\n| 71–80 | **Tępa** – PP podwojone, brak minimum 1 Rany |\n| 81–95 | **Zawodna** – −1 PS do nieudanych Testów |\n| 96–00 | rzuć dwa razy |\n\n| k100 | Wada pancerza |\n|---|---|\n| 01–15 | **Nieporęczny** – Obc. +1 |\n| 16–30 | **Częściowy** – parzysty wynik trafienia albo Trafienie Krytyczne ignoruje PP |\n| 31–50 | **Tandetny** – Trafienie Krytyczne w lokację niszczy pancerz (bez PP przeciw temu atakowi) |\n| 51–65 | **Brzydki** – −10 do powiązanych Testów Ogd |\n| 66–80 | **Zawodny** – ma też Wadę Częściowy, kary za noszenie podwojone |\n| 81–95 | **Wrażliwe punkty** – broń Nadziewająca przy Trafieniu Krytycznym ignoruje PP |\n| 96–00 | rzuć dwa razy |\n\n**Zamiast tabel wad:** przedmiot jest zepsuty albo pęknie przy następnym użyciu; ma Cechę Spaczenie (pomniejsze); pancerz pasuje tylko w 25% (dopasowanie – ⅓ ceny); okoliczni mieszkańcy lub straż widzą grabież ciał i będą chcieli zemsty albo sprawiedliwości; „ukradł go czarodziej”.",
     "refs": [
       { "src": "treasure", "page": 3, "from": "NPC ARMOUR & WEAPONS" },
-      { "src": "treasure", "page": 4, "from": "Alternatives to the Flaw Tables" }
+      { "src": "treasure", "page": 4, "from": "Alternatives to the Flaw Tables", "to": "RANDOM TREASURE" }
     ],
     "see": ["treas-wstep", "cecha-przedmiotu-tandetny"]
   },
@@ -74,7 +74,7 @@
     "summary": "Magiczne artefakty są w świecie Warhammera rzadkie – rzadsze niż ktoś z Percepcją Magiczną, rzadsze niż złota moneta w ręku chłopa; większość „zaklętych” amuletów i relikwii ma tylko moc wiary właściciela. Im potężniejszy przedmiot, tym rzadszy; najpotężniejsze mają tylko najgroźniejsi przeciwnicy.\n\n**Identyfikacja.** Z Talentem **Rozpoznanie Artefaktu**: dotykaj i skupiaj się przez BSW przedmiotu minut, potem Test Intuicji – sukces: wiesz, że jest magiczny, a każdy PS ujawnia jedną zasadę specjalną; Zdumiewający Sukces – wszystko; Pech albo Zdumiewająca Porażka – MG może podać fałsz. Zwykle jedna próba na przedmiot. **Konsultacja z ekspertem** (Przedsięwzięcie) – ale przeklęty, splugawiony albo potężny przedmiot eksperci mogą chcieć zatrzymać. Bez Talentu – czarodziej, mistyk czy inny uczony BN: ok. 1 ZK + k10 s za każdą zasadę (w tym klątwy i Zepsucie), czasem Znacząca Przysługa. **Wiedza (Magia)** potwierdza tożsamość przedmiotu z legendą (nie moce spoza niej); **Percepcja Magiczna** pozwala Intuicją lub Percepcją wyczuć, czy przedmiot jest magiczny, jakie Wiatry go przyciągają i czy jest źródłem Zepsucia.\n\n**Opanowanie.** Wiele artefaktów ma pseudo-świadomość i własną SW (w opisie przedmiotu albo kategorii). Bez SW (strzały, grymuary, mikstury, zwoje) używasz ich swobodnie. Z SW: medytuj, nosząc/dzierżąc przedmiot przez jego SW minut, potem **Przeciwstawny Test SW**:\n\n- wygrana o 1+ PS – opanowałeś go, aż zginiesz, ktoś inny go opanuje albo przedmiot się zużyje;\n- remis 0 PS – nic; nowa próba po BSW przedmiotu sesjach;\n- przegrana o 1+ PS – to on opanował ciebie: tyle Stanów Zmęczenie, ile PS; nieudany Test Odporności – Punkt Zepsucia; czujesz, że powinieneś go rzucić (może zareagować wrogo). Kolejne próby – automatycznie Punkt Zepsucia;\n- Fuks – +2 PS, ale zderzenie woli wywołuje Mniejszą Manifestację (nawet przy sukcesie);\n- Pech – Pomniejsza Klątwa.\n\nOdzyskanie kontroli nad przedmiotem, który już opanowałeś – Test Przeciętny (+20).\n\n| k100 | Wroga reakcja (po porażce o 1+ PS) |\n|---|---|\n| 01–25 | artefakt cię obraża, wyzywa od głupców marnujących jego czas – czujesz się źle |\n| 26–50 | broń atakuje cię (strzała leci w ciebie), z SW jako Bronią Białą/Zasięgową; inne przedmioty wdzierają się w umysł – Problematyczny (−10) Test Odporności albo tyle Stanów Oszołomienie, ile PS porażki |\n| 51–59 | Mniejsza Manifestacja na tobie |\n| 60 | Pomniejsza Klątwa |\n| 61–80 | wysysa wszystkie Punkty Szczęścia na resztę tej i co najmniej następnej sesji |\n| 81–90 | do końca sesji we wszystkich Testach odwracasz wynik, jeśli to go pogarsza |\n| 91–95 | świeci i rozsyła fale energii na mile przez 2k10 godzin – każdy z Percepcją Magiczną w promieniu BSW przedmiotu mil wyczuwa miejsce i może cię wytropić; resztkowa energia znaczy cię jak źródło Chaosu |\n| 96–00 | umysł implozji: musisz wydać Punkt Przeznaczenia, by uniknąć pewnej śmierci w BWt Rund; za każdą zwłokę – Trafienie Krytyczne w głowę; do tego ból głowy i Zmęczenie; przedmiot jest bezwładny przez BSW dni |\n\n**Limity.** Każdy rodzaj przedmiotu ma limit (w nagłówku kategorii). Przy konflikcie silniejsza SW tłumi słabszy przedmiot, dopóki ten jest w pobliżu; przy równej SW oba nie działają, dopóki nie zostaną rozdzielone na duży dystans.\n\n**Niszczenie.** Przedmioty zawierają skupione Wiatry Magii i trudniej je zniszczyć – MG ustala sposób (roztrzaskanie na kowadle, na którym powstał, kwas potwora, wulkan…); zniszczenie ważnego artefaktu może być całą przygodą.",
     "refs": [
       { "src": "treasure", "page": 7, "from": "IDENTIFYING MAGIC ITEMS" },
-      { "src": "treasure", "page": 8, "from": "MAGIC ITEM LIMITS" }
+      { "src": "treasure", "page": 8, "from": "MAGIC ITEM LIMITS", "to": "ARTEFACTS & CURIOSITIES" }
     ],
     "see": ["treas-handel-artefaktami", "treas-przedmioty-znane", "talent-rozpoznanie-artefaktu"]
   },
@@ -150,7 +150,7 @@
     "facts": { "SW": "65", "Wartość (ZK)": "7000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Blood Drinker", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Pałasz wykuty przez nekromantów z krwi wampirów, by wysysał życie. Działa jak broń ręczna, ale każde trafienie odbiera ofierze **10 Siły** i daje +1 Stan Zmęczenie. Przy Sile 0 ofiara traci przytomność i można ją swobodnie zabić; jeśli przeżyje, odzyskuje 5 Siły dziennie w łóżku. W świetle stal mieni się czerwonawo.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "Blood Drinker" }
+      { "src": "treasure", "page": 10, "from": "Blood Drinker", "to": "Charm of Hotek" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -165,7 +165,7 @@
     "facts": { "SW": "35", "Wartość (ZK)": "500", "Obc.": "0", "Dostępność": "Rzadka", "W źródle": "Charm of Hotek", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wielokrotnie przerabiane szczątki narzędzi, którymi Hotek wykuł czarną zbroję Malekitha, Króla-Czarnoksiężnika mrocznych elfów. Noszony na ciele daje Cechę **Niewrażliwość (Ogień)** i +1 PP na wszystkich lokacjach, ale jest nasycony Mroczną Magią: −20 do wszystkich Testów Zepsucia (MG nie zdradza, że to przez amulet).",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "Charm of Hotek" }
+      { "src": "treasure", "page": 10, "from": "Charm of Hotek", "to": "Dagger of the Moot" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -180,7 +180,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "400", "Obc.": "0", "Dostępność": "Rzadka", "W źródle": "Dagger of the Moot", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Dzieło dawno zmarłego czarodzieja Imperium, znanego z agresywnych niziołczych sług. Moc działa tylko w rękach niziołka: wtedy liczy się jako zwykły miecz pod każdym względem i daje +10 do Broni Białej (Podstawowej). Dla innych – zwykły sztylet.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "Dagger of the Moot" }
+      { "src": "treasure", "page": 10, "from": "Dagger of the Moot", "to": "Dawnstone" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -210,7 +210,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Dazh’s Flint", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Klinowaty kawałek wulkanicznej skały, znaleziony na Mrocznych Ziemiach przez krasnoludzkiego poszukiwacza skarbów Grugniego Goldfindera. Przyłożony do czegoś łatwopalnego (hubka, tkanina, włosy, papier) natychmiast to zapala. Uważany przez Kolegium Ognia za dawno zaginiony – podobno zapłacą sowitą nagrodę.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "Dazh’s Flint" }
+      { "src": "treasure", "page": 10, "from": "Dazh’s Flint", "to": "Enchanted Rope" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -225,7 +225,7 @@
     "facts": { "SW": "43", "Wartość (ZK)": "4200", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Enchanted Rope", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Robi się je tylko w Arabii; odcinki k10+2 stóp są w Starym Świecie egzotyczne, dłuższe – prawie niespotykane poza Arabią. Lina jest ożywiona, walczy jak postać, owija się wokół broni jednoręcznej.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 41 | – | 33 | 33 | 100 | 88 | 66 | 15 | 43 | – | 13 |\n\n**Cechy:** Pancerz 3, Dusiciel, Niewrażliwość na Psychologię, Rozmiar i Ochrona: 1–1,5 m – Mały, Ochrona 10; 2–3,5 m – Przeciętny, Ochrona 9+; 4–6 m – Duży, Ochrona 8+. Nie odzyskuje Żywotności. Na rozkaz wiąże węzły i pęta, chwyta konkretne przedmioty i istoty; jej ataki nie są magiczne, chyba że trzyma magiczną broń. 50% szans, że znaleziona nie ma żywego właściciela – trzeba ją opanować; mająca właściciela słucha innego tylko na jego rozkaz.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "Enchanted Rope" }
+      { "src": "treasure", "page": 10, "from": "Enchanted Rope", "to": "Fauschlag Ring" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -240,7 +240,7 @@
     "facts": { "SW": "25", "Wartość (ZK)": "500", "Obc.": "0", "Dostępność": "Egzotyczna", "W źródle": "Fauschlag Ring", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Żelazny pierścień z odłamkiem skały wydobytej w Middenheimie, podobno z mocą samego Ulryka; ceniony przez kapłanów Ulryka. **+5 WW**, wyznawcy Ulryka **+10**.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "Fauschlag Ring" }
+      { "src": "treasure", "page": 10, "from": "Fauschlag Ring", "to": "Fencer’s Blades" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -255,7 +255,7 @@
     "facts": { "SW": "25", "Wartość (ZK)": "5000", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Fencer’s Blades", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Bliźniacze rapiery: **+10 WW**, gdy walczysz oboma naraz. W Imperium znanych jest kilkadziesiąt kompletów, głównie u szlachty; czasem trafiają na aukcje egzotycznych towarów.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "Fencer’s Blades" }
+      { "src": "treasure", "page": 10, "from": "Fencer’s Blades", "to": "Gem of Nurgle" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -270,7 +270,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Gem of Nurgle", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Zielony klejnot – podobno z pierścienia samego Nurgla (niepotwierdzone). Plotki mówią o tajemniczej gnijącej chorobie u wszystkich, którzy go dotykają; ostatnio miał zostać przemycony do Nuln i rozsiać chorobę w kryjówce półświatka zwanej Azylem. Mówi się, że radny Albrecht Oldenhaller sam wynajął przemytników i ma klejnot – władze Nuln stanowczo zaprzeczają.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "Gem of Nurgle" }
+      { "src": "treasure", "page": 10, "from": "Gem of Nurgle", "to": "The Gilded Armour" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -285,7 +285,7 @@
     "facts": { "SW": "55", "Wartość (ZK)": "–", "Obc.": "6", "Dostępność": "Unikalna", "W źródle": "The Gilded Armour", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Złota zbroja płytowa podarowana Magnusowi Pobożnemu przez elfy po Wielkiej Wojnie z Chaosem. Dziwna siła odpycha każdą broń: **+1 PP** na wszystkich lokacjach, a każdy przeciwnik w walce wręcz musi zdać Test Siły, by w ogóle spróbować cię uderzyć. Przechowywana w imperialnym skarbcu, noszona od święta przez Imperatora lub jego czempiona.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "The Gilded Armour" }
+      { "src": "treasure", "page": 10, "from": "The Gilded Armour", "to": "The Golden Eye of Tzeentch" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -300,7 +300,7 @@
     "facts": { "SW": "88", "Wartość (ZK)": "1000", "Obc.": "0", "Dostępność": "Rzadka", "W źródle": "The Golden Eye of Tzeentch", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Amulet w kształcie misternie rzeźbionego złotego berła z hipnotycznymi, wijącymi się wzorami. Na początku każdej Rundy wszyscy wrogowie w walce wręcz wykonują Przeciętny (+20) Test SW albo dostają tyle Stanów Oszołomienie, ile PS porażki (min. 1). Aktywować go mogą tylko kultyści Tzeentcha; inny posiadacz co tydzień testuje Zepsucie (poważne), dopóki go nie wyrzuci.",
     "refs": [
-      { "src": "treasure", "page": 10, "from": "The Golden Eye of Tzeentch" }
+      { "src": "treasure", "page": 10, "from": "The Golden Eye of Tzeentch", "to": "Griffon Claw" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -330,7 +330,7 @@
     "facts": { "SW": "30", "Wartość (ZK)": "600", "Obc.": "4", "Dostępność": "Rzadka", "W źródle": "Harness of Fearlessness", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Uprząż z najlepszej brązowej skóry i twardego, niebieskawego gromrilu, pożądana przez jeźdźców rumaków bojowych. Założona na zwykłego konia daje mu Cechę **Niewrażliwość na Psychologię**.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Harness of Fearlessness" }
+      { "src": "treasure", "page": 11, "from": "Harness of Fearlessness", "to": "Heart of Woe" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -345,7 +345,7 @@
     "facts": { "SW": "45", "Wartość (ZK)": "2000", "Obc.": "0", "Dostępność": "Ograniczona", "W źródle": "The Heart of Woe", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wielki rubin w kształcie serca, migoczący własnym życiem. Gdy jego nosiciel zginie, kamień rozpryskuje się na tysiąc kawałków w promieniu tylu metrów, ile wynosi jego maksymalna Żywotność: każdy w obszarze dostaje automatyczne trafienie z Obrażeniami = maks. Żywotność nosiciela + k10 (przy 10 także Trafienie Krytyczne; BWt i PP chronią). Noszony często jawnie przez ważnych szlachciców dla odstraszenia skrytobójców – i przez straceńców.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Heart of Woe" }
+      { "src": "treasure", "page": 11, "from": "Heart of Woe", "to": "Helm of Encouragement" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -360,7 +360,7 @@
     "facts": { "SW": "35", "Wartość (ZK)": "1500", "Obc.": "2", "Dostępność": "Rzadka", "W źródle": "Helm of Encouragement", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Prosty metalowy hełm (zwykłe PP), który szepcze w myślach słowa otuchy: BSW poziomów Talentu **Nieustraszony (Wszystko)**. Rzucasz się jednak w sytuacje, których należałoby unikać, nadmiernie pewny siebie – MG podsuwa gorsze rozwiązania, do których czujesz przymus.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Helm of Encouragement" }
+      { "src": "treasure", "page": 11, "from": "Helm of Encouragement", "to": "Helm of Telepathy" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -375,7 +375,7 @@
     "facts": { "SW": "40", "Wartość (ZK)": "32000", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Helm of Telepathy", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Lity srebrny czepiec – jak hełm płytowy, z Zaletą Wytrzymały (4). Wysyłasz myśli każdemu w promieniu SW metrów (musi znać twój język) i zaglądasz w cudze myśli (Przeciwstawny Test SW; przy 0 PS MG może podać fałsz). Po BSW tygodniach noszenia przy każdym użyciu telepatii – rozsadzający ból głowy, Stan Oszołomienie na k10 minut. Zdejmiesz go tylko, wygrywając Przeciwstawny Test SW (raz dziennie).",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Helm of Telepathy" }
+      { "src": "treasure", "page": 11, "from": "Helm of Telepathy", "to": "Helstrum’s Staff" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -390,7 +390,7 @@
     "facts": { "SW": "45", "Wartość (ZK)": "–", "Obc.": "2", "Dostępność": "Unikalna", "W źródle": "Helstrum’s Staff", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wbrew nazwie nigdy nie należała do pierwszego Teogonisty Johanna Helstruma – była symbolem urzędu przez prawie tysiąc lat i zaginęła w zamętach po Czarnej Zarazie 1111 KI; kult Sigmara zrobił kopię. Noszona daje maksymalny poziom Talentów **Porywająca Gorliwość, Krasomówstwo i Mówca**.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Helstrum’s Staff" }
+      { "src": "treasure", "page": 11, "from": "Helstrum’s Staff", "to": "Lantern of Days" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -405,7 +405,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "1000", "Obc.": "1", "Dostępność": "Rzadka", "W źródle": "Lantern of Days", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Ozdobna latarnia z ciemnego drewna – świeci jak latarnia sztormowa, ale jedna porcja oliwy starcza na k10 dni.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Lantern of Days" }
+      { "src": "treasure", "page": 11, "from": "Lantern of Days", "to": "Light Sabre" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -420,7 +420,7 @@
     "facts": { "SW": "50", "Wartość (ZK)": "5000", "Obc.": "0", "Dostępność": "Rzadka", "W źródle": "Light Sabre", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Rapier lekki jak piórko (Obc. 0). Na początku każdej twojej Tury daje **+1 Przewagi**.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Light Sabre" }
+      { "src": "treasure", "page": 11, "from": "Light Sabre", "to": "Lyre of Melody" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -435,7 +435,7 @@
     "facts": { "SW": "35", "Wartość (ZK)": "2000", "Obc.": "1", "Dostępność": "Ograniczona", "W źródle": "Lyre of Melody", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Gra piękne, nawiedzające melodie: daje Umiejętność Występy (Lira) z 20 rozwinięciami; możesz odwrócić nieudany Test Występów (Lira), jeśli to da sukces.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Lyre of Melody" }
+      { "src": "treasure", "page": 11, "from": "Lyre of Melody", "to": "Orb of Ghrond" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -450,7 +450,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "10000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Orb of Ghrond", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Obsydianowa kula ukazująca straszny wgląd w Królestwo Chaosu i fragmenty przyszłości. Każdy poza mrocznymi elfami, kto w nią spojrzy, testuje Zepsucie (poważne) z Trudnością Bardzo Trudny (−30) – ale wyraźnie widzi ważne przyszłe wydarzenie (wybiera MG).",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Orb of Ghrond" }
+      { "src": "treasure", "page": 11, "from": "Orb of Ghrond", "to": "Pen of Endless Ink" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -465,7 +465,7 @@
     "facts": { "SW": "10", "Wartość (ZK)": "2000", "Obc.": "0", "Dostępność": "Egzotyczna", "W źródle": "Pen of Endless Ink", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Ma w sobie cały atrament, jakiego kiedykolwiek będzie potrzebować.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Pen of Endless Ink" }
+      { "src": "treasure", "page": 11, "from": "Pen of Endless Ink", "to": "Psychic Sword" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -480,7 +480,7 @@
     "facts": { "SW": "55", "Wartość (ZK)": "3000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Psychic Sword", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wygląda jak zwykły miecz, ale jego ciosy nie mają formy fizycznej – przenikają przedmioty i atakują duszę. Cel dostaje Stan **Zaskoczenie** i nie może parować (Test bez przeciwstawienia); uważny przeciwnik nauczy się następnym razem robić unik. Obrażenia liczy się z BSW zamiast BS. Nie działa na stworzenia z Niewrażliwością na Psychologię i bez SW.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Psychic Sword" }
+      { "src": "treasure", "page": 11, "from": "Psychic Sword", "to": "Runefang" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -495,7 +495,7 @@
     "facts": { "SW": "75", "Wartość (ZK)": "–", "Obc.": "1", "Dostępność": "Unikalna", "W źródle": "Runefang", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wszystkie noszą Mistrzowską Runę Alarica Szalonego. Po bitwie na Przełęczy Czarnego Ognia król Kurgan Żelaznoręki kazał runotwórcy Alaricowi wykuć miecz dla każdego z dwunastu wodzów armii Sigmara; gdy skończył, Sigmar odszedł na wschód, a wodzowie nie żyli – miecze trafiły do Imperatora, który rozdzielił je między elektorów prowincji. Dziś elektorów jest mniej; dwa zapasowe Kły przechowuje Imperator w skarbcu w Altdorfie i czasem wydaje bohaterom w godzinie próby.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Runefang" }
+      { "src": "treasure", "page": 11, "from": "Runefang", "to": "Sand of Flinging" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -510,7 +510,7 @@
     "facts": { "SW": "45", "Wartość (ZK)": "1100", "Obc.": "0", "Dostępność": "Egzotyczna", "W źródle": "Sand of Flinging", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Egzotyczna substancja zaczarowana podobno przez czarowników z Kitaju – w Imperium nie wiadomo, jak ją robić. Fiolka albo saszetka na k10 użyć. Szczyptę rzucasz do 12 m; chmura piasku w promieniu 4 m – wszyscy w obszarze dostają tyle Stanów **Oślepienie**, ile wynosi twoja BZr.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Sand of Flinging" }
+      { "src": "treasure", "page": 11, "from": "Sand of Flinging", "to": "Scrivener’s Candle" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -525,7 +525,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "10", "Obc.": "2", "Dostępność": "Ograniczona", "W źródle": "Scrivener’s Candle", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Duże świece z rzadkiego wosku olbrzymich pszczół z bajecznego Indu, częste na najlepszych uniwersytetach Imperium; piżmowy zapach. Czytając przy ich świetle, masz **+20 Int**. Jedna oświetla przeciętny pokój przez 24 godziny.",
     "refs": [
-      { "src": "treasure", "page": 11, "from": "Scrivener’s Candle" }
+      { "src": "treasure", "page": 11, "from": "Scrivener’s Candle", "to": "Scroll of the Fifth Lore" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -555,7 +555,7 @@
     "facts": { "SW": "40", "Wartość (ZK)": "42000", "Obc.": "4", "Dostępność": "Egzotyczna", "W źródle": "Shiny Armour", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Złoty napierśnik z wielkim, wytłaczanym wizerunkiem płonącej komety Sigmara – zbyt bogato zdobiony, by go zakryć. **4 PP**, bez Wady Wrażliwe punkty. +2 poziomy Talentu Atrakcyjny i +20 Ogd wobec tych, którym taki przepych imponuje (oburzonych – odwrotnie, decyduje MG). Przyciąga ataki dystansowe i pociski (nie magiczne) w swoją lokację, z +20 do trafienia. Podobno miała wielu krótko żyjących właścicieli.",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Shiny Armour" }
+      { "src": "treasure", "page": 12, "from": "Shiny Armour", "to": "Silver Seal" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -571,7 +571,7 @@
     "facts": { "SW": "35", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Silver Seal", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wszystkie ataki na noszącego mają **−10**; noszący ma poziom Talentu **Odporność na Magię**. Magiczna ochrona wykuta dla Magnusa Pobożnego po Wielkiej Wojnie z Chaosem: brylant w srebrnym dysku, wisi dziś na szyi Imperatora. Krążą kopie i fałszerstwa – jedna czy dwie podobno działają.",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Silver Seal" }
+      { "src": "treasure", "page": 12, "from": "Silver Seal", "to": "Spear of Seeking" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -586,7 +586,7 @@
     "facts": { "SW": "55", "Wartość (ZK)": "2250", "Obc.": "2", "Dostępność": "Rzadka", "W źródle": "Spear of Seeking", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Czarne drzewce, srebrny grot z wijącymi się grawerunkami. Wypatruje nazwanego wroga do 150 m, omijając innych, i wbija się w jego pierś. Trzeba wykrzyczeć pełne imię celu – przy najmniejszym błędzie wraca i trafia rzucającego. Atak: k100 przeciw Broni Zasięgowej 100 (5% porażki).",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Spear of Seeking" }
+      { "src": "treasure", "page": 12, "from": "Spear of Seeking", "to": "Staff of Damnation" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -602,7 +602,7 @@
     "facts": { "SW": "66", "Wartość (ZK)": "1150", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Staff of Damnation", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Tylko dla nekromantów: dwumetrowy kostur z czarnej kości słoniowej rzeźbiony w czaszki, kości i dręczone ciała. Ożywieńcy w promieniu SW metrów od dzierżącego mają podwojoną Szybkość i +1 Przewagi na Rundę (bez kumulacji). Na koniec każdej Rundy MG rzuca k10 – wynik poniżej liczby Rund działania: moc się wyczerpuje, ponowne użycie po 24 godzinach. Nie-nekromanta noszący go 8 dni lub dłużej dostaje k10 Punktów Zepsucia (umysł), potem 1 tygodniowo, dopóki go nie wyrzuci.",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Staff of Damnation" }
+      { "src": "treasure", "page": 12, "from": "Staff of Damnation", "to": "Staff of the Whitespore" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -617,7 +617,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "300", "Obc.": "2", "Dostępność": "Rzadka", "W źródle": "Staff of the Whitespore", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Jeden koniec rzeźbiony w wskazującą dłoń, drugi w szponiastą stopę; dzieło czarownika Nurgla Helmuta Whitespore’a, kopiowane przez kultystów. Nie działa na nie-czarujących; czarującemu chętnie się oddaje: poziom Talentu **Percepcja Magiczna**, +1 PS do udanych Testów Splatania i Języka (Magicznego) przy zaklęciach Magii Chaosu (Nurgle) i Magii Tajemnej (Demonologia). Śnią ci się kuszące oblicza Chaosu; jeśli się opierasz, MG potajemnie rzuca za ciebie Bardzo Łatwy (+60) Test Opanowania przy każdym śnie – pierwsza porażka daje Talent **Magia Chaosu (Nurgle)** za darmo (dalej za zwykłe PD).",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Staff of the Whitespore" }
+      { "src": "treasure", "page": 12, "from": "Staff of the Whitespore", "to": "Storm Helm" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -632,7 +632,7 @@
     "facts": { "SW": "35", "Wartość (ZK)": "1400", "Obc.": "2", "Dostępność": "Egzotyczna", "W źródle": "Storm Helm", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Lśniący biały hełm z wielką, nieporęczną przyłbicą; głos noszącego brzmi grzmiąco i złowieszczo. **+4 PP na głowę**, ale −20 do wszystkich Testów US, Ogd, Języka i Percepcji. Po opanowaniu nie da się go zdjąć bez zdjęcia klątwy.",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Storm Helm" }
+      { "src": "treasure", "page": 12, "from": "Storm Helm", "to": "Sword of Battle" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -647,7 +647,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "4000", "Obc.": "1", "Dostępność": "Egzotyczna", "W źródle": "Sword of Battle", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Dar dla ludzi, którzy wyświadczyli krasnoludom wielką przysługę. Każdy wygląda i ma Zalety inaczej, ale wszystkie są z gromrilowego stopu z Runą Furii na rękojeści.",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Sword of Battle" }
+      { "src": "treasure", "page": 12, "from": "Sword of Battle", "to": "Sword of Justice" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -662,7 +662,7 @@
     "facts": { "SW": "–", "Wartość (ZK)": "–", "Obc.": "1", "Dostępność": "Unikalna", "W źródle": "Sword of Justice", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Unikalny miecz z Runą Uraz i Runą Furii, przekazywany od czempiona do czempiona za kolejnych Imperatorów – broń i symbol lojalności, umiejętności i przyjaźni krasnoludów i ludzi. Dzierży go Ludwig Schwarzhelm, Czempion Imperatora.",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Sword of Justice" }
+      { "src": "treasure", "page": 12, "from": "Sword of Justice", "to": "Talisman of Ulric" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -677,7 +677,7 @@
     "facts": { "SW": "45", "Wartość (ZK)": "–", "Obc.": "0", "Dostępność": "Unikalna", "W źródle": "Talisman of Ulric", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Amulet w kształcie srebrnego wilczego łba: na początku twojej Tury odzyskujesz 1 Żywotność (jeśli żyjesz). Wyznawca Ulryka nie musi go opanowywać. Rodowa pamiątka Todbringerów z Middenlandu, nosi ją elektor Boris Todbringer – oznaka władzy jak rodowy Runiczny Kieł. Krąży wiele kopii i fałszerstw bez mocy.",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "Talisman of Ulric" }
+      { "src": "treasure", "page": 12, "from": "Talisman of Ulric", "to": "The Tomb-Blade of Arkhan" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -692,7 +692,7 @@
     "facts": { "SW": "88", "Wartość (ZK)": "–", "Obc.": "1", "Dostępność": "Unikalna", "W źródle": "The Tomb-Blade of Arkhan", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Czarny, runiczny miecz potężnego nekromanty Arkhana Czarnego – więzi dusze zabitych, a ich puste ciała służą dzierżącemu. Zabity tym ostrzem wykonuje Przeciwstawny Test SW: sukces – umiera normalnie (może użyć Punktu Przeznaczenia); porażka – ciało natychmiast spływa z kości, a szkielet wstaje jako sługa dzierżącego (bez Punktu Przeznaczenia). Duszę może ocalić tylko kapłan Morra. Bezpiecznie władają nim tylko nekromanci, wampiry i lisze; inni co dzień mają 50% szans na Grobową Zgniliznę i ekspozycję na Zepsucie (pomniejsze).",
     "refs": [
-      { "src": "treasure", "page": 12, "from": "The Tomb-Blade of Arkhan" }
+      { "src": "treasure", "page": 12, "from": "The Tomb-Blade of Arkhan", "to": "Wyrmslayer" }
     ],
     "see": ["treas-przedmioty-znane"]
   },
@@ -753,7 +753,7 @@
     "facts": { "SW": "2k10+35 (45)", "Limit": "1 na miejsce", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Robione parami – każde pokazuje odbicie, które widziałoby drugie, co pozwala rozmawiać i widzieć się dwóm stronom; łączą się tylko ze swoim bliźniakiem. Od lusterka ręcznego (Obc. 0) po lustro do ziemi (Obc. 4). Zasięg nieograniczony na lądzie, ale łączność zrywa ponad 800 km wody. Nieudana próba opanowania – 25% szans na klątwę. Znalezione w domu albo w łupie – 95% szans, że to pojedyncze lustro bez bliźniaka (świetny zaczyn przygody).",
     "refs": [
-      { "src": "treasure", "page": 15, "from": "ALL-SEEING MIRRORS" }
+      { "src": "treasure", "page": 15, "from": "ALL-SEEING MIRRORS", "to": "AMMUNITION" }
     ],
     "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
   },
@@ -843,7 +843,7 @@
     "facts": { "SW": "2k10+25 (35)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Sprytni czarodzieje ulepszali wiele banalnych akcesoriów.\n\n**k100:** 01–10 Torba Znikania, 11–20 Torba Składania, 21–30 Torba Lekkości, 31–35 Torba z Middenheimu, 36–40 Torba Zapasów, 41–50 Piersiówka Pochłaniania, 51–60 Dziurawa Sakwa, 61–70 Sakiewka z Zębami, 71–75 Szczurzy Worek, 76–90 Bukłak Orzeźwienia, 91–95 Bukłak Wiwerny, 96–00 Wodnisty Bukłak.\n\n- **Torba Znikania** – wygląda i działa jak zwykła torba, ale gdy właściciel śpi, wszystko w niej znika z tego świata na zawsze.\n- **Torba Składania** – kieszeń w nieznanym wymiarze, mieści nieskończenie wiele; ale wszystko o Obc. 1+ lub dłuższe niż 30 cm zostaje wielokrotnie złożone – zwykle się łamie. Monety, widelce i rzeczy z natury składane (ubrania, papier) wychodzą w całości.\n- **Torba Lekkości** (plecak) – przedmioty w środku prawie nic nie ważą: limit k10+10 Obc., pełna waży 2 Obc.; żadne żywe stworzenie większe od Drobnego.\n- **Torba z Middenheimu** – jak Torba Lekkości, a do tego odporna na zwykły ogień i wodę (nie na zgniecenie) – idealna na pergaminy. Wymyślona w Middenheimie, kopiowana, w Imperium nierzadka.\n- **Torba Zapasów** – mała skórzana sakwa (Obc. 0); raz dziennie czarujący wyjmuje z niej składniki do jednego zaklęcia (trzeba użyć w minutę, inaczej się rozsypią).\n- **Piersiówka Pochłaniania** (wynalazek krasnoludzkiego piwowara) – mieści 10 pint alkoholu albo 1 pintę innego płynu; pijący z niej ma +20 do Mocnej Głowy.\n- **Dziurawa Sakwa** – pobłogosławiona przez samego Ranalda, dość powszechna: raz dziennie włóż coś do środka – +1 Punkt Szczęścia; przedmiot wypada po k10 minutach, choć sakwa nie ma widocznych dziur.\n- **Sakiewka z Zębami** – zamawiana przez bogatych kupców: każdy poza właścicielem, kto ją otworzy, zostaje ugryziony – 1 Rana (przez pancerz) i Stan Pochwycenie (Siła 60), potem co Rundę +1 Rana i +1 Pochwycenie, aż usunie wszystkie Pochwycenia, a sakiewka wrzeszczy „Złodziej! Złodziej!”. Skradzioną można próbować opanować raz dziennie – SW 75, co dzień z dala od właściciela −10. Podobno są też większe torby i worki z kłami, nawet z jadem.\n- **Szczurzy Worek** – niekończący się zapas szczurów z niewidzialnego portalu; rzucony szczur zadaje 1 Ranę przy udanym Teście US. Trzeba je karmić co dzień, inaczej głośno się zjadają. MG nagradza pomysłowość – a gdy worek stanie się zbyt wygodny, do miasta przyjeżdżają łowcy czarownic szukający właśnie jego.\n- **Bukłak Orzeźwienia** – dopóki trzyma go właściciel, każdy pijący traci 1 Stan Zmęczenie (raz dziennie na osobę).\n- **Bukłak Wiwerny** – pijący, cokolwiek wlano, dostaje 2 Stany Zatrucie.\n- **Wodnisty Bukłak** – wygląda na zrobiony ze skóry rozumnej istoty (człowieka, elfa, niziołka…) i subtelnie odpycha; każdy płyn zmienia się w kilka minut w chłodną, świeżą wodę. Przyglądający się może poczuć odrazę do właściciela.",
     "refs": [
-      { "src": "treasure", "page": 20, "from": "CONTAINERS" }
+      { "src": "treasure", "page": 20, "from": "CONTAINERS", "to": "GLOVES" }
     ],
     "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
   },
@@ -888,7 +888,7 @@
     "facts": { "SW": "3k10+40 (55)", "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Zwykle samoodnawiający się magazyn energii.\n\n**k100:** 01–15 Klejnot Wglądu, 16–55 Klejnot Zaklęcia, 56–60 Klejnot-Grymuar, 61–70 Klejnot Tajemny, 71–00 Kamień Mocy.\n\n- **Klejnot Wglądu** – raz na sesję: k10 – nieparzysty: Test Opanowania na Zepsucie (pomniejsze); parzysty: Oszołomienie i k10 Obrażeń psychicznych (minus BWt). Po dojściu do siebie poznajesz użyteczną informację o przygodzie (skarb, zdolności następnego „szefa”, zdrajca…) – możesz prosić o konkret, ale decyduje MG.\n- **Klejnot Zaklęcia** – jedno zaklęcie, dla czarującego znającego jego Tradycję; raz dziennie, automatyczny sukces z PS równymi BSW; nie poruszają Wiatrów Magii.\n- **Klejnot-Grymuar** – jak wyżej, ale więcej zaklęć (k10: 1–4 dwa, 5–8 trzy, 9–10 cztery).\n- **Klejnot Tajemny** – k10 PS do jednego zaklęcia na sesję.\n- **Kamień Mocy** – Teclis i elfy, dzieląc się magią z Imperium, nauczyły też ich tworzenia; to długi i groźny proces, więc są rzadkie i robi się je raczej na fronty Imperium niż dla Kolegiów. Każdy jest związany z Wiatrem: raz na sesję obniża PZ zaklęcia tej Tradycji o 1 **albo** – niszcząc kamień – automatycznie rzuca zaklęcie bez ryzyka Manifestacji (PS = BSW).\n\n| k100 | Kolegium | Tradycja | Wiatr | Kamień |\n|---|---|---|---|---|\n| 01–13 | Bursztynowe | Zwierząt | Ghur | bursztyn upiorny |\n| 14–25 | Ametystowe | Śmierci | Shyish | kamień kresu |\n| 26–38 | Jasne | Ognia | Aqshy | ognisty rubin |\n| 39–50 | Niebiańskie | Niebios | Azyr | prawdziwy szafir |\n| 51–63 | Złote | Metalu | Chamon | złotokamień |\n| 64–75 | Szare | Cieni | Ulgu | kryształowa mgła |\n| 76–88 | Jadeitowe | Życia | Ghyran | vitaellum |\n| 89–00 | Świetliste | Światła | Hysh | kamień światła |\n\nElfy Ulthuanu tworzą kamienie doskonałe, dowolnej wielkości – ale ludzcy czarodzieje nie potrafią ich używać albo bardzo by się okaleczyli.",
     "refs": [
-      { "src": "treasure", "page": 22, "from": "JEWELS OF POWER" }
+      { "src": "treasure", "page": 22, "from": "JEWELS OF POWER", "to": "POTIONS" }
     ],
     "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty", "wm-kamienie-mocy"]
   },
@@ -1535,7 +1535,7 @@
     "facts": { "Limit": "brak", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Zwoje zawierają zaklęcia lub efekty podobne do zaklęć, spisane inaczej niż w grimuarach i chronione przed Manifestacją. Każdy piśmienny znający Język (Magiczny) może rzucić z nich zaklęcie bez ryzyka Manifestacji; gdy potrzebne są PS – rzuć k10. Po rzuceniu zwój rozsypuje się w pył. Zwój zawiera tylko instrukcję uwolnienia zgromadzonej energii (w lingua praestantia), nie pełny opis – nie da się z niego nauczyć zaklęcia ani go przepisać.\n\n**k100:** 01–10 przeklęty, 11–15 Rozproszenia, 16–20 Odbicia, 21–25 Wysysania, 26–30 Mocy, 31–35 Zdjęcia Klątwy, 36–40 Osłony, 41–00 zwój z zaklęciem.\n\n- **Przeklęty** – wygląda jak inny zwój (losowy), więc unika wykrycia; użycie daje efekt z przeklętych przedmiotów.\n- **Rozproszenia** – zamiast próby rozproszenia czytasz zwój: zaklęcie przeciwnika zostaje automatycznie rozproszone (nie działa na zaklęcie z Niepowstrzymaną Siłą).\n- **Odbicia** – zamiast rozproszenia: zaklęcie wraca do rzucającego, który nie może uniknąć skutków.\n- **Wysysania** – zamiast rozproszenia: zaklęcie działa normalnie, potem zyskujesz energię jak przy Splataniu, równą jego PS; musisz rzucić zaklęcie w następnej Akcji, inaczej Większa Manifestacja.\n- **Mocy** – przy rzucaniu: udany Test liczy się jako Trafienie Krytyczne, nieudany – jako Pech.\n- **Zdjęcia Klątwy** – automatycznie usuwa klątwę z istoty.\n- **Osłony** – zamiast rozproszenia: zaklęcie działa, ale wszystkie cele dostają dwa poziomy Talentu Odporność na Magię do końca Rundy.\n- **Zwój z zaklęciem** – zwykle jedno zaklęcie; ok. 10% ma 1–5 zaklęć z tej samej Tradycji (losowe albo wg MG). Każde znika po rzuceniu, zwój rozpada się po ostatnim.",
     "refs": [
-      { "src": "treasure", "page": 28, "from": "SCROLLS" }
+      { "src": "treasure", "page": 28, "from": "SCROLLS", "to": "TOMES" }
     ],
     "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
   },
@@ -1626,7 +1626,7 @@
     "facts": { "Limit": "1", "Autor": "Chris MacLean", "Język źródła": "angielski (przekład własny)" },
     "summary": "Limit: 1. Czarodzieje z Kolegiów zwykle noszą kostury – nie są konieczne do czarowania, ale oznaczają status; niektóre są zaklęte. Losowy kostur ma losową Tradycję. Nie ma woli – używa go każdy mag.\n\n**k100:** 01–25 bez zdolności, cecha Niełamliwa; 26–30 Wysychania Eteru; 31–40 Splatania; 41–55 Energii; 56–60 Pochłaniania Zaklęć; 61–75 Złodziej Zaklęć; 76–00 Uderzenia.\n\n- **Wysychania Eteru** – po trafieniu Przeciwstawny Test SW; wygrana na zawsze odbiera celowi Język (Magiczny) i Splatanie (chyba że zawrze pakt z groźną mocą).\n- **Splatania** – +1 PS do udanych Testów Splatania.\n- **Energii** – raz na sesję +1 PS do Testu Języka (Magicznego).\n- **Pochłaniania Zaklęć** – zaklęcie rzucone na ciebie wsiąka w kostur; w następnej Akcji premia do Obrażeń równa PZ zaklęcia. Jedno naraz.\n- **Złodziej Zaklęć** – trafiony rzucający nie czaruje do końca starcia.\n- **Uderzenia** – +1 PS do udanych Testów Walki Wręcz kosturem.",
     "refs": [
-      { "src": "treasure", "page": 33, "from": "WIZARD STAFFS" }
+      { "src": "treasure", "page": 33, "from": "WIZARD STAFFS", "to": "WEAPONS OF CHAOS" }
     ],
     "see": ["treas-losowe-artefakty", "treas-magiczne-przedmioty"]
   },

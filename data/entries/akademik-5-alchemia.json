@@ -73,7 +73,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "1", "Typowe powiązania sympatyczne": "brandy, rubin, siarka", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Obrażenia 1" },
     "summary": "Destylacja daje wysoce lotny eliksir. Ciśnięty w cel (Test Broni Zasięgowej (Miotana)) zadaje jedno trafienie o Obrażeniach +1 (plus PS Testu; mieszanina gwałtownie się spala i gaśnie); nie podpala celu.",
     "refs": [
-      { "src": "akademik", "page": 50, "from": "Krok 1: Aqua Ardens" }
+      { "src": "akademik", "page": 50, "from": "Krok 1: Aqua Ardens", "to": "Krok 2: Extrinseca" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -88,7 +88,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "2", "Typowe powiązania sympatyczne": "jadeit, woda źródlana, aloes", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "leczy 2 Żyw" },
     "summary": "Odparowany eliksir – kojący balsam: na lekko rannym (bez Ran Krytycznych) leczy 2 Punkty Żywotności. Tylko raz na daną ranę.",
     "refs": [
-      { "src": "akademik", "page": 50, "from": "Krok 2: Extrinseca" }
+      { "src": "akademik", "page": 50, "from": "Krok 2: Extrinseca", "to": "Krok 3: Mercurium Vitae" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -103,7 +103,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "3", "Typowe powiązania sympatyczne": "pot zwierzoczłeka, krew szczura", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed." },
     "summary": "Z rtęcią – srebrzysty eliksir przywracający utracone włosy: każde użycie ok. 10% pierwotnej czupryny.",
     "refs": [
-      { "src": "akademik", "page": 50, "from": "Krok 3: Mercurium Vitae" }
+      { "src": "akademik", "page": 50, "from": "Krok 3: Mercurium Vitae", "to": "Krok 4: Aqua Fortis" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -118,7 +118,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "4", "Typowe powiązania sympatyczne": "pleśnie, jad pająka, amoniak", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Obrażenia 2" },
     "summary": "Z odczynnikami i kwasami – łagodny środek żrący: jedno trafienie o Obrażeniach +2.",
     "refs": [
-      { "src": "akademik", "page": 50, "from": "Krok 4: Aqua Fortis" }
+      { "src": "akademik", "page": 50, "from": "Krok 4: Aqua Fortis", "to": "Krok 5: Liquor Silicum" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -133,7 +133,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "5", "Typowe powiązania sympatyczne": "skóra węża, mięta", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "przerzut testu Odporności" },
     "summary": "Z ziołami i srebrną folią – mlecznobiały tonik: pijący może przerzucić Test Odporności (ze wszystkimi modyfikatorami) przeciw truciźnie. Nie leczy obrażeń już zadanych.",
     "refs": [
-      { "src": "akademik", "page": 50, "from": "Krok 5: Liquor Silicum" }
+      { "src": "akademik", "page": 50, "from": "Krok 5: Liquor Silicum", "to": "Krok 6: Aqua Vitae" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -148,7 +148,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "6", "Typowe powiązania sympatyczne": "krew demona, magnez, witriol", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Obrażenia 1" },
     "summary": "Z lotnymi alkoholami – wysoce łatwopalny eliksir, zapala się w zetknięciu z powietrzem lub wodą; trzymać w szczelnym pojemniku. Gdy pęknie – trafienie o Obrażeniach +1 każdemu, kto ma kontakt, i możliwy Stan Podpalenie.",
     "refs": [
-      { "src": "akademik", "page": 50, "from": "Krok 6: Aqua Vitae" }
+      { "src": "akademik", "page": 50, "from": "Krok 6: Aqua Vitae", "to": "Krok 7: Elixir Salis" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -163,7 +163,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "7", "Typowe powiązania sympatyczne": "bluszcz, wino, mech", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Test SW" },
     "summary": "Z siarką i ziołami – żółty eliksir kojący umysł: pijący wykonuje **Wymagający (+0) Test Siły Woli**, sukces = −1 Punkt Stresu.",
     "refs": [
-      { "src": "akademik", "page": 50, "from": "Krok 7: Elixir Salis" }
+      { "src": "akademik", "page": 50, "from": "Krok 7: Elixir Salis", "to": "Krok 8: Aqua Regia" }
     ],
     "see": ["akademik-eliksir-filozoficzny", "stres-zasady"]
   },
@@ -178,7 +178,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "8", "Typowe powiązania sympatyczne": "ślina chimery, wymiociny trolla", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Obrażenia 3, omija pancerz" },
     "summary": "Silny kwas: ochlapany cel otrzymuje trafienie o Obrażeniach +3, które ignoruje Punkty Pancerza.",
     "refs": [
-      { "src": "akademik", "page": 50, "from": "Krok 8: Aqua Regia" }
+      { "src": "akademik", "page": 50, "from": "Krok 8: Aqua Regia", "to": "Krok 9: Elixir Coralli" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -208,7 +208,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "10", "Typowe powiązania sympatyczne": "ocet, perfumy", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test Odporności" },
     "summary": "Ze składnikami gnijącymi – jaskrawozielony eliksir leczący wszystkie choroby, jeśli pijący zda **Wymagający (+0) Test Odporności**. Nie przywraca utraconej już Żywotności.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 10: Elixir Balsami" }
+      { "src": "akademik", "page": 51, "from": "Krok 10: Elixir Balsami", "to": "Krok 11: Aqua Mortis" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -223,7 +223,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "11", "Typowe powiązania sympatyczne": "onyks, belladonna, jad węża", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Bardzo Trudny (−30) test Odporności" },
     "summary": "Czarna „trucizna doskonała” – zabija na miejscu, chyba że pijący zda **Bardzo Trudny (−30) Test Odporności**. Nie do wykrycia.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 11: Aqua Mortis" }
+      { "src": "akademik", "page": 51, "from": "Krok 11: Aqua Mortis", "to": "Krok 12: Alkahest" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -238,7 +238,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "12", "Typowe powiązania sympatyczne": "diament, kość olbrzyma, róg demona", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Obrażenia 3 co rundę, ignoruje pancerz i Wytrzymałość" },
     "summary": "Dzieło życia wielu alchemików – uniwersalny rozpuszczalnik rozpuszczający wszystko poza jednym materiałem wskazanym przy wytwarzaniu (z niego musi być pojemnik). Ochlapany cel co Rundę otrzymuje trafienie o Obrażeniach +3, ignorujące Punkty Pancerza i Bonus z Wytrzymałości; nie da się go zmyć. Z czasem rozpuści nawet budynki – niektórzy twierdzą, że będzie przeżerał wszystko aż do środka ziemi!\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 12: Alkahest" }
+      { "src": "akademik", "page": 51, "from": "Krok 12: Alkahest", "to": "Krok 13: Extrinseca Magnus" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -253,7 +253,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "13", "Typowe powiązania sympatyczne": "skóra trolla, woda święcona", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "leczy 2k10 Żyw" },
     "summary": "Z zasadami i ziołami leczniczymi – maść leczy 2k10 Punktów Żywotności.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 13: Extrinseca Magnus" }
+      { "src": "akademik", "page": 51, "from": "Krok 13: Extrinseca Magnus", "to": "Krok 14: Humor Vitae" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -268,7 +268,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "14", "Typowe powiązania sympatyczne": "zęby wampira, magnetyt, rtęć", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed." },
     "summary": "Z oczyszczoną, odsoloną wodą – jasnoniebieski eliksir, który natychmiast usuwa wszystkie trucizny z krwi. Nie leczy obrażeń już zadanych.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 14: Humor Vitae" }
+      { "src": "akademik", "page": 51, "from": "Krok 14: Humor Vitae", "to": "Krok 15: Aqua Philosophorum" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -283,7 +283,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "15", "Typowe powiązania sympatyczne": "kryształ, sowie oczy, eter", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Wymagający (−10) test SW; +5% SW" },
     "summary": "Fioletowy eliksir, który przygotowuje umysł alchemika na odsłonięcie tajemnic świata: **Problematyczny (−10) Test Siły Woli** – sukces: trwale +5 do Siły Woli; porażka: k10 Punktów Stresu. Tylko raz.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 15: Aqua Philosophorum" }
+      { "src": "akademik", "page": 51, "from": "Krok 15: Aqua Philosophorum", "to": "Krok 16: Aqua Metallorum" }
     ],
     "see": ["akademik-eliksir-filozoficzny", "stres-zasady"]
   },
@@ -298,7 +298,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "16", "Typowe powiązania sympatyczne": "skóra niziołka, poświęcona relikwia", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "test Odporności" },
     "summary": "Z czystymi związkami – pomarańczowy eliksir leczący wszelkie fizyczne deformacje; jeśli pijący zda **Wymagający (+0) Test Odporności** – nawet mutacje Chaosu.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 16: Aqua Metallorum" }
+      { "src": "akademik", "page": 51, "from": "Krok 16: Aqua Metallorum", "to": "Krok 17: Panacea" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -313,7 +313,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "17", "Typowe powiązania sympatyczne": "mandragora, deszczówka", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed." },
     "summary": "Sfermentowany, niebieskozielony eliksir usuwa wszystkie trucizny i choroby i natychmiast leczy zadane przez nie obrażenia.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 17: Panacea" }
+      { "src": "akademik", "page": 51, "from": "Krok 17: Panacea", "to": "Krok 18: Elixir Vitae" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -328,7 +328,7 @@
     "facts": { "Receptura": "Eliksir Filozoficzny", "Krok": "18", "Typowe powiązania sympatyczne": "skóra wampira, krew elfa, ithilmar", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed." },
     "summary": "Z magicznymi składnikami, w tym kamieniami mocy – opalizujący eliksir przywraca młodość: wiek fizyczny 21 lat (człowiek; u innych ras odpowiednik). Odtąd co 10 lat trzeba wypić kolejny – inaczej po 10 latach natychmiastowa śmierć.\n\nPowyżej kroku 9 – zalecana granica badań w Imperium; tylko za zgodą MG.",
     "refs": [
-      { "src": "akademik", "page": 51, "from": "Krok 18: Elixir Vitae" }
+      { "src": "akademik", "page": 51, "from": "Krok 18: Elixir Vitae", "to": "Krok 19: Menstruum" }
     ],
     "see": ["akademik-eliksir-filozoficzny"]
   },
@@ -403,7 +403,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "srebrna różdżka z klejnotem związanym z kolorem zaklęcia-celu", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "8", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 24, akcja połowiczna, składnik +3" },
     "summary": "Celem może być dowolne zaklęcie – zawodzi. Skutki takie jak Manifestacje nadal obowiązują.",
     "refs": [
-      { "src": "akademik", "page": 53, "from": "Większe Rozproszenie" }
+      { "src": "akademik", "page": 53, "from": "Większe Rozproszenie", "to": "Pomniejsze Wyssanie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -418,7 +418,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "żywy komar", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "5", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 10, akcja połowiczna, składnik +1; k10 od rzutu na rzucanie" },
     "summary": "Odejmij **2 PS** od Testu Rzucania zaklęcia-celu; jeśli PS spadną poniżej PZ, zaklęcie zawodzi (przeliczenie kości: ustalone przy konwersji).\n\nCiało rzucającego kontrzaklęcie pochłania wyssaną energię. Jego następną Akcją musi być rzucenie zaklęcia – dodaje wtedy wyssane PS do Testu Rzucania (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia, ile PS wyssał.",
     "refs": [
-      { "src": "akademik", "page": 53, "from": "Pomniejsze Wyssanie" }
+      { "src": "akademik", "page": 53, "from": "Pomniejsze Wyssanie", "to": "Spowolnienie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -433,7 +433,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "smoła", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "2", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 4, akcja połowiczna, składnik +1; rzucanie celu trwa o akcję połowiczną dłużej" },
     "summary": "Zaklęcie-cel wymaga jeszcze jednej Akcji: rozstrzyga się dopiero w następnej Turze rzucającego (ustalone przy konwersji).",
     "refs": [
-      { "src": "akademik", "page": 53, "from": "Spowolnienie" }
+      { "src": "akademik", "page": 53, "from": "Spowolnienie", "to": "Pomniejsze Rozproszenie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -448,7 +448,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "hebanowa różdżka", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "5", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 8, akcja połowiczna, składnik +1; cel o PM do 15" },
     "summary": "Celem może być zaklęcie o PZ do 7 – zawodzi. Manifestacje i podobne skutki nadal obowiązują.",
     "refs": [
-      { "src": "akademik", "page": 53, "from": "Pomniejsze Rozproszenie" }
+      { "src": "akademik", "page": 53, "from": "Pomniejsze Rozproszenie", "to": "Zwykłe Rozproszenie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -463,7 +463,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "hebanowa różdżka z klejnotem związanym z kolorem zaklęcia-celu", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "7", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 16, akcja połowiczna, składnik +2; cel o PM do 25" },
     "summary": "Celem może być zaklęcie o PZ do 8 – zawodzi. Manifestacje i podobne skutki nadal obowiązują.",
     "refs": [
-      { "src": "akademik", "page": 53, "from": "Zwykłe Rozproszenie" }
+      { "src": "akademik", "page": 53, "from": "Zwykłe Rozproszenie", "to": "Większe Wyssanie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -478,7 +478,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "słój pijawek", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "8", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 20, akcja połowiczna, składnik +2; 2k10 od rzutu na rzucanie" },
     "summary": "Odejmij **4 PS** od Testu Rzucania zaklęcia-celu; poniżej PZ – zawodzi.\n\nCiało rzucającego kontrzaklęcie pochłania wyssaną energię. Jego następną Akcją musi być rzucenie zaklęcia – dodaje wtedy wyssane PS do Testu Rzucania (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia, ile PS wyssał.",
     "refs": [
-      { "src": "akademik", "page": 53, "from": "Wyssanie" }
+      { "src": "akademik", "page": 53, "from": "Wyssanie", "to": "Spowolnienie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -493,7 +493,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "ząb wampira", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "10", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie lub rytuał", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 30, akcja połowiczna, składnik +3; 3k10 od rzutu na rzucanie" },
     "summary": "Odejmij **6 PS** od Testu Rzucania zaklęcia lub rytuału-celu (w rytuale – od zebranych PS); poniżej PZ – zawodzi.\n\nCiało rzucającego kontrzaklęcie pochłania wyssaną energię. Jego następną Akcją musi być rzucenie zaklęcia – dodaje wtedy wyssane PS do Testu Rzucania (ale nadal go wykonuje). Jeśli nie rzuci zaklęcia, otrzymuje tyle Punktów Zepsucia, ile PS wyssał.",
     "refs": [
-      { "src": "akademik", "page": 53, "from": "Większe Wyssanie" }
+      { "src": "akademik", "page": 53, "from": "Większe Wyssanie", "to": "Odbicie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -508,7 +508,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "lusterko", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "połowa PZ zaklęcia-celu (w górę)", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy = połowa PM celu, akcja połowiczna, składnik +PM/10" },
     "summary": "Zaklęcie-cel, wymierzone w jedną lub więcej osób, odbija się w rzucającego je.",
     "refs": [
-      { "src": "akademik", "page": 53, "from": "Odbicie" }
+      { "src": "akademik", "page": 53, "from": "Odbicie", "to": "Odchylenie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -538,7 +538,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "wygięta strzała", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "połowa PZ zaklęcia-celu (w górę)", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie (magiczny pocisk)", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy = połowa PM celu, akcja połowiczna, składnik +PM/10" },
     "summary": "Zaklęcie-cel, które musi być magicznym pociskiem, trafia w inny cel w polu widzenia rzucającego Przekierowanie.",
     "refs": [
-      { "src": "akademik", "page": 54, "from": "Przekierowanie" }
+      { "src": "akademik", "page": 54, "from": "Przekierowanie", "to": "Utrudnienie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -553,7 +553,7 @@
     "facts": { "Tradycja": "Zaklęcia tajemne (kontrzaklęcie)", "Składnik": "krótki patyk", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "2", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 5, akcja połowiczna" },
     "summary": "Zaklęcie-cel działa tylko w połowie tak skutecznie jak zwykle – jak to się przejawia, decyduje MG.",
     "refs": [
-      { "src": "akademik", "page": 54, "from": "Utrudnienie" }
+      { "src": "akademik", "page": 54, "from": "Utrudnienie", "to": "Dzielenie się łaską Tzeentcha" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -568,7 +568,7 @@
     "facts": { "Tradycja": "Magia Chaosu (Tzeentch)", "Składnik": "symbol Tzeentcha", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "7", "Zasięg": "90 metrów", "Cel": "1 władający magią", "Czas": "do najbliższego wschodu lub zachodu słońca", "Oryginał 2 ed.": "Poziom Mocy 15, akcja pełna, składnik +2; 100 jardów; dodatkowa Kość Chaosu" },
     "summary": "Cel i rzucający to zaklęcie są obciążeni: **każdy dublet** w ich Testach Rzucania i Splatania (także udanych) wywołuje Mniejszą Manifestację (ustalone przy konwersji). To klątwa, nie kontrzaklęcie.",
     "refs": [
-      { "src": "akademik", "page": 54, "from": "Dzielenie się łaską Tzeentcha" }
+      { "src": "akademik", "page": 54, "from": "Dzielenie się łaską Tzeentcha", "to": "Ściągnięcie Przekleństwa Tzeentcha" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -583,7 +583,7 @@
     "facts": { "Tradycja": "Magia Chaosu (Tzeentch)", "Składnik": "symbol Tzeentcha", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "2", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 5, akcja połowiczna, składnik +2; kości przeciwzaklęcia liczą się do Przekleństwa Tzeentcha celu" },
     "summary": "Jeśli w Teście tego zaklęcia wypadnie dublet, Mniejsza Manifestacja spada na rzucającego zaklęcie-cel, jak gdyby to on wyrzucił dublet (ustalone przy konwersji). Samo zaklęcie-cel nie zostaje powstrzymane.",
     "refs": [
-      { "src": "akademik", "page": 54, "from": "Ściągnięcie Przekleństwa Tzeentcha" }
+      { "src": "akademik", "page": 54, "from": "Ściągnięcie Przekleństwa Tzeentcha", "to": "Klątwa much" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },
@@ -598,7 +598,7 @@
     "facts": { "Tradycja": "Magia Chaosu (Nurgle)", "Składnik": "symbol Nurgle’a", "Źródło": "Podręcznik Akademika (fan)", "Edycja": "Konwersja z 2 ed.", "PZ": "7", "Zasięg": "widzisz lub słyszysz rzucającego", "Cel": "1 rzucane zaklęcie", "Czas": "Natychmiast", "Oryginał 2 ed.": "Poziom Mocy 17, akcja połowiczna, składnik +1" },
     "summary": "Rój much otacza rzucającego zaklęcie-cel: zasłania widok, włazi do ust, jest piekielnie dokuczliwy. Nie może dokończyć zaklęcia – zostaje nierzucone.",
     "refs": [
-      { "src": "akademik", "page": 54, "from": "Klątwa much" }
+      { "src": "akademik", "page": 54, "from": "Klątwa much", "to": "Ekstatyczne przerwanie" }
     ],
     "see": ["akademik-kontrzaklecia"]
   },

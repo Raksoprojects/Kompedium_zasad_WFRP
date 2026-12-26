@@ -25,7 +25,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "8", "Zasięg": "Siła Woli w metrach", "Cel": "specjalny", "Czas": "natychmiastowy" },
     "summary": "Otwierasz w ziemi rozpadlinę i wydobywasz z niej potężnego Piekielnego Rumaka. Przyjmuje on podstawowy profil Zmory oraz główne Cechy wymienione dla Piekielnego Rumaka. Każde +2 PS dodaje jedną wybraną przez ciebie Cechę Opcjonalną.",
     "refs": [
-      { "src": "wampiry", "page": 41, "from": "Wezwanie Piekielnego Rumaka" }
+      { "src": "wampiry", "page": 41, "from": "Wezwanie Piekielnego Rumaka", "to": "Panowanie nad Widmem" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -40,7 +40,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "7", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "do wschodu słońca" },
     "summary": "Możesz rozkazywać jednemu stworzeniu mającemu zarazem Cechy Ożywieniec i Eteryczny. Stworzenie zyskuje Stan Przymus.",
     "refs": [
-      { "src": "wampiry", "page": 41, "from": "Panowanie nad Widmem" }
+      { "src": "wampiry", "page": 41, "from": "Panowanie nad Widmem", "to": "Trupie Ciało" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -55,7 +55,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "3", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "Bonus z Siły Woli rund" },
     "summary": "Możesz zmienić ciało jednego nieumarłego celu w grubą, skórzastą zbroję. Daje to premię +2 PP, tak jakby skóra celu była utwardzonym rzemieniem, bez żadnych kar ani wad przedmiotu. Kumuluje się z posiadanym pancerzem.",
     "refs": [
-      { "src": "wampiry", "page": 41, "from": "Trupie Ciało" }
+      { "src": "wampiry", "page": 41, "from": "Trupie Ciało", "to": "Klątwa Lat" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -70,7 +70,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "14", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "natychmiastowy" },
     "summary": "Możesz wskazać cel i sprawić, że gwałtownie się zestarzeje. Ludzie starzeją się o 20 lat plus 5 lat za każde +2 PS. U niziołków tempo to rośnie o 50% (zaokrąglając w górę), a krasnoludy i elfy starzeją się dwa razy szybciej niż ludzie, choć naturalna Odporność na Magię krasnoluda nadal działa. Starzenie da się odwrócić wyłącznie magicznym leczeniem albo rozproszeniem.",
     "refs": [
-      { "src": "wampiry", "page": 41, "from": "Klątwa Lat" }
+      { "src": "wampiry", "page": 41, "from": "Klątwa Lat", "to": "Śmiertelne Włości" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -85,7 +85,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "8", "Zasięg": "dotyk", "Cel": "obszarowy (jedno miejsce)", "Czas": "Siła Woli dni" },
     "summary": "Miejsce, którego dotkniesz, zostaje nawiedzone. Duchy nie mogą wyrządzić prawdziwej krzywdy, ale każdy, kto wejdzie w to miejsce, musi raz dziennie rzucić przeciwko Grozie 1. Duchom trzeba chwili, by się rozkręcić, lecz nawet najspokojniejsi uznają ich obecność za niepokojącą. Każdy, kto zaśnie w tym miejscu, zyskuje +1 Stan Zmęczenie na noc, który ustępuje dopiero po opuszczeniu miejsca.",
     "refs": [
-      { "src": "wampiry", "page": 41, "from": "Śmiertelne Włości" }
+      { "src": "wampiry", "page": 41, "from": "Śmiertelne Włości", "to": "Śmiertelny Homunkulus" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -116,7 +116,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "6", "Zasięg": "Siła Woli w metrach", "Cel": "obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Bonus z Siły Woli rund" },
     "summary": "Każde ranne stworzenie na obszarze zyskuje +1 Stan Krwawienie. Może to, jak zwykle, wpędzić niektórych Ożywieńców w szał. Jeśli ty albo dowolna istota z Cechą Wampiryczny wykona atak Ugryzieniem w czasie działania tego zaklęcia, leczy przy każdym ugryzieniu dodatkowe punkty Żywotności równe liczbie Stanów Krwawienie, jakie ma w tej chwili ofiara.",
     "refs": [
-      { "src": "wampiry", "page": 42, "from": "Fontanny Krwi" }
+      { "src": "wampiry", "page": 42, "from": "Fontanny Krwi", "to": "Spojrzenie Nagasha" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -131,7 +131,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "7", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "natychmiastowy" },
     "summary": "Wystrzeliwujesz z oczu pociski Dharu. To magiczny pocisk zadający +10 obrażeń i +1 Stan Oszołomienie, działający wyłącznie na stworzenia bez Cechy Ożywieniec.",
     "refs": [
-      { "src": "wampiry", "page": 42, "from": "Spojrzenie Nagasha" }
+      { "src": "wampiry", "page": 42, "from": "Spojrzenie Nagasha", "to": "Wróżenie z Wnętrzności" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -146,7 +146,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "10", "Zasięg": "dotyk", "Cel": "1", "Czas": "Bonus z Siły Woli rund" },
     "summary": "Możesz zbadać ciało niedawno zmarłego stworzenia lub istoty (martwej krócej niż dobę) i odebrać wizje z jego wnętrzności i krwi. Jeśli użyjesz zwłok istoty rozumnej, możesz zadać jedno pytanie, a wspomnienia zmarłego objawią ci się w sposób, jaki uzna za stosowny MG (wizje, wrażenia, słowa albo imiona). Jeśli użyjesz szczątków zwierzęcia, możesz zamiast tego zadać jedno pytanie o przyszłość; odpowiedź przyjdzie jako proroctwo albo zagadka. Wspomnienia są prawdziwe, choć ograniczone wiedzą i pamięcią samej istoty. Za każde +2 PS w tym Teście możesz zadać jedno dodatkowe pytanie i otrzymać odpowiedź w ten sam sposób. Śmiertelnicy rzucający to zaklęcie na istoty rozumne muszą za każdym razem zdać Test, by uniknąć Umiarkowanego Wpływu Zepsucia.",
     "refs": [
-      { "src": "wampiry", "page": 42, "from": "Wróżenie z Wnętrzności" }
+      { "src": "wampiry", "page": 42, "from": "Wróżenie z Wnętrzności", "to": "Piekielny Wigor" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -161,7 +161,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "6", "Zasięg": "Siła Woli w metrach", "Cel": "Bonus z Inteligencji", "Czas": "Bonus z Siły Woli rund" },
     "summary": "Możesz wskazać grupę podległych ci stworzeń w liczbie równej twojemu Bonusowi z Inteligencji. Każde z nich może przed wygaśnięciem zaklęcia przerzucić jeden nieudany Test Broni Białej.",
     "refs": [
-      { "src": "wampiry", "page": 42, "from": "Piekielny Wigor" }
+      { "src": "wampiry", "page": 42, "from": "Piekielny Wigor", "to": "Ożywcza Posoka" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -176,7 +176,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "6", "Zasięg": "ty", "Cel": "ty", "Czas": "specjalny" },
     "summary": "Pijesz krew świeżych zwłok, odzyskując na rundę tyle punktów Żywotności, ile wynosi twój Bonus z Siły Woli (najwyżej do pierwotnej Żywotności zwłok). Jeśli przestaniesz pić, zaklęcie się kończy.",
     "refs": [
-      { "src": "wampiry", "page": 42, "from": "Ożywcza Posoka" }
+      { "src": "wampiry", "page": 42, "from": "Ożywcza Posoka", "to": "Inwokacja Neheka" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -207,7 +207,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "14", "Zasięg": "ty", "Cel": "ty", "Czas": "miesiąc" },
     "summary": "Pierwszy krok ku prawdziwej nieśmiertelności: to zaklęcie pozwala ci po śmierci opuścić własne ciało i odnaleźć inne. Jeśli zginiesz w ciągu miesiąca, twój duch będzie błąkał się po Miedzy w poszukiwaniu nowego naczynia. O ile znajdziesz żywe stworzenie przed wschodem słońca, możesz spróbować Przeciwstawnego Testu Dowodzenia/Opanowania, by je opętać. Za każde +2 PS w rzucie na rzucenie zaklęcia zyskujesz +1 PS do Testu Dowodzenia. Przy sukcesie zajmujesz ciało, ale nie masz dostępu do wspomnień ani osobowości ofiary. Przy porażce musisz szukać nowego gospodarza. Jeśli wyrzucisz Pech albo nadejdzie świt, jesteś skazany na tułaczkę jako zbłąkana dusza, dopóki ktoś nie rzuci na ciebie Odrodzenia we Krwi. Jeśli kiedykolwiek zostaniesz wypchnięty z ciała, uśpiony duch gospodarza odzyska władzę, a ty umrzesz ponownie.",
     "refs": [
-      { "src": "wampiry", "page": 43, "from": "Życie w Śmierci" }
+      { "src": "wampiry", "page": 43, "from": "Życie w Śmierci", "to": "Przekleństwo Nagasha" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -222,7 +222,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "6", "Zasięg": "Siła Woli w metrach", "Cel": "obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Bonus z Siły Woli rund" },
     "summary": "Wszystkie nieumarłe stworzenia na obszarze działania zyskują na czas trwania zaklęcia Cechę Regeneracja i tracą Cechę Niestabilny.",
     "refs": [
-      { "src": "wampiry", "page": 43, "from": "Nalegania Nehekhary" }
+      { "src": "wampiry", "page": 43, "from": "Nalegania Nehekhary", "to": "Krwawy Deszcz" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -238,7 +238,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "8", "Zasięg": "Siła Woli w metrach", "Cel": "obszarowy (Bonus z Siły Woli w metrach)", "Czas": "Bonus z Siły Woli rund" },
     "summary": "Rzucasz magiczny pocisk zadający +12 obrażeń wszystkim żywym celom w promieniu tylu metrów, ile wynosi twój Bonus z Siły Woli. Każdy cel, który otrzyma co najmniej 1 punkt obrażeń Żywotności, zyskuje też +1 Stan Zmęczenie, gdy uchodzi z niego siła życiowa. Za każdy zraniony cel odzyskujesz 1 punkt Żywotności.",
     "refs": [
-      { "src": "wampiry", "page": 43, "from": "Przekleństwo Nagasha" }
+      { "src": "wampiry", "page": 43, "from": "Przekleństwo Nagasha", "to": "Nalegania Nehekhary" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -268,7 +268,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "6", "Zasięg": "Siła Woli w metrach", "Cel": "obszarowy (Bonus z Siły Woli w metrach)", "Czas": "do wschodu słońca" },
     "summary": "Podnosisz padłego konia — najlepiej rumaka bojowego — jako straszliwego wierzchowca. Będzie to Zmora albo wytrzymały Szkieletowy Rumak (jeśli zostały szczątki) lub chyży Widmowy Rumak (jeśli szczątków nie ma). Stworzenie otrzyma wszystkie podstawowe Cechy wymienione w jego profilu w Dodatku oraz Cechę Wyszkolony (wierzchowiec). Za każde +2 PS możesz wybrać jedną Cechę Opcjonalną.",
     "refs": [
-      { "src": "wampiry", "page": 44, "from": "Powstanie Wierzchowca" }
+      { "src": "wampiry", "page": 44, "from": "Powstanie Wierzchowca", "to": "Odrodzenie we Krwi" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -283,7 +283,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "20", "Zasięg": "Siła Woli w metrach", "Cel": "1", "Czas": "natychmiastowy" },
     "summary": "Możesz wskrzeszać wampiry, choć to długi i mozolny proces. To zaklęcie można rzucić wyłącznie w Geheimnistag. W tygodniach poprzedzających Wigilię Geheimnisnacht musisz poświęcić Zajęcie na zebranie składników i odprawienie rytuałów przygotowawczych. Musisz też zdobyć serce i mózg wampira albo jego prochy, inaczej PZ rośnie o +5. Gdy wszystko będzie gotowe, musisz udać się w miejsce wielkiej tragedii, cierpienia albo śmierci przy pełni obu księżyców i wystawić szczątki na bezpośrednie światło księżyca. Następnie musisz przelać na nie własną krew, tracąc co najmniej 1 punkt Żywotności, i wykonać wymagane Testy Splatania Magii oraz Języka (Magicznego). Przy sukcesie ożywiasz wampira, który wraca nagi i ze Stanem Nienasycenie, ale poza tym w pełni sił. Przy porażce możesz spróbować ponownie w innym miejscu, ale cały proces musisz zacząć od nowa. Śmiertelnicy rzucający to zaklęcie zwykle zostają pożarci przez nienasycone wampirze — choć podsunięcie mu odpowiedniej ofiary może dać im dość czasu, by uciec, póki powstała bestia gasi pragnienie.",
     "refs": [
-      { "src": "wampiry", "page": 44, "from": "Odrodzenie we Krwi" }
+      { "src": "wampiry", "page": 44, "from": "Odrodzenie we Krwi", "to": "Jazda przez Noc" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -299,7 +299,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "10", "Zasięg": "Siła Woli w metrach", "Cel": "specjalny", "Czas": "do wschodu słońca" },
     "summary": "Możesz napełnić ożywczą mocą Dharu wierzchowce w liczbie do twojego Bonusu z Inteligencji. Każde objęte zaklęciem stworzenie zyskuje +1 Szybkości i może wykonać Akcję Biegu, nawet jeśli inne efekty normalnie by mu to uniemożliwiły. Wierzchowce, ich jeźdźcy i wszelkie ciągnięte przez nie powozy zyskują Cechę Eteryczny.",
     "refs": [
-      { "src": "wampiry", "page": 44, "from": "Jazda przez Noc" }
+      { "src": "wampiry", "page": 44, "from": "Jazda przez Noc", "to": "Niewolnik Widm" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -314,7 +314,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "14", "Zasięg": "dotyk", "Cel": "1", "Czas": "specjalny" },
     "summary": "Możesz wymusić opętanie żywego ciała przez złośliwego ducha. Przy sukcesie cel zostaje opętany przez ducha, którym możesz próbować kierować wszelkimi dostępnymi ci sposobami. Cel może raz dziennie o wschodzie słońca wykonać Przeciwstawny Test Opanowania, by odzyskać władzę nad ciałem; w przeciwnym razie opętanie trwa bez końca. Duch korzysta w tym Teście z twojej Umiejętności Opanowanie. Za każde +2 PS w pierwotnym rzucie na rzucenie zaklęcia duch zyskuje +1 Przewagi w Teście Opanowania, która ubywa w tempie jednego punktu dziennie. Przy +6 PS opętanie jest trwałe. Cel może natychmiast, w chwili opętania, wydać Punkt Przeznaczenia, by odepchnąć ducha i zignorować zaklęcie — ale nie może zrobić tego później.",
     "refs": [
-      { "src": "wampiry", "page": 44, "from": "Niewolnik Widm" }
+      { "src": "wampiry", "page": 44, "from": "Niewolnik Widm", "to": "Zaklęcie Przebudzenia" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -344,7 +344,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "14", "Zasięg": "Siła Woli w metrach", "Cel": "obszarowy (Bonus z Siły Woli w metrach)", "Czas": "trwały" },
     "summary": "Możesz ożywić nieumarłe stworzenie i kierować nim, dopóki nie zostanie zniszczone albo dopóki nie zginiesz ty. Podnosisz z martwych Szkielety albo Zombie w liczbie równej twojemu Bonusowi z Siły Woli lub pojedynczego Upiora, Zmorę albo Szkieletowego Rumaka. Stworzenia te nabywają wobec ciebie Cechę Psychologiczną Miłość i wypełniają twoją wolę najlepiej, jak potrafią. Nigdy nie potrzebują jedzenia ani wygód i będą ci służyć aż do końca. Jeśli zginiesz, wszystkie takie stworzenia natychmiast się osuwają, znów martwe. Jeśli same zostaną zniszczone, odchodzą do Ogrodów Morra i na zawsze uwalniają się od nekromanckiej ingerencji.",
     "refs": [
-      { "src": "wampiry", "page": 45, "from": "Zaklęcie Wiecznej Służby" }
+      { "src": "wampiry", "page": 45, "from": "Zaklęcie Wiecznej Służby", "to": "Wędrówka Ducha" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -359,7 +359,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "8", "Zasięg": "ty", "Cel": "ty", "Czas": "specjalny" },
     "summary": "Wysyłasz ducha poza ciało, by błąkał się po ziemi. Twojego ducha nie ograniczają bariery ani wampirze Słabości. Nie możesz wpływać na świat, ale możesz go obserwować. Jeśli twoje ciało zostanie zniszczone, prawdopodobnie wrócisz jako Kurhanowe Widmo, ale jeśli ocaleje choć część mózgu albo serca, możesz ponownie zająć własne ciało i użyć magii lub Daru Krwi, które je odbudują. Możesz wrócić do ciała w dowolnej chwili, kończąc zaklęcie; twój duch i tak wskoczy z powrotem w ciało o najbliższym wschodzie słońca.",
     "refs": [
-      { "src": "wampiry", "page": 45, "from": "Wędrówka Ducha" }
+      { "src": "wampiry", "page": 45, "from": "Wędrówka Ducha", "to": "Złodziej Dusz" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -374,7 +374,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "10", "Zasięg": "Siła Woli w metrach", "Cel": "specjalny", "Czas": "natychmiastowy" },
     "summary": "Rzucasz magiczny pocisk zadający +12 obrażeń i ignorujący Punkty Pancerza z lekkich zbroi. Uderza w pierwszy cel, zadając pełne obrażenia (minimum 1 punkt Żywotności), a potem przechodzi na kolejny najbliższy cel, zadając +11 obrażeń (minimum 0). Będzie uderzał w kolejne cele, za każdym razem z obrażeniami mniejszymi o 1 (minimum 0), dopóki nie zada żadnych obrażeń albo nie spadnie do 0. Każdemu celowi zabitemu przez pocisk wydziera się duszę z ciała; w kolejnych turach można go wskrzesić Nekromancją jako Zombie.",
     "refs": [
-      { "src": "wampiry", "page": 45, "from": "Złodziej Dusz" }
+      { "src": "wampiry", "page": 45, "from": "Złodziej Dusz", "to": "Nieumarła Maść" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow", "zaklecie-supp-zlodziej-dusz"]
   },
@@ -389,7 +389,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "4", "Zasięg": "dotyk", "Cel": "specjalny", "Czas": "Bonus z Siły Woli godzin" },
     "summary": "Nasycasz Dharem kielich własnej krwi. Każde nieumarłe stworzenie, które wypije ten napój, odzyska tyle punktów Żywotności, ile wynosi twój Bonus z Siły Woli, ale przez tyle godzin, ile punktów odzyskało, będzie miało -2 PS w każdym Teście Przeciwstawnym przeciwko tobie. Z napoju mogą skorzystać także Ghule, choć formalnie wciąż żyją.",
     "refs": [
-      { "src": "wampiry", "page": 45, "from": "Nieumarła Maść" }
+      { "src": "wampiry", "page": 45, "from": "Nieumarła Maść", "to": "Danse Macabre Vanhela" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -404,7 +404,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "8", "Zasięg": "Siła Woli w metrach", "Cel": "specjalny", "Czas": "jedna runda" },
     "summary": "Twoi sojusznicy zostają przesyceni Dharem, który czyni ich szybszymi i trudniejszymi do trafienia. Przez jedną pełną rundę sojusznicy w liczbie równej twojemu Bonusowi z Inteligencji zyskują Dar Krwi Szybkokrwisty albo Rtęć (musisz wybrać jeden Dar dla wszystkich). Za każde +2 PS możesz wzmocnić kolejnych sojuszników w liczbie równej Bonusowi z Inteligencji.",
     "refs": [
-      { "src": "wampiry", "page": 45, "from": "Danse Macabre Vanhela" }
+      { "src": "wampiry", "page": 45, "from": "Danse Macabre Vanhela", "to": "Plugawy Wgląd" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -434,7 +434,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "4", "Zasięg": "ty", "Cel": "ty", "Czas": "Bonus z Siły Woli minut" },
     "summary": "Możesz wypić krew świeżych zwłok (martwych krócej niż godzinę), by tymczasowo uzyskać dostęp do ich wiedzy. Na czas trwania zaklęcia zyskujesz dostęp do wszystkich ich Umiejętności Wiedza i Język, testując je według ich wartości, jeśli są wyższe od twoich.",
     "refs": [
-      { "src": "wampiry", "page": 46, "from": "Plugawa Mądrość" }
+      { "src": "wampiry", "page": 46, "from": "Plugawa Mądrość", "to": "Wiatr Śmierci" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -450,7 +450,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "7", "Zasięg": "Siła Woli w metrach", "Cel": "obszarowy (Bonus z Siły Woli w metrach)", "Czas": "natychmiastowy" },
     "summary": "Machasz ręką i sprawiasz, że cel usycha. To magiczny pocisk ignorujący Pancerz i Bonus z Wytrzymałości, zadający +6 obrażeń.",
     "refs": [
-      { "src": "wampiry", "page": 46, "from": "Fala Uwiądu" }
+      { "src": "wampiry", "page": 46, "from": "Fala Uwiądu", "to": "Widmowy Całun" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -480,7 +480,7 @@
     "facts": { "Tradycja": "Nekromancja (wampirza)", "PZ": "10", "Zasięg": "Siła Woli w metrach", "Cel": "obszarowy (Bonus z Siły Woli w metrach)", "Czas": "natychmiastowy" },
     "summary": "Tworzysz wir Dharu, by zaatakować wrogów. Krąży on wokół żywych przeciwników, smagając ich ciemnością i wyjącymi krzykami z najgłębszego piekła. To magiczny pocisk obejmujący wszystkie żywe istoty na obszarze działania. Zadaje +10 obrażeń ignorujących Bonus z Wytrzymałości i Punkty Pancerza oraz nakłada +1 Stan Panika na wszystkie objęte żywe istoty.",
     "refs": [
-      { "src": "wampiry", "page": 46, "from": "Wiatr Śmierci" }
+      { "src": "wampiry", "page": 46, "from": "Wiatr Śmierci", "to": "Fala Uwiądu" }
     ],
     "see": ["wampiry-tradycja-nekromancji", "wampiry-magia-ozywiencow"]
   },
@@ -620,7 +620,7 @@
     "groups": [],
     "summary": "Otchłanne Grozy to potworne konstrukty o poszarpanych skrzydłach, odsłoniętych kręgosłupach i częściach ciała pochodzących od wielu różnych stworzeń. Często wydzielają odrętwiającą truciznę albo żrącą krew, by obezwładnić wrogów.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 8 | 35 | — | 55 | 50 | 40 | 45 | — | — | — | — | 80 |\n\n**Cechy:** Ugryzienie +8, Konstrukt, Widzenie w Mroku, Rozmiar (Olbrzymi), Długi Krok, Groza 2, Wyszkolony (wierzchowiec, bojowy), Ożywieniec, Broń +9\n\n**Opcjonalne:** Pancerz, Kwasowa Krew, Dekoncentrujący, Elita, Eteryczny, Latanie, Szał Bojowy, Furia, Żarłoczny, Nie Czuje Bólu, Trucizna",
     "refs": [
-      { "src": "wampiry", "page": 49, "from": "Otchłanna Groza" }
+      { "src": "wampiry", "page": 49, "from": "Otchłanna Groza", "to": "Zmora" }
     ],
     "see": ["wampiry-armie-ozywiencow"]
   },

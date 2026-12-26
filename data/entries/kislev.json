@@ -72,7 +72,7 @@
     "facts": { "Tradycja": "Lodu", "PZ": "7", "Zasięg": "specjalny", "Cel": "obszar (24 metry)", "Czas": "BSW/2 Rund", "W źródle": "Blizzard", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Z ziemi wznosi się wirująca kurzawa śniegu i lodu, mrożąc i oślepiając wszystko na swej drodze. Rzucasz ją w dowolny widoczny punkt (dalekie cele mogą wymagać Testu Percepcji, wg MG). Wszyscy w promieniu 24 metrów co Rundę otrzymują Obrażenia równe PS (co Rundę nowy Test Języka (Magicznego), wynik dotyczy wszystkich), a ich pole widzenia spada do 6 metrów. W obszarze −20 do Testów US i Zw, Szybkość o połowę.",
     "refs": [
-      { "src": "kislev", "page": 4, "from": "Blizzard" }
+      { "src": "kislev", "page": 4, "from": "Blizzard", "to": "Chill Voice" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-lodu", "zaklecie-nacje-zamiec"]
   },
@@ -88,7 +88,7 @@
     "facts": { "Tradycja": "Lodu", "PZ": "3", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW minut", "W źródle": "Chill Voice", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Mówisz z bezlitosnym chłodem dawnych chan-królowych: +10 do Dowodzenia, Targowania, Zastraszania i Wiedzy (Tortury), ale −10 do Gadaniny i Charyzmy.",
     "refs": [
-      { "src": "kislev", "page": 4, "from": "Chill Voice" }
+      { "src": "kislev", "page": 4, "from": "Chill Voice", "to": "Crystal Cloak" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-lodu", "zaklecie-nacje-lodowaty-glos"]
   },
@@ -104,7 +104,7 @@
     "facts": { "Tradycja": "Lodu", "PZ": "5", "Zasięg": "Ty", "Cel": "Ty", "Czas": "1 minuta", "W źródle": "Crystal Cloak", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przywołujesz wirującą, migotliwą mgłę pełną lodu i owijasz się nią. Każdy w promieniu BWt metrów ma −10 do Testów WW, US i Zw, gdy chłód płaszcza przenika go do kości. Kto chce zaatakować cię wręcz, musi zdać Test Wt – porażka: cofa się przed mrozem i traci Akcję w tej Rundzie.",
     "refs": [
-      { "src": "kislev", "page": 4, "from": "Crystal Cloak" }
+      { "src": "kislev", "page": 4, "from": "Crystal Cloak", "to": "Form of the Frostfiend" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-lodu", "zaklecie-nacje-krysztalowy-plaszcz"]
   },
@@ -152,7 +152,7 @@
     "facts": { "Tradycja": "Lodu", "PZ": "8", "Zasięg": "SW metrów", "Cel": "obszar (promień 10 metrów)", "Czas": "BSW/2 minut", "W źródle": "Shoika’s Call", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przypominasz Prastarej Wdowie jej obietnice wobec chan-królowej Shoiki, pierwszej carycy Kislevu, i z ziemi wystrzelają sześciometrowe macki lodu. Ruch w obszarze o połowę. Każda istota w obszarze co Rundę zdaje Test Zw albo macki owijają ją jak pocisk magiczny +0 ignorujący pancerz; jest też pochwycona – uwalnia się, wygrywając Przeciwstawny Test S (macka ma S równą twojej Int).",
     "refs": [
-      { "src": "kislev", "page": 5, "from": "Shoika’s Call" }
+      { "src": "kislev", "page": 5, "from": "Shoika’s Call", "to": "Wall of Ice" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-lodu", "zaklecie-nacje-wezwanie-shoiki"]
   },
@@ -200,7 +200,7 @@
     "facts": { "Tradycja": "Tradycja Wiedźm", "PZ": "6", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Banish Spirit", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wybierz istotę z Cechą Eteryczny. Jeśli nie wygra Przeciwstawnego Testu SW z tobą, znika w Eterze albo tam, skąd przybyła.",
     "refs": [
-      { "src": "kislev", "page": 5, "from": "Banish Spirit" }
+      { "src": "kislev", "page": 5, "from": "Banish Spirit", "to": "Cleanse Body" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-wiedzm"]
   },
@@ -215,7 +215,7 @@
     "facts": { "Tradycja": "Tradycja Wiedźm", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "natychmiast", "W źródle": "Cleanse Body", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Cel zjada składnik (najczęściej rybie wnętrzności), gdy ty rechoczesz zaklęcie; ofiara przyciąga duchy uzdrowienia, które wypędzają złe duchy chorób i ran. Jeśli cel utrzyma jedzenie w żołądku (Test Odporności), a ty zdasz Test SW, wypędzasz jednego ducha choroby (leczysz jedną chorobę, truciznę lub zakażenie), a cel odzyskuje PS + BSW Ran.",
     "refs": [
-      { "src": "kislev", "page": 5, "from": "Cleanse Body" }
+      { "src": "kislev", "page": 5, "from": "Cleanse Body", "to": "Cleanse Soul" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-wiedzm"]
   },
@@ -245,7 +245,7 @@
     "facts": { "Tradycja": "Tradycja Wiedźm", "PZ": "5", "Zasięg": "SW metrów", "Cel": "1", "Czas": "BSW minut", "W źródle": "Command Spirit", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Naginasz ducha (np. upiora albo kurhanowego widma) do swej woli: jeśli nie wygra Przeciwstawnego Testu SW, jest pod twoją kontrolą. Możesz kazać mu wykonać dowolną podstawową Akcję; po udanym Teście Wiedzy (Duchy) (Akcja) także użyć Cechy (np. upiornego wycia banshee).",
     "refs": [
-      { "src": "kislev", "page": 6, "from": "Command Spirit" }
+      { "src": "kislev", "page": 6, "from": "Command Spirit", "to": "Cursed Pledge" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-wiedzm"]
   },
@@ -260,7 +260,7 @@
     "facts": { "Tradycja": "Tradycja Wiedźm", "PZ": "8", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "natychmiast (albo do wykonania czynu)", "Składnik": "osobisty przedmiot celu", "W źródle": "Cursed Pledge", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Żądasz, by cel wykonał czyn, albo ściągnie na siebie twój gniew. Cel może się oprzeć Problematycznym (−10) Testem SW. Przy porażce – jeśli nie wykona czynu (wg MG), natychmiast cierpi skutki Większej Klątwy. Cel, któremu każesz zranić siebie albo działać na własną szkodę, ma +30 do Testu.",
     "refs": [
-      { "src": "kislev", "page": 6, "from": "Cursed Pledge" }
+      { "src": "kislev", "page": 6, "from": "Cursed Pledge", "to": "greater curse" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-wiedzm"]
   },
@@ -275,7 +275,7 @@
     "facts": { "Tradycja": "Tradycja Wiedźm", "PZ": "6", "Zasięg": "BSW × 2 metrów", "Cel": "obszar (promień 10 metrów)", "Czas": "trwały", "W źródle": "Deny Spirit", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Środek obszaru umieszczasz w zasięgu. Jeden duch w obszarze musi wygrać Przeciwstawny Test SW albo w następnej Akcji opuszcza obszar i nie może do niego wrócić, dopóki nie wygra takiego Testu – wtedy zaklęcie się kończy. Za każde 3 PS ponad PZ możesz przegnać dodatkowego ducha.",
     "refs": [
-      { "src": "kislev", "page": 6, "from": "Deny Spirit" }
+      { "src": "kislev", "page": 6, "from": "Deny Spirit", "to": "Form of the Ancient Widow" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-wiedzm"]
   },
@@ -290,7 +290,7 @@
     "facts": { "Tradycja": "Tradycja Wiedźm", "PZ": "8", "Zasięg": "Ty", "Cel": "Ty", "Czas": "specjalny", "W źródle": "Form of the Ancient Widow", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wpuszczasz w siebie najpotężniejsze duchy Prastarej Wdowy i wraz z wyposażeniem stajesz się siwowłosą potwornością ponad dwa i pół metra wzrostu, o świecących oczach, zardzewiałych metalowych zębach i długich żelaznych szponach. +20 do Testów WW, S i Wt; walczysz obiema szponiastymi dłońmi jak z Talentem Dwie Bronie; zyskujesz Nieustraszony (Wszystko), Strach 2, Wyczulony Zmysł (wszystkie) i Broń Naturalną. Kończy się przy 0 Żywotności, zaśnięciu albo gdy przerwiesz je Akcją. Przy przekroczeniu PZ o +2 PS lub więcej – także Cecha Rozmiar (Duży).",
     "refs": [
-      { "src": "kislev", "page": 6, "from": "Form of the Ancient Widow" }
+      { "src": "kislev", "page": 6, "from": "Form of the Ancient Widow", "to": "Fortune Told" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-wiedzm"]
   },
@@ -365,7 +365,7 @@
     "facts": { "Tradycja": "Tradycja Wiedźm", "PZ": "3", "Zasięg": "Dotyk", "Cel": "składnik", "Czas": "BSW godzin (lub do użycia)", "W źródle": "Lucky Claw", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przywiązujesz ducha szczęścia do składnika. Kto nosi pazur, ma +1 Punkt Szczęścia; pazur rozpada się po użyciu albo z końcem zaklęcia. Nie można korzystać z więcej niż jednego zaklęcia szczęścia naraz.",
     "refs": [
-      { "src": "kislev", "page": 7, "from": "Lucky Claw" }
+      { "src": "kislev", "page": 7, "from": "Lucky Claw", "to": "Past Revealed" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-wiedzm"]
   },
@@ -380,7 +380,7 @@
     "facts": { "Tradycja": "Tradycja Wiedźm", "PZ": "7", "Zasięg": "Ty", "Cel": "specjalny", "Czas": "specjalny", "W źródle": "Past Revealed", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Twoje oczy czerwienieją, wpadasz w trans (bezbronny) i widzisz przeszłość przez szkarłatną mgłę. Najpierw zadajesz duchom pytanie (np. „Co tu się stało trzy lata temu?” albo „Jak zginął ten człowiek?”). Wizja pochodzi z perspektywy miejscowych duchów (zmarłych, duchów natury, złośliwych chochlików), więc bywa myląca i niepewna; szczegóły wymyśla MG. Trwa, ile MG uzna, albo do przerwania. Jeśli działa też Przepowiednia, jedno oko jest czerwone, drugie niebieskie.",
     "refs": [
-      { "src": "kislev", "page": 7, "from": "Past Revealed" }
+      { "src": "kislev", "page": 7, "from": "Past Revealed", "to": "Resist Chaos" }
     ],
     "see": ["kislev-wstep", "kislev-tradycja-wiedzm"]
   },
@@ -440,7 +440,7 @@
     "facts": { "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "| k100 | Piętno |\n|---|---|\n| 01–10 | **Mroźna** – stajesz się chłodna i wyniosła: Ogd −5 na stałe. |\n| 11–20 | **Ogniowstręt** – nie lubisz ognia: do 12 metrów od płonącej pochodni lub większego ognia −10 do Testów SW. |\n| 21–30 | **Oszroniona** – część ciała pokrywają kryształki lodu; wg MG −10 do niektórych Testów Ogd. |\n| 31–40 | **Sezonowa** – związana z porami roku: latem Żyw. −2 i Sz −1, wiosną Żyw. −1, jesienią Żyw. +1, zimą Żyw. +2 i Sz +1. |\n| 41–50 | **Śnieżna** – Akcją Darmową bielisz skórę i/lub włosy jak śnieg: +5 do Zastraszania w następnej Rundzie. |\n| 51–60 | **Lodowata** – Akcją Darmową twoja skóra jest zimna jak lód: −10 do Charyzmy, +10 do Zastraszania. |\n| 61–70 | **Nieczuła** – zwykłe zimno nie zadaje ci Obrażeń. |\n| 71–80 | **Lodowe Spojrzenie** – zimny wzrok niepokoi innych: Talent Niepokojący. |\n| 81–90 | **Zamarznięte Serce** – lód w sercu nie zna strachu: Cecha Niewrażliwość na Psychologię. |\n| 91–100 | **Naznaczona przez Kislev** – na ciele pojawiają się prastare symbole lodu (wg MG): +10 do Splatania i rzucania (Język (Magiczny)) zaklęć Tradycji Lodu. |",
     "refs": [
-      { "src": "kislev", "page": 9, "from": "Marks of the Ice Witch" }
+      { "src": "kislev", "page": 9, "from": "Marks of the Ice Witch", "to": "Marks of the Hag Witch" }
     ],
     "see": ["kislev-wstep", "arcane-marks-zasady", "kislev-tradycja-lodu"]
   },
@@ -501,7 +501,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "12 metrów", "Cel": "1 niedźwiedź", "Czas": "BOgd minut", "W źródle": "Father Bear", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Modlitwa budzi jednego ze sług Ursuna: niedźwiedź w zasięgu nie zaatakuje, o ile sam nie zostanie zaatakowany, i odpowie na pytania z własnej wiedzy (nie Ursuna) donośnym, szlachetnym głosem, w ojczystym języku kapłana. Nie działa na czarujących w postaci wściekłego niedźwiedzia.",
     "refs": [
-      { "src": "kislev", "page": 11, "from": "Father Bear" }
+      { "src": "kislev", "page": 11, "from": "Father Bear", "to": "Growling Fury" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun", "cud-nacje-ojciec-niedzwiedz"]
   },
@@ -517,7 +517,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BOgd minut", "W źródle": "Growling Fury", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Śpiew napełnia cię nieubłaganą, dziką furią: Talenty Groźny i Szał Bojowy oraz +10 do Testów SW i Wt.",
     "refs": [
-      { "src": "kislev", "page": 11, "from": "Growling Fury" }
+      { "src": "kislev", "page": 11, "from": "Growling Fury", "to": "Skin of the Ice Bear" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun", "cud-nacje-warczaca-furia"]
   },
@@ -533,7 +533,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BOgd minut", "W źródle": "Skin of the Ice Bear", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Modlitwa wciąga w ciebie ducha lodowego niedźwiedzia: wszystkie ataki +1 Obrażenie, zyskujesz Wyczulone Zmysły (Keen Senses) i Niepokojący, +10 do Zastraszania, Percepcji i Sztuki Przetrwania.",
     "refs": [
-      { "src": "kislev", "page": 11, "from": "Skin of the Ice Bear" }
+      { "src": "kislev", "page": 11, "from": "Skin of the Ice Bear", "to": "Unyielding Ursun" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun", "cud-nacje-skora-lodowego-niedzwiedzia"]
   },
@@ -549,7 +549,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "BOgd × 4 metrów", "Cel": "specjalny", "Czas": "1 minuta", "W źródle": "Unyielding Ursun", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Porywająca modlitwa sięga głęboko w kislevską dumę narodową: wszyscy Kislevici w zasięgu zyskują Nieustraszony i Groźny.",
     "refs": [
-      { "src": "kislev", "page": 11, "from": "Unyielding Ursun" }
+      { "src": "kislev", "page": 11, "from": "Unyielding Ursun", "to": "Ursine Strength" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun", "cud-nacje-nieugiety-ursun"]
   },
@@ -565,7 +565,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "Ty", "Cel": "Ty", "Czas": "1 minuta", "W źródle": "Ursine Strength", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Pieśń daje ci część siły Ursuna: +10 do Testów S (łącznie +20 w zapasach), a ataki bez broni (także rękawicami i bronią szponiastą) +1 Obrażenie.",
     "refs": [
-      { "src": "kislev", "page": 11, "from": "Ursine Strength" }
+      { "src": "kislev", "page": 11, "from": "Ursine Strength", "to": "Winter’s Sleep" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun", "cud-nacje-niedzwiedzia-sila"]
   },
@@ -581,7 +581,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "12 metrów", "Cel": "obszar", "Czas": "k10 Rund", "W źródle": "Winter’s Sleep", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Modlitwa sprowadza na wrogów głęboki zimowy sen (mały szablon). Wszystkie żywe istoty w obszarze zdają Test SW (−10) albo zasypiają na czas działania; śpiący są bezbronni.",
     "refs": [
-      { "src": "kislev", "page": 11, "from": "Winter’s Sleep" }
+      { "src": "kislev", "page": 11, "from": "Winter’s Sleep", "to": "Winter Fur" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun", "cud-nacje-zimowy-sen"]
   },
@@ -596,7 +596,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "Ty", "Cel": "Ty", "Czas": "1 godzina", "W źródle": "Winter Fur", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Ursun okrywa cię płaszczem gęstego futra (albo wzmacnia twój płaszcz): +2 PP (maks. 5) bez kar do czarowania, odporność na naturalne zimno i −5 Obrażeń od magicznego zimna, dopóki płaszcz trwa.",
     "refs": [
-      { "src": "kislev", "page": 11, "from": "Winter Fur" }
+      { "src": "kislev", "page": 11, "from": "Winter Fur", "to": "Frenzied Stamina" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun"]
   },
@@ -626,7 +626,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "BOgd metrów", "Cel": "BOgd sojuszników (i ty)", "Czas": "1 minuta", "W źródle": "Spirit of Ursun", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Z niedźwiedzim rykiem błogosławisz objętych wytrzymałym duchem Ursuna: dodatkowa Żywotność równa podstawowemu BWt kapłana, zużywana przed własną i znikająca z końcem cudu. Rany przyjęte na tę pulę nie przechodzą na właściciela.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Spirit of Ursun" }
+      { "src": "kislev", "page": 12, "from": "Spirit of Ursun", "to": "Paternal/Maternal Fury" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun"]
   },
@@ -641,7 +641,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "zasięg szarży", "Cel": "sojusznik", "Czas": "specjalny", "W źródle": "Paternal/Maternal Fury", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Kapłan bierze sojusznika pod opiekę: gdy wróg spróbuje zaatakować go wręcz (szarżą lub zwykłym atakiem), kapłan szarżuje na tego wroga. Udany atak (bez względu na Rany) anuluje atak wroga, a jego kolejne ataki w tej i następnej Rundzie muszą być wymierzone w kapłana.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Paternal/Maternal Fury" }
+      { "src": "kislev", "page": 12, "from": "Paternal/Maternal Fury", "to": "Wrathful Swipe" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun"]
   },
@@ -656,7 +656,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "walka wręcz", "Cel": "wrogowie w zasięgu walki wręcz", "Czas": "natychmiast", "W źródle": "Wrathful Swipe", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Kapłan wlewa niedźwiedzią siłę w dominujące ramię i zadaje dzikie, nadprzyrodzone cięcie eterycznymi pazurami: atak BS+4 we wroga dokładnie przed sobą i we wrogów obok niego z lewej i prawej. Atak jest magiczny i może wywołać Śmiertelny Cios.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Wrathful Swipe" }
+      { "src": "kislev", "page": 12, "from": "Wrathful Swipe", "to": "Ursun’s Might" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun"]
   },
@@ -671,7 +671,7 @@
     "facts": { "Bóstwo": "Ursun", "Zasięg": "Dotyk", "Cel": "1", "Czas": "1 minuta", "W źródle": "Ursun’s Might", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Na krótką chwilę cel rozumie, czym jest nadprzyrodzona siła: w Testach S liczy się, jakby był o jedną kategorię Rozmiaru większy, ze wszystkimi korzyściami (w tym +10 S i skutki w przeciwstawnych Testach S), ale bez kar, bo nie rośnie naprawdę.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Ursun’s Might" }
+      { "src": "kislev", "page": 12, "from": "Ursun’s Might", "to": "Brilliance" }
     ],
     "see": ["kislev-wstep", "kult-nacje-ursun"]
   },
@@ -687,7 +687,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "6 metrów", "Cel": "wszyscy w zasięgu", "Czas": "natychmiast", "W źródle": "Brilliance", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Modlitwa przywołuje oślepiającą falę świętego ognia: każda istota w zasięgu zdaje Test Zw albo dostaje Stan Oślepienia. Istoty bez oczu lub z zasłoniętymi oczami są odporne.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Brilliance" }
+      { "src": "kislev", "page": 12, "from": "Brilliance", "to": "Dazh Szheg!" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh", "cud-nacje-blask"]
   },
@@ -703,7 +703,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "BOgd metrów", "Cel": "obszar", "Czas": "natychmiast", "W źródle": "Dazh Szheg!", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wzywasz Dazha, by spalił wrogów: promień świętego światła ogarnia przeciwników. Każda istota w obszarze otrzymuje BSW + PS + 4 Obrażeń ignorujących pancerz i Stan Podpalenia.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Dazh Szheg!" }
+      { "src": "kislev", "page": 12, "from": "Dazh Szheg!", "to": "Dance of the Alari" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh", "cud-nacje-dazh-szheg"]
   },
@@ -719,7 +719,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "3 mile", "Cel": "nocne niebo", "Czas": "BOgd godzin", "W źródle": "Dance of the Alari", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Prosisz Dazha, by rozjaśnił noc, a on odpowiada swymi wojowniczymi małżonkami – Alari. Północne niebo płonie upiornymi ogniami ich tańca; światła wystarcza, by widzieć.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Dance of the Alari" }
+      { "src": "kislev", "page": 12, "from": "Dance of the Alari", "to": "Rouse the Coals" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh", "cud-nacje-taniec-alari"]
   },
@@ -735,7 +735,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "2 metry", "Cel": "1", "Czas": "natychmiast", "W źródle": "Rouse the Coals", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Modlitwa świętuje przebudzenie Dazha z łoża węgli na wschodzie: cel, jeśli łatwopalny (wg MG), natychmiast staje w płomieniach.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Rouse the Coals" }
+      { "src": "kislev", "page": 12, "from": "Rouse the Coals", "to": "Sacred Guest" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh", "cud-nacje-rozbudzenie-wegli"]
   },
@@ -751,7 +751,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "specjalny", "Cel": "Ty", "Czas": "specjalny", "W źródle": "Sacred Guest", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Prosisz Dazha o błogosławieństwo pobytu w cudzym domu. Jeśli gospodarz nadużyje swej pozycji albo okaże się złym gospodarzem, Dazh go przeklina (wg MG: ogień się nie pali, nie grzeje albo opał płonie czterokrotnie szybciej), dopóki nie przeprosi cię albo nie pomodli się o wybaczenie w świątyni Dazha.",
     "refs": [
-      { "src": "kislev", "page": 12, "from": "Sacred Guest" }
+      { "src": "kislev", "page": 12, "from": "Sacred Guest", "to": "Wreathe of Flame" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh", "cud-nacje-swiety-gosc"]
   },
@@ -782,7 +782,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "SW metrów", "Cel": "obszar", "Czas": "1 godzina", "W źródle": "Daybreak", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Kapłan tworzy kulę płonącej energii – miniaturową chwałę Dazha – i rzuca ją w niebo; wznosi się na 20 metrów (albo najwyższy punkt we wnętrzu) i daje jasne, czyste światło słoneczne we wszystkich kierunkach. Mechanicznie obszar jest skąpany w świetle dnia, także pod ziemią – wampiry płoną jak w prawdziwym słońcu. Rozprasza nienaturalną ciemność, ale nie iluzje (choć może podważyć iluzję zależną od mroku).",
     "refs": [
-      { "src": "kislev", "page": 13, "from": "Daybreak" }
+      { "src": "kislev", "page": 13, "from": "Daybreak", "to": "Sacred Host" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh"]
   },
@@ -797,7 +797,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "BSW × 2 metrów", "Cel": "1", "Czas": "1 minuta lub do zużycia", "W źródle": "Sacred Host", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Kapłan bierze przyjazny cel pod opiekę gościnności. Przez minutę chroni go przed następnym atakiem zadającym Rany: atak bez Ran nie zużywa ochrony; atak z Ranami trafia zamiast tego kapłana (z jego Wt i pancerzem). Gdyby trafienie miało zadać kapłanowi Trafienie Krytyczne lub go zabić, kapłan spada do 1 Żywotności (chyba że już miał 1 lub mniej). Po przejęciu ciosu cud się kończy. Tylko jeden cel naraz.",
     "refs": [
-      { "src": "kislev", "page": 13, "from": "Sacred Host" }
+      { "src": "kislev", "page": 13, "from": "Sacred Host", "to": "Lancing Sunbeam" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh"]
   },
@@ -812,7 +812,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "BOgd × 2 metrów", "Cel": "1, specjalny", "Czas": "natychmiast", "W źródle": "Lancing Sunbeam", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "W dłoni kapłana formuje się włócznia czystego światła słonecznego; ciśnięta przebija się jako lanca płonącej zemsty: trafienie +4 (BSW + PS + 4) we wszystkich wrogów na prostej linii do końca zasięgu (nie przebija litych przeszkód). Pocisk magiczny zadający Obrażenia od ognia.",
     "refs": [
-      { "src": "kislev", "page": 13, "from": "Lancing Sunbeam" }
+      { "src": "kislev", "page": 13, "from": "Lancing Sunbeam", "to": "Blazing Aegis" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh"]
   },
@@ -827,7 +827,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW Rund (przedłużane Testem SW co Rundę)", "W źródle": "Blazing Aegis", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Kapłan przyzywa tarczę (albo nasyca własną) żarem Dazha – płomienie układają się na niej we wzór słońca. Może nią parować ataki i zaklęcia ogniowe; uderzenie tarczą zadaje Obrażenia od ognia i traci Wadę Tępa. Tarcza świeci jak latarnia.",
     "refs": [
-      { "src": "kislev", "page": 13, "from": "Blazing Aegis" }
+      { "src": "kislev", "page": 13, "from": "Blazing Aegis", "to": "Sunspot" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh"]
   },
@@ -842,7 +842,7 @@
     "facts": { "Bóstwo": "Dazh", "Zasięg": "Dotyk", "Cel": "nieożywiona powierzchnia", "Czas": "BOgd godzin", "W źródle": "Sunspot", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Kapłan rysuje płonące słońce na nieożywionej powierzchni (np. kamiennym murze, nie na noszonym napierśniku); runa świeci jak latarnia. Zwykła broń jej nie zdrapie, ale zniszczenie powierzchni (rozbicie muru) gasi światło. Można je normalnie rozproszyć.",
     "refs": [
-      { "src": "kislev", "page": 13, "from": "Sunspot" }
+      { "src": "kislev", "page": 13, "from": "Sunspot", "to": "Dazh’s Ride" }
     ],
     "see": ["kislev-wstep", "kult-nacje-dazh"]
   },
@@ -873,7 +873,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "BS metrów", "Cel": "obszar", "Czas": "1 Runda", "W źródle": "Call of Tor", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wznosisz modlitwy ku niebu, a Tor odpowiada grzmotem: w następnej Rundzie wszyscy sojusznicy w zasięgu przy szarży atakują dwa razy. Tor nie pozwala używać go lekko – nieudany Test Modlitwy automatycznie ściąga Gniew Boży.",
     "refs": [
-      { "src": "kislev", "page": 14, "from": "Call of Tor" }
+      { "src": "kislev", "page": 14, "from": "Call of Tor", "to": "Cleave the Sky" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor", "cud-nacje-wezwanie-tora"]
   },
@@ -889,7 +889,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "3 mile", "Cel": "zachmurzone niebo", "Czas": "BSW/2 dni", "W źródle": "Cleave the Sky", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Tor rozcina niebo toporem: po k10 Rundach zaczyna się ulewa deszczu, deszczu ze śniegiem, śniegu lub gradu. Co Rundę wszyscy objęci zdają Test S albo ich Ruch spada o połowę. Tylko przy już zachmurzonym niebie.",
     "refs": [
-      { "src": "kislev", "page": 14, "from": "Cleave the Sky" }
+      { "src": "kislev", "page": 14, "from": "Cleave the Sky", "to": "Do Tor!" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor", "cud-nacje-rozciecie-nieba"]
   },
@@ -905,7 +905,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "BSW × 2 metrów", "Cel": "1, specjalny", "Czas": "natychmiast", "W źródle": "Do Tor!", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Błagasz Tora o furię, a w cel mknie błyskawica: pocisk magiczny o Obrażeniach 3, ignorujący pancerz. Jeśli zabije cel, przeskakuje na innego wroga w promieniu 4 metrów – i tak dalej, aż któryś cel przeżyje.",
     "refs": [
-      { "src": "kislev", "page": 14, "from": "Do Tor!" }
+      { "src": "kislev", "page": 14, "from": "Do Tor!", "to": "Incoming Storm" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor", "cud-nacje-do-tor"]
   },
@@ -921,7 +921,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "12 metrów", "Cel": "obszar", "Czas": "BOgd minut", "W źródle": "Incoming Storm", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Modlitwa zwiększa napięcie w powietrzu, szykując otoczenie do starcia: każdy, kto był w zasięgu przy rzuceniu, a zostanie Zaskoczony, może od razu wykonać Rutynowy (+10) Test SW, by zignorować Zaskoczenie i działać normalnie.",
     "refs": [
-      { "src": "kislev", "page": 14, "from": "Incoming Storm" }
+      { "src": "kislev", "page": 14, "from": "Incoming Storm", "to": "Thunder of War" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor", "cud-nacje-nadciagajaca-burza"]
   },
@@ -937,7 +937,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "12 metrów", "Cel": "obszar", "Czas": "natychmiast", "W źródle": "Thunder of War", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Modlitwa wzmacnia odgłosy wszystkich pobliskich walk: wszyscy wrogowie w zasięgu wykonują Test Strachu.",
     "refs": [
-      { "src": "kislev", "page": 14, "from": "Thunder of War" }
+      { "src": "kislev", "page": 14, "from": "Thunder of War", "to": "Tor’s Fury" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor", "cud-nacje-grom-wojny"]
   },
@@ -953,7 +953,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW minut", "W źródle": "Tor’s Fury", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Tor błogosławi twój wysiłek wojenny: walcząc toporem, przy każdym Trafieniu Krytycznym dodajesz +20 do wyniku w tabeli.",
     "refs": [
-      { "src": "kislev", "page": 14, "from": "Tor’s Fury" }
+      { "src": "kislev", "page": 14, "from": "Tor’s Fury", "to": "Skycleaver’s Fury" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor", "cud-nacje-furia-tora"]
   },
@@ -968,7 +968,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "Ty", "Cel": "Ty", "Czas": "1 minuta", "W źródle": "Skycleaver’s Fury", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Błogosławisz topór (także toporowatą broń drzewcową, np. berdysz) cząstką mocy Tora: +1 Obrażenie i ignoruje 1 PP. Wróg w metalowym pancerzu trafiony udanym ciosem zostaje namagnesowany – przez k3 Rundy −5 do WW, US i Zw. Przemoczeni lub wodni wrogowie dostają +3 zamiast +1 Obrażenia. Broń liczy się jako magiczna.",
     "refs": [
-      { "src": "kislev", "page": 14, "from": "Skycleaver’s Fury" }
+      { "src": "kislev", "page": 14, "from": "Skycleaver’s Fury", "to": "Lightning Crash" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor"]
   },
@@ -983,7 +983,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "Ty", "Cel": "obszar (wokół ciebie)", "Czas": "natychmiast", "W źródle": "Lightning Crash", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Stajesz się na chwilę naczyniem furii Tora i wbijasz w ziemię potężny piorun: wrogowie w obszarze otrzymują trafienie z Obrażeniami +4 i cechą Przebijająca. W czasie burzy +20 do Testu Modlitwy, a Obrażenia +7 – ale wtedy obrywają też sojusznicy w obszarze.",
     "refs": [
-      { "src": "kislev", "page": 14, "from": "Lightning Crash" }
+      { "src": "kislev", "page": 14, "from": "Lightning Crash", "to": "Grounding Strike" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor"]
   },
@@ -1013,7 +1013,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "Ty", "Cel": "Ty", "Czas": "specjalny lub 1 minuta", "W źródle": "Stormcloak", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Otaczasz się trzaskającą mocą Tora – iskry tańczą na ciele. Nie zmniejsza Obrażeń, ale każde trafienie z odległości do 8 pól (ok. 16 metrów) oddaje atakującemu 2+PS Obrażeń ignorujących pancerz. Trwa, aż odpłacisz tylu atakom, ile wynosi twoja Cecha Magia (w 4 ed. brak – przyjmij np. BSW), albo minie minuta.",
     "refs": [
-      { "src": "kislev", "page": 15, "from": "Stormcloak" }
+      { "src": "kislev", "page": 15, "from": "Stormcloak", "to": "Cascade of Thunder" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor"]
   },
@@ -1028,7 +1028,7 @@
     "facts": { "Bóstwo": "Tor", "Zasięg": "Ty", "Cel": "Ty", "Czas": "1 minuta lub do użycia", "W źródle": "Cascade of Thunder", "Autor": "Joshua Veselinovic (Zanuth), The Ratter", "Język źródła": "angielski (przekład własny)" },
     "summary": "Furia Tora wypełnia cię przed natarciem: przy następnym ataku dodajesz BSW/2 dodatkowych ataków (SW 42: +2). Są słabsze – BS najwyżej 4, bez korzyści z Przewagi i bez zdobywania Przewagi przy sukcesie.",
     "refs": [
-      { "src": "kislev", "page": 15, "from": "Cascade of Thunder" }
+      { "src": "kislev", "page": 15, "from": "Cascade of Thunder", "to": "Stormherald" }
     ],
     "see": ["kislev-wstep", "kult-nacje-tor"]
   },

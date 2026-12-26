@@ -388,7 +388,7 @@
     "facts": { "Maks.": "Bonus z Walki Wręcz", "Testy": "Broń Biała podczas pojedynku z przeciwnikiem" },
     "summary": "Zostałeś uznany przez wszystkich czterech Mrocznych Bogów za Czempiona Chaosu. Podczas walki możesz jako Akcję rzucić Wyzwanie pojedynczemu przeciwnikowi. Większość celów Wyzwania nie ma obowiązku go przyjąć (choć wielu to robi). Wrogie elity lub czempioni – tacy jak Rycerze, Kapłani Wojownicy, Wampiry czy inni Wojownicy Chaosu – również mogą rzucić ci bezpośrednie wyzwanie; musisz jednak przyjąć ich wyzwanie i walczyć wyłącznie z nimi, w przeciwnym razie bogowie ukarzą cię za tchórzostwo. Przez czas trwania wyzwania zadajesz +1 Obrażenie atakami bronią do walki wręcz. Gdy bierzesz udział w Wyzwaniu, nie możesz w tej walce rzucić Wyzwania nowemu przeciwnikowi, dopóki pierwszy nie zostanie pokonany lub nie ucieknie z pola bitwy. Jeśli przegrasz wyzwanie albo odmówisz udziału w nim, otrzymujesz k10+8 Obrażeń, ignorując Pancerz i Bonus z Wytrzymałości. Jeśli zwyciężysz w wyzwaniu przeciw szczególnie godnemu przeciwnikowi i zadowolisz Mrocznych Bogów, możesz rzucić k10, by otrzymać trwałą mutację z poniższej Tabeli Oka Bogów:\n\n**Tabela Oka Bogów** (k10)\n\n| k10 | Mutacja | Efekt |\n|---|---|---|\n| 1 | Płonąca Skóra | Stworzenia i przedmioty, które fizycznie cię dotkną, muszą zdać Test Atletyki albo otrzymują 1 Stan Podpalenie. |\n| 2 | Pancerz Chitynowy | +1 PP w dwóch losowych Lokacjach Trafienia. |\n| 3 | Złe Oko | Możesz rzucić czar Złe Oko bez wykonywania Testu, wydając Punkt Szczęścia; natychmiast doznajesz Pomniejszej Manifestacji. |\n| 4 | Żelazna Skóra | +2 PP we wszystkich lokacjach; –10 do Zwinności. |\n| 5 | Dodatkowe Ramiona | Zyskujesz jeden darmowy Atak. |\n| 6 | Dodatkowe Nogi | +1 do Szybkości. |\n| 7 | Czaszka zamiast Twarzy | Zyskujesz Cechę Stworzenia Strach 2. |\n| 8 | Nierówne Rogi | +1 PP na Głowie; liczą się jako Broń Stworzenia o Obrażeniach równych twojemu BS. |\n| 9 | Spaczony Szał | Zyskujesz Cechę Stworzenia Szał Bojowy; w stanie Szału tymczasowo zyskujesz kolejną losową mutację fizyczną. |\n| 10 | Skrzydła | Zyskujesz Cechę Stworzenia Latanie 60. |",
     "refs": [
-      { "src": "woj-chaosu", "page": 34, "from": "Oko Bogów" }
+      { "src": "woj-chaosu", "page": 34, "from": "Oko Bogów", "to": "Znak Chaosu" }
     ],
     "see": ["wojch-grajac-chaosem"]
   },
@@ -433,7 +433,7 @@
     "facts": { "Maks.": "3" },
     "summary": "Poświęciłeś swą duszę służbie Nurgle’owi, Bogu Chaosu Choroby, Rozkładu, Zniszczenia i Śmierci przez Odrodzenie. Zyskujesz Psychologie Nienawiść (Tzeentch) i Wrogość (Slaanesh), a także Cechę Nie Czuje Bólu. Jeśli posiadasz ten Talent dwukrotnie, zyskujesz Cechę Dekoncentrujący, gdyż twój plugawy odór osłabia skuteczność bojową przeciwników. Jeśli posiadasz ten Talent trzykrotnie, zyskujesz Cechę Regeneracja. Inne postacie posiadające Znak Nurgle’a są odporne na działanie Cechy Dekoncentrujący.",
     "refs": [
-      { "src": "woj-chaosu", "page": 34, "from": "Znak Nurgle’a" }
+      { "src": "woj-chaosu", "page": 34, "from": "Znak Nurgle’a", "to": "Znak Slaanesha" }
     ],
     "see": ["wojch-grajac-chaosem"]
   },
@@ -448,7 +448,7 @@
     "facts": { "Maks.": "3" },
     "summary": "Poświęciłeś swą duszę służbie Slaaneshowi, Bogu Chaosu Przyjemności, Namiętności, Nadmiaru i Dekadencji. Zyskujesz Psychologie Nienawiść (Khorne) i Wrogość (Nurgle), a także dodajesz swój poziom Znaku Slaanesha do PS każdego Testu Psychologii. Jeśli posiadasz ten Talent dwukrotnie, zyskujesz Cechę Wojowniczy. Jeśli posiadasz ten Talent trzykrotnie, twoja żądza walki sprawia, że nie ponosisz już kar wynikających z Cech Stworzeń wpływających na twoje Akcje Bojowe, takich jak Cechy Dekoncentrujący czy Zaraza, choć Stany działają na ciebie normalnie.",
     "refs": [
-      { "src": "woj-chaosu", "page": 34, "from": "Znak Slaanesha" }
+      { "src": "woj-chaosu", "page": 34, "from": "Znak Slaanesha", "to": "Znak Tzeentcha" }
     ],
     "see": ["wojch-grajac-chaosem"]
   },
@@ -478,7 +478,7 @@
     "facts": { "Maks.": "Bonus z Inicjatywy", "Testy": "Percepcja (Wzrok)" },
     "summary": "Bóg Chaosu Tzeentch obdarza cię Darem nieziemskiego wzroku, którego możesz używać jako straszliwej broni – pozwala ci on dostrzegać słabości stworzeń, by łatwo rozpoznać, jak najlepiej je zniszczyć, jeśli masz na to ochotę. Jako Akcję możesz przyjrzeć się swoim przeciwnikom w walce, a w swojej następnej Turze twoje ataki w walce wręcz ignorują zarówno ich Bonus z Wytrzymałości, jak i Punkty Pancerza. Możesz przyjrzeć się liczbie przeciwników równej twojemu poziomowi Przenikliwego Spojrzenia.",
     "refs": [
-      { "src": "woj-chaosu", "page": 34, "from": "Przenikliwe Spojrzenie" }
+      { "src": "woj-chaosu", "page": 34, "from": "Przenikliwe Spojrzenie", "to": "Znak Bogów" }
     ],
     "see": ["wojch-grajac-chaosem"]
   },
@@ -493,7 +493,7 @@
     "facts": { "Maks.": "1" },
     "summary": "Poświęciłeś swą duszę służbie Mrocznym Bogom. Każdego dnia musisz spędzić pół dzwonu (pół godziny) na oddawaniu czci Niszczycielskim Potęgom. Jeśli posiadasz Talent Szał Bojowy, możesz wejść w Szał Bojowy natychmiast, bez wykonywania Testu. Jeśli użyjesz Szału Bojowego w ten sposób, musisz oprzeć się Spaczającemu Wpływowi, wykonując Wymagający (+0) Test Opanowania. Na początku każdej sesji pierwszy test oznacza Lekką Ekspozycję, drugi – Umiarkowaną Ekspozycję, a każdy kolejny – Poważną Ekspozycję. Licznik testów zeruje się co sesję. Talent Szał Bojowy zostaje dodany do listy Talentów każdej Profesji, którą wykonujesz.",
     "refs": [
-      { "src": "woj-chaosu", "page": 34, "from": "Znak Bogów" }
+      { "src": "woj-chaosu", "page": 34, "from": "Znak Bogów", "to": "Oko Bogów" }
     ],
     "see": ["wojch-grajac-chaosem"]
   }

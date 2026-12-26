@@ -119,7 +119,7 @@
     "facts": { "Maks.": "BSW", "Testy": "Urok Zwierząt i Jeździectwo wobec zmutowanych istot", "W źródle": "Master of the Lash", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Jesteś ekspertem w kierowaniu zmutowanymi potworami klanu. Jeśli masz Jeździectwo, możesz kazać zmutowanemu wierzchowcowi wykonać Akcję, nie tylko Ruch, bez Testu Jeździectwa.",
     "refs": [
-      { "src": "under-empire", "page": 23, "from": "Master of the Lash" }
+      { "src": "under-empire", "page": 23, "from": "Master of the Lash", "to": "Technomancer" }
     ],
     "see": ["under-wstep", "under-skaven-rasa"]
   },
@@ -134,7 +134,7 @@
     "facts": { "Maks.": "3", "Testy": "–", "W źródle": "Tail Fighting", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Atak Ogonem wykonujesz Akcją Darmową zamiast wydawać 1 Przewagę na darmowy atak. Ogonem możesz władać jednoręczną bronią Podstawową, Szermierczą, Korbaczem lub Parującą bez Wad Ciężka i Powolna, o Obc. do 1 (Test odpowiedniej Broni Białej). Ataki i obrona ogonem mają −20, zmniejszane o 10 za każdy kolejny poziom.",
     "refs": [
-      { "src": "under-empire", "page": 23, "from": "Tail Fighting" }
+      { "src": "under-empire", "page": 23, "from": "Tail Fighting", "to": "Master of the Lash" }
     ],
     "see": ["under-wstep", "under-skaven-rasa"]
   },
@@ -149,7 +149,7 @@
     "facts": { "Maks.": "BInt", "Testy": "odpowiednie Rozszerzone Testy Rzemiosła dotyczące spaczenia", "W źródle": "Technomancer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Znasz sekret techniki napędzanej spaczeniem: możesz Rzemiosłem (Inżynieria) tworzyć technikę ze spaczenia i przedmioty z Zaletą Spaczokuta. Każdy poziom obniża wynik w tabeli Awarii o 5 (0 lub mniej – nic się nie dzieje). Z Talentem Magia Chaosu (Spaczenie) możesz nosić pancerz bez kar do rzucania i Splatania.",
     "refs": [
-      { "src": "under-empire", "page": 23, "from": "Technomancer" }
+      { "src": "under-empire", "page": 23, "from": "Technomancer", "to": "Wall Runner" }
     ],
     "see": ["under-wstep", "under-skaven-rasa"]
   },
@@ -469,7 +469,7 @@
     "facts": { "Tradycja": "Zarazy", "PZ": "3", "Zasięg": "Dotyk", "Cel": "specjalny", "Czas": "BSW dni", "W źródle": "Mantle of Contagion", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Skażasz koc, płaszcz lub ubranie zjadliwą Szczurzą Gorączką (podręcznik s. 187). Kto dotyka lub nosi przedmiot przez minutę lub dłużej, zdaje Problematyczny (−10) Test Odporności albo się zaraża; porażka o 6 PS lub więcej – bez okresu wylęgania.",
     "refs": [
-      { "src": "under-empire", "page": 27, "from": "Mantle of Contagion" }
+      { "src": "under-empire", "page": 27, "from": "Mantle of Contagion", "to": "Musk of Terror" }
     ],
     "see": ["under-wstep", "under-tradycja-zarazy"]
   },
@@ -484,7 +484,7 @@
     "facts": { "Tradycja": "Zarazy", "PZ": "10", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BWt Rund", "W źródle": "Musk of Terror", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przyzywasz chmurę demonicznego piżma, przed którą wszyscy kulą się ze strachu: Cecha Groza 1 (skaveni mają −10 do Testów psychologii przeciw niej); +1 do Wartości za każde +3 PS.",
     "refs": [
-      { "src": "under-empire", "page": 27, "from": "Musk of Terror" }
+      { "src": "under-empire", "page": 27, "from": "Musk of Terror", "to": "Pestilent Breath" }
     ],
     "see": ["under-wstep", "under-tradycja-zarazy"]
   },
@@ -500,7 +500,7 @@
     "facts": { "Tradycja": "Zarazy", "PZ": "8", "Zasięg": "BSW metrów", "Cel": "obszar (BWt metrów)", "Czas": "natychmiast", "W źródle": "Pestilent Breath", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Wydychasz morową, trującą chmurę: pocisk magiczny o Obrażeniach +4, ignoruje pancerz, +1 Stan Zatrucia. Cele w obszarze zdają Problematyczny (−10) Test Odporności albo ich BWt jest ignorowany. Jesteś odporny na własny oddech.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 27, "from": "Pestilent Breath" }
+      { "src": "under-empire", "page": 27, "from": "Pestilent Breath", "to": "Poisonous Pustual" }
     ],
     "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-morowy-oddech"]
   },
@@ -530,7 +530,7 @@
     "facts": { "Tradycja": "Zarazy", "PZ": "6", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BWt Rund", "W źródle": "Poisonous Pustual", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Na kończynie wyrasta pulsująca, sącząca się krosta. Akcją Darmową możesz ją naciąć i pokryć broń wydzieliną, tracąc k10 Ran (bez BWt). Broń, która zada co najmniej 1 Ranę, zadaje dodatkowo BWt Ran; trafiony zdaje Trudny (−20) Test Odporności albo dostaje +1 Zatrucie.",
     "refs": [
-      { "src": "under-empire", "page": 27, "from": "Poisonous Pustual" }
+      { "src": "under-empire", "page": 27, "from": "Poisonous Pustual", "to": "Putrefy" }
     ],
     "see": ["under-wstep", "under-tradycja-zarazy"]
   },
@@ -546,7 +546,7 @@
     "facts": { "Tradycja": "Zarazy", "PZ": "10", "Zasięg": "SW metrów", "Cel": "obszar (Wt metrów)", "Czas": "natychmiast", "W źródle": "Putrefy", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Z gestem i przekleństwem sprawiasz, że całe jedzenie w obszarze natychmiast gnije i staje się niejadalne. Kto je zje, zapada na Galopującą Sraczkę (podręcznik s. 187).\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 27, "from": "Putrefy" }
+      { "src": "under-empire", "page": 27, "from": "Putrefy", "to": "Toxic Rain" }
     ],
     "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-zgnilizna-spaczenia"]
   },
@@ -577,7 +577,7 @@
     "facts": { "Tradycja": "Zarazy", "PZ": "2", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "Wt godzin", "W źródle": "Vector", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Drobna klątwa na tych, którzy myślą, że oprą się chorobom Rogatego Szczura: Wymagający (+0) Test Wt albo −20 do wszystkich Testów opierania się chorobom.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 28, "from": "Vector" }
+      { "src": "under-empire", "page": 28, "from": "Vector", "to": "Veil of Flies" }
     ],
     "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-nosiciel"]
   },
@@ -593,7 +593,7 @@
     "facts": { "Tradycja": "Zarazy", "PZ": "9", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BWt Rund", "W źródle": "Veil of Flies", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przekleństwem i machaniem ramion przyzywasz chmarę meszek i gryzących much, która towarzyszy ci i kąsa wrogów: Cecha Dekoncentrujący, a strzelający do ciebie mają −20.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 28, "from": "Veil of Flies" }
+      { "src": "under-empire", "page": 28, "from": "Veil of Flies", "to": "Weeping Wound" }
     ],
     "see": ["under-wstep", "under-tradycja-zarazy", "zaklecie-grim-zaslona-much"]
   },
@@ -624,7 +624,7 @@
     "facts": { "Tradycja": "Skrytości", "PZ": "10", "Zasięg": "SW metrów", "Cel": "obszar (BSW metrów)", "Czas": "BSW Rund", "W źródle": "Black Whirlwind", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przyzywasz cuchnący wir dymu i piekącego popiołu. Cele w obszarze: Problematyczny (−10) Test Odporności albo +2 Oślepienia, dopóki są w wirze; po wyjściu (lub końcu zaklęcia) Problematyczny (−10) Test I, inaczej Oślepienia zostają i działają normalnie. Na koniec Rundy cele w wirze otrzymują Obrażenia +2, ignorujące pancerz niemetalowy. Akcją Darmową przesuwasz wir o BSW metrów.",
     "refs": [
-      { "src": "under-empire", "page": 28, "from": "Black Whirlwind" }
+      { "src": "under-empire", "page": 28, "from": "Black Whirlwind", "to": "Buoyant Passage" }
     ],
     "see": ["under-wstep", "under-tradycja-skrytosci"]
   },
@@ -640,7 +640,7 @@
     "facts": { "Tradycja": "Skrytości", "PZ": "3", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BInt minut", "W źródle": "Buoyant Passage", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Stajesz się lekki jak balsa: przechodzisz po wodzie, ściekach czy oleju jak po twardym gruncie.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 28, "from": "Buoyant Passage" }
+      { "src": "under-empire", "page": 28, "from": "Buoyant Passage", "to": "Deathleap" }
     ],
     "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-unoszenie-spaczenia"]
   },
@@ -655,7 +655,7 @@
     "facts": { "Tradycja": "Skrytości", "PZ": "10", "Zasięg": "SW metrów", "Cel": "Ty", "Czas": "natychmiast", "W źródle": "Deathleap", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Tworzysz cienisty portal Dhar: bezgłośnie, w kłębie smolistego dymu teleportujesz się na odległość do SW metrów. Wrogowie związani z tobą przy zniknięciu lub pojawieniu się są Zaskoczeni. Jeśli po pojawieniu jesteś związany walką – jeden darmowy atak (+1 za każde +3 PS; Zaskoczenie znika po pierwszym).",
     "refs": [
-      { "src": "under-empire", "page": 28, "from": "Deathleap" }
+      { "src": "under-empire", "page": 28, "from": "Deathleap", "to": "Pelt of the Assassin" }
     ],
     "see": ["under-wstep", "under-tradycja-skrytosci"]
   },
@@ -671,7 +671,7 @@
     "facts": { "Tradycja": "Skrytości", "PZ": "8", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BInt minut", "W źródle": "Pelt of the Assassin", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Futro zmienia barwę, dopasowując się do otoczenia: +40 do Skradania w jednym wybranym środowisku (wieś, podziemia, miasto) – tym, które najlepiej pasuje do Skradania. Nie można rzucić w metalowym pancerzu; założenie go kończy zaklęcie.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 28, "from": "Pelt of the Assassin" }
+      { "src": "under-empire", "page": 28, "from": "Pelt of the Assassin", "to": "Sticky Paws" }
     ],
     "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-futro-zabojcy"]
   },
@@ -702,7 +702,7 @@
     "facts": { "Tradycja": "Skrytości", "PZ": "7", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW Rund", "W źródle": "Swiftscamper", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Nogi nasycają się mroczną energią spaczenia: Szybkość +1 i Zw +10; za każde +2 PS kolejne +1 Szybkości.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 29, "from": "Swiftscamper" }
+      { "src": "under-empire", "page": 29, "from": "Swiftscamper", "to": "Traceless Demise" }
     ],
     "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-chyze-lapy"]
   },
@@ -718,7 +718,7 @@
     "facts": { "Tradycja": "Skrytości", "PZ": "11", "Zasięg": "SW metrów", "Cel": "BInt sojuszników", "Czas": "BInt godzin", "W źródle": "Traceless Demise", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Ciała i ubrania istot zabitych przez objętych zaklęciem rozpływają się w cuchnący czarny szlam. Pancerze, broń i trwałe przedmioty (biżuteria, protezy, monety) zostają. Na wsi szlam wsiąka w ziemię w k10 minut, nie zostawiając śladu.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 29, "from": "Traceless Demise" }
+      { "src": "under-empire", "page": 29, "from": "Traceless Demise", "to": "Warp Stars" }
     ],
     "see": ["under-wstep", "under-tradycja-skrytosci", "zaklecie-grim-smierc-bez-sladu"]
   },
@@ -749,7 +749,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "5", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BInt minut", "W źródle": "Armor of Darkness", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Cienie wokół ciebie twardnieją: +1 PP na wszystkich lokacjach i +20 do Skradania w słabym świetle. Nie działa w pancerzu (założenie go kończy zaklęcie).",
     "refs": [
-      { "src": "under-empire", "page": 29, "from": "Armor of Darkness" }
+      { "src": "under-empire", "page": 29, "from": "Armor of Darkness", "to": "Crackling Doom" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia"]
   },
@@ -764,7 +764,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "6", "Zasięg": "SW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Crackling Doom", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Ciskasz w cel trzaskający łuk zielonej energii: Obrażenia +6; trafiony wygrywa Przeciwstawny Test Splatania/Odporności albo dostaje +1 Oszołomienie.",
     "refs": [
-      { "src": "under-empire", "page": 29, "from": "Crackling Doom" }
+      { "src": "under-empire", "page": 29, "from": "Crackling Doom", "to": "Death Frenzy" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia"]
   },
@@ -779,7 +779,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "10", "Zasięg": "SW metrów", "Cel": "1", "Czas": "BSW Rund", "W źródle": "Death Frenzy", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Napełniasz cel wściekłym głodem – Czarnym Głodem: piana na pysku, oczy toczące się szaleńczo. Cel zyskuje Szał Bojowy i Cechę Czempion. Nie-skaven zdaje Trudny (−20) Test Opanowania albo atakuje najbliższą żywą istotę, przyjaciela czy wroga.",
     "refs": [
-      { "src": "under-empire", "page": 29, "from": "Death Frenzy" }
+      { "src": "under-empire", "page": 29, "from": "Death Frenzy", "to": "Favor" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia"]
   },
@@ -794,7 +794,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "4", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Favor", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Małostkowa złośliwość wobec lepszych od ciebie: cel zdaje Problematyczny (−10) Test I albo traci 1 Przewagę (za każde +2 PS kolejną). Przewagę odebraną skavenom dostajesz ty.",
     "refs": [
-      { "src": "under-empire", "page": 29, "from": "Favor" }
+      { "src": "under-empire", "page": 29, "from": "Favor", "to": "Flensing Ruin" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia"]
   },
@@ -810,7 +810,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "13", "Zasięg": "Int metrów", "Cel": "1", "Czas": "BInt Rund", "W źródle": "Flensing Ruin", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Zielone wstęgi spaczenia zdzierają ciało z kości: na koniec każdej Rundy cel otrzymuje +BSW Obrażeń, ignorujących BWt i pancerz; za każde +4 PS kolejne +BSW.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 29, "from": "Flensing Ruin" }
+      { "src": "under-empire", "page": 29, "from": "Flensing Ruin", "to": "Ghostly Flame" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-oskorowujaca-zguba"]
   },
@@ -842,7 +842,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "2", "Zasięg": "Dotyk", "Cel": "1", "Czas": "BSW dni", "W źródle": "Mark of the Horned Rat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Dotykasz cel skażającym wpływem Rogatego Szczura – w miejscu dotyku pojawia się otwarty, sączący się wrzód: Wymagający (+0) Test SW albo znak zostaje. Nie-skaven ze znakiem zdaje Problematyczny (−10) Test Opanowania albo pomniejszy Skażający Wpływ. Naznaczeni mają −10 do Testów Ogd. Szarzy Prorocy znaczą tak posłańców.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 30, "from": "Mark of the Horned Rat" }
+      { "src": "under-empire", "page": 30, "from": "Mark of the Horned Rat", "to": "Skitterleap" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-znak-rogatego-szczura"]
   },
@@ -858,7 +858,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "10", "Zasięg": "SW metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Skitterleap", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Cienisty portal Dhar: ze świstem powietrza i kłębem siarkowego dymu teleportujesz siebie albo sojusznika (Rozmiar Średni lub mniejszy) na odległość do SW metrów. Wrogowie związani z tobą lub sojusznikiem przy zniknięciu lub pojawieniu się są Zaskoczeni.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 30, "from": "Skitterleap" }
+      { "src": "under-empire", "page": 30, "from": "Skitterleap", "to": "Thrall Rat" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-smigly-skok"]
   },
@@ -874,7 +874,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "2", "Zasięg": "SW metrów", "Cel": "specjalny", "Czas": "BInt godzin", "W źródle": "Thrall Rat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przyzywasz zwykłego szczura, który ci służy: rozumiecie się i musi wykonać każde polecenie, nawet zabójcze – chwyta drobne przedmioty, przegryza sznury itp. Ma ograniczony rozum; złożone polecenia go przerastają.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 30, "from": "Thrall Rat" }
+      { "src": "under-empire", "page": 30, "from": "Thrall Rat", "to": "Vermintide" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-szczurzy-niewolnik"]
   },
@@ -890,7 +890,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "7", "Zasięg": "BInt metrów", "Cel": "specjalny", "Czas": "BSW minut", "W źródle": "Vermintide", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przyzywasz masę żarłocznych szczurów: grupa olbrzymich szczurów (podręcznik s. 315) z Cechami Rój i Rozmiar (Średni) atakuje pierwszego wskazanego wroga, a potem kolejnych najbliższych – już poza twoją kontrolą. Za każde +4 PS dodatkowy rój. Gdy brak celów, rój się rozprasza i wraca, gdy zwiążesz się z nowym wrogiem (formuje się do końca pierwszej Rundy starcia).\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 30, "from": "Vermintide" }
+      { "src": "under-empire", "page": 30, "from": "Vermintide", "to": "Warp Lightning" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-szczurza-fala"]
   },
@@ -906,7 +906,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "8", "Zasięg": "Int metrów", "Cel": "1", "Czas": "natychmiast", "W źródle": "Warp Lightning", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Posyłasz w przeciwnika potężny, skwierczący piorun spaczenia: pocisk magiczny o Obrażeniach +8, ignorujący pancerz metalowy; inne cele w promieniu 2 metrów otrzymują trafienie o Obrażeniach +2.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 30, "from": "Warp Lightning" }
+      { "src": "under-empire", "page": 30, "from": "Warp Lightning", "to": "Warp Storm" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-blyskawica-spaczenia"]
   },
@@ -922,7 +922,7 @@
     "facts": { "Tradycja": "Spaczenia", "PZ": "12", "Zasięg": "Int metrów", "Cel": "obszar (Int metrów)", "Czas": "BSW Rund", "W źródle": "Warp Storm", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Przyzywasz niszczycielską burzę piorunów spaczenia – może pojawić się wszędzie, nawet pod ziemią. Na koniec każdej Rundy cele w obszarze otrzymują Obrażenia +5 ignorujące pancerz metalowy i zdają Wymagający (+0) Test Odporności albo dostają +1 Oszołomienie. Za każde +3 PS wybrany cel dostaje dwa pioruny zamiast jednego.\n\nInna wersja: Nieoficjalny Grimuar (Tradycja Spaczenia).",
     "refs": [
-      { "src": "under-empire", "page": 30, "from": "Warp Storm" }
+      { "src": "under-empire", "page": 30, "from": "Warp Storm", "to": "Wrack" }
     ],
     "see": ["under-wstep", "under-tradycja-spaczenia", "zaklecie-grim-wir-spaczenia"]
   },
@@ -1487,7 +1487,7 @@
     "facts": { "Status": "Brąz 1", "W źródle": "Clanrat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 40 | 30 | 40 | 40 | 45 | 30 | 30 | 20 | 20 | 13 |\n\n**Talenty:** Rozproszenie Uwagi, Walka w Ciasnocie, Szczur Tunelowy, Zmysł Bitewny, Morderczy Atak\n\n**Umiejętności:** Atletyka 55, Opanowanie 30, Unik 50, Odporność 45, Broń Biała (Bijatyka) 45, Broń Biała (Podstawowa lub Drzewcowa) 45, Broń Zasięgowa (Proca) 45\n\n**Cechy:** Pancerz 1, Ugryzienie +5, Zakażony, Widzenie w Ciemności, Strzelanie +6 (60), Atak Ogonem +3, Broń +7\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 32, "from": "Clanrat" }
+      { "src": "under-empire", "page": 32, "from": "Clanrat", "to": "Clawleader" }
     ],
     "see": ["under-wstep", "under-bestiariusz", "stwor-klanbracia"]
   },
@@ -1502,7 +1502,7 @@
     "facts": { "Status": "Srebro 2", "W źródle": "Clawleader", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 45 | 45 | 30 | 45 | 55 | 50 | 30 | 30 | 20 | 20 | 13 |\n\n**Talenty:** Rozproszenie Uwagi, Walka w Ciasnocie, Szczur Tunelowy, Zmysł Bitewny, Morderczy Atak 2, Silny Cios, Wódz\n\n**Umiejętności:** Atletyka 65, Opanowanie 35, Unik 65, Odporność 60, Leczenie 45, Intuicja 65, Dowodzenie 35, Broń Biała (Bijatyka) 55, Broń Biała (Podstawowa lub Drzewcowa) 60, Percepcja 70, Broń Zasięgowa (Proca) 60\n\n**Cechy:** Pancerz 3, Ugryzienie +5, Czempion, Zakażony, Widzenie w Ciemności, Strzelanie +6 (60), Atak Ogonem +3, Broń +8\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 32, "from": "Clawleader" }
+      { "src": "under-empire", "page": 32, "from": "Clawleader", "to": "Clan Chieftain" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1517,7 +1517,7 @@
     "facts": { "Status": "Złoto 1", "W źródle": "Clan Chieftain", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 50 | 30 | 50 | 60 | 55 | 30 | 30 | 20 | 40 | 15 |\n\n**Talenty:** Rozproszenie Uwagi 3, Walka w Ciasnocie 2, Szczur Tunelowy, Zmysł Bitewny 3, Groźny 2, Morderczy Atak 3, Silny Cios 3, Wódz 2\n\n**Umiejętności:** Atletyka 75, Opanowanie 45, Unik 80, Odporność 70, Leczenie 50, Intuicja 75, Dowodzenie 60, Broń Biała (Bijatyka) 70, Broń Biała (Podstawowa lub Drzewcowa) 75, Percepcja 80, Broń Zasięgowa (Proca) 70\n\n**Cechy:** Pancerz 4, Ugryzienie +5, Czempion, Zakażony, Widzenie w Ciemności, Strzelanie +6 (60), Atak Ogonem +9, Broń +10\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Elita, Twardziel, Przywódca, Mutacja, Płochliwy, Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 32, "from": "Clan Chieftain" }
+      { "src": "under-empire", "page": 32, "from": "Clan Chieftain", "to": "Stormvermin" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1548,7 +1548,7 @@
     "facts": { "Status": "Złoto 1", "W źródle": "Fangleader", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 30 | 45 | 55 | 55 | 35 | 30 | 30 | 45 | 20 | 18 |\n\n**Talenty:** Zmysł Bitewny, Musztra 2, Walka w Ciasnocie, Żelazna Szczęka 2, Żelazna Wola 2, Groźny 2, Tarczownik 2, Silny Cios 2, Mocne Plecy 2, Niewzruszony, Urodzony Wojownik, Wódz\n\n**Umiejętności:** Atletyka 50, Wspinaczka 60, Opanowanie 60, Unik 50, Odporność 70, Leczenie 45, Zastraszanie 60, Intuicja 70, Dowodzenie 35, Broń Biała (Podstawowa) 65, Broń Biała (Bijatyka) 60, Broń Biała (Drzewcowa) 65, Percepcja 70\n\n**Cechy:** Pancerz 4, Ugryzienie +6, Czempion, Zakażony, Widzenie w Ciemności, Atak Ogonem +4, Broń +10\n\n**Opcjonalne:** Siłacz, Choroba (Szczurza Gorączka), Twardziel, Mutacja, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 33, "from": "Fangleader" }
+      { "src": "under-empire", "page": 33, "from": "Fangleader", "to": "War Chieftain" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1563,7 +1563,7 @@
     "facts": { "Status": "Złoto 4", "W źródle": "War Chieftain", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 55 | 30 | 50 | 60 | 60 | 35 | 30 | 30 | 50 | 40 | 22 |\n\n**Talenty:** Zmysł Bitewny 2, Władcza Postura, Musztra 3, Walka w Ciasnocie 3, Inspirujący 3, Żelazna Szczęka 3, Żelazna Wola 3, Groźny 3, Tarczownik 3, Silny Cios 4, Waleczne Serce 2, Mocne Plecy 2, Niewzruszony 2, Urodzony Wojownik, Wódz 3\n\n**Umiejętności:** Atletyka 55, Wspinaczka 70, Opanowanie 70, Unik 55, Odporność 80, Leczenie 50, Zastraszanie 70, Intuicja 80, Dowodzenie 60, Broń Biała (Podstawowa) 75, Broń Biała (Bijatyka) 70, Broń Biała (Drzewcowa) 75, Percepcja 80\n\n**Cechy:** Pancerz 5, Ugryzienie +7, Czempion, Strach 3, Zakażony, Widzenie w Ciemności, Atak Ogonem +11, Broń +13\n\n**Opcjonalne:** Siłacz, Choroba (Szczurza Gorączka), Twardziel, Przywódca, Mutacja, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 33, "from": "War Chieftain" }
+      { "src": "under-empire", "page": 33, "from": "War Chieftain", "to": "Warlord" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1578,7 +1578,7 @@
     "facts": { "Status": "Złoto 7", "W źródle": "Warlord", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 75 | 50 | 50 | 60 | 60 | 35 | 30 | 30 | 80 | 50 | 49 |\n\n**Talenty:** Zmysł Bitewny 6, Władcza Postura 5, Musztra 5, Walka w Ciasnocie 3, Inspirujący 5, Żelazna Szczęka 5, Żelazna Wola 5, Groźny 5, Tarczownik 5, Silny Cios 5, Waleczne Serce 3, Mocne Plecy 5, Niewzruszony 5, Urodzony Wojownik, Wódz 5\n\n**Umiejętności:** Atletyka 65, Wspinaczka 80, Opanowanie 100, Unik 65, Odporność 90, Leczenie 60, Zastraszanie 80, Intuicja 90, Dowodzenie 80, Broń Biała (Podstawowa) 105, Broń Biała (Bijatyka) 100, Broń Biała (Drzewcowa) 105, Percepcja 90\n\n**Cechy:** Pancerz 5, Ugryzienie +7, Czempion, Elita, Strach 5, Twardziel 3, Zakażony, Przywódca, Widzenie w Ciemności, Atak Ogonem +11, Broń +13\n\n**Opcjonalne:** Siłacz, Choroba (Szczurza Gorączka), Mutacja, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 33, "from": "Warlord" }
+      { "src": "under-empire", "page": 33, "from": "Warlord", "to": "Rat-team Gunner" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1593,7 +1593,7 @@
     "facts": { "Status": "Srebro 2", "W źródle": "Rat-team Gunner", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 50 | 30 | 30 | 55 | 50 | 30 | 30 | 35 | 20 | 13 |\n\n**Talenty:** Zmysł Bitewny 2, Błyskawiczny Strzał, Artylerzysta 2, Strzelec Wyborowy, Szybkie Przeładowanie 2, Snajper, Zejście z Linii 2, Niewzruszony\n\n**Umiejętności:** Atletyka 65, Wspinaczka 45, Opanowanie 50, Unik 65, Odporność 45, Zastraszanie 45, Intuicja 70, Percepcja 70, Broń Zasięgowa (Prochowa) 65, Broń Zasięgowa (Materiały Wybuchowe lub Inżynieryjna) 65\n\n**Cechy:** Pancerz 3, Ugryzienie +5, Zakażony, Widzenie w Ciemności, Strzelanie +9 (szybkostrzał, 30) lub Strzelanie (miotacz spaczognia, 20) lub Strzelanie +10 (muszkiet spaczeniowy, 150)\n\n**Opcjonalne:** Elita, Twardziel, Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 33, "from": "Rat-team Gunner" }
+      { "src": "under-empire", "page": 33, "from": "Rat-team Gunner", "to": "Gutter Runner" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1608,7 +1608,7 @@
     "facts": { "Status": "Brąz 5", "W źródle": "Gutter Runner", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 40 | 40 | 30 | 30 | 40 | 55 | 40 | 30 | 20 | 20 | 11 |\n\n**Talenty:** Dwie Bronie, Bardzo Szybki, Włóczykij, Wyborny Wspinacz, Zejście z Linii, Morderczy Atak, Szczur Tunelowy\n\n**Umiejętności:** Atletyka 55, Wspinaczka 40, Opanowanie 30, Unik 50, Odporność 40, Broń Biała (Bijatyka) 50, Broń Biała (Podstawowa) 50, Otwieranie Zamków 50, Broń Zasięgowa (Proca) 50, Broń Zasięgowa (Miotana) 50, Zastawianie Pułapek 50, Zwinne Palce 50, Skradanie (wszystkie) 65, Tropienie 50\n\n**Cechy:** Pancerz 2, Ugryzienie +5, Zakażony, Widzenie w Ciemności, Strzelanie (proca) +6 (60), Atak Ogonem +3, Strzelanie (gwiazdka) +5 (9), Broń +7\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 33, "from": "Gutter Runner" }
+      { "src": "under-empire", "page": 33, "from": "Gutter Runner", "to": "Assassin" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1623,7 +1623,7 @@
     "facts": { "Status": "Złoto 1", "W źródle": "Assassin", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 50 | 50 | 50 | 30 | 60 | 65 | 60 | 30 | 20 | 20 | 13 |\n\n**Talenty:** Ulicznik 3, Oburęczność 2, Cios Mierzony 5, Dwie Bronie 3, Nieustraszony (Strażnicy) 2, Bardzo Szybki, Odwrócenie Szans 2, Włóczykij 3, Wyborny Wspinacz 3, Cień 3, Zejście z Linii 3, Morderczy Atak 3, Szczur Tunelowy 3\n\n**Umiejętności:** Atletyka 85, Wspinaczka 70, Opanowanie 40, Unik 85, Odporność 50, Intuicja 80, Broń Biała (Bijatyka) 70, Broń Biała (Podstawowa) 80, Broń Biała (Parująca) 70, Percepcja 80, Kuglarstwo (Akrobatyka) 85, Otwieranie Zamków 80, Broń Zasięgowa (Materiały Wybuchowe) 70, Broń Zasięgowa (Proca) 70, Broń Zasięgowa (Miotana) 80, Zastawianie Pułapek 80, Zwinne Palce 80, Skradanie (wszystkie) 85, Tropienie 80\n\n**Cechy:** Pancerz 2, Ugryzienie +7, Czempion, Widzenie w Mroku, Choroba (Szczurza Gorączka), Zakażony, Atak Ogonem +8, Strzelanie +6 (proca, 60), Strzelanie +7 (gwiazdka, 15), Skryty, Tropiciel, Jad (Trudny), Broń +7\n\n**Opcjonalne:** Przebiegły, Elita, Szybki, Twardziel",
     "refs": [
-      { "src": "under-empire", "page": 33, "from": "Assassin" }
+      { "src": "under-empire", "page": 33, "from": "Assassin", "to": "Grey Seer" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1638,7 +1638,7 @@
     "facts": { "Status": "Złoto 3", "W źródle": "Grey Seer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 30 | 30 | 40 | 50 | 35 | 30 | 50 | 45 | 30 | 15 |\n\n**Talenty:** Zmysł Magii 2, Zimna Krew, Ruchliwe Dłonie 2, Czytanie/Pisanie, Percepcja Magiczna, Szósty Zmysł, Odporność Psychiczna\n\n**Umiejętności:** Splatanie Magii (Dhar) 55, Charyzma 40, Opanowanie 55, Unik 45, Zastraszanie 40, Intuicja 60, Język (Magiczny) 65, Wiedza (Dhar) 60, Wiedza (Magia) 60, Wiedza (Spaczeń) 60, Broń Biała (Podstawowa lub Drzewcowa) 40, Percepcja 60, Sekretne Znaki (Skaveni) 60\n\n**Cechy:** Zakażony, Widzenie w Ciemności, Rzucanie Czarów (Prosta, Spaczenie), Atak Ogonem +3, Broń +7\n\n**Opcjonalne:** Sprytny, Przebiegły, Choroba (Szczurza Gorączka), Mutacja, Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 33, "from": "Grey Seer" }
+      { "src": "under-empire", "page": 33, "from": "Grey Seer", "to": "Horned One’s Voice" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1653,7 +1653,7 @@
     "facts": { "Status": "Złoto 10", "W źródle": "Horned One’s Voice", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 30 | 30 | 50 | 70 | 55 | 30 | 80 | 65 | 60 | 19 |\n\n**Talenty:** Zmysł Magii 4, Władcza Postura 3, Zimna Krew, Ruchliwe Dłonie 3, Precyzyjne Inkantowanie 4, Żelazna Wola 3, Wykrywanie Magii, Czytanie/Pisanie, Percepcja Magiczna, Szósty Zmysł 3, Odporność Psychiczna 3, Przesycenie Magią, Mag Bitewny\n\n**Umiejętności:** Splatanie Magii (Dhar) 95, Charyzma 80, Opanowanie 85, Unik 75, Zastraszanie 50, Intuicja 80, Język (Magiczny) 110, Dowodzenie 80, Wiedza (Dhar) 100, Wiedza (Magia) 100, Wiedza (Spaczeń) 100, Broń Biała (Podstawowa lub Drzewcowa) 50, Percepcja 90, Sekretne Znaki (Skaveni) 100\n\n**Cechy:** Sprytny, Strach 3, Zakażony, Przywódca, Widzenie w Ciemności, Rzucanie Czarów (Prosta, Spaczenie), Atak Ogonem +3, Broń +7\n\n**Opcjonalne:** Przebiegły, Choroba (Szczurza Gorączka), Twardziel, Mutacja, Rzucanie Czarów (Zaraza, Skrytość), Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 33, "from": "Horned One’s Voice" }
+      { "src": "under-empire", "page": 33, "from": "Horned One’s Voice", "to": "Warlock Engineer" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1683,7 +1683,7 @@
     "facts": { "Status": "Złoto 5", "W źródle": "Warlock Chief Engineer", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 55 | 30 | 30 | 70 | 55 | 55 | 70 | 60 | 40 | 15 |\n\n**Talenty:** Zmysł Magii 5, Władcza Postura 3, Artylerzysta 4, Strzelec Wyborowy, Zręczny, Czytanie/Pisanie, Strzał Przebijający 4, Wykrywanie Magii, Mistrz Rzemiosła (Inżynieria) 5, Znawca (Inżynieryjna) 3, Strzał w Dziesiątkę 3\n\n**Umiejętności:** Splatanie Magii (Dhar) 80, Charyzma 60, Opanowanie 80, Unik 75, Powożenie 75, Intuicja 90, Język (Magiczny) 90, Dowodzenie 60, Wiedza (Inżynieryjna) 90, Wiedza (Spaczeń) 90, Broń Biała (Drzewcowa) 50, Percepcja 90, Broń Zasięgowa (Prochowa) 75, Broń Zasięgowa (Inżynieryjna) 75, Rzemiosło (Inżynieria) 75, Rzemiosło (Rusznikarstwo lub Kowalstwo) 75\n\n**Cechy:** Pancerz 4, Sprytny, Zakażony, Przywódca, Widzenie w Ciemności, Rzucanie Czarów (Spaczenie), Atak Ogonem +6, Broń +7\n\n**Opcjonalne:** Przebiegły, Choroba (Szczurza Gorączka), Elita, Mutacja, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Warlock Chief Engineer" }
+      { "src": "under-empire", "page": 34, "from": "Warlock Chief Engineer", "to": "Plague Monk" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1698,7 +1698,7 @@
     "facts": { "Status": "Srebro 1", "W źródle": "Plague Monk", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 40 | 30 | 40 | 50 | 40 | 35 | 30 | 30 | 40 | 20 | 23 |\n\n**Talenty:** Berserkerska Szarża, Dwie Bronie, Nieustraszony (Heretycy), Biczownik, Czytanie/Pisanie, Nieustępliwy\n\n**Umiejętności:** Atletyka 45, Opanowanie 50, Unik 45, Odporność 60, Zastraszanie 50, Intuicja 50, Broń Biała (Podstawowa) 55, Broń Biała (Korbacz) 55\n\n**Cechy:** Pancerz 1, Ugryzienie +6, Nosiciel Zarazy (Szczurza Gorączka), Dekoncentrujący, Szał Bojowy, Twardziel, Zakażony, Widzenie w Ciemności, Atak Ogonem +4, Broń +9\n\n**Opcjonalne:** Nie do Zdarcia, Czempion, Mutacja, Nie Czuje Bólu, Płochliwy, Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Plague Monk" }
+      { "src": "under-empire", "page": 34, "from": "Plague Monk", "to": "Plague Priest" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1713,7 +1713,7 @@
     "facts": { "Status": "Złoto 3", "W źródle": "Plague Priest", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 50 | 30 | 50 | 60 | 40 | 35 | 30 | 50 | 60 | 50 | 40 |\n\n**Talenty:** Zmysł Magii 3, Bitewna Furia 3, Berserkerska Szarża 3, Dwie Bronie 3, Nieustraszony (Heretycy) 3, Biczownik 3, Wykrywanie Magii, Czytanie/Pisanie, Nieustępliwy 3, Morderczy Atak 3\n\n**Umiejętności:** Atletyka 55, Splatanie Magii (Dhar) 80, Opanowanie 80, Unik 55, Odporność 90, Leczenie 70, Zastraszanie 70, Intuicja 50, Język (Magiczny) 70, Dowodzenie 70, Broń Biała (Podstawowa) 80, Broń Biała (Korbacz) 80\n\n**Cechy:** Pancerz 2, Ugryzienie +7, Nosiciel Zarazy (Szczurza Gorączka), Czempion, Kwasowa Krew, Dekoncentrujący, Strach 3, Szał Bojowy, Twardziel 3, Zakażony, Przywódca, Widzenie w Ciemności, Atak Ogonem +5, Broń +10\n\n**Opcjonalne:** Nie do Zdarcia, Elita, Mutacja, Nie Czuje Bólu, Płochliwy, Rzucanie Czarów (Zaraza), Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Plague Priest" }
+      { "src": "under-empire", "page": 34, "from": "Plague Priest", "to": "Skavenslave" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1728,7 +1728,7 @@
     "facts": { "Status": "Brąz 0", "W źródle": "Skavenslave", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 30 | 35 | 35 | 40 | 40 | 35 | 30 | 20 | 20 | 11 |\n\n**Talenty:** Chodu! 3, Szczur Tunelowy\n\n**Umiejętności:** Atletyka 45, Wspinaczka 40, Unik 45, Odporność 40, Intuicja 50, Broń Biała (Podstawowa lub Drzewcowa) 35, Percepcja 45, Skradanie (Podziemia) 45\n\n**Cechy:** Ugryzienie +5, Choroba (Szczurza Gorączka), Zakażony, Widzenie w Ciemności, Płochliwy, Atak Ogonem +3, Broń +5\n\n**Opcjonalne:** Mutacja, Skryty, Rój",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Skavenslave" }
+      { "src": "under-empire", "page": 34, "from": "Skavenslave", "to": "Poisoned-Wind Globadier" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1743,7 +1743,7 @@
     "facts": { "Status": "Srebro 3", "W źródle": "Poisoned-Wind Globadier", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 45 | 40 | 40 | 40 | 35 | 40 | 40 | 30 | 20 | 15 |\n\n**Talenty:** Wyczulony Zmysł (Węch) 2, Żelazna Wola 2, Strzelec Wyborowy, Czytanie/Pisanie, Odporny na (Trucizny) 3, Mocne Plecy 2\n\n**Umiejętności:** Atletyka 45, Opanowanie 40, Odporność 50, Zastraszanie 40, Broń Biała (Podstawowa) 40, Percepcja 50, Broń Zasięgowa (Materiały Wybuchowe) 55, Zastawianie Pułapek 50\n\n**Cechy:** Pancerz 2, Niewrażliwość (Trucizny), Zakażony, Widzenie w Ciemności, Strzelanie (kula trującego wichru, 8), Atak Ogonem +4, Broń +6\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Płochliwy, Skryty, Tropiciel",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Poisoned-Wind Globadier" }
+      { "src": "under-empire", "page": 34, "from": "Poisoned-Wind Globadier", "to": "Packmaster" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1758,7 +1758,7 @@
     "facts": { "Status": "Srebro 2", "W źródle": "Packmaster", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 30 | 40 | 30 | 40 | 40 | 45 | 30 | 30 | 30 | 20 | 11 |\n\n**Talenty:** Wyczulony Zmysł (Wzrok), Przyjaciel Bestii, Z Bata, Groźny 2, Ogłuszenie 3, Szczur Tunelowy 2\n\n**Umiejętności:** Opieka nad Zwierzętami 40, Oswajanie 40, Opanowanie 40, Unik 55, Odporność 50, Targowanie 30, Zastraszanie 40, Broń Biała (Podstawowa) 45, Broń Biała (Drzewcowa) 50, Percepcja 50, Broń Zasięgowa (Oplątująca) 50\n\n**Cechy:** Pancerz 2, Ugryzienie +5, Zakażony, Widzenie w Ciemności, Strzelanie +5 (bicz, 6), Atak Ogonem +3, Broń +7\n\n**Opcjonalne:** Choroba (Szczurza Gorączka), Mutacja, Płochliwy, Skryty, Tropiciel, Broń (chwytak na rzeczy)",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Packmaster" }
+      { "src": "under-empire", "page": 34, "from": "Packmaster", "to": "Bonebreaker Rat Ogre" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1774,7 +1774,7 @@
     "facts": { "W źródle": "Bonebreaker Rat Ogre", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 65 | 30 | 75 | 65 | 35 | 30 | 25 | 10 | 45 | 25 | 52 |\n\n**Cechy:** Pancerz 4, Duży, Ugryzienie +11, Siłacz, Czempion, Elita, Twardziel, Zakażony, Magiczny, Widzenie w Ciemności, Nie Czuje Bólu, Rozmiar (Duży), Głupi, Wyszkolony (Ujeżdżony, Stróżujący, Wierzchowiec, Bojowy), Broń +13\n\n**Opcjonalne:** Wojowniczy, Spaczenie (Umiarkowane), Widzenie w Mroku, Choroba (Szczurza Gorączka), Szał Bojowy, Furia, Zarobaczony, Mutacja, Atak Ogonem +10, Tropiciel\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Bonebreaker Rat Ogre" }
+      { "src": "under-empire", "page": 34, "from": "Bonebreaker Rat Ogre", "to": "Hell Pit Abomination" }
     ],
     "see": ["under-wstep", "under-bestiariusz", "zw-szczurogr-lamignat"]
   },
@@ -1789,7 +1789,7 @@
     "facts": { "W źródle": "Hell Pit Abomination", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 55 | -- | 60 | 65 | 10 | 35 | -- | -- | -- | -- | 96 |\n\n**Cechy:** Pancerz 3, Ugryzienie +10, Nosiciel Zarazy (Szczurza Gorączka), Zionięcie (Trucizny), Konstrukt, Spaczenie (Poważne), Nie do Zdarcia, Dekoncentrujący, Mutacja, Staje Dęba, Regeneracja, Rozmiar (Olbrzymi), Atak Ogonem +9, Groza 3\n\n**Opcjonalne:** Twardziel, Rogi +9\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Hell Pit Abomination" }
+      { "src": "under-empire", "page": 34, "from": "Hell Pit Abomination", "to": "Chimacrat" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1804,7 +1804,7 @@
     "facts": { "W źródle": "Chimacrat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 45 | -- | 50 | 55 | 15 | 35 | -- | 15 | 25 | -- | 68 |\n\n**Cechy:** Pancerz 3, Zwierzęcy, Zionięcie +10 (Kwas, Trucizna), Dusiciel, Widzenie w Ciemności, Regeneracja, Rozmiar (Olbrzymi), Skryty, Długi Krok, Tropiciel, Wymiot, Broń +9\n\n**Opcjonalne:** Wojowniczy, Wyszkolony (Pociągowy, Bojowy), Jad\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
     "refs": [
-      { "src": "under-empire", "page": 34, "from": "Chimacrat" }
+      { "src": "under-empire", "page": 34, "from": "Chimacrat", "to": "Stormfiend" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1835,7 +1835,7 @@
     "facts": { "W źródle": "Rat-Wolf", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | -- | 40 | 35 | 35 | 40 | -- | 10 | 10 | -- | 11 |\n\n**Cechy:** Pancerz 1, Zwierzęcy, Zakażony, Widzenie w Ciemności, Płochliwy, Długi Krok, Tropiciel, Broń +6\n\n**Opcjonalne:** Szał Bojowy, Mutacja, Rozmiar (Duży), Terytorialny\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
     "refs": [
-      { "src": "under-empire", "page": 35, "from": "Rat-Wolf" }
+      { "src": "under-empire", "page": 35, "from": "Rat-Wolf", "to": "Tunnel Rusher (Mutant Horse)" }
     ],
     "see": ["under-wstep", "under-bestiariusz", "zw-szczurowilk"]
   },
@@ -1850,7 +1850,7 @@
     "facts": { "W źródle": "Tunnel Rusher (Mutant Horse)", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 9 | 35 | -- | 50 | 40 | 15 | 50 | -- | 5 | 20 | 5 | 30 |\n\n**Cechy:** Pancerz 2, Zwierzęcy, Rozmiar (Duży), Płochliwy, Długi Krok, Broń +8\n\n**Opcjonalne:** Duży, Siłacz, Mutacja\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
     "refs": [
-      { "src": "under-empire", "page": 35, "from": "Tunnel Rusher (Mutant Horse)" }
+      { "src": "under-empire", "page": 35, "from": "Tunnel Rusher (Mutant Horse)", "to": "Verminelord" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1865,7 +1865,7 @@
     "facts": { "W źródle": "Verminelord", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 6 | 90 | 90 | 110 | 110 | 100 | 100 | 40 | 100 | 70 | 50 | 80 |\n\n**Cechy:** Pancerz 4, Nosiciel Zarazy (Czarna Zaraza), Zionięcie +11 (Trucizny), Czempion, Kwasowa Krew, Spaczenie (Poważne), Demoniczny 8+, Widzenie w Mroku, Dekoncentrujący, Rogi +17, Zarobaczony, Regeneracja, Rozmiar (Duży), Rzucanie Czarów (Zaraza i Spaczenie), Groza 3, Niestabilny, Broń +15\n\nDemon Rogatego Szczura (w źródle „Verminelord”).\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
     "refs": [
-      { "src": "under-empire", "page": 35, "from": "Verminelord" }
+      { "src": "under-empire", "page": 35, "from": "Verminelord", "to": "Warp Bat" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },
@@ -1880,7 +1880,7 @@
     "facts": { "W źródle": "Warp Bat", "Autor": "Big Boss (Rat Catchers Guild)", "Język źródła": "angielski (przekład własny)" },
     "summary": "| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw. |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 35 | -- | 35 | 30 | 45 | 50 | -- | 10 | 15 | -- | 10 |\n\n**Cechy:** Ugryzienie +6, Spaczenie (Pomniejsze), Latanie 80, Zakażony, Wampiryczny, Broń +6\n\n**Opcjonalne:** Mutacja, Rozmiar (Duży), Rój\n\nCzęść Cech stworzeń pochodzi z Enemy in Shadows Companion (s. 147–148).",
     "refs": [
-      { "src": "under-empire", "page": 35, "from": "Warp Bat" }
+      { "src": "under-empire", "page": 35, "from": "Warp Bat", "to": "Warpslime" }
     ],
     "see": ["under-wstep", "under-bestiariusz"]
   },

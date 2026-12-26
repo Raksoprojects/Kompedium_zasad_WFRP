@@ -206,7 +206,7 @@
     "groups": ["nieumarli"],
     "summary": "Wampir nie potrafi przekroczyć bieżącej wody (co najmniej 1 m szerokości, 30 cm głębokości i nurt; ochlapanie, deszcz czy wiadro wody nie wystarczą). Próba przekroczenia zadaje **k10 obrażeń za każdą rundę** w wodzie lub na niej, bez względu na BWt i pancerz; przy 0 Żywotności wampir ginie, rozpuszczając się jak błyskawicznie gnijące zwłoki. Przelot, przeskok, przejazd wierzchem, pojazdem, statkiem albo przejście po moście znosi kary.",
     "refs": [
-      { "src": "wampiry", "page": 9, "from": "Bieżąca Woda" }
+      { "src": "wampiry", "page": 9, "from": "Bieżąca Woda", "to": "Brak Odbicia" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -220,7 +220,7 @@
     "groups": ["nieumarli"],
     "summary": "Jeśli wampir straci co najmniej 1 Żywotności od broni z ithilmaru, musi zdać **Problematyczny (−10) Test Atletyki** albo zyskuje Stan Podpalenie.\n\nWersja Vampire Counts (Gromril i Ithilmar): ciosy bronią z ithilmaru albo gromrilu ignorują BWt, pancerz chroni normalnie (R6, s. 8).",
     "refs": [
-      { "src": "wampiry", "page": 9, "from": "Ithilmar" }
+      { "src": "wampiry", "page": 9, "from": "Ithilmar", "to": "Kołki" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -248,7 +248,7 @@
     "groups": ["nieumarli"],
     "summary": "Wampir nie widzi swojego oblicza w lustrze ani w cieniu rzucanym przez księżyc; lustra i inne odbijające powierzchnie nie pokazują jego wyglądu.",
     "refs": [
-      { "src": "wampiry", "page": 9, "from": "Brak Odbicia" }
+      { "src": "wampiry", "page": 9, "from": "Brak Odbicia", "to": "Czosnek" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -262,7 +262,7 @@
     "groups": ["nieumarli"],
     "summary": "Wrażliwość na pospolitą roślinę: **−20 do wszystkich Testów** w promieniu 6 m od czosnku.",
     "refs": [
-      { "src": "wampiry", "page": 9, "from": "Czosnek" }
+      { "src": "wampiry", "page": 9, "from": "Czosnek", "to": "Demoniczny Korzeń i Wiedźmie Ziele" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -276,7 +276,7 @@
     "groups": ["nieumarli"],
     "summary": "Wampira odpychają te zioła – musi zdać Test Opanowania, by podejść do nich bliżej niż na 2 m.",
     "refs": [
-      { "src": "wampiry", "page": 9, "from": "Demoniczny Korzeń i Wiedźmie Ziele" }
+      { "src": "wampiry", "page": 9, "from": "Demoniczny Korzeń i Wiedźmie Ziele", "to": "Gromril" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -304,7 +304,7 @@
     "groups": ["nieumarli"],
     "summary": "Obsesja liczenia: przed zbiorem drobnych przedmiotów (mak, monety, sznurki) **Problematyczny (−10) Test Opanowania** albo liczy je przez k10 minut; przy sukcesie −10 do wszystkich Testów, póki niepoliczone przedmioty są w polu widzenia.",
     "refs": [
-      { "src": "wampiry", "page": 10, "from": "Liczenie" }
+      { "src": "wampiry", "page": 10, "from": "Liczenie", "to": "Łzy" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -318,7 +318,7 @@
     "groups": ["nieumarli"],
     "summary": "Wampir nie znosi łez cnotliwego śmiertelnika – nigdy nie żywi się niewinnymi, woli zepsutych, okrutnych i przestępców; często wypytuje ofiary, by ocenić ich „jakość”.",
     "refs": [
-      { "src": "wampiry", "page": 10, "from": "Łzy" }
+      { "src": "wampiry", "page": 10, "from": "Łzy", "to": "Ogień" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -332,7 +332,7 @@
     "groups": ["nieumarli"],
     "summary": "Wampir nie odejmuje BWt od obrażeń zadanych ogniem (magicznym czy zwykłym).",
     "refs": [
-      { "src": "wampiry", "page": 10, "from": "Ogień" }
+      { "src": "wampiry", "page": 10, "from": "Ogień", "to": "Poświęcona Broń" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -361,7 +361,7 @@
     "groups": ["nieumarli"],
     "summary": "W bezpośrednim świetle słońca wampir ma wszystkie Cechy o połowę mniejsze (w dół) i traci **1 Żywotności na minutę**, bez względu na BWt i pancerz; przy 0 ginie, podpalony światłem. Wyraźne zachmurzenie (80%+) znosi karę, ale co godzinę k10: 1–2 – niebo się przejaśnia. Za każdą rundę w słońcu **Problematyczny (−10) Test Atletyki** albo Stan Podpalenie.",
     "refs": [
-      { "src": "wampiry", "page": 10, "from": "Słońce" }
+      { "src": "wampiry", "page": 10, "from": "Słońce", "to": "Spaczeń" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -376,7 +376,7 @@
     "facts": { "Źródło": "Vampire Counts (R6), s. 9" },
     "summary": "Postać jest mniej stabilna, spaczeń wywołuje mutacje. **Wymagający (+0) Test Opanowania**, by zbliżyć się na mniej niż 6 m do spaczenia; po godzinie w jego obecności trzeba przerzucić jeden Dar Krwi i jedną Słabość (zmiana na stałe). (Vampire Counts: bliskość spaczenia parzy i odbiera Żywotność.)",
     "refs": [
-      { "src": "wampiry", "page": 10, "from": "Spaczeń" }
+      { "src": "wampiry", "page": 10, "from": "Spaczeń", "to": "Srebro" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -390,7 +390,7 @@
     "groups": ["nieumarli"],
     "summary": "Dotyk srebra pali: jeśli wampir straci co najmniej 1 Żywotności od posrebrzanego oręża, traci automatycznie **3 kolejne**, z pominięciem pancerza i BWt.",
     "refs": [
-      { "src": "wampiry", "page": 10, "from": "Srebro" }
+      { "src": "wampiry", "page": 10, "from": "Srebro", "to": "Symbole Religijne" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },
@@ -404,7 +404,7 @@
     "groups": ["nieumarli"],
     "summary": "Test Opanowania, by podejść bliżej niż na 2 m do osoby wznoszącej symbol religijny; **Trudny (−20) Test Opanowania**, by wejść do świątyni albo chwycić ikonę. MG może zmienić trudność zależnie od siły wiary.",
     "refs": [
-      { "src": "wampiry", "page": 10, "from": "Symbole Religijne" }
+      { "src": "wampiry", "page": 10, "from": "Symbole Religijne", "to": "Śpiący w Ziemi" }
     ],
     "see": ["wampiry-slabosci", "wampiry-cechy-stworzen"]
   },

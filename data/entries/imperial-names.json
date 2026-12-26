@@ -8,7 +8,7 @@
     "facts": { "Autor": "Dave Graffam", "Edycja": "2 ed. (bez mechaniki poza jakością wykonania)", "Język źródła": "angielski (przekład własny)" },
     "summary": "Fanowski zbiór tabel do losowania nazw BN-ów, interesów, dzielnic i ulic w Imperium oraz ich zajęć, towarów i jakości.\n\n**Towary i usługi.** Wiele zawodów styka się z jakimś towarem. Drewno: drwale ścinają drzewa, flisacy spławiają je do tartaku, tragarze ładują, woźnice z najemną strażą wiozą, tracze tną deski, kupcy hurtowo kupują i odsprzedają szkutnikom, cieślom, płotnikom – a poborcy Imperium biorą od każdego swoją część. Inne zawody dają tylko usługę (uczony, stajenny, golibroda – chyba że miejscowy niziołek zbiera ścinki do swoich specjalnych pasztetów).\n\n**Interes lub zawód BN-a:** rzuć na tabelę Rodzajów pracy, potem na Towary i Jakość interesu (2 ed.: Old World Armoury s. 92). Losowe wyniki bywają dziwne – lepiej wybrać jeden lub dwa elementy, a resztę wylosować i odrzucić sprzeczne.\n\n**Nazwy.** Mieszaj angielskie (polskie) i pseudo-niemieckie nazwy w Reikspielu – germańskie brzmienie buduje klimat, ale w nadmiarze łamie języki. Autor pominął umlauty i ß dla przejrzystości. Imię można też wylosować z tabeli fachów, a po każdym imieniu dodać przyrostek nazwiska. Więcej nazw: Liber Fanatica III („Settlements of Sigmar” s. 49–50, „Inns of the Empire” s. 53–56).",
     "refs": [
-      { "src": "imperial-names", "page": 1, "from": "MATERIALS AND SERVICES" }
+      { "src": "imperial-names", "page": 1, "from": "MATERIALS AND SERVICES", "to": "D100 Line of Work" }
     ],
     "see": ["names-rodzaj-pracy", "names-imiona-zenskie", "names-ulice"]
   },
@@ -34,7 +34,7 @@
     "facts": { "Autor": "Dave Graffam", "Język źródła": "angielski, nazwy w pseudo-niemieckim Reikspielu" },
     "summary": "| k100 | Jakość i opis |\n|---|---|\n| 01–10 | **Różna** – przedsiębiorcza jednostka. *Przykłady:* jednonoga wdowa sprzedająca z kieszeni placki ze szczurem; dziedziczka. |\n| 11–70 | **Tandetna** – lokalny, domowy interes, minimum ludzi; obsługuje jedną okolicę lub małą wioskę, z trudem wychodzi na swoje. *Przykłady:* rolnik z synem lepiący gliniane garnki w nieurodzaju, by mieć co wymienić na targu; piekarnia w mieście pełnym piekarni. |\n| 71–85 | **Zwykła** – może handlować z sąsiednimi wioskami; umiarkowany sukces; kilku konkurentów; najlepszy interes w okolicy lub wiosce; kilku pracowników. *Przykłady:* jedyny kowal we wsi; winiarz z dobrą renomą w mieście z nielicznymi winiarzami. |\n| 86–95 | **Dobra** – dziesiątki, może setki pracowników; handel w całej prowincji; często związany z potrzebami Imperium; czołowy interes miasta, nieliczna konkurencja. *Przykłady:* statek pasażerski Altdorf–Talabec; najruchliwsza restauracja w Nuln; akcyza ostlandzka. |\n| 96–100 | **Najlepsza** – ponadnarodowy albo działający w całym Imperium; prywatny, publiczny lub tajny, czasem z poparciem państwa; nawet tysiące pracowników; czołowy interes miasta lub kraju. *Przykłady:* handel jedwabiem z Kitaju; imperialna marynarka. |\n\n*Poziomy jakości z 2 ed. (Old World Armoury); w 4 ed. odpowiadają im mniej więcej Tandetny / zwykły / dobry / Wyśmienity.*",
     "refs": [
-      { "src": "imperial-names", "page": 2, "from": "D100 Craftsmanship Description" }
+      { "src": "imperial-names", "page": 2, "from": "D100 Craftsmanship Description", "to": "D1000 Goods" }
     ],
     "see": ["names-wstep"]
   },

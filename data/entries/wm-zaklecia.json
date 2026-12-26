@@ -501,7 +501,7 @@
     "facts": { "Tradycja": "Życia", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
     "summary": "Wirujące liście, ciało giętkie jak brzozowa gałąź: ataki dystansowe na ciebie **−2 PS**, zyskujesz Talent **Człowiek Guma**; Obrażenia od upadku i broni miażdżącej lub obuchowej (pałki, młoty) **−3**.",
     "refs": [
-      { "src": "wm", "page": 86, "from": "Jesienne liście PZ:" },
+      { "src": "wm", "page": 86, "from": "Jesienne liście PZ:", "to": "Almanach PZ:" },
       { "src": "wm", "page": 87, "from": "Otaczasz się wirującymi", "to": "Krew ziemi" }
     ],
     "see": ["tradycja-zycia", "wm-kolegium-zycia", "wm-nadczarowanie"]
@@ -1403,7 +1403,7 @@
     "facts": { "Tradycja": "Ognia", "PZ": "2", "Zasięg": "Liczba metrów równa połowie Inicjatywy", "Cel": "1", "Czas": "Liczba godzin albo dni, albo tygodni równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
     "summary": "Cel zaczyna nie lubić wskazanej (wymienionej z imienia albo pokazanej) istoty – Cecha **Uprzedzenie** wobec niej na **BSW godzin**. **+4 PS**: zamiast tego **Wrogość** na BSW dni; **+8 PS**: **Nienawiść** na BSW tygodni. Jeśli wskazana istota jest przyjacielem celu, może on się oprzeć Przeciętnym (+20) Testem **Opanowania**.",
     "refs": [
-      { "src": "wm", "page": 134, "from": "Gniew PZ:" },
+      { "src": "wm", "page": 134, "from": "Gniew PZ:", "to": "Burza magmy PZ:" },
       { "src": "wm", "page": 135, "from": "Sprawiasz, że cel zaczyna nie lubić", "to": "Gorejący miecz Rhuin" }
     ],
     "see": ["tradycja-ognia", "wm-kolegium-ognia", "wm-nadczarowanie"]
@@ -1829,7 +1829,7 @@
     "facts": { "Tradycja": "Życia", "PZ": "5", "Zasięg": "Liczba kilometrów równa półtorakrotnemu Bonusowi z Inicjatywy", "Cel": "Rzucający", "Czas": "Specjalny", "Źródło": "Wiatry Magii" },
     "summary": "Dotykasz ziemi i po minucie dostrajania masz dokładną **mentalną mapę** naturalnych cech okolicy (pola, lasy, rzeki – bez osad) w Zasięgu. Na osiedla mogą wskazywać puste połacie, wykopane rowy itd. Każde zwiększenie Zasięgu z Nadczarowania wydłuża dostrajanie o 1 minutę.\n\n**Różnica wobec podręcznika:** Zasięg to **1,5 × Bonus z Inicjatywy** km (podstawka: BI+2 km).",
     "refs": [
-      { "src": "wm", "page": 89, "from": "Ziemia przewodniczka PZ:" }
+      { "src": "wm", "page": 89, "from": "Ziemia przewodniczka PZ:", "to": "Wspaniała przemiana Colchisa PZ:" }
     ],
     "see": ["tradycja-zycia", "zaklecie-ziemia-przewodniczka", "wm-nadczarowanie"]
   },
@@ -1844,7 +1844,7 @@
     "facts": { "Tradycja": "Śmierci", "PZ": "4", "Zasięg": "Dotyk", "Cel": "Specjalny", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
     "summary": "Uschnięta, szkieletowa dłoń wysysa Shyish z celu: magiczny pocisk **+6 Obrażeń ignorujących Bonus z Wytrzymałości i Punkty Pancerza**. Za każde zadane 2 Rany możesz uleczyć 1 swoją.\n\n**Różnica wobec podręcznika:** **PZ 4** (podstawka: 7).",
     "refs": [
-      { "src": "wm", "page": 123, "from": "Pieszczota Laniph PZ:" }
+      { "src": "wm", "page": 123, "from": "Pieszczota Laniph PZ:", "to": "Podporządkowanie duchów PZ:" }
     ],
     "see": ["tradycja-smierci", "zaklecie-pieszczota-laniph", "wm-nadczarowanie"]
   },
@@ -1859,7 +1859,7 @@
     "facts": { "Tradycja": "Śmierci", "PZ": "6", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
     "summary": "Wyczarowujesz magiczną kosę, którą walczysz Umiejętnością Broń Biała (Drzewcowa). Korzysta ze **statystyk zwykłej halabardy**, Obrażenia **+BSW+3**. Stworzenia z Cechą **Ożywieniec** nie otrzymują żadnej Przewagi w walce z tobą w Zwarciu.\n\n**Różnica wobec podręcznika:** tam działa jak „normalna kosa”, tu jawnie jak halabarda.",
     "refs": [
-      { "src": "wm", "page": 122, "from": "Kosa żniwiarza PZ:" }
+      { "src": "wm", "page": 122, "from": "Kosa żniwiarza PZ:", "to": "Kryształowy labirynt PZ:" }
     ],
     "see": ["tradycja-smierci", "zaklecie-kosa-zniwiarza", "wm-nadczarowanie"]
   },
@@ -1874,7 +1874,7 @@
     "facts": { "Tradycja": "Zwierząt", "PZ": "10", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Liczba dni równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
     "summary": "Przekonujesz jedno stworzenie z Cechą **Zwierzęcy** o **Rozmiarze Małym, Średnim albo Dużym**, że jesteś przewodnikiem stada: walczy w twojej obronie do śmierci i instynktownie rozumie proste polecenia. Gdy zaklęcie przestaje działać, w zwierzęciu zostają szacunek i strach – nie zaatakuje cię, chyba że zostanie zmuszone. Sojusznicy nie muszą mieć tyle szczęścia.\n\n**Różnica wobec podręcznika:** ograniczenie Rozmiaru celu.",
     "refs": [
-      { "src": "wm", "page": 146, "from": "Głos pana PZ:" }
+      { "src": "wm", "page": 146, "from": "Głos pana PZ:", "to": "Klątwa Anraheir PZ:" }
     ],
     "see": ["tradycja-zwierzat", "zaklecie-glos-pana", "wm-nadczarowanie"]
   },
@@ -1889,7 +1889,7 @@
     "facts": { "Tradycja": "Ognia", "PZ": "8", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
     "summary": "Oplatasz miecz płomieniami: broń zadaje **+BS+6 Obrażeń**, zyskuje Zaletę **Druzgocząca**, a każdy trafiony otrzymuje 1 poziom Stanu **Podpalenie**. Władający bez Talentu Magia Tajemna (Ognia), który przy ataku wyrzuci Pecha, sam dostaje 1 poziom Podpalenia.\n\n**Różnica wobec podręcznika:** Obrażenia **+BS+6** (podstawka: +6).",
     "refs": [
-      { "src": "wm", "page": 135, "from": "Gorejący miecz Rhuin PZ:" }
+      { "src": "wm", "page": 135, "from": "Gorejący miecz Rhuin PZ:", "to": "Krwawe miecze PZ:" }
     ],
     "see": ["tradycja-ognia", "zaklecie-gorejacy-miecz-rhuin", "wm-nadczarowanie"]
   },
@@ -1904,7 +1904,7 @@
     "facts": { "Tradycja": "Metalu", "PZ": "5", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
     "summary": "Dotknięty niemagiczny metalowy przedmiot staje się ciepły i plastyczny: zginasz go i formujesz udanym Przeciętnym (+20) Testem Siły. **Za zgodą MG** przy bardziej skomplikowanej przeróbce możesz zamiast tego wykonać Przeciętny (+20) Test odpowiedniego **Rzemiosła lub Sztuki**.\n\n**Różnica wobec podręcznika:** wymagana zgoda MG, dopuszczona także Sztuka.",
     "refs": [
-      { "src": "wm", "page": 76, "from": "Przekształcenie metalu PZ:" }
+      { "src": "wm", "page": 76, "from": "Przekształcenie metalu PZ:", "to": "Rozplątanie węzła PZ:" }
     ],
     "see": ["tradycja-metalu", "zaklecie-przeksztalcenie-metalu", "wm-nadczarowanie"]
   },
@@ -1934,7 +1934,7 @@
     "facts": { "Tradycja": "Śmierci", "PZ": "7", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
     "summary": "Fioletowa mgła: magiczny pocisk zadający 1 poziom Stanu **Zmęczenie** i **+6 Obrażeń ignorujących Punkty Pancerza**. Możesz usunąć wszystkie swoje poziomy Zmęczenia i wyleczyć Rany w liczbie połowy zadanych celowi (w górę).\n\n**Różnica wobec podręcznika:** tekst WM nie wymienia ignorowania Bonusu z Wytrzymałości (podstawka: ignoruje BWt i PP).",
     "refs": [
-      { "src": "wm", "page": 125, "from": "Wyssanie życia PZ:" }
+      { "src": "wm", "page": 125, "from": "Wyssanie życia PZ:", "to": "Ukojenie ducha PZ:" }
     ],
     "see": ["tradycja-smierci", "zaklecie-wyssanie-zycia", "wm-nadczarowanie"]
   },
@@ -1949,7 +1949,7 @@
     "facts": { "Tradycja": "Cieni", "PZ": "6", "Zasięg": "Liczba metrów równa Sile Woli", "Cel": "Obszarowy (liczba metrów równa Bonusowi z Siły Woli)", "Czas": "Liczba Rund równa Bonusowi z Siły Woli", "Źródło": "Wiatry Magii" },
     "summary": "Kłęby cienistej mgły. Każdy na Obszarze bez Talentu Magia Tajemna (Cienia) otrzymuje po 1 poziomie Stanów **Ogłuszenie, Oślepienie i Zmęczenie** na czas trwania zaklęcia. Istota, która **próbuje wykonać Ruch**, musi zdać Wymagający (+0) Test Percepcji albo otrzymuje Stan **Powalenie**. Przy Rozproszeniu każdy objęty zdaje Łatwy (+40) Test Inicjatywy albo dostaje 1 poziom Oszołomienia.\n\n**Różnica wobec podręcznika:** tam Test Percepcji robi każdy objęty, tu tylko ten, kto próbuje się ruszyć.",
     "refs": [
-      { "src": "wm", "page": 112, "from": "Strefa zamętu PZ:" }
+      { "src": "wm", "page": 112, "from": "Strefa zamętu PZ:", "to": "Szare skrzydła PZ:" }
     ],
     "see": ["tradycja-cieni", "zaklecie-strefa-zametu", "wm-nadczarowanie"]
   },
@@ -1964,7 +1964,7 @@
     "facts": { "Tradycja": "Zwierząt", "PZ": "5", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
     "summary": "Przemiana w zwierzę ze Zwierzyńca Reiklandu (WFRP s. 314): wszystkie podstawowe Cechy stworzenia oprócz Zwierzęcy, za każde 2 PS jedna Opcjonalna. **Podmieniasz Szybkość, S, Wt, Zw i Zr** na atrybuty zwierzęcia i przeliczasz Żywotność. Wyglądasz jak zwykły osobnik z bursztynowym odcieniem; nie mówisz, nie rzucasz i nie Rozpraszasz zaklęć. Utraconą w tej postaci Żywotność tracisz też po powrocie (minimum 0).\n\n**Różnica wobec podręcznika:** podmieniana jest także Szybkość. Zob. pytania o przemiany.",
     "refs": [
-      { "src": "wm", "page": 149, "from": "Zwierzęca postać PZ:" }
+      { "src": "wm", "page": 149, "from": "Zwierzęca postać PZ:", "to": "Szpony furii PZ:" }
     ],
     "see": ["tradycja-zwierzat", "zaklecie-zwierzeca-postac", "wm-nadczarowanie", "wm-zwierzeca-forma-pytania"]
   },
@@ -2009,7 +2009,7 @@
     "facts": { "Tradycja": "Światła", "PZ": "9", "Zasięg": "Liczba metrów równa Bonusowi z Siły Woli", "Cel": "1", "Czas": "Natychmiast", "Źródło": "Wiatry Magii" },
     "summary": "Cel rozświetla się oczyszczającym światłem i leczy **BInt + BSW Ran**. Jeśli zda **Bardzo Trudny (−30)** Test Odporności, traci 1 Punkt Zepsucia zdobyty w ciągu ostatniej godziny.\n\n**Różnica wobec podręcznika:** tam „Bardzo Trudny (−20)”; WM podaje −30.",
     "refs": [
-      { "src": "wm", "page": 63, "from": "Leczące światło PZ:" }
+      { "src": "wm", "page": 63, "from": "Leczące światło PZ:", "to": "Motywacja PZ:" }
     ],
     "see": ["tradycja-swiatla", "zaklecie-leczace-swiatlo", "wm-nadczarowanie"]
   },
@@ -2024,7 +2024,7 @@
     "facts": { "Tradycja": "Zwierząt", "PZ": "3", "Zasięg": "Rzucający", "Cel": "Rzucający", "Czas": "Liczba minut równa Sile Woli", "Źródło": "Wiatry Magii" },
     "summary": "Rozmawiasz ze wszystkimi stworzeniami z Cechą **Zwierzęcy** i zyskujesz **+20 do Testów Oswajania i Tresury**. Zwierzęta nie muszą odpowiadać ani słuchać sugestii, ale zwykle są zaciekawione. W tym czasie nie mówisz cywilizowanymi językami, więc **nie możesz rzucać ani Rozpraszać** zaklęć.\n\n**Różnica wobec podręcznika:** WM dopisuje zakaz Rozpraszania.",
     "refs": [
-      { "src": "wm", "page": 147, "from": "Mowa zwierząt PZ:" }
+      { "src": "wm", "page": 147, "from": "Mowa zwierząt PZ:", "to": "Mściwy kaptur PZ:" }
     ],
     "see": ["tradycja-zwierzat", "zaklecie-mowa-zwierzat", "wm-nadczarowanie"]
   }

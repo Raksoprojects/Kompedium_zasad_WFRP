@@ -46,7 +46,7 @@
     "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "12", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Każda Rana Krytyczna zadana tą bronią może dodać **+20** do rzutu na tabeli Ran Krytycznych za każdą Runę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 127, "from": "Runa Odpłaty" }
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Odpłaty", "to": "Runa Cięcia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -76,7 +76,7 @@
     "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "14", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Po dobyciu broni masz **Strach** na poziomie równym liczbie Run Trwogi; jeśli już masz Strach – +1 za każdą Runę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 127, "from": "Runa Trwogi" }
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Trwogi", "to": "Runa Ognia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -92,7 +92,7 @@
     "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "16", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Dobyta głownia płonie (światło 20 m), wrogowie, którym zada obrażenia, dostają 1 Stan **Podpalenie**. Z 2–3 Runami Ognia możesz atakować na odległość Umiejętnościami Strzeleckimi (zasięg = BSW, Wybuchowa 4) – bez Obrażeń, ale 1 Podpalenie za każdą Runę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 127, "from": "Runa Ognia" }
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Ognia", "to": "Runa Furii" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -108,7 +108,7 @@
     "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "15", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "+1 poziom Talentu **Oburęczność** za każdą Runę (ponad maksimum); broń liczy się jak dwie osobne bronie, więc możesz atakować dwa cele bez drugiego oręża.",
     "refs": [
-      { "src": "dwarf-pg", "page": 127, "from": "Runa Furii" }
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Furii", "to": "Runa Urazy" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -124,7 +124,7 @@
     "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "10", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Wskaż wroga, wobec którego masz **Krwawy Uraz** – za każdą Runę **+10 do trafienia i +1 Obrażeń** przeciw niemu. Po śmierci wroga na koniec przygody możesz wskazać nowy cel.",
     "refs": [
-      { "src": "dwarf-pg", "page": 127, "from": "Runa Urazy" }
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Urazy", "to": "Runa Potęgi" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -172,7 +172,7 @@
     "facts": { "Rodzaj": "Runy Broni", "Wymagane PS": "14", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "**+10 do Broni Białej** (Specjalizacji tej broni) za każdą Runę – tylko ciosy tą bronią.",
     "refs": [
-      { "src": "dwarf-pg", "page": 127, "from": "Runa Uderzenia" }
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Uderzenia", "to": "Runa Mistrzowska Alarica Szalonego" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -188,7 +188,7 @@
     "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "30", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Ataki tą bronią ignorują **PZ celu, Cechy jego zbroi i wszelkie korzyści z niej**.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 127, "from": "Runa Mistrzowska Alarica Szalonego" }
+      { "src": "dwarf-pg", "page": 127, "from": "Runa Mistrzowska Alarica Szalonego", "to": "Runa Mistrzowska Łamania" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -220,7 +220,7 @@
     "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Broń może być **Rzucaną** bronią zasięgową (zasięg BS×3), zyskuje Cechę **Celna** i wraca do dłoni po zadaniu Obrażeń.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Lotu" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Lotu", "to": "Runa Mistrzowska Skalfa Czarnomłota" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -251,7 +251,7 @@
     "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Wybierz rodzaj wroga (Demony, Nieumarli, Smoki, Gobliny, Elfy…). Przeciw niemu możesz **Odwracać** Testy ataku i wszystkie rzuty celu na tabeli Ran Krytycznych.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Zabójcy" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Zabójcy", "to": "Runa Mistrzowska Snorriego Szyszaka" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -267,7 +267,7 @@
     "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "22", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Każdy nieudany Test Broni Białej tą bronią liczy się jako **sukces z 0 PS** (atak wciąż może przegrać Test Przeciwstawny).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Snorriego Szyszaka" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Snorriego Szyszaka", "to": "Runa Mistrzowska Pośpiechu" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -282,7 +282,7 @@
     "facts": { "Rodzaj": "Runy Broni – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko broń do walki wręcz (topór, młot, rzadko miecz); nie broń Inżynieryjna ani zasięgowa" },
     "summary": "Broń zyskuje Cechę **Szybka**, a obrona przed nią Bronią Białą ma **−30** (zamiast −10).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Pośpiechu" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Pośpiechu", "to": "Runa Impetu" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -297,7 +297,7 @@
     "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "14", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
     "summary": "Przy udanym ataku Bronią Białą w Szarży zadajesz za każdą Runę dodatkowe Obrażenia równe PZ swojej najlepiej opancerzonej lokacji.",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Impetu" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Impetu", "to": "Runa Hartu" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -313,7 +313,7 @@
     "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "14", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
     "summary": "**+10 Wytrzymałości** za każdą Runę (pogłoski o świadomości takiej zbroi to spekulacja).",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Hartu" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Hartu", "to": "Runa Żelaza" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -329,7 +329,7 @@
     "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "12", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
     "summary": "**+2 Żywotności** za każdą Runę; po zdjęciu zbroi tracisz je (ciężko ranny może dostać Ranę Krytyczną).",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Żelaza" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Żelaza", "to": "Runa Oporu" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -344,7 +344,7 @@
     "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "12", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
     "summary": "**+10** za każdą Runę do Testów Przeciwstawiania się atakom Bronią Białą.",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Oporu" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Oporu", "to": "Runa Osłony" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -360,7 +360,7 @@
     "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "12", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
     "summary": "Obrażenia ataków zasięgowych i zaklęć **−2** za każdą Runę; przy 0 lub mniej nie tracisz Żywotności.",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Osłony" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Osłony", "to": "Runa Kamienia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -376,7 +376,7 @@
     "facts": { "Rodzaj": "Runy Zbroi", "Wymagane PS": "10", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
     "summary": "**+1 PZ** za każdą Runę. Zbroje tylko z Runami Kamienia są wyjęte spod Prawa Dumy.",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Kamienia" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Kamienia", "to": "Runa Mistrzowska Nieugiętości" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -392,7 +392,7 @@
     "facts": { "Rodzaj": "Runy Zbroi – runa mistrzowska", "Wymagane PS": "22", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
     "summary": "Gdy otrzymasz Ranę Krytyczną, możesz **Odwrócić** rzut na tabeli Ran Krytycznych.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Nieugiętości" }
+      { "src": "dwarf-pg", "page": 128, "from": "Runa Mistrzowska Nieugiętości", "to": "Runa Mistrzowska Gromrilu" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -424,7 +424,7 @@
     "facts": { "Rodzaj": "Runy Zbroi – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko Zbroja z Gromrilu (obejmuje też noszony hełm z gromrilu)" },
     "summary": "Tracisz najwyżej **10 Żywotności** przy każdym pojedynczym zadaniu Obrażeń.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Stali" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Stali", "to": "Runa Jasnego Wzroku" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -439,7 +439,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "8", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Przyłożony do oka znosi kary od mgły, dymu i niemagicznych zamgleń; 2 Runy – także magicznych; 3 Runy – widzenie w całkowitej ciemności.",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Jasnego Wzroku" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Jasnego Wzroku", "to": "Runa Prawdy" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -454,7 +454,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "8", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Jarzy się przy przedmiotach podrobionych, sfałszowanych lub fałszywie oznaczonych; 2 Runy – także magiczne złudzenia i duplikaty; 3 Runy – ujawniają sposób oszustwa.",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Prawdy" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Prawdy", "to": "Runa Dalekiego Wzroku" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -469,7 +469,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Przyłożony do oka pozwala widzieć wyraźnie na milę; 2 Runy – dwie mile; 3 Runy – cztery mile.",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Dalekiego Wzroku" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Dalekiego Wzroku", "to": "Runa Pieca" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -485,7 +485,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Brak Stanu **Podpalenie**, odporność na żar, Obrażenia od ognia **−4** za każdą Runę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Pieca" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Pieca", "to": "Runa Szczęścia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -501,7 +501,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "**+1 punkt Szczęścia** za każdą Runę (ponad maksimum); po zdjęciu talizmanu tracisz je i nie odzyskasz do następnej sesji (koniec zdania ucięty w polskim składzie, uzupełniony z oryginału).",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Szczęścia" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Szczęścia", "to": "Runa Odnowy" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -517,7 +517,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Po dobrze przespanej nocy odzyskujesz Żywotność równą **BWt** za każdą Runę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Odnowy" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Odnowy", "to": "Runa Łamania Zaklęć" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -533,7 +533,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Używając **Odporności na Magię**, możesz uruchomić runę – Test Siły Woli liczy się jako **01**. Każda Runa raz na przygodę, decyzja przed rzutem.",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Łamania Zaklęć" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Łamania Zaklęć", "to": "Runa Pożerania Zaklęć" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -548,7 +548,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "10", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Gdy rozproszysz zaklęcie Odpornością na Magię, rzucający nie może go ponowić przez BSW **Rund** (2 Runy – godzin, 3 Runy – tygodni).",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Pożerania Zaklęć" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Pożerania Zaklęć", "to": "Runa Ochrony" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -564,7 +564,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne", "Wymagane PS": "15", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Możesz nałożyć **−10** za każdą Runę na Testy ataku i rzucania zaklęć wymierzone w ciebie.",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Ochrony" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Ochrony", "to": "Runa Mistrzowska Równowagi" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -580,7 +580,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Gdy wróg w polu widzenia rzuca zaklęcie, możesz **Odwrócić** jego Test Rzucania albo swój Przeciwstawny Test Siły Woli (w zasięgu Odporności na Magię).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Równowagi" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Równowagi", "to": "Runa Mistrzowska Pracowitości" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -595,7 +595,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Możesz podjąć **jedno dodatkowe Zajęcie** między przygodami.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Pracowitości" }
+      { "src": "dwarf-pg", "page": 129, "from": "Runa Mistrzowska Pracowitości", "to": "Runa Mistrzowska Królewskości" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -627,7 +627,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Poruszając się nie szybciej niż krokiem, przenikasz przez lite nieruchome obiekty (drzewa, skały, klatki); nie przez zwierzęta ani Nieumarłych; nie możesz zakończyć Ruchu w obiekcie.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Mistrzowska Przenikania" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Mistrzowska Przenikania", "to": "Runa Mistrzowska Złośliwości" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -643,7 +643,7 @@
     "facts": { "Rodzaj": "Talizmany Runiczne – runa mistrzowska", "Wymagane PS": "24", "Na czym": "biżuteria i przedmioty osobiste (pierścienie, amulety, pasy, korony, szaty, rogi, naczynia)" },
     "summary": "Ilekroć otrzymasz Obrażenia od ataku Bronią Białą, atakujący dostaje **2k10 Obrażeń** w losową lokację (minus BWt i PZ).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Mistrzowska Złośliwości" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Mistrzowska Złośliwości", "to": "Runa Alarmu" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -658,7 +658,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "8", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Przeraźliwy dźwięk, gdy w zasięg wejdzie istota Rozmiaru Mały lub większa; 2 Runy – wykrzykuje nagrane zdanie; 3 Runy – telepatyczna wiadomość do twórcy lub jego najbliższego potomka na dowolną odległość.",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Alarmu" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Alarmu", "to": "Runa Bitwy" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -688,7 +688,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "14", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Objęci sojusznicy: **+10 do Testów Psychologii** za każdą Runę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Odwagi" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Odwagi", "to": "Runa Odkrycia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -703,7 +703,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "8", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Za każdą Runę twórca wybiera metal lub klejnot (złoto, diament, gromril, ruda żelaza, obsydian, ithilmar, jasnokamień) – przedmiot jarzy się, gdy tworzywo jest w zasięgu.",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Odkrycia" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Odkrycia", "to": "Runa Wykrywania Wroga" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -718,7 +718,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "8", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Za każdą Runę opisz rodzaj istoty (ogólnie albo szczegółowo) – runa jarzy się szkarłatnie, gdy pasująca istota wejdzie w zasięg.",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Wykrywania Wroga" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Wykrywania Wroga", "to": "Runa Zamknięcia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -733,7 +733,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "6", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Zamki w zasięgu odporne na wytrych i wyłamanie (poza magią i kluczem); 2 Runy – także na magię; 3 Runy – nawet na klucz (otworzy tylko twórca lub najbliższy potomek). Skrzynię czy drzwi wciąż można rozbić.",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Zamknięcia" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Zamknięcia", "to": "Runa Oczyszczenia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -748,7 +748,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "10", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Objęci sojusznicy: **+20** za każdą Runę do Testów opierania się truciznom w powietrzu i wodzie.",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Oczyszczenia" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Oczyszczenia", "to": "Runa Odpłaty" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -763,7 +763,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "8", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Kto pogwałci świętość zwłok w zasięgu (okradnie zmarłego, rzuci zaklęcie nekromanckie), dostaje 1 Stan **Podpalenie** za każdą Runę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 130, "from": "Runa Odpłaty" }
+      { "src": "dwarf-pg", "page": 130, "from": "Runa Odpłaty", "to": "Runa Azylu" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -793,7 +793,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "12", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Wrogowie próbujący Zewrzeć się z objętym sojusznikiem skracają Bieg o **4 m** za każdą Runę (najwyżej do dystansu Chodu).",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Spowolnienia" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Spowolnienia", "to": "Runa Zabijania Robactwa" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -808,7 +808,7 @@
     "facts": { "Rodzaj": "Runy Ochronne", "Wymagane PS": "10", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Gryzonie, Skaveni i szczurze potworności tracą **2 Żywotności** za każdą Runę (bez BWt i PZ), gdy wejdą w zasięg lub zaczną w nim Turę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Zabijania Robactwa" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Zabijania Robactwa", "to": "Runa Mistrzowska Wypędzenia Chaosu" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -823,7 +823,7 @@
     "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Objęci sojusznicy mogą **Odwracać** Testy opierania się Zepsuciu, unikania mutacji i rzuty na tabelach Zepsucia; w zwarciu z Demonem o Cesze Niestabilny liczą się, jakby mieli +2 Przewagi przy liczeniu jego Niestabilności.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Wypędzenia Chaosu" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Wypędzenia Chaosu", "to": "Runa Mistrzowska Grimnira" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -838,7 +838,7 @@
     "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "22", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Możesz **Odwracać** Testy wrogich ataków zasięgowych wymierzonych w objętych sojuszników.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Grimnira" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Grimnira", "to": "Runa Mistrzowska Grungniego" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -853,7 +853,7 @@
     "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "22", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Możesz **Odwracać** wrogie Testy rzucania zaklęć wymierzonych w objętych sojuszników.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Grungniego" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Grungniego", "to": "Runa Mistrzowska Stromniego Rudobrodego" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -869,7 +869,7 @@
     "facts": { "Rodzaj": "Runy Ochronne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "przedmioty wspólnotowe (ikony, beczki piwa, sztandary, bramy, rzeźby); działają na krasnoludzkich sojuszników w promieniu 6 m" },
     "summary": "Objęci sojusznicy zaczynają walkę z **1 Przewagą**; zasięg runy 12 m, a na sztandarze bojowym 24 m.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Stromniego Rudobrodego" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Mistrzowska Stromniego Rudobrodego", "to": "Runa Mistrzowska Valai" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -932,7 +932,7 @@
     "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "10", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
     "summary": "Przy Krytycznej Porażce lub Niewypale obsługa może uruchomić runę, by znieść skutki; każda Runa raz na przygodę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Kucia" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Kucia", "to": "Runa Przebicia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -962,7 +962,7 @@
     "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "12", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
     "summary": "Przeładowanie **−2** za każdą Runę (przy 0 lub mniej broń traci Wadę Przeładowanie; broń z Salwą – najmniej Przeładowanie 1).",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Przeładowania" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Przeładowania", "to": "Runa Tropienia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -977,7 +977,7 @@
     "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "10", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
     "summary": "Przeciw latającym wrogom **+20 do trafienia** za każdą Runę.",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Tropienia" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Tropienia", "to": "Runa Niezłomnych" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -992,7 +992,7 @@
     "facts": { "Rodzaj": "Runy Inżynieryjne", "Wymagane PS": "14", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
     "summary": "Obsługa zaczyna walkę z **1 Przewagą** za każdą Runę (traci ją po opuszczeniu obsługi lub Zwarciu).",
     "refs": [
-      { "src": "dwarf-pg", "page": 131, "from": "Runa Niezłomnych" }
+      { "src": "dwarf-pg", "page": 131, "from": "Runa Niezłomnych", "to": "Runa Spowolnienia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -1023,7 +1023,7 @@
     "facts": { "Rodzaj": "Runy Inżynieryjne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
     "summary": "Obsługa zawsze liczy się jako za **twardą osłoną** (−30 do ataków zasięgowych na nią).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Obrony" }
+      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Obrony", "to": "Runa Mistrzowska Ukrycia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -1038,7 +1038,7 @@
     "facts": { "Rodzaj": "Runy Inżynieryjne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
     "summary": "Broń jest **niewidzialna** dla wrogów do pierwszego strzału (obsługa widoczna, przesuwanie słychać).\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Ukrycia" }
+      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Ukrycia", "to": "Runa Mistrzowska Samospalenia" }
     ],
     "see": ["dpg-runy-zasady"]
   },
@@ -1054,7 +1054,7 @@
     "facts": { "Rodzaj": "Runy Inżynieryjne – runa mistrzowska", "Wymagane PS": "20", "Na czym": "tylko krasnoludzka artyleria (Miotacze Urazów, Machiny Miotające, działa prochowe), zwykle nie broń Inżynieryjna" },
     "summary": "Każdy obsługujący Krasnolud może w Wolnej Akcji wywołać samozniszczenie: istoty w promieniu 6 m dostają **15 Obrażeń** w losową lokację (minus BWt i PZ), ocaleli – Podpalenie; broń ulega zniszczeniu.\n\nRuna mistrzowska: Talent Magia Run Mistrzowskich, Trudny (−20) Test Runotwórstwa, najwyżej jedna na przedmiocie (Prawo Zazdrości).",
     "refs": [
-      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Samospalenia" }
+      { "src": "dwarf-pg", "page": 132, "from": "Runa Mistrzowska Samospalenia", "to": "Runa Mistrzowska Nadziewania" }
     ],
     "see": ["dpg-runy-zasady"]
   },
