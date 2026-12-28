@@ -24,7 +24,8 @@
       { "src": "core", "page": 288, "from": "PIENIĄDZE Zanim" },
       { "src": "core", "page": 289, "from": "PIENIĄDZE W SLANGU", "to": "Monety i przestępcy" },
       { "src": "core", "page": 289, "from": "STANDARD NULNEŃSKI" }
-    ]
+    ],
+    "see": ["faq-monety"]
   },
   {
     "id": "zakupy-koszty-utrzymania",
@@ -37,7 +38,7 @@
     "refs": [
       { "src": "core", "page": 289, "from": "Koszty utrzymania", "to": "PIENIĄDZE W SLANGU" }
     ],
-    "see": ["status-utrzymanie", "zakupy-pieniadze", "kmg-hr-024-status", "kmg-cennik-czynsze"]
+    "see": ["status-utrzymanie", "zakupy-pieniadze", "kmg-hr-024-status", "kmg-cennik-czynsze", "faq-pieniadze"]
   },
   {
     "id": "zakupy-falszerstwo",
@@ -157,7 +158,7 @@
     "refs": [
       { "src": "core", "page": 293, "from": "OBCIĄŻENIE Nawet", "to": "Przeciążenie Bohaterowie" }
     ],
-    "see": ["zakupy-przeciazenie", "cennik-pakunki"]
+    "see": ["zakupy-przeciazenie", "cennik-pakunki", "faq-obciazenie-broni"]
   },
   {
     "id": "zakupy-przeciazenie",
@@ -183,7 +184,7 @@
     "refs": [
       { "src": "core", "page": 309, "from": "NAJMICI Jeśli", "to": "Pomocnicy Pomocnicy" }
     ],
-    "see": ["zakupy-pomocnicy", "kmg-cennik-najmici"]
+    "see": ["zakupy-pomocnicy", "kmg-cennik-najmici", "faq-pieniadze"]
   },
   {
     "id": "zakupy-pomocnicy",

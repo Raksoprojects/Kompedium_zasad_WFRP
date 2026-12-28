@@ -161,7 +161,7 @@
     "refs": [
       { "src": "core", "page": 315, "from": "Olbrzymie pająki Olbrzymie pająki czają" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-rozmiar", "cecha-stworzenia-siec", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wspinacz", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-jad", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-pancerz", "cecha-stworzenia-roj", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-wyszkolony"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-rozmiar", "cecha-stworzenia-siec", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wspinacz", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-jad", "cecha-stworzenia-mieszkaniec-lasu", "cecha-stworzenia-pancerz", "cecha-stworzenia-roj", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-wyszkolony", "faq-stwory-poprawki"]
   },
   {
     "id": "stwor-konie",
@@ -187,7 +187,7 @@
     "refs": [
       { "src": "core", "page": 316, "from": "Gołębie Gołębie hodowane są", "to": "Węże" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-plochliwy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-latanie", "cecha-stworzenia-plochliwy", "cecha-stworzenia-rozmiar", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony", "faq-stwory-poprawki"]
   },
   {
     "id": "stwor-weze",
@@ -268,7 +268,7 @@
     "refs": [
       { "src": "core", "page": 318, "from": "Półgryfy Posiadające głowę orła" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-pancerz", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-wyszkolony", "faq-polgryfy"]
   },
   {
     "id": "stwor-smoki",
@@ -293,9 +293,10 @@
     "places": ["altdorf"],
     "groups": ["magowie"],
     "facts": { "Cechy": "Bagnołaz, Broń +8, Głupi, Konstrukt, Nie do Zdarcia, Niestabilny, Regeneracja, Rozmiar (Duży), Widzenie w Mroku, Zaraza", "Opcjonalne": "Szał Bojowy, Terytorialny, Zakażony, Żarłoczny" },
-    "summary": "Tworzone przez czarodziejów z mułu bagnisk i moczarów bestie bagienne to praktycznie bezmyślne automaty spajane siłą magii.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 35 | - | 50 | 55 | 10 | 15 | 10 | - | - | - | 40 |\n\n**Cechy:** Bagnołaz, Broń +8, Głupi, Konstrukt, Nie do Zdarcia, Niestabilny, Regeneracja, Rozmiar (Duży), Widzenie w Mroku, Zaraza\n\n**Opcjonalne:** Szał Bojowy, Terytorialny, Zakażony, Żarłoczny",
+    "summary": "Tworzone przez czarodziejów z mułu bagnisk i moczarów bestie bagienne to praktycznie bezmyślne automaty spajane siłą magii.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 35 | - | 50 | 55 | 10 | 15 | 10 | - | - | - | 40 |\n\n**Cechy:** Bagnołaz, Broń +8, Głupi, Konstrukt, Nie do Zdarcia, Niestabilny, Regeneracja, Rozmiar (Duży), Widzenie w Mroku, Zaraza\n\n**Opcjonalne:** Szał Bojowy, Terytorialny, Zakażony, Żarłoczny\n\n**Errata (Ulisses, 2023):** bestia bagienna **nie ma** Cechy Głupi ani opcji Żarłoczny i Szał Bojowy.",
     "refs": [
-      { "src": "core", "page": 319, "from": "Bestie bagienne Tworzone przez czarodziejów" }
+      { "src": "core", "page": 319, "from": "Bestie bagienne Tworzone przez czarodziejów" },
+      { "src": "errata4", "page": 1 }
     ],
     "see": ["cecha-stworzenia-bagnolaz", "cecha-stworzenia-bron", "cecha-stworzenia-glupi", "cecha-stworzenia-konstrukt", "cecha-stworzenia-nie-do-zdarcia", "cecha-stworzenia-niestabilny", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-widzenie-w-mroku", "cecha-stworzenia-zaraza", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zakazony", "cecha-stworzenia-zarloczny"]
   },
@@ -353,7 +354,7 @@
     "refs": [
       { "src": "core", "page": 321, "from": "Hipogryfy Niezwykle zaciekłe i" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-latanie", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wojowniczy", "cecha-stworzenia-wrogosc", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-furia", "cecha-stworzenia-nienawisc", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-wyszkolony"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-latanie", "cecha-stworzenia-rozmiar", "cecha-stworzenia-ugryzienie", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-wojowniczy", "cecha-stworzenia-wrogosc", "cecha-stworzenia-terytorialny", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-furia", "cecha-stworzenia-nienawisc", "cecha-stworzenia-szal-bojowy", "cecha-stworzenia-wyszkolony", "faq-stwory-poprawki"]
   },
   {
     "id": "stwor-hydry",
@@ -366,7 +367,7 @@
     "refs": [
       { "src": "core", "page": 322, "from": "Hydry Wielogłowa, przypominająca jaszczura", "to": "Dżabersmoki" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-dusiciel", "cecha-stworzenia-pancerz", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-skryty", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zioniecie", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-jad", "cecha-stworzenia-terytorialny", "cecha-stworzenia-wojowniczy"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-dlugi-krok", "cecha-stworzenia-dusiciel", "cecha-stworzenia-pancerz", "cecha-stworzenia-regeneracja", "cecha-stworzenia-rozmiar", "cecha-stworzenia-skryty", "cecha-stworzenia-tropiciel", "cecha-stworzenia-widzenie-w-ciemnosci", "cecha-stworzenia-zioniecie", "cecha-stworzenia-zwierzecy", "cecha-stworzenia-jad", "cecha-stworzenia-terytorialny", "cecha-stworzenia-wojowniczy", "faq-stwory-poprawki"]
   },
   {
     "id": "stwor-dzabersmoki",
@@ -720,7 +721,7 @@
     "refs": [
       { "src": "core", "page": 335, "from": "Krwiopuszcze Khorna Wybrańcy Khorna, krwiopuszcze,", "to": "Demonetki Slaanesha" }
     ],
-    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-czempion", "cecha-stworzenia-demoniczny", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-niestabilny", "cecha-stworzenia-pancerz", "cecha-stworzenia-rogi", "cecha-stworzenia-spaczenie", "cecha-stworzenia-strach", "cecha-stworzenia-szal-bojowy"]
+    "see": ["cecha-stworzenia-bron", "cecha-stworzenia-czempion", "cecha-stworzenia-demoniczny", "cecha-stworzenia-nie-czuje-bolu", "cecha-stworzenia-niestabilny", "cecha-stworzenia-pancerz", "cecha-stworzenia-rogi", "cecha-stworzenia-spaczenie", "cecha-stworzenia-strach", "cecha-stworzenia-szal-bojowy", "faq-stwory-poprawki", "faq-khorne-rytualy"]
   },
   {
     "id": "stwor-demonetki-slaanesha",

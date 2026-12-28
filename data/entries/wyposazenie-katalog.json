@@ -57,7 +57,8 @@
     "summary": "**Trafienie Krytyczne** przy każdym udanym rzucie **podzielnym przez 10** (10, 20, 30…) oraz przy **dubletach**.\n\nAmunicja Nadziewająca utkwiła w ciele: wyjęcie strzały/bełtu = Wymagający (+0) Test **Leczenia**; kuli – zabieg (Talent **Chirurgia**). Za każdy pocisk w ciele postać **nie może wyleczyć 1 Rany**.",
     "refs": [
       { "src": "core", "page": 298, "from": "Nadziewająca Broń Nadziewająca może", "to": "Niełamliwa Broń" }
-    ]
+    ],
+    "see": ["faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-nielamliwa",
@@ -81,7 +82,8 @@
     "summary": "Trafienie w **głowę**: Test Przeciwstawny **Siły** przeciw **Odporności** celu; wygrana = cel dostaje Stan **Oszołomienie**.",
     "refs": [
       { "src": "core", "page": 298, "from": "Ogłuszająca Broń", "to": "Parująca Broń Parująca" }
-    ]
+    ],
+    "see": ["faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-parujaca",
@@ -93,7 +95,8 @@
     "summary": "**+1 PS** do każdego Testu Broni Białej, gdy **parujesz** tą bronią. Jednoręczna broń Parująca może być używana z Umiejętnością Broń Biała (Parująca) – bez kary −20 za drugą rękę.",
     "refs": [
       { "src": "core", "page": 298, "from": "Parująca Broń Parująca", "to": "Pistolety Można" }
-    ]
+    ],
+    "see": ["faq-porazka-z-dodatnim-ps", "faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-pistolet",
@@ -105,7 +108,8 @@
     "summary": "Broni można używać do ataku **w walce wręcz**.",
     "refs": [
       { "src": "core", "page": 298, "from": "Pistolety Można", "to": "Plącząca Broń" }
-    ]
+    ],
+    "see": ["faq-pistolet"]
   },
   {
     "id": "cecha-broni-placzaca",
@@ -155,7 +159,8 @@
     "summary": "Do Obrażeń dodajesz **wyższe z: wynik kości jedności albo PS**. Broń **Tępa** nigdy nie jest Przebijająca.",
     "refs": [
       { "src": "core", "page": 298, "from": "Przebijająca Aby", "to": "Przekłuwająca Ta broń" }
-    ]
+    ],
+    "see": ["faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-przekluwajaca",
@@ -168,7 +173,8 @@
     "summary": "**Ignoruje PP warstw niemetalowych**; pozostałym pancerzom odbiera **pierwszy PP**.",
     "refs": [
       { "src": "core", "page": 298, "from": "Przekłuwająca Ta broń", "to": "Rąbiąca Broń" }
-    ]
+    ],
+    "see": ["faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-rabiaca",
@@ -181,7 +187,8 @@
     "summary": "Każde trafienie **uszkadza o 1 punkt** trafiony fragment pancerza lub tarczy – i normalnie rani cel.",
     "refs": [
       { "src": "core", "page": 298, "from": "Rąbiąca Broń", "to": "Szybka Szybka broń" }
-    ]
+    ],
+    "see": ["faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-szybka",
@@ -194,7 +201,8 @@
     "summary": "Atakujesz **poza kolejnością Inicjatywy** (pierwszy, ostatni lub kiedy chcesz). Obrona **Bronią Białą** przed nią ma **−10**, jeśli obrońca nie ma broni Szybkiej (inne Umiejętności – normalnie). Dwie bronie Szybkie: zwykła kolejność Inicjatywy. **Powolna** nadrzędna wobec Szybkiej.",
     "refs": [
       { "src": "core", "page": 298, "from": "Szybka Szybka broń", "to": "Tarcza (wartość)" }
-    ]
+    ],
+    "see": ["faq-szybka-powolna"]
   },
   {
     "id": "cecha-broni-tarcza",
@@ -207,7 +215,8 @@
     "summary": "Parując tą bronią masz tyle **PP na wszystkich Miejscach Trafienia**, ile wynosi wartość. **Tarcza 2+**: możesz też bronić się Testem Przeciwstawnym przed **pociskami** w polu widzenia.",
     "refs": [
       { "src": "core", "page": 298, "from": "Tarcza (wartość)", "to": "Unieruchamiająca Twoja" }
-    ]
+    ],
+    "see": ["faq-strzelanie", "faq-magiczne-pociski", "faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-unieruchamiajaca",
@@ -219,7 +228,8 @@
     "summary": "Trafiony dostaje Stan **Pochwycenie** z Siłą równą twojej **Sile**. Trzymając wroga, nie możesz tą bronią atakować go inaczej. Możesz puścić w dowolnej chwili.",
     "refs": [
       { "src": "core", "page": 298, "from": "Unieruchamiająca Twoja" }
-    ]
+    ],
+    "see": ["faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-wielostrzal",
@@ -231,7 +241,8 @@
     "summary": "Tyle strzałów, ile wynosi wartość – broń **przeładowuje się sama** po każdym. Po wyczerpaniu: pełne przeładowanie wg zwykłych zasad.",
     "refs": [
       { "src": "core", "page": 299, "from": "Wielostrzał (wartość)", "to": "Odłamkowa (wartość)" }
-    ]
+    ],
+    "see": ["faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-odlamkowa",
@@ -243,7 +254,8 @@
     "summary": "Wszyscy w promieniu **(wartość) metrów** od trafionego celu otrzymują **PS + Obrażenia broni** i wszystkie jej Stany.",
     "refs": [
       { "src": "core", "page": 299, "from": "Odłamkowa (wartość)", "to": "Wady broni Niektóre" }
-    ]
+    ],
+    "see": ["faq-odlamkowa", "faq-garlacz", "faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-ciezka",
@@ -256,7 +268,8 @@
     "summary": "Zalety **Druzgocząca** i **Przebijająca** działają **tylko w Turze Szarży**.",
     "refs": [
       { "src": "core", "page": 299, "from": "Ciężka Używanie", "to": "Niebezpieczna Zdarza" }
-    ]
+    ],
+    "see": ["faq-szybka-powolna", "faq-zalety-broni"]
   },
   {
     "id": "cecha-broni-niebezpieczna",
@@ -294,7 +307,8 @@
     "summary": "Atakujesz **zawsze ostatni** w Rundzie; obrońcy mają **+1 PS** do Testów obrony przed tym atakiem.",
     "refs": [
       { "src": "core", "page": 299, "from": "Powolna Powolna broń", "to": "Przeładowanie (wartość)" }
-    ]
+    ],
+    "see": ["faq-szybka-powolna"]
   },
   {
     "id": "cecha-broni-przeladowanie",
@@ -318,7 +332,8 @@
     "summary": "Przy obronie przed nią **PP są podwajane**; nie obowiązuje zasada **minimum 1 Rany** (Obrażenia mogą spaść do 0).",
     "refs": [
       { "src": "core", "page": 299, "from": "Tępa Pewne", "to": "PANCERZE Po pierwsze" }
-    ]
+    ],
+    "see": ["faq-minimalne-obrazenia"]
   },
   {
     "id": "cecha-pancerza-gietki",
@@ -330,7 +345,8 @@
     "summary": "Można nosić **pod innym pancerzem** (bez tej Zalety) – działają **oba**.",
     "refs": [
       { "src": "core", "page": 300, "from": "Giętki Giętki pancerz", "to": "Nieprzebijalny Taki" }
-    ]
+    ],
+    "see": ["faq-pancerz-warstwy"]
   },
   {
     "id": "cecha-pancerza-nieprzebijalny",
@@ -342,7 +358,8 @@
     "summary": "Ignorujesz **Rany Krytyczne z nieparzystego** wyniku rzutu na trafienie (np. 11, 33).",
     "refs": [
       { "src": "core", "page": 300, "from": "Nieprzebijalny Taki", "to": "Wady pancerza Niektóre" }
-    ]
+    ],
+    "see": ["faq-odbicie-krytyczne"]
   },
   {
     "id": "cecha-pancerza-czesciowy",
@@ -354,7 +371,8 @@
     "summary": "Wróg z **parzystym** wynikiem rzutu na trafienie albo **Trafieniem Krytycznym** ignoruje PP tego pancerza.",
     "refs": [
       { "src": "core", "page": 300, "from": "Częściowy Pancerz nie", "to": "Wrażliwe punkty Pancerz ma" }
-    ]
+    ],
+    "see": ["faq-pancerz-warstwy"]
   },
   {
     "id": "cecha-pancerza-wrazliwe-punkty",
@@ -390,7 +408,8 @@
     "summary": "**Nieudany** Test z użyciem przedmiotu dostaje **+1 PS**. Pancerz: kary za noszenie **o poziom niższe** (np. −30 → −20).",
     "refs": [
       { "src": "core", "page": 292, "from": "Praktyczny Przedmiot", "to": "Wyśmienity Przedmiot" }
-    ]
+    ],
+    "see": ["faq-odpychanie-wiatrow"]
   },
   {
     "id": "cecha-przedmiotu-wysmienity",
@@ -414,7 +433,8 @@
     "summary": "Przyjmuje tyle **dodatkowych Punktów Uszkodzeń**, ile poziomów Zalety, zanim pojawią się skutki; **rzut obronny 9+ na k10** przeciw natychmiastowemu złamaniu (np. łamacz mieczy). Wielokrotnie: każdy poziom ułatwia rzut o 1 (Wytrzymały 3 = 7+).",
     "refs": [
       { "src": "core", "page": 292, "from": "Wytrzymały Taki", "to": "ZASADA OPCJONALNA: CECHY" }
-    ]
+    ],
+    "see": ["faq-wytrzymaly"]
   },
   {
     "id": "cecha-przedmiotu-brzydki",
@@ -475,7 +495,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Broń Ręczna 1 ZK", "to": "Broń Improwizowana darmo" }
     ],
-    "see": []
+    "see": ["faq-wlocznia"]
   },
   {
     "id": "bron-bron-improwizowana",
@@ -489,7 +509,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Broń Improwizowana darmo", "to": "Sztylet 16 s" }
     ],
-    "see": ["cecha-broni-tepa"]
+    "see": ["cecha-broni-tepa", "faq-bron-improwizowana", "faq-pochodnia"]
   },
   {
     "id": "bron-sztylet",
@@ -545,7 +565,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Tarcza 2 ZK", "to": "Tarcza (duża) 3 ZK" }
     ],
-    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa", "kmg-cennik-bron-biala"]
+    "see": ["cecha-broni-tarcza", "cecha-broni-parujaca", "cecha-broni-tepa", "kmg-cennik-bron-biala", "faq-wlocznia"]
   },
   {
     "id": "bron-tarcza-duza",
@@ -587,7 +607,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Kopia 1 ZK", "to": "SZERMIERCZA" }
     ],
-    "see": ["cecha-broni-druzgoczaca", "cecha-broni-nadziewajaca"]
+    "see": ["cecha-broni-druzgoczaca", "cecha-broni-nadziewajaca", "faq-bron-improwizowana"]
   },
   {
     "id": "bron-floret",
@@ -741,7 +761,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Włócznia 15 s", "to": "(2R)Pika 18 s" }
     ],
-    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-bron-biala"]
+    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-bron-biala", "faq-wlocznia"]
   },
   {
     "id": "bron-pika",
@@ -755,7 +775,7 @@
     "refs": [
       { "src": "core", "page": 294, "from": "Pika 18 s", "to": "(2R)Kostur 3 s" }
     ],
-    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-bron-biala"]
+    "see": ["cecha-broni-nadziewajaca", "kmg-cennik-bron-biala", "faq-wlocznia"]
   },
   {
     "id": "bron-kostur",
@@ -852,7 +872,7 @@
     "refs": [
       { "src": "core", "page": 295, "from": "Garłacz* 2 ZK", "to": "(2R)Muszkiet hochlandzki* 100 ZK" }
     ],
-    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-odlamkowa", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "kmg-cennik-bron-zasiegowa"]
+    "see": ["cecha-broni-niebezpieczna", "cecha-broni-przeladowanie", "cecha-broni-odlamkowa", "cecha-broni-prochowa", "cecha-broni-przebijajaca", "kmg-cennik-bron-zasiegowa", "faq-garlacz"]
   },
   {
     "id": "bron-muszkiet-hochlandzki",
@@ -1195,7 +1215,7 @@
     "refs": [
       { "src": "core", "page": 296, "from": "Śrut i proch (12) 3 s", "to": "Pocisk i proch (12) 3 s" }
     ],
-    "see": ["cecha-broni-odlamkowa", "kmg-cennik-amunicja"]
+    "see": ["cecha-broni-odlamkowa", "kmg-cennik-amunicja", "faq-garlacz"]
   },
   {
     "id": "amunicja-pocisk-i-proch",
@@ -1446,7 +1466,7 @@
     "refs": [
       { "src": "core", "page": 300, "from": "Hełm otwarty 2 ZK", "to": "Naramienniki 8 ZK" }
     ],
-    "see": ["cecha-pancerza-czesciowy"]
+    "see": ["cecha-pancerza-czesciowy", "faq-pancerz-warstwy"]
   },
   {
     "id": "pancerz-naramienniki",

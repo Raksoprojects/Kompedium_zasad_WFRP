@@ -33,7 +33,7 @@
       { "src": "core", "page": 150, "from": "Automatyczne Sukcesy i Porażki", "to": "ZASADA OPCJONALNA: AUTOMATYCZNY" },
       { "src": "core", "page": 153, "from": "Jeśli uzyskasz automatyczny sukces", "to": "ZASADA OPCJONALNA: FUKS" }
     ],
-    "see": ["testy-auto-opcja", "kmg-hr-004"]
+    "see": ["testy-auto-opcja", "kmg-hr-004", "faq-testy-automat"]
   },
   {
     "id": "testy-auto-opcja",
@@ -88,7 +88,7 @@
     "refs": [
       { "src": "core", "page": 151, "from": "ZASADA OPCJONALNA: TESTY POWYŻEJ 100%" }
     ],
-    "see": ["kmg-hr-020"]
+    "see": ["kmg-hr-020", "faq-szybkie-ps"]
   },
   {
     "id": "testy-ryzykowne",
@@ -102,7 +102,7 @@
       { "src": "core", "page": 152, "from": "TABELA WYNIKÓW", "to": "ZASADA OPCJONALNA: SZYBKIE PS" },
       { "src": "core", "page": 153, "from": "Opis tego, jak PS wpływają", "to": "Jeśli uzyskasz automatyczny sukces" }
     ],
-    "see": ["testy-automatyczne", "testy-szybkie-ps", "testy-przeciwstawne"]
+    "see": ["testy-automatyczne", "testy-szybkie-ps", "testy-przeciwstawne", "faq-porazka-z-dodatnim-ps"]
   },
   {
     "id": "testy-szybkie-ps",
@@ -113,7 +113,8 @@
     "summary": "Przy **udanym** Teście PS = **cyfra dziesiątek rzutu** (36 → 3 PS) – im bliżej wartości Umiejętności, tym lepiej. Przy porażce PS liczy się normalnie.",
     "refs": [
       { "src": "core", "page": 152, "from": "ZASADA OPCJONALNA: SZYBKIE PS" }
-    ]
+    ],
+    "see": ["faq-szybkie-ps"]
   },
   {
     "id": "testy-fuks-pech",
@@ -126,7 +127,7 @@
     "refs": [
       { "src": "core", "page": 153, "from": "ZASADA OPCJONALNA: FUKS I PECH", "to": "TESTY CECH" }
     ],
-    "see": ["kmg-hr-002"]
+    "see": ["kmg-hr-002", "faq-testy-przeciwstawne"]
   },
   {
     "id": "testy-trudnosc",
@@ -138,7 +139,7 @@
     "refs": [
       { "src": "core", "page": 153, "from": "Trudność Testów Nie wszystkie", "to": "Testy Przeciwstawne Czasami" }
     ],
-    "see": ["kmg-hr-005"]
+    "see": ["kmg-hr-005", "faq-trudnosc-domyslna"]
   },
   {
     "id": "testy-przeciwstawne",
@@ -148,7 +149,8 @@
     "summary": "Test Ryzykowny, w którym **rzucają obie strony**; zapis np. *Skradanie/Percepcja*.\n- Wygrywa **więcej PS** – niezależnie od tego, czy ktoś zdał.\n- Remis PS → wygrywa **wyższa wartość** testowanej Cechy/Umiejętności. Pełny remis → impas albo powtórka (wybór MG).\n- Margines zwycięstwa = różnica PS.\n- Modyfikatory zwykle dla obu stron; bez podanej Trudności = **Wymagający (+0)**.",
     "refs": [
       { "src": "core", "page": 153, "pageEnd": 154, "from": "Testy Przeciwstawne Czasami", "to": "Testy Wydłużone" }
-    ]
+    ],
+    "see": ["faq-testy-przeciwstawne"]
   },
   {
     "id": "testy-wydluzone",
@@ -159,7 +161,7 @@
     "refs": [
       { "src": "core", "page": 154, "pageEnd": 155, "from": "Testy Wydłużone Czasami", "to": "ZASADA OPCJONALNA: TESTY WYDŁUŻONE" }
     ],
-    "see": ["testy-wydluzone-0ps"]
+    "see": ["testy-wydluzone-0ps", "faq-testy-wydluzone"]
   },
   {
     "id": "testy-wydluzone-0ps",

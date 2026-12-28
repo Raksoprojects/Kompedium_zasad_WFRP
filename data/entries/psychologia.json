@@ -8,7 +8,7 @@
     "refs": [
       { "src": "core", "page": 190, "from": "PSYCHOLOGIA Emocje", "to": "Czynniki Psychologiczne Poniżej" }
     ],
-    "see": ["przeznaczenie-determinacja"]
+    "see": ["przeznaczenie-determinacja", "faq-strach", "faq-psychologia-reszta"]
   },
   {
     "id": "psychologia-groza",
@@ -20,7 +20,7 @@
     "refs": [
       { "src": "core", "page": 190, "from": "Groza (współczynnik)", "to": "Nienawiść (x)" }
     ],
-    "see": ["stany-panika", "psychologia-strach", "kmg-hr-003"]
+    "see": ["stany-panika", "psychologia-strach", "kmg-hr-003", "faq-strach"]
   },
   {
     "id": "psychologia-nienawisc",
@@ -42,7 +42,7 @@
     "refs": [
       { "src": "core", "page": 190, "from": "Strach (x)", "to": "Szał Bojowy Dzięki" }
     ],
-    "see": ["psychologia-groza", "stany-panika", "kmg-hr-003", "kmg-hr-015"]
+    "see": ["psychologia-groza", "stany-panika", "kmg-hr-003", "kmg-hr-015", "faq-strach"]
   },
   {
     "id": "psychologia-szal-bojowy",
@@ -52,7 +52,8 @@
     "summary": "Wejście: udany **Test Siły Woli** (wycie, gryzienie tarczy…).\n- Odporność na **wszystkie inne** Czynniki Psychologiczne; nie ucieka ani się nie wycofuje.\n- Musi biec pełną prędkością do najbliższego widocznego wroga; Akcje tylko: Broń Biała w zwarciu lub Atletyka.\n- **Akcja Darmowa: dodatkowy atak wręcz** co Rundę; **BS +1**.\n- Koniec: brak widocznych wrogów, ≥1 poziom **Oszołomienia** albo Utrata Przytomności → od razu **+1 Zmęczenie**.",
     "refs": [
       { "src": "core", "page": 190, "from": "Szał Bojowy Dzięki", "to": "Uprzedzenie (x)" }
-    ]
+    ],
+    "see": ["faq-dwie-bronie", "faq-psychologia-reszta"]
   },
   {
     "id": "psychologia-uprzedzenie",
@@ -62,7 +63,8 @@
     "summary": "Spotkanie „x” → Test Psychologii. **Sukces:** zachowuje się normalnie, **−10 do Testów Ogłady** wobec „x”. **Porażka:** musi natychmiast i głośno **obrazić i zbesztać** obiekt uprzedzeń. Koniec: Test na koniec każdej Rundy, odejście wszystkich „x”, Oszołomienie, Utrata Przytomności lub inny Czynnik.",
     "refs": [
       { "src": "core", "page": 190, "pageEnd": 191, "from": "Uprzedzenie (x)", "to": "Wrogość (x)" }
-    ]
+    ],
+    "see": ["faq-psychologia-reszta"]
   },
   {
     "id": "psychologia-wrogosc",

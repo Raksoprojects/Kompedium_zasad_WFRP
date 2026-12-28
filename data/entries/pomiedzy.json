@@ -10,7 +10,7 @@
       { "src": "core", "page": 192, "from": "Chociaż przygoda może zająć", "to": "WYDARZENIA Przed wybraniem" },
       { "src": "core", "page": 195, "from": "ZAJĘCIA W czasie", "to": "Obowiązki i odpowiedzialność" }
     ],
-    "see": ["pomiedzy-wydarzenia", "zajecie-oszczedzanie", "kmg-hr-022"]
+    "see": ["pomiedzy-wydarzenia", "zajecie-oszczedzanie", "kmg-hr-022", "faq-zajecia"]
   },
   {
     "id": "pomiedzy-wydarzenia",
@@ -114,7 +114,8 @@
     "summary": "Rozwijanie Umiejętności/Cech **spoza Profesji** jak profesyjnych. Oprócz PD płacisz nauczycielowi: **PD + 1k10 brązowych pensów** (PD = koszt Rozwinięcia) za Umiejętności Podstawowe i Cechy; **dwukrotność** za Zaawansowane. Rzadkie lub zakazane dziedziny (Chaos, nekromancja) wymagają szukania nauczyciela, wyższych stawek i zwykle **Znaczącej Przysługi**.",
     "refs": [
       { "src": "core", "page": 197, "pageEnd": 198, "from": "Szkolenie Zajęcie Szkolenie", "to": "Szlifowanie Talentów" }
-    ]
+    ],
+    "see": ["faq-zajecia"]
   },
   {
     "id": "zajecie-szlifowanie-talentow",
@@ -126,7 +127,8 @@
     "summary": "Nauka Talentu **spoza Profesji** – wymaga nauczyciela (rzadki Talent: najpierw Porada u znawcy). Opłata **2k10 szylingów / 100 PD**, potem **Trudny (−20) Test** najlepiej pasującej Cechy/Umiejętności (wybiera MG). Sukces = Talent. Porażka = PD i pieniądze stracone, przy kolejnej próbie **+10 za każdą nieudaną**.",
     "refs": [
       { "src": "core", "page": 198, "from": "Szlifowanie Talentów", "to": "WYŚWIADCZ MI PRZYSŁUGĘ!" }
-    ]
+    ],
+    "see": ["faq-zajecia"]
   },
   {
     "id": "zajecie-tresura",
@@ -162,7 +164,8 @@
     "summary": "Wyrób przedmiotu z rozdz. 11: odpowiednie **Rzemiosło**, narzędzia, warsztat, surowce za **¼ ceny bazowej** (kupione wcześniej). **Wydłużony Test Rzemiosła**, 1 rzut na Zajęcie; niedokończona praca czeka w kwaterze.\n\n| Dostępność | Trudność |\n|---|---|\n| Powszechna | +20 |\n| Ograniczona | +0 |\n| Rzadka | −10 |\n| Egzotyczna | −30 |\n\n| Cena bazowa | Wymagane PS |\n|---|---|\n| brąz | 5 |\n| srebro | 10 |\n| złoto | 15+ |\n\nKażda **Wada: PS ÷2**, potem każda **Zaleta: +5 PS**.\n\n**Sprzęt niestandardowy:** 2+ Zajęcia Zlecenie (np. Gildia Inżynierów, rzadka trucizna, zaklęty przedmiot) – ceny bardzo wysokie, Przysługi, czasem cała przygoda.",
     "refs": [
       { "src": "core", "page": 199, "from": "Wytwórstwo Zamiast" }
-    ]
+    ],
+    "see": ["faq-zajecia", "faq-wytrzymaly"]
   },
   {
     "id": "zajecie-zlecenie",
@@ -174,7 +177,8 @@
     "summary": "Zakup przedmiotu **Egzotycznego** lub wykonanego na zamówienie od znanego źródła: płacisz, odbiór **po następnej przygodzie**. **1 przedmiot na Zajęcie.** Bez źródła – najpierw Porada u znawcy.",
     "refs": [
       { "src": "core", "page": 200, "from": "Zlecenie A zatem", "to": "Zmiana Profesji W społeczeństwie" }
-    ]
+    ],
+    "see": ["faq-wytrzymaly"]
   },
   {
     "id": "zajecie-zmiana-profesji",
@@ -225,7 +229,8 @@
     "summary": "Zapłać i wykonaj Wymagający (+0) Test **Umiejętności Profesji**: sukces = **Status +1** na następną przygodę; **+6 PS = +2**; porażka = pieniądze stracone; **−6 PS = Status −1** na całą przygodę.",
     "refs": [
       { "src": "core", "page": 201, "from": "Reputacja Uczeni", "to": "Sianie zamętu Mieszczanie" }
-    ]
+    ],
+    "see": ["faq-zajecia"]
   },
   {
     "id": "zajecie-sianie-zametu",

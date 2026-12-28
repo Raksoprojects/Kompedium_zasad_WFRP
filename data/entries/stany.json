@@ -8,7 +8,7 @@
     "refs": [
       { "src": "core", "page": 167, "from": "STANY Stany odzwierciedlają", "to": "Krwawienie Bohater krwawi" }
     ],
-    "see": ["przeznaczenie-determinacja", "walka-przewaga-grupowa", "kmg-hr-027"]
+    "see": ["przeznaczenie-determinacja", "walka-przewaga-grupowa", "kmg-hr-027", "faq-elfy-bilans", "faq-trudnosc-domyslna", "faq-przewaga-stany", "faq-stany-rozne"]
   },
   {
     "id": "stany-krwawienie",
@@ -21,7 +21,7 @@
     "refs": [
       { "src": "core", "page": 167, "pageEnd": 168, "from": "Krwawienie Bohater krwawi", "to": "Ogłuszenie Głośny huk" }
     ],
-    "see": ["urazy-smierc", "choroba-ropiejaca-rana", "choroba-zatrucie-krwi"]
+    "see": ["urazy-smierc", "choroba-ropiejaca-rana", "choroba-zatrucie-krwi", "faq-leczenie", "faq-krwawienie", "faq-manifestacje-krwotok"]
   },
   {
     "id": "stany-ogluszenie",
@@ -46,7 +46,7 @@
     "refs": [
       { "src": "core", "page": 168, "from": "Oszołomienie Postać potężnie", "to": "Oślepienie Czy to przez" }
     ],
-    "see": ["walka-przewaga-grupowa"]
+    "see": ["walka-przewaga-grupowa", "faq-zelazna-szczeka"]
   },
   {
     "id": "stany-oslepienie",
@@ -72,7 +72,7 @@
     "refs": [
       { "src": "core", "page": 168, "from": "Panika Przerażenie", "to": "Pochwycenie Postać została" }
     ],
-    "see": ["ruch-ucieczka", "psychologia-strach"]
+    "see": ["ruch-ucieczka", "psychologia-strach", "faq-stany-rozne"]
   },
   {
     "id": "stany-pochwycenie",
@@ -85,7 +85,7 @@
     "refs": [
       { "src": "core", "page": 168, "from": "Pochwycenie Postać została", "to": "ZASADA OPCJONALNA: ZADYSZKA" }
     ],
-    "see": ["walka-zapasy"]
+    "see": ["walka-zapasy", "faq-stany-rozne"]
   },
   {
     "id": "stany-zadyszka",
@@ -109,7 +109,8 @@
     "summary": "- **Koniec Rundy: 1k10 Ran − BWt − PP najsłabiej chronionej lokacji**, min. 1. Każdy kolejny poziom **+1** (poziom 3 = 1k10+2).\n- **Gaszenie:** udany Test **Atletyki** – −1 poziom, +1 za PS; Trudność wg otoczenia.",
     "refs": [
       { "src": "core", "page": 168, "pageEnd": 169, "from": "Podpalenie Postać naprawdę", "to": "Powalenie Postać pada" }
-    ]
+    ],
+    "see": ["faq-pochodnia"]
   },
   {
     "id": "stany-powalenie",
@@ -134,7 +135,7 @@
     "refs": [
       { "src": "core", "page": 169, "from": "Utrata Przytomności Ten Stan", "to": "Zaskoczenie Postać została" }
     ],
-    "see": ["walka-bezbronni", "urazy-smierc"]
+    "see": ["walka-bezbronni", "urazy-smierc", "faq-krwawienie"]
   },
   {
     "id": "stany-zaskoczenie",
@@ -147,7 +148,7 @@
     "refs": [
       { "src": "core", "page": 169, "from": "Zaskoczenie Postać została", "to": "ILE TRZEBA ODPOCZYWAĆ?" }
     ],
-    "see": ["walka-zaskoczenie"]
+    "see": ["walka-zaskoczenie", "faq-finta", "faq-stany-rozne"]
   },
   {
     "id": "stany-zatrucie",
@@ -159,7 +160,8 @@
     "summary": "- **1 Rana na koniec Rundy** (bez modyfikatorów) i **−10** do wszystkich Testów. Trudność Testów zależy od trucizny.\n- Żywotność 0 → **Ran nie można leczyć**, dopóki trwa Zatrucie.\n- Utrata Przytomności przez Zatrucie → po **BWt Rund** Test **Odporności**; porażka = **śmierć**.\n- **Koniec Rundy:** Test Odporności (lub Leczenia) – −1 poziom, +1 za PS.\n- Po usunięciu: **+1 Zmęczenie**.",
     "refs": [
       { "src": "core", "page": 169, "from": "Zatrucie Postać została", "to": "Zmęczenie Postać jest" }
-    ]
+    ],
+    "see": ["faq-stany-rozne"]
   },
   {
     "id": "stany-zmeczenie",
@@ -173,6 +175,6 @@
       { "src": "core", "page": 169, "from": "Zmęczenie Postać jest" },
       { "src": "core", "page": 169, "from": "ILE TRZEBA ODPOCZYWAĆ?", "to": "Zatrucie Postać została" }
     ],
-    "see": ["stany-zadyszka"]
+    "see": ["stany-zadyszka", "faq-stany-rozne"]
   }
 ]

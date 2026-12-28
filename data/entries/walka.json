@@ -9,7 +9,7 @@
       { "src": "core", "page": 156, "from": "WALKA Prędzej czy później", "to": "RZUĆ NA INICJATYWĘ!" },
       { "src": "core", "page": 156, "from": "RUNDY POZA WALKĄ", "to": "Zaskoczenie Wzięcie" }
     ],
-    "see": ["walka-inicjatywa-losowa", "walka-zaskoczenie", "walka-tura", "kmg-hr-019", "walka-przewaga-grupowa"]
+    "see": ["walka-inicjatywa-losowa", "walka-zaskoczenie", "walka-tura", "kmg-hr-019", "walka-przewaga-grupowa", "faq-szybka-powolna"]
   },
   {
     "id": "walka-inicjatywa-losowa",
@@ -43,7 +43,7 @@
     "refs": [
       { "src": "core", "page": 157, "pageEnd": 158, "from": "Twoja Tura walki", "to": "ZASADA OPCJONALNA: DEFENSYWA" }
     ],
-    "see": ["ruch-szybkosc", "ruch-szarza", "pb-akcje-walki"]
+    "see": ["ruch-szybkosc", "ruch-szarza", "pb-akcje-walki", "faq-wstrzymanie-akcji"]
   },
   {
     "id": "walka-defensywa",
@@ -66,7 +66,7 @@
     "refs": [
       { "src": "core", "page": 158, "pageEnd": 159, "from": "Atakowanie Jedną", "to": "OBRONA PRZED ATAKIEM" }
     ],
-    "see": ["walka-fuks", "urazy-krytyczne", "walka-trudnosc", "walka-przewaga-grupowa", "pb-zachowawcze-ciosy"]
+    "see": ["walka-fuks", "urazy-krytyczne", "walka-trudnosc", "walka-przewaga-grupowa", "pb-zachowawcze-ciosy", "faq-minimalne-obrazenia"]
   },
   {
     "id": "walka-obrona-zwiazanie",
@@ -77,7 +77,7 @@
     "refs": [
       { "src": "core", "page": 159, "from": "OBRONA PRZED ATAKIEM", "to": "POZIOMY SUKCESU W WALCE" }
     ],
-    "see": ["ruch-odwrot"]
+    "see": ["ruch-odwrot", "faq-strzelanie"]
   },
   {
     "id": "walka-fuks",
@@ -88,7 +88,7 @@
     "refs": [
       { "src": "core", "page": 159, "pageEnd": 160, "from": "POZIOMY SUKCESU W WALCE", "to": "ZASADA OPCJONALNA: ŚMIERTELNY CIOS" }
     ],
-    "see": ["walka-pech", "urazy-krytyczne", "kmg-hr-002"]
+    "see": ["walka-pech", "urazy-krytyczne", "kmg-hr-002", "faq-rany-krytyczne"]
   },
   {
     "id": "walka-smiertelny-cios",
@@ -112,7 +112,7 @@
     "refs": [
       { "src": "core", "page": 160, "from": "PECH W TESTACH", "to": "Walka dystansowa W przypadku" }
     ],
-    "see": ["walka-fuks", "urazy-zerwanie", "kmg-hr-002"]
+    "see": ["walka-fuks", "urazy-zerwanie", "kmg-hr-002", "faq-ozez"]
   },
   {
     "id": "walka-dystansowa",
@@ -123,7 +123,7 @@
     "refs": [
       { "src": "core", "page": 160, "pageEnd": 161, "from": "Walka dystansowa W przypadku", "to": "Trudność w Walce Testy" }
     ],
-    "see": ["walka-strzelanie-zwiazani", "walka-trudnosc"]
+    "see": ["walka-strzelanie-zwiazani", "walka-trudnosc", "faq-strzelanie"]
   },
   {
     "id": "walka-trudnosc",
@@ -136,7 +136,7 @@
     "refs": [
       { "src": "core", "page": 161, "pageEnd": 162, "from": "Trudność w Walce Testy", "to": "Przypadki wyjątkowe" }
     ],
-    "see": ["testy-trudnosc", "walka-rozmiar", "kmg-hr-008", "kmg-hr-009", "kmg-hr-005", "kmg-hr-010"]
+    "see": ["testy-trudnosc", "walka-rozmiar", "kmg-hr-008", "kmg-hr-009", "kmg-hr-005", "kmg-hr-010", "faq-trudnosc-domyslna"]
   },
   {
     "id": "walka-bezbronni",
@@ -146,7 +146,8 @@
     "summary": "Testy Broni Białej przeciw **śpiącym, nieprzytomnym i innym bezbronnym** celom to **automatyczne sukcesy**.",
     "refs": [
       { "src": "core", "page": 162, "from": "Bezbronne cele", "to": "Strzelanie do grupy" }
-    ]
+    ],
+    "see": ["faq-rezygnacja-z-obrony"]
   },
   {
     "id": "walka-strzelanie-grupa",
@@ -168,7 +169,7 @@
     "refs": [
       { "src": "core", "page": 162, "from": "Przewaga liczebna", "to": "ZASADA OPCJONALNA: STRZELANIE" }
     ],
-    "see": ["walka-przewaga"]
+    "see": ["walka-przewaga", "faq-mistrz-walki", "faq-rozmiar"]
   },
   {
     "id": "walka-strzelanie-zwiazani",
@@ -191,7 +192,8 @@
     "summary": "Trafienie wynikające tylko z premii za Rozmiar = **+0 PS**.\n\n| Rozmiar | Wielkość | Przykład | Mod. |\n|---|---|---|---|\n| Drobny | < 30 cm | gołąb, mysz | −30 |\n| Niewielki | do 60 cm | kot, jastrząb | −20 |\n| Mały | do 120 cm | dziecko, niziołek | −10 |\n| Średni | do 2 m | człowiek, elf, krasnolud | 0 |\n| Duży | do 3,5 m | koń, ogr, troll | +20 |\n| Wielki | do 6 m | gryf, mantikora | +40 |\n| Monstrualny | > 6 m | olbrzym, smok | +60 |",
     "refs": [
       { "src": "core", "page": 162, "from": "Rozmiar Rozmiar jest" }
-    ]
+    ],
+    "see": ["faq-rozmiar-strzal"]
   },
   {
     "id": "walka-dwie-bronie",
@@ -201,7 +203,8 @@
     "summary": "- Dowolne bronie jednoręczne lub pistolety.\n- Atak dowolną ręką; **słabsza ręka −20**.\n- Atak **obiema** broniami tylko z Talentem **Dwie Bronie**.",
     "refs": [
       { "src": "core", "page": 163, "from": "Walka dwoma orężami", "to": "Rozrzut Jeżeli" }
-    ]
+    ],
+    "see": ["faq-dwie-bronie"]
   },
   {
     "id": "walka-rozrzut",
@@ -246,7 +249,8 @@
     "summary": "- Szybkość jeźdźca = **Szybkość wierzchowca**; zasięgi Szarży, Skoku itd. wg wierzchowca wymagają Testów **Jeździectwa**.\n- Atak na cel **mniejszy niż wierzchowiec: +20**.\n- Atakujący jeźdźca wybiera przed rzutem: jeździec czy wierzchowiec. Atak w zwarciu na jeźdźca, gdy jesteś mniejszy od jego wierzchowca: **−10**.\n- Wierzchowiec bez Cechy **Płochliwy** walczy normalnie, własną Akcją.\n- Obrażenia **Szarży** – można użyć **Siły i Rozmiaru wierzchowca**.\n- Jeździec: **−20 do Uniku**, chyba że ma Talent **Woltyżerka**.\n- Wierzchowce często wywołują Strach/Grozę (s. 323).",
     "refs": [
       { "src": "core", "page": 163, "from": "Walka z wierzchowca" }
-    ]
+    ],
+    "see": ["faq-urodzony-w-siodle", "faq-ruch", "faq-rozmiar"]
   },
   {
     "id": "walka-przewaga",
@@ -258,7 +262,7 @@
     "refs": [
       { "src": "core", "page": 164, "from": "Przewaga Przewaga odzwierciedla", "to": "PORUSZANIE SIĘ" }
     ],
-    "see": ["walka-limity-przewagi", "ruch-odwrot"]
+    "see": ["walka-limity-przewagi", "ruch-odwrot", "faq-przewaga-stany"]
   },
   {
     "id": "walka-przewaga-grupowa",

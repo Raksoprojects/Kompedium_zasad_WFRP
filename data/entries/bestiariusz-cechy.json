@@ -56,7 +56,8 @@
     "summary": "Broń biała, zęby, pazury itp. Zapis **Broń +X** – Obrażenia **już zawierają BS** (zwykle 4 + BS = broń ręczna).",
     "refs": [
       { "src": "core", "page": 338, "from": "Broń +Obrażenia", "to": "Choroba (typ)" }
-    ]
+    ],
+    "see": ["faq-cechy-stworzen"]
   },
   {
     "id": "cecha-stworzenia-choroba",
@@ -115,7 +116,7 @@
     "refs": [
       { "src": "core", "page": 338, "from": "Demoniczny (Próg)", "to": "Długi Krok Stworzenie" }
     ],
-    "see": ["stwor-krwiopuszcze-khorna"]
+    "see": ["stwor-krwiopuszcze-khorna", "faq-cechy-stworzen"]
   },
   {
     "id": "cecha-stworzenia-dlugi-krok",
@@ -175,7 +176,7 @@
     "refs": [
       { "src": "core", "page": 338, "from": "Eteryczny Stworzenie", "to": "Furia Stworzenie" }
     ],
-    "see": ["cecha-stworzenia-magiczny"]
+    "see": ["cecha-stworzenia-magiczny", "faq-cechy-stworzen"]
   },
   {
     "id": "cecha-stworzenia-furia",
@@ -400,7 +401,7 @@
     "refs": [
       { "src": "core", "page": 340, "from": "Niewrażliwość na Psychologię", "to": "Ochrona (wartość)" }
     ],
-    "see": ["psychologia-testy"]
+    "see": ["psychologia-testy", "faq-psychologia-reszta"]
   },
   {
     "id": "cecha-stworzenia-ochrona",
@@ -447,7 +448,8 @@
     "summary": "**(wartość) PP na wszystkich Miejscach Trafienia** (pancerz lub gruba skóra).",
     "refs": [
       { "src": "core", "page": 340, "from": "Pancerz (wartość)", "to": "Petryfikujące Spojrzenie Spojrzenie" }
-    ]
+    ],
+    "see": ["faq-cechy-stworzen"]
   },
   {
     "id": "cecha-stworzenia-petryfikujace-spojrzenie",
@@ -471,7 +473,7 @@
     "refs": [
       { "src": "core", "page": 340, "from": "Płochliwy Stworzenie", "to": "Przebiegły Stworzenie" }
     ],
-    "see": ["stany-panika"]
+    "see": ["stany-panika", "faq-cechy-stworzen"]
   },
   {
     "id": "cecha-stworzenia-przebiegly",
@@ -506,7 +508,8 @@
     "summary": "Na początku Rundy: przy **> 0 Żywotności** odzyskuje **1k10**; przy 0 – jedną Ranę na **8+** (k10). Wyrzucone **10** – regeneruje też Ranę Krytyczną. Rany i Krytyki od **ognia** nie regenerują się (notuj osobno).",
     "refs": [
       { "src": "core", "page": 340, "from": "Regeneracja Stworzenie", "to": "Rogi +Obrażenia" }
-    ]
+    ],
+    "see": ["faq-cechy-stworzen"]
   },
   {
     "id": "cecha-stworzenia-rogi",
@@ -530,7 +533,7 @@
       { "src": "core", "page": 340, "from": "Rozmiar (różne)" },
       { "src": "core", "page": 341, "from": "Jeśli stwór jest mniejszy", "to": "Rój Roje" }
     ],
-    "see": ["walka-rozmiar", "walka-smiertelny-cios", "bestiariusz-korzystanie-z-rozmiaru"]
+    "see": ["walka-rozmiar", "walka-smiertelny-cios", "bestiariusz-korzystanie-z-rozmiaru", "faq-rozmiar-strzal", "faq-rozmiar"]
   },
   {
     "id": "cecha-stworzenia-roj",
@@ -728,7 +731,8 @@
     "summary": "**+10 Wt i SW**.",
     "refs": [
       { "src": "core", "page": 342, "from": "Twardy Stworzenie", "to": "Twardziel Stworzenie" }
-    ]
+    ],
+    "see": ["faq-stwory-poprawki"]
   },
   {
     "id": "cecha-stworzenia-twardziel",
@@ -751,7 +755,8 @@
     "summary": "Za **1 Przewagę** – Darmowy Atak ugryzieniem (Obrażenia z BS).",
     "refs": [
       { "src": "core", "page": 342, "from": "Ugryzienie +Obrażenia", "to": "Upiorne Wycie Stworzenie" }
-    ]
+    ],
+    "see": ["faq-cechy-stworzen"]
   },
   {
     "id": "cecha-stworzenia-upiorne-wycie",
@@ -860,7 +865,7 @@
     "refs": [
       { "src": "core", "page": 343, "from": "Wymiot Stworzenie", "to": "Wyszkolony (wyuczone" }
     ],
-    "see": ["stany-oszolomienie"]
+    "see": ["stany-oszolomienie", "faq-cechy-stworzen"]
   },
   {
     "id": "cecha-stworzenia-wyszkolony",
@@ -925,9 +930,10 @@
     "category": "bestiariusz",
     "kind": "cecha-stworzenia",
     "tags": ["potwory", "walka", "ogień", "stany"],
-    "summary": "**2 Przewagi**, Darmowy Atak na cel w promieniu **20 + BWt m**; trafia wszystkich w promieniu **BS m** od celu i na linii. Test Przeciwstawny **US / Unik**; przegrani dostają Obrażenia. Typy: **Dym** (zasłona na BWt Rund), **Elektryczność** (ignoruje PP, Oszołomienie), **Kwas** (pancerz i broń +1 Uszkodzenie), **Ogień** (ignoruje PP, Podpalenie), **Trucizna** (ignoruje PP, Zatrucie), **Zimno** (1 Oszołomienie za każde 5 Ran, min. 1). Stwór odporny na własne Zionięcie; atak Magiczny.",
+    "summary": "**2 Przewagi**, Darmowy Atak na cel w promieniu **20 + BWt m**; trafia wszystkich w promieniu **BS m** od celu i na linii. Test Przeciwstawny **US / Unik**; przegrani dostają Obrażenia. Typy: **Dym** (zasłona na BWt Rund), **Elektryczność** (ignoruje PP, Oszołomienie), **Kwas** (pancerz i broń +1 Uszkodzenie), **Ogień** (ignoruje PP, Podpalenie), **Trucizna** (ignoruje PP, Zatrucie), **Zimno** (1 Oszołomienie za każde 5 Ran, min. 1). Stwór odporny na własne Zionięcie; atak Magiczny.\n\n**Errata (Ulisses, 2023):** stwór testuje **US albo Zwinność**, co ma wyższe. Rzuca raz, a każdy cel broni się Unikiem osobno.",
     "refs": [
-      { "src": "core", "page": 343, "from": "Zionięcie +Obrażenia (typ)", "to": "Zwierzęcy Stworzenie" }
+      { "src": "core", "page": 343, "from": "Zionięcie +Obrażenia (typ)", "to": "Zwierzęcy Stworzenie" },
+      { "src": "errata4", "page": 1 }
     ],
     "see": ["stany-podpalenie", "stany-zatrucie", "stany-oszolomienie"]
   },

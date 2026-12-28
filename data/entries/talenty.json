@@ -7,7 +7,8 @@
     "summary": "- Talenty startowe – tworzenie postaci; kolejne za **PD**, jeśli są w schemacie Profesji (s. 48).\n- **Maksimum:** ile razy można wykupić (zwykle 1 albo **Bonus** powiązanej Cechy).\n- **Testy:** Umiejętności powiązane z Talentem – **każde wykupienie = +1 PS** przy **udanym** Teście tej Umiejętności w sytuacji Talentu.\n- Nazwa w nawiasie (np. Etykieta (Szlachta)) = sytuacja lub specjalizacja Talentu.",
     "refs": [
       { "src": "core", "page": 132, "from": "TALENTY Cechy reprezentują", "to": "Lista Talentów" }
-    ]
+    ],
+    "see": ["faq-talenty-testy"]
   },
   {
     "id": "talent-aptekarz",
@@ -46,7 +47,8 @@
     "summary": "**+PS = liczba wykupień** do każdego Wydłużonego Testu przeładowania broni prochowej.",
     "refs": [
       { "src": "core", "page": 132, "from": "Artylerzysta Maksimum", "to": "Atak Wyprzedzający Maksimum" }
-    ]
+    ],
+    "see": ["faq-artylerzysta"]
   },
   {
     "id": "talent-atak-wyprzedzajacy",
@@ -59,7 +61,8 @@
     "summary": "Gdy wróg na ciebie **Szarżuje**: Wymagający (+0) Test **Inicjatywy** → natychmiastowy **Darmowy Atak** bronią z wiodącej ręki, poza kolejnością. Tyle w Rundzie, ile wykupień, maks. 1 na szarżującego.",
     "refs": [
       { "src": "core", "page": 132, "from": "Atak Wyprzedzający Maksimum", "to": "Atrakcyjny Maksimum" }
-    ]
+    ],
+    "see": ["faq-atak-wyprzedzajacy"]
   },
   {
     "id": "talent-atrakcyjny",
@@ -72,7 +75,8 @@
     "summary": "Udany Test Charyzmy wobec osób, którym się podobasz: PS normalnie **albo = cyfra jedności** (38 → 8 PS).",
     "refs": [
       { "src": "core", "page": 132, "from": "Atrakcyjny Maksimum", "to": "Bardzo Silny Maksimum" }
-    ]
+    ],
+    "see": ["faq-talenty-testy"]
   },
   {
     "id": "talent-bardzo-silny",
@@ -112,7 +116,8 @@
     "summary": "Szarżując: **+1 Obrażeń** we wszystkich atakach wręcz za każde wykupienie.",
     "refs": [
       { "src": "core", "page": 132, "from": "Berserkerska Szarża Maksimum", "to": "Biczownik Maksimum" }
-    ]
+    ],
+    "see": ["faq-berserkerska-szarza"]
   },
   {
     "id": "talent-biczownik",
@@ -164,7 +169,8 @@
     "summary": "Odpowiednio ubrany jesteś traktowany jako **ktoś z wyższych sfer niż rozmówca**, chyba że on też ma ten Talent (wtedy porównujecie Status).",
     "refs": [
       { "src": "core", "page": 133, "from": "Błękitna Krew Maksimum", "to": "Błogosławieństwo (Boska Tradycja) Maksimum" }
-    ]
+    ],
+    "see": ["faq-blekitna-krew"]
   },
   {
     "id": "talent-blogoslawienstwo-boska-tradycja",
@@ -190,7 +196,8 @@
     "summary": "Z naładowaną bronią strzelasz **poza kolejnością Inicjatywy, przed wszystkimi**; zużywasz Akcję i Ruch najbliższej Tury. Kilka osób: pierwszy ma więcej wykupień, remis = jednocześnie.",
     "refs": [
       { "src": "core", "page": 133, "from": "Błyskawiczny Strzał Maksimum", "to": "Błyskotliwość Maksimum" }
-    ]
+    ],
+    "see": ["faq-blyskawiczny-strzal"]
   },
   {
     "id": "talent-blyskotliwosc",
@@ -244,7 +251,8 @@
     "summary": "Pozwala leczyć Rany Krytyczne wymagające chirurga. Operacja: **Wydłużony Wymagający (+0) Test Leczenia**, zwykle **5–10 PS**. **Każdy Test: 1k10 obrażeń i Krwawienie** pacjenta – realne ryzyko śmierci. Potem Przeciętny (+20) Test Odporności pacjenta – porażka = **Pomniejsza Infekcja**.",
     "refs": [
       { "src": "core", "page": 133, "from": "Chirurgia Maksimum", "to": "Chodu! Maksimum" }
-    ]
+    ],
+    "see": ["faq-chirurgia"]
   },
   {
     "id": "talent-chodu",
@@ -295,7 +303,8 @@
     "summary": "**+1 Obrażeń za wykupienie** przy trafieniu Bijatyką. W pojedynku bokserskim to oszustwo.",
     "refs": [
       { "src": "core", "page": 134, "from": "Cios Poniżej Pasa Maksimum", "to": "Czarownica! Maksimum" }
-    ]
+    ],
+    "see": ["faq-cios-ponizej-pasa"]
   },
   {
     "id": "talent-czarownica",
@@ -308,7 +317,8 @@
     "summary": "Samouk magii: **Język (Magiczny)** trafia na listę Umiejętności każdej Profesji (jeśli już był – Rozwinięcie **−5 PD**). W dowolnej chwili **Punkt Bohatera = rzucasz wybrane zaklęcie dowolnej Tradycji Magii Tajemnej** i dopisujesz je do znanych; tyle razy, ile wykupień.",
     "refs": [
       { "src": "core", "page": 134, "from": "Czarownica! Maksimum", "to": "Człowiek Guma Maksimum" }
-    ]
+    ],
+    "see": ["faq-czarownica-talent"]
   },
   {
     "id": "talent-czlowiek-guma",
@@ -347,7 +357,8 @@
     "summary": "Przed Testem poddania się Zepsuciu możesz przyjąć **dodatkowe PZ = liczba wykupień**.",
     "refs": [
       { "src": "core", "page": 134, "from": "Czysta Dusza Maksimum", "to": "Czytanie z Ruchu Warg Maksimum" }
-    ]
+    ],
+    "see": ["faq-czysta-dusza"]
   },
   {
     "id": "talent-czytanie-z-ruchu-warg",
@@ -423,7 +434,8 @@
     "summary": "Jedną Akcją atakujesz **obiema broniami**: 1. atak normalnie; jeśli trafił i zadał obrażenia – 2. atak tym samym rzutem **z odwróconymi kośćmi** (34 → 43), z karą słabszej ręki (−20 bez Oburęczności); obrońca broni się ponownie. Po Krytyku pierwszego ataku rzut z Tabeli Krytyków służy jako rzut 2. ataku.\n- Do końca następnej Tury **−10 do obrony**.\n- **Przewaga tylko przy trafieniu oboma atakami.**",
     "refs": [
       { "src": "core", "page": 134, "pageEnd": 135, "from": "Dwie Bronie Maksimum", "to": "Etykieta (Grupa Społeczna) Maksimum" }
-    ]
+    ],
+    "see": ["faq-dwie-bronie"]
   },
   {
     "id": "talent-etykieta-grupa-spoleczna",
@@ -436,7 +448,8 @@
     "summary": "Odpowiednio ubrany i zachowujący się **wtapiasz się** w grupę: Gildie/Cechy, Kultyści, Przestępcy, Służba, Szlachta, Uczeni, Żołnierze… Bez Talentu jej członkowie łatwo cię rozpoznają (MG może dać karę do Ogłady).",
     "refs": [
       { "src": "core", "page": 135, "from": "Etykieta (Grupa Społeczna) Maksimum", "to": "Finta Maksimum" }
-    ]
+    ],
+    "see": ["faq-etykieta"]
   },
   {
     "id": "talent-finta",
@@ -449,7 +462,8 @@
     "summary": "Akcja: **Przeciwstawny Test Broni Białej (Szermierczej)** vs Broń Biała uzbrojonego wroga. Wygrana: atakując go **do końca następnej Rundy dodajesz PS finty** do Testu ataku.",
     "refs": [
       { "src": "core", "page": 135, "from": "Finta Maksimum", "to": "Gadanina Maksimum" }
-    ]
+    ],
+    "see": ["faq-finta"]
   },
   {
     "id": "talent-gadanina",
@@ -553,7 +567,8 @@
     "summary": "Zyskujesz **1 Cud** swojego boga; kolejne za **100 PD × liczba znanych cudów** (rozdz. 7). Maks. 1. **Wyklucza Magię Prostą i Tajemną.** Porzucenie za 100 PD = utrata cudów i gniew boga.",
     "refs": [
       { "src": "core", "page": 136, "from": "Inwokacja (Boska Tradycja) Maksimum", "to": "Krasomówstwo Maksimum" }
-    ]
+    ],
+    "see": ["faq-cuda"]
   },
   {
     "id": "talent-krasomowstwo",
@@ -579,7 +594,8 @@
     "summary": "Otrzymane obrażenia **−1 za wykupienie** – nawet gdy normalnie nic ich nie zmniejsza; **min. 1**.",
     "refs": [
       { "src": "core", "page": 136, "from": "Krzepki Maksimum", "to": "Łapówkarz Maksimum" }
-    ]
+    ],
+    "see": ["faq-krzepki"]
   },
   {
     "id": "talent-lapowkarz",
@@ -618,7 +634,8 @@
     "summary": "Część duszy należy do Mrocznego Boga. Każde wykupienie: **100 PD → 1 czar** wybranej tradycji Chaosu (zwykle Nurgle, Slaanesh, Tzeentch) **i 1 Punkt Zepsucia**. Maks. = liczba czarów tradycji; zwykle tylko jedna tradycja Chaosu.",
     "refs": [
       { "src": "core", "page": 136, "from": "Magia Chaosu (Tradycja) Maksimum", "to": "Magia Prosta Maksimum" }
-    ]
+    ],
+    "see": ["faq-wiele-tradycji-chaosu"]
   },
   {
     "id": "talent-magia-prosta",
@@ -631,7 +648,8 @@
     "summary": "Znasz **BSW czarów Magii Prostej**. Kolejne: do BSW×1 znanych – **50 PD**, do BSW×2 – **100 PD**, do BSW×3 – **150 PD**… (BSW 3, znane 3: następny 50, kolejne trzy po 100).",
     "refs": [
       { "src": "core", "page": 136, "from": "Magia Prosta Maksimum", "to": "Magia Tajemna (Tradycja) Maksimum" }
-    ]
+    ],
+    "see": ["faq-magia-prosta"]
   },
   {
     "id": "talent-magia-tajemna-tradycja",
@@ -643,7 +661,8 @@
     "summary": "Jedna z 8 tradycji – **Cienia, Metalu, Niebios, Ognia, Śmierci, Światła, Zwierząt, Życia** – albo Guślarstwo, Nekromancja. Koszt czaru: do BInt×1 znanych **100 PD**, do BInt×2 **200 PD**, do BInt×3 **300 PD**… (BInt 4: pierwsze 5 po 100, kolejne 4 po 200). Maks. 1; **wyklucza Błogosławieństwo i Inwokację**. Porzucenie za 100 PD = utrata czarów.",
     "refs": [
       { "src": "core", "page": 136, "pageEnd": 137, "from": "Magia Tajemna (Tradycja) Maksimum", "to": "Majętny Maksimum" }
-    ]
+    ],
+    "see": ["faq-magia-tajemna-koszt"]
   },
   {
     "id": "talent-majetny",
@@ -707,7 +726,8 @@
     "summary": "Przy ustalaniu **przewagi liczebnej** liczysz się za **1 + liczba wykupień** osób – tylko gdy wrogów jest więcej niż twojej grupy.",
     "refs": [
       { "src": "core", "page": 137, "from": "Mistrz Walki Maksimum", "to": "Mocne Plecy Maksimum" }
-    ]
+    ],
+    "see": ["faq-mistrz-walki"]
   },
   {
     "id": "talent-mocne-plecy",
@@ -720,7 +740,8 @@
     "summary": "**+PS = wykupienia** w Przeciwstawnych Testach Siły; niesiesz **+Obciążenie = wykupienia**.",
     "refs": [
       { "src": "core", "page": 137, "from": "Mocne Plecy Maksimum", "to": "Morderczy Atak Maksimum" }
-    ]
+    ],
+    "see": ["faq-ogluszenie", "faq-mocne-plecy"]
   },
   {
     "id": "talent-morderczy-atak",
@@ -746,7 +767,8 @@
     "summary": "Możesz **odwrócić kości** nieudanego Testu Badań Naukowych, jeśli da to sukces.",
     "refs": [
       { "src": "core", "page": 137, "pageEnd": 138, "from": "Mól Książkowy Maksimum", "to": "Mówca Maksimum" }
-    ]
+    ],
+    "see": ["faq-medyk-poprawka"]
   },
   {
     "id": "talent-mowca",
@@ -849,7 +871,8 @@
     "summary": "Ignorujesz **1 Ranę z Krwawienia za wykupienie** (na Rundę).",
     "refs": [
       { "src": "core", "page": 138, "from": "Nieubłagany Maksimum", "to": "Nieugięty Maksimum" }
-    ]
+    ],
+    "see": ["faq-nieublagany"]
   },
   {
     "id": "talent-nieugiety",
@@ -929,7 +952,8 @@
     "summary": "Test **Intuicji**, kto narobi problemów – przysługuje zawsze, nawet gdy coś innego go blokuje (MG może rzucać w ukryciu). Jeśli wypatrzony wichrzyciel zacznie walkę, **nie jesteś Zaskoczony**.",
     "refs": [
       { "src": "core", "page": 139, "from": "Nos do Kłopotów Maksimum", "to": "Numizmatyka Maksimum" }
-    ]
+    ],
+    "see": ["faq-szosty-zmysl"]
   },
   {
     "id": "talent-numizmatyka",
@@ -954,7 +978,8 @@
     "summary": "**Wiedza (Lokalna)** na liście każdej Profesji (jeśli już jest – jedna dodatkowa); jej Rozwinięcia **−5 PD**. Np. Altdorf, Vorbergland, Ubersreik.",
     "refs": [
       { "src": "core", "page": 139, "from": "Obieżyświat Maksimum", "to": "Oburęczność Maksimum" }
-    ]
+    ],
+    "see": ["faq-obiezyswiat"]
   },
   {
     "id": "talent-oburecznosc",
@@ -980,7 +1005,8 @@
     "summary": "PS czarów rzucanych na ciebie **−2 za wykupienie** (w obszarze liczy się najwyższa Odporność). **Nie możesz** mieć Magii Tajemnej, Błogosławieństwa, Inwokacji, Magii Prostej ani Czarownicy!",
     "refs": [
       { "src": "core", "page": 139, "from": "Odporność na Magię Maksimum", "to": "Odporność Psychiczna Maksimum" }
-    ]
+    ],
+    "see": ["faq-odpornosc-na-magie"]
   },
   {
     "id": "talent-odpornosc-psychiczna",
@@ -1020,7 +1046,8 @@
     "summary": "Wygrywając Przeciwstawny Test walki wręcz możesz zamiast +1 Przewagi **zabrać wrogowi całą jego Przewagę** – wtedy nie zadajesz obrażeń.",
     "refs": [
       { "src": "core", "page": 139, "from": "Odwrócenie Szans Maksimum", "to": "Ogłuszenie Maksimum" }
-    ]
+    ],
+    "see": ["faq-testy-przeciwstawne"]
   },
   {
     "id": "talent-ogluszenie",
@@ -1033,7 +1060,8 @@
     "summary": "Bez kary za atak mierzony w głowę bronią z Zaletą **Ogłuszająca**; wszystkie **bronie improwizowane** są dla ciebie Ogłuszające.",
     "refs": [
       { "src": "core", "page": 139, "from": "Ogłuszenie Maksimum", "to": "Oko Łowcy Maksimum" }
-    ]
+    ],
+    "see": ["faq-ogluszenie"]
   },
   {
     "id": "talent-oko-lowcy",
@@ -1060,7 +1088,7 @@
     "refs": [
       { "src": "core", "page": 140, "from": "Percepcja Magiczna Maksimum", "to": "Pierwsza Pomoc Maksimum" }
     ],
-    "see": ["wm-percepcja"]
+    "see": ["wm-percepcja", "faq-rozpraszanie"]
   },
   {
     "id": "talent-pierwsza-pomoc",
@@ -1073,7 +1101,8 @@
     "summary": "Nieudany Test Leczenia z **Bandażami**: możesz **odwrócić kości**, jeśli da to sukces – ale maks. **+1 PS**.",
     "refs": [
       { "src": "core", "page": 140, "from": "Pierwsza Pomoc Maksimum", "to": "Pilot Maksimum" }
-    ]
+    ],
+    "see": ["faq-leczenie"]
   },
   {
     "id": "talent-pilot",
@@ -1112,7 +1141,8 @@
     "summary": "Miesiąc obcowania z językiem + udany Test **Inteligencji** (raz na miesiąc) = ten Język traktujesz jak **Umiejętność Podstawową**. Nie dotyczy Języka (Magicznego).",
     "refs": [
       { "src": "core", "page": 140, "from": "Poliglota Maksimum", "to": "Pomocny Maksimum" }
-    ]
+    ],
+    "see": ["faq-poliglota"]
   },
   {
     "id": "talent-pomocny",
@@ -1177,7 +1207,8 @@
     "summary": "Przy trafieniu Bronią Zasięgową **wybierasz Miejsce Trafienia** zamiast odwracać kości.",
     "refs": [
       { "src": "core", "page": 140, "from": "Prosto Między Oczy Maksimum", "to": "Przekonujący Maksimum" }
-    ]
+    ],
+    "see": ["faq-prosto-miedzy-oczy"]
   },
   {
     "id": "talent-przekonujacy",
@@ -1280,7 +1311,8 @@
     "summary": "Postronni **nie mają biernego Testu Percepcji** przeciw twoim Zwinnym Palcom (chyba że cię podejrzewają). Bijatyka, by dotknąć wroga: **+10 za wykupienie**.",
     "refs": [
       { "src": "core", "page": 141, "from": "Ruchliwe dłonie Maksimum", "to": "Rybak Maksimum" }
-    ]
+    ],
+    "see": ["faq-ruchliwe-dlonie"]
   },
   {
     "id": "talent-rybak",
@@ -1345,7 +1377,8 @@
     "summary": "**Ignorujesz kary za dłuższą broń wroga**; w opcjonalnej walce kontaktowej (s. 297) **+10** do trafienia.",
     "refs": [
       { "src": "core", "page": 142, "from": "Skrócenie Dystansu Maksimum", "to": "Słuch Absolutny Maksimum" }
-    ]
+    ],
+    "see": ["faq-skrocenie-dystansu"]
   },
   {
     "id": "talent-sluch-absolutny",
@@ -1476,7 +1509,8 @@
     "summary": "W tunelach i kanałach wokół **nie ma biernych Testów Percepcji** przeciw twojemu Skradaniu – tylko aktywne szukanie.",
     "refs": [
       { "src": "core", "page": 142, "from": "Szczur Tunelowy Maksimum", "to": "Szósty Zmysł Maksimum" }
-    ]
+    ],
+    "see": ["faq-wloczykij"]
   },
   {
     "id": "talent-szosty-zmysl",
@@ -1489,7 +1523,8 @@
     "summary": "MG wykonuje za ciebie sekretny Test **Intuicji** i ostrzega przed niebezpieczeństwem; udany Test Intuicji = **nie jesteś Zaskoczony**.",
     "refs": [
       { "src": "core", "page": 142, "from": "Szósty Zmysł Maksimum", "to": "Szuler Maksimum" }
-    ]
+    ],
+    "see": ["faq-szosty-zmysl"]
   },
   {
     "id": "talent-szuler",
@@ -1684,7 +1719,8 @@
     "summary": "Test **Percepcji** na wnyki i pułapki **bez deklarowania szukania** (MG może rzucać za ciebie).",
     "refs": [
       { "src": "core", "page": 144, "from": "Traper Maksimum", "to": "Twardziel Maksimum" }
-    ]
+    ],
+    "see": ["faq-traper"]
   },
   {
     "id": "talent-twardziel",
@@ -1722,7 +1758,8 @@
     "summary": "Z Jeździectwem kierujesz koniem tak, by wykonał **Akcję** (nie tylko Ruch) – **bez Testu**.",
     "refs": [
       { "src": "core", "page": 144, "from": "Urodzony w Siodle Maksimum", "to": "Urodzony Wojownik Maksimum" }
-    ]
+    ],
+    "see": ["faq-urodzony-w-siodle"]
   },
   {
     "id": "talent-urodzony-wojownik",
@@ -1839,7 +1876,8 @@
     "summary": "W dziczy **brak biernych Testów Percepcji** przeciw twojemu Skradaniu (chyba że ktoś stoi na straży lub szuka).",
     "refs": [
       { "src": "core", "page": 145, "from": "Włóczykij Maksimum", "to": "Wodniak Maksimum" }
-    ]
+    ],
+    "see": ["faq-wloczykij"]
   },
   {
     "id": "talent-wodniak",
@@ -1891,7 +1929,8 @@
     "summary": "Czarnowidz Morra przepowiedział twą zgubę (ustalcie z MG). Jeśli postać zginie w okolicznościach podobnych do przepowiedni, **następna postać dostaje połowę PD** zdobytych przez nią w grze.",
     "refs": [
       { "src": "core", "page": 145, "pageEnd": 146, "from": "Wróżba Losu Maksimum", "to": "Wstrzemięźliwy Maksimum" }
-    ]
+    ],
+    "see": ["faq-wrozba-losu"]
   },
   {
     "id": "talent-wstrzemiezliwy",
@@ -1917,7 +1956,8 @@
     "summary": "Raz na Rundę po trafieniu wręcz: wydaj **Przewagę albo Ruch** → od razu **dodatkowy atak**.",
     "refs": [
       { "src": "core", "page": 146, "from": "Wściekły Atak Maksimum", "to": "Wtargnięcie z Włamaniem Maksimum" }
-    ]
+    ],
+    "see": ["faq-dwie-bronie", "faq-wsciekly-atak"]
   },
   {
     "id": "talent-wtargniecie-z-wlamaniem",
@@ -2125,7 +2165,8 @@
     "summary": "Bez Testu przytaczasz **tyle prawdziwych faktów, ile wykupień**; udany Test daje więcej.",
     "refs": [
       { "src": "core", "page": 147, "from": "Znawca (Wiedza) Maksimum", "to": "Zręczny Maksimum" }
-    ]
+    ],
+    "see": ["faq-wiedza"]
   },
   {
     "id": "talent-zreczny",
@@ -2152,7 +2193,8 @@
     "summary": "Gdy coś nakłada **Oszołomienie**: Wymagający (+0) Test **Wytrzymałości** = ignorujesz 1 poziom + 1 za każdy PS.",
     "refs": [
       { "src": "core", "page": 147, "from": "Żelazna Szczęka Maksimum", "to": "Żelazna Wola Maksimum" }
-    ]
+    ],
+    "see": ["faq-zelazna-szczeka"]
   },
   {
     "id": "talent-zelazna-wola",
@@ -2179,6 +2221,7 @@
     "summary": "Targując się, zmieniasz cenę o **dodatkowe 10%** (MG może ograniczyć poniżej kosztów kupca).",
     "refs": [
       { "src": "core", "page": 147, "pageEnd": 148, "from": "Żyłka Handlowa Maksimum", "to": "• ZASADY •" }
-    ]
+    ],
+    "see": ["faq-zylka-handlowa"]
   }
 ]

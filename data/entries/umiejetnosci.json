@@ -7,7 +7,8 @@
     "summary": "- **Wartość Umiejętności = Cecha + Rozwinięcia** (Ogd 41 + 5 Rozwinięć Charyzmy = 46).\n- **Podstawowe:** bez Rozwinięć testujesz samą Cechę.\n- **Zaawansowane:** **bez choć 1 Rozwinięcia nie można** nawet próbować.\n- **Grupy i Specjalizacje:** każda Specjalizacja (np. Język (Bretoński)) to osobna Umiejętność; przy zakupie wybierasz ją (z Profesji lub dowolną za zgodą MG).\n\n**Podstawowe:** Atletyka, Broń Biała, Charyzma, Dowodzenie, Hazard, Intuicja, Jeździectwo, Mocna Głowa, Nawigacja, Odporność, Opanowanie, Oswajanie, Percepcja, Plotkowanie, Powożenie, Przekupstwo, Skradanie, Sztuka, Sztuka Przetrwania, Targowanie, Unik, Wioślarstwo, Wspinaczka, Występy, Zastraszanie.\n\n**Zaawansowane:** Badania Naukowe, Broń Zasięgowa, Język, Kuglarstwo, Leczenie, Modlitwa, Muzyka, Opieka nad Zwierzętami, Otwieranie Zamków, Pływanie, Rzemiosło, Sekretne Znaki, Splatanie Magii, Tresura, Tropienie, Wiedza, Wycena, Zastawianie Pułapek, Zwinne Palce, Żeglarstwo.",
     "refs": [
       { "src": "core", "page": 117, "pageEnd": 118, "from": "UMIEJĘTNOŚCI Cechy odzwierciedlają", "to": "Lista Umiejętności" }
-    ]
+    ],
+    "see": ["faq-zaawansowana-jedno"]
   },
   {
     "id": "umiejetnosc-atletyka",
@@ -122,7 +123,7 @@
     "refs": [
       { "src": "core", "page": 121, "from": "Jeździectwo (Zw) podstawowa, grupa", "to": "Język (Int) zaawansowana, grupa" }
     ],
-    "see": ["walka-konna"]
+    "see": ["walka-konna", "faq-urodzony-w-siodle"]
   },
   {
     "id": "umiejetnosc-jezyk",
@@ -135,7 +136,7 @@
     "refs": [
       { "src": "core", "page": 121, "pageEnd": 123, "from": "Język (Int) zaawansowana, grupa", "to": "Kuglarstwo (Zw) zaawansowana, grupa" }
     ],
-    "see": ["umiejetnosc-runy-jezyk-tajemny-krasnoludzki"]
+    "see": ["umiejetnosc-runy-jezyk-tajemny-krasnoludzki", "faq-jezyk-ojczysty"]
   },
   {
     "id": "umiejetnosc-kuglarstwo",
@@ -161,7 +162,7 @@
     "refs": [
       { "src": "core", "page": 123, "from": "Leczenie (Int) zaawansowana", "to": "Mocna Głowa (Wt) podstawowa" }
     ],
-    "see": ["urazy-leczenie-ran", "stany-krwawienie", "pb-stan-krwawienie"]
+    "see": ["urazy-leczenie-ran", "stany-krwawienie", "pb-stan-krwawienie", "faq-leczenie"]
   },
   {
     "id": "umiejetnosc-mocna-glowa",
@@ -186,7 +187,7 @@
     "refs": [
       { "src": "core", "page": 124, "from": "Modlitwa (Ogd) zaawansowana", "to": "Muzyka (Zr) zaawansowana, grupa" }
     ],
-    "see": ["pb-akcje-walki", "kmg-hr-011"]
+    "see": ["pb-akcje-walki", "kmg-hr-011", "faq-modlitwy"]
   },
   {
     "id": "umiejetnosc-muzyka",
@@ -284,7 +285,8 @@
     "summary": "Wszystkie zmysły, także magiczne postrzeganie: zauważanie ruchu, pułapek, śledzących. Przeciw Zwinnym Palcom i Skradaniu.",
     "refs": [
       { "src": "core", "page": 125, "pageEnd": 126, "from": "Percepcja (I) podstawowa", "to": "Plotkowanie (Ogd) podstawowa" }
-    ]
+    ],
+    "see": ["faq-przeszukiwanie-w-walce"]
   },
   {
     "id": "umiejetnosc-plotkowanie",
@@ -346,7 +348,7 @@
     "refs": [
       { "src": "core", "page": 127, "from": "Rzemiosło (Zr) zaawansowana, grupa", "to": "Sekretne Znaki (Int) zaawansowana, grupa" }
     ],
-    "see": ["zajecie-wytworstwo"]
+    "see": ["zajecie-wytworstwo", "faq-wiedza"]
   },
   {
     "id": "umiejetnosc-sekretne-znaki",
@@ -371,7 +373,7 @@
     "refs": [
       { "src": "core", "page": 128, "from": "Skradanie (Zw) podstawowa, grupa", "to": "Splatanie Magii (SW) zaawansowana, grupa" }
     ],
-    "see": ["walka-zaskoczenie"]
+    "see": ["walka-zaskoczenie", "faq-wloczykij"]
   },
   {
     "id": "umiejetnosc-splatanie-magii",
@@ -384,7 +386,7 @@
     "refs": [
       { "src": "core", "page": 128, "from": "Splatanie Magii (SW) zaawansowana, grupa", "to": "Sztuka (Zr) podstawowa, grupa" }
     ],
-    "see": ["umiejetnosc-hpg-splatanie-magii-qhaysh", "wm-splatanie"]
+    "see": ["umiejetnosc-hpg-splatanie-magii-qhaysh", "wm-splatanie", "faq-splatanie-specjalizacja"]
   },
   {
     "id": "umiejetnosc-sztuka",
@@ -421,7 +423,8 @@
     "summary": "**Przeciwstawny Test** – lepsza cena przy kupnie lub sprzedaży (rozdz. 11).",
     "refs": [
       { "src": "core", "page": 129, "from": "Targowanie (Ogd) podstawowa", "to": "Tresura (Int) zaawansowana, grupa" }
-    ]
+    ],
+    "see": ["faq-zylka-handlowa"]
   },
   {
     "id": "umiejetnosc-tresura",
@@ -471,7 +474,7 @@
     "refs": [
       { "src": "core", "page": 130, "from": "Wiedza (Int) zaawansowana, grupa", "to": "Wioślarstwo (S) podstawowa" }
     ],
-    "see": ["umiejetnosc-dpg-wiedza-runy", "pb-akcje-walki", "kmg-hr-011"]
+    "see": ["umiejetnosc-dpg-wiedza-runy", "pb-akcje-walki", "kmg-hr-011", "faq-wiedza"]
   },
   {
     "id": "umiejetnosc-wioslarstwo",
@@ -545,7 +548,7 @@
     "refs": [
       { "src": "core", "page": 131, "from": "Zastraszanie (S) podstawowa", "to": "Zwinne Palce (Zr) zaawansowana" }
     ],
-    "see": ["psychologia-strach"]
+    "see": ["psychologia-strach", "faq-zastraszanie"]
   },
   {
     "id": "umiejetnosc-zwinne-palce",
@@ -558,7 +561,7 @@
     "refs": [
       { "src": "core", "page": 131, "from": "Zwinne Palce (Zr) zaawansowana", "to": "Żeglarstwo (Zw) zaawansowana, grupa" }
     ],
-    "see": ["pb-akcje-walki", "kmg-hr-011"]
+    "see": ["pb-akcje-walki", "kmg-hr-011", "faq-kieszonkowcy"]
   },
   {
     "id": "umiejetnosc-zeglarstwo",

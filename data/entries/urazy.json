@@ -16,12 +16,13 @@
     "category": "urazy",
     "topic": "rany-krytyczne",
     "tags": ["rany i leczenie", "zdrowie", "rany krytyczne", "fuks", "miejsce trafienia"],
-    "summary": "- Źródła: **Fuks** w walce albo Obrażenia ponad Żywotność.\n- Przy Trafieniu Krytycznym **nie odwracasz** rzutu na Miejsce Trafienia – rzucasz osobno k100 na lokację, potem k100 w tabeli tej lokacji (Głowa, Ręce, Korpus, Nogi).\n- Dodatkowe Rany z tabeli **ignorują BWt i PP**, ale nie wywołują kolejnej Rany Krytycznej.\n- „Utrata Przytomności” z tabeli trwa do końca sceny lub do Pomocy Medycznej.\n- Efekty: Złamanie (s. 179), Zerwanie mięśni (s. 179), Amputacja (s. 180).\n- **Zachowawcze ciosy:** zadeklaruj przed rzutem, że nie chcesz zadać Rany Krytycznej.\n\nPełne tabele – rozwiń oryginał.",
+    "summary": "- Źródła: **Fuks** w walce albo Obrażenia ponad Żywotność.\n- Przy Trafieniu Krytycznym **nie odwracasz** rzutu na Miejsce Trafienia – rzucasz osobno k100 na lokację, potem k100 w tabeli tej lokacji (Głowa, Ręce, Korpus, Nogi).\n- Dodatkowe Rany z tabeli **ignorują BWt i PP**, ale nie wywołują kolejnej Rany Krytycznej.\n- „Utrata Przytomności” z tabeli trwa do końca sceny lub do Pomocy Medycznej.\n- Efekty: Złamanie (s. 179), Zerwanie mięśni (s. 179), Amputacja (s. 180).\n- **Zachowawcze ciosy:** zadeklaruj przed rzutem, że nie chcesz zadać Rany Krytycznej.\n\nPełne tabele – rozwiń oryginał.\n\n**Errata (Ulisses, 2023):** gdy po Ranie Krytycznej rozliczasz zwykłe Obrażenia tego samego ataku, licz je w **nowej lokacji**, wylosowanej dla Rany Krytycznej.",
     "refs": [
       { "src": "core", "page": 172, "pageEnd": 173, "from": "Rany Krytyczne Rany Krytyczne zazwyczaj", "to": "Śmierć Jeśli postać" },
-      { "src": "core", "page": 174, "pageEnd": 178 }
+      { "src": "core", "page": 174, "pageEnd": 178 },
+      { "src": "errata4", "page": 1 }
     ],
-    "see": ["urazy-zlamania", "urazy-zerwanie", "urazy-amputacje", "pb-rany-krytyczne"]
+    "see": ["urazy-zlamania", "urazy-zerwanie", "urazy-amputacje", "pb-rany-krytyczne", "faq-prosto-miedzy-oczy", "faq-krzepki", "faq-rany-krytyczne", "faq-odbicie-krytyczne"]
   },
   {
     "id": "urazy-smierc",
@@ -33,7 +34,7 @@
     "refs": [
       { "src": "core", "page": 173, "from": "Śmierć Jeśli postać", "to": "ZASADA OPCJONALNA: NAGŁA" }
     ],
-    "see": ["pb-smierc"]
+    "see": ["pb-smierc", "faq-krwawienie"]
   },
   {
     "id": "urazy-nagla-smierc",
@@ -88,7 +89,7 @@
     "refs": [
       { "src": "core", "page": 181, "from": "Uzdrawianie Większość", "to": "Leczenie Ran Krytycznych" }
     ],
-    "see": ["urazy-pomoc-medyczna"]
+    "see": ["urazy-pomoc-medyczna", "faq-odpoczynek"]
   },
   {
     "id": "urazy-pomoc-medyczna",
@@ -98,7 +99,8 @@
     "summary": "- Rany Krytycznej nie wyleczysz, dopóki **nie usuniesz wszystkich wywołanych przez nią Stanów** i tymczasowych kar.\n- **Pomoc Medyczna** to: udany Test Leczenia, bandaże / kataplazm / medykamenty albo zaklęcie lub modlitwa lecząca Rany.",
     "refs": [
       { "src": "core", "page": 181, "from": "Leczenie Ran Krytycznych", "to": "Chirurgia Niektóre" }
-    ]
+    ],
+    "see": ["faq-rany-krytyczne"]
   },
   {
     "id": "urazy-chirurgia",
@@ -108,7 +110,8 @@
     "summary": "Rany Krytyczne oznaczone jako wymagające Chirurgii: kary trwają, dopóki nie zajmie się nimi **lekarz, cyrulik** albo równoważna magia/moc boska. Po odcięciu części ciała **1 Rana** czeka na chirurga (Test Leczenia, zob. Talent Chirurgia).",
     "refs": [
       { "src": "core", "page": 181, "from": "Chirurgia Niektóre", "to": "Inne źródła Obrażeń" }
-    ]
+    ],
+    "see": ["faq-chirurgia"]
   },
   {
     "id": "urazy-utoniecie",

@@ -108,7 +108,7 @@ _Brak._
 ### wm-bestia-bagienna
 
 - [Modyfikacje podstawki] **Bestia bagienna** – Wiatry Magii, s. 179 (`Sources/4ed/WFRP_-_Wiatry_Magii.pdf`)
-- [Podręcznik główny] **Bestie bagienne** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 319 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Podręcznik główny] **Bestie bagienne** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 319 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Errata do 4. edycji (Ulisses Spiele, 25.07.2023), s. 1 (`Sources/undefined`)
 
 ### stwor-dzabersmoki
 
@@ -1356,7 +1356,7 @@ _Brak._
 
 ### rany-krytyczne
 
-- [Podręcznik główny] **Rany Krytyczne i Tabela Ran Krytycznych** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 172–173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 174–178 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Podręcznik główny] **Rany Krytyczne i Tabela Ran Krytycznych** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 172–173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 174–178 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Errata do 4. edycji (Ulisses Spiele, 25.07.2023), s. 1 (`Sources/undefined`)
 - [Fanowskie] **Rozszerzone Trafienia Krytyczne (fan) – założenia, kolumny Podst./PB, wyjaśnienia** – Trafienia Krytyczne PL, s. 1 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 2 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
 
 ### profesje-rozwoj

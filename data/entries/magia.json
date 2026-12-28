@@ -23,7 +23,8 @@
     "summary": "| Tradycja | Wiatr | Kolor | Magowie | Charakter |\n|---|---|---|---|---|\n| **Cieni** | Ulgu | szary | Szarzy Strażnicy | iluzje, zmylenie, dyplomacja; pociski przenikają pancerz |\n| **Metalu** | Chamon | złoty | Alchemicy Zakonu Złota | transmutacja, rdza, ciężar pancerzy |\n| **Niebios** | Azyr | niebieski | Astromanci | los, przepowiednie, błyskawice, spadające gwiazdy |\n| **Ognia** | Aqshy | czerwony | Piromanci | zniszczenie, kule ognia, morale |\n| **Śmierci** | Shyish | fioletowy (ametyst) | czarodzieje Ametystu | wysysanie życia, strach, duchy; wrogowie nekromancji |\n| **Światła** | Hysh | biały | Hierofanci | promienie, wygnanie demonów i nieumarłych, leczenie |\n| **Zwierząt** | Ghur | bursztynowy | Szamani | mowa i przyzywanie zwierząt, zmiennokształtność |\n| **Życia** | Ghyran | jadeitowy | Druidzi | leczenie, wzrost, pnącza |\n\nKażde Kolegium uczy jednej Tradycji; budynki skupiają jej Wiatr.",
     "refs": [
       { "src": "core", "page": 230, "pageEnd": 233, "from": "Osiem Tradycji Każdy", "to": "Magia elfów" }
-    ]
+    ],
+    "see": ["faq-wiatry-otoczenie", "faq-efekty-tradycji"]
   },
   {
     "id": "magia-elfy-dhar-spaczen",
@@ -36,7 +37,7 @@
     "refs": [
       { "src": "core", "page": 233, "from": "Magia elfów", "to": "Inne Tradycje W mniej" }
     ],
-    "see": ["magia-spaczen-uzywanie", "zepsucie-zrodla"]
+    "see": ["magia-spaczen-uzywanie", "zepsucie-zrodla", "faq-guslarstwo-czarownictwo", "faq-elfy-ludzie"]
   },
   {
     "id": "magia-guslarstwo-czarownictwo-lore",
@@ -47,7 +48,8 @@
     "summary": "Poza Kolegiami, na wsi, wciąż praktykuje się dawne formy magii – karane banicją lub śmiercią.\n- **Guślarstwo:** żyją na skraju osad, magia duchów, folkloru i natury na pomoc wsi; ponad 200 lat prześladowań prawie ich wytępiło.\n- **Czarownictwo:** samouki, wiele Wiatrów bez dyscypliny, ciągłe ryzyko spaczenia; odrzucenie przez ludzi czyni czarownice zgorzkniałymi i mściwymi.",
     "refs": [
       { "src": "core", "page": 233, "from": "Inne Tradycje W mniej", "to": "REGUŁY MAGII" }
-    ]
+    ],
+    "see": ["faq-guslarstwo-czarownictwo"]
   },
   {
     "id": "magia-percepcja",
@@ -72,7 +74,7 @@
       { "src": "core", "page": 234, "from": "Zaklęcia Istnieją", "to": "TABELA MNIEJSZYCH MANIFESTACJI" },
       { "src": "core", "page": 236, "from": "Pechowe rzucenie zaklęcia", "to": "Księgi zaklęć Niektórzy" }
     ],
-    "see": ["magia-manifestacje-mniejsze", "talent-precyzyjne-inkantowanie"]
+    "see": ["magia-manifestacje-mniejsze", "talent-precyzyjne-inkantowanie", "faq-rzucanie-zaklec"]
   },
   {
     "id": "magia-manifestacje-mniejsze",
@@ -84,7 +86,8 @@
     "summary": "| k100 | Efekt |\n|---|---|\n| 01–05 | **Wiedźmi znak** – pierwsza istota urodzona w promieniu 2 km będzie zmutowana |\n| 06–10 | mleko kwaśnieje w promieniu 1k100 m |\n| 11–15 | **Nieurodzaj** – BSW pól w promieniu BSW km gnije w nocy |\n| 16–20 | **Woskowina** – Ogłuszenie do oczyszczenia uszu (Test Leczenia) |\n| 21–25 | **Wiedźmi blask** jak ognisko przez 1k10 Rund |\n| 26–30 | **Szepty** – Przeciętny Test SW albo **1 PZ** |\n| 31–35 | **Krwotok** – 1k10 poziomów Krwawienia |\n| 36–40 | **Powalenie** |\n| 41–45 | rozpinają się klamry i troki (spadają pasy, pancerz) |\n| 46–50 | ubranie ożywa – **Pochwycenie** (S 1k10×5) |\n| 51–55 | alkohol w promieniu 1k100 m psuje się |\n| 56–60 | **Zmęczenie** na 1k10 godzin |\n| 61–65 | w walce **Zaskoczenie**, poza walką – chwila paniki |\n| 66–70 | bluźniercze wizje – **Oślepienie** (+1 przy porażce Wymagającego Testu Opanowania) |\n| 71–75 | **Język w supeł** – Testy językowe i rzucania −10 na 1k10 Rund |\n| 76–80 | **Zgroza!** – Trudny (−20) Test Opanowania albo Panika |\n| 81–85 | **1 Punkt Zepsucia** |\n| 86–90 | efekt zaklęcia pojawia się **2k10 km** dalej |\n| 91–95 | dwa rzuty (przerzut 91–100) |\n| 96–00 | **Fala Chaosu** – rzut na Większe Manifestacje |",
     "refs": [
       { "src": "core", "page": 234, "from": "TABELA MNIEJSZYCH MANIFESTACJI" }
-    ]
+    ],
+    "see": ["faq-manifestacje-krwotok"]
   },
   {
     "id": "magia-manifestacje-wieksze",
@@ -108,7 +111,8 @@
     "refs": [
       { "src": "core", "page": 236, "from": "Księgi zaklęć Niektórzy", "to": "Składniki zaklęć Rzucający" },
       { "src": "core", "page": 238, "from": "KSIĘGI ZAKLĘĆ Jeśli" }
-    ]
+    ],
+    "see": ["faq-rzucanie-zaklec", "faq-magiczne-pociski"]
   },
   {
     "id": "magia-skladniki",
@@ -119,7 +123,8 @@
     "summary": "Składnik przejmuje magiczne konsekwencje: **Większa Manifestacja → Mniejsza, Mniejsza → brak skutków**. Zużywa się przy każdym rzuceniu (nawet bez Manifestacji). Cena: **PZ srebrnych szylingów**; każdy składnik pasuje do konkretnego zaklęcia (zapisz na karcie). Przykłady – w opisach Tradycji.",
     "refs": [
       { "src": "core", "page": 236, "from": "Składniki zaklęć Rzucający", "to": "Ograniczenia Zaklęcia są" }
-    ]
+    ],
+    "see": ["faq-rzucanie-zaklec"]
   },
   {
     "id": "magia-ograniczenia",
@@ -142,7 +147,7 @@
     "refs": [
       { "src": "core", "page": 237, "from": "Testy Splatania Magii", "to": "Odpychanie Wiatrów Magii" }
     ],
-    "see": ["talent-zmysl-magii"]
+    "see": ["talent-zmysl-magii", "faq-splatanie"]
   },
   {
     "id": "magia-odpychanie-pancerz",
@@ -153,7 +158,8 @@
     "summary": "- Brak ubioru w kolorach swojej Tradycji (wg MG): **−1 PS** do Rzucania i Splatania.\n- Pancerz: **−1 PS za każdy PP** na najlepiej chronionej lokacji.\n- Wyjątki: Magia Tajemna (**Metal**) – metalowe pancerze bez kar; (**Zwierzęta**) – skórzane bez kar.",
     "refs": [
       { "src": "core", "page": 237, "from": "Odpychanie Wiatrów Magii", "to": "Rozpraszanie magii Jeśli" }
-    ]
+    ],
+    "see": ["faq-odpychanie-wiatrow", "faq-wiatry-otoczenie"]
   },
   {
     "id": "magia-rozpraszanie",
@@ -165,7 +171,7 @@
     "refs": [
       { "src": "core", "page": 237, "from": "Rozpraszanie magii Jeśli", "to": "Używanie spaczenia" }
     ],
-    "see": ["walka-defensywa"]
+    "see": ["walka-defensywa", "faq-odpornosc-na-magie", "faq-rozpraszanie"]
   },
   {
     "id": "magia-spaczen-uzywanie",
@@ -189,7 +195,8 @@
     "summary": "**Elf** może poznać tyle Tradycji, ile **BSW** (SW 65 → 6 z 8). Nowy Talent Magia Tajemna dopiero po mistrzostwie w poprzedniej: **≥8 zaklęć** tej Tradycji i **≥20 Rozwinięć** jej Splatania. Każdy czarodziej może (głupio) uczyć się też **Mrocznej Tradycji**, jeśli znajdzie nauczyciela lub zakazaną księgę.",
     "refs": [
       { "src": "core", "page": 238, "from": "ŁĄCZENIE TRADYCJI", "to": "ZASADA OPCJONALNA: WIRY" }
-    ]
+    ],
+    "see": ["faq-czarodziej-tradycje", "faq-czarownica-talent", "faq-wiele-tradycji-chaosu"]
   },
   {
     "id": "magia-wiry-wiatrow",
@@ -200,7 +207,8 @@
     "summary": "Przed sceną (lub Rundą w niestabilnych miejscach: po potężnych czarach, przy portalach Chaosu, w pełnię **Morrslieba**) MG rzuca k10 – modyfikator do Rzucania i Splatania:\n\n| k10 | Mod. |\n|---|---|\n| 1 | −30 |\n| 2–3 | −10 |\n| 4–7 | 0 |\n| 8–9 | +10 |\n| 10 | +30 |\n\nZ Percepcją Magiczną: Łatwy (+40) Test Percepcji, by zauważyć zakłócenia.",
     "refs": [
       { "src": "core", "page": 238, "from": "ZASADA OPCJONALNA: WIRY WIATRÓW", "to": "LISTA ZAKLĘĆ" }
-    ]
+    ],
+    "see": ["faq-wiatry-otoczenie"]
   },
   {
     "id": "magia-dodatkowe-ps",
@@ -212,6 +220,7 @@
     "refs": [
       { "src": "core", "page": 238, "from": "Dodatkowe Poziomy Sukcesu", "to": "KSIĘGI ZAKLĘĆ" },
       { "src": "core", "page": 239, "from": "FORMAT OPISU ZAKLĘCIA" }
-    ]
+    ],
+    "see": ["faq-czary-tajemne-wiedzma", "faq-odpornosc-na-magie", "faq-nadmiarowe-ps", "faq-magiczne-zadlo", "faq-zaklecia-tradycji"]
   }
 ]
