@@ -4,7 +4,7 @@ import type { DataIndex, Entry, TierId } from "./types";
 export type Policy = "hierarchia" | "kanon";
 
 export const POLICY_LABEL: Record<Policy, string> = {
-  hierarchia: "Hierarchia: domowe › Pomoce › Pod Bronią/Wiatry Magii › podstawka › oficjalne › starsze edycje › fanowskie",
+  hierarchia: "Hierarchia: domowe › Pomoce › Pod Bronią/Wiatry Magii › podstawka › oficjalne › 5 edycja › starsze edycje › fanowskie",
   kanon: "Tylko kanon: fanowskie i domowe tylko, gdy brak oficjalnego wariantu"
 };
 
@@ -41,7 +41,7 @@ export function resolveTopic(
   }
   const scored = variants.map((v, i) => {
     const tier = entryTier(v, data);
-    // Wariant ze starszej edycji nigdy nie wypiera wariantu 4 ed. (też fanowskiego).
+    // Wariant z innej edycji (starszej lub 5.) nigdy nie wypiera wariantu 4 ed. (też fanowskiego).
     const old = editionOf(v, data) ? OLD_EDITION_PENALTY : 0;
     return { v, i, r: old + policyRank(tier, data.tiers[tier].rank, policy) };
   });

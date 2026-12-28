@@ -1,4 +1,4 @@
-export type TierId = "pomoce" | "rdzen-mod" | "rdzen" | "oficjalne" | "starsze" | "fan" | "przygoda" | "homebrew" | "kampania";
+export type TierId = "pomoce" | "rdzen-mod" | "rdzen" | "oficjalne" | "nowsze" | "starsze" | "fan" | "przygoda" | "homebrew" | "kampania";
 
 export interface Tier {
   rank: number;

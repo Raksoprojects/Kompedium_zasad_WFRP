@@ -74,4 +74,15 @@ describe("zakładki edycji i statystyk BN", () => {
     expect(resolveTopic([a, b], d, "hierarchia").id).toBe("b");
     expect(resolveTopic([a, b], d, "kanon").id).toBe("b");
   });
+  it("5 edycja stoi pod 4 ed., a nad 2 ed.", () => {
+    const d5 = {
+      sources: [...d.sources, { ...src("k5", "nowsze"), edition: "5ed" }],
+      tiers: { ...d.tiers, nowsze: { rank: 4.5 } }
+    } as unknown as DataIndex;
+    const v = (s: string) => ({ ...e(s, "talent"), id: s });
+    for (const p of ["hierarchia", "kanon"] as const) {
+      expect(resolveTopic([v("k2"), v("k5")], d5, p).id).toBe("k5");
+      expect(resolveTopic([v("k5"), v("core")], d5, p).id).toBe("core");
+    }
+  });
 });
