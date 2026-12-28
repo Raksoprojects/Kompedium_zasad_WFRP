@@ -23,7 +23,8 @@
       .slice(0, 180) ?? ""
   );
   const src = $derived(entry.refs?.[0]);
-  const srcShort = $derived(data.sources.find((s) => s.id === src?.src)?.short);
+  const srcInfo = $derived(data.sources.find((s) => s.id === src?.src));
+  const srcShort = $derived(srcInfo?.short);
 </script>
 
 <a class="card entry" class:superseded class:adv={adventure} href="#/e/{entry.id}">
@@ -38,7 +39,7 @@
     {#if tier !== "starsze"}<TierBadge {tier} />{/if}
     {#if edition && sectionOf(entry, data) !== "4ed"}<span class="chip warn" title={editionNote(entry, edition)}>{edition}</span>{/if}
     {#if entry.kind && entry.kind !== "zasada"}<span class="chip kind">{data.taxonomy.kinds[entry.kind]}</span>{/if}
-    {#if srcShort}<span class="muted small">{srcShort}{edition ? ` (${edition})` : ""}{src?.page ? ` s. ${src.page}` : ""}</span>{/if}
+    {#if srcShort}<span class="muted small">{srcShort}{edition ? ` (${edition})` : ""}{src?.page && srcInfo?.file ? ` s. ${src.page}` : ""}</span>{/if}
     {#if compact && cat}<span class="chip">{cat.icon} {cat.label}</span>{/if}
     {#if entry.status === "opcjonalne"}<span class="chip">opcjonalne</span>{/if}
     {#if variants > 1}<span class="chip" title="Warianty tej zasady">⚖️ {variants}</span>{/if}

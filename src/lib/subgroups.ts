@@ -30,3 +30,16 @@ export function parsePath(path: string, data: Pick<DataIndex, "subgroups">): { c
   }
   return { cat, chain };
 }
+
+/** Dane z dołączonymi wpisami kampanii; wpisy spoza podgrup trafiają do „Pozostałych” (jak robi to build). */
+export function withPrivate(data: DataIndex, extra: Entry[]): DataIndex {
+  const subgroups = { ...data.subgroups };
+  for (const [cat, list] of Object.entries(subgroups)) {
+    const named = list.filter((s) => !s.ids);
+    const rest = extra.filter((e) => e.category === cat && !named.some((s) => inSubgroup(e, s))).map((e) => e.id);
+    if (!rest.length) continue;
+    const old = list.find((s) => s.ids);
+    subgroups[cat] = [...named, { id: "pozostale", label: "Pozostałe", ids: [...(old?.ids ?? []), ...rest] }];
+  }
+  return { ...data, subgroups, entries: [...data.entries, ...extra] };
+}

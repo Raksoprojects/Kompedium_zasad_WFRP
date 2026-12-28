@@ -6,7 +6,7 @@ import { buildLinker, type Linker } from "./autolink";
 import { HISTORY_MAX, normHash, pushHistory, stepBack, stepForward, type NavStacks } from "./history";
 import { resolveTopic, type Policy } from "./resolve";
 import { buildEntryIndex, buildFullTextIndex, type EntryDoc, type SectionDoc } from "./search";
-import { parsePath } from "./subgroups";
+import { parsePath, withPrivate } from "./subgroups";
 import { syncState, type SyncConfig } from "./sync";
 import type { DataIndex, Entry, FullTextSection, OriginalPart } from "./types";
 
@@ -153,13 +153,8 @@ export async function loadData(): Promise<void> {
     const res = await fetch(`${BASE}data/index.json`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = (await res.json()) as DataIndex;
-    byIdMap = new Map(data.entries.map((e) => [e.id, e]));
-    linker = buildLinker(data);
-    app.data = data;
-    void buildEntryIndex(data).then((ix) => {
-      entryIndex = ix;
-      app.searchReady = true;
-    });
+    publicData = data;
+    void useData(data);
     await restoreKey();
   } catch (e) {
     app.error = `Nie udało się wczytać danych: ${(e as Error).message}`;
@@ -242,8 +237,28 @@ async function restoreKey(): Promise<void> {
   if (k && (await verifyKey(k, app.data.crypto))) {
     key = k;
     app.unlocked = true;
+    void mergePrivate();
     void runSync();
   }
+}
+
+// Wpisy z notatek kampanii (zaszyfrowane) dołączają do indeksu dopiero po odblokowaniu.
+let publicData: DataIndex | null = null;
+function useData(data: DataIndex): Promise<void> {
+  byIdMap = new Map(data.entries.map((e) => [e.id, e]));
+  linker = buildLinker(data);
+  app.data = data;
+  return buildEntryIndex(data).then((ix) => {
+    // W trakcie budowy dane mogły się zmienić (odblokowanie, blokada).
+    if (byIdMap.size !== data.entries.length) return;
+    entryIndex = ix;
+    app.searchReady = true;
+  });
+}
+async function mergePrivate(): Promise<void> {
+  const extra = await bundle<Entry[]>("mg").catch(() => null);
+  if (!extra?.length || !publicData || !app.unlocked) return;
+  await useData(withPrivate(publicData, extra));
 }
 
 export async function unlock(pass: string, remember: boolean): Promise<boolean> {
@@ -254,6 +269,7 @@ export async function unlock(pass: string, remember: boolean): Promise<boolean> 
   key = k;
   app.unlocked = true;
   if (remember) await storeKey(k);
+  void mergePrivate();
   void runSync();
   return true;
 }
@@ -262,6 +278,7 @@ export async function lock(): Promise<void> {
   key = null;
   app.unlocked = false;
   bundleCache.clear();
+  if (publicData) void useData(publicData);
   await storeKey(null);
 }
 

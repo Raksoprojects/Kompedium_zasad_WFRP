@@ -11,7 +11,7 @@ export const POLICY_LABEL: Record<Policy, string> = {
 /** Dodatek do rangi wpisów spoza 4 ed.: zawsze za wszystkimi wpisami 4 ed. */
 export const OLD_EDITION_PENALTY = 1000;
 
-const NON_CANON: TierId[] = ["fan", "przygoda", "homebrew"];
+const NON_CANON: TierId[] = ["fan", "przygoda", "homebrew", "kampania"];
 
 /** Poziom źródła wpisu: homebrew dla zasad domowych, inaczej poziom pierwszego źródła. */
 export function entryTier(e: Entry, data: Pick<DataIndex, "sources">): TierId {

@@ -7,7 +7,8 @@
     "starsze": { "rank": 5, "label": "Starsze edycje (1–2 ed.)", "canon": true },
     "fan": { "rank": 6, "label": "Fanowskie", "canon": false },
     "przygoda": { "rank": 7, "label": "Przygody", "canon": false },
-    "homebrew": { "rank": 0, "label": "Homebrew [dom]", "canon": false }
+    "homebrew": { "rank": 0, "label": "Homebrew [dom]", "canon": false },
+    "kampania": { "rank": 8, "label": "Moja kampania", "canon": false }
   },
   "sources": [
     { "id": "core", "title": "Warhammer – Ponury Świat Niebezpiecznych Przygód", "short": "Podstawka", "edition": "4ed", "tier": "rdzen", "lang": "pl", "cache": "4ed-pl-warhammer-4ed-ponury-swiat-niebezpiecznych-przygod", "file": "4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf" },
@@ -120,7 +121,11 @@
     { "id": "grimuar1", "title": "Grimuar (1 ed.)", "short": "Grimuar 1ed", "edition": "1ed", "tier": "starsze", "lang": "pl", "cache": "1ed-warhammer-wfrp-grimuar", "pageOffset": -1, "file": "1ed/Warhammer WFRP Grimuar.pdf" },
     { "id": "bohaterowie1", "title": "Galeria Bohaterów", "short": "Galeria Bohaterów", "edition": "1ed", "tier": "starsze", "lang": "pl", "cache": "1ed-warhammer-wfrp-galeria-bohaterow", "pageOffset": -1, "file": "1ed/Warhammer WFRP - Galeria Bohaterów.pdf" },
     { "id": "potepieniec1", "title": "Potępieniec", "short": "Potępieniec", "edition": "1ed", "tier": "przygoda", "lang": "pl", "cache": "1ed-warhammer-wfrp-potepieniec", "pageOffset": 0, "file": "1ed/Warhammer WFRP - Potępieniec.pdf", "campaign": "Potępieniec" },
-    { "id": "drachenfels1", "title": "Zamek Drachenfels", "short": "Zamek Drachenfels", "edition": "1ed", "tier": "przygoda", "lang": "pl", "cache": "1ed-warhammer-wfrp-zamek-drachenfels", "pageOffset": 0, "file": "1ed/Warhammer WFRP - Zamek Drachenfels.pdf", "campaign": "Zamek Drachenfels" }
+    { "id": "drachenfels1", "title": "Zamek Drachenfels", "short": "Zamek Drachenfels", "edition": "1ed", "tier": "przygoda", "lang": "pl", "cache": "1ed-warhammer-wfrp-zamek-drachenfels", "pageOffset": 0, "file": "1ed/Warhammer WFRP - Zamek Drachenfels.pdf", "campaign": "Zamek Drachenfels" },
+    { "id": "mapa7", "title": "The Old World – mapa w 7 kolorach", "short": "Mapa Starego Świata", "edition": "fan", "tier": "fan", "lang": "en" },
+    { "id": "mg-tt", "title": "Notatki kampanii: Tysiąc Tronów", "short": "Notatki MG: Tysiąc Tronów", "edition": "dom", "tier": "kampania", "lang": "pl", "campaign": "Tysiąc Tronów" },
+    { "id": "mg-ww", "title": "Notatki kampanii: Wewnętrzny Wróg", "short": "Notatki: Wewnętrzny Wróg", "edition": "dom", "tier": "kampania", "lang": "pl", "campaign": "Wewnętrzny Wróg" },
+    { "id": "mg-skarb", "title": "Notatki kampanii: Skarb", "short": "Notatki MG: Skarb", "edition": "dom", "tier": "kampania", "lang": "pl", "campaign": "Skarb" }
   ],
   "_pominiete": {
     "4ed/Liber Fanatica/Magia i Nauka, i Alchemia.pdf": "Angielski oryginał Liber Fanatica IV: The Academic’s Handbook – opracowany jako polski Podręcznik Akademika (akademik), ten plik jest jego oryginałem (pole original).",

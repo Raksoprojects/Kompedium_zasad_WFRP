@@ -42,8 +42,16 @@ const entries = readdirSync(join(DATA, "entries"))
   .sort()
   .flatMap((f) => readJson(join(DATA, "entries", f)).map((e) => ({ ...e, _file: f })));
 
+// Wpisy z prywatnych notatek kampanii: walidowane jak reszta, ale publikowane tylko w zaszyfrowanym pliku.
+const PRIVATE_DIR = join(ROOT, "Sources", "wpisy-mg");
+const privateEntries = existsSync(PRIVATE_DIR)
+  ? readdirSync(PRIVATE_DIR).filter((f) => f.endsWith(".json")).sort()
+      .flatMap((f) => readJson(join(PRIVATE_DIR, f)).map((e) => ({ ...e, _file: `wpisy-mg/${f}` })))
+  : [];
+const allEntries = [...entries, ...privateEntries];
+
 const normalizeTags = tagNormalizer(tagDict);
-for (const e of entries) {
+for (const e of allEntries) {
   if (new Set(e.tags ?? []).size !== (e.tags ?? []).length) fail(`${e._file} › ${e.id}: powtórzony tag`);
   e.tags = normalizeTags(e);
 }
@@ -80,7 +88,7 @@ const seen = new Set();
 for (const s of sources) if (!tiers[s.tier]) fail(`źródło ${s.id}: nieznany tier ${s.tier}`);
 for (const p of places) if (p.parent && !placeIds.has(p.parent)) fail(`miejsce ${p.id}: brak rodzica ${p.parent}`);
 for (const g of groups) if (g.parent && !groupIds.has(g.parent)) fail(`grupa ${g.id}: brak rodzica ${g.parent}`);
-for (const e of entries) {
+for (const e of allEntries) {
   const where = `${e._file} › ${e.id}`;
   if (!e.id || !e.title || !e.category) fail(`${where}: wymagane id, title, category`);
   if (seen.has(e.id)) fail(`${where}: zduplikowane id`);
@@ -103,7 +111,14 @@ for (const e of entries) {
   const srcTier = srcById.get(e.refs?.[0]?.src)?.tier;
   if (srcTier === "przygoda" && e.spoiler === undefined) fail(`${where}: wpis z przygody – ustaw "spoiler": true/false`);
 }
-for (const e of entries) for (const id of e.see ?? []) if (!seen.has(id)) warn.push(`${e.id}: odnośnik do nieistniejącego ${id}`);
+for (const e of allEntries) for (const id of e.see ?? []) if (!seen.has(id)) warn.push(`${e.id}: odnośnik do nieistniejącego ${id}`);
+// Jawny wpis nie może zdradzać zaszyfrowanego ani opierać się na prywatnym źródle.
+const privateIds = new Set(privateEntries.map((e) => e.id));
+for (const e of entries) {
+  for (const id of e.see ?? []) if (privateIds.has(id)) fail(`${e._file} › ${e.id}: jawny wpis odsyła do zaszyfrowanego ${id}`);
+  for (const r of e.refs ?? []) if (srcById.get(r.src)?.tier === "kampania") fail(`${e._file} › ${e.id}: jawny wpis z prywatnego źródła ${r.src}`);
+}
+for (const e of privateEntries) if (e.topic) fail(`${e._file} › ${e.id}: zaszyfrowany wpis nie może mieć tematu (topic)`);
 
 // Podgrupy menu: znane kategorie, formy i tagi, a każda podgrupa coś zawiera.
 function checkSubgroups(cat, list, pool) {
@@ -149,7 +164,7 @@ const reviewIds = new Set();
 for (const i of review.flatMap((g) => g.items)) {
   if (reviewIds.has(i.id)) fail(`review.json: zduplikowane id ${i.id}`);
   reviewIds.add(i.id);
-  for (const id of i.refs) if (!seen.has(id)) fail(`review.json › ${i.id}: nieznany wpis ${id}`);
+  for (const id of i.refs) if (!seen.has(id) || privateIds.has(id)) fail(`review.json › ${i.id}: nieznany albo zaszyfrowany wpis ${id}`);
 }
 // Odpowiedzi znalezione w źródłach 4 ed. i decyzjach użytkownika; bez "settled" to tylko podpowiedź.
 const reviewAnswers = readJson(join(DATA, "review-answers.json"));
@@ -182,6 +197,7 @@ const entryOriginals = {}; // kategoria -> { entryId: [{src,page,pageEnd,text}] 
 if (haveCache) {
   for (const e of entries) {
     for (const r of e.refs ?? []) {
+      if (!srcById.get(r.src)?.cache) continue; // mapa albo notatki: bez tekstu oryginału
       const book = raw(r.src);
       if (!book) { warn.push(`${e.id}: brak cache dla ${r.src} (uruchom tools/extract.py)`); continue; }
       const first = indexOf(r.src, r.page);
@@ -301,6 +317,21 @@ async function main() {
       if (sameKey && oldHashes[name] === h && existsSync(join(OUT, "orig", name))) continue;
       writeFileSync(join(OUT, "orig", name), await seal(key, ft));
       sealed++;
+    }
+    // Wpisy kampanii: jeden plik, dołączany do indeksu po odblokowaniu.
+    if (privateEntries.length) {
+      const data = privateEntries.map(({ _file, ...e }) => e);
+      const h = createHash("sha256").update(JSON.stringify(data)).digest("hex");
+      hashes["mg.bin"] = h;
+      files.mg = "mg.bin";
+      if (!(sameKey && oldHashes["mg.bin"] === h && existsSync(join(OUT, "orig", "mg.bin")))) {
+        writeFileSync(join(OUT, "orig", "mg.bin"), await seal(key, data));
+        sealed++;
+      }
+      console.log(`Wpisy kampanii (zaszyfrowane): ${data.length}.`);
+    } else if (cryptoMeta.files?.mg) {
+      // Brak lokalnych notatek (np. świeży klon) – zostaw poprzedni plik.
+      files.mg = cryptoMeta.files.mg;
     }
     for (const f of readdirSync(join(OUT, "orig"))) if (!Object.values(files).includes(f)) rmSync(join(OUT, "orig", f));
     cryptoMeta.files = files;

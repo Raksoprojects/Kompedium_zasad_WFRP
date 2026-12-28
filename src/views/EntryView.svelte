@@ -168,8 +168,8 @@
         {@const s = srcOf(r)}
         <li>
           {#if s}<TierBadge tier={s.tier} />{/if}
-          <b>{s?.title ?? r.src}</b>{s ? `, ${s.edition.replace(/^(\d)ed$/, "$1 ed.")}` : ""}, {pages(r)}
-          <div class="muted small path">Sources/{s?.file}</div>
+          <b>{s?.title ?? r.src}</b>{s ? `, ${s.edition.replace(/^(\d)ed$/, "$1 ed.")}` : ""}{s && !s.file ? "" : `, ${pages(r)}`}
+          {#if s?.file}<div class="muted small path">Sources/{s.file}</div>{/if}
         </li>
       {:else}
         <li class="muted">Zasada domowa – bez źródła w podręcznikach.</li>
