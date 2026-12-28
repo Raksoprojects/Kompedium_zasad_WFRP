@@ -6,7 +6,7 @@ Wpisz odpowiedź po „Twoja odpowiedź:” (może mieć kilka linii) albo posta
 Resztę pliku odtwarza `npm run data`; Twoje odpowiedzi i krzyżyki zostają zachowane.
 Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojawiają.
 
-## Czeka na Ciebie (92)
+## Czeka na Ciebie (93)
 
 ### Decyzje ogólne (6)
 
@@ -48,7 +48,7 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `wfrp1-stworzenia` – Stworzenia z podręcznika 1. edycji: Inicjatywa i Zwinność = I−10, Zręczność −5, Siła i Wytrzymałość ×10, Żywotność według wzoru 4 ed.
   - Twoja odpowiedź:
 
-### Magia, rytuały i przedmioty (9)
+### Magia, rytuały i przedmioty (10)
 
 - [ ] `rytualy` – Tworzenie rytuałów: poziom Profesji zamiast cechy Magia, ±2 poziomu mocy to ±5 PZ, miesiąc badań to 1 Zajęcie, twórca nie płaci PD. – Tworzenie własnych rytuałów – koncept i formuła (`magia2-tworzenie-rytualow`); Tworzenie rytuałów – etapy badań, próba odprawienia, zapis (`magia2-tworzenie-rytualow-badania`); Tworzenie rytuałów – tabela Wyników badań (k100) (`magia2-tworzenie-rytualow-wyniki`); Tworzenie rytuałów – tabele Składników, Konsekwencji i Właściwości (`magia2-tworzenie-rytualow-skladniki`)
   - Podpowiedź: Wiatry Magii (s. 27) pozwalają MG dowolnie wymyślać rytuały, ale nie podają liczb. Oficjalne rytuały mają zwykle PZ 32–90, fanowskie z Grimuaru 8–48.
@@ -69,6 +69,8 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `akademik-magia` – Podręcznik Akademika: 3 punkty sympatii dają +1 PS. Kontrzaklęcia odejmują 2, 4 albo 6 PS zamiast k10, 2k10 albo 3k10. Składnik za 50 ZK kosztuje 5 ZK (w kampanii 15 ZK). – Magia otoczenia – składniki i prawa sympatii (Zarażenia, Podobieństwa, Imion), linie mocy, badania (`akademik-magia-otoczenia`); Wyssanie (kontrzaklęcie, Podręcznik Akademika) (`zaklecie-akademik-wyssanie`)
   - Twoja odpowiedź:
 - [ ] `we-isha` – Zaklęcia Ishy zapisano jako Cuda, bez PZ. – Zasady religii Leśnych Elfów (2 ed.): talenty Wyznawca i Bran-wa-shin, aury świętych polan, kapłani Asrai, Tradycja Ishy (zaklęcia), szał Dzikiego Gonu (`we-zasady-religii`)
+  - Twoja odpowiedź:
+- [ ] `we-gospodarka` – Leśne elfy: nóż myśliwski +BS+3 i Szybki. Pancerz z szybkiej stali: połowa Obciążenia i połowa kar. Owoc aoilym i elfie wino dają ludziom na pewien czas Talent Percepcja Magiczna. Zmiana kindredu kosztuje 100 PD, jak w 2 ed. – Gospodarka, stroje, broń i jedzenie Leśnych Elfów (opis; zasady barteru, broni, szybkiej stali, owocu aoilym i elfiego wina) (`lore-we-gospodarka`); Kindredy, kithbandy i kinbandy Leśnych Elfów – czternaście kindredów (przynależność, próby, profesje i talenty) (`lore-we-kindredy`)
   - Twoja odpowiedź:
 - [ ] `zszyte-cialo` – Rytuał „Zszyte ciało” z dodatku do Tysiąca Tronów (2 ed., poziom mocy 14, 100 PD) nie ma ustalonego PZ w 4 ed. – Zszyte ciało – rytuał przyszycia obcej kończyny (z 2 ed.) (`tte2-zszyte-cialo`)
   - Podpowiedź: Rytuały z 2 ed. o podobnym poziomie mocy (Uwolnienie duszy śniącego, Transmutacja) dostały PZ 8, a Ciało ze złota 10–22. Ognista zemsta z podobnego poziomu mocy ma PZ 16. Propozycja: PZ 16.
