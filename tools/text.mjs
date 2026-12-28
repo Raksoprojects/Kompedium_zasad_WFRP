@@ -28,12 +28,19 @@ export function stripFurniture(text) {
 const looksLikeHeading = (l) =>
   l.length > 0 && l.length <= 48 && !SENTENCE_END.test(l) && /^[A-ZĄĆĘŁŃÓŚŹŻ0-9•]/.test(l) && !/[,]$/.test(l);
 
+/** Znaki prywatne fontów (punktory ze starych PDF-ów) i wielka polska litera w środku słowa po OCR. */
+export function fixGlyphs(text) {
+  return text
+    .replace(/[\uE000-\uF8FF]/g, "•")
+    .replace(/(?<=\p{Ll})[ĄĆĘŁŃÓŚŹŻ](?=\p{Ll}|[ĄĆĘŁŃÓŚŹŻ]?(?!\p{L}))/gu, (c) => c.toLowerCase());
+}
+
 /**
  * Skleja wiersze w akapity. Nowy akapit: po kropce/dwukropku na końcu wiersza,
  * przed punktorem, przed i po krótkim wierszu wyglądającym jak nagłówek.
  */
 export function reflow(text) {
-  const lines = stripHeaders(text).split("\n").map((l) => l.trim()).filter(Boolean);
+  const lines = stripHeaders(fixGlyphs(text)).split("\n").map((l) => l.trim()).filter(Boolean);
   const out = [];
   let buf = "";
   const flush = () => { if (buf) out.push(buf); buf = ""; };

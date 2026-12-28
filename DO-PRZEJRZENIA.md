@@ -6,9 +6,9 @@ Wpisz odpowiedź po „Twoja odpowiedź:” (może mieć kilka linii) albo posta
 Resztę pliku odtwarza `npm run data`; Twoje odpowiedzi i krzyżyki zostają zachowane.
 Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojawiają.
 
-## Czeka na Ciebie (91)
+## Czeka na Ciebie (92)
 
-### Decyzje ogólne (5)
+### Decyzje ogólne (6)
 
 - [ ] `luskowa` – Zbroja łuskowa: cena w kampanii dobrana między kolczugą a płytą (kaftan 20 ZK). Nieruchomości: kupno ×0,75, czynsz ×2 (w kampanii). Zboża przy założeniu, że ćwiertnia to 200 kg. – Zbroja łuskowa (Zbrojownia) (`zbroj2-zbroja-luskowa`); Ziemia i nieruchomości – cennik (Zbrojownia) (`zbroj2-cennik-nieruchomosci`)
   - Podpowiedź: Nieruchomości rozstrzygnięte: obowiązuje Twój cennik (prosty dom 120 ZK, dom rzemieślnika 320 ZK, kamienica 3600 ZK). Punkty Pancerza łuski też potwierdzone. Do decyzji zostają: cena łuski w kampanii i ćwiertnia zboża jako 200 kg, której 4 ed. nie podaje.
@@ -23,17 +23,16 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `we-profesje` – Siedem profesji leśnych elfów z 2 ed. ma odpowiednik w dodatkach do 4 ed., więc wpisy zawierają tylko opis i odesłanie. Dzikin nie ma odpowiednika: jeden etap, Brąz 2. – Śpiewające Ostrze (profesja zaawansowana, 2 ed.) (`profesja-we-spiewajace-ostrze`); Służka / Szafarz (profesja podstawowa, 2 ed.) (`profesja-we-sluzka-szafarz`); Śpiewak Zaklęć (profesja zaawansowana, 2 ed.) (`profesja-we-spiewak-zaklec`); Tkacz Zaklęć (profesja zaawansowana, 2 ed.) (`profesja-we-tkacz-zaklec`); Śpiewak Drzew (profesja zaawansowana, 2 ed.) (`profesja-we-spiewak-drzew`); Tancerz Wojny (profesja zaawansowana, 2 ed.) (`profesja-we-tancerz-wojny`); Jeździec Wojennego Jastrzębia (profesja zaawansowana, 2 ed.) (`profesja-we-jezdziec-jastrzebia`)
   - Podpowiedź: Siedem profesji rozstrzygnięte: pierwszeństwo ma wersja z 4 ed. Do decyzji zostaje tylko Dzikin (jeden etap, Brąz 2).
   - Twoja odpowiedź:
+- [ ] `akcenty` – Akcenty prowincji: tabela z materiałów fanowskich ma modyfikatory +10 i +30, których 4 ed. nie używa jako poziomów Trudności. Zostały jak w źródle. – Dialekty reikspielu – akcenty prowincji i Test zrozumienia (`akcenty-dialekty-reikspielu`)
+  - Twoja odpowiedź:
 
-### Stworzenia i BN: Żywotność, Rozmiar, Ataki (9)
+### Stworzenia i BN: Żywotność, Rozmiar, Ataki (8)
 
 - [ ] `xathrodox` – Xathrodox: Rozmiar Monstrualny, Żyw 144 (2 ed.: 46). – Xathrodox Krwawy Obdzieracz – profil (`nuln2-bn-xathrodox-profil`)
   - Podpowiedź: Żywotność 144 zgadza się ze wzorem dla Monstrualnego. Krwiopijca, też wielki demon Khorne’a, ma u nas Rozmiar Wielki; wtedy Xathrodox miałby 72.
   - Twoja odpowiedź:
 - [ ] `demon-czerepu` – Demon z mosiężnego czerepu: Rozmiar Duży, Żyw 40 (2 ed.: 17). – Demon z mosiężnego czerepu (wielki krwiopuszcz) (`middenheim2-demon-czerepu`)
   - Podpowiedź: Żywotność zgadza się ze wzorem. Rozmiaru Duży nie potwierdza żadne źródło 4 ed.
-  - Twoja odpowiedź:
-- [ ] `tt2-bn` – Tysiąc Tronów: Biczownik bagienny Wt 20 i Twardziel (2 ed.: Odp 12), Bestia Ruprechta Żyw 32 (20), Golphus i Tobias Żyw 25 (18 i 19), Orlock Rozmiar Średni mimo 2,5 m, Umiejętności Theodory do 114. – Biczownik bagienny (`tt2-stworzenie-biczownik`); Bestia Ruprechta (ślimaczy potwór Nurgla) (`tt2-stworzenie-bestia-ruprechta`); Golphus Drabben – profil (`tt2-profil-golphus-drabben`); Tobias (Jan Vanderpeer) – profil (`tt2-profil-tobias`); Szalony Orlock – profil (`tt2-profil-szalony-orlock`); Baronowa Theodora Margrave – profil (`tt2-profil-theodora-margrave`)
-  - Podpowiedź: Bestia Ruprechta wielkości konia to Duży (podstawka, s. 340), a Żywotności zgadzają się ze wzorem. Do decyzji zostaje Orlock: Średni mimo 2,5 m wzrostu.
   - Twoja odpowiedź:
 - [ ] `maciora` – Wielka Maciora: Rozmiar Duży. Szary Człowiek: −20 do rzutu na Rany Krytyczne. – Wielka Maciora – profil (`baronia2-profil-wielka-maciora`); Szary Człowiek (istota z bagien) (`baronia2-szary-czlowiek`)
   - Twoja odpowiedź:
@@ -49,7 +48,7 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `wfrp1-stworzenia` – Stworzenia z podręcznika 1. edycji: Inicjatywa i Zwinność = I−10, Zręczność −5, Siła i Wytrzymałość ×10, Żywotność według wzoru 4 ed.
   - Twoja odpowiedź:
 
-### Magia, rytuały i przedmioty (8)
+### Magia, rytuały i przedmioty (9)
 
 - [ ] `rytualy` – Tworzenie rytuałów: poziom Profesji zamiast cechy Magia, ±2 poziomu mocy to ±5 PZ, miesiąc badań to 1 Zajęcie, twórca nie płaci PD. – Tworzenie własnych rytuałów – koncept i formuła (`magia2-tworzenie-rytualow`); Tworzenie rytuałów – etapy badań, próba odprawienia, zapis (`magia2-tworzenie-rytualow-badania`); Tworzenie rytuałów – tabela Wyników badań (k100) (`magia2-tworzenie-rytualow-wyniki`); Tworzenie rytuałów – tabele Składników, Konsekwencji i Właściwości (`magia2-tworzenie-rytualow-skladniki`)
   - Podpowiedź: Wiatry Magii (s. 27) pozwalają MG dowolnie wymyślać rytuały, ale nie podają liczb. Oficjalne rytuały mają zwykle PZ 32–90, fanowskie z Grimuaru 8–48.
@@ -70,6 +69,9 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `akademik-magia` – Podręcznik Akademika: 3 punkty sympatii dają +1 PS. Kontrzaklęcia odejmują 2, 4 albo 6 PS zamiast k10, 2k10 albo 3k10. Składnik za 50 ZK kosztuje 5 ZK (w kampanii 15 ZK). – Magia otoczenia – składniki i prawa sympatii (Zarażenia, Podobieństwa, Imion), linie mocy, badania (`akademik-magia-otoczenia`); Wyssanie (kontrzaklęcie, Podręcznik Akademika) (`zaklecie-akademik-wyssanie`)
   - Twoja odpowiedź:
 - [ ] `we-isha` – Zaklęcia Ishy zapisano jako Cuda, bez PZ. – Zasady religii Leśnych Elfów (2 ed.): talenty Wyznawca i Bran-wa-shin, aury świętych polan, kapłani Asrai, Tradycja Ishy (zaklęcia), szał Dzikiego Gonu (`we-zasady-religii`)
+  - Twoja odpowiedź:
+- [ ] `zszyte-cialo` – Rytuał „Zszyte ciało” z dodatku do Tysiąca Tronów (2 ed., poziom mocy 14, 100 PD) nie ma ustalonego PZ w 4 ed. – Zszyte ciało – rytuał przyszycia obcej kończyny (z 2 ed.) (`tte2-zszyte-cialo`)
+  - Podpowiedź: Rytuały z 2 ed. o podobnym poziomie mocy (Uwolnienie duszy śniącego, Transmutacja) dostały PZ 8, a Ciało ze złota 10–22. Ognista zemsta z podobnego poziomu mocy ma PZ 16. Propozycja: PZ 16.
   - Twoja odpowiedź:
 
 ### Religia, zdrowie i umysł (5)
@@ -232,7 +234,7 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
 - [ ] `wpis:wfrp1-przypadlosc-zarlocznosc` – Tabela ułożona przy konwersji. – Żarłoczność (Przypadłość, 1 ed.) (`wfrp1-przypadlosc-zarlocznosc`)
   - Twoja odpowiedź:
 
-## Ma już odpowiedź (23)
+## Ma już odpowiedź (24)
 
 ### Decyzje ogólne (4)
 
@@ -249,7 +251,7 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
   - Odpowiedź: 4 ed. ma cechę stworzeń Wyszkolony (podstawka, s. 343) i Zajęcie Tresura, a Nacje Ludzkości profesję Poskramiacz Bestii. Sztuczki z Liber Fanatica zostają opcją.
   - Twoja odpowiedź:
 
-### Stworzenia i BN: Żywotność, Rozmiar, Ataki (6)
+### Stworzenia i BN: Żywotność, Rozmiar, Ataki (7)
 
 - [ ] `blyszczak` – Błyszczak: Wt 34, Twardziel 3, Żyw 17 (2 ed.: 16). – Błyszczak (`noc2-blyszczak`)
   - Odpowiedź: Według Twojej zasady: brak Siły Woli, więc Bonus z Siły liczy się dwa razy, a resztę daje Twardziel. 2×3 + 2 + 3×3 = 17.
@@ -265,6 +267,9 @@ Odhaczenia w aplikacji (zakładka Do przejrzenia) są osobne i tu się nie pojaw
   - Twoja odpowiedź:
 - [ ] `arcylicz-bn` – Karitamen: Twardziel ×2, Żyw 32 (2 ed.: 41). Ofiarowani: Wt +10 i Twardziel, Żyw 18 (24). Ushabti: Żyw 64 (24). – Karitamen Skarabeusz Śmierci – profil (`arcylicz2-karitamen-skarabeusz-smierci-profil`); Ofiarowani – rój duchów ofiar (`arcylicz2-ofiarowani`); Ushabti – ożywiony posąg bóstwa (`arcylicz2-ushabti`)
   - Odpowiedź: Żywotność zgadza się ze wzorem 4 ed., a braki uzupełnia Twardziel i podniesiona Wytrzymałość, jak pozwoliła Twoja zasada przy Błyszczaku.
+  - Twoja odpowiedź:
+- [ ] `tt2-bn` – Tysiąc Tronów: Biczownik bagienny Wt 20 i Twardziel (2 ed.: Odp 12), Bestia Ruprechta Żyw 32 (20), Golphus i Tobias Żyw 25 (18 i 19), Orlock Rozmiar Średni mimo 2,5 m, Umiejętności Theodory do 114. – Biczownik bagienny (`tt2-stworzenie-biczownik`); Bestia Ruprechta (ślimaczy potwór Nurgla) (`tt2-stworzenie-bestia-ruprechta`); Golphus Drabben – profil (`tt2-profil-golphus-drabben`); Tobias (Jan Vanderpeer) – profil (`tt2-profil-tobias`); Szalony Orlock – profil (`tt2-profil-szalony-orlock`); Baronowa Theodora Margrave – profil (`tt2-profil-theodora-margrave`)
+  - Odpowiedź: Bestia Ruprechta wielkości konia to Duży (podstawka, s. 340), a Żywotności zgadzają się ze wzorem. Orlock ma w Twoich statystykach kampanii Rozmiar Duży, więc profil z książki też dostał Duży i Żyw 46.
   - Twoja odpowiedź:
 - [ ] `ranulf` – Ojciec Ranulf: kara −15. Trzy Ataki BN zapisano jako +5 Broni Białej i Wściekły Atak 1. – Ojciec Odo jako pomiot Chaosu (`middenheim2-odo-pomiot`); Ojciec Ranulf – kapłan Ulryka (`middenheim2-ranulf`); Ojciec Ranulf – profil (`middenheim2-p-ranulf`)
   - Odpowiedź: Według Twoich zasad: kilka Ataków to Talent albo wyższa Broń Biała, a zaokrąglenie jest do 5. Kara poprawiona na −15.
