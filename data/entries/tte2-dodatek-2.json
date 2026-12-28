@@ -1,0 +1,252 @@
+[
+  {
+    "id": "tte2-dolina-nekrarchy",
+    "title": "Dolina Nekrarchy – dojście i mapa (poboczny wątek Rozdziału VI)",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["kampania", "wampiry"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "summary": "Laboratorium lorda de Troisa stoi na dnie głębokiego leśnego wąwozu **na południowy wschód od Wolfenburga**, 10 godzin marszu. Korony drzew zasłaniają je ze wszystkich stron prócz góry; znaleźć je da się tylko tropem Zwiastunów. Wątek jest nieobowiązkowy.\n\n**Wejście:** jedyna łatwa droga to stroma, błotnista **pochylnia**; ściany wąwozu: Problematyczny (−10) Test Wspinaczki. U jej stóp mała drużyna zatrzyma wielu wrogów (widzi to Wiedza (Wojna) albo Coriael).\n\n**Miejsca:** A pochylnia, B punkt widokowy zachodni (widać wieżę i obóz Zwiastunów), C wschodni (wieża i jaskinia ghuli), D jaskinia ghuli, E obóz Zwiastunów, F wieża z fosą. Wieżę widać z całego dna; po resztę trzeba szukać. Obwód ponad 1,6 km.\n\n**Marsz przez dolinę:** 2 rzuty na tabelę spotkań w drodze do znanego miejsca, 3 przy szukaniu (potem drużyna znajduje D albo E).\n\n**Kto kiedy wraca** (godziny po sztuce)\n- **do 15:** prawdziwych Zwiastunów z Wolfenburga jeszcze nie ma. Drużyna z Coriaelem dociera po 10 godzinach, o świcie.\n- **od 15:** Zwiastuni śpią w obozie, Nieumierający czuwają i pamiętają BG.\n- **od 28:** wraca de Trois na padlinożercy (lot trwa 6 godzin, ale dzień przeczekał w jaskini).",
+    "refs": [
+      { "src": "tte2", "page": 48, "pageEnd": 49 }
+    ],
+    "see": ["tte2-dolina-spotkania", "tte2-ghule-jaskinia", "tte2-oboz-zwiastunow", "tte2-wieza-wspinaczka", "tte2-wieza-zejscie", "tte2-wielki-final", "tte2-interludium-2"]
+  },
+  {
+    "id": "tte2-dolina-spotkania",
+    "title": "Dolina Nekrarchy – spotkania (k10)",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": true,
+    "tags": ["las", "nekromancja", "potwory"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "summary": "| k10 | Co się dzieje |\n|---|---|\n| 1 | **Potwór** (k5): 1 *grzybostwór* z mchu, grzybni i gnijących konarów; 2 *samiec alfa pajęczego ogra* (+5 S i Wt); 3 *trawiasty pagórek* z jabłonią, otoczony **mogilną trawą** (Test Percepcji, potem Problematyczny (−10) Test Wiedzy (Nauka)); 4 banda k5+3 **chyżych dłoni**, które myślą i zastawiają sidła; 5 k5 ghuli na łowach |\n| 2 | **Skamieniały las:** wszystko popielate, tylko z drzew sączy się słodka czerwona żywica. Dotyk działa jak ciężkie odmrożenie |\n| 3 | **Las skórzanego jedwabiu:** sieci khemryjskiego pająka tkacza. Karmiony krwią daje nić, z której tka się sztuczną skórę. Niegroźny; obejście to dodatkowy rzut |\n| 4 | **Trupi kwiat:** rów pełen kości, żółte kwiatki w oczodołach. Leże alfy, zwykle puste |\n| 5 | **Zła woda:** krystaliczny strumień z martwymi rybami. Wypicie: Problematyczny (−10) Test Odporności albo efekt uboczny nekromancji |\n| 6 | **Szczątki wampirów:** trzy szkielety w łańcuchach na posadzce dawnej świątyni, dwa z kołkami, w trzecim (strzygoń) trzy srebrne kule (Percepcja) |\n| 7 | **Kłoda Smoota:** wampirzy niziołek oferuje się jako przewodnik |\n| 8 | **Smoot na łowach:** Percepcja przeciw jego Skradaniu |\n| 9 | **Wiewiórki-brzytwy:** ranny biały jeleń i urocza wiewiórka z za dużymi zębami; po chwili jest ich chmara. Atakują tylko bezbronnych, przed BG uciekają |\n| 10 | **Wiklinowy tors:** spalona do pasa wiklinowa baba, nieożywiona. W gnieździe srok monety i biżuteria za 22 ZK |",
+    "refs": [
+      { "src": "tte2", "page": 50 }
+    ],
+    "see": ["tte2-dolina-nekrarchy", "tte2-smoot", "noc2-mogilna-trawa", "noc2-chyza-dlon", "noc2-pajeczy-ogr", "noc2-wiklinowa-baba"]
+  },
+  {
+    "id": "tte2-smoot",
+    "title": "Tibald Smoot – niziołek z Krwawym Pocałunkiem (profil)",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "spoiler": true,
+    "tags": ["bn", "wampiry", "niziołki"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 33, US 38, K 45, Odp 35, Zr 67, Int 34, SW 43, Ogd 51; A 1, Żyw 17, Sz 4, PO 6" },
+    "summary": "Rabuś grobów, złapany na okradaniu wozu Zwiastunów. De Trois trzy razy próbował go przemienić; udało się dopiero, gdy długo go wykrwawiał i dolewał własnej krwi. Smoot nie miał ani zdolności, ani chęci do nauk ezoterycznych i oszalał, więc nekrarcha go wygnał. Jest biały, guzowaty, z żółtymi oczami jak spodki; chrypi i mówi do BG „moje pyszności”.\n\n**Chce** zniszczyć zbiory de Troisa i siebie razem z nimi (wyłącznik w laboratorium). Zna wieżę i jej pułapki, więc jest świetnym przewodnikiem, póki panuje nad głodem. To on powiedział ghulom, że mają zostać zastąpione. Zwiastunów wypija do dna.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 33 | 38 | 45 | 45 | 57 | 57 | 67 | 34 | 53 | 51 | 13 |\n\n**Umiejętności:** Broń Biała (Bijatyka) 43, Intuicja 67, Percepcja 67, Plotkowanie 61, Rzemiosło (Kucharz) 77, Skradanie (Dzicz) 67, Unik 67, Wiedza (Heraldyka) 44, Wiedza (Niziołki) 44. Języki: klasyczny, niziołczy, reikspiel.\n**Talenty:** Percepcja Magiczna, Szósty Zmysł, Włóczykij, Wykrywanie Pułapek, Czytanie/Pisanie.\n**Cechy:** Broń +8 (pazury), Ożywieniec, Wampiryczny, Widzenie w Ciemności.\n**Słabości:** liczenie, ogień, czosnek, ithilmar, brak odbicia, kołek.\n**Wewnętrzna bestia:** każdy nieudany Test oporu przeciw pragnieniu krwi z wynikiem −1 PS lub gorszym daje mu **Szał** do czasu, aż się napije (zwykły wampir dopiero przy −3 PS).\nPunkty Stresu: 6.",
+    "refs": [
+      { "src": "tte2", "page": 49 }
+    ],
+    "see": ["tte2-dolina-spotkania", "tte2-laboratorium", "tte2-ghule-jaskinia"]
+  },
+  {
+    "id": "tte2-ghule-jaskinia",
+    "title": "Klan ghuli z jaskini i Udo Muckenfuss",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["kampania", "wampiry", "jaskinie", "kultyści"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "summary": "**18 ghuli** służy de Troisowi od Bretonnii. Od Smoota wiedzą, że zastąpią je Nieumierający; są podzielone, ale nie głupie, więc czekają na okazję. Uderzą na Zwiastunów, gdy zaatakuje ich ktoś inny.\n\n**Jaskinia** (szczelina w północno-wschodniej ścianie)\n1. **Wylot** – smród, czaszki na palach. k5 ghuli: 50% za dnia, 80% nocą.\n2. **Leże** – dywan trzeszczących kości, ciche podejście niemożliwe; wali się ściana z czaszek. k5+1 ghuli za dnia, k10 nocą.\n3. **Spiżarnia** – źródło lodowatej wody pełne kawałków ciał. 70%: k5 ghuli.\n4. **Skarbiec** – błyskotki i posążek Nagasha: szkielet w koronie ze złomu, z gałęzią zamiast prawej dłoni (Test Wiedzy (Nekromancja)). Zabranie korony lub „szpona”: Test Zwinności albo wszystko runie. 80%: jest tu Udo z k5 ghuli.\n\n**Udo Muckenfuss** wpadł na ghule podczas przechadzki. Zjadły mu lewą rękę, zanim przekonał je, że jest wysłannikiem Nagasha, ojca wszystkich ghuli, i że kult szuka z nimi sojuszu (kłamstwo). Teraz nimi kieruje. Woli rozmowę: gdy zginęły najwyżej 3 ghule, proponuje sojusz; przy większych stratach kuli się za swoimi z zakrzywionym nożem.\n\n**Tunele** łączą jaskinię z grotą nietoperzy pod wieżą i siecią aż po Góry Środkowe. Wymagający (+0) Test Nawigacji (krasnoludy +10); każdy PS dodaje 1 do rzutu k10:\n\n| k10 | Wynik |\n|---|---|\n| 1–2 | tunel ciągnie się kilometrami ku Górom Środkowym lub Podziemnemu Imperium |\n| 3–4 | k5 godzin w kółko |\n| 5–6 | wyjście w jaskini ghuli |\n| 7–8 | mała pieczara z wyjściem (50% poza doliną) |\n| 9–10 | wyjście poza doliną albo wejście do groty nietoperzy |",
+    "refs": [
+      { "src": "tte2", "page": 51, "pageEnd": 52 }
+    ],
+    "see": ["tte2-kult-nagasha-wolfenburg", "noc2-ghule-klatwa", "tte2-wieza-piwnice", "tte2-smoot"]
+  },
+  {
+    "id": "tte2-oboz-zwiastunow",
+    "title": "Obóz Zwiastunów Nowego Świtu w Dolinie Nekrarchy",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["obóz", "teatr", "kultyści", "kampania"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "Vago: WW 31, US 36, K 34, Odp 28, Zr 34, Int 42, SW 27, Ogd 25; A 1, Żyw 14, Sz 4" },
+    "summary": "Łąka na wschodnim skraju doliny; zwierzęta gospodarskie chodzą luzem, ale omijają las.\n1. **Namioty** na 30 osób, kuchnia, pracownia kostiumów. Zawsze **k10+3 Zwiastunów** oraz trzech pierwszych **Nieumierających**: wyglądają jak żywi, tylko skóra jest zimna i woskowa.\n2. **Teatr Nowego Świtu** – scena pod pasiastym płótnem, osiem ław, kurtyna z czaszkami. Za dnia próbę prowadzi **Edo Kloppenhuffer**, narcyz z wywoskowanym wąsem. Przeciętny (+20) Test Wiedzy (Imperium): sławny dramaturg, który zniknął z Altdorfu po zamknięciu heretyckiej sztuki. +3 PS: *Cesarza w Żółci* zagrano raz, po czym wielu widzów zabiło siebie albo innych.\n3. **Trzy wozy:** Vago, jego gabinet z książkami, Edo z kapliczką teatru. O bok wozu Vaga oparta jest **solidna łódka** – przyda się na fosie.\n\n**Otto Flick** przez opary z laboratorium cierpi na jelita; bywa, że BG zastaną go bezbronnego nad kłodą. Zdradzi, że wieża kryje cenne sekrety i że nie da się jej zdobyć po powrocie de Troisa.\n\n**Vago Scherm, piąty biograf nekrarchy.** Historyk z akademii w Wolfenburgu, „wampirolog-scjentolog”. Spisuje wspomnienia de Troisa; czterech poprzedników umarło, nie doszedłszy do połowy.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 31 | 36 | 34 | 28 | 34 | 34 | 34 | 42 | 27 | 25 | 9 |\n\n**Umiejętności:** Charyzma 35, Leczenie 52, Percepcja 44, Plotkowanie 35, Wiedza (Heraldyka) 52, Wiedza (Historia) 52, Wiedza (Imperium) 52. Języki: klasyczny, reikspiel.\n**Talenty:** Błękitna Krew, Czytanie/Pisanie, Obieżyświat, Odporność na Magię, Odporność na (Trucizny).\n**Wyposażenie:** pałka (Broń +7), kusza z 8 bełtami (Broń +9), okulary, przybory do pisania.",
+    "refs": [
+      { "src": "tte2", "page": 53, "pageEnd": 54 }
+    ],
+    "see": ["tt2-r6-zwiastuni", "tte2-nieumierajacy", "tte2-de-trois-zycie"]
+  },
+  {
+    "id": "tte2-wieza-wspinaczka",
+    "title": "Wieża de Troisa – fosa, pnącza i szczyt",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["kampania", "wampiry", "pułapki"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Gładki kamienny komin bez okien i drzwi, w koronie z zardzewiałych kolców. Jedyne wejście to otwór na szczycie.\n\n**Fosa** ma 9 m i krystaliczną wodę. Krótki kontakt nie szkodzi, ale łyk to **Bardzo Trudny (−30) Test Odporności** albo efekt uboczny nekromancji. Pilnują jej dwa **błyszczaki**; na dnie widać je po Trudnym (−20) Teście Percepcji. Przewracają łódź trzema udanymi atakami; każde 3 Rany zadane błyszczakowi odejmują jeden. Boją się ognia.\n- *Łodzie:* w obozie Zwiastunów; dziurawa w trzcinach (Percepcja, potem Przeciętny (+20) Test Rzemiosła (Cieśla): dwie osoby i po jednej za każdy PS); trzecia dopiero na wyspie.\n\n**Pnącza:** 3 udane **Przeciętne (+20) Testy Wspinaczki**; z liną Łatwy (+40). Lepki sok wchłania się przez skórę: Test Odporności albo **−20** do Wspinaczki, Uniku i utrzymania równowagi. Chronią skórzane rękawice.\n\n| Wynik | Na zewnątrz, po pnączach | Wewnątrz, po klatkach |\n|---|---|---|\n| +3 PS i więcej | następny Test udany automatycznie | możesz zaatakować lub wyminąć potwora |\n| 0 do +2 PS | wspinasz się normalnie | schodzisz normalnie |\n| −1, −2 PS | ubranie w cierniach, brak postępu | postęp, ale w tej rundzie jesteś bezbronny |\n| −3 do −5 PS | jak wyżej, bez rękawic działa sok | poślizg: kolejny Test albo upadek |\n| −6 PS i gorzej | upadek | upadek |\n\n*Upadek:* w górę 6, 12 lub 18 m (po 0, 1, 2 sukcesach), w dół 18, 12 lub 6 m.\n\n**Szczyt**\n- Widok na całą dolinę. Kolce świetnie trzymają linę; w dół potrzeba **21 m**.\n- **Gniazdo padlinożercy** z oślizłymi czaszkami; ptak jest tu tylko wtedy, gdy de Trois zginął w Wolfenburgu.\n- **Obserwatorium** w bocznej wieżyczce, z zardzewiałą lunetą. Stąd 122 lata temu strzygonie porwały **Xyzixa**.\n- **Smoot** tańczy na krawędzi, wskakuje do środka i znika w klatce na szóstym poziomie.",
+    "refs": [
+      { "src": "tte2", "page": 54, "pageEnd": 56 }
+    ],
+    "see": ["noc2-blyszczak", "tte2-wieza-zejscie", "tte2-smoot", "tte1-kotlina-jedzy"]
+  },
+  {
+    "id": "tte2-wieza-zejscie",
+    "title": "Wieża de Troisa – zejście wzdłuż klatek (tabele poziomów 7–1)",
+    "category": "mg",
+    "kind": "tabela",
+    "spoiler": true,
+    "tags": ["nekromancja", "potwory", "kampania"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Wieża jest pusta w środku; ściany obrastają kręgi klatek wysokich na 3 m. **Test Wspinaczki** z liną Łatwy (+40), bez liny Przeciętny (+20); Ruch to jeden poziom. Na każdym poziomie prowadzący rzuca **k5**. Wynik **4** to martwy stwór, a **5** pusta klatka (bez skutków).\n\n| Poziom | 1 | 2 | 3 |\n|---|---|---|---|\n| **7 – skrzydlate** | mały padlinożerca w otwartej klatce: Test Zwinności, by zatrzasnąć, inaczej dodatkowy Test Wspinaczki | skrzydlata małpa: Test SW albo dodatkowy Test Wspinaczki | ożywiona wrona, tylko skrzeczy |\n| **6 – bieżące** | mackowaty koszmar: jeden atak w mackę (BWt 3, 3 Rany), potem chwyta: Test Siły albo upadek | świeży pajęczy ogr, sięga łapami (BWt 4, 3 Rany), cofa się po ranie | okaleczony ożywiony gor. Smoot właśnie go wyjada: Przeciętny (+20) Test SW albo 1 Punkt Stresu |\n| **5 – nieudane** | plujący stwór o elfich rysach: nie da się uniknąć, Test Odporności albo przez 3k10 minut −20 do Testów psychologii | biały skaven **Skrix**: wypuszczony ucieka, zlekceważony atakuje następną osobę | futrzasty goblin rzuca łajnem: Test Zwinności |\n| **4 – nieudane** | mackowaty koszmar (BWt 3, 2 Rany) | szkielet skinka (profil szkieletu) | zombi krnąbrnego Zwiastuna |\n| **3 – więźniowie** | obcy ghul (ręce: BWt 3, po 3 Rany), atakuje do utraty obu rąk | umierający pielgrzym z Krucjaty, prosi o śmierć | elfka **Morlarna** |\n| **2 – kandydaci** | „Etap 1”: ciało bez organów, z mózgiem i oczami | „Etap 2”: bandaże, trociny i hełm pełen żrącej czerwonej żywicy | „Etap 3”: rumiane ciało bez pulsu, w czarnym aksamicie ze znakami |\n| **1 – parter** | cela **Lugo**, pajęczego ogra i pomocnika; ma klucze do wszystkich klatek | dawna cela Smoota, z medalionem i portretem matki | składzik sprzętu, wielka urna nekrotycznego pyłu |\n\n*Martwe stwory (4):* pierzasty królik, spuchnięty skaven, lis-świstak, niedźwiadek z mackami, wykrwawiona lamia, ork, który rozbił sobie głowę o kraty, nadjedzony Zwiastun.",
+    "refs": [
+      { "src": "tte2", "page": 56, "pageEnd": 59 }
+    ],
+    "see": ["tte2-morlarna", "tte2-laboratorium", "tte2-nieumierajacy", "noc2-pajeczy-ogr"]
+  },
+  {
+    "id": "tte2-morlarna",
+    "title": "Morlarna Foamstrider, malarka w klatce",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "spoiler": true,
+    "tags": ["bn", "elfy", "artyści"],
+    "places": ["wolfenburg", "ostland", "marienburg"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 35, US 45, K 36, Odp 33, Zr 55, Int 40, SW 47, Ogd 31; A 1, Żyw 12, Sz 5, PO 4" },
+    "summary": "Młoda elfka z marienburskiego Elfiego Grodu (Sith Rionnasc’namishathir), klan Ulliogtha. Wuj **Avatil Foamstrider** wysłał ją do Laurelorn, by uczyła się na wysłanniczkę; tam pokochała **Lament Lileath** i zapisała go w obrazie z feniksem. Zwabił ją rzekomy klient, a de Trois torturował, by wydobyć sens pieśni.\n\n**Stan:** 4 Żywotności, głęboki szok, uszy obgryzione, prawa dłoń odjęta. Rozmowa jest niemożliwa. Przeciętny (+20) Test Percepcji: widać okaleczenia; Przeciętny (+20) Test Inteligencji ze znajomością elfiego: wśród szlochu powtarza **trzecią zwrotkę** pieśni. Na dotyk kogoś, kto nie jest elfem, reaguje atakiem furii.\n\n**Rozpacz:** wierzy, że nikt jej nie pokocha i że nie będzie malować; nie chce żyć. Punkty Stresu: 4. Coriael zrobi wszystko, by ją wynieść.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 5 | 45 | 45 | 36 | 33 | 65 | 55 | 55 | 50 | 57 | 31 | 14 |\n\n**Umiejętności:** Percepcja 75, Plotkowanie 46, Powożenie 65, Rzemiosło (Kartograf) 65, Sztuka (Malarstwo) 65, Targowanie 41, Wiedza (Elfy) 60, Wiedza (Imperium) 60, Wiedza (Jałowa Kraina) 60, Wycena 60.\n**Talenty:** Czytanie/Pisanie, Percepcja Magiczna, Wyczulony Zmysł (Wzrok), Widzenie w Ciemności, Żyłka Handlowa.\nNieuzbrojona.",
+    "refs": [
+      { "src": "tte2", "page": 58 }
+    ],
+    "see": ["tte2-lament-lileath", "tte2-wieza-zejscie", "tte2-elfy-po-sztuce"]
+  },
+  {
+    "id": "tte2-laboratorium",
+    "title": "Laboratorium de Troisa – co leży w szufladach i dźwignia zagłady",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["alchemia", "pułapki", "skarby", "kampania", "wampiry"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "Parter wieży: pracownia preparatorska ze stołem, pracownia alchemiczna z ponad 200 szufladami, czarny ołtarz, studnia i dźwignia.\n\n**Dzienniki** (sześć, pismo klasyczne). Za każde 10 minut Przeciętny (+20) Test Języka (Klasycznego): jeden składnik i jeszcze jeden za każdy PS.\n\n| Gdzie | Co i do czego |\n|---|---|\n| szuflada 11 | 170 g pyłu srebra – do posrebrzania broni |\n| 25–50 i urna | **nekrotyczny pył**, mnóstwo |\n| 54 | 4 sztabki **ithilmaru** i projekt sztyletu |\n| 87 | 6 suszonych owoców jarzębiny (wiedźmie ziele) – olejem naciera się ostrze |\n| 99–111 | składniki rytuału *Zszyte ciało* |\n| 132 | 7 korzeni diablego korzenia, silna trucizna – najlepiej jako **oślepiający proszek** |\n| 134–200 | fiolki: złoto, obsydian, piasek, woda źródlana – na własne słabości de Troisa |\n| 201 | 6 odłamków **gromrilowego** topora (nie ma dość gorącej kuźni) |\n| przy ławie | worek czosnku, kosz trocin – progi przeciw wampirom Usiriana |\n| kufer z marmuru | 765 g czystego **pyłu spaczeniowego** |\n\nSą tu też: diagram łączący pierwiastki z Dawnymi Bogami (wskazówka), opis skórzanego jedwabiu i czerwonej żywicy.\n\n**Czarny ołtarz** to sarkofag. Wieko: Siła 40 albo dwie osoby z Siłą 35. W środku jest **druga dźwignia**: opuszcza żelazne drzwi biblioteki i mieszkania (działa raz). Przy hałaśliwym zejściu chowa się tu **Lugo** i patrzy przez białe klejnoty. Smoot o ołtarzu nie wie.\n\n**Dźwignia zagłady** ma tabliczkę „nie ciągnąć” (po nehekharyjsku). Po **180 sekundach** lont odpala beczkę prochu w grocie pełnej metanu; nic go nie zatrzyma. Kto zostanie w wieży, dostaje trafienie **+10**, a potem co rundę Test Zwinności albo **Podpalenie**. Bezpieczne są tylko sarkofag i pomieszczenia za opuszczonymi drzwiami.\n\n**Smoot,** jeśli BG byli dla niego dobrzy, poczeka, aż wyjdą, i pociągnie dźwignię, walcząc z Lugo. Jeśli nie, zrobi to przy pierwszej okazji.",
+    "refs": [
+      { "src": "tte2", "page": 59, "pageEnd": 63 }
+    ],
+    "see": ["tte2-klatwa-tabela", "noc2-przedmiot-nekrotyczny-pyl", "noc2-lowcy-ziola-srebro", "tte2-nieumierajacy", "tte2-zszyte-cialo", "tte2-wieza-piwnice"]
+  },
+  {
+    "id": "tte2-nieumierajacy",
+    "title": "Nieumierający i pięć części duszy (Nehekhara)",
+    "category": "lore",
+    "kind": "lore",
+    "spoiler": true,
+    "tags": ["ożywieńcy", "nekromancja"],
+    "places": ["nehekhara", "wolfenburg"],
+    "groups": [],
+    "summary": "Dzieło de Troisa: ożywieńcy, którzy **myślą, czują i pamiętają**. Nie oddychają, nie jedzą i nie śpią, nie gniją i wyglądają jak za życia; zdradza ich zimna, woskowa skóra (**Problematyczny (−10) Test Percepcji**). Ich ciało **się nie goi**, więc każde zadrapanie zostaje na zawsze; łata się je skórzanym jedwabiem. Nekrarcha chce z nich zbudować ucywilizowane Królestwo Śmierci z artystami i uczonymi. Udało się trzy razy.\n\n**Przemiana**\n1. Trujący środek nasenny zatrzymuje serce; hakami, przez małe otwory, usuwa się wszystkie organy prócz mózgu.\n2. Mózg nasyca się wyciągiem z czerwonej żywicy (3–4 zastrzyki), a ciało wypycha trocinami.\n3. Rytuał odtworzony z nehekharyjskich strzępów budzi ciało.\n\n**Dusza (Akhu)** ma według Nehekharyjczyków pięć części, związanych z powłoką **Kha**:\n- **Sehkem** – siła życia; tylko ona zostaje w zwykłym szkielecie,\n- **Ba** i **Ab** – twórczość i uczucia,\n- **Ren** – imię, czyli pamięć i tożsamość.\n\nKapłani Kultu Pogrzebowego potrafili związać z mumią dwie, później trzy lub cztery części; de Trois wiąże wszystkie pięć.\n\n**Wampir** zachowuje całą duszę, ale z każdym zniszczeniem i powrotem traci jej kawałek. De Trois ginął dwa razy: stracił talent poetycki, a wspomnienia trzech wcieleń mieszają mu się w jedno.",
+    "refs": [
+      { "src": "tte2", "page": 61, "pageEnd": 62 }
+    ],
+    "see": ["tte2-de-trois-zycie", "tte2-oboz-zwiastunow", "tte2-laboratorium", "tt2-r7-wspolnota-dusz"]
+  },
+  {
+    "id": "tte2-zszyte-cialo",
+    "title": "Zszyte ciało – rytuał przyszycia obcej kończyny (z 2 ed.)",
+    "category": "magia",
+    "kind": "rytual",
+    "spoiler": false,
+    "tags": ["rytuały", "nekromancja"],
+    "places": [],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "poziom mocy 14, Magia 2, czas 1 godz., 100 PD" },
+    "summary": "Rytuał tajemny de Troisa. Przyszywa świeżo odjętą rękę lub nogę w miejsce utraconej. Kończyna wygląda obco, a szwy zostają na zawsze.\n\n- **Składniki:** świeżo amputowana kończyna i tusz z własnej krwi oraz związków za **50 ZK** (szuflady 99–111 w laboratorium). Ciało i kończynę pokrywa się znakami od stóp do głów.\n- **Warunek:** miejsce nasycone **Dharem**.\n- **Czas:** godzina.\n- **Nieudane rzucenie:** kończyna się przyjmuje, ale jest **zła** i trzeba ją odjąć jeszcze raz: Test SW albo 1 Punkt Stresu.\n\n*2 ed.: poziom mocy 14, Magia 2, 100 PD. Podręcznik nie podaje PZ w 4 ed.; wartość z tabeli konwersji trzeba zatwierdzić przy stole.*",
+    "refs": [
+      { "src": "tte2", "page": 61 }
+    ],
+    "see": ["tte2-laboratorium", "poradnik2-polataniec"]
+  },
+  {
+    "id": "tte2-wieza-piwnice",
+    "title": "Wieża de Troisa – studnia, biblioteka, krypteks, mieszkanie, grota nietoperzy",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["księgi", "jaskinie", "kampania", "wampiry"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "**Studnia** w laboratorium to właściwa klatka schodowa: żelazna drabina schodzi do biblioteki, mieszkania i groty.\n\n**Biblioteka** (dwa piętra). Na stołach:\n- **Obraz z feniksem** Morlarny; na ramie elfie runy pieśni, w większości czytelne.\n- **Krypteks Miragliana** – rurka długości 30 cm z sześcioma pierścieniami i licznikiem na **3**. Kolejność: **Jaskinia, Człowiek, Serce, Góra, Drzewo, Matka** (łączy się ze skrzynką z rozdziału VII). Każdy błąd przesuwa licznik; przy **6** kwas niszczy zawartość. Wewnątrz jest pieśń z dopiskiem L.M.: opisuje stworzenie portalu do Drzewa Życia, pewnie w Kislevie.\n- 12. wróżba W’Sorana* i rytuał *Architekt ojca W’Sorana*\\*, karty gwiazd Xyzixa, historie Sigmara, 27 przekładów Księgi Wojny Myrmidii, *Bellum Strategia*.\n- Notatki do pism wysokonehekharyjskich: kto czyta klasyczny i je przestudiuje, może później wykupić Język (Wysokonehekharyjski).\n\n*Teksty z gwiazdką noszą ślady nekrotycznego pyłu: pieką palce.*\n\n**Mieszkanie** to prywatne muzeum trzech wcieleń:\n- *remańskie:* ceramika, brąz, szkatułka z trzema ikonami Myrmidii (Klaudiusz);\n- *estalijskie:* czaszki wrogów Nourgula, *Historica Numeralis* otwarta na ważnej stronie; Nourgul przemienił go w **124 KI**;\n- *bretońskie:* podarty gobelin o wojnie z Czerwonym Diukiem, poza tym pusto.\n\n**Grota nietoperzy** leży 30 m pod końcem drabiny (jest zwinięta lina 30 m). Trzy tysiące nietoperzy i **metan**: każda minuta z otwartym ogniem to 25% szans wybuchu (Przeciętny (+20) Test Wiedzy (Nauka) ostrzega). Stąd tunelem można wyjść: Przeciętny (+20) Test Nawigacji i rzut na tabelę tuneli ghuli.",
+    "refs": [
+      { "src": "tte2", "page": 63, "pageEnd": 65 }
+    ],
+    "see": ["tte2-lament-lileath", "tt2-r7-wurtbad", "rytual-grim-architekt-ojca-w-sorana", "tte2-ghule-jaskinia", "tte2-de-trois-zycie"]
+  },
+  {
+    "id": "tte2-wielki-final",
+    "title": "Dolina Nekrarchy – ostatnie starcie i taktyka de Troisa z powietrza",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["kampania", "wampiry"],
+    "places": ["wolfenburg", "ostland"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed." },
+    "summary": "**Gdzie:** *pochylnia* – najlepsza dla drużyny; *szczyt wieży*, jeśli BG nie dadzą mu wylądować – dobra, dopóki słudzy nie zaczną szturmu; *wnętrze wieży* – prawie bez szans, bo ma tam zapasy i Lugo; *obóz* – Zwiastuni mają wyćwiczoną obronę.\n\n**Kto**\n- *Ghule:* w otwartej walce 25% szans (+5% za rundę), że wejdą jako trzecia strona; najpierw biją Zwiastunów.\n- *Zwiastuni:* 7 opryszków i 15 zwykłych. Nie walczą do śmierci, cofają się do obozu.\n- *Coriael:* chce pieśni i Morlarny, porzuci BG. Powinien zginąć przy ucieczce i to wyjaśnia wściekłość Lorinoca w rozdz. IX; jeśli przeżyje, zostaje łowcą wampirów i wraca do kithbandu w Kislevie.\n- *Rogar:* mówi tylko językiem bitewnym. Każe spalić wszystko; kto odmówi, tłumaczy się przed Rycerzami Kruka.\n- *Otto Flick:* prochy de Troisa zbierze do urny i zawiezie do kultu.\n\n**De Trois na padlinożercy** (k10 w każdym nalocie; zaklęcia rzuca normalnie)\n\n| k10 | Atak |\n|---|---|\n| 1 | słój proszku z diablego korzenia: Test Odporności albo −20 do WW, US i Testów opartych na wzroku |\n| 2–3 | żeliwna bomba-czaszka: trafienie +6 (Eksperymentalna, Odłamkowa, Zawodna) i chmura nekrotycznego pyłu na 12 m |\n| 4–5 | rozkazuje sługom: Łatwy (+40) Test Dowodzenia, a wtedy działają mądrzej. Bez sług jak 8–9 |\n| 6–7 | *Spojrzenie Nagasha* |\n| 8–9 | budzi trupy ukryte w dolinie: 2k10 szkieletów lub zombi. Za drugim razem *Piekielny wigor* |\n| 10 | *Fala uwiądu* |\n\nWobec groźnych wrogów dorzuca popiół wampira (5 szczypt): **+1 PS** do rzucania. Gdy wierzchowiec ma mniej niż 5 Żywotności, ucieka zaklęciem *Jazda przez noc*.",
+    "refs": [
+      { "src": "tte2", "page": 65, "pageEnd": 67 }
+    ],
+    "see": ["tte2-padlinozerca", "zaklecie-wampiry-spojrzenie-nagasha", "zaklecie-wampiry-piekielny-wigor", "zaklecie-wampiry-fala-uwiadu", "zaklecie-wampiry-jazda-przez-noc", "tt2-r6-bn-de-trois-profil", "tte2-interludium-3"]
+  },
+  {
+    "id": "tte2-padlinozerca",
+    "title": "Olbrzymi padlinożerca (Carrion), wierzchowiec de Troisa",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "spoiler": true,
+    "tags": ["ożywieńcy", "potwory", "nekromancja"],
+    "places": ["nehekhara"],
+    "groups": [],
+    "facts": { "Edycja": "Konwersja z 2 ed.", "Oryginał 2 ed.": "WW 41, K 50, Odp 56, Zr 40; A 3, Żyw 21, Sz 2, w locie 6" },
+    "summary": "Święty sęp Nehekhary: miał nosić dusze poległych do krainy nieba, na wieczną wojnę z demonami. Kapłani chowali te ptaki z królami grobowców, aż wyginęły. Ożywieni czekają pod piaskiem na wezwanie potężnego nekromanty. De Trois lata w koszu podwieszonym pod ptakiem.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 2 | 41 | – | 50 | 56 | 30 | 40 | 35 | – | – | – | 60 |\n\n**Umiejętności:** Broń Biała (Bijatyka) 51.\n**Cechy:** Broń +9 (dziób), Konstrukt, Ożywieniec, Latanie (60), Rozmiar (Wielki), Strach (2).\n**Talenty:** Silny Cios.\n- **Powolny:** nie może biegać ani lecieć biegiem.\n- **Zwierzę juczne:** dźwiga ogromne ciężary (w 2 ed. Krzepa × 30 punktów obciążenia).",
+    "refs": [
+      { "src": "tte2", "page": 67 }
+    ],
+    "see": ["tte2-wielki-final", "noc2-skrzydlaty-koszmar"]
+  },
+  {
+    "id": "tte2-interludium-3",
+    "title": "Tysiąc Tronów – Wolfenburg, interludium 3: po wieży nekrarchy",
+    "category": "mg",
+    "kind": "przygoda",
+    "spoiler": true,
+    "tags": ["kampania", "zaczepki przygód"],
+    "places": ["wolfenburg"],
+    "groups": [],
+    "summary": "**Skutki w dolinie:** de Trois zabity, wieża stoi – przejmują ją ghule Uda; wieża wysadzona – dym widać z daleka, przychodzi wojsko; BG uciekli lądem – wskażą miejsce i oczyszczą je Rycerze Kruka; uciekli tunelami – mogą zabłądzić w Lesie Cieni (jeden Test Nawigacji dziennie), miejsca nie wskażą i nikt im nie uwierzy.\n\n**W Krucjacie:** tłum czeka na kazanie, a Karla nie ma. Rada się kłóci, w końcu ginie Helmut. Ahmed jest w drodze do Talabheim.\n\n**Wejścia do rozdziału VII**\n- **Helmut:** iść za prawdziwym Karlem do Talagaadu.\n- **Młoty Prawości:** prałat Richter (z polecenia Olla) płaci za tryptyk Sigmara. Pułapka: Ollo w przebraniu żebraka wsypie 5 dawek dusiołka do kotła Czaszek (Percepcja przeciw Skradaniu 38), a wina spadnie na BG.\n- **Biczownicy Czaszki:** Bucholz daje **50 ZK** za tablicę. Wysłał już kapłana Zigmunda. O Farouku powiedział mu Krantz, by odsunąć podejrzenia od siebie.\n- **Suri:** błaga o ratunek dla syna. Daje 4 jednostki futer (60 ZK), a tym, z którymi mówiła o Farouku, także Rytualny Sztylet z Mourkain.\n\n**Głos Tzeentcha.** Gdy Mariana odda Szpon, większy demon **Amon Chakai** zaczyna mówić do niej głosem Samotnego Pietera. Tuzin Strzygan w czterech wozach jedzie na północ.\n\n**Szpon** kult wywozi do Kisleva. Jeśli mają go BG, będą ich ścigać. **Otto** ma specjalną urnę: na prochy de Troisa albo na krew Karla, by zachować duszę. Jest odporny na uroki, więc sobowtóra nie odróżnił od prawdziwego Karla.",
+    "refs": [
+      { "src": "tte2", "page": 68, "pageEnd": 69 }
+    ],
+    "see": ["tte2-interludium-2", "tt2-r7-helmut", "tt2-r7-mloty-prawosci", "tt2-r7-czaszki", "tte2-szpon-nagasha", "tte2-wielki-final"]
+  },
+  {
+    "id": "tte2-przechylony-kielich",
+    "title": "Zajazd „Przechylony Kielich” (do wstawienia przy dowolnym trakcie)",
+    "category": "lore",
+    "kind": "miejsce",
+    "spoiler": true,
+    "tags": ["karczmy", "zaczepki przygód", "bn"],
+    "places": [],
+    "groups": [],
+    "summary": "Piętrowy zajazd za wysokim ceglanym murem, z niezamieszkaną od Burzy Chaosu wieżą nad bramą, stajnią i chatą **strażników dróg**.\n\n**Ludzie:** właściciel **Albrecht Dorfbacher**, weteran, chętnie wymienia wojenne historie i budzi służbę przed świtem; córki Gretel i Meg; chudy strażnik **Trubald Kurst**, który gotuje i przekazuje wieści (oprócz niego k5+1 strażników).\n\n**Ceny:** posiłek 5 p, „Trzy Monety” (czerwonawe, metaliczne w smaku) 3 p, zwykłe piwo 1 p, miejsce na podłodze 4 p, pokój (trzy, po dwa łóżka) 8 s od osoby. W izbie zimno.\n\n**Goście**\n- **Geb z Blaubrucke** – świniopas, sprzedał ostatniego prosiaka, by iść za Karlem. Zamęcza pytaniami, a ludzi Karla uwielbia.\n- **Krzywy Jacob** – bezzębny, mamrocze „przepowiednie” bez znaczenia („Zamek na wschodzie. Wieża. Skocz z iglicy”, „Nie ufajcie Dirkowi”).\n- **Bernhardt Herzog** – milczy, pokazuje palcem i poprawia sztuczną brodę.\n\n**Zaczepka: powrót z umarłych.** Pułk Albrechta uciekł za rzekę pod Nordschweig, a Bernhardt trafił na cztery lata do niewoli maruderów. Oszalał i zabił już sześciu towarzyszy, którzy go zostawili. Jeśli BG nie zaczepią go wieczorem, w nocy budzi ich krzyk: izba oblana spirytusem, Bernhardt z krzesiwem trzyma Meg na ostrzu miecza.",
+    "refs": [
+      { "src": "tte2", "page": 70, "pageEnd": 71 }
+    ],
+    "see": ["tte1-spotkania-drogowe"]
+  }
+]
