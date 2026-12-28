@@ -1,0 +1,693 @@
+[
+  {
+    "id": "law-blog-psy",
+    "title": "Rodzaje psów, losowe Cechy i ceny (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "tabele losowe", "ceny", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Osiem rodzajów psów do losowania i kupna. W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| **Pies pasterski** | 5 | +10 | +10 | +15 | +20 | +25 | +0 | +10 | +10 | +10 |\n| **Pies gończy** | 4 | +5 | +10 | +20 | +30 | +10 | +0 | +5 | +20 | +5 |\n| **Pies myśliwski** | 6 | +15 | +10 | +15 | +20 | +15 | +10 | +5 | +5 | +0 |\n| **Pies pokojowy** | 3 | +5 | +5 | +5 | +30 | +30 | +5 | +10 | +5 | +25 |\n| **Kundel** | 4 | +15 | +10 | +10 | +25 | +20 | +5 | +5 | +0 | +5 |\n| **Pies do walk** | 4 | +20 | +25 | +20 | +10 | +5 | +0 | +5 | +20 | +0 |\n| **Terier** | 3 | +20 | +10 | +10 | +25 | +20 | +10 | +5 | +15 | +5 |\n| **Pies bojowy** | 5 | +30 | +20 | +20 | +15 | +0 | +0 | +0 | +15 | +0 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności, Wyszkolony (Ujarzmiony).\n\n| Pies | Opis | Dodatkowe Cechy | Typowy właściciel | Cena | Dostępność |\n|---|---|---|---|---|---|\n| **Pies pasterski** | bystry i ruchliwy, do pasienia, stróżowania i pracy w gospodarstwie | Rozmiar (Mały), 1 losowa Cecha | Flisak, Gwardzista, Wieśniak | 2 zk | Powszechna |\n| **Pies gończy** | świetny węch i wytrwałość; tropi | Rozmiar (Mały), Tropiciel, 1 losowa Cecha | Łowca Nagród, Śledczy, Zwiadowca | 2 zk | Rzadka |\n| **Pies myśliwski** | aportuje, wystawia i wypłasza drobną zwierzynę | Rozmiar (Mały), Tropiciel, 1 losowa Cecha | Myśliwy, Szlachcic, Zarządca | 2 zk | Ograniczona |\n| **Pies pokojowy** | mały i towarzyski, do kochania | Rozmiar (Niewielki), 2 losowe Cechy | Kupiec, Szlachcic, Mieszczanin | 1 zk | Powszechna |\n| **Kundel** | mieszaniec, najczęściej spotykany | Rozmiar (Mały), 3 losowe Cechy | każdy | 10 s | Powszechna |\n| **Pies do walk** | krępy i silny, hodowany na krwawe widowiska | Ugryzienie +BS+3, Rozmiar (Mały), 1 losowa Cecha | Rajfur, Gladiator, Rekieter | 2 zk | Ograniczona |\n| **Terier** | mały, ale zajadły; tępi szkodniki w norach | Ugryzienie +BS+3, Rozmiar (Niewielki), 1 losowa Cecha | Rajfur, Szczurołap, Wieśniak | 1 zk | Powszechna |\n| **Pies bojowy** | ogromny i odważny; kolczatka albo zbroja, także stróż | Ugryzienie +BS+3, Broń, 1 losowa Cecha | Kawalerzysta, Gwardzista, Banita | 4 zk | Rzadka |\n\n**Losowe Cechy psa (k100, powtórkę przerzuć):**\n\n| k100 | Cecha |\n|---|---|\n| 01–10 | Pancerz 1 (futro) |\n| 11–15 | Wojowniczy |\n| 16–25 | Ugryzienie +BS+3 |\n| 26–30 | Siłacz |\n| 31–35 | Szybki |\n| 36–45 | Szał Bojowy |\n| 46–55 | Twardziel |\n| 56–70 | Widzenie w Ciemności |\n| 71–75 | Skryty |\n| 76–80 | Twardy |\n| 81–90 | Tropiciel |\n| 91–00 | Wyszkolony (dowolne) |\n\n**Cena własnej rasy:** licz od ceny rodzaju. Każde +5 do Cechy albo +1 Szybkości: **+1 s**; każda nowa Cecha Stworzenia albo stopień Rozmiaru w górę: **+10 s**; każde −5 albo −1 Szybkości: **−1 s**. Pies z rodowodem ma Zaletę **Wyśmienity** (cena ×2 za każdą), która daje tylko prestiż i lepszą odsprzedaż. Kundel nie może mieć rodowodu.\n\nW kampanii obowiązują ceny z cennika kampanii; te są punktem odniesienia dla pozostałych psów.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["stwor-psy", "law-blog-psy-rasy-pasterskie", "law-blog-psy-rasy-mysliwskie", "law-blog-psy-rasy-bojowe", "law-blog-psy-rasy-male", "law-blog-zwierze-najmita", "kmg-cennik-zwierzeta", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "law-blog-psy-rasy-pasterskie",
+    "title": "Rasy psów pasterskich (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "ceny"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Collie jagermarski | 5 | +5 | +10 | +20 | +20 | +35 | +0 | +15 | +10 | +15 |\n| Owczarek nordwaski („Nordi”) | 4 | +10 | +10 | +30 | +20 | +30 | +0 | +10 | +5 | +10 |\n| Stary owczarek averski | 5 | +15 | +15 | +30 | +15 | +20 | +0 | +10 | +15 | +10 |\n| Pies pędzący z Sarheim | 5 | +25 | +20 | +20 | +20 | +25 | +0 | +10 | +30 | +0 |\n| Owczarek ulzhammerski | 6 | +35 | +25 | +20 | +35 | +35 | +0 | +5 | +25 | 1k10 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności. Cena jest podstawowa: pies z rodowodem ma co najmniej jedną Zaletę Wyśmienity i kosztuje dwa razy tyle.\n\n**Psy pasterskie**\n- **Collie jagermarski** (Jagermark Collie) – brązowo-biały pies ze wzgórz Stanch w Middenlandzie; jedna z najbystrzejszych ras, urodzony aportier. *Cechy:* Rozmiar (Mały), Wyszkolony (Ujarzmiony, Aportujący). **2 zk 14 s**\n- **Owczarek nordwaski („Nordi”)** (Nordwach Shepherd) – z północnego Hochlandu, gruba biała sierść; wszechstronny, wytrzymały i posłuszny. *Cechy:* Pancerz 1, Twardziel, Rozmiar (Mały), Wyszkolony (Ujarzmiony). **3 zk 2 s**\n- **Stary owczarek averski** (Old Aver Sheepdog) – ok. 90 cm w kłębie, kudłaty, szary do czarnego; do stad na pogórzu, bywa uparty. *Cechy:* Pancerz 2, Wyszkolony (Ujarzmiony). **3 zk 4 s**\n- **Pies pędzący z Sarheim** (Sarheim Cattle Dog) – krótkowłosy zaganiacz bydła z Averlandu; niezależny, podgryza pęciny opornych krów. *Cechy:* Ugryzienie +BS+3, Rozmiar (Mały), Wyszkolony (Ujarzmiony). **2 zk 18 s**\n- **Owczarek ulzhammerski** (Ulzhammer Shepherd Dog) – z brzegów Talabeku w południowym Middenlandzie; szybki, silny i terytorialny, dziś ulubiony stróż w Imperium. *Cechy:* Pancerz 1, Ugryzienie +BS+3, Rozmiar (Mały), Tropiciel, Wyszkolony (Ujarzmiony, Stróżujący). **4 zk 13 s**",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-psy", "stwor-psy", "law-blog-zwierze-najmita"]
+  },
+  {
+    "id": "law-blog-psy-rasy-mysliwskie",
+    "title": "Rasy psów gończych i myśliwskich (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "ceny"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Gobhund | 5 | +10 | +20 | +20 | +40 | +5 | +5 | +5 | +30 | +25 |\n| Hammerhund | 3 | +5 | +10 | +20 | +35 | +5 | +0 | +5 | +40 | +15 |\n| Mohlhund | 7 | +15 | +15 | +20 | +30 | +30 | +0 | +10 | +20 | +10 |\n| Elfi chart z Nordmarku | 6 | +10 | +30 | +40 | +30 | +20 | +10 | +10 | +30 | +15 |\n| Beagle z Vorbergu | 4 | +5 | +10 | +25 | +35 | +20 | +5 | +10 | +15 | +15 |\n| Spiżowy retriever | 6 | +0 | +10 | +15 | +30 | +15 | +20 | +5 | +5 | +30 |\n| Couronner | 6 | +15 | +10 | +10 | +20 | +15 | +15 | +5 | +0 | +15 |\n| Wyżeł z Gertzen | 6 | +5 | +15 | +15 | +30 | +10 | +10 | +5 | +5 | +10 |\n| Spaniel lustrzany | 6 | +10 | +10 | +15 | +20 | +35 | +5 | +5 | +5 | +0 |\n| Seter reiklandzki | 6 | +15 | +15 | +25 | +20 | +15 | +5 | +10 | +35 | +5 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności. Cena jest podstawowa: pies z rodowodem ma co najmniej jedną Zaletę Wyśmienity i kosztuje dwa razy tyle.\n\n**Psy gończe**\n- **Gobhund** (Gobhound) – duży, czarny podpalany; wyhodowany do tropienia zielonoskórych, dziś tropi przestępców u boku łowców nagród i łowców czarownic. *Cechy:* Tropiciel 2, Wyszkolony (Ujarzmiony). **3 zk 12 s**\n- **Hammerhund** (Hammerhound) – mały i długi, jeden z najlepszych psów węchowych; hałaśliwy i uparty. *Cechy:* Rozmiar (Niewielki), Tropiciel 2, Wyszkolony (Ujarzmiony). **2 zk 15 s**\n- **Mohlhund** – smukły chart z północnego Drakwaldu, dziś biega na torach wyścigowych; dorównuje najszybszym koniom. *Cechy:* Tropiciel, Wyszkolony (Ujarzmiony). **3 zk 2 s**\n- **Elfi chart z Nordmarku** (Nordmark Elfhound) – ok. 120 cm w kłębie, szorstki i szary; spór trwa, czy wyhodowały go elfy z Laurelorn, czy powstał, by na nie polować. *Cechy:* Pancerz 1, Ugryzienie +BS+3, Twardziel, Widzenie w Ciemności 2, Tropiciel, Wyszkolony (Ujarzmiony). **5 zk 10 s**\n- **Beagle z Vorbergu** (Vorberg Beagle) – mały, biały w łaty; poluje na zające w południowym Reiklandzie. *Cechy:* Rozmiar (Niewielki), Tropiciel 2, Wyszkolony (Ujarzmiony). **2 zk 7 s**\n\n**Psy myśliwskie**\n- **Spiżowy retriever** (Brazen Retriever) – rudy, miękki pysk, kocha wodę; świetny towarzysz, fatalny stróż. *Cechy:* Rozmiar (Mały), dobry pływak (Pływanie od razu +10), Tropiciel, Wyszkolony (Ujarzmiony, Aportujący). **3 zk 7 s**\n- **Couronner** – rudo-biały pies z Couronne, częsty w Jałowej Krainie i Reiklandzie; łatwy w szkoleniu. *Cechy:* Rozmiar (Mały), Tropiciel, Wyszkolony (Ujarzmiony, Aportujący). **2 zk 12 s**\n- **Wyżeł z Gertzen** (Gertzen Pointer) – czarny ze Stirlandu, co najmniej 80 cm w kłębie; zastyga i pyskiem wskazuje ptactwo. *Cechy:* Tropiciel, Wyszkolony (Ujarzmiony, Wystawiający). **3 zk 2 s**\n- **Spaniel lustrzany** (Mirror Spaniel) – czarno-szary z wrzosowisk Middenlandu; wypłasza ptactwo, szczekliwy, skacze do wody. *Cechy:* Rozmiar (Mały), dobry pływak (Pływanie od razu +10), Tropiciel, Wyszkolony (Ujarzmiony). **2 zk 12 s**\n- **Seter reiklandzki** (Reikland Setter) – rudy, dumny i psotny; podąża za zapachem w ciszy, zastyga, a na komendę płoszy ptaki. *Cechy:* Rozmiar (Mały), Skryty, Tropiciel, Wyszkolony (Ujarzmiony, Wystawiający). **3 zk 10 s**",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-psy", "stwor-psy", "law-blog-zwierze-najmita"]
+  },
+  {
+    "id": "law-blog-psy-rasy-male",
+    "title": "Rasy psów pokojowych i terierów (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "ceny"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Khyprian | 3 | +0 | +0 | +0 | +20 | +15 | +0 | +10 | +20 | +40 |\n| Piesek z Leden | 2 | 1k10 | 1k10 | 1k10+5 | +20 | +10 | 1k10 | +0 | +30 | +20 |\n| Mottenohren | 4 | +5 | +5 | +5 | +30 | +40 | +5 | +10 | +15 | +25 |\n| Rzedinskiener („Din-Din”) | 3 | +5 | +5 | +25 | +30 | +30 | +5 | +10 | 1k10 | +25 |\n| Pinczerek z Sachen | 4 | +10 | +5 | +10 | +35 | +30 | +5 | +10 | +45 | +20 |\n| Biały terier z Ahalvallen | 3 | +20 | +15 | +10 | +25 | +20 | +5 | +5 | +20 | +0 |\n| Foksterier z Greenleaf | 3 | +20 | +10 | +10 | +20 | +30 | +10 | +5 | +20 | +20 |\n| Kranken terier („Krankie”) | 3 | +20 | +10 | +10 | +20 | +20 | +5 | +5 | +35 | +0 |\n| Terier nordlandzki | 3 | +25 | +10 | +20 | +25 | +25 | +10 | +10 | +45 | +10 |\n| Szary terier z Wargen | 5 | +25 | +15 | +10 | +20 | +15 | +5 | +5 | +25 | +5 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności. Cena jest podstawowa: pies z rodowodem ma co najmniej jedną Zaletę Wyśmienity i kosztuje dwa razy tyle.\n\n**Psy pokojowe**\n- **Khyprian** – maleńki, o długiej białej sierści, z Khyprus na Pograniczu; od tysiącleci oznaka pozycji na dworach. *Cechy:* Rozmiar (Niewielki), Wyszkolony (Ujarzmiony, Stróżujący); bez cech: Widzenie w Ciemności. **15 zk**\n- **Piesek z Leden** (Leden Lapdog) – najmniejszy pies Imperium, biała kulka z Wissenlandu; niezwykle ceniony w Nuln, Averheim i Altdorfie. *Cechy:* Rozmiar (Drobny), Wyszkolony (Ujarzmiony), Broń +BS+1; bez cech: Widzenie w Ciemności. **25 zk**\n- **Mottenohren** – „ćmie uszy”, rudy „pies wiewiórka” z Ostermarku, modny wśród szlachty Kisleva. *Cechy:* Rozmiar (Niewielki), Tropiciel, Wyszkolony (Ujarzmiony). **2 zk**\n- **Rzedinskiener („Din-Din”)** (Rzedinskiener) – puszysty z kryzą na karku, z Ostlandu; łatwo go spłoszyć, a na pograniczu Kisleva uchodzi za przysmak. *Cechy:* Pancerz 1, Twardziel, Rozmiar (Niewielki), Wyszkolony (Ujarzmiony). **4 zk**\n- **Pinczerek z Sachen** (Sachen Zwergpinscher) – mały, czarny i lśniący, z gospodarstw Wissenlandu; nie boi się huku, dlatego lubią go dworzanie w Nuln. *Cechy:* Rozmiar (Niewielki), Wyszkolony (Ujarzmiony, Bojowy). **5 zk**\n\n**Teriery**\n- **Biały terier z Ahalvallen** (Ahalvallen White Terrier) – z południa Wissenlandu, krótkie łapy; tępi szczury i króliki w norach, gryzie obcych zbyt blisko pana. *Cechy:* Wojowniczy, Ugryzienie +BS+4, Rozmiar (Niewielki), Wyszkolony (Ujarzmiony, Stróżujący). **2 zk**\n- **Foksterier z Greenleaf** (Greenleaf Fox Terrier) – z Krainy Zgromadzenia, biały w czarne łaty; goni lisy, wobec ludzi przesadnie serdeczny. *Cechy:* Ugryzienie +BS+3, Rozmiar (Mały), Wyszkolony (Ujarzmiony). **1 zk 15 s**\n- **Kranken terier („Krankie”)** (Kranken Terrier) – długowłosy, z podziemi Krankendorfu w Middenlandzie; ciekawski obrońca. *Cechy:* Ugryzienie +BS+3, Rozmiar (Niewielki), Wyszkolony (Ujarzmiony). **1 zk 1 s**\n- **Terier nordlandzki** (Nordland Terrier) – zwarty, czarny i szorstki; atakuje, atakuje i jeszcze raz atakuje. *Cechy:* Pancerz 1, Wojowniczy, Ugryzienie +BS+3, Rozmiar (Niewielki), Wyszkolony (Ujarzmiony). **2 zk 10 s**\n- **Szary terier z Wargen** (Wargen Grey Terrier) – duży, kudłaty, z białą brodą; w Talabheim pracuje ze szczurołapami, bierze też snotlingi. *Cechy:* Pancerz 1, Ugryzienie +BS+3, Rozmiar (Mały), Wyszkolony (Ujarzmiony). **2 zk 3 s**",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-psy", "stwor-psy", "law-blog-zwierze-najmita"]
+  },
+  {
+    "id": "law-blog-psy-rasy-bojowe",
+    "title": "Rasy psów do walk i psów bojowych (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "ceny"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Bärenbiter | 4 | +20 | +30 | +20 | +15 | +5 | +0 | +5 | +25 | +0 |\n| Gryfołap z Kolitz | 4 | +30 | +40 | +20 | +10 | +25 | +0 | +5 | +20 | +5 |\n| Duchowy pies z Oblastu | 4 | +40 | +40 | +40 | +5 | +5 | +5 | +10 | +60 | +0 |\n| Stirlandzki pies bojowy | 4 | +50 | +20 | +20 | +30 | +20 | +0 | +5 | +10 | +0 |\n| Bulterier z Telland | 6 | +30 | +15 | +20 | +20 | +25 | +0 | +5 | +30 | +5 |\n| Brytan borgradzki | 5 | +30 | +30 | +20 | +15 | +10 | +0 | +0 | +15 | +0 |\n| Mastif imperialny | 5 | +30 | +40 | +30 | +10 | +0 | +0 | +5 | +15 | +0 |\n| Pies z Kalw | 5 | +30 | +20 | +20 | +35 | +20 | +5 | +10 | +15 | +15 |\n| Ogar solliński | 6 | +30 | +35 | +30 | +15 | +20 | +0 | +5 | +15 | +5 |\n| Geisthund z Verhungern | 6 | +50 | +35 | +25 | +20 | +20 | +5 | +5 | +40 | +5 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności. Cena jest podstawowa: pies z rodowodem ma co najmniej jedną Zaletę Wyśmienity i kosztuje dwa razy tyle.\n\n**Psy do walk**\n- **Bärenbiter** – pręgowany, wyhodowany do przytrzymywania niedźwiedzi; dziś głównie na arenach. *Cechy:* Ugryzienie +BS+5, Widzenie w Ciemności 2, Tropiciel, Wyszkolony (Ujarzmiony). **4 zk 3 s**\n- **Gryfołap z Kolitz** (Kolitz Gryphon Baiter) – czarny, same mięśnie; miał tropić i chwytać gryfy, poza Ostermarkiem walczy na arenach. *Cechy:* Wojowniczy, Ugryzienie +BS+4, Rozmiar (Mały), Wyszkolony (Ujarzmiony). **3 zk 10 s**\n- **Duchowy pies z Oblastu** (Oblast Spirit Dog) – biały stróż stad ze stepów Kisleva; niewzruszony i nadzwyczaj wierny. *Cechy:* Ugryzienie +BS+4, Magiczny, Odporność na Magię 3, Wyszkolony (Ujarzmiony, Stróżujący), Ochrona (10+). **6 zk 10 s**\n- **Stirlandzki pies bojowy** (Stirland Fighting Dog) – pomarszczony, piaskowy, stały gość aren; to rasa ze Startera 4. edycji. *Cechy:* Pancerz 1, Rozmiar (Mały), Wyszkolony (Ujarzmiony). **2 zk 14 s**\n- **Bulterier z Telland** (Telland Pit Bull) – czarny, krępy, potomek reiklandzkich psów rzeźnickich; najpierw gryzie, często pilnuje domów. *Cechy:* Ugryzienie +BS+3, Rozmiar (Mały), Tropiciel, Wyszkolony (Ujarzmiony, Stróżujący). **3 zk 10 s**\n\n**Psy bojowe**\n- **Brytan borgradzki** (Borgrad Bandogge) – ciemnobrązowy z Ostlandu; za dnia na łańcuchu, nocą puszczany luzem, na wojnie rusza w małych sforach. *Cechy:* Wojowniczy, Ugryzienie +BS+4, Wyszkolony (Ujarzmiony, Stróżujący). **5 zk 4 s**\n- **Mastif imperialny** (Imperial Mastiff) – ponad 120 cm w kłębie, hodowany wyłącznie na wojnę; ozdoba szlacheckich psiarni. *Cechy:* Ugryzienie +BS+5, Rozmiar (Duży), Wyszkolony (Ujarzmiony). **25 zk**\n- **Pies z Kalw** (Kalw Cane) – czarny, lżejszy mastif z południa Wissenlandu, o tileańskich przodkach; pilnuje obozów, czuły dla właściciela. *Cechy:* Ugryzienie +BS+3, Wyszkolony (Ujarzmiony, Stróżujący). **4 zk 14 s**\n- **Ogar solliński** (Sollin Hunting Dog) – płowy, ok. 75 cm, z dawnego Sollandu; dziś służy w armiach Averlandu, Wissenlandu i Stirlandu. *Cechy:* Pancerz 1, Wojowniczy, Ugryzienie +BS+4, Tropiciel, Wyszkolony (Ujarzmiony). **6 zk 12 s**\n- **Geisthund z Verhungern** (Verhungern Geisthund) – czarny i kudłaty; rasę pobłogosławił ponoć Aethelbert Czujny, święty Morra. Towarzyszy Rycerzom Kruka w Sylvanii. *Cechy:* Pancerz 2, Ugryzienie +BS+4, Widzenie w Mroku, Magiczny, dobry pływak (Pływanie od razu +10), Wyszkolony (Ujarzmiony). **8 zk 2 s**",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-psy", "stwor-psy", "law-blog-zwierze-najmita"]
+  },
+  {
+    "id": "law-blog-koty",
+    "title": "Kot – profil, rasy, losowe Cechy i ceny (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "koty", "tabele losowe", "ceny"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Koty tępią szczury w całym Starym Świecie. Są niezależne i prawie nie dają się szkolić. Większość jest mniejsza od małego psa, ale rasy z Middenlandu i Nordlandu bywają tak duże, że szczurołapy biorą je zamiast psów. Lud widzi w nich chowańców czarownic, sługi Ranalda albo zwykłych łowców szkodników.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 30 | – | 15 | 20 | 40 | 50 | – | 15 | 30 | – | 2 |\n\n**Cechy:** Broń +2, Długi Krok, Płochliwy, Rozmiar (Niewielki), Skryty, Widzenie w Ciemności 2, Zwierzęcy\n\n**Opcjonalne:** Lęk (Psy, Czarownice), Niewrażliwość (upadki), Ochrona (10+), Rozmiar (Średni), Terytorialny, Tropiciel, Uprzedzenie (wszystko), Wrogość (Psy), Wyszkolony (Magiczny, Ujarzmiony), Zakażony, Zaraza\n\n**Rasy i kot losowy.** W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| **Zwykły kot** | 4 | +20 | +5 | +10 | +30 | +40 | 1k10 | +5 | +20 | +10 |\n| Hochlandzki kot leśny | 4 | +30 | +15 | +15 | +35 | +35 | 1k10 | +15 | +15 | +20 |\n| Długowłosy drak | 5 | +30 | +30 | +20 | +20 | +30 | 1k10 | +0 | +40 | +0 |\n| Żbik nordlandzki | 5 | +25 | +5 | +20 | +35 | +35 | 1k10 | +5 | +30 | +0 |\n| Ryś z Verger | 5 | +10 | +25 | +30 | +30 | +30 | 1k10 | +0 | +10 | +20 |\n| Ryś wissenlandzki | 5 | +15 | +15 | +15 | +35 | +30 | 1k10 | +5 | +30 | +5 |\n\n- **Zwykły kot** – 3 s, dostępność Powszechna. *Cechy:* Widzenie w Ciemności 2, Rozmiar (Niewielki), Wyszkolony (Ujarzmiony), Broń +BS+1, 2 losowe Cechy.\n- **Hochlandzki kot leśny** (Hochland Forest Cat) – z Gór Środkowych; gęste futro, bystry, łagodny, dobry dla dzieci. *Cechy:* Mieszkaniec Lasu, Widzenie w Ciemności 2, Rozmiar (Niewielki), Tropiciel, Wyszkolony (Ujarzmiony), Broń +BS+1. **5 s 4 p**\n- **Długowłosy drak** (Longhaired Drake) – większy od większości psów, z zachodniego Drakwaldu, rudo-brunatne pręgi i złote, jaszczurcze oczy; w zajazdach Middenlandu zastępuje psy na szczury. Legendy łączą go ze smokami. *Cechy:* Pancerz 1, Żarłoczny, Widzenie w Ciemności 3, Wyszkolony (Ujarzmiony), Broń +BS+3. **4 zk**\n- **Żbik nordlandzki** (Nordland Wildcat) – krzepki, pręgowany i zły z natury; na północy wierzą, że odgania duchy, dlatego trzymają go kapłani Morra. *Cechy:* Mieszkaniec Lasu, Ugryzienie +BS+1, Furia, Magiczny, Widzenie w Ciemności 2, Rozmiar (Niewielki), Wyszkolony (Ujarzmiony), Ochrona (10+), Broń +BS+1. **7 s**\n- **Ryś z Verger** (Verger Tuftcat) – srebrnobiały, z kryzą i pędzelkami na uszach, z północnego Ostlandu i Kisleva; daleko skacze, łatwy w szkoleniu, czuły. *Cechy:* Pancerz 1, Widzenie w Ciemności 2, Rozmiar (Mały), Tropiciel, Wyszkolony (Ujarzmiony, Aportujący), Broń +BS+2. **2 zk 2 s**\n- **Ryś wissenlandzki** (Wissenland Lynx) – dwa razy większy od zwykłego kota, płowy w cętki; terytorialny, trudny w szkoleniu, świetny na szczury. *Cechy:* Widzenie w Ciemności 2, Rozmiar (Mały), Tropiciel, Wyszkolony (Ujarzmiony, Stróżujący), Broń +BS+2. **1 zk 8 s**\n\n**Losowe Cechy kota (k100):** 01–10 Mieszkaniec Lasu; 11–15 Wojowniczy; 16–25 Duży; 26–30 Ugryzienie +BS+1; 31–35 Przebiegły; 36–45 Szybki; 46–55 Furia; 56–70 Magiczny; 71–75 Widzenie w Ciemności +1; 76–80 Wyszkolony (dowolne); 81–90 Tropiciel; 91–00 Ochrona (10+).",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["stwor-psy", "law-blog-psy", "law-blog-zwierze-najmita", "szczur2-obyczaje-przesady"]
+  },
+  {
+    "id": "law-blog-konie",
+    "title": "Rodzaje koni, szkolenia, losowe Cechy i ceny (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "wierzchowce", "jeździectwo", "tabele losowe", "ceny", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Osiem rodzajów wierzchowców i zwierząt pociągowych. W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| **Rumak bojowy (courser)** | 7 | +20 | +40 | +30 | +20 | +30 | 1k10 | +5 | +20 | +5 |\n| **Destrier** | 5 | +30 | +50 | +30 | +10 | +10 | 1k10 | +5 | +20 | +0 |\n| **Osioł** | 4 | +0 | +25 | +30 | +10 | +10 | 1k10 | +5 | +30 | +0 |\n| **Koń pociągowy** | 5 | +5 | +50 | +30 | +0 | +0 | 1k10 | +0 | +20 | +10 |\n| **Muł** | 5 | +5 | +30 | +30 | +10 | +15 | 1k10 | +5 | +20 | +5 |\n| **Paradny (palfrey)** | 6 | +5 | +30 | +30 | +10 | +25 | 1k10 | +5 | +10 | +10 |\n| **Kucyk** | 5 | +5 | +30 | +40 | +20 | +20 | 1k10 | +0 | +15 | +5 |\n| **Koń roboczo-wierzchowy (rouncey)** | 6 | +10 | +30 | +30 | +15 | +20 | 1k10 | +5 | +15 | +10 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności.\n\n| Koń | Opis | Dodatkowe Cechy | Typowy właściciel | Cena | Dostępność |\n|---|---|---|---|---|---|\n| **Rumak bojowy (courser)** | 160 cm; najszybszy koń bojowy, także do wyścigów i polowań | Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec, Bojowy), 2 losowe Cechy | Kawalerzysta, Szlachcic, Rycerz, Żołnierz, Kapłan Wojownik | 70 zk | Powszechna |\n| **Destrier** | 170 cm i więcej; największy i najsilniejszy koń bojowy zakonów, na co dzień się na nim nie jeździ | Ugryzienie +BS+2, Staje Dęba, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny, Wierzchowiec, Bojowy), 2 losowe Cechy | Rycerz, Żołnierz, Kapłan Wojownik | 230 zk | Ograniczona |\n| **Osioł** | 100–110 cm; silny, pewny krok, tani w utrzymaniu, częstszy na południu | Twardziel, Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy, Juczny), 1 losowa Cecha | Hiena Cmentarna, Górnik, Domokrążca, Wieśniak | 2 zk | Powszechna |\n| **Koń pociągowy** | 170 cm; spokojny olbrzym do pługa, wozu i dział | Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny 2, Pociągowy), 1 losowa Cecha | Flisak, Inżynier, Kupiec, Doker, Wieśniak | 4 zk | Powszechna |\n| **Muł** | 110–140 cm; bezpłodna krzyżówka, tańszy w utrzymaniu od konia, wytrzymały | Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy, Juczny), 2 losowe Cechy | Domokrążca, Zakonnica, Wieśniak | 5 zk | Powszechna |\n| **Paradny (palfrey)** | 150 cm; miękki chód, najwygodniejszy na długą drogę | Inochód 3, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec), 2 losowe Cechy | Emisariusz, Prawnik, Szlachcic, Kapłan | 150 zk | Ograniczona |\n| **Kucyk** | do 140 cm; silny i psotny, z surowych stron | Twardziel, Widzenie w Ciemności 2, Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec, Juczny), 2 losowe Cechy | Zielarz, Myśliwy, Górnik, Banita | 10 zk | Powszechna |\n| **Koń roboczo-wierzchowy (rouncey)** | 140–150 cm; koń do wszystkiego, wierzchowiec konnych łuczników i pistolierów, najczęściej spotykany | Inochód, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec, Juczny), 2 losowe Cechy | Doradca, Kawalerzysta, Woźnica, Posłaniec, Strażnik Dróg, Zwiadowca | 15 zk | Powszechna |\n\n**Wyszkolony – zmienione i nowe szkolenia (propozycja autora):**\n- **Ujarzmiony** – +2k10 Ogd, a zwierzę może się uczyć dalej. Cechy Zwierzęcy *nie* pomija w całości.\n- **Spokojny X** – Wymagający (+0) Test Opanowania pozwala pominąć Płochliwego; +10 za każdy punkt (maks. BSW).\n- **Pociągowy X** – ciągnie własną masę przez BWt godzin bez Testu Odporności, a dwa razy tyle przez BWt minut; każdy punkt dodaje 1 do BWt (maks. BSW).\n- **Juczny X** – niesie Obciążenie równe Sile za każdy punkt (×2 za każdy stopień Rozmiaru powyżej Dużego; maks. BWt).\n- **Magiczny** – przyjmuje na grzbiet osobę rzucającą czary.\n- **Bojowy** – w Testach używa Siły Woli jeźdźca zamiast własnej.\n\n**Nowe Cechy:**\n- **Inochód X** (Amble) – miękki chód: +X godzin wygodnej jazdy; strzelanie z siodła łatwiejsze o 1 stopień.\n- **Pewny Krok** (Sure-Feet) – automatycznie zdane Testy na niepewnym gruncie: piargi, kamieniste ścieżki, gęste zarośla.\n\n**Losowe Cechy konia (k100):** 01–10 Inochód +1; 11–15 Wojowniczy; 16–25 Duży; 26–30 Ugryzienie +BS+2; 31–35 Szybki; 36–45 Twardziel; 46–55 Widzenie w Ciemności +1; 56–70 Staje Dęba; 71–75 Skryty; 76–80 Pewny Krok; 81–90 Twardy; 91–00 Wyszkolony (dowolne) +1.\n\n**Pierwszeństwo:** Destrier i koń wierzchowy mają oficjalne profile w Pod Bronią, a ceny podaje cennik kampanii. Ta tabela służy do różnicowania pozostałych koni.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["stwor-konie", "stwor-destrier", "stwor-kon-wierzchowy-pb", "pb-trening-wierzchowca", "pb-opieka-nad-wierzchowcem", "kmg-cennik-zwierzeta", "cecha-stworzenia-wyszkolony", "law-blog-konie-rasy-bojowe", "law-blog-konie-rasy-wierzchowe", "law-blog-konie-rasy-robocze", "law-blog-zwierze-najmita"]
+  },
+  {
+    "id": "law-blog-konie-rasy-bojowe",
+    "title": "Rasy koni bojowych i destrierów (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "wierzchowce", "jeździectwo", "ceny"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Rumak arabski | 8 | +20 | +40 | +60 | +20 | +50 | 1k10 | +10 | +20 | +0 |\n| Bildhofen | 9 | +15 | +45 | +45 | +35 | +45 | 1k10 | +5 | +30 | +5 |\n| Oosternian | 7 | +15 | +40 | +30 | +25 | +30 | 1k10 | +5 | +20 | +5 |\n| Hobby z Wasy | 7 | +25 | +35 | +25 | +10 | +20 | 1k10 | +0 | +0 | +20 |\n| Willenfelder | 7 | +20 | +55 | +30 | +15 | +10 | 1k10 | +5 | +30 | +0 |\n| Auld Veldter | 5 | +30 | +65 | +40 | +10 | +10 | 1k10 | +5 | +20 | +0 |\n| Kasztan averlandzki | 5 | +25 | +60 | +30 | +5 | +10 | 1k10 | +0 | +20 | +5 |\n| Marcher ostlandzki | 6 | +30 | +50 | +50 | +20 | +5 | 1k10 | +5 | +30 | +10 |\n| Sollander | 6 | +20 | +70 | +30 | +30 | +20 | 1k10 | +5 | +30 | 1k10 |\n| Vorberger | 4 | +25 | +40 | +40 | +10 | +10 | 1k10 | +0 | +0 | +20 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności. Znaczenie szkoleń i Cech Inochód oraz Pewny Krok podaje wpis o rodzajach koni.\n\n**Rumaki bojowe**\n- **Rumak arabski** (Arabyan Courser) – ponoć ze skradzionej elfiej krwi z Nehekhary; niezwykle wytrzymały, 140–150 cm. *Cechy:* Wyśmienity 3, Widzenie w Ciemności 2, Rozmiar (Duży), Staje Dęba, Wyszkolony (Ujarzmiony, Spokojny, Wierzchowiec, Bojowy). **700 zk**\n- **Bildhofen** – ze wzgórz Wissenlandu, jeden z najszybszych koni Imperium, gwiazda wyścigów; od 160 cm. *Cechy:* Wyśmienity, Rozmiar (Duży), Pewny Krok, Wyszkolony (Ujarzmiony, Spokojny 2, Wierzchowiec, Bojowy). **180 zk**\n- **Oosternian** – śnieżnobiały, z Middenlandu; w Marienburgu ciągnie powozy bogaczy; 150 cm. *Cechy:* Wyśmienity 2, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec, Bojowy). **320 zk**\n- **Hobby z Wasy** (Wasaner Hobby) – ze Stirlandu, koń banitów i drobnej szlachty, dobry na pierwszego konia bojowego; do 150 cm. *Cechy:* Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny, Wierzchowiec, Bojowy). **70 zk**\n- **Willenfelder** – szary do czarnego z Averlandu; ciężki, szybki, okropny charakter, a w bitwie spokojny; od 160 cm. *Cechy:* Ugryzienie +BS+2, Furia, Staje Dęba, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec, Juczny, Bojowy); bez cech: Płochliwy. **90 zk**\n\n**Destriery**\n- **Auld Veldter** – z Ostermarku; „stary” tylko z nazwy, wymyślonej dla lepszej sprzedaży; 170–180 cm. *Cechy:* Ugryzienie +BS+2, Staje Dęba, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny 2, Wierzchowiec, Bojowy), Broń +BS+4. **250 zk**\n- **Kasztan averlandzki** (Averland Sorrel) – od tysiąca lat w armiach południa, ciągnie też ciężkie działa; od 170 cm. *Cechy:* Staje Dęba, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny, Pociągowy 3, Wierzchowiec, Bojowy). **240 zk**\n- **Marcher ostlandzki** (Ostland Marcher) – z pogranicza z Kislevem; zwarty, wyjątkowo wytrzymały; 160 cm. *Cechy:* Twardziel 2, Widzenie w Ciemności 2, Staje Dęba, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec, Bojowy). **255 zk**\n- **Sollander** – kolos dawnej armii Sollandu, elegancki i kąśliwy; 180 cm i więcej, jedna z najdroższych ras. *Cechy:* Ugryzienie +BS+2, Wyśmienity 2, Furia, Nienawiść (Zielonoskórzy), Staje Dęba, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny, Wierzchowiec, Juczny, Bojowy). **1000 zk**\n- **Vorberger** – gniady z Reiklandu, dwa tysiące lat służby w zakonach Sigmara; łagodny; 160 cm. *Cechy:* Inochód, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec, Juczny 2, Bojowy). **230 zk**",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-konie", "stwor-konie", "pb-opieka-nad-wierzchowcem"]
+  },
+  {
+    "id": "law-blog-konie-rasy-wierzchowe",
+    "title": "Rasy koni wierzchowych i kucyków (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "wierzchowce", "jeździectwo", "ceny"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Feiner Schritt | 7 | +0 | +30 | +30 | +20 | +30 | 1k10 | +5 | +10 | +10 |\n| Koń z Heine | 7 | +10 | +25 | +50 | +10 | +40 | 1k10 | +10 | +10 | +10 |\n| Khival | 7 | +10 | +25 | +35 | +15 | +20 | 1k10 | +5 | +20 | +5 |\n| Paradny z Siert | 6 | +15 | +20 | +35 | +10 | +20 | 1k10 | +0 | +0 | +10 |\n| Vilvizan | 6 | +10 | +30 | +40 | +15 | +20 | 1k10 | +0 | +40 | +0 |\n| Alt-Volgener | 5 | +0 | +35 | +20 | +15 | +10 | 1k10 | +5 | +0 | +5 |\n| Denkesian | 6 | +10 | +40 | +30 | +20 | +20 | +0 | +10 | +20 | +15 |\n| Genet z Grau | 5 | +10 | +30 | +25 | +5 | +20 | 1k10 | +5 | +10 | +5 |\n| Cob strzygański | 5 | +10 | +40 | +30 | +15 | +15 | 1k10 | +10 | +30 | +15 |\n| Vyormytov | 7 | +20 | +30 | +40 | +25 | +40 | 1k10 | +5 | +35 | +5 |\n| Aachdenie | 5 | +0 | +25 | +40 | +20 | +10 | 1k10 | +5 | +20 | +20 |\n| Koń z Bek | 5 | +25 | +35 | +40 | +25 | +15 | 1k10 | +5 | +20 | +0 |\n| Bellasechsen | 4 | +0 | +10 | +10 | +25 | +20 | +0 | +10 | +15 | +20 |\n| Geopony | 4 | +5 | +50 | +40 | +25 | +30 | 1k10 | +10 | +5 | +15 |\n| Kucyk z Tromy | 5 | +5 | +40 | +50 | +10 | +10 | 1k10 | +15 | +35 | +0 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności. Znaczenie szkoleń i Cech Inochód oraz Pewny Krok podaje wpis o rodzajach koni.\n\n**Konie paradne**\n- **Feiner Schritt** – „piękny krok” – konie o najgładszym chodzie, ze stadnin Middenlandu i Reiklandu; 140 cm. *Cechy:* Inochód 4, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny, Wierzchowiec). **165 zk**\n- **Koń z Heine** (Heiner Horse) – z jednej jedynej stadniny w Averlandzie; uszy zwrócone do środka, wiry na szyi; ulubieniec dam; 150 cm. *Cechy:* Inochód 6, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec). **360 zk**\n- **Khival** – z Ostermarku, sierść o metalicznym złotym połysku; toleruje czarodziejów, dlatego kupują go Kolegia; od 150 cm. *Cechy:* Inochód 2, Wyśmienity, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny, Magiczny, Wierzchowiec). **310 zk**\n- **Paradny z Siert** (Siert Palfrey) – słaby wzrok i rozum, ale żyje ponad 60 lat; koń uboższej szlachty, przechodzi z rąk do rąk; do 150 cm. *Cechy:* Inochód 2, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Wierzchowiec); bez cech: Widzenie w Ciemności. **115 zk**\n- **Vilvizan** – siwy z Ostermarku, hodowany ponad dwa tysiące lat; uparty, dojrzewa powoli; 140–150 cm. *Cechy:* Inochód 4, Rozmiar (Duży), Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec). **170 zk**\n\n**Konie roboczo-wierzchowe**\n- **Alt-Volgener** – tani i oszczędny, hodowany w Talabeklandzie do pługa; do 150 cm. *Cechy:* Inochód, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec). **13 zk 12 s**\n- **Denkesian** – nakrapiany koń z Hochlandu, ozdoba jarmarków i cyrków; ok. 160 cm. *Cechy:* Inochód, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec, Juczny). **15 zk 10 s**\n- **Genet z Grau** (Grauller Genet) – stara rasa z Vorberglandu; do pługa, na targ i do świątyni, słaby wzrok; 140 cm. *Cechy:* Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec, Juczny); bez cech: Widzenie w Ciemności. **12 zk**\n- **Cob strzygański** (Strigany Cob) – srokaty koń taborów; łagodny i pracowity; do 150 cm. *Cechy:* Inochód, Wyszkolony (Spokojny), Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy 2, Wierzchowiec, Juczny 2). **22 zk**\n- **Vyormytov** – ciemny, z północnego Ostlandu; podstawowy koń bojowy tamtejszej kawalerii; 150 cm. *Cechy:* Inochód, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec, Bojowy). **16 zk 8 s**\n\n**Kucyki**\n- **Aachdenie** – z Ostlandu; spokojny i cierpliwy, do nauki jazdy; do 120 cm. *Cechy:* Inochód, Twardziel, Wyszkolony (Ujarzmiony, Wierzchowiec). **7 zk**\n- **Koń z Bek** (Bek Horse) – pręgowany z Talabeklandu; gryzie i kopie, ma zapał do wojny, niektóre wioski uważają go za święty; do 130 cm. *Cechy:* Ugryzienie +BS+2, Twardziel, Widzenie w Ciemności 2, Pewny Krok, Wyszkolony (Ujarzmiony, Wierzchowiec, Bojowy). **11 zk 6 s**\n- **Bellasechsen** – do 70 cm, z Averlandu; pod siodło tylko dla dzieci i gnomów, w Nuln prowadzi niewidomych. *Cechy:* Twardziel, Widzenie w Ciemności 2, Rozmiar (Mały), Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec). **8 zk 9 s**\n- **Geopony** – z Nordlandu; schodzi po klifach i w nadmorskie zapadliska („geo”); 120–130 cm. *Cechy:* Twardziel 2, Widzenie w Ciemności 2, Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy 2, Wierzchowiec, Juczny 2). **12 zk 8 s**\n- **Kucyk z Tromy** (Troma Pony) – z wysp na północ od Nordlandu; kudłaty, odważny i bystry; 80–90 cm. *Cechy:* Pancerz 1, Twardziel 3, Widzenie w Ciemności 2, Wyszkolony (Ujarzmiony, Pociągowy, Wierzchowiec, Juczny 2). **12 zk 6 s**",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-konie", "stwor-konie", "pb-opieka-nad-wierzchowcem"]
+  },
+  {
+    "id": "law-blog-konie-rasy-robocze",
+    "title": "Rasy koni pociągowych i osłów (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "stworzenie",
+    "tags": ["zwierzęta", "wierzchowce", "jeździectwo", "ceny"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "W tabeli stoi modyfikator do rzutu **2k10** (np. „+20” to 2k10+20); „1k10” oznacza rzut jedną kością. Żywotność wylicza się ze wzoru dla Rozmiaru.\n\n| | Sz | WW | S | Wt | I | Zw | Zr | Int | SW | Ogd |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Bergsburger | 4 | +15 | +40 | +40 | +5 | +10 | 1k10 | +0 | +0 | +0 |\n| Kaltblut z Holswigu | 5 | +0 | +45 | +30 | +0 | +5 | 1k10 | +0 | +5 | +10 |\n| Kislevski koń pociągowy | 4 | +10 | +55 | +35 | +10 | +0 | 1k10 | +0 | +20 | +0 |\n| Koń z Litten | 5 | +15 | +35 | +35 | +5 | +15 | 1k10 | +0 | +0 | +10 |\n| Stary shire z Krainy Zgromadzenia | 4 | +10 | +50 | +40 | +5 | +10 | 1k10 | +0 | +10 | +5 |\n| Osioł z Altahlen | 5 | +0 | +30 | +30 | +10 | +20 | 1k10 | +5 | +25 | +5 |\n| Honass z Greenleaf | 3 | +0 | +35 | +30 | +30 | +15 | 1k10 | +5 | +20 | +10 |\n| Salinbader | 5 | +0 | +45 | +30 | +10 | +5 | 1k10 | +5 | +10 | +20 |\n| Osioł z Therry | 6 | +10 | +30 | +50 | +10 | +15 | 1k10 | +5 | +25 | +5 |\n| Osioł z Vennlandu | 4 | +10 | +25 | +25 | +15 | +25 | 1k10 | +5 | +20 | +20 |\n\n**Wspólne Cechy:** Zwierzęcy, Płochliwy, Długi Krok, Broń +BS+3, Widzenie w Ciemności. Znaczenie szkoleń i Cech Inochód oraz Pewny Krok podaje wpis o rodzajach koni.\n\n**Konie pociągowe**\n- **Bergsburger** – z Hochlandu, znany od czasów Cheruzenów; opanowany; 180 cm. *Cechy:* Twardziel, Widzenie w Ciemności 2, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny 2, Pociągowy 5, Juczny 2). **8 zk**\n- **Kaltblut z Holswigu** (Holswig Kaltblut) – siła napędowa Reiklandu: orze, zwozi drewno, ściąga barki z mielizn; 150 cm. *Cechy:* Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny 1, Pociągowy). **3 zk**\n- **Kislevski koń pociągowy** (Kislevite Dray) – jedna z najstarszych ras północy, pracuje ok. 40 lat; 150 cm, a należy do najsilniejszych. *Cechy:* Twardziel, Rozmiar (Duży), Wyszkolony (Ujarzmiony, Spokojny 2, Pociągowy 5, Juczny 3). **8 zk**\n- **Koń z Litten** (Littener Draught) – złoty z białą grzywą, z Wissenlandu; żwawy, chodzi też pod siodłem; od 160 cm. *Cechy:* Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy 3, Wierzchowiec). **5 zk**\n- **Stary shire z Krainy Zgromadzenia** (Old Mootland Shire) – „wielki koń imperialny”, przybył z niziołkami i ich ogrzą strażą; 180 cm. *Cechy:* Rozmiar (Duży), Wyszkolony (Ujarzmiony, Pociągowy 4, Juczny). **5 zk**\n\n**Osły**\n- **Osioł z Altahlen** (Altahlenean Donkey) – z Gór Szarych w Wissenlandzie; jego mleko trafia do wielu tamtejszych potraw; 120–130 cm. *Cechy:* Twardziel, Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy, Juczny, Wierzchowiec). **2 zk 14 s**\n- **Honass z Greenleaf** (Greenleaf Honass) – „osioł” po niziołczemu; mały, silny, pracuje w kopalniach Gór Czarnych; 100 cm. *Cechy:* Twardziel 2, Widzenie w Ciemności 2, Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy, Juczny). **3 zk 6 s**\n- **Salinbader** – ogromny, kudłaty osioł z Nordlandu, uszy tak ciężkie, że opadają; ojciec mułów; 160 cm. *Cechy:* Pancerz 2, Twardziel 2, Rozmiar (Duży), Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy 2, Juczny). **5 zk 4 s**\n- **Osioł z Therry** (Therra Ass) – ze Stirlandu; miękki chód, drażliwy, dobry pod siodło; 150 cm. *Cechy:* Pancerz 1, Furia, Twardziel, Rozmiar (Duży), Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy, Juczny 2, Wierzchowiec). **5 zk 10 s**\n- **Osioł z Vennlandu** (Vennland Donkey) – gołębioszary, łagodny towarzysz pasterzy i domokrążców; 120 cm. *Cechy:* Pewny Krok, Wyszkolony (Ujarzmiony, Pociągowy, Juczny). **1 zk 15 s**",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-konie", "stwor-konie", "pb-opieka-nad-wierzchowcem"]
+  },
+  {
+    "id": "law-blog-zwierze-najmita",
+    "title": "Pies, kot i koń jako Najmita – profesje zwierząt (blog LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "tags": ["zwierzęta", "profesje", "najmici", "tresura", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Zwierzę bohatera można prowadzić jak **Najmitę**: ma kartę postaci i dostaje **połowę PD** właściciela. Podstawka nie daje mu jednak profesji, w którą mógłby te PD wkładać. Poniższe ścieżki wypełniają tę lukę. Zwierzę pomaga w Testach tylko właścicielowi i tylko tam, gdzie to ma sens (np. warczy przy Zastraszaniu).\n\n**PIES** – Cechy: WW, I, SW (poz. 1), S (2), Wt (3), Zw (4)\n| Poziom | Umiejętności | Talenty |\n|---|---|---|\n| 1. Szczeniak w szkoleniu | Atletyka, Charyzma, Percepcja, Pływanie, Tropienie, Unik, Występy (Posłuszeństwo), Zastraszanie | Chodu!, Niegodny Uwagi, Widzenie w Ciemności, Wyczulony Zmysł (Węch) |\n| 2. Pies | Broń Biała (Kły i Pazury), Intuicja, Nawigacja, Opanowanie, Sztuka Przetrwania, Występy (Sztuczki) | Bitewny Refleks, Groźny, Silne Nogi, Wykrywanie Magii |\n| 3. Wyszkolony pies | Odporność, Skradanie, Występy (Pasienie albo Wystawianie), Występy (Szczekanie) | Nieustraszony (dowolne), Nos do Kłopotów, Rozproszenie Uwagi, Silny Cios |\n| 4. Stary wyga | Oswajanie, Wspinaczka | Nieubłagany, Rozbrojenie, Straszny, Żelazna Wola |\n\n**KOT** – Cechy: WW, I, Zw (poz. 1), SW (2), Wt (3), Ogd (4)\n| Poziom | Umiejętności | Talenty |\n|---|---|---|\n| 1. Kociak | Atletyka, Broń Biała (Kły i Pazury), Intuicja, Percepcja, Skradanie, Sztuka Przetrwania, Tropienie, Wspinaczka | Na Cztery Łapy, Szósty Zmysł, Widzenie w Ciemności, Wyczulony Zmysł (Słuch albo Węch) |\n| 2. Kot | Charyzma, Odporność, Opanowanie, Unik, Występy (Drzemka), Występy (Miauczenie albo Mruczenie) | Niegodny Uwagi, Szczęście, Ulicznik albo Włóczykij, Wykrywanie Magii |\n| 3. Wyszkolony kot | Nawigacja, Rzemiosło (Kłaczki), Występy (Posłuszeństwo), Zastraszanie | Bitewny Refleks, Nos do Kłopotów, Odporny na (Chaos), Sprężynka |\n| 4. Kocur weteran | Pływanie, Występy (Sztuczki) | Czysta Dusza, Nieustraszony (Psy), Percepcja Magiczna, *Naznaczony losem* |\n\n*Naznaczony losem* (nowy Talent, maks. 1, proponowany koszt 500 PD) – +1 Punkt Przeznaczenia.\n\n**KOŃ** – Cechy: S, Wt, SW (poz. 1), WW (2), Zw (3), I (4)\n| Poziom | Umiejętności | Talenty |\n|---|---|---|\n| 1. Koń w szkoleniu | Atletyka, Intuicja, Odporność, Percepcja, Pływanie, Sztuka Przetrwania, Unik, Występy (Posłuszeństwo) | Chodu!, Silny Cios, Szósty Zmysł, Tragarz |\n| 2. Koń | Broń Biała (Zęby i Kopyta), Nawigacja, Opanowanie, Skradanie, Występy (Sztuczki), Zastraszanie | Groźny, Silne Nogi, Szybkobiegacz, Twardziel |\n| 3. Wyszkolony koń | Charyzma, Powożenie (dowolne), Występy (Pokazy), Wspinaczka | Bardzo Szybki, Mocne Plecy, Nieugięty, Straszny |\n| 4. Koń weteran | Język (Bitewny), Występy (Ujeżdżenie) | Berserkerska Szarża, Krzepki, Nieubłagany, Zejście z Linii |",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-psy", "law-blog-koty", "law-blog-konie", "umiejetnosc-tresura", "cecha-stworzenia-wyszkolony"]
+  },
+  {
+    "id": "law-blog-orkowie-plemie",
+    "title": "Białoczaszki – gotowe plemię orków z Reikwaldu (Da Whiteskullz)",
+    "category": "lore",
+    "kind": "organizacja",
+    "tags": ["zielonoskórzy", "przeciwnicy", "las", "tworzenie bn", "gotowe postacie"],
+    "places": ["reikland"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Blisko sto orków z Reikwaldu, gotowych do wstawienia w każdy las Imperium. Siedzą w ruinie dawnego fortu granicznego, obwarowanej byle czym. Plemię jest niezwykłe, bo **nie ma w nim goblinów**: wódz ich nienawidzi, więc całą brudną robotę wykonują **ludzcy niewolnicy**. Kto pracuje źle, trafia do kotła. Dzięki temu w obozie jest kogo ratować, z kim gadać i kogo podburzyć.\n\n| Banda | Szef | Skład | Czym się zajmuje |\n|---|---|---|---|\n| **Łowcy Goblinów Mawzaga** (33) | Mawzag da Mighty | Krabbit, szaman ’Edcruncha, woźnica Guzzwizza, 6 Dużych, 5 na dzikach, 10 chłopaków, 8 młodych | straż wodza i jazda na dzikach |\n| **Krwawe Dzidy** (21) | Urgat da Git | zwiadowcy, 12 łuczników, 3 młodych | podchody; reszta uważa ich za chytrych jak gobliny |\n| **Chłopaki Bonsbashy** (19) | Bonsbasha | zbrojmistrz Oddlug, 2 strażników, 9 chłopaków, 6 młodych | solidna piechota |\n| **Bolesne Chłopaki** (13) | Kaptain Arghaz | Dok Stikkit, Sinkah, 6 wraczarzy, 4 młodych | topią i łupią barki na Reiku; bogaci i powszechnie znienawidzeni |\n| **Squigożercy Guzzla** (12) | Guzzl da Goormond | łapacz Buggrit, 5 pasterzy, 5 młodych | pilnują squigów, snotlingów, czasem niewolników |\n\n**Kto tu z kim walczy:**\n- **Mawzag** marzy o „porządnym wojsku” na wzór Czarnych Orków, musztruje bandę i chce oczyścić Góry Szare z goblinów. Potrzebuje więcej plemion i więcej niewolników.\n- **Krabbit**, jego doradca i nadzorca niewolników, to on podsunął pomysł z ludźmi. Wie, że plan wodza skończy się rzezią, i szuka sposobu, by się go pozbyć. **Zna staroświatowy** i podchwyci każdy rozsądny układ, także z bohaterami.\n- **’Edcruncha** czaruje, choć nie rozumie jak. Boli go głowa, a ulgę dają tylko grzybowe wywary.\n- **Urgat** dręczy niewolników i nie cierpi Krabbita.\n\n**Jak budować własnych orków:** weź profil z podstawki i dodaj rozwinięcia za kolejne poziomy Profesji, bez Talentów. Młody ma 1 poziom, chłopak 2–3, Duży albo szef 4–5, wódz 6–7. To celowo nie są wyrównane spotkania: szefów większość drużyn powinna omijać. Pasujące Profesje: Doradca, Rzemieślnik, Woźnica, Gwardzista, Zielarz, Myśliwy, Rycerz, Banita, Medyk, Gladiator, Protagonista, Szczurołap, Zwiadowca, Żołnierz, Wieśniak, Zarządca, Wiedźma, Wraczarz.\n\nTekst źródłowy jest niedokończony: tła części postaci autor nie napisał.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["stwor-orki", "law-blog-orkowie-mawzag", "law-blog-orkowie-szaman", "law-blog-orkowie-dzidy", "law-blog-orkowie-bonsbasha", "law-blog-orkowie-wraczarze", "law-blog-orkowie-guzzl"]
+  },
+  {
+    "id": "law-blog-orkowie-mawzag",
+    "title": "Mawzag da Mighty i jego banda – profile (Białoczaszki)",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "zielonoskórzy", "przeciwnicy", "banici"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Trzon plemienia Białoczaszek: wódz, jego doradca, woźnica rydwanu i straż.\n\n**Mawzag da Mighty, wódz (Złoto 1)** – za młodu przystał do Czarnych Orków i 25 lat był strażnikiem wodza Gulguza. Gobliny zabiły Gulguza zdradą podczas szturmu tunelami na Karaz Angaraz, a Mawzag poprzysiągł im zemstę.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 78 | 56 | 61 | 90 | 28 | 30 | 36 | 32 | 63 | 47 | 66 |\n\n*Umiejętności:* Atletyka 60, Broń Biała (Podstawowa) 108, Dowodzenie 67, Jeździectwo (Dziki) 40, Odporność 120, Opanowanie 93, Percepcja 58, Unik 60, Zastraszanie 81.\n*Cechy:* Broń (wielki rąbak) +12, Nie Czuje Bólu, Nie do Zdarcia, Nienawiść (Gobliny), Pancerz 4, Rozmiar (Duży), Twardziel, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Krabbit Krapflingah, nadzorca niewolników (Srebro 4)** – cherlawy jak na orka, ale bystry; przesłuchuje każdego złapanego człowieka, bo ludzie to jego obsesja.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 31 | 53 | 75 | 31 | 31 | 28 | 51 | 41 | 37 | 23 |\n\n*Umiejętności:* Atletyka 51, Broń Biała (Bijatyka) 55, Broń Biała (Podstawowa) 60, Charyzma 42, Jeździectwo (Dziki) 36, Język (Staroświatowy) 61, Odporność 105, Opanowanie 68, Percepcja 51, Wiedza (Ludzie) 66, Zastraszanie 58.\n*Cechy:* Broń (łapacz ludzi) +9, Nie do Zdarcia, Pancerz 3, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Guzzwizza, woźnica rydwanu (Srebro 3)** – dzikie oczy, żyje dla prędkości.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 39 | 46 | 58 | 62 | 32 | 52 | 34 | 17 | 53 | 14 | 22 |\n\n*Umiejętności:* Atletyka 67, Broń Biała (Bijatyka) 49, Broń Zasięgowa (Unieruchamiająca) 61, Jeździectwo (Dziki) 67, Język (Staroświatowy) 22, Odporność 82, Opieka nad Zwierzętami 37, Percepcja 42, Powożenie 72, Zastraszanie 73.\n*Cechy:* Broń (rąbak) +9, Nie do Zdarcia, Niewrażliwość na Psychologię, Pancerz 3, Strzelanie (bicz, 6) +7, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Duży z Białoczaszek (6; Srebro 5)** – najwięksi w obozie, na wojnę ruszają na dzikach.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 60 | 35 | 55 | 60 | 30 | 40 | 30 | 20 | 45 | 20 | 27 |\n\n*Umiejętności:* Atletyka 60, Broń Biała (Bijatyka) 75, Broń Biała (Podstawowa) 80, Broń Zasięgowa (Miotana) 40, Jeździectwo (Dziki) 50, Odporność 75, Opanowanie 55, Opieka nad Zwierzętami 30, Unik 55, Zastraszanie 65.\n*Cechy:* Broń (ciężka dzida) +10, Nie do Zdarcia, Pancerz 4, Twardziel, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Chłopak na dziku (5; Srebro 3)** – zwiad wokół obozu.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 55 | 30 | 55 | 60 | 25 | 40 | 30 | 20 | 40 | 20 | 27 |\n\n*Umiejętności:* Atletyka 45, Broń Biała (Bijatyka) 65, Broń Biała (Podstawowa) 65, Jeździectwo (Dziki) 45, Odporność 70, Opieka nad Zwierzętami 30, Unik 45, Zastraszanie 60.\n*Cechy:* Broń (ciężka dzida) +10, Nie do Zdarcia, Pancerz 3, Twardziel, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Chłopak z Białoczaszek (10; Srebro 3)** – pilnują wodza, Krabbita i szamana.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 55 | 35 | 40 | 65 | 20 | 35 | 30 | 20 | 45 | 20 | 20 |\n\n*Umiejętności:* Atletyka 40, Broń Biała (Bijatyka) 65, Broń Biała (Podstawowa) 70, Broń Zasięgowa (Miotana) 40, Odporność 80, Opanowanie 50, Percepcja 25, Unik 45, Zastraszanie 45.\n*Cechy:* Broń (rąbak) +8, Nie do Zdarcia, Pancerz 3, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Młody z Białoczaszek (8; Brąz 4)** – najsilniejsi z młodych.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 30 | 40 | 55 | 20 | 30 | 25 | 20 | 40 | 15 | 18 |\n\n*Umiejętności:* Atletyka 35, Broń Biała (Bijatyka) 50, Broń Biała (Podstawowa) 50, Odporność 60, Unik 35, Zastraszanie 45.\n*Cechy:* Broń (rąbak) +8, Nie do Zdarcia, Pancerz 2, Widzenie w Ciemności, Wojowniczy, Zaraza.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-orkowie-plemie", "stwor-orki"]
+  },
+  {
+    "id": "law-blog-orkowie-szaman",
+    "title": "’Edcruncha, szaman orków, i Tradycja Wielkiego Waaagh! – profil i zaklęcie (Białoczaszki)",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "zielonoskórzy", "magia zielonoskórych", "przeciwnicy"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "**’Edcruncha, szaman (Srebro 1)** – gdy pierwszy raz wyszedł z lasu, trzem goblinom, które na niego skoczyły, popękały głowy. Dziesięć lat warzył na łańcuchu wywary dla goblińskiego szefa. Ponury i milczący: czaruje wsparty na kosturze, z zaciśniętymi powiekami.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 24 | 32 | 71 | 39 | 32 | 40 | 28 | 54 | 14 | 22 |\n\n*Umiejętności:* Broń Biała (Kostur) 55, Język (Magiczny) 53, Odporność 96, Opanowanie 74, Percepcja 49, Rzemiosło (Zielarz) 60, Skradanie (Wieś) 47, Splatanie Magii (Waaagh!) 69, Unik 47, Zastraszanie 47.\n*Cechy:* Broń +7, Magiczny, Nie do Zdarcia, Ochrona (9+), Rzucanie Czarów (Wielkie Waaagh!), Widzenie w Ciemności, Wojowniczy, Zaraza.\n*Zaklęcia:* Upuszczenie, ’Eadsquisha, Straszny.\n\n**Cecha tradycji (wersja autora, tymczasowa):** za każdych **5 orków walczących** w promieniu SW metrów szaman ma **+1 do Testów Splatania Magii (Waaagh!)** albo **+1 do Obrażeń** zaklęcia (razem najwyżej BSW). Skorzystanie z premii oznacza zawsze **Mniejszą Manifestację**, a jeśli już mu grozi mniejsza – **Większą**. Dublet na rzucie manifestacji daje dodatkowo Większą Manifestację 96–00 (Eteryczne sprzężenie zwrotne).\n\n**’Eadsquisha** – PZ 8 (u tego BN 4, bo nie ma Talentów) • Zasięg: 4 metry • Cel: 1+ • Czas: Natychmiastowy\nLosowa ofiara w zasięgu zdaje **Wymagający (+0) Test Odporności** albo ginie, gdy głowa zapada się jej z mokrym chrupnięciem. Jeśli zginie, celem staje się następna. Zaklęcie kończy się, gdy ktoś przeżyje albo zabraknie celów.\n\nZasady Waaagh! z Nieoficjalnego Grimuaru są pełniejsze; tę wersję warto traktować jako prosty zamiennik.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-orkowie-plemie", "stwor-orki"]
+  },
+  {
+    "id": "law-blog-orkowie-dzidy",
+    "title": "Urgat da Git i Krwawe Dzidy – profile (Białoczaszki)",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "zielonoskórzy", "przeciwnicy", "banici"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Zwiadowcy i łucznicy plemienia Białoczaszek. Zastawiają pułapki i strzelają z zasadzki.\n\n**Urgat da Git, szef (Brąz 5)** – okrutnik, który lubi patrzeć, jak coś krwawi.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 59 | 47 | 73 | 44 | 53 | 49 | 33 | 32 | 16 | 28 |\n\n*Umiejętności:* Atletyka 68, Broń Biała (Bijatyka) 50, Broń Biała (Podstawowa) 65, Broń Zasięgowa (Łuk) 79, Odporność 98, Opanowanie 37, Percepcja 64, Skradanie (Wieś) 73, Tropienie 59, Unik 40, Wspinaczka 67, Zastawianie Pułapek 59, Zastraszanie 52.\n*Cechy:* Broń (paskudna dzida) +9, Furia, Mieszkaniec Lasu, Nie do Zdarcia, Pancerz 2, Strzelanie (ciężki łuk, 45) +10, Twardziel, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Orkowy zwiadowca (Brąz 5)** – najchytrzejsi z łuczników; źródło podaje raz 5, raz 12 sztuk.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 50 | 45 | 65 | 30 | 50 | 35 | 30 | 30 | 20 | 19 |\n\n*Umiejętności:* Atletyka 55, Broń Biała (Bijatyka) 45, Broń Biała (Podstawowa) 55, Broń Zasięgowa (Łuk) 65, Odporność 85, Opanowanie 35, Percepcja 45, Skradanie (Wieś) 45, Tropienie 35, Unik 55, Wspinaczka 60, Zastawianie Pułapek 45, Zastraszanie 50.\n*Cechy:* Broń (paskudna dzida) +9, Mieszkaniec Lasu, Nie do Zdarcia, Pancerz 2, Strzelanie (łuk, 50) +8, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Łucznik (12; Brąz 4)** – wolą strzały od rąbaków.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 45 | 45 | 60 | 25 | 35 | 35 | 30 | 30 | 20 | 19 |\n\n*Umiejętności:* Atletyka 40, Broń Biała (Bijatyka) 45, Broń Biała (Podstawowa) 50, Broń Zasięgowa (Łuk) 55, Odporność 75, Opanowanie 35, Percepcja 35, Skradanie (Wieś) 40, Unik 40, Wspinaczka 55, Zastawianie Pułapek 45, Zastraszanie 50.\n*Cechy:* Broń (dzida) +8, Nie do Zdarcia, Pancerz 2, Strzelanie (łuk, 50) +9, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Młody z Krwawych Dzid (3; Brąz 4)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 35 | 35 | 50 | 25 | 35 | 25 | 30 | 30 | 20 | 16 |\n\n*Umiejętności:* Atletyka 40, Broń Biała (Bijatyka) 45, Broń Biała (Podstawowa) 45, Odporność 55, Unik 40, Zastraszanie 40.\n*Cechy:* Broń (rąbak) +7, Nie do Zdarcia, Pancerz 2, Widzenie w Ciemności, Wojowniczy, Zaraza.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-orkowie-plemie", "stwor-orki"]
+  },
+  {
+    "id": "law-blog-orkowie-bonsbasha",
+    "title": "Bonsbasha i jego Chłopaki – profile (Białoczaszki)",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "zielonoskórzy", "przeciwnicy", "banici"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Piechota plemienia Białoczaszek, świeżo wydzielona z bandy wodza.\n\n**Bonsbasha da Big ’Un, szef (Brąz 5)** – świetny żołnierz i fatalny dowódca; nieposłusznych zjada.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 68 | 45 | 58 | 76 | 35 | 41 | 24 | 18 | 55 | 14 | 24 |\n\n*Umiejętności:* Broń Biała (Podstawowa) 93, Odporność 101, Opanowanie 70, Percepcja 50, Unik 66, Zastraszanie 72.\n*Cechy:* Broń (kolczasta pała) +10, Nie do Zdarcia, Pancerz 4, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Oddlug da Smiff, zbrojmistrz (Srebro 1)** – małomówny, od małego pod pięścią Bonsbashy.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 51 | 29 | 73 | 66 | 37 | 23 | 59 | 38 | 31 | 8 | 22 |\n\n*Umiejętności:* Broń Biała (Bijatyka) 56, Broń Biała (Podstawowa) 61, Odporność 86, Opanowanie 41, Percepcja 42, Rzemiosło (Kowal) 69, Zastraszanie 78.\n*Cechy:* Broń (olbrzymi młot) +12, Nie do Zdarcia, Pancerz 5, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Strażnik Bonsbashy (2; Srebro 3)** – nie odstępują szefa.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 35 | 40 | 60 | 15 | 35 | 20 | 25 | 60 | 20 | 22 |\n\n*Umiejętności:* Atletyka 55, Broń Biała (Bijatyka) 55, Broń Biała (Podstawowa) 65, Broń Zasięgowa (Łuk) 50, Odporność 80, Opanowanie 75, Percepcja 25, Unik 50, Zastraszanie 55.\n*Cechy:* Broń (wielki rąbak) +9, Nie do Zdarcia, Pancerz 3, Strzelanie (łuk, 50) +8, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Chłopak Bonsbashy (9; Srebro 3)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 35 | 35 | 50 | 15 | 25 | 20 | 25 | 50 | 20 | 18 |\n\n*Umiejętności:* Atletyka 40, Broń Biała (Bijatyka) 50, Broń Biała (Podstawowa) 50, Broń Zasięgowa (Łuk) 40, Odporność 60, Opanowanie 55, Unik 35, Zastraszanie 40.\n*Cechy:* Broń (rąbak) +7, Nie do Zdarcia, Pancerz 3, Strzelanie (łuk, 50) +8, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Młody Bonsbashy (6; Brąz 4)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 35 | 30 | 35 | 45 | 15 | 25 | 20 | 25 | 45 | 20 | 15 |\n\n*Umiejętności:* Atletyka 30, Broń Biała (Bijatyka) 40, Broń Biała (Podstawowa) 40, Odporność 50, Unik 30, Zastraszanie 40.\n*Cechy:* Broń (rąbak) +7, Nie do Zdarcia, Pancerz 2, Widzenie w Ciemności, Wojowniczy, Zaraza.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-orkowie-plemie", "stwor-orki"]
+  },
+  {
+    "id": "law-blog-orkowie-wraczarze",
+    "title": "Kaptain Arghaz i Bolesne Chłopaki, orkowi wraczarze z Reiku – profile (Białoczaszki)",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "zielonoskórzy", "przeciwnicy", "banici"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Mała banda, która topi i łupi barki na Reiku. Bogata, znienawidzona i pod ochroną wodza, bo przynosi łupy.\n\n**Kaptain Arghaz da Paindealah (Brąz 5)** – bezwzględny pirat, mało kto mu się sprzeciwia.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 75 | 46 | 68 | 59 | 49 | 26 | 22 | 32 | 53 | 34 | 26 |\n\n*Umiejętności:* Atletyka 31, Broń Biała (Bijatyka) 80, Broń Biała (Podstawowa) 95, Broń Zasięgowa (Kusza) 56, Dowodzenie 44, Odporność 79, Opanowanie 73, Percepcja 64, Pływanie 83, Unik 46, Wioślarstwo 83, Wspinaczka 83, Zastawianie Pułapek 37, Zastraszanie 83.\n*Cechy:* Broń (ząbkowany hak) +11, Nie do Zdarcia, Pancerz 4, Strzelanie (wielka kusza, 100) +9, Twardziel, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Dok Stikkit, orkowy medyk (Srebro 2)** – żartuje kosztem pacjentów, a często żąda bójki przed leczeniem.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 51 | 26 | 52 | 61 | 31 | 22 | 39 | 49 | 58 | 27 | 22 |\n\n*Umiejętności:* Atletyka 32, Broń Biała (Bijatyka) 61, Broń Biała (Podstawowa) 66, Leczenie 59, Odporność 81, Opanowanie 78, Percepcja 46, Unik 32, Zastraszanie 62.\n*Cechy:* Broń (piła) +9, Nie do Zdarcia, Pancerz 2, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Sinkah, pirat (Brąz 5)** – nie odstępuje kapitana.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 58 | 42 | 54 | 56 | 44 | 40 | 25 | 19 | 54 | 23 | 20 |\n\n*Umiejętności:* Atletyka 50, Broń Biała (Bijatyka) 63, Broń Biała (Podstawowa) 78, Broń Zasięgowa (Unieruchamiająca) 47, Odporność 76, Opanowanie 69, Percepcja 54, Pływanie 64, Unik 60, Wioślarstwo 69, Wspinaczka 64, Zastawianie Pułapek 35, Zastraszanie 54.\n*Cechy:* Broń (wielkie wiosło) +10, Nie do Zdarcia, Pancerz 2, Strzelanie (sieć, 8), Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Wraczarz (6; Brąz 3)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 50 | 35 | 50 | 45 | 35 | 30 | 20 | 25 | 40 | 20 | 17 |\n\n*Umiejętności:* Atletyka 40, Broń Biała (Bijatyka) 55, Broń Biała (Podstawowa) 65, Odporność 60, Opanowanie 50, Percepcja 40, Pływanie 65, Unik 45, Wioślarstwo 60, Wspinaczka 60, Zastawianie Pułapek 30, Zastraszanie 55.\n*Cechy:* Broń (wielkie wiosło) +10, Nie do Zdarcia, Pancerz 2, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Młody wraczarz (4; Brąz 2)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 35 | 40 | 40 | 30 | 30 | 20 | 25 | 35 | 20 | 15 |\n\n*Umiejętności:* Broń Biała (Podstawowa) 45, Odporność 45, Pływanie 45, Unik 35, Wioślarstwo 45, Wspinaczka 45.\n*Cechy:* Broń (wiosło) +8, Nie do Zdarcia, Pancerz 1, Widzenie w Ciemności, Wojowniczy, Zaraza.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-orkowie-plemie", "stwor-orki"]
+  },
+  {
+    "id": "law-blog-orkowie-guzzl",
+    "title": "Guzzl da Goormond i Squigożercy – profile (Białoczaszki)",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "zielonoskórzy", "przeciwnicy", "banici"],
+    "groups": ["zielonoskorzy"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Pasterze squigów i snotlingów z plemienia Białoczaszek.\n\n**Guzzl da Goormond, szef (Srebro 3)** – potwornie gruby; je squigi, snotlingi, jeńców i podwładnych, stąd mała banda.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 64 | 32 | 58 | 75 | 37 | 17 | 18 | 29 | 54 | 25 | 62 |\n\n*Umiejętności:* Broń Biała (Bijatyka) 84, Broń Biała (Podstawowa) 89, Dowodzenie 35, Język (Staroświatowy) 34, Odporność 100, Opanowanie 64, Percepcja 52, Zastraszanie 68.\n*Cechy:* Broń (potężny tasak) +10, Nie do Zdarcia, Pancerz 5, Rozmiar (Duży), Twardziel, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Buggrit, łapacz snotlingów (Srebro 1)** – uwielbia polowanie; towarzyszy mu mały, ale zajadły squig.\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 59 | 42 | 54 | 63 | 28 | 39 | 24 | 27 | 42 | 24 | 15 |\n\n*Umiejętności:* Atletyka 59, Broń Biała (Bijatyka) 69, Broń Biała (Podstawowa) 79, Język (Staroświatowy) 32, Odporność 83, Opieka nad Zwierzętami 32, Percepcja 38, Skradanie (Wieś) 49, Tresura (Snotlingi i Squigi) 37, Unik 44, Zastawianie Pułapek 34, Zastraszanie 59.\n*Cechy:* Broń (chwytak na squigi) +9, Nie do Zdarcia, Pancerz 3, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Pasterz squigów (5; Brąz 3)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 45 | 30 | 55 | 50 | 25 | 35 | 20 | 25 | 30 | 20 | 18 |\n\n*Umiejętności:* Atletyka 45, Broń Biała (Bijatyka) 55, Broń Biała (Podstawowa) 55, Język (Staroświatowy) 30, Odporność 60, Unik 40, Zastraszanie 60.\n*Cechy:* Broń (rąbak) +9, Nie do Zdarcia, Pancerz 3, Widzenie w Ciemności, Wojowniczy, Zaraza.\n\n**Młody pasterz (5; Brąz 2)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 40 | 30 | 45 | 45 | 25 | 30 | 20 | 25 | 30 | 20 | 15 |\n\n*Umiejętności:* Atletyka 35, Broń Biała (Bijatyka) 45, Broń Biała (Podstawowa) 45, Odporność 50, Unik 35, Zastraszanie 50.\n*Cechy:* Broń (rąbak) +8, Nie do Zdarcia, Pancerz 2, Widzenie w Ciemności, Wojowniczy, Zaraza.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-orkowie-plemie", "stwor-orki"]
+  },
+  {
+    "id": "law-blog-marius-leitdorf",
+    "title": "Marius Leitdorf u szczytu potęgi – profil (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "profil-bn",
+    "tags": ["bn", "szlachta", "elektorzy", "szermierka"],
+    "places": ["averland"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Wersja elektora Averlandu z późnych lat panowania, tuż przed trzecią bitwą na Przełęczy Czarnego Ognia. W kampanii Imperium w Ruinie obowiązuje jego **oficjalny, słabszy profil**; ten pokazuje, jak wygląda postać na granicy możliwości podstawki.\n\n**Marius z rodu Leitdorfów, elektor (Złoto 15)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 4 | 84 | 58 | 52 | 64 | 89 | 57 | 55 | 65 | 61 | 57 | 23 |\n\n*Najwyższe Umiejętności:* Broń Biała (Szermiercza) 124, Broń Biała (Parująca) 119, Intuicja 119, Percepcja 119, Broń Biała (Podstawowa) 104, Język (Klasyczny) 100, Wiedza (Averland) 95, Wiedza (Wojna) 95, Odporność 94, Opanowanie 91, Mocna Głowa 89, Dowodzenie 87, Unik 87, Zastraszanie 87, Broń Zasięgowa (Prochowa) 86, Nawigacja 85, Rzemiosło (Inżynier) 85, Atletyka 82, Jeździectwo (Konie) 82, Jeździectwo (Pegazy) 72, Charyzma 72.\n\n*Najważniejsze Talenty:* Rozbrojenie 7, Bitewny Refleks 6, Atrakcyjny 5, Finta 5, Inspirujący 5, Mówca 5, Odwrócenie Szans 5, Szybkie Czytanie 5, Władcza Postura 5, Zbicie Broni 5, Żelazna Wola 5, Dwie Bronie 4, Gadanina 4, Riposta 4, Waleczne Serce 4, Wytrwały 4, Wódz 3, Zejście z Linii 3, Oburęczność 2, Szczęście 2, Błękitna Krew, Szał Bojowy, Wrogość (co dzień inny, losowy obiekt), Majętny 13.\n\n*Wyposażenie:* Kieł Runiczny Averlandu, pełna zbroja płytowa i lewak najlepszej jakości, klejnoty koronne Averlandu.\n\n**Kim jest:** chorągiewka na wietrze, a przy tym genialny wódz, wynalazca, poeta i jeden z najlepszych szermierzy Imperium. Podobno nie przegrał żadnego pojedynku. Najechał Stirland z dziesięcioma tysiącami żołnierzy, żeby zniszczyć ul pszczół, które użądliły jego ulubioną doradczynię, klacz. Trzy razy go obalono, co najmniej dwa razy sam abdykował. W 2510 KI Ludmilla z rodu Alptraumów wypędziła go z Averheim, bo stracił jej syna za rzekome zaloty do pieczonego kurczaka; dwa lata później wrócił z poparciem Imperatora. Kłem Runicznym wymachuje przy byle okazji.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["bn-iwr-marius-leitdorf"]
+  },
+  {
+    "id": "law-blog-delberz-delbren",
+    "title": "Delberz czy Delbren? – skąd dwa miasta i gdzie leżą",
+    "category": "lore",
+    "kind": "lore",
+    "tags": ["geografia", "mapy", "miejsca"],
+    "places": ["delberz", "middenland"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "W starszych podręcznikach kampania **Wewnętrzny Wróg** zaczyna się w **Delberz**, a w wersji do 4. edycji w **Delbren**. To nie literówka.\n\n| Kiedy | Co się stało |\n|---|---|\n| 1986, 1 ed. | Delberz leży blisko Altdorfu, na północny wschód od niego, na północ od Talabeku i na południe od wzgórz Five Sisters. **Nie** leży przy trakcie Middenheim–Altdorf. |\n| 1989, 1 ed. | Mapa z *The Restless Dead* myli się dwa razy: stawia Delberz przy trakcie i podpisuje Talabek jako rzekę Delb. |\n| 2004 | Mapy do *Burzy Chaosu* utrwalają błąd: Delberz i Schoppendorf wędrują ponad sto mil na północ. |\n| 2005, 2 ed. | *Dziedzictwo Sigmara*, a potem *Tysiąc Tronów* przejmują nowe położenie: Delberz leży na północy Middenlandu, przy trakcie Middenheim–Altdorf. |\n| 2019, 4 ed. | Do kampanii znów potrzebne jest miasto pod Altdorfem, więc autor używa **Delbren**, swojej poprawki z forum 2. edycji. |\n\n**Jak to stosować:** w 4. edycji istnieją **oba miasta**. **Delberz** to wolne miasto na północy Middenlandu, przy trakcie Middenheim–Altdorf. **Delbren** leży na południu prowincji, nad rzeką Delb, mniej więcej tam, gdzie 1. edycja rysowała Delberz, ale przy wzgórzach Pestwen. Gdy starsza przygoda umieszcza Delberz pod Altdorfem, chodzi o Delbren.\n\n**W świecie gry** winni są kartografowie z Altdorfu, którzy nie ruszyli się zza biurek i pomylili dwa miasta nad tą samą rzeką.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["sigmar2-middenland-delberz", "sigmar2-middenland-indeks"]
+  },
+  {
+    "id": "law-blog-piromanta-sciezka",
+    "title": "Piromanta – rozbudowana ścieżka kariery (blog LAWhammer)",
+    "category": "profesje",
+    "kind": "profesja",
+    "topic": "profesja-czarodziej",
+    "tags": ["profesje", "czarodzieje", "kolegia magii", "aqshy", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Rasy": "człowiek", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Pełna droga maga Kolegium Płomienia: pięć poziomów głównych i osiem pobocznych. Pierwszeństwo ma oficjalna Profesja **Piromanta** z Wiatrów Magii; ta ścieżka jest opcją i pomysłem na BN. Poboczne kroki wymagają zgody MG.\n\n**Zasady ścieżki:** poziom 1 ma 10 Umiejętności, a do ukończenia wystarczy 8 z nich. Każdy poziom ma 6 Talentów, w tym jeden **niekorzystny** (kursywa), który dostajesz za darmo po wejściu. Można rozwijać każdy Talent, który już masz. Na wyższy poziom wchodzi się z ukończonej kariery niższego.\n\n**Cechy:** WW, Wt, SW (poz. 1), S (2), I (3), Int (4), Ogd (5).\n\n**1. Uczeń Kolegium Płomienia** (Brąz 1)\n- *Umiejętności:* Atletyka, Broń Biała (Drzewcowa), Broń Biała (Podstawowa), Dowodzenie, Język (Bitewny), Język (Magiczny), Splatanie Magii (Aqshy), Wiedza (Magia), Wiedza (Wojna), Zastraszanie\n- *Talenty:* Czytanie/Pisanie, Magia Prosta, Odporny na (Gorąco), Percepcja Magiczna, Zmysł Magii, *Uprzedzenie (dowolne)*\n\n**2. Piromanta** (Srebro 3)\n- *Umiejętności:* Jeździectwo (Konie), Język (Staroświatowy), Odporność, Opanowanie, Percepcja, Wiedza (dowolna)\n- *Talenty:* Etykieta (Żołnierze), Groźny, Magia Tajemna (Ogień), Musztra, Rozpoznanie Artefaktu, *Wrogość (dowolna)*\n\n**3. Mistrz piromanta** (Złoto 1)\n- *Umiejętności:* Badania Naukowe, Nauczanie, Rzemiosło (Artefakty), Wiedza (dowolna)\n- *Talenty:* Etykieta (Szlachta), Medytacja, Porywająca Gorliwość, Szósty Zmysł, Wykrywanie Magii, *Wrogość (dowolna)*\n\n**4. Lord piromanta** (Złoto 3)\n- *Umiejętności:* Sztuka (Pisarstwo), Wiedza (dowolna)\n- *Talenty:* Skupienie, Straszny, Szósty Zmysł, Władcza Postura, Żelazna Wola, *Tajemne Piętno*\n\n**5. Patriarcha Kolegium Płomienia** (Złoto 4)\n- *Umiejętności:* Wiedza (Polityka)\n- *Talenty:* Intrygant, Krzepki, Silne Splatanie, Twardziel, Wódz, *Tajemne Piętno*\n\n**Kariery poboczne**\n\n| Poz. | Kariera | O kim mowa |\n|---|---|---|\n| 2 | Wędrowny uczeń (Brąz 2) | dawniej każdy uczeń wędrował rok po Imperium; po zbyt wielu pożarach zwyczaj zanika |\n| 2 | Starszy uczeń (Brąz 2) | zdolny, ale **zablokowany**; uczy młodszych w Kolegium |\n| 3 | Mag bitewny (Srebro 5) | żyje na wojnie; uczniów odsyła do Altdorfu |\n| 3 | Wieczny uczeń (Srebro 1) | bez dość talentu, za to zbyt niebezpieczny, by go wypuścić; służba w Kolegium |\n| 3 | Pojedynkowicz (Srebro 2) | walczy w Salach Pojedynków |\n| 4 | Mistrz pojedynków (Srebro 5) | uczy pojedynków; szukają go młodzi piromanci |\n| 4 | Czuwający (Złoto 1) | tropi zdrajców Zakonu, odpowiada tylko przed patriarchą |\n| 4 | Mag wojenny (Złoto 2) | żywa broń masowej zagłady; żyje krótko, z ocalałych wybiera się patriarchów |\n\n**Patriarcha** zdobywa tytuł, pokonując wszystkich liczących się rywali. Dwudziestu najpotężniejszych lordów ma własną wieżę w Kolegium, a patriarcha dwudziestą pierwszą, najwyższą. Uczniom goli się głowy, zanim włosy same spłoną.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["profesja-piromanta", "wm-kolegium-ognia", "law-kariera-jadeitowy-czarodziej", "law-blog-magia-talenty", "law-blog-sztuczki-ognia", "law-blog-zaklecia-ognia", "arcane-marks-tabela-aqshy"]
+  },
+  {
+    "id": "law-blog-magia-talenty",
+    "title": "Wysysanie magii i nowe Talenty czarodziejów (blog LAWhammer)",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["czarowanie", "splatanie magii", "talenty", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "**Wysysanie magii (Drain Magic)** – Akcja, Test **Splatania Magii**:\n\n| Wynik | Skutek |\n|---|---|\n| Krytyczny sukces | w promieniu SW metrów kończą się wszystkie działające i trzymane zaklęcia oraz próby Splatania |\n| Sukces | do początku twojej następnej Tury wszyscy w promieniu SW metrów mają do Testów Splatania Magii i Języka (Magicznego) karę równą twoim PS |\n| Porażka | Mniejsza Manifestacja |\n| Krytyczna porażka | Większa Manifestacja |\n\nKary od kilku osób się nie sumują; liczy się najlepszy wynik. To propozycja autora, więc pierwszeństwo mają zasady rozpraszania z podstawki, Wiatrów Magii i zasad domowych.\n\n**Talenty**\n\n| Talent | Maks. | Działanie |\n|---|---|---|\n| **Mistrz Rozpraszania** (Master Dispeller) | BI | 1 + poziom Talentu prób rozproszenia w Rundzie, ale każde zaklęcie tylko raz |\n| **Mistrz Splatania** (Master Channeller, jeden Wiatr) | 1 | gdy Splatanie zbierze dość mocy, od razu rzucasz zaklęcie jako Akcję Darmową |\n| **Otchłań mocy** (Powersink) | BI | zasięg wysysania magii +BSW metrów za poziom |\n| **Silne Splatanie** (Strong Channeller, jeden Wiatr) | BSW | tyle dodatkowych nadczarowań w każdym udanym zaklęciu, ile poziomów Talentu |\n| **Skupienie** (Focus) | BSW | Test Opanowania, gdy ktoś przerywa ci rytuał, nigdy nie jest trudniejszy niż Wymagający (+0) |\n| **Tajemne Piętno** | bez limitu | rzuć raz na tabeli piętn swojego Wiatru |\n\n**Talenty niekorzystne**\n- **Zablokowany** (Blocked) – w określonych warunkach nie potrafisz czarować ani splatać, np. działa to tylko za dnia, przy ognisku, w gniewie, latem albo w niebezpieczeństwie. Nie możesz wejść w karierę maga powyżej ucznia. Blokadę usuwa odgrywanie, nigdy PD.\n- **U kresu** (Peaked) – nie uczysz się już Splatania Magii tego Wiatru ani nowych zaklęć jego Tradycji.\n- **Nienawiść, Uprzedzenie, Wrogość** – dostajesz odpowiedni Czynnik Psychologiczny.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-piromanta-sciezka", "arcane-marks-zasady"]
+  },
+  {
+    "id": "law-blog-sztuczki-ognia",
+    "title": "Sztuczki ognia – 16 prostych zaklęć Kolegium Płomienia (blog LAWhammer)",
+    "category": "magia",
+    "kind": "zasada",
+    "topic": "magia-prosta",
+    "tags": ["magia prosta", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "**Sztuczki** (cantrips) to proste zaklęcia, których Kolegium uczy przed magią tajemną. Działają jak Magia Prosta, z trzema różnicami: mają **PZ 1**, więc można je splatać i **nadczarowywać**; dostają premię z Tradycji Ognia; trzeba nauczyciela albo grymuaru. Wymagają Splatania Magii (Aqshy) i Talentu Magia Prosta. Uczeń kończy naukę, gdy zna wszystkie sześć z jednej listy. Autor zakłada też, że zwykłych zaklęć Magii Prostej **nie da się** nadczarować.\n\n- **Żywiołowa:** Aura płomieni, Ognista dłoń, Ognista strzała, Połykacz dymu, Wirujące iskry, Zapal\n- **Mistyczna:** Cofnięcie żaru, Dygot, Głodny Aqshy, Lekkomyślność, Ogień serca, Szał\n- **Kardynalna:** Cofnięcie żaru, Ogień serca, Ognista strzała, Oślepiający żar, Światło ognia, Wirujące iskry\n- **Poza listami:** Odparowanie, Przypiekanie\n\n| Zaklęcie | Zasięg / Cel / Czas | Składnik | Działanie |\n|---|---|---|---|\n| **Aura płomieni** (Bright Aura) | BSW m / 1 / BSW min | zapałka | cel otaczają nieszkodliwe płomyki; w mroku łatwo go trafić, ale Testy, w których to pomaga (np. Zastraszanie), są o stopień łatwiejsze |\n| **Cofnięcie żaru** (Backdraft) | BSW m / obszar / natychmiast | miniaturowy miech | gasi ogniska i mniejsze płomienie; każde daje **+2 PS splatania** w następnej Rundzie. *+4 PS:* także stosy (+6 PS) |\n| **Dygot** (Jitter) | dotyk / 1 / BSW min | szczypta prochu | **+1 PS** do Testów Zw i +1 Szybkości przy chodzie |\n| **Głodny Aqshy** (Hungry Aqshy) | dotyk / 1 / BSW Rund | fiolka przegotowanej wody | zdejmuje Stan Podpalenie i chroni przed nowym |\n| **Lekkomyślność** (Reckless) | dotyk / 1 / BSW min | żelazny kluczyk z runą Aqshy | **+20 do Opanowania**; kto ustąpi w sporze albo walce, dostaje Stan Panika i zaklęcie się kończy |\n| **Odparowanie** (Flashboil) | dotyk / specjalny / natychmiast | popiół z bibuły | wygotowuje kufel płynu, na żywym ciele Przeciętny (+20) Test Odporności albo 1 Rana. *+2 PS:* garnek; *+4 PS:* wanna |\n| **Ognista dłoń** (Flamehand) | ty / ty / specjalny | krzemień | płomień na dłoni, światło świecy, podpala; Łatwy (+40) Test Splatania wydłuża go do 1 m |\n| **Ognista strzała** (Firearrow) | SW m / 1 / natychmiast | olej do lampy | magiczny pocisk, Obrażenia +0; Wymagający (+0) Unik zmniejsza je o połowę |\n| **Ogień serca** (Heartfire) | BSW m / 1 / BSW Rund+ | stopiony miedziak | cel jest odporny na Strach |\n| **Oślepiający żar** (Blinding Heat) | BSW m / 1 / natychmiast | fiolka dymu | Przeciętny (+20) Test Inicjatywy: sukces 1, porażka 2, krytyczna porażka 3 Oślepienia i 1 Krwawienie. *+2 PS:* 1 Rana w głowę |\n| **Połykacz dymu** (Smoke-eater) | ty / ty / SW min | szmatka w wodzie z siarką | oddychasz w dymie i pyle; nie chroni przed trucizną i nie poprawia widoczności |\n| **Przypiekanie** (Sear) | SW m / przedmiot / natychmiast | grudka żelaza z runą | kto trzyma przedmiot, zdaje Przeciętny (+20) Test Odporności albo go puszcza |\n| **Szał** (Red Rage) | dotyk / 1 / BSW Rund | żelazna maska | cel wpada w Szał Bojowy; niechętny broni się Przeciętnym (+20) Testem Opanowania |\n| **Światło ognia** (Firelight) | dotyk / 1 / SW min | pasek naoliwionego płótna | przedmiot świeci jak pochodnia, nie grzejąc |\n| **Wirujące iskry** (Spinning Spites) | SW m / specjalny / SW min | popiół z 10 świetlików | rój duszków-płomyków rozświetla drogę; Splatanie Łatwe (+40) wysyła go naprzód, Przeciętne (+20) steruje nim dokładnie, Wymagające (+0) podpala |\n| **Zapal** (Enflame) | dotyk / 1 / natychmiast | mały płomień | Przeciętny (+20) Test Odporności: sukces 1, porażka 2, krytyczna porażka 3 Podpalenia i 1 Oszołomienie |",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["tradycja-ognia", "law-blog-zaklecia-ognia", "law-blog-piromanta-sciezka"]
+  },
+  {
+    "id": "law-blog-zaklecie-burzace-pragnienie-zemsty",
+    "title": "Płonąca zemsta (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "7", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "BSW miesięcy albo do zemsty", "Składnik": "3 rozgrzane krople krwi celu", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Burning Vengeance*\n\nRzucając zaklęcie, wymieniasz pełne imię celu i wskazujesz ofiarę jego gniewu. Cel zdaje **Wymagający (+0) Test Opanowania** albo ogarnia go obsesja zemsty na tej osobie. Nie umie powiedzieć, o co chodzi, chyba że zda Przeciętny (+20) Test Opanowania i rzeczywiście ma jakieś żale. Raz w miesiącu może się uwolnić **Bardzo Trudnym (−30) Testem Opanowania**.\n\n**Nadczarowanie:** +2 PS – kara −5 do pierwszego Testu (najwyżej −30).",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-cholera",
+    "title": "Choleryk (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "5", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "PS+BSW Rund", "Składnik": "naparstek ciepłej żółci", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Choleric*\n\nWskazujesz osobę, której cel ma nie znosić. Cel zdaje **Wymagający (+0) Test Siły Woli**. Krytyczny sukces: nic. Sukces: **Wrogość**. Porażka: **Nienawiść**. Krytyczna porażka: **Szał Bojowy** – cel za wszelką cenę próbuje zabić wskazaną osobę.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-cisnienie",
+    "title": "Ciśnienie (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "4", "Zasięg": "SW metrów", "Cel": "1", "Czas": "Natychmiastowy", "Składnik": "korek z wyrzeźbionym kluczem tajemnic", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Pressure*\n\nGwałtownie podnosisz ciśnienie w przestrzeni wielkości butelki. Cienkie szkło pęka, z mocniejszych naczyń wylatują korki. Wybuch naczynia to zwykle magiczny pocisk o Obrażeniach +1k10.\n\n**Nadczarowanie:** +2 PS – kolejna butelka.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-kula-ognia",
+    "title": "Kula ognia (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "7", "Zasięg": "SW×2 metrów", "Cel": "Obszar (BSW metrów)", "Czas": "Natychmiastowy", "Składnik": "kulka siarki", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Fireball*\n\nMagiczny pocisk: **Obrażenia +6** w punkcie trafienia i **+2** w reszcie obszaru. Kto widzi zaklęcie i nie jest Związany Walką, może zdać Wymagający (+0) Test Uniku, by otrzymać połowę Obrażeń (po modyfikacjach, w dół).\n\n**Nadczarowanie:** +4 PS – dodatkowa kula w inny cel.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-kurtyna-plomieni",
+    "title": "Kurtyna płomieni (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "6", "Zasięg": "SW metrów", "Cel": "Obszar (specjalny)", "Czas": "BSW minut", "Składnik": "szklana kula z wyrytym kluczem", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Flaming Curtain*\n\nZasłona drgającego żaru o wysokości do PS metrów i długości do 2×PS metrów, w dowolnym kształcie, co najmniej 4 metry od istot rozumnych. Co łatwopalne, zapala się w niej. Przelatujące pociski zadają **+1 Obrażenie** i są Magiczne. Testy wzroku i słuchu przez zasłonę są o stopień trudniejsze.\n\n**Nadczarowanie:** +2 PS – 2 metry wysokości albo 4 metry długości więcej.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-lancuch-aqshy",
+    "title": "Łańcuch Aqshy (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "5", "Zasięg": "Specjalny", "Cel": "Specjalny", "Czas": "BSW Rund+", "Składnik": "miniaturowa tarcza z czerwonego złota", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Chain of Aqshy*\n\nTy i osoby trzymające się za ręce, w łańcuchu do BInt osób, jesteście **odporni na ogień i żar**, także na zaklęcia ognia (Proste i Tajemne) magów o niższej Sile Woli. Nie chroni przed roztopionym metalem, magmą ani dymem. Kto puści rękę, traci ochronę.\n\n**Nadczarowanie:** +2 PS – kolejne BInt osób.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia", "magia2-lancuch-aqshy"]
+  },
+  {
+    "id": "law-blog-zaklecie-ogien-bitwy",
+    "title": "Ogień bitwy (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "5", "Zasięg": "SW metrów", "Cel": "Sojusznicy", "Czas": "BSW minut", "Składnik": "fiolka ciepłego oleju zmieszanego ze świeżą krwią", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Fire of Battle*\n\nWszyscy sojusznicy w zasięgu mają **+20 do Testów Psychologii**.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-ogniste-piesci",
+    "title": "Ogniste pięści (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "3", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW Rund+", "Składnik": "grudka fosforu", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Firefists*\n\nPięści płoną: walka bez broni zadaje **Obrażenia +3** i jest Magiczna. Ramiona są odporne na niemagiczny żar, ale nie na magmę ani roztopiony metal.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-ognisty-kaszel",
+    "title": "Płonący kaszel (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "4", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "Natychmiastowy", "Składnik": "zapalone czerwone kadzidło", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Burning Cough*\n\nŻar wypełnia płuca celu. **Wymagający (+0) Test Odporności**. Krytyczny sukces: nic. Sukces: 1 Oszołomienie. Porażka: 2. Krytyczna porażka: 3 i Stan Powalenie.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-ognisty-podmuch",
+    "title": "Ognisty podmuch (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "7", "Zasięg": "SW metrów", "Cel": "Specjalny", "Czas": "Natychmiastowy", "Składnik": "klucz z trzykrotnie kutej stali", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Fiery Blast*\n\nTyle pocisków, ile wynosi kość jedności rzutu na zaklęcie; każdy w inny cel. Pocisk jest magiczny, **Obrażenia +1**. Wymagający (+0) Unik, a z tarczą także Broń Biała, zmniejsza Obrażenia o połowę.\n\n**Nadczarowanie:** +2 PS – +1 do Obrażeń wszystkich pocisków albo jeszcze jeden pocisk.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-ognisty-smak",
+    "title": "Smak ognia (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "5", "Zasięg": "Dotyk", "Cel": "1", "Czas": "SW minut", "Składnik": "ziarnko pieprzu", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Taste of Fire*\n\nTalerz jedzenia albo butelka napoju nabiera ognistej mocy: porcja działa jak mocny trunek, a w napojach z alkoholem Test Mocnej Głowy jest trudniejszy o 2 stopnie. Nieprzyzwyczajeni zdają **Problematyczny (−10) Test Odporności** albo dostają biegunki. Piromanci to uwielbiają.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-ogniowe-rekawice",
+    "title": "Rękawice z pieca (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "4", "Zasięg": "Dotyk", "Cel": "1", "Czas": "SW minut", "Składnik": "mosiężna muszla", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Furnace Gauntlet*\n\nDłonie i ramiona celu są odporne na **każdy** żar, nawet na roztopiony metal i lawę.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-pieklo",
+    "title": "Inferno (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "10", "Zasięg": "SW metrów", "Cel": "Specjalny", "Czas": "Specjalny", "Składnik": "smoczy kieł z runą Aqshy", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Inferno*\n\nMagiczny pocisk o **Obrażeniach +2×BInt**, a wszyscy w promieniu BSW metrów otrzymują **+BInt**; niemagiczne PP nie chronią. Pod koniec każdej Rundy wszyscy w obszarze dostają kolejne trafienie za BInt (bez PP) i 1 Podpalenie. Trwa, aż w obszarze nie zostanie nikt żywy.\n\n**Nadczarowanie:** +2 PS – promień większy o BSW metrów.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-spalenie-zaklecia",
+    "title": "Spalenie zaklęcia (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "4", "Zasięg": "SW metrów", "Cel": "Działające zaklęcie", "Czas": "Natychmiastowy", "Składnik": "żelazny mieczyk", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Spellburn*\n\nRozpraszasz trwające zaklęcie: podwój swoje PS, a przeciw Tradycji Zwierząt dodaj jeszcze +2. Jeśli wynik jest równy PZ zaklęcia albo wyższy, zaklęcie się kończy.\n\n**Nadczarowanie:** +2 PS – dodaj PS do wyniku.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-tarcza-przed-zarem",
+    "title": "Osłona przed żarem (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "5", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW Rund+", "Składnik": "żelazny amulet z kluczem", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Shield of Aqshy*\n\nDo BWt dodajesz **BInt** przeciw Obrażeniom od ognia i zimna, także magicznym.\n\nUwaga: podręcznikowa **Tarcza Aqshy** to inne zaklęcie (w oryginale Aqshy’s Aegis).",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia", "zaklecie-tarcza-aqshy"]
+  },
+  {
+    "id": "law-blog-zaklecie-trawiacy-gniew",
+    "title": "Trawiący gniew (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "7", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "Specjalny", "Składnik": "pukiel rudych włosów spięty mosiądzem w kształt klucza", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Consuming Wrath*\n\nCel zdaje **Wymagający (+0) Test Siły Woli**. Krytyczny sukces: nic. Sukces: **Wrogość**, porażka: **Nienawiść** (w obu przypadkach wobec wszystkich istot rozumnych). Krytyczna porażka: **Szał Bojowy** i atak na najbliższą istotę. Dotknięty traci pod koniec każdej Rundy **1 punkt Żywotności** (bez modyfikacji) i może się uwolnić **Bardzo Trudnym (−30) Testem Opanowania**. Zaklęcie kończy się przy 0 Żywotności albo utracie przytomności.\n\n**Nadczarowanie:** +2 PS – kara −5 do pierwszego Testu (najwyżej −30).",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-topienie",
+    "title": "Stopienie (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "3", "Zasięg": "Dotyk", "Cel": "1", "Czas": "Natychmiastowy", "Składnik": "kawałek metalu z kuźni działającej co najmniej dekadę", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Melt*\n\nTopi niemagiczny metal wielkości pięści. Broń i pancerz dostają **1 Uszkodzenie**, a broń z prochem od razu ma Niewypał. Jeśli metal dotyka ciała, właściciel otrzymuje **Trafienie Krytyczne** w tę Lokację.\n\n**Nadczarowanie:** +2 PS – następna pięść metalu, czyli kolejne Uszkodzenie.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-wrogosc",
+    "title": "Zajadłość (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "3", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "BSW Rund", "Składnik": "fiolka z wodą z lodu i kamieniem żółciowym", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Hostility*\n\nCel **przerzuca nieudane Testy Broni Białej**, ale tylko te, których jeszcze nie przerzucał.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-wrzenie",
+    "title": "Gotująca się krew (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "6", "Zasięg": "Dotyk", "Cel": "1", "Czas": "BSW Rund", "Składnik": "suszony organ potwora ugotowanego żywcem", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Boiling Blood*\n\nCo Rundę cel zdaje **Wymagający (+0) Test Odporności** albo otrzymuje **1k10 Obrażeń** bez PP; cały czas ma też −20 do Testów. Zabity wybucha: 1k10 Obrażeń bez PP dla wszystkich w promieniu 2 metrów.\n\nZbliżone do **Wrzącej krwi** z Wiatrów Magii, która ma pierwszeństwo.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia", "zaklecie-grim-wrzaca-krew"]
+  },
+  {
+    "id": "law-blog-zaklecie-wieczny-plomien",
+    "title": "Wieczny płomień (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "5", "Zasięg": "BSW metrów", "Cel": "1", "Czas": "PS dni", "Składnik": "smoczy kieł", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Eternal Flame*\n\nOgień wielkości ogniska albo mniejszy pali się bez opału i nic go nie zgasi poza magią bitewną. W Kolegium Płomienia niektóre palą się podobno od jego założenia.\n\n**Nadczarowanie:** +2 PS – większy ogień (stos, potem dom) albo dłuższy czas (tygodnie, miesiące, lata, dekady).\n\nZbliżone do **Niegasnącego płomienia** z Wiatrów Magii, który ma pierwszeństwo.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-zbroja-aqshy",
+    "title": "Zbroja Aqshy (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "3", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW Rund+", "Składnik": "gorąca metalowa płytka", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Armour of Aqshy*\n\nDostajesz **BInt Punktów Pancerza** do rozdzielenia między Lokacje; różnica między nimi to najwyżej 1. Kto cię Pochwyci, pod koniec Rundy ma 1 Podpalenie.\n\n**Nadczarowanie:** +2 PS – 1 PP więcej.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-zioniecie-ognia",
+    "title": "Zionięcie ogniem (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "8", "Zasięg": "BWt+BS metrów", "Cel": "Specjalny", "Czas": "Natychmiastowy", "Składnik": "łuska smoka", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Breathe Fire*\n\nMagiczny pocisk o **Obrażeniach +10**. Wszyscy w promieniu BWt metrów od celu i w pasie szerokości 2 metrów między wami otrzymują **+6**. Niemagiczne PP nie chronią. Wymagający (+0) Unik zmniejsza Obrażenia o połowę.\n\n**Nadczarowanie:** +2 PS – zasięg większy o BWt metrów.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-chmura-dymu",
+    "title": "Chmura dymu (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "5", "Zasięg": "SW metrów", "Cel": "Obszar (2×BSW metrów)", "Czas": "BSW minut", "Składnik": "woreczek popiołu drzewnego", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Smoke Cloud*\n\nWszyscy w dymie mają **3 Oślepienia** i pod koniec Rundy zdają **Wymagający (+0) Test Wytrzymałości** albo tracą 1 punkt Żywotności (bez modyfikacji).\n\n**Nadczarowanie:** +2 PS – obszar większy o 2×BSW metrów.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecie-nieugaszona-furia",
+    "title": "Nieugaszona furia (Tradycja Ognia – blog LAWhammer)",
+    "category": "magia",
+    "kind": "zaklecie",
+    "tags": ["magia tajemna", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Tradycja": "Tradycja Ognia", "PZ": "2", "Zasięg": "Ty", "Cel": "Ty", "Czas": "BSW Rund", "Składnik": "osmalona kość rozumnej istoty, którą zabił piromanta", "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "*Unquenchable Fury*\n\nMusisz jak najszybciej zewrzeć się z widocznym wrogiem. Masz **Nieustraszony (wszystko)**, **+2 do BS** i **Darmowy Atak** w swojej Turze, ale **−10 do Inicjatywy i Inteligencji**.\n\n**Nadczarowanie:** +6 PS – zasięg Dotyk.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-zaklecia-ognia",
+    "title": "Tradycja Ognia według bloga LAWhammer – listy zaklęć i modyfikatory Czerwonego Wiatru",
+    "category": "magia",
+    "kind": "zasada",
+    "tags": ["magia tajemna", "tradycje magii", "ogień", "aqshy", "zaklęcia", "zasady domowe"],
+    "groups": ["magowie"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Dwadzieścia cztery nowe zaklęcia, dopisane do ośmiu z podstawki. Pierwszeństwo mają zaklęcia z podstawki i Wiatrów Magii.\n\n**Listy nauki w Kolegium Płomienia** (każda po 10; mistrz musi znać jedną całą). *Kursywa* – zaklęcie z podstawki.\n\n| Żywiołowa | Mistyczna | Kardynalna |\n|---|---|---|\n| Zbroja Aqshy | Gotująca się krew | *Tarcza Aqshy* |\n| Zionięcie ogniem | Płonąca zemsta | Płonący kaszel |\n| Ognisty podmuch | *Przypalenie* | *Przypalenie* |\n| Kula ognia | Łańcuch Aqshy | *Ognista korona* |\n| *Płomienna zasłona* | Choleryk | *Żar serc* |\n| *Gorejący miecz Rhuin* | Trawiący gniew | *Płomienna zasłona* |\n| *Pożoga zagłady U’zhula* | Ogień bitwy | *Gorejący miecz Rhuin* |\n| Inferno | *Żar serc* | *Pożoga zagłady U’zhula* |\n| Osłona przed żarem | *Oczyszczający płomień* | *Oczyszczający płomień* |\n| Chmura dymu | Nieugaszona furia | Spalenie zaklęcia |\n\n**Poza listami:** Ciśnienie, Kurtyna płomieni, Ogniste pięści, Rękawice z pieca, Smak ognia, Stopienie, Wieczny płomień, Zajadłość.\n\n**Charakter Czerwonego Wiatru (zasada opcjonalna):** Aqshy łatwo dostrzec i splatać, a trudniej ukształtować.\n\n| Test | Modyfikator |\n|---|---|\n| Splatanie Magii (Aqshy) | +20 |\n| Język (Magiczny) | +0 |\n| Wyczuwanie Aqshy | +40 |\n\n**Trzy szkoły:** *elementaliści* przywołują żar i uważają się za najstarszą tradycję Kolegiów; *mistycy* pracują z emocjami i zbierają drwiny wojowniczych kolegów; *piromanci* łączą jedno z drugim i jest ich najwięcej.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["tradycja-ognia", "grim-tradycja-ognia", "wm-kolegium-ognia", "law-blog-sztuczki-ognia", "law-blog-oparzenia", "law-blog-zaklecie-burzace-pragnienie-zemsty", "law-blog-zaklecie-cholera", "law-blog-zaklecie-cisnienie", "law-blog-zaklecie-kula-ognia", "law-blog-zaklecie-kurtyna-plomieni", "law-blog-zaklecie-lancuch-aqshy", "law-blog-zaklecie-ogien-bitwy", "law-blog-zaklecie-ogniste-piesci", "law-blog-zaklecie-ognisty-kaszel", "law-blog-zaklecie-ognisty-podmuch", "law-blog-zaklecie-ognisty-smak", "law-blog-zaklecie-ogniowe-rekawice", "law-blog-zaklecie-pieklo", "law-blog-zaklecie-spalenie-zaklecia", "law-blog-zaklecie-tarcza-przed-zarem", "law-blog-zaklecie-trawiacy-gniew", "law-blog-zaklecie-topienie", "law-blog-zaklecie-wrogosc", "law-blog-zaklecie-wrzenie", "law-blog-zaklecie-wieczny-plomien", "law-blog-zaklecie-zbroja-aqshy", "law-blog-zaklecie-zioniecie-ognia", "law-blog-zaklecie-chmura-dymu", "law-blog-zaklecie-nieugaszona-furia"]
+  },
+  {
+    "id": "law-blog-oparzenia",
+    "title": "Oparzenia – drobne, poważne i ciężkie (blog LAWhammer)",
+    "category": "walka",
+    "kind": "zasada",
+    "tags": ["rany krytyczne", "rany i leczenie", "ogień", "zasada opcjonalna", "zasady domowe"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Dodatkowa rana do Trafień Krytycznych od ognia. Oficjalne Urazy i zasady domowe mają pierwszeństwo; to opcja dla ofiar piromantów.\n\n**Kiedy:** każda Rana Krytyczna od zaklęć ognia daje **1 drobne oparzenie**. Gdy kość jedności pokazuje 7 – 1k5 drobnych. Parzysty wynik od 50 – zamiast tego **poważne**, a parzysty od 90 – **ciężkie**.\n\n| Oparzenie | Skutki | Leczenie |\n|---|---|---|\n| **Drobne** | −10 do Testów z użyciem tej Lokacji, sumuje się do −30; widoczne może dać −10 do Ogłady. BWt drobnych naraz to 1 poważne | 12−BWt dni; Test Leczenia znosi karę jednego na PS+1 godzin |\n| **Poważne** | Stan Powalenie. Ręka albo noga bezużyteczna; głowa: −30 do Testów i 3 Oślepienia; korpus: −30 do Testów i połowa Szybkości. Widoczne: do −20 Ogłady (głowa −30). Połowa BWt poważnych w jednej Lokacji to ciężkie | 30−BWt dni. Opatrzone: Lokacja działa, −20 do Testów. Każdy dzień bez opieki: Wymagający (+0) Test Odporności albo **Ropiejąca Rana** |\n| **Ciężkie** | ręka albo noga stracona na zawsze; ciężkie oparzenie głowy albo korpusu zabija | tylko amputacja; co dzień zwłoki Problematyczny (−10) Test Odporności albo **Ropiejąca Rana** |\n\n**Po wyleczeniu poważnego** – Wymagający (+0) Test Odporności:\n- krytyczny sukces: tylko blizna,\n- sukces: na stałe −10 do Testów z tą Lokacją,\n- porażka: na stałe −20,\n- krytyczna porażka: rana odnawia się na 30−BWt dni i staje się ciężka.\n\nBlizna po poważnym oparzeniu może dawać −10 do Ogłady, a na twarzy −20.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["urazy-krytyczne", "law-blog-zaklecia-ognia"]
+  },
+  {
+    "id": "law-blog-szwaczka",
+    "title": "Willa Belbrag, „Szwaczka” – gnomia skrytobójczyni (blog LAWhammer)",
+    "category": "bestiariusz",
+    "kind": "bn",
+    "tags": ["bn", "gnomy", "zabójcy", "skrytobójstwo", "trucizna", "artefakty"],
+    "groups": ["gnomy"],
+    "facts": { "Język źródła": "angielski (przekład własny)", "Autor": "Andy Law, prowadzący 4. edycję – materiał nieoficjalny" },
+    "summary": "Imię „Szwaczka” wymawia się szeptem w melinach i w pałacach. Nikt żywy nie wie, kim jest: jedni mówią o niziołce, inni o ludzkim dziecku albo o kobiecie zaklętej w ciele dziecka. To **gnomka**, 72 lata, kasztanowe włosy, niebieskie oczy z szarą obwódką. Zabija zatrutą igłą. Czasem dla przykładu podaje truciznę, która odbiera rozum zamiast życia.\n\n**Historia:** córka dwojga gnomów z wrogich klanów Landreth i Trethewey, wychowana na uboczu w Glimdwarrow. W wieku 17 lat zabiła wuja, który groził jej rodzicom. Popielna Królowa kazała ją wyszkolić na skrytobójczynię, ale Willa uciekła. Dziś pracuje dla każdego, kto zapłaci, i nikomu nie jest wierna.\n\n**Willafreda Landreth, skrytobójczyni (Złoto 1)**\n\n| Sz | WW | US | S | Wt | I | Zw | Zr | Int | SW | Ogd | Żyw |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 3 | 55 | 27 | 23 | 60 | 52 | 65 | 47 | 47 | 63 | 36 | 18 |\n\n*Umiejętności:* Atletyka 80, Broń Biała (Bijatyka) 60, Broń Biała (Podstawowa) 70, Broń Zasięgowa (Miotana) 32, Charyzma 64, Hazard 52, Intuicja 72, Język (Klasyczny) 52, Język (Staroświatowy) 70, Leczenie 52, Mocna Głowa 65, Odporność 70, Opanowanie 88, Percepcja 77, Plotkowanie 76, Przekupstwo 41, Rzemiosło (Aptekarz) 52, Rzemiosło (Truciciel) 57, Sekretne Znaki (Szary Zakon) 57, Skradanie (Miasto) 77, Targowanie 81, Unik 90, Wiedza (Glimdwarrow) 62, Wiedza (Medycyna, Rośliny) 57, Wspinaczka 43, Występy (Aktorstwo) 61, Zastraszanie 33.\n*Talenty:* Bitewny Refleks 4, Cień, Cios Mierzony 3, Cios Poniżej Pasa 3, Czytanie z Ruchu Warg, Czytanie/Pisanie, Dostrojony do Ulgu, Etykieta (Przestępcy, Szlachta 2), Gadanina, Hulaka, Morderczy Atak, Naśladowca, Niegodny Uwagi, Odwrócenie Szans 4, Percepcja Magiczna, Sekretna Tożsamość (niziołcza zabójczyni Wilhemina Lowhaven; ludzkie dziecko Willa Belbrag), Skrócenie Dystansu 3, Towarzyski, Widzenie w Ciemności.\n*Cechy:* Broń (sztylet) +4, ze Sztyletem Addica +10, Rozmiar (Mały).\n*Wyposażenie:* 6 dawek czarnego lotosu, Sztylet Addica, lalka z odczepianymi kończynami (pod każdą kryje się igła z dawką lotosu), skrytka z przebraniami i truciznami.\n\n**Sztylet Addica** – Obc. 1, bardzo krótki, Obrażenia **+BS+6**, Rąbiący. Należał podobno do Addica Thrawna, legendarnego założyciela Glimdwarrow; Willa ukradła go ze zbrojowni królowej.\n- *Spowity w Ulgu:* prawdziwy kształt widzi tylko ktoś z Talentem Rozpoznanie Artefaktu, reszta widzi stary nóż. Testy sprawdzające, czy jest magiczny, mają −30.\n- *Runa Mocy:* +BS (czyli +2) do Obrażeń przeciw stworzeniom większym od właściciela.\n- *Dwie Runy Rozcinania:* wliczone już w +4 do Obrażeń i zaletę Rąbiąca.",
+    "refs": [
+      { "src": "law-blog" }
+    ],
+    "see": ["cdnn-gnomy-lore", "cdnn-gnom-rasa", "talent-dostrojony-do-ulgu", "przedmiot-czarny-lotos"]
+  }
+]

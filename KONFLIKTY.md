@@ -1359,6 +1359,12 @@ _Brak._
 - [Podręcznik główny] **Rany Krytyczne i Tabela Ran Krytycznych** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 172–173 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 174–178 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`); Errata do 4. edycji (Ulisses Spiele, 25.07.2023), s. 1 (`Sources/undefined`)
 - [Fanowskie] **Rozszerzone Trafienia Krytyczne (fan) – założenia, kolumny Podst./PB, wyjaśnienia** – Trafienia Krytyczne PL, s. 1 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`); Trafienia Krytyczne PL, s. 2 (`Sources/4ed/Fanowskie dodatki/Trafienia_Krytyczne_WFRP4_PL.pdf`)
 
+### profesja-czarodziej
+
+- [Podręcznik główny] **Czarodziej** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 54 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
+- [Fanowskie] **Piromanta – rozbudowana ścieżka kariery (blog LAWhammer)** – Blog LAWhammer – Andy Law, prowadzący 4. edycję (2020–2022), s. undefined (`Sources/undefined`)
+- [Fanowskie] **Jadeitowy Czarodziej – ścieżka kariery (LAWhammer)** – LAWhammer Careers 5 – Jade Wizard, s. 1 (`Sources/4ed/Lawhammer/LAWhammer Careers 5 - Jade Wizard.pdf`)
+
 ### profesje-rozwoj
 
 - [Podręcznik główny] **Rozwój w Profesji – Cechy, Umiejętności, Talenty** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 47–48 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
@@ -1378,11 +1384,6 @@ _Brak._
 
 - [Podręcznik główny] **Szlachcic** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 74 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
 - [Fanowskie] **Szlachcic – ścieżka kariery (LAWhammer)** – LAWhammer Careers 6 – Noble, s. 1 (`Sources/4ed/Lawhammer/LAWhammer Careers 6 - Noble.pdf`)
-
-### profesja-czarodziej
-
-- [Podręcznik główny] **Czarodziej** – Warhammer – Ponury Świat Niebezpiecznych Przygód, s. 54 (`Sources/4ed/[PL] Warhammer 4ed. - Ponury świat niebezpiecznych przygód.pdf`)
-- [Fanowskie] **Jadeitowy Czarodziej – ścieżka kariery (LAWhammer)** – LAWhammer Careers 5 – Jade Wizard, s. 1 (`Sources/4ed/Lawhammer/LAWhammer Careers 5 - Jade Wizard.pdf`)
 
 ### magia-percepcja
 
